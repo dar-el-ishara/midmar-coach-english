@@ -1,12 +1,12 @@
 {
-  "built": "2026-12-27T23:19:04.183Z",
+  "built": "2026-12-27T23:19:19.131Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
     "lessons": 320
   },
   "written": {
-    "total": 95,
+    "total": 100,
     "byStage": {
       "S0": {
         "cefr": "Pre-A1",
@@ -21,7 +21,7 @@
       "S2": {
         "cefr": "A1.2",
         "total": 50,
-        "written": 5
+        "written": 10
       },
       "S3": {
         "cefr": "A2",
@@ -41,24 +41,24 @@
     }
   },
   "content": {
-    "words": 795,
-    "drills": 475,
-    "quizzes": 230,
-    "produces": 195,
+    "words": 837,
+    "drills": 500,
+    "quizzes": 240,
+    "produces": 205,
     "dims": {
-      "meaning": 95,
-      "word": 95,
-      "sentence": 95,
-      "conversation": 95,
-      "pitch": 95
+      "meaning": 100,
+      "word": 100,
+      "sentence": 100,
+      "conversation": 100,
+      "pitch": 100
     }
   },
   "glossary": {
-    "total": 1049,
+    "total": 1077,
     "byLevel": {
       "Pre-A1": 251,
       "B2": 89,
-      "A1": 476,
+      "A1": 504,
       "B1": 143,
       "A2": 90
     }
@@ -66,7 +66,7 @@
   "scenarios": 10,
   "sources": 6,
   "completion": {
-    "percent": 89.6,
+    "percent": 90.6,
     "tasks": [
       {
         "id": "map",
@@ -96,7 +96,7 @@
         "id": "s2",
         "name": "دروس A1.2 (S2 · 50)",
         "weight": 10,
-        "done": 0.1
+        "done": 0.2
       },
       {
         "id": "scenarios",

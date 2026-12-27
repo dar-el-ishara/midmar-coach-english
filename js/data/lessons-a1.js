@@ -1,4 +1,4 @@
-/* دروس a1 — 55 درسًا مكتوبًا */
+/* دروس a1 — 60 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -16379,6 +16379,1492 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Before training, we stretch.",
     "a": "قبل التدريب بنطوّل."
+   }
+  ]
+ },
+ "U2-1-L06": {
+  "id": "U2-1-L06",
+  "titleEn": "Daily life: ordering food",
+  "goal": "تطلب أكل كامل في مطعم: من القائمة للحساب.",
+  "minutes": 20,
+  "explain": [
+   "الطلب: I would like… / Can I have…? + please.",
+   "أسئلة الجرسون: Are you ready to order? / Anything to drink?",
+   "الرد: Yes, please. / No, thank you. / Just water."
+  ],
+  "words": [
+   {
+    "en": "order",
+    "ar": "يطلب",
+    "pron": "أوردر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Are you ready to order?",
+     "a": "جاهز تطلب؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "would like",
+    "ar": "عايز (بأدب)",
+    "pron": "وود لايك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I would like chicken.",
+     "a": "عايز فراخ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "anything to drink",
+    "ar": "تشرب حاجة؟",
+    "pron": "إني ثينج تو درينك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Anything to drink?",
+     "a": "تشرب حاجة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "just water",
+    "ar": "مية بس",
+    "pron": "جَست ووتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Just water, please.",
+     "a": "مية بس لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "starter",
+    "ar": "مقبلات",
+    "pron": "ستارتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A starter, please.",
+     "a": "مقبلات لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "main course",
+    "ar": "الطبق الرئيسي",
+    "pron": "مين كورس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The main course is fish.",
+     "a": "الطبق الرئيسي سمك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dessert",
+    "ar": "حلو",
+    "pron": "ديزرت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "No dessert, thank you.",
+     "a": "مفيش حلو، شكرًا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bill",
+    "ar": "الحساب",
+    "pron": "بيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The bill, please.",
+     "a": "الحساب لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am ready.",
+     "a": "أنا جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drink",
+    "ar": "يشرب/مشروب",
+    "pron": "درينك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I drink water.",
+     "a": "بشرب مية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "spicy",
+    "ar": "حرّاق",
+    "pron": "سپايسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Not spicy, please.",
+     "a": "مش حرّاق لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "enough",
+    "ar": "كفاية",
+    "pron": "إنَف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "That is enough.",
+     "a": "ده كفاية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I would like chicken and rice.",
+     "a": "عايز فراخ ورز."
+    },
+    {
+     "e": "The bill, please.",
+     "a": "الحساب لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Water for the players, please.",
+     "a": "مية للاعيبة لو سمحت."
+    },
+    {
+     "e": "That is enough for today.",
+     "a": "ده كفاية للنهاردة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اطلب وجبة كاملة",
+    "model": "I would like chicken and rice, please. Just water, thank you."
+   },
+   {
+    "type": "say",
+    "prompt": "اطلب الحساب بعد الأكل",
+    "model": "Excuse me, the bill, please. Thank you."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «order»؟",
+    "options": [
+     "يطلب",
+     "عايز (بأدب)",
+     "تشرب حاجة؟",
+     "مية بس"
+    ],
+    "answer": 0,
+    "why": "order = يطلب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عايز (بأدب)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "order",
+     "would like",
+     "anything to drink",
+     "just water"
+    ],
+    "answer": 1,
+    "why": "عايز (بأدب) = would like"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "for",
+     "the",
+     "Water",
+     "please.",
+     "players,"
+    ],
+    "answer": "Water for the players, please.",
+    "ar": "مية للاعيبة لو سمحت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Water for the players, please.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تشرب حاجة؟",
+     "مية بس",
+     "مية للاعيبة لو سمحت.",
+     "عايز فراخ ورز."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مية للاعيبة لو سمحت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تشرب حاجة؟» — تقول إيه في الملعب؟",
+    "options": [
+     "order",
+     "would like",
+     "just water",
+     "anything to drink"
+    ],
+    "answer": 3,
+    "why": "تشرب حاجة؟ = anything to drink"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أدب الطلب:",
+    "options": [
+     "I would like…, please.",
+     "Give me food.",
+     "I want now."
+    ],
+    "answer": 0,
+    "why": "would like = ألطف من want."
+   },
+   {
+    "q": "anything to drink معناها؟",
+    "options": [
+     "تشرب حاجة؟",
+     "في أكل؟",
+     "الحساب؟"
+    ],
+    "answer": 0,
+    "why": "سؤال الجرسون عن المشروب."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "order",
+     "back": "يطلب"
+    },
+    {
+     "front": "would like",
+     "back": "عايز (بأدب)"
+    },
+    {
+     "front": "anything to drink",
+     "back": "تشرب حاجة؟"
+    },
+    {
+     "front": "just water",
+     "back": "مية بس"
+    },
+    {
+     "front": "starter",
+     "back": "مقبلات"
+    },
+    {
+     "front": "main course",
+     "back": "الطبق الرئيسي"
+    },
+    {
+     "front": "dessert",
+     "back": "حلو"
+    },
+    {
+     "front": "bill",
+     "back": "الحساب"
+    }
+   ],
+   "prev": [
+    "U2-1-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "جملة واحدة: I would like chicken, please.",
+   "bullets": [
+    "would like = عايز بأدب"
+   ],
+   "examples": [
+    {
+     "e": "I would like water, please.",
+     "a": "عايز مية لو سمحت."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Just water, please.",
+    "a": "مية بس لو سمحت."
+   }
+  ]
+ },
+ "U2-1-L07": {
+  "id": "U2-1-L07",
+  "titleEn": "Daily life: clothes and shopping",
+  "goal": "تشتري هدوم أو أدوات وتتكلم عن المقاس واللون والسعر.",
+  "minutes": 20,
+  "explain": [
+   "الملابس: shirt, shorts, socks, jacket, shoes, cap.",
+   "الجمل: Do you have this in a bigger size? / How much is it?",
+   "المقاسات: small, medium, large."
+  ],
+  "words": [
+   {
+    "en": "shirt",
+    "ar": "قميص",
+    "pron": "شيرت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A white shirt.",
+     "a": "قميص أبيض"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shorts",
+    "ar": "شورت",
+    "pron": "شورتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Black shorts.",
+     "a": "شورت أسود"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "socks",
+    "ar": "شرابات",
+    "pron": "سوكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two pairs of socks.",
+     "a": "جوزين شرابات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "jacket",
+    "ar": "جاكيت",
+    "pron": "جاكِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A warm jacket.",
+     "a": "جاكيت دافي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shoes",
+    "ar": "جزم",
+    "pron": "شوز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "New shoes.",
+     "a": "جزم جديد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cap",
+    "ar": "كاب",
+    "pron": "كاپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A blue cap.",
+     "a": "كاب أزرق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "size",
+    "ar": "مقاس",
+    "pron": "سايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "What size?",
+     "a": "مقاس إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "medium",
+    "ar": "وسط",
+    "pron": "ميديَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Medium, please.",
+     "a": "وسط لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "large",
+    "ar": "كبير",
+    "pron": "لارج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Large is good.",
+     "a": "الكبير كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "try on",
+    "ar": "يقيس",
+    "pron": "تراي أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can I try it on?",
+     "a": "ممكن أقيسه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pair",
+    "ar": "جوز/زوج",
+    "pron": "پير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One pair, please.",
+     "a": "جوز واحد لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wear",
+    "ar": "يلبس",
+    "pron": "وير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I wear black.",
+     "a": "بلبس أسود"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Do you have this in medium?",
+     "a": "فيه منه وسط؟"
+    },
+    {
+     "e": "Can I try it on?",
+     "a": "ممكن أقيسه؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Wear the blue bib.",
+     "a": "البس الفيست الأزرق."
+    },
+    {
+     "e": "Bring your shoes and socks.",
+     "a": "هات جزمتك وشراباتك."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اطلب قميص مقاس وسط",
+    "model": "Do you have this shirt in medium, please?"
+   },
+   {
+    "type": "say",
+    "prompt": "اشتري جزم جديد",
+    "model": "I would like new shoes, size 42, please."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «shirt»؟",
+    "options": [
+     "قميص",
+     "شورت",
+     "شرابات",
+     "جاكيت"
+    ],
+    "answer": 0,
+    "why": "shirt = قميص"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شورت» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "shirt",
+     "shorts",
+     "socks",
+     "jacket"
+    ],
+    "answer": 1,
+    "why": "شورت = shorts"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Wear",
+     "blue",
+     "bib."
+    ],
+    "answer": "Wear the blue bib.",
+    "ar": "البس الفيست الأزرق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Wear the blue bib.» — إيه اللي بيطلبه؟",
+    "options": [
+     "شرابات",
+     "جاكيت",
+     "البس الفيست الأزرق.",
+     "فيه منه وسط؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: البس الفيست الأزرق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «شرابات» — تقول إيه في الملعب؟",
+    "options": [
+     "shirt",
+     "shorts",
+     "jacket",
+     "socks"
+    ],
+    "answer": 3,
+    "why": "شرابات = socks"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«ممكن أقيسه؟» =؟",
+    "options": [
+     "Can I try it on?",
+     "Can I wear it?",
+     "Can I buy it?"
+    ],
+    "answer": 0,
+    "why": "try on = يقيس."
+   },
+   {
+    "q": "shorts معناها؟",
+    "options": [
+     "شورت",
+     "قميص",
+     "جاكيت"
+    ],
+    "answer": 0,
+    "why": "shorts = شورت."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "shirt",
+     "back": "قميص"
+    },
+    {
+     "front": "shorts",
+     "back": "شورت"
+    },
+    {
+     "front": "socks",
+     "back": "شرابات"
+    },
+    {
+     "front": "jacket",
+     "back": "جاكيت"
+    },
+    {
+     "front": "shoes",
+     "back": "جزم"
+    },
+    {
+     "front": "cap",
+     "back": "كاب"
+    },
+    {
+     "front": "size",
+     "back": "مقاس"
+    },
+    {
+     "front": "medium",
+     "back": "وسط"
+    }
+   ],
+   "prev": [
+    "U2-1-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: shirt, shoes, size.",
+   "bullets": [
+    "قميص · جزم · مقاس"
+   ],
+   "examples": [
+    {
+     "e": "What size?",
+     "a": "مقاس إيه؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One pair of socks, please.",
+    "a": "جوز شرابات لو سمحت."
+   }
+  ]
+ },
+ "U2-1-L08": {
+  "id": "U2-1-L08",
+  "titleEn": "Listening: a day in a coach's life",
+  "goal": "تسمع وصف يوم مدرب وتطلع منه الترتيب والأوقات.",
+  "minutes": 20,
+  "explain": [
+   "اسمع الأوقات والأفعال: wakes up, arrives, prepares, coaches, goes home.",
+   "ركّز على: الصبح إيه، الضهر إيه، بالليل إيه.",
+   "ده نفس هيكل روتينك اللي هتحكيه."
+  ],
+  "words": [
+   {
+    "en": "morning",
+    "ar": "الصبح",
+    "pron": "مورنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In the morning, I run.",
+     "a": "الصبح بجري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "afternoon",
+    "ar": "بعد الضهر",
+    "pron": "آفترنون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In the afternoon, I coach.",
+     "a": "بعد الضهر بدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evening",
+    "ar": "بالليل",
+    "pron": "إيڤنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In the evening, I plan.",
+     "a": "بالليل بخطّط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "day",
+    "ar": "يوم",
+    "pron": "دي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A long day.",
+     "a": "يوم طويل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "busy",
+    "ar": "مشغول",
+    "pron": "بيزي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am busy today.",
+     "a": "أنا مشغول النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest",
+    "ar": "يرتاح",
+    "pron": "رِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I rest on Friday.",
+     "a": "برتاح يوم الجمعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I am busy in the morning.",
+     "a": "أنا مشغول الصبح."
+    },
+    {
+     "e": "I rest in the evening.",
+     "a": "برتاح بالليل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "In the afternoon, I coach.",
+     "a": "بعد الضهر بدرب."
+    },
+    {
+     "e": "A long day today.",
+     "a": "يوم طويل النهاردة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب يومك: صبح/بعد ضهر/ليل",
+    "model": "In the morning, I prepare. In the afternoon, I coach. In the evening, I plan."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي يومك بترتيب",
+    "model": "In the morning I prepare the session. In the afternoon I coach. In the evening I watch the video."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «morning»؟",
+    "options": [
+     "الصبح",
+     "بعد الضهر",
+     "بالليل",
+     "يوم"
+    ],
+    "answer": 0,
+    "why": "morning = الصبح"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بعد الضهر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "morning",
+     "afternoon",
+     "evening",
+     "day"
+    ],
+    "answer": 1,
+    "why": "بعد الضهر = afternoon"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "In",
+     "the",
+     "coach.",
+     "afternoon,"
+    ],
+    "answer": "In the afternoon, I coach.",
+    "ar": "بعد الضهر بدرب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «In the afternoon, I coach.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بالليل",
+     "يوم",
+     "بعد الضهر بدرب.",
+     "أنا مشغول الصبح."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بعد الضهر بدرب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بالليل» — تقول إيه في الملعب؟",
+    "options": [
+     "morning",
+     "afternoon",
+     "day",
+     "evening"
+    ],
+    "answer": 3,
+    "why": "بالليل = evening"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "afternoon معناها؟",
+    "options": [
+     "بعد الضهر",
+     "الصبح",
+     "بالليل"
+    ],
+    "answer": 0,
+    "why": "afternoon = بعد الضهر."
+   },
+   {
+    "q": "busy معناها؟",
+    "options": [
+     "مشغول",
+     "فاضي",
+     "تعبان"
+    ],
+    "answer": 0,
+    "why": "busy = مشغول."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "morning",
+     "back": "الصبح"
+    },
+    {
+     "front": "afternoon",
+     "back": "بعد الضهر"
+    },
+    {
+     "front": "evening",
+     "back": "بالليل"
+    },
+    {
+     "front": "day",
+     "back": "يوم"
+    },
+    {
+     "front": "busy",
+     "back": "مشغول"
+    },
+    {
+     "front": "rest",
+     "back": "يرتاح"
+    }
+   ],
+   "prev": [
+    "U2-1-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أوقات: morning, afternoon, evening.",
+   "bullets": [
+    "صبح · بعد ضهر · ليل"
+   ],
+   "examples": [
+    {
+     "e": "In the morning, I run.",
+     "a": "الصبح بجري."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I rest on Friday.",
+    "a": "برتاح يوم الجمعة."
+   }
+  ]
+ },
+ "U2-1-L09": {
+  "id": "U2-1-L09",
+  "titleEn": "Writing: six sentences about my day",
+  "goal": "تكتب 6 جمل عن يومك بترتيب وأوقات.",
+  "minutes": 22,
+  "explain": [
+   "اكتب 6 جمل: 3 عن الشغل، 2 عن العيلة أو الراحة، 1 عن هدفك.",
+   "استخدم: I wake up, I arrive, I coach, then, after that, finally.",
+   "اكتب بجمل قصيرة — القصير الواضح أحسن من الطويل الغلط."
+  ],
+  "words": [
+   {
+    "en": "start",
+    "ar": "يبدأ",
+    "pron": "ستارت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I start at five.",
+     "a": "ببدأ الساعة خمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "end",
+    "ar": "ينتهي",
+    "pron": "إند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It ends at nine.",
+     "a": "بينتهي الساعة تسعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "breakfast",
+    "ar": "فطار",
+    "pron": "بريكفست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I eat breakfast at seven.",
+     "a": "بفطر الساعة سبعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lunch",
+    "ar": "غدا",
+    "pron": "لَنش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Lunch at two.",
+     "a": "غدا الساعة اتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dinner",
+    "ar": "عشا",
+    "pron": "دينَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Dinner with family.",
+     "a": "عشا مع العيلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "routine",
+    "ar": "روتين",
+    "pron": "روتين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My daily routine.",
+     "a": "روتيني اليومي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I eat breakfast at seven.",
+     "a": "بفطر الساعة سبعة."
+    },
+    {
+     "e": "Dinner with my family.",
+     "a": "عشا مع عيلتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session starts at five.",
+     "a": "الحصة بتبدأ الساعة خمسة."
+    },
+    {
+     "e": "It ends at six.",
+     "a": "بتنتهي الساعة ستة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل عن يومك",
+    "model": "I wake up at six. I eat breakfast at seven. I arrive at the pitch at five. I coach the under-12 team. I go home at nine. My goal is to coach in English."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا الست جمل بصوت عالي",
+    "model": "I wake up at six. I prepare the session. I coach at five. I finish at nine."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «start»؟",
+    "options": [
+     "يبدأ",
+     "ينتهي",
+     "فطار",
+     "غدا"
+    ],
+    "answer": 0,
+    "why": "start = يبدأ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ينتهي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "start",
+     "end",
+     "breakfast",
+     "lunch"
+    ],
+    "answer": 1,
+    "why": "ينتهي = end"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "at",
+     "The",
+     "five.",
+     "starts",
+     "session"
+    ],
+    "answer": "The session starts at five.",
+    "ar": "الحصة بتبدأ الساعة خمسة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session starts at five.» — إيه اللي بيطلبه؟",
+    "options": [
+     "فطار",
+     "غدا",
+     "الحصة بتبدأ الساعة خمسة.",
+     "بفطر الساعة سبعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الحصة بتبدأ الساعة خمسة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «فطار» — تقول إيه في الملعب؟",
+    "options": [
+     "start",
+     "end",
+     "lunch",
+     "breakfast"
+    ],
+    "answer": 3,
+    "why": "فطار = breakfast"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أفضل جملة؟",
+    "options": [
+     "I start at five.",
+     "I start five o'clock in the morning at the pitch.",
+     "Start five."
+    ],
+    "answer": 0,
+    "why": "القصير الواضح أفضل."
+   },
+   {
+    "q": "routine معناها؟",
+    "options": [
+     "روتين",
+     "راحة",
+     "مباراة"
+    ],
+    "answer": 0,
+    "why": "routine = روتين."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "start",
+     "back": "يبدأ"
+    },
+    {
+     "front": "end",
+     "back": "ينتهي"
+    },
+    {
+     "front": "breakfast",
+     "back": "فطار"
+    },
+    {
+     "front": "lunch",
+     "back": "غدا"
+    },
+    {
+     "front": "dinner",
+     "back": "عشا"
+    },
+    {
+     "front": "routine",
+     "back": "روتين"
+    }
+   ],
+   "prev": [
+    "U2-1-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس.",
+   "bullets": [
+    "I wake up at six. I coach at five. I go home at nine."
+   ],
+   "examples": [
+    {
+     "e": "I start at five.",
+     "a": "ببدأ الساعة خمسة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It ends at nine.",
+    "a": "بينتهي الساعة تسعة."
+   }
+  ]
+ },
+ "U2-1-L10": {
+  "id": "U2-1-L10",
+  "titleEn": "Review and test",
+  "goal": "مراجعة وحدة الروتين: حاضر بسيط، أسئلة، هوايات، ترتيب، مطعم وملابس.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي خلّت الكلام عن يومك ممكن: بتعمل إيه، إمتى، وقد إيه.",
+   "الاختبار بيقيس الصيغ (he plays / does he play) والترتيب."
+  ],
+  "words": [
+   {
+    "en": "routine",
+    "ar": "روتين",
+    "pron": "روتين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is routine.",
+     "a": "روتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "daily",
+    "ar": "يومي",
+    "pron": "ديلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is daily.",
+     "a": "يومي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is plan.",
+     "a": "خطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "task",
+    "ar": "مهمة",
+    "pron": "تاسك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is task.",
+     "a": "مهمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finish",
+    "ar": "ينتهي",
+    "pron": "فينش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is finish.",
+     "a": "ينتهي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "start",
+    "ar": "يبدأ",
+    "pron": "ستارت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is start.",
+     "a": "يبدأ"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My daily routine.",
+     "a": "روتيني اليومي."
+    },
+    {
+     "e": "One task at a time.",
+     "a": "مهمة واحدة في المرة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session starts at five.",
+     "a": "الحصة بتبدأ خمسة."
+    },
+    {
+     "e": "We finish at six.",
+     "a": "بنخلص ستة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن روتينك بصيغ مختلفة",
+    "model": "I coach every day. He plays on Friday. Does she train today? I don't work on Sunday."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي روتينك في 30 ثانية",
+    "model": "I wake up at six. I prepare the session. I coach at five. I go home at nine."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «routine»؟",
+    "options": [
+     "روتين",
+     "يومي",
+     "خطة",
+     "مهمة"
+    ],
+    "answer": 0,
+    "why": "routine = روتين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يومي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "routine",
+     "daily",
+     "plan",
+     "task"
+    ],
+    "answer": 1,
+    "why": "يومي = daily"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "at",
+     "The",
+     "five.",
+     "starts",
+     "session"
+    ],
+    "answer": "The session starts at five.",
+    "ar": "الحصة بتبدأ خمسة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session starts at five.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خطة",
+     "مهمة",
+     "الحصة بتبدأ خمسة.",
+     "روتيني اليومي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الحصة بتبدأ خمسة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خطة» — تقول إيه في الملعب؟",
+    "options": [
+     "routine",
+     "daily",
+     "task",
+     "plan"
+    ],
+    "answer": 3,
+    "why": "خطة = plan"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الصح:",
+    "options": [
+     "Does he play?",
+     "Does he plays?",
+     "Do he plays?"
+    ],
+    "answer": 0,
+    "why": "does + فعل مجرد."
+   },
+   {
+    "q": "«بحب أتفرج» =؟",
+    "options": [
+     "I like watching.",
+     "I like watch.",
+     "I watching like."
+    ],
+    "answer": 0,
+    "why": "like + ing."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "routine",
+     "back": "روتين"
+    },
+    {
+     "front": "daily",
+     "back": "يومي"
+    },
+    {
+     "front": "plan",
+     "back": "خطة"
+    },
+    {
+     "front": "task",
+     "back": "مهمة"
+    },
+    {
+     "front": "finish",
+     "back": "ينتهي"
+    },
+    {
+     "front": "start",
+     "back": "يبدأ"
+    }
+   ],
+   "prev": [
+    "U2-1-L01",
+    "U2-1-L02",
+    "U2-1-L03",
+    "U2-1-L04",
+    "U2-1-L05",
+    "U2-1-L06",
+    "U2-1-L07",
+    "U2-1-L08",
+    "U2-1-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 صيغ.",
+   "bullets": [
+    "I coach · he plays · does he play? · I don't work"
+   ],
+   "examples": [
+    {
+     "e": "He plays.",
+     "a": "هو بيلعب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I like watching matches.",
+    "a": "بحب أتفرج على مباريات."
    }
   ]
  }
