@@ -318,7 +318,16 @@
   /* ---------- الخدمة الأوفلاين ---------- */
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("sw.js").catch(function () {});
+      navigator.serviceWorker.register("sw.js").then(function (reg) {
+        reg.update && reg.update();
+      }).catch(function () {});
+      /* لو في نسخة جديدة من التطبيق، حدّث الصفحة مرة واحدة */
+      var reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        if (reloaded) return;
+        reloaded = true;
+        location.reload();
+      });
     });
   }
   backBtn.addEventListener("click", function () { history.back(); });

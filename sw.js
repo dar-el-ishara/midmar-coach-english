@@ -1,5 +1,5 @@
-/* خدمة العمل أوفلاين: كاش كل ملفات التطبيق */
-const CACHE = "mce-v1";
+/* خدمة العمل أوفلاين: الشبكة الأول (عشان التحديثات توصل)، والكاش بديل لما النت يقطع */
+const CACHE = "mce-v2";
 const ASSETS = [
   "./", "./index.html", "./manifest.webmanifest", "./css/app.css",
   "./js/core.js", "./js/views.js", "./js/boot.js",
@@ -16,10 +16,10 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   e.respondWith(
-    caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+    fetch(e.request).then((res) => {
       const copy = res.clone();
       caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
       return res;
-    }).catch(() => caches.match("./index.html")))
+    }).catch(() => caches.match(e.request).then((hit) => hit || caches.match("./index.html")))
   );
 });
