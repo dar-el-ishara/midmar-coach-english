@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-27T23:01:34.260Z",
+  "built": "2026-12-27T23:03:01.288Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
@@ -66,7 +66,7 @@
   "scenarios": 10,
   "sources": 6,
   "completion": {
-    "percent": 68.6,
+    "percent": 73.6,
     "tasks": [
       {
         "id": "map",
@@ -132,7 +132,7 @@
         "id": "deploy",
         "name": "رابط تجربة على GitHub Pages",
         "weight": 5,
-        "done": 0
+        "done": 1
       },
       {
         "id": "c1",
