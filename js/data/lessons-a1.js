@@ -1,4 +1,4 @@
-/* دروس a1 — 65 درسًا مكتوبًا */
+/* دروس a1 — 70 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -19370,6 +19370,1447 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "The goal is broken.",
     "a": "المرمى مكسور."
+   }
+  ]
+ },
+ "U2-2-L06": {
+  "id": "U2-2-L06",
+  "titleEn": "Daily life: bank and money",
+  "goal": "تتعامل مع البنك والفلوس بجمل قصيرة.",
+  "minutes": 20,
+  "explain": [
+   "البنك: account, card, cash, transfer, withdraw.",
+   "جمل: I want to open an account. / Can I pay by card? / I need cash.",
+   "دي مواقف بتحصل في أي سفر أو شغل مع أكاديمية أجنبية."
+  ],
+  "words": [
+   {
+    "en": "bank",
+    "ar": "بنك",
+    "pron": "بانك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the bank?",
+     "a": "فين البنك؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "account",
+    "ar": "حساب",
+    "pron": "أكاونت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want an account.",
+     "a": "عايز حساب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "card",
+    "ar": "كارت",
+    "pron": "كارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can I pay by card?",
+     "a": "أقدر أدفع بالكارت؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cash",
+    "ar": "كاش",
+    "pron": "كاش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need cash.",
+     "a": "محتاج كاش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "transfer",
+    "ar": "تحويل",
+    "pron": "ترانسفر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A transfer, please.",
+     "a": "تحويل لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "withdraw",
+    "ar": "يسحب",
+    "pron": "ويذدرو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want to withdraw.",
+     "a": "عايز أسحب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pay",
+    "ar": "يدفع",
+    "pron": "پاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I pay every month.",
+     "a": "بدفع كل شهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "salary",
+    "ar": "مرتب",
+    "pron": "سالاري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My salary is monthly.",
+     "a": "مرتبي شهري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "receipt",
+    "ar": "إيصال",
+    "pron": "رِسيپت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep the receipt.",
+     "a": "احتفظ بالإيصال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cost",
+    "ar": "تكلفة",
+    "pron": "كوست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "What is the cost?",
+     "a": "التكلفة كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cheap",
+    "ar": "رخيص",
+    "pron": "تشيپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It is cheap.",
+     "a": "ده رخيص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "expensive",
+    "ar": "غالي",
+    "pron": "إكسپنسيڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Too expensive.",
+     "a": "غالي أوي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Can I pay by card?",
+     "a": "أقدر أدفع بالكارت؟"
+    },
+    {
+     "e": "I need cash, please.",
+     "a": "محتاج كاش لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The equipment cost is high.",
+     "a": "تكلفة الأدوات عالية."
+    },
+    {
+     "e": "Keep the receipt for the club.",
+     "a": "احتفظ بالإيصال للنادي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اطلب تحويل بنكي",
+    "model": "I want to make a transfer, please."
+   },
+   {
+    "type": "say",
+    "prompt": "اسأل عن الدفع بالكارت",
+    "model": "Can I pay by card? I don't have cash."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «bank»؟",
+    "options": [
+     "بنك",
+     "حساب",
+     "كارت",
+     "كاش"
+    ],
+    "answer": 0,
+    "why": "bank = بنك"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حساب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "bank",
+     "account",
+     "card",
+     "cash"
+    ],
+    "answer": 1,
+    "why": "حساب = account"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "cost",
+     "high.",
+     "equipment"
+    ],
+    "answer": "The equipment cost is high.",
+    "ar": "تكلفة الأدوات عالية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The equipment cost is high.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كارت",
+     "كاش",
+     "تكلفة الأدوات عالية.",
+     "أقدر أدفع بالكارت؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: تكلفة الأدوات عالية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كارت» — تقول إيه في الملعب؟",
+    "options": [
+     "bank",
+     "account",
+     "cash",
+     "card"
+    ],
+    "answer": 3,
+    "why": "كارت = card"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "withdraw معناها؟",
+    "options": [
+     "يسحب",
+     "يدفع",
+     "يحول"
+    ],
+    "answer": 0,
+    "why": "withdraw = يسحب فلوس."
+   },
+   {
+    "q": "«أقدر أدفع بالكارت؟» =؟",
+    "options": [
+     "Can I pay by card?",
+     "Can I pay with cash?",
+     "Can I pay card?"
+    ],
+    "answer": 0,
+    "why": "pay by card."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "bank",
+     "back": "بنك"
+    },
+    {
+     "front": "account",
+     "back": "حساب"
+    },
+    {
+     "front": "card",
+     "back": "كارت"
+    },
+    {
+     "front": "cash",
+     "back": "كاش"
+    },
+    {
+     "front": "transfer",
+     "back": "تحويل"
+    },
+    {
+     "front": "withdraw",
+     "back": "يسحب"
+    },
+    {
+     "front": "pay",
+     "back": "يدفع"
+    },
+    {
+     "front": "salary",
+     "back": "مرتب"
+    }
+   ],
+   "prev": [
+    "U2-2-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: cash, card, bank.",
+   "bullets": [
+    "كاش · كارت · بنك"
+   ],
+   "examples": [
+    {
+     "e": "I need cash.",
+     "a": "محتاج كاش."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Keep the receipt.",
+    "a": "احتفظ بالإيصال."
+   }
+  ]
+ },
+ "U2-2-L07": {
+  "id": "U2-2-L07",
+  "titleEn": "Daily life: a short phone call",
+  "goal": "تعمل مكالمة قصيرة بالإنجليزي: ترد، تسأل، وتقفل.",
+  "minutes": 20,
+  "explain": [
+   "البداية: Hello, this is Mohamed. / Can I speak to Ali, please?",
+   "لو مش موجود: Can I leave a message? / I will call back.",
+   "النهاية: Thank you, goodbye."
+  ],
+  "words": [
+   {
+    "en": "call",
+    "ar": "مكالمة/يتصل",
+    "pron": "كول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will call you.",
+     "a": "هتصل بيك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "speak to",
+    "ar": "يتكلم مع",
+    "pron": "سپيك تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can I speak to Ali?",
+     "a": "ممكن أكلم علي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "message",
+    "ar": "رسالة",
+    "pron": "مِسيج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can I leave a message?",
+     "a": "ممكن أسيب رسالة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "call back",
+    "ar": "يعاود الاتصال",
+    "pron": "كول باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will call back.",
+     "a": "هعاود الاتصال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hold on",
+    "ar": "استنى لحظة",
+    "pron": "هولد أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hold on, please.",
+     "a": "استنى لحظة لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wrong number",
+    "ar": "رقم غلط",
+    "pron": "رونج نَمبر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sorry, wrong number.",
+     "a": "معلش، رقم غلط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "available",
+    "ar": "متاح",
+    "pron": "أڤيلبل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is he available?",
+     "a": "هو متاح؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "line",
+    "ar": "خط",
+    "pron": "لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The line is busy.",
+     "a": "الخط مشغول"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Hello, this is Mohamed.",
+     "a": "أهلاً، أنا محمد."
+    },
+    {
+     "e": "Can I leave a message?",
+     "a": "ممكن أسيب رسالة؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I will call you after training.",
+     "a": "هتصل بيك بعد التدريب."
+    },
+    {
+     "e": "Is the manager available?",
+     "a": "المدير متاح؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب مكالمة قصيرة: ترد وتسأل عن حد",
+    "model": "Hello, this is Mohamed. Can I speak to Ali, please?"
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل مكالمة قصيرة",
+    "model": "Hello, this is Mohamed. Can I speak to the manager, please? Thank you. Goodbye."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «call»؟",
+    "options": [
+     "مكالمة/يتصل",
+     "يتكلم مع",
+     "رسالة",
+     "يعاود الاتصال"
+    ],
+    "answer": 0,
+    "why": "call = مكالمة/يتصل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يتكلم مع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "call",
+     "speak to",
+     "message",
+     "call back"
+    ],
+    "answer": 1,
+    "why": "يتكلم مع = speak to"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "you",
+     "will",
+     "call",
+     "after",
+     "training."
+    ],
+    "answer": "I will call you after training.",
+    "ar": "هتصل بيك بعد التدريب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I will call you after training.» — إيه اللي بيطلبه؟",
+    "options": [
+     "رسالة",
+     "يعاود الاتصال",
+     "هتصل بيك بعد التدريب.",
+     "أهلاً، أنا محمد."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هتصل بيك بعد التدريب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «رسالة» — تقول إيه في الملعب؟",
+    "options": [
+     "call",
+     "speak to",
+     "call back",
+     "message"
+    ],
+    "answer": 3,
+    "why": "رسالة = message"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«ممكن أكلم علي؟» =؟",
+    "options": [
+     "Can I speak to Ali?",
+     "Can I talk Ali?",
+     "Can I speak Ali?"
+    ],
+    "answer": 0,
+    "why": "speak to."
+   },
+   {
+    "q": "hold on معناها؟",
+    "options": [
+     "استنى لحظة",
+     "اقفل",
+     "اتصل تاني"
+    ],
+    "answer": 0,
+    "why": "hold on = استنى."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "call",
+     "back": "مكالمة/يتصل"
+    },
+    {
+     "front": "speak to",
+     "back": "يتكلم مع"
+    },
+    {
+     "front": "message",
+     "back": "رسالة"
+    },
+    {
+     "front": "call back",
+     "back": "يعاود الاتصال"
+    },
+    {
+     "front": "hold on",
+     "back": "استنى لحظة"
+    },
+    {
+     "front": "wrong number",
+     "back": "رقم غلط"
+    },
+    {
+     "front": "available",
+     "back": "متاح"
+    },
+    {
+     "front": "line",
+     "back": "خط"
+    }
+   ],
+   "prev": [
+    "U2-2-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل مكالمة.",
+   "bullets": [
+    "Hello, this is… · Can I speak to…? · Thank you, goodbye."
+   ],
+   "examples": [
+    {
+     "e": "Hello, this is Mohamed.",
+     "a": "أهلاً، أنا محمد."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I will call back.",
+    "a": "هعاود الاتصال."
+   }
+  ]
+ },
+ "U2-2-L08": {
+  "id": "U2-2-L08",
+  "titleEn": "Listening: pitch set-up instructions",
+  "goal": "تسمع تعليمات تجهيز ملعب وتنفّذها بالترتيب.",
+  "minutes": 20,
+  "explain": [
+   "التعليمات بتيجي سريعة: Cones on the line. Balls in the bag. Bibs on the bench.",
+   "امسك الأداة + المكان في كل جملة.",
+   "لو مفهمتش، اسأل: Sorry, where?"
+  ],
+  "words": [
+   {
+    "en": "put",
+    "ar": "حط",
+    "pron": "پوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Put the cones here.",
+     "a": "حط المخاريط هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "place",
+    "ar": "يحط",
+    "pron": "پليس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Place the balls there.",
+     "a": "حط الكور هناك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bring",
+    "ar": "يجيب",
+    "pron": "برينج",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Bring the bibs.",
+     "a": "هات الفستات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "take",
+    "ar": "خد",
+    "pron": "تيك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Take the bag.",
+     "a": "خد الشنطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "where",
+    "ar": "فين",
+    "pron": "وير",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Where?",
+     "a": "فين؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "here",
+    "ar": "هنا",
+    "pron": "هير",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Here, please.",
+     "a": "هنا لو سمحت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Put it here.",
+     "a": "حطه هنا."
+    },
+    {
+     "e": "Bring it, please.",
+     "a": "هاته لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Cones on the line.",
+     "a": "المخاريط على الخط."
+    },
+    {
+     "e": "Bibs on the bench.",
+     "a": "الفستات على الدكة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 تعليمات تجهيز",
+    "model": "Put the cones on the line. Balls in the bag. Bring the bibs. Bibs on the bench."
+   },
+   {
+    "type": "say",
+    "prompt": "ادي تعليمات تجهيز لزميلك",
+    "model": "Put the cones here. Bring the balls. Bibs on the bench, please."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «put»؟",
+    "options": [
+     "حط",
+     "يحط",
+     "يجيب",
+     "خد"
+    ],
+    "answer": 0,
+    "why": "put = حط"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يحط» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "put",
+     "place",
+     "bring",
+     "take"
+    ],
+    "answer": 1,
+    "why": "يحط = place"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "the",
+     "Cones",
+     "line."
+    ],
+    "answer": "Cones on the line.",
+    "ar": "المخاريط على الخط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Cones on the line.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يجيب",
+     "خد",
+     "المخاريط على الخط.",
+     "حطه هنا."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المخاريط على الخط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يجيب» — تقول إيه في الملعب؟",
+    "options": [
+     "put",
+     "place",
+     "take",
+     "bring"
+    ],
+    "answer": 3,
+    "why": "يجيب = bring"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«هات الفستات» =؟",
+    "options": [
+     "Bring the bibs.",
+     "Take the bibs.",
+     "Put the bibs."
+    ],
+    "answer": 0,
+    "why": "bring = هات."
+   },
+   {
+    "q": "where معناها؟",
+    "options": [
+     "فين",
+     "إمتى",
+     "ليه"
+    ],
+    "answer": 0,
+    "why": "where = فين."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "put",
+     "back": "حط"
+    },
+    {
+     "front": "place",
+     "back": "يحط"
+    },
+    {
+     "front": "bring",
+     "back": "يجيب"
+    },
+    {
+     "front": "take",
+     "back": "خد"
+    },
+    {
+     "front": "where",
+     "back": "فين"
+    },
+    {
+     "front": "here",
+     "back": "هنا"
+    }
+   ],
+   "prev": [
+    "U2-2-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "أمرين: put / bring.",
+   "bullets": [
+    "حط · هات"
+   ],
+   "examples": [
+    {
+     "e": "Put the cones here.",
+     "a": "حط المخاريط هنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Bring the balls, please.",
+    "a": "هات الكور لو سمحت."
+   }
+  ]
+ },
+ "U2-2-L09": {
+  "id": "U2-2-L09",
+  "titleEn": "Writing: equipment list",
+  "goal": "تكتب قائمة معدات لحصة كاملة.",
+  "minutes": 22,
+  "explain": [
+   "القائمة فيها: الأداة + العدد: 10 balls, 20 cones, 12 bibs.",
+   "اكتب كمان الغرض: for the passing drill.",
+   "القائمة المكتوبة بتوفر عليك نسيان حاجة."
+  ],
+  "words": [
+   {
+    "en": "list",
+    "ar": "قائمة",
+    "pron": "ليست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Write a list.",
+     "a": "اكتب قائمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "need",
+    "ar": "يحتاج",
+    "pron": "نيد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We need 10 balls.",
+     "a": "محتاجين 10 كور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "for",
+    "ar": "لـ",
+    "pron": "فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "For the passing drill.",
+     "a": "لتمرين التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "total",
+    "ar": "الإجمالي",
+    "pron": "توتال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Total: 42 items.",
+     "a": "الإجمالي: 42 أداة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "item",
+    "ar": "بند/أداة",
+    "pron": "آيتِم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check every item.",
+     "a": "اتأكد من كل بند"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "enough",
+    "ar": "كفاية",
+    "pron": "إنَف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is it enough?",
+     "a": "كفاية؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Write a shopping list.",
+     "a": "اكتب قائمة مشتريات."
+    },
+    {
+     "e": "We need more.",
+     "a": "محتاجين أكتر."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We need ten balls and twenty cones.",
+     "a": "محتاجين عشر كور وعشرين مخروط."
+    },
+    {
+     "e": "Check the list before training.",
+     "a": "اتأكد من القائمة قبل التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب قائمة معدات لحصة تمرير",
+    "model": "For the passing drill: 10 balls, 20 cones, 12 bibs, 1 whistle. Total: 43 items."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا القائمة بصوت عالي",
+    "model": "We need ten balls, twenty cones and twelve bibs."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «list»؟",
+    "options": [
+     "قائمة",
+     "يحتاج",
+     "لـ",
+     "الإجمالي"
+    ],
+    "answer": 0,
+    "why": "list = قائمة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يحتاج» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "list",
+     "need",
+     "for",
+     "total"
+    ],
+    "answer": 1,
+    "why": "يحتاج = need"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "ten",
+     "and",
+     "need",
+     "balls",
+     "twenty",
+     "cones."
+    ],
+    "answer": "We need ten balls and twenty cones.",
+    "ar": "محتاجين عشر كور وعشرين مخروط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We need ten balls and twenty cones.» — إيه اللي بيطلبه؟",
+    "options": [
+     "لـ",
+     "الإجمالي",
+     "محتاجين عشر كور وعشرين مخروط.",
+     "اكتب قائمة مشتريات."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: محتاجين عشر كور وعشرين مخروط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لـ» — تقول إيه في الملعب؟",
+    "options": [
+     "list",
+     "need",
+     "total",
+     "for"
+    ],
+    "answer": 3,
+    "why": "لـ = for"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«محتاجين 10 كور» =؟",
+    "options": [
+     "We need 10 balls.",
+     "We need 10 ball.",
+     "We needing 10 balls."
+    ],
+    "answer": 0,
+    "why": "need + اسم جمع."
+   },
+   {
+    "q": "item معناها؟",
+    "options": [
+     "بند/أداة",
+     "قائمة",
+     "عدد"
+    ],
+    "answer": 0,
+    "why": "item = بند."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "list",
+     "back": "قائمة"
+    },
+    {
+     "front": "need",
+     "back": "يحتاج"
+    },
+    {
+     "front": "for",
+     "back": "لـ"
+    },
+    {
+     "front": "total",
+     "back": "الإجمالي"
+    },
+    {
+     "front": "item",
+     "back": "بند/أداة"
+    },
+    {
+     "front": "enough",
+     "back": "كفاية"
+    }
+   ],
+   "prev": [
+    "U2-2-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 سطور بس.",
+   "bullets": [
+    "10 balls · 20 cones · 12 bibs"
+   ],
+   "examples": [
+    {
+     "e": "We need 10 balls.",
+     "a": "محتاجين 10 كور."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Check the list.",
+    "a": "اتأكد من القائمة."
+   }
+  ]
+ },
+ "U2-2-L10": {
+  "id": "U2-2-L10",
+  "titleEn": "Review and test",
+  "goal": "مراجعة وحدة التجهيز: كميات، مكان، خطوات، أنواع كور، أمان، بنك، مكالمة، قائمة.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي خلّتك تجهّز حصة كاملة بالإنجليزي: من الأدوات للأمان.",
+   "الاختبار بيقيس المكان والكميات والخطوات."
+  ],
+  "words": [
+   {
+    "en": "equipment list",
+    "ar": "قائمة معدات",
+    "pron": "إكويپمنت ليست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is equipment list.",
+     "a": "قائمة معدات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set-up",
+    "ar": "تجهيز",
+    "pron": "سِت أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is set-up.",
+     "a": "تجهيز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "check",
+    "ar": "يتأكد",
+    "pron": "تشيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is check.",
+     "a": "يتأكد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "safe",
+    "ar": "آمن",
+    "pron": "سيف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is safe.",
+     "a": "آمن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "enough",
+    "ar": "كفاية",
+    "pron": "إنَف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is enough.",
+     "a": "كفاية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is ready.",
+     "a": "جاهز"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Everything is ready.",
+     "a": "كل حاجة جاهزة."
+    },
+    {
+     "e": "Check it again.",
+     "a": "اتأكد تاني."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The set-up takes ten minutes.",
+     "a": "التجهيز بياخد عشر دقايق."
+    },
+    {
+     "e": "We have enough equipment.",
+     "a": "عندنا أدوات كفاية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن تجهيز الحصة",
+    "model": "We need twenty cones. Put them on the line. Check the goal, it is not safe. We have enough balls."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تجهيز الحصة",
+    "model": "We need cones and balls. We mark out the area. We check the goal. Everything is ready."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «equipment list»؟",
+    "options": [
+     "قائمة معدات",
+     "تجهيز",
+     "يتأكد",
+     "آمن"
+    ],
+    "answer": 0,
+    "why": "equipment list = قائمة معدات"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تجهيز» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "equipment list",
+     "set-up",
+     "check",
+     "safe"
+    ],
+    "answer": 1,
+    "why": "تجهيز = set-up"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "ten",
+     "takes",
+     "set-up",
+     "minutes."
+    ],
+    "answer": "The set-up takes ten minutes.",
+    "ar": "التجهيز بياخد عشر دقايق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The set-up takes ten minutes.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يتأكد",
+     "آمن",
+     "التجهيز بياخد عشر دقايق.",
+     "كل حاجة جاهزة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التجهيز بياخد عشر دقايق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يتأكد» — تقول إيه في الملعب؟",
+    "options": [
+     "equipment list",
+     "set-up",
+     "safe",
+     "check"
+    ],
+    "answer": 3,
+    "why": "يتأكد = check"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«حط المخاريط على الخط» =؟",
+    "options": [
+     "Put the cones on the line.",
+     "Put the cones in the line.",
+     "Put cones the line."
+    ],
+    "answer": 0,
+    "why": "on the line."
+   },
+   {
+    "q": "«محتاجين مخاريط أكتر» =؟",
+    "options": [
+     "We need more cones.",
+     "We need much cones.",
+     "We need many cone."
+    ],
+    "answer": 0,
+    "why": "more + اسم."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "equipment list",
+     "back": "قائمة معدات"
+    },
+    {
+     "front": "set-up",
+     "back": "تجهيز"
+    },
+    {
+     "front": "check",
+     "back": "يتأكد"
+    },
+    {
+     "front": "safe",
+     "back": "آمن"
+    },
+    {
+     "front": "enough",
+     "back": "كفاية"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    }
+   ],
+   "prev": [
+    "U2-2-L01",
+    "U2-2-L02",
+    "U2-2-L03",
+    "U2-2-L04",
+    "U2-2-L05",
+    "U2-2-L06",
+    "U2-2-L07",
+    "U2-2-L08",
+    "U2-2-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 حاجات.",
+   "bullets": [
+    "more cones · on the line · safe · ready"
+   ],
+   "examples": [
+    {
+     "e": "We need more cones.",
+     "a": "محتاجين مخاريط أكتر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Everything is ready.",
+    "a": "كل حاجة جاهزة."
    }
   ]
  }
