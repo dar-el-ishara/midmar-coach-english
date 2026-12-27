@@ -1,4 +1,4 @@
-/* دروس a1 — 14 درسًا مكتوبًا */
+/* دروس a1 — 20 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -4207,6 +4207,1724 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I will demonstrate first.",
     "a": "هوضّح بالعمل الأول."
+   }
+  ]
+ },
+ "U1-2-L05": {
+  "id": "U1-2-L05",
+  "titleEn": "Coach voice: stress and rhythm",
+  "goal": "تخلّي صوتك في الملعب واضح: نبرة قوية على الكلمة المهمة.",
+  "minutes": 20,
+  "explain": [
+   "في الملعب مش محتاج جمل طويلة — محتاج كلمة واحدة بنبرة قوية: «PRESS!».",
+   "النبرة بتيجي على الفعل أو الاتجاه: «PASS the ball» مش «pass the BALL».",
+   "صوتك أداة تدريب: عالي في اللحظة الحاسمة، هادي في الشرح."
+  ],
+  "words": [
+   {
+    "en": "loud",
+    "ar": "عالي",
+    "pron": "لاود",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Be loud!",
+     "a": "اتكلم بصوت عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clear",
+    "ar": "واضح",
+    "pron": "كلير",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Clear voice, please.",
+     "a": "صوت واضح لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "slow",
+    "ar": "بطيء",
+    "pron": "سلو",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Slow and clear.",
+     "a": "بطيء وواضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fast",
+    "ar": "سريع",
+    "pron": "فاست",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Not too fast.",
+     "a": "مش سريع أوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "voice",
+    "ar": "صوت",
+    "pron": "ڤويس",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Use your voice.",
+     "a": "استخدم صوتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quiet",
+    "ar": "هادي",
+    "pron": "كوايت",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Quiet, please.",
+     "a": "هدوء لو سمحت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Speak slowly, please.",
+     "a": "اتكلم ببطء لو سمحت."
+    },
+    {
+     "e": "Be clear.",
+     "a": "خليك واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Loud and clear!",
+     "a": "عالي وواضح!"
+    },
+    {
+     "e": "Quiet, listen to me.",
+     "a": "هدوء، اسمعوا كلامي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 5 أوامر بصوت عالي وواضح",
+    "model": "Press! Pass! Shoot! Drop back! Hold the line!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب «عالي وواضح»",
+    "model": "loud and clear"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «loud»؟",
+    "options": [
+     "عالي",
+     "واضح",
+     "بطيء",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "loud = عالي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «واضح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "loud",
+     "clear",
+     "slow",
+     "fast"
+    ],
+    "answer": 1,
+    "why": "واضح = clear"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "Loud",
+     "clear!"
+    ],
+    "answer": "Loud and clear!",
+    "ar": "عالي وواضح!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Loud and clear!» — إيه اللي بيطلبه؟",
+    "options": [
+     "بطيء",
+     "سريع",
+     "عالي وواضح!",
+     "اتكلم ببطء لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عالي وواضح!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بطيء» — تقول إيه في الملعب؟",
+    "options": [
+     "loud",
+     "clear",
+     "fast",
+     "slow"
+    ],
+    "answer": 3,
+    "why": "بطيء = slow"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أهم كلمة في الأمر بتاخد؟",
+    "options": [
+     "نبرة أقوى",
+     "نبرة أهدى",
+     "مفيش نبرة"
+    ],
+    "answer": 0,
+    "why": "النبرة على الكلمة المهمة."
+   },
+   {
+    "q": "في الشرح الصوت بيبقى؟",
+    "options": [
+     "هادي وواضح",
+     "عالي جدًا",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "الشرح هادي، الأوامر عالية."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "loud",
+     "back": "عالي"
+    },
+    {
+     "front": "clear",
+     "back": "واضح"
+    },
+    {
+     "front": "slow",
+     "back": "بطيء"
+    },
+    {
+     "front": "fast",
+     "back": "سريع"
+    },
+    {
+     "front": "voice",
+     "back": "صوت"
+    },
+    {
+     "front": "quiet",
+     "back": "هادي"
+    }
+   ],
+   "prev": [
+    "U1-2-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "حاجة واحدة: النبرة على الفعل.",
+   "bullets": [
+    "PASS! مش pass."
+   ],
+   "examples": [
+    {
+     "e": "PRESS!",
+     "a": "اضغط!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Slow and clear.",
+    "a": "بطيء وواضح."
+   }
+  ]
+ },
+ "U1-2-L06": {
+  "id": "U1-2-L06",
+  "titleEn": "Calling players by name",
+  "goal": "تنادي اللاعب باسمه وتوجّه الأمر له شخصيًا.",
+  "minutes": 18,
+  "explain": [
+   "الاسم في أول الجملة بيخلّي اللاعب يعرف إن الكلام ليه: «Ahmed, drop back!»",
+   "الفاصلة بعد الاسم مهمة في الكتابة، وفي الكلام وقفة صغيرة.",
+   "استخدم الأسماء دايمًا في التصحيح — بيفرق كتير في العلاقة."
+  ],
+  "words": [
+   {
+    "en": "come here",
+    "ar": "تعالى هنا",
+    "pron": "كَم هير",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Ahmed, come here.",
+     "a": "أحمد، تعالى هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "well done",
+    "ar": "برافو",
+    "pron": "ويل دَن",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Well done, Omar!",
+     "a": "برافو يا عمر!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "your turn",
+    "ar": "دورك",
+    "pron": "يور تيرن",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Your turn, Ali.",
+     "a": "دورك يا علي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "listen to me",
+    "ar": "اسمعني",
+    "pron": "ليسن تو مي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Listen to me, boys.",
+     "a": "اسمعوني يا ولاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "look at me",
+    "ar": "بص عليّ",
+    "pron": "لوك آت مي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Look at me, please.",
+     "a": "بص عليّ لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "good job",
+    "ar": "شغل كويس",
+    "pron": "جود جوب",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Good job, team!",
+     "a": "شغل كويس يا فريق!"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Ahmed, come here, please.",
+     "a": "أحمد، تعالى هنا لو سمحت."
+    },
+    {
+     "e": "Good job!",
+     "a": "شغل كويس!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Omar, track back!",
+     "a": "عمر، ارجع دافع!"
+    },
+    {
+     "e": "Well done, Ali!",
+     "a": "برافو يا علي!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "نادي 3 لاعيبة بأسمائهم وأوامر مختلفة",
+    "model": "Ahmed, press! Omar, drop back! Ali, hold the line!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب أمر لاسم لاعب",
+    "model": "Ahmed, press the ball!"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «come here»؟",
+    "options": [
+     "تعالى هنا",
+     "برافو",
+     "دورك",
+     "اسمعني"
+    ],
+    "answer": 0,
+    "why": "come here = تعالى هنا"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «برافو» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "come here",
+     "well done",
+     "your turn",
+     "listen to me"
+    ],
+    "answer": 1,
+    "why": "برافو = well done"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Omar,",
+     "track",
+     "back!"
+    ],
+    "answer": "Omar, track back!",
+    "ar": "عمر، ارجع دافع!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Omar, track back!» — إيه اللي بيطلبه؟",
+    "options": [
+     "دورك",
+     "اسمعني",
+     "عمر، ارجع دافع!",
+     "أحمد، تعالى هنا لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عمر، ارجع دافع!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «دورك» — تقول إيه في الملعب؟",
+    "options": [
+     "come here",
+     "well done",
+     "listen to me",
+     "your turn"
+    ],
+    "answer": 3,
+    "why": "دورك = your turn"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الاسم بيجي فين؟",
+    "options": [
+     "أول الجملة",
+     "آخر الجملة",
+     "مش مهم"
+    ],
+    "answer": 0,
+    "why": "الاسم الأول بيجذب الانتباه."
+   },
+   {
+    "q": "well done معناها؟",
+    "options": [
+     "برافو",
+     "غلط",
+     "استنى"
+    ],
+    "answer": 0,
+    "why": "well done = أحسنت."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "come here",
+     "back": "تعالى هنا"
+    },
+    {
+     "front": "well done",
+     "back": "برافو"
+    },
+    {
+     "front": "your turn",
+     "back": "دورك"
+    },
+    {
+     "front": "listen to me",
+     "back": "اسمعني"
+    },
+    {
+     "front": "look at me",
+     "back": "بص عليّ"
+    },
+    {
+     "front": "good job",
+     "back": "شغل كويس"
+    }
+   ],
+   "prev": [
+    "U1-2-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "اسم + أمر.",
+   "bullets": [
+    "Ahmed, press!"
+   ],
+   "examples": [
+    {
+     "e": "Omar, pass!",
+     "a": "عمر، مرّر!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Good job, boys!",
+    "a": "شغل كويس يا ولاد!"
+   }
+  ]
+ },
+ "U1-2-L07": {
+  "id": "U1-2-L07",
+  "titleEn": "First goalkeeper commands",
+  "goal": "تعطي أوامر لحارس المرمى وتفهم احتياجه.",
+  "minutes": 20,
+  "explain": [
+   "الحارس له أوامر خاصة: come out (اطلع), stay (خليك), catch (امسك), clear (شيل).",
+   "الحارس بيشوف الملعب كله — فبيتكلم أكتر من أي لاعب.",
+   "أوامر الحارس قصيرة جدًا: «Keeper, come!» «Stay!»"
+  ],
+  "words": [
+   {
+    "en": "goalkeeper",
+    "ar": "حارس مرمى",
+    "pron": "جولكيپر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The goalkeeper is ready.",
+     "a": "الحارس جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "come out",
+    "ar": "اطلع",
+    "pron": "كَم آوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Come out, keeper!",
+     "a": "اطلع يا حارس!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stay",
+    "ar": "خليك",
+    "pron": "ستيه",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Stay on your line.",
+     "a": "خليك على خطك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "catch",
+    "ar": "امسك",
+    "pron": "كاتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Catch the ball!",
+     "a": "امسك الكورة!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "throw",
+    "ar": "ارمِ",
+    "pron": "ثرو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Throw it long.",
+     "a": "ارميها بعيد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "punch",
+    "ar": "ابعد بيدك",
+    "pron": "پَنش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Punch it away!",
+     "a": "ابعدها بيدك!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "safe hands",
+    "ar": "إيدين أمينة",
+    "pron": "سيف هاندز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Safe hands, keeper.",
+     "a": "إيدين أمينة يا حارس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quick restart",
+    "ar": "بداية سريعة",
+    "pron": "كويك ريستارت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Quick restart!",
+     "a": "ابدأ بسرعة!"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Catch this, please.",
+     "a": "امسك ده لو سمحت."
+    },
+    {
+     "e": "Throw it to me.",
+     "a": "ارميها لي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Come out, keeper!",
+     "a": "اطلع يا حارس!"
+    },
+    {
+     "e": "Quick restart!",
+     "a": "ابدأ بسرعة!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 4 أوامر للحارس",
+    "model": "Come out! Stay! Catch! Throw it long!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب «خليك على خطك»",
+    "model": "Stay on your line."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «goalkeeper»؟",
+    "options": [
+     "حارس مرمى",
+     "اطلع",
+     "خليك",
+     "امسك"
+    ],
+    "answer": 0,
+    "why": "goalkeeper = حارس مرمى"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اطلع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "goalkeeper",
+     "come out",
+     "stay",
+     "catch"
+    ],
+    "answer": 1,
+    "why": "اطلع = come out"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Come",
+     "out,",
+     "keeper!"
+    ],
+    "answer": "Come out, keeper!",
+    "ar": "اطلع يا حارس!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Come out, keeper!» — إيه اللي بيطلبه؟",
+    "options": [
+     "خليك",
+     "امسك",
+     "اطلع يا حارس!",
+     "امسك ده لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اطلع يا حارس!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خليك» — تقول إيه في الملعب؟",
+    "options": [
+     "goalkeeper",
+     "come out",
+     "catch",
+     "stay"
+    ],
+    "answer": 3,
+    "why": "خليك = stay"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "come out معناها للحارس؟",
+    "options": [
+     "اطلع من المرمى",
+     "ارجع",
+     "اقف"
+    ],
+    "answer": 0,
+    "why": "come out = يطلع للمهاجم."
+   },
+   {
+    "q": "safe hands معناها؟",
+    "options": [
+     "إيدين أمينة",
+     "مرمى كبير",
+     "قفاز"
+    ],
+    "answer": 0,
+    "why": "مدح للحارس."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "goalkeeper",
+     "back": "حارس مرمى"
+    },
+    {
+     "front": "come out",
+     "back": "اطلع"
+    },
+    {
+     "front": "stay",
+     "back": "خليك"
+    },
+    {
+     "front": "catch",
+     "back": "امسك"
+    },
+    {
+     "front": "throw",
+     "back": "ارمِ"
+    },
+    {
+     "front": "punch",
+     "back": "ابعد بيدك"
+    },
+    {
+     "front": "safe hands",
+     "back": "إيدين أمينة"
+    },
+    {
+     "front": "quick restart",
+     "back": "بداية سريعة"
+    }
+   ],
+   "prev": [
+    "U1-2-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أوامر: come out, stay, catch.",
+   "bullets": [
+    "اطلع · خليك · امسك"
+   ],
+   "examples": [
+    {
+     "e": "Stay!",
+     "a": "خليك!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Catch it with two hands.",
+    "a": "امسكها بإيديك الاتنين."
+   }
+  ]
+ },
+ "U1-2-L08": {
+  "id": "U1-2-L08",
+  "titleEn": "Daily life: transport",
+  "goal": "تتكلم عن المواصلات وتفهم الاتجاهات الأساسية.",
+  "minutes": 20,
+  "explain": [
+   "المواصلات: bus, car, taxi, metro, train, walk.",
+   "أسئلة مهمة: How do I get to…? / Is it far?",
+   "في مصر بتقول «مشوار» — بالإنجليزي trip أو journey."
+  ],
+  "words": [
+   {
+    "en": "bus",
+    "ar": "أتوبيس",
+    "pron": "بَس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I take the bus.",
+     "a": "بركب الأتوبيس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "car",
+    "ar": "عربية",
+    "pron": "كار",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My car is old.",
+     "a": "عربيتي قديمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "taxi",
+    "ar": "تاكسي",
+    "pron": "تاكسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Take a taxi.",
+     "a": "خد تاكسي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "metro",
+    "ar": "مترو",
+    "pron": "ميترو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The metro is fast.",
+     "a": "المترو سريع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "train",
+    "ar": "قطر",
+    "pron": "ترين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The train is late.",
+     "a": "القطر متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "walk",
+    "ar": "يمشي",
+    "pron": "ووك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I walk to the pitch.",
+     "a": "بروح الملعب مشي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trip",
+    "ar": "مشوار",
+    "pron": "تريپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It is a short trip.",
+     "a": "ده مشوار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "station",
+    "ar": "محطة",
+    "pron": "ستيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the station?",
+     "a": "فين المحطة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ticket",
+    "ar": "تذكرة",
+    "pron": "تيكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One ticket, please.",
+     "a": "تذكرة لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "time",
+    "ar": "وقت",
+    "pron": "تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "What time is the bus?",
+     "a": "الأتوبيس الساعة كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "late",
+    "ar": "متأخر",
+    "pron": "ليت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am late.",
+     "a": "أنا متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "early",
+    "ar": "بدري",
+    "pron": "إيرلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am early.",
+     "a": "أنا بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "how do I get to",
+    "ar": "أوصل إزاي لـ",
+    "pron": "هاو دو آي جيت تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "How do I get to the pitch?",
+     "a": "أوصل للملعب إزاي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "far",
+    "ar": "بعيد",
+    "pron": "فار",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is it far?",
+     "a": "هو بعيد؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "How do I get to the station?",
+     "a": "أوصل للمحطة إزاي؟"
+    },
+    {
+     "e": "I take the metro.",
+     "a": "بركب المترو."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I walk to the pitch.",
+     "a": "بروح الملعب مشي."
+    },
+    {
+     "e": "The bus is late.",
+     "a": "الأتوبيس متأخر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب: أوصل للأكاديمية إزاي؟",
+    "model": "How do I get to the academy?"
+   },
+   {
+    "type": "say",
+    "prompt": "احكي إزاي بتروح التمرين",
+    "model": "I take the bus, then I walk to the pitch."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «bus»؟",
+    "options": [
+     "أتوبيس",
+     "عربية",
+     "تاكسي",
+     "مترو"
+    ],
+    "answer": 0,
+    "why": "bus = أتوبيس"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عربية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "bus",
+     "car",
+     "taxi",
+     "metro"
+    ],
+    "answer": 1,
+    "why": "عربية = car"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "to",
+     "the",
+     "walk",
+     "pitch."
+    ],
+    "answer": "I walk to the pitch.",
+    "ar": "بروح الملعب مشي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I walk to the pitch.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تاكسي",
+     "مترو",
+     "بروح الملعب مشي.",
+     "أوصل للمحطة إزاي؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بروح الملعب مشي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تاكسي» — تقول إيه في الملعب؟",
+    "options": [
+     "bus",
+     "car",
+     "metro",
+     "taxi"
+    ],
+    "answer": 3,
+    "why": "تاكسي = taxi"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«أوصل إزاي؟» =؟",
+    "options": [
+     "How do I get to…?",
+     "Where do I go?",
+     "What time?"
+    ],
+    "answer": 0,
+    "why": "How do I get to = أوصل إزاي."
+   },
+   {
+    "q": "late معناها؟",
+    "options": [
+     "متأخر",
+     "بدري",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "late = متأخر."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "bus",
+     "back": "أتوبيس"
+    },
+    {
+     "front": "car",
+     "back": "عربية"
+    },
+    {
+     "front": "taxi",
+     "back": "تاكسي"
+    },
+    {
+     "front": "metro",
+     "back": "مترو"
+    },
+    {
+     "front": "train",
+     "back": "قطر"
+    },
+    {
+     "front": "walk",
+     "back": "يمشي"
+    },
+    {
+     "front": "trip",
+     "back": "مشوار"
+    },
+    {
+     "front": "station",
+     "back": "محطة"
+    }
+   ],
+   "prev": [
+    "U1-2-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: bus, car, walk.",
+   "bullets": [
+    "أتوبيس · عربية · مشي"
+   ],
+   "examples": [
+    {
+     "e": "I take the bus.",
+     "a": "بركب الأتوبيس."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Is it far?",
+    "a": "هو بعيد؟"
+   }
+  ]
+ },
+ "U1-2-L09": {
+  "id": "U1-2-L09",
+  "titleEn": "Recording myself giving commands",
+  "goal": "تسجّل نفسك وإنت بتدي أوامر، وتسمع نفسك زي ما اللاعيبة بيسمعوك.",
+  "minutes": 20,
+  "explain": [
+   "أفضل تدريب للنطق: سجّل نفسك 30 ثانية، واسمعه.",
+   "هتلاحظ حاجتين: السرعة، والحركة اللي بتضيفها بين الساكنين.",
+   "التطبيق مش بيسجّل صوت (مفيش تسجيل في النسخة دي)، بس تقدر تستخدم مسجّل التليفون.",
+   "كل مرة تسجل، قارن بنفسك مش بحد تاني."
+  ],
+  "words": [
+   {
+    "en": "record",
+    "ar": "يسجّل",
+    "pron": "ريكورد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Record your voice.",
+     "a": "سجّل صوتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "voice",
+    "ar": "صوت",
+    "pron": "ڤويس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Your voice is clear.",
+     "a": "صوتك واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "listen",
+    "ar": "يسمع",
+    "pron": "ليسن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Listen to yourself.",
+     "a": "اسمع نفسك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "again",
+    "ar": "تاني",
+    "pron": "أجين",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Try again.",
+     "a": "حاول تاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "better",
+    "ar": "أحسن",
+    "pron": "بيتر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Better this time.",
+     "a": "أحسن المرة دي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "تدريب",
+    "pron": "پراكتیس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Practice at home.",
+     "a": "اتدرب في البيت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Listen to yourself.",
+     "a": "اسمع نفسك."
+    },
+    {
+     "e": "Try again, please.",
+     "a": "حاول تاني لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Record your commands.",
+     "a": "سجّل أوامرك."
+    },
+    {
+     "e": "Better this time!",
+     "a": "أحسن المرة دي!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "سجّل 30 ثانية: 10 أوامر بصوت واضح",
+    "model": "Pass! Shoot! Press! Drop back! Hold the line! Cover! Mark! Track back! Stay compact! Win the duel!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 3 حاجات لاحظتها في تسجيلك",
+    "model": "I speak too fast. I add a vowel between consonants. My voice is clear."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «record»؟",
+    "options": [
+     "يسجّل",
+     "صوت",
+     "يسمع",
+     "تاني"
+    ],
+    "answer": 0,
+    "why": "record = يسجّل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «صوت» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "record",
+     "voice",
+     "listen",
+     "again"
+    ],
+    "answer": 1,
+    "why": "صوت = voice"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "your",
+     "Record",
+     "commands."
+    ],
+    "answer": "Record your commands.",
+    "ar": "سجّل أوامرك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Record your commands.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يسمع",
+     "تاني",
+     "سجّل أوامرك.",
+     "اسمع نفسك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: سجّل أوامرك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يسمع» — تقول إيه في الملعب؟",
+    "options": [
+     "record",
+     "voice",
+     "again",
+     "listen"
+    ],
+    "answer": 3,
+    "why": "يسمع = listen"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أهم حاجة في التسجيل؟",
+    "options": [
+     "تسمع نفسك وتقارن بنفسك",
+     "تقارن بأجنبي",
+     "متسمعش"
+    ],
+    "answer": 0,
+    "why": "المقارنة بنفسك هي اللي بتحسّن."
+   },
+   {
+    "q": "التطبيق بيسجّل صوت؟",
+    "options": [
+     "لأ، بس بتقدر تسجل بمسجل التليفون",
+     "أيوه",
+     "أيوه بس مدفوع"
+    ],
+    "answer": 0,
+    "why": "مفيش تسجيل في النسخة دي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "record",
+     "back": "يسجّل"
+    },
+    {
+     "front": "voice",
+     "back": "صوت"
+    },
+    {
+     "front": "listen",
+     "back": "يسمع"
+    },
+    {
+     "front": "again",
+     "back": "تاني"
+    },
+    {
+     "front": "better",
+     "back": "أحسن"
+    },
+    {
+     "front": "practice",
+     "back": "تدريب"
+    }
+   ],
+   "prev": [
+    "U1-2-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "سجّل 10 ثواني بس.",
+   "bullets": [
+    "قول 3 أوامر واسمعلهم."
+   ],
+   "examples": [
+    {
+     "e": "Pass! Shoot! Run!",
+     "a": "مرّر! شوط! اجري!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Listen and repeat.",
+    "a": "اسمع وكرر."
+   }
+  ]
+ },
+ "U1-2-L10": {
+  "id": "U1-2-L10",
+  "titleEn": "Review; commands test",
+  "goal": "مراجعة وحدة الأوامر واختبار: 30 أمر + النهي + التسلسل.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي غطّت 30 أمر تكتيكي، النهي بـ Don't، التسلسل، شرح التمرين، صوت المدرب، نداء الأسماء، أوامر الحارس، والمواصلات.",
+   "الاختبار هنا بيقيس فهم الأمر مش حفظه."
+  ],
+  "words": [
+   {
+    "en": "command",
+    "ar": "أمر",
+    "pron": "كوماند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is command.",
+     "a": "أمر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "instruction",
+    "ar": "تعليمات",
+    "pron": "إنستراكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is instruction.",
+     "a": "تعليمات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "team talk",
+    "ar": "كلام الفريق",
+    "pron": "تيم توك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is team talk.",
+     "a": "كلام الفريق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "whistle",
+    "ar": "صافرة",
+    "pron": "ويسل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is whistle.",
+     "a": "صافرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "signal",
+    "ar": "إشارة",
+    "pron": "سيجنال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is signal.",
+     "a": "إشارة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half-time",
+    "ar": "بين الشوطين",
+    "pron": "هاف تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is half-time.",
+     "a": "بين الشوطين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Clear instructions, please.",
+     "a": "تعليمات واضحة لو سمحت."
+    },
+    {
+     "e": "One signal, one action.",
+     "a": "إشارة واحدة، حركة واحدة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Half-time: two minutes.",
+     "a": "بين الشوطين: دقيقتين."
+    },
+    {
+     "e": "Listen to the whistle.",
+     "a": "اسمع الصافرة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 10 أوامر من غير ما تبص",
+    "model": "Press! Cover! Mark! Drop back! Hold the line! Switch play! Overlap! Stay compact! Win the duel! Play out!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 3 أوامر نهي",
+    "model": "Don't stop. Don't rush. Don't dive in."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «command»؟",
+    "options": [
+     "أمر",
+     "تعليمات",
+     "كلام الفريق",
+     "صافرة"
+    ],
+    "answer": 0,
+    "why": "command = أمر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تعليمات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "command",
+     "instruction",
+     "team talk",
+     "whistle"
+    ],
+    "answer": 1,
+    "why": "تعليمات = instruction"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "two",
+     "minutes.",
+     "Half-time:"
+    ],
+    "answer": "Half-time: two minutes.",
+    "ar": "بين الشوطين: دقيقتين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Half-time: two minutes.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كلام الفريق",
+     "صافرة",
+     "بين الشوطين: دقيقتين.",
+     "تعليمات واضحة لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بين الشوطين: دقيقتين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كلام الفريق» — تقول إيه في الملعب؟",
+    "options": [
+     "command",
+     "instruction",
+     "whistle",
+     "team talk"
+    ],
+    "answer": 3,
+    "why": "كلام الفريق = team talk"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«حافظ على الخط» =؟",
+    "options": [
+     "Hold the line.",
+     "Keep the ball.",
+     "Drop back."
+    ],
+    "answer": 0,
+    "why": "hold the line."
+   },
+   {
+    "q": "«متدخلش بسرعة» =؟",
+    "options": [
+     "Don't dive in.",
+     "Dive in.",
+     "Don't stop."
+    ],
+    "answer": 0,
+    "why": "Don't + dive in."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "command",
+     "back": "أمر"
+    },
+    {
+     "front": "instruction",
+     "back": "تعليمات"
+    },
+    {
+     "front": "team talk",
+     "back": "كلام الفريق"
+    },
+    {
+     "front": "whistle",
+     "back": "صافرة"
+    },
+    {
+     "front": "signal",
+     "back": "إشارة"
+    },
+    {
+     "front": "half-time",
+     "back": "بين الشوطين"
+    }
+   ],
+   "prev": [
+    "U1-2-L01",
+    "U1-2-L02",
+    "U1-2-L03",
+    "U1-2-L04",
+    "U1-2-L05",
+    "U1-2-L06",
+    "U1-2-L07",
+    "U1-2-L08",
+    "U1-2-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 5 أوامر بس.",
+   "bullets": [
+    "press · cover · mark · drop back · hold the line"
+   ],
+   "examples": [
+    {
+     "e": "Press!",
+     "a": "اضغط!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One whistle, one action.",
+    "a": "صافرة واحدة، حركة واحدة."
    }
   ]
  }
