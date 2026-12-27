@@ -1,4 +1,4 @@
-/* دروس a1 — 85 درسًا مكتوبًا */
+/* دروس a1 — 90 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -25286,6 +25286,1363 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Rest for three days.",
     "a": "ارتاح تلات أيام."
+   }
+  ]
+ },
+ "U2-4-L06": {
+  "id": "U2-4-L06",
+  "titleEn": "Describing pain and timing",
+  "goal": "توصف الوجع بدقة: إمتى بيحصل وقد إيه.",
+  "minutes": 20,
+  "explain": [
+   "الوصف: It hurts when I run. / It hurts after training. / It started yesterday.",
+   "الشدة: a little, a lot, very bad.",
+   "الدقة دي بتساعد الأخصائي يحدد المشكلة بسرعة."
+  ],
+  "words": [
+   {
+    "en": "when",
+    "ar": "لما",
+    "pron": "وين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It hurts when I run.",
+     "a": "بيوجعني لما بجري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "after",
+    "ar": "بعد",
+    "pron": "آفتر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It hurts after training.",
+     "a": "بيوجعني بعد التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "before",
+    "ar": "قبل",
+    "pron": "بيفور",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Pain before the match.",
+     "a": "وجع قبل المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "started",
+    "ar": "بدأ",
+    "pron": "ستارتِد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It started yesterday.",
+     "a": "بدأ إمبارح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "a little",
+    "ar": "شوية",
+    "pron": "أ ليتل",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "A little pain.",
+     "a": "وجع شوية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "a lot",
+    "ar": "كتير",
+    "pron": "أ لوت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It hurts a lot.",
+     "a": "بيوجع كتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "worse",
+    "ar": "أوحش",
+    "pron": "وورس",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Worse today.",
+     "a": "أوحش النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "better",
+    "ar": "أحسن",
+    "pron": "بيتر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Better today.",
+     "a": "أحسن النهاردة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It started yesterday.",
+     "a": "بدأ إمبارح."
+    },
+    {
+     "e": "It hurts a lot.",
+     "a": "بيوجع كتير."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "It hurts when I shoot.",
+     "a": "بيوجعني لما بسدد."
+    },
+    {
+     "e": "Worse after training.",
+     "a": "أوحش بعد التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن وجع بمدة",
+    "model": "It hurts when I run. It started yesterday. It is worse today."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الوجع للدكتور",
+    "model": "It hurts when I run. It started two days ago. It is a lot of pain."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «when»؟",
+    "options": [
+     "لما",
+     "بعد",
+     "قبل",
+     "بدأ"
+    ],
+    "answer": 0,
+    "why": "when = لما"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بعد» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "when",
+     "after",
+     "before",
+     "started"
+    ],
+    "answer": 1,
+    "why": "بعد = after"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "It",
+     "when",
+     "hurts",
+     "shoot."
+    ],
+    "answer": "It hurts when I shoot.",
+    "ar": "بيوجعني لما بسدد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «It hurts when I shoot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "قبل",
+     "بدأ",
+     "بيوجعني لما بسدد.",
+     "بدأ إمبارح."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بيوجعني لما بسدد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «قبل» — تقول إيه في الملعب؟",
+    "options": [
+     "when",
+     "after",
+     "started",
+     "before"
+    ],
+    "answer": 3,
+    "why": "قبل = before"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بيوجعني لما بجري» =؟",
+    "options": [
+     "It hurts when I run.",
+     "It hurt when I run.",
+     "It hurts when I running."
+    ],
+    "answer": 0,
+    "why": "hurts مع it."
+   },
+   {
+    "q": "«بدأ إمبارح» =؟",
+    "options": [
+     "It started yesterday.",
+     "It start yesterday.",
+     "It is start yesterday."
+    ],
+    "answer": 0,
+    "why": "الماضي started."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "when",
+     "back": "لما"
+    },
+    {
+     "front": "after",
+     "back": "بعد"
+    },
+    {
+     "front": "before",
+     "back": "قبل"
+    },
+    {
+     "front": "started",
+     "back": "بدأ"
+    },
+    {
+     "front": "a little",
+     "back": "شوية"
+    },
+    {
+     "front": "a lot",
+     "back": "كتير"
+    },
+    {
+     "front": "worse",
+     "back": "أوحش"
+    },
+    {
+     "front": "better",
+     "back": "أحسن"
+    }
+   ],
+   "prev": [
+    "U2-4-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين.",
+   "bullets": [
+    "It hurts when I run. It started yesterday."
+   ],
+   "examples": [
+    {
+     "e": "It hurts here.",
+     "a": "بيوجعني هنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It is worse today.",
+    "a": "أوحش النهاردة."
+   }
+  ]
+ },
+ "U2-4-L07": {
+  "id": "U2-4-L07",
+  "titleEn": "Listening: a player reports an injury",
+  "goal": "تسمع لاعب بيشرح إصابته وتطلع المعلومات المهمة.",
+  "minutes": 20,
+  "explain": [
+   "اللاعب بيقول: مكان الوجع، إمتى بدأ، وإمتى بيزيد.",
+   "خد بالك من: my ankle, yesterday, when I shoot.",
+   "بعدها قرارك: rest أو physio أو مستشفى."
+  ],
+  "words": [
+   {
+    "en": "report",
+    "ar": "يبلّغ",
+    "pron": "ريبورت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Report the injury.",
+     "a": "بلّغ عن الإصابة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "feel",
+    "ar": "يحس",
+    "pron": "فيل",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I feel pain.",
+     "a": "بحس بوجع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "can't",
+    "ar": "مش قادر",
+    "pron": "كانت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I can't run.",
+     "a": "مش قادر أجري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "since",
+    "ar": "من",
+    "pron": "سِنس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Since yesterday.",
+     "a": "من إمبارح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "worse",
+    "ar": "أوحش",
+    "pron": "وورس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "It is worse.",
+     "a": "بقى أوحش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stop",
+    "ar": "يوقف",
+    "pron": "ستوپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Stop training.",
+     "a": "وقّف التدريب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I can't sleep.",
+     "a": "مش قادر أنام."
+    },
+    {
+     "e": "Since yesterday.",
+     "a": "من إمبارح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I can't run, coach.",
+     "a": "مش قادر أجري يا كوتش."
+    },
+    {
+     "e": "Stop training and see the physio.",
+     "a": "وقّف التدريب وروح للأخصائي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير لاعب في 3 جمل",
+    "model": "He has pain in his ankle. It started yesterday. He can't run."
+   },
+   {
+    "type": "say",
+    "prompt": "قول تقرير اللاعب",
+    "model": "He feels pain in his ankle since yesterday. He can't run. He needs the physio."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «report»؟",
+    "options": [
+     "يبلّغ",
+     "يحس",
+     "مش قادر",
+     "من"
+    ],
+    "answer": 0,
+    "why": "report = يبلّغ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يحس» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "report",
+     "feel",
+     "can't",
+     "since"
+    ],
+    "answer": 1,
+    "why": "يحس = feel"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "run,",
+     "can't",
+     "coach."
+    ],
+    "answer": "I can't run, coach.",
+    "ar": "مش قادر أجري يا كوتش."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I can't run, coach.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مش قادر",
+     "من",
+     "مش قادر أجري يا كوتش.",
+     "مش قادر أنام."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مش قادر أجري يا كوتش."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مش قادر» — تقول إيه في الملعب؟",
+    "options": [
+     "report",
+     "feel",
+     "since",
+     "can't"
+    ],
+    "answer": 3,
+    "why": "مش قادر = can't"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مش قادر أجري» =؟",
+    "options": [
+     "I can't run.",
+     "I don't can run.",
+     "I not run."
+    ],
+    "answer": 0,
+    "why": "can't + فعل."
+   },
+   {
+    "q": "since معناها؟",
+    "options": [
+     "من (وقت)",
+     "بعد",
+     "قبل"
+    ],
+    "answer": 0,
+    "why": "since = من وقت."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "report",
+     "back": "يبلّغ"
+    },
+    {
+     "front": "feel",
+     "back": "يحس"
+    },
+    {
+     "front": "can't",
+     "back": "مش قادر"
+    },
+    {
+     "front": "since",
+     "back": "من"
+    },
+    {
+     "front": "worse",
+     "back": "أوحش"
+    },
+    {
+     "front": "stop",
+     "back": "يوقف"
+    }
+   ],
+   "prev": [
+    "U2-4-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين.",
+   "bullets": [
+    "I can't run. Since yesterday."
+   ],
+   "examples": [
+    {
+     "e": "I can't run.",
+     "a": "مش قادر أجري."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It is worse.",
+    "a": "بقى أوحش."
+   }
+  ]
+ },
+ "U2-4-L08": {
+  "id": "U2-4-L08",
+  "titleEn": "Writing: three-line injury note",
+  "goal": "تكتب تقرير إصابة قصير في 3 سطور.",
+  "minutes": 22,
+  "explain": [
+   "السطر 1: مين وإيه الإصابة. السطر 2: إمتى وإزاي. السطر 3: القرار.",
+   "مثال: Ali, ankle sprain. Started in the match on Saturday. Rest for three days.",
+   "القصير الواضح هو المطلوب في الأكاديمية."
+  ],
+  "words": [
+   {
+    "en": "note",
+    "ar": "ملاحظة",
+    "pron": "نوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short note.",
+     "a": "ملاحظة قصيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "injury",
+    "ar": "إصابة",
+    "pron": "إنجري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ankle injury.",
+     "a": "إصابة الكاحل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "during",
+    "ar": "خلال",
+    "pron": "ديورينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "During the match.",
+     "a": "خلال المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decision",
+    "ar": "قرار",
+    "pron": "دِسيژن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The decision is rest.",
+     "a": "القرار راحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "return",
+    "ar": "يرجع",
+    "pron": "ريتورن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Return on Monday.",
+     "a": "يرجع يوم الاتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "follow-up",
+    "ar": "متابعة",
+    "pron": "فولو أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Follow-up next week.",
+     "a": "متابعة الأسبوع الجاي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "A short note, please.",
+     "a": "ملاحظة قصيرة لو سمحت."
+    },
+    {
+     "e": "Follow-up next week.",
+     "a": "متابعة الأسبوع الجاي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Ali, ankle sprain, during the match.",
+     "a": "علي، التواء كاحل، خلال المباراة."
+    },
+    {
+     "e": "Return on Monday.",
+     "a": "يرجع يوم الاتنين."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير إصابة في 3 سطور",
+    "model": "Omar, hamstring strain. Started in training on Tuesday. Rest for one week, return on Monday."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا التقرير بصوت عالي",
+    "model": "Ali, ankle sprain. Started in the match on Saturday. Rest for three days."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «note»؟",
+    "options": [
+     "ملاحظة",
+     "إصابة",
+     "خلال",
+     "قرار"
+    ],
+    "answer": 0,
+    "why": "note = ملاحظة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إصابة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "note",
+     "injury",
+     "during",
+     "decision"
+    ],
+    "answer": 1,
+    "why": "إصابة = injury"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Ali,",
+     "ankle",
+     "during",
+     "match.",
+     "sprain,"
+    ],
+    "answer": "Ali, ankle sprain, during the match.",
+    "ar": "علي، التواء كاحل، خلال المباراة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Ali, ankle sprain, during the match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خلال",
+     "قرار",
+     "علي، التواء كاحل، خلال المباراة.",
+     "ملاحظة قصيرة لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: علي، التواء كاحل، خلال المباراة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خلال» — تقول إيه في الملعب؟",
+    "options": [
+     "note",
+     "injury",
+     "decision",
+     "during"
+    ],
+    "answer": 3,
+    "why": "خلال = during"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أول سطر في التقرير؟",
+    "options": [
+     "الاسم والإصابة",
+     "القرار",
+     "المتابعة"
+    ],
+    "answer": 0,
+    "why": "مين وإيه الأول."
+   },
+   {
+    "q": "during معناها؟",
+    "options": [
+     "خلال",
+     "بعد",
+     "قبل"
+    ],
+    "answer": 0,
+    "why": "during = خلال."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "note",
+     "back": "ملاحظة"
+    },
+    {
+     "front": "injury",
+     "back": "إصابة"
+    },
+    {
+     "front": "during",
+     "back": "خلال"
+    },
+    {
+     "front": "decision",
+     "back": "قرار"
+    },
+    {
+     "front": "return",
+     "back": "يرجع"
+    },
+    {
+     "front": "follow-up",
+     "back": "متابعة"
+    }
+   ],
+   "prev": [
+    "U2-4-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 سطور بس.",
+   "bullets": [
+    "الاسم والإصابة · إمتى · القرار"
+   ],
+   "examples": [
+    {
+     "e": "Ali, ankle sprain.",
+     "a": "علي، التواء كاحل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Return on Monday.",
+    "a": "يرجع يوم الاتنين."
+   }
+  ]
+ },
+ "U2-4-L09": {
+  "id": "U2-4-L09",
+  "titleEn": "Pronouncing long medical words",
+  "goal": "تنطق الكلمات الطبية الطويلة بثقة.",
+  "minutes": 20,
+  "explain": [
+   "الكلمات الطويلة بتتقسم مقاطع: ham-string, re-co-ve-ry, phy-si-o.",
+   "النبرة غالبًا على المقطع الأول أو التاني.",
+   "قسم الكلمة قبل ما تقولها — مش هتتلخبط."
+  ],
+  "words": [
+   {
+    "en": "rehabilitation",
+    "ar": "تأهيل",
+    "pron": "ريهَبيليتيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Rehabilitation takes time.",
+     "a": "التأهيل بياخد وقت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "physiotherapy",
+    "ar": "علاج طبيعي",
+    "pron": "فيزيوثيراپي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Physiotherapy twice a week.",
+     "a": "علاج طبيعي مرتين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prevention",
+    "ar": "وقاية",
+    "pron": "پريڤنشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Prevention is better.",
+     "a": "الوقاية أحسن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessment",
+    "ar": "تقييم",
+    "pron": "أسِسمِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A full assessment.",
+     "a": "تقييم كامل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recovery",
+    "ar": "استشفاء",
+    "pron": "ريكَڤري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Recovery is slow.",
+     "a": "الاستشفاء بطيء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inflammation",
+    "ar": "التهاب",
+    "pron": "إنفلاميشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is inflammation.",
+     "a": "فيه التهاب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Prevention is better.",
+     "a": "الوقاية أحسن."
+    },
+    {
+     "e": "Recovery takes time.",
+     "a": "الاستشفاء بياخد وقت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He needs physiotherapy.",
+     "a": "محتاج علاج طبيعي."
+    },
+    {
+     "e": "Full assessment before return.",
+     "a": "تقييم كامل قبل الرجوع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول الكلمات دي مقطع مقطع: ham-string, re-co-ve-ry, phy-si-o-the-ra-py",
+    "model": "hamstring, recovery, physiotherapy"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 3 كلمات طبية",
+    "model": "recovery, prevention, assessment"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «rehabilitation»؟",
+    "options": [
+     "تأهيل",
+     "علاج طبيعي",
+     "وقاية",
+     "تقييم"
+    ],
+    "answer": 0,
+    "why": "rehabilitation = تأهيل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «علاج طبيعي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "rehabilitation",
+     "physiotherapy",
+     "prevention",
+     "assessment"
+    ],
+    "answer": 1,
+    "why": "علاج طبيعي = physiotherapy"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "needs",
+     "physiotherapy."
+    ],
+    "answer": "He needs physiotherapy.",
+    "ar": "محتاج علاج طبيعي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He needs physiotherapy.» — إيه اللي بيطلبه؟",
+    "options": [
+     "وقاية",
+     "تقييم",
+     "محتاج علاج طبيعي.",
+     "الوقاية أحسن."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: محتاج علاج طبيعي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «وقاية» — تقول إيه في الملعب؟",
+    "options": [
+     "rehabilitation",
+     "physiotherapy",
+     "assessment",
+     "prevention"
+    ],
+    "answer": 3,
+    "why": "وقاية = prevention"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أفضل طريقة لكلمة طويلة؟",
+    "options": [
+     "تقسّمها مقاطع",
+     "تقراها بسرعة",
+     "تختصرها"
+    ],
+    "answer": 0,
+    "why": "التقسيم بيثبت النطق."
+   },
+   {
+    "q": "assessment معناها؟",
+    "options": [
+     "تقييم",
+     "علاج",
+     "وقاية"
+    ],
+    "answer": 0,
+    "why": "assessment = تقييم."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "rehabilitation",
+     "back": "تأهيل"
+    },
+    {
+     "front": "physiotherapy",
+     "back": "علاج طبيعي"
+    },
+    {
+     "front": "prevention",
+     "back": "وقاية"
+    },
+    {
+     "front": "assessment",
+     "back": "تقييم"
+    },
+    {
+     "front": "recovery",
+     "back": "استشفاء"
+    },
+    {
+     "front": "inflammation",
+     "back": "التهاب"
+    }
+   ],
+   "prev": [
+    "U2-4-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمة واحدة: recovery.",
+   "bullets": [
+    "re-co-ve-ry"
+   ],
+   "examples": [
+    {
+     "e": "Recovery takes time.",
+     "a": "الاستشفاء بياخد وقت."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Prevention is better.",
+    "a": "الوقاية أحسن."
+   }
+  ]
+ },
+ "U2-4-L10": {
+  "id": "U2-4-L10",
+  "titleEn": "Review and test",
+  "goal": "مراجعة وحدة الصحة: أجزاء الجسم، الإصابات، الإسعاف، الطوارئ، الدكتور، التقرير.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي خلّتك تتعامل مع إصابة من أول لحظة لحد التقرير.",
+   "الاختبار بيقيس المصطلحات والقرار."
+  ],
+  "words": [
+   {
+    "en": "injury report",
+    "ar": "تقرير إصابة",
+    "pron": "إنجري ريبورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is injury report.",
+     "a": "تقرير إصابة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first aid",
+    "ar": "إسعاف أولي",
+    "pron": "فيرست إيد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is first aid.",
+     "a": "إسعاف أولي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "physio",
+    "ar": "أخصائي تأهيل",
+    "pron": "فيزيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is physio.",
+     "a": "أخصائي تأهيل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest",
+    "ar": "راحة",
+    "pron": "رِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is rest.",
+     "a": "راحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "return",
+    "ar": "رجوع",
+    "pron": "ريتورن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is return.",
+     "a": "رجوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessment",
+    "ar": "تقييم",
+    "pron": "أسِسمِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is assessment.",
+     "a": "تقييم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "First aid is important.",
+     "a": "الإسعاف الأولي مهم."
+    },
+    {
+     "e": "He needs rest.",
+     "a": "محتاج راحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Write the injury report tonight.",
+     "a": "اكتب تقرير الإصابة بالليل."
+    },
+    {
+     "e": "Assessment before return.",
+     "a": "تقييم قبل الرجوع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن إصابة كاملة",
+    "model": "He has an ankle sprain. Put ice on it. He needs rest for three days. He will return on Monday."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة التعامل مع إصابة",
+    "model": "Sit down, put ice on it, bandage the ankle, rest for three days."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «injury report»؟",
+    "options": [
+     "تقرير إصابة",
+     "إسعاف أولي",
+     "أخصائي تأهيل",
+     "راحة"
+    ],
+    "answer": 0,
+    "why": "injury report = تقرير إصابة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إسعاف أولي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "injury report",
+     "first aid",
+     "physio",
+     "rest"
+    ],
+    "answer": 1,
+    "why": "إسعاف أولي = first aid"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Write",
+     "injury",
+     "report",
+     "tonight."
+    ],
+    "answer": "Write the injury report tonight.",
+    "ar": "اكتب تقرير الإصابة بالليل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Write the injury report tonight.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أخصائي تأهيل",
+     "راحة",
+     "اكتب تقرير الإصابة بالليل.",
+     "الإسعاف الأولي مهم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اكتب تقرير الإصابة بالليل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أخصائي تأهيل» — تقول إيه في الملعب؟",
+    "options": [
+     "injury report",
+     "first aid",
+     "rest",
+     "physio"
+    ],
+    "answer": 3,
+    "why": "أخصائي تأهيل = physio"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«حط تلج عليه» =؟",
+    "options": [
+     "Put ice on it.",
+     "Put ice in it.",
+     "Put it ice."
+    ],
+    "answer": 0,
+    "why": "on it."
+   },
+   {
+    "q": "«محتاج راحة» =؟",
+    "options": [
+     "He needs rest.",
+     "He need rest.",
+     "He is rest."
+    ],
+    "answer": 0,
+    "why": "he needs + s."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "injury report",
+     "back": "تقرير إصابة"
+    },
+    {
+     "front": "first aid",
+     "back": "إسعاف أولي"
+    },
+    {
+     "front": "physio",
+     "back": "أخصائي تأهيل"
+    },
+    {
+     "front": "rest",
+     "back": "راحة"
+    },
+    {
+     "front": "return",
+     "back": "رجوع"
+    },
+    {
+     "front": "assessment",
+     "back": "تقييم"
+    }
+   ],
+   "prev": [
+    "U2-4-L01",
+    "U2-4-L02",
+    "U2-4-L03",
+    "U2-4-L04",
+    "U2-4-L05",
+    "U2-4-L06",
+    "U2-4-L07",
+    "U2-4-L08",
+    "U2-4-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 كلمات.",
+   "bullets": [
+    "sprain · ice · rest · return"
+   ],
+   "examples": [
+    {
+     "e": "He needs rest.",
+     "a": "محتاج راحة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He will return on Monday.",
+    "a": "هيرجع يوم الاتنين."
    }
   ]
  }
