@@ -1,4 +1,4 @@
-/* دروس a1 — 20 درسًا مكتوبًا */
+/* دروس a1 — 25 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -5925,6 +5925,1595 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "One whistle, one action.",
     "a": "صافرة واحدة، حركة واحدة."
+   }
+  ]
+ },
+ "U1-3-L01": {
+  "id": "U1-3-L01",
+  "titleEn": "Telling the time",
+  "goal": "تقول الوقت بالساعة: o'clock, half past, quarter past.",
+  "minutes": 22,
+  "explain": [
+   "o'clock للساعة الكاملة: six o'clock. و half past للنص: half past six = 6:30.",
+   "quarter past = وربع، quarter to = إلا ربع.",
+   "في الأكاديمية الوقت مهم: «Training is at six o'clock.»"
+  ],
+  "words": [
+   {
+    "en": "o'clock",
+    "ar": "بالظبط",
+    "pron": "أوكلوك",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "At six o'clock.",
+     "a": "الساعة ستة بالظبط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half past",
+    "ar": "والنص",
+    "pron": "هاف پاست",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Half past six.",
+     "a": "ستة والنص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quarter past",
+    "ar": "وربع",
+    "pron": "كوارتر پاست",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Quarter past six.",
+     "a": "ستة وربع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quarter to",
+    "ar": "إلا ربع",
+    "pron": "كوارتر تو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Quarter to seven.",
+     "a": "سبعة إلا ربع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "time",
+    "ar": "وقت",
+    "pron": "تايم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What time?",
+     "a": "الساعة كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "what time",
+    "ar": "الساعة كام",
+    "pron": "وات تايم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What time is training?",
+     "a": "التدريب الساعة كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hour",
+    "ar": "ساعة (مدة)",
+    "pron": "آور",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "One hour session.",
+     "a": "حصة ساعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half",
+    "ar": "نص",
+    "pron": "هاف",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Half an hour.",
+     "a": "نص ساعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "قول الوقت",
+   "body": "6:00 = six o'clock · 6:15 = quarter past six · 6:30 = half past six · 6:45 = quarter to seven.",
+   "examples": [
+    {
+     "e": "Training is at six o'clock.",
+     "a": "التدريب الساعة ستة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What time is it?",
+     "a": "الساعة كام؟"
+    },
+    {
+     "e": "At half past seven.",
+     "a": "الساعة سبعة والنص."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Training is at six o'clock.",
+     "a": "التدريب الساعة ستة."
+    },
+    {
+     "e": "Half an hour, then we finish.",
+     "a": "نص ساعة وبعدها نخلص."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب: التدريب الساعة 6:30",
+    "model": "Training is at half past six."
+   },
+   {
+    "type": "say",
+    "prompt": "قول 3 أوقات",
+    "model": "six o'clock, quarter past six, half past seven"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «o'clock»؟",
+    "options": [
+     "بالظبط",
+     "والنص",
+     "وربع",
+     "إلا ربع"
+    ],
+    "answer": 0,
+    "why": "o'clock = بالظبط"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «والنص» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "o'clock",
+     "half past",
+     "quarter past",
+     "quarter to"
+    ],
+    "answer": 1,
+    "why": "والنص = half past"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "at",
+     "six",
+     "Training",
+     "o'clock."
+    ],
+    "answer": "Training is at six o'clock.",
+    "ar": "التدريب الساعة ستة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Training is at six o'clock.» — إيه اللي بيطلبه؟",
+    "options": [
+     "وربع",
+     "إلا ربع",
+     "التدريب الساعة ستة.",
+     "الساعة كام؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التدريب الساعة ستة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «وربع» — تقول إيه في الملعب؟",
+    "options": [
+     "o'clock",
+     "half past",
+     "quarter to",
+     "quarter past"
+    ],
+    "answer": 3,
+    "why": "وربع = quarter past"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "6:30 =؟",
+    "options": [
+     "half past six",
+     "six thirty past",
+     "quarter past six"
+    ],
+    "answer": 0,
+    "why": "half past = والنص."
+   },
+   {
+    "q": "6:45 =؟",
+    "options": [
+     "quarter to seven",
+     "quarter past six",
+     "half past six"
+    ],
+    "answer": 0,
+    "why": "quarter to = إلا ربع."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "o'clock",
+     "back": "بالظبط"
+    },
+    {
+     "front": "half past",
+     "back": "والنص"
+    },
+    {
+     "front": "quarter past",
+     "back": "وربع"
+    },
+    {
+     "front": "quarter to",
+     "back": "إلا ربع"
+    },
+    {
+     "front": "time",
+     "back": "وقت"
+    },
+    {
+     "front": "what time",
+     "back": "الساعة كام"
+    },
+    {
+     "front": "hour",
+     "back": "ساعة (مدة)"
+    },
+    {
+     "front": "half",
+     "back": "نص"
+    }
+   ],
+   "prev": [
+    "U1-2-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "ساعتين بس: six o'clock / half past six.",
+   "bullets": [
+    "6:00 · 6:30"
+   ],
+   "examples": [
+    {
+     "e": "At six o'clock.",
+     "a": "الساعة ستة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Quarter past seven.",
+    "a": "سبعة وربع."
+   }
+  ]
+ },
+ "U1-3-L02": {
+  "id": "U1-3-L02",
+  "titleEn": "Duration phrases",
+  "goal": "تقول مدة الحاجة: for ten minutes, for half an hour.",
+  "minutes": 18,
+  "explain": [
+   "المدة بتتقال بـ for + الوقت: for ten minutes، for half an hour.",
+   "ومن غير for لو مع فعل زي lasts: The session lasts an hour.",
+   "دي أهم جملة في تخطيط الحصة."
+  ],
+  "words": [
+   {
+    "en": "for",
+    "ar": "لمدة",
+    "pron": "فور",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "For ten minutes.",
+     "a": "لمدة عشر دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "minutes",
+    "ar": "دقايق",
+    "pron": "مينتس",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Five minutes.",
+     "a": "خمس دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hour",
+    "ar": "ساعة",
+    "pron": "آور",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "One hour.",
+     "a": "ساعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "last",
+    "ar": "يستمر",
+    "pron": "لاست",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It lasts an hour.",
+     "a": "بتستمر ساعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "long",
+    "ar": "طويل",
+    "pron": "لونج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Not too long.",
+     "a": "مش طويل أوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "short",
+    "ar": "قصير",
+    "pron": "شورت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "A short session.",
+     "a": "حصة قصيرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "for + المدة",
+   "body": "for ten minutes · for half an hour · for two hours. والسؤال: How long?",
+   "examples": [
+    {
+     "e": "For ten minutes.",
+     "a": "لمدة عشر دقايق."
+    },
+    {
+     "e": "How long is the session?",
+     "a": "الحصة كام دقيقة؟"
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Wait for five minutes.",
+     "a": "استنى خمس دقايق."
+    },
+    {
+     "e": "I study for one hour.",
+     "a": "بذاكر لمدة ساعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Warm-up for ten minutes.",
+     "a": "إحماء لمدة عشر دقايق."
+    },
+    {
+     "e": "How long is the drill?",
+     "a": "التمرين كام دقيقة؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب: إحماء لمدة عشر دقايق",
+    "model": "Warm-up for ten minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "قول مدة 3 أجزاء من الحصة",
+    "model": "Warm-up for ten minutes. Main part for half an hour. Cool-down for five minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «for»؟",
+    "options": [
+     "لمدة",
+     "دقايق",
+     "ساعة",
+     "يستمر"
+    ],
+    "answer": 0,
+    "why": "for = لمدة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «دقايق» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "for",
+     "minutes",
+     "hour",
+     "last"
+    ],
+    "answer": 1,
+    "why": "دقايق = minutes"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "for",
+     "ten",
+     "Warm-up",
+     "minutes."
+    ],
+    "answer": "Warm-up for ten minutes.",
+    "ar": "إحماء لمدة عشر دقايق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Warm-up for ten minutes.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ساعة",
+     "يستمر",
+     "إحماء لمدة عشر دقايق.",
+     "استنى خمس دقايق."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: إحماء لمدة عشر دقايق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ساعة» — تقول إيه في الملعب؟",
+    "options": [
+     "for",
+     "minutes",
+     "last",
+     "hour"
+    ],
+    "answer": 3,
+    "why": "ساعة = hour"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«لمدة عشر دقايق» =؟",
+    "options": [
+     "for ten minutes",
+     "ten minutes for",
+     "in ten minutes"
+    ],
+    "answer": 0,
+    "why": "for + المدة."
+   },
+   {
+    "q": "How long بتسأل عن؟",
+    "options": [
+     "المدة",
+     "المكان",
+     "السعر"
+    ],
+    "answer": 0,
+    "why": "How long = قد إيه (مدة)."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "for",
+     "back": "لمدة"
+    },
+    {
+     "front": "minutes",
+     "back": "دقايق"
+    },
+    {
+     "front": "hour",
+     "back": "ساعة"
+    },
+    {
+     "front": "last",
+     "back": "يستمر"
+    },
+    {
+     "front": "long",
+     "back": "طويل"
+    },
+    {
+     "front": "short",
+     "back": "قصير"
+    }
+   ],
+   "prev": [
+    "U1-3-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "for + رقم + minutes.",
+   "bullets": [
+    "for five minutes"
+   ],
+   "examples": [
+    {
+     "e": "For five minutes.",
+     "a": "لمدة خمس دقايق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The session lasts one hour.",
+    "a": "الحصة ساعة."
+   }
+  ]
+ },
+ "U1-3-L03": {
+  "id": "U1-3-L03",
+  "titleEn": "Session parts",
+  "goal": "تسمّي أجزاء الحصة وترتّبها: warm-up, main part, cool-down.",
+  "minutes": 20,
+  "explain": [
+   "كل حصة 3 أجزاء: warm-up (إحماء) → main part (الجزء الأساسي) → cool-down (تهدئة).",
+   "الترتيب مش اختياري — ده اللي بيحمي اللاعب من الإصابة.",
+   "لما تخطط حصة، ابدأ بالأجزاء دي وبعدها حط التمارين."
+  ],
+  "words": [
+   {
+    "en": "warm-up",
+    "ar": "إحماء",
+    "pron": "وورم أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Warm-up first.",
+     "a": "الإحماء الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "main part",
+    "ar": "الجزء الأساسي",
+    "pron": "مين پارت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The main part is passing.",
+     "a": "الجزء الأساسي تمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cool-down",
+    "ar": "تهدئة",
+    "pron": "كول داون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Cool-down at the end.",
+     "a": "التهدئة في الآخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stretching",
+    "ar": "إطالة",
+    "pron": "ستريتشينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Stretching after training.",
+     "a": "إطالة بعد التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drill",
+    "ar": "تمرين",
+    "pron": "دريل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One drill, ten minutes.",
+     "a": "تمرين واحد، عشر دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "game",
+    "ar": "لعبة/مباراة",
+    "pron": "جيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small game at the end.",
+     "a": "لعبة صغيرة في الآخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Plan the session.",
+     "a": "خطّط الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "start",
+    "ar": "بداية",
+    "pron": "ستارت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start with the warm-up.",
+     "a": "ابدأ بالإحماء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finish",
+    "ar": "نهاية",
+    "pron": "فينش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Finish with a game.",
+     "a": "اخلص بلعبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "break",
+    "ar": "راحة",
+    "pron": "بريك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short break.",
+     "a": "راحة قصيرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Start with the easy part.",
+     "a": "ابدأ بالجزء السهل."
+    },
+    {
+     "e": "Finish early today.",
+     "a": "اخلص بدري النهاردة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Warm-up first, then the main part.",
+     "a": "الإحماء الأول، وبعدها الجزء الأساسي."
+    },
+    {
+     "e": "Finish with a small game.",
+     "a": "اخلص بلعبة صغيرة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة حصة في 3 أجزاء",
+    "model": "Warm-up for ten minutes. Main part for thirty minutes. Cool-down for five minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح ترتيب الحصة",
+    "model": "First the warm-up, then the main part, finally the cool-down."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «warm-up»؟",
+    "options": [
+     "إحماء",
+     "الجزء الأساسي",
+     "تهدئة",
+     "إطالة"
+    ],
+    "answer": 0,
+    "why": "warm-up = إحماء"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الجزء الأساسي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "warm-up",
+     "main part",
+     "cool-down",
+     "stretching"
+    ],
+    "answer": 1,
+    "why": "الجزء الأساسي = main part"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "then",
+     "main",
+     "part.",
+     "first,",
+     "Warm-up"
+    ],
+    "answer": "Warm-up first, then the main part.",
+    "ar": "الإحماء الأول، وبعدها الجزء الأساسي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Warm-up first, then the main part.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تهدئة",
+     "إطالة",
+     "الإحماء الأول، وبعدها الجزء الأساسي.",
+     "ابدأ بالجزء السهل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الإحماء الأول، وبعدها الجزء الأساسي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تهدئة» — تقول إيه في الملعب؟",
+    "options": [
+     "warm-up",
+     "main part",
+     "stretching",
+     "cool-down"
+    ],
+    "answer": 3,
+    "why": "تهدئة = cool-down"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "ترتيب الحصة الصح:",
+    "options": [
+     "warm-up → main → cool-down",
+     "main → warm-up → cool-down",
+     "cool-down → main"
+    ],
+    "answer": 0,
+    "why": "الإحماء الأول دايمًا."
+   },
+   {
+    "q": "cool-down معناها؟",
+    "options": [
+     "تهدئة",
+     "إحماء",
+     "تمرين"
+    ],
+    "answer": 0,
+    "why": "cool-down = تهدئة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "warm-up",
+     "back": "إحماء"
+    },
+    {
+     "front": "main part",
+     "back": "الجزء الأساسي"
+    },
+    {
+     "front": "cool-down",
+     "back": "تهدئة"
+    },
+    {
+     "front": "stretching",
+     "back": "إطالة"
+    },
+    {
+     "front": "drill",
+     "back": "تمرين"
+    },
+    {
+     "front": "game",
+     "back": "لعبة/مباراة"
+    },
+    {
+     "front": "plan",
+     "back": "خطة"
+    },
+    {
+     "front": "start",
+     "back": "بداية"
+    }
+   ],
+   "prev": [
+    "U1-3-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: warm-up / main / cool-down.",
+   "bullets": [
+    "إحماء · أساسي · تهدئة"
+   ],
+   "examples": [
+    {
+     "e": "Warm-up first.",
+     "a": "الإحماء الأول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Finish with stretching.",
+    "a": "اخلص بإطالة."
+   }
+  ]
+ },
+ "U1-3-L04": {
+  "id": "U1-3-L04",
+  "titleEn": "Days and weekly schedule",
+  "goal": "تتكلم عن أيام الأسبوع وجدولك الأسبوعي.",
+  "minutes": 20,
+  "explain": [
+   "أيام الأسبوع: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.",
+   "في الإنجليزي الأسبوع بيبدأ Sunday (في الثقافة الأمريكية) — وده بيفرق في الجداول.",
+   "on + اليوم: on Monday، و every + اليوم: every Tuesday."
+  ],
+  "words": [
+   {
+    "en": "Sunday",
+    "ar": "الأحد",
+    "pron": "سندي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Sunday.",
+     "a": "الأحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Monday",
+    "ar": "الاتنين",
+    "pron": "مندي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Monday.",
+     "a": "الاتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Tuesday",
+    "ar": "التلات",
+    "pron": "تيوزدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Tuesday.",
+     "a": "التلات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Wednesday",
+    "ar": "الأربع",
+    "pron": "وينزدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Wednesday.",
+     "a": "الأربع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Thursday",
+    "ar": "الخميس",
+    "pron": "ثيرزدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Thursday.",
+     "a": "الخميس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Friday",
+    "ar": "الجمعة",
+    "pron": "فرايدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Friday.",
+     "a": "الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Saturday",
+    "ar": "السبت",
+    "pron": "ساتردي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is Saturday.",
+     "a": "السبت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "week",
+    "ar": "أسبوع",
+    "pron": "ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is week.",
+     "a": "أسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "today",
+    "ar": "النهاردة",
+    "pron": "تودي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is today.",
+     "a": "النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tomorrow",
+    "ar": "بكرة",
+    "pron": "تومورو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is tomorrow.",
+     "a": "بكرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "every",
+    "ar": "كل",
+    "pron": "إڤري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is every.",
+     "a": "كل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "schedule",
+    "ar": "جدول",
+    "pron": "سكيدجول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is schedule.",
+     "a": "جدول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "training day",
+    "ar": "يوم تدريب",
+    "pron": "ترينينج داي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is training day.",
+     "a": "يوم تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest day",
+    "ar": "يوم راحة",
+    "pron": "رست داي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is rest day.",
+     "a": "يوم راحة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "on + اليوم",
+   "body": "on Monday · on Tuesday · every Wednesday. والسؤال: When is training?",
+   "examples": [
+    {
+     "e": "Training is on Tuesday.",
+     "a": "التدريب يوم التلات."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "See you on Friday.",
+     "a": "أشوفك يوم الجمعة."
+    },
+    {
+     "e": "I work every day.",
+     "a": "بشتغل كل يوم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Training is on Tuesday and Thursday.",
+     "a": "التدريب يوم التلات والخميس."
+    },
+    {
+     "e": "Sunday is a rest day.",
+     "a": "الأحد يوم راحة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب جدولك: تدريب يومين وراحة يوم",
+    "model": "Training is on Tuesday and Thursday. Sunday is a rest day."
+   },
+   {
+    "type": "say",
+    "prompt": "قول أيام الأسبوع بالترتيب",
+    "model": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Sunday»؟",
+    "options": [
+     "الأحد",
+     "الاتنين",
+     "التلات",
+     "الأربع"
+    ],
+    "answer": 0,
+    "why": "Sunday = الأحد"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الاتنين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Sunday",
+     "Monday",
+     "Tuesday",
+     "Wednesday"
+    ],
+    "answer": 1,
+    "why": "الاتنين = Monday"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "on",
+     "and",
+     "Tuesday",
+     "Training",
+     "Thursday."
+    ],
+    "answer": "Training is on Tuesday and Thursday.",
+    "ar": "التدريب يوم التلات والخميس."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Training is on Tuesday and Thursday.» — إيه اللي بيطلبه؟",
+    "options": [
+     "التلات",
+     "الأربع",
+     "التدريب يوم التلات والخميس.",
+     "أشوفك يوم الجمعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التدريب يوم التلات والخميس."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «التلات» — تقول إيه في الملعب؟",
+    "options": [
+     "Sunday",
+     "Monday",
+     "Wednesday",
+     "Tuesday"
+    ],
+    "answer": 3,
+    "why": "التلات = Tuesday"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«التدريب يوم التلات» =؟",
+    "options": [
+     "Training is on Tuesday.",
+     "Training is in Tuesday.",
+     "Training Tuesday is."
+    ],
+    "answer": 0,
+    "why": "on + اليوم."
+   },
+   {
+    "q": "tomorrow معناها؟",
+    "options": [
+     "بكرة",
+     "النهاردة",
+     "أمس"
+    ],
+    "answer": 0,
+    "why": "tomorrow = بكرة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Sunday",
+     "back": "الأحد"
+    },
+    {
+     "front": "Monday",
+     "back": "الاتنين"
+    },
+    {
+     "front": "Tuesday",
+     "back": "التلات"
+    },
+    {
+     "front": "Wednesday",
+     "back": "الأربع"
+    },
+    {
+     "front": "Thursday",
+     "back": "الخميس"
+    },
+    {
+     "front": "Friday",
+     "back": "الجمعة"
+    },
+    {
+     "front": "Saturday",
+     "back": "السبت"
+    },
+    {
+     "front": "week",
+     "back": "أسبوع"
+    }
+   ],
+   "prev": [
+    "U1-3-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أيام: Monday, Tuesday, Friday.",
+   "bullets": [
+    "الاتنين · التلات · الجمعة"
+   ],
+   "examples": [
+    {
+     "e": "On Monday.",
+     "a": "يوم الاتنين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Every Thursday.",
+    "a": "كل خميس."
+   }
+  ]
+ },
+ "U1-3-L05": {
+  "id": "U1-3-L05",
+  "titleEn": "Present simple",
+  "goal": "تحكي عن شغلك اليومي بالحاضر البسيط.",
+  "minutes": 22,
+  "explain": [
+   "الحاضر البسيط للروتين: I coach, we train, they play.",
+   "مع he/she/it الفعل بياخد s: he coaches, she trains.",
+   "النفي: I don't coach on Sunday. والسؤال: Do you coach every day?"
+  ],
+  "words": [
+   {
+    "en": "coach",
+    "ar": "يدرّب",
+    "pron": "كوتش",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I coach young players.",
+     "a": "بدرّب لاعبين صغيرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "train",
+    "ar": "يتدرب",
+    "pron": "ترين",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We train twice a week.",
+     "a": "بنتدرب مرتين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "play",
+    "ar": "يلعب",
+    "pron": "پلاي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They play on Saturday.",
+     "a": "بيلعبوا يوم السبت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "work",
+    "ar": "يشتغل",
+    "pron": "وورك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I work at the academy.",
+     "a": "بشتغل في الأكاديمية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "teach",
+    "ar": "يعلّم",
+    "pron": "تيش",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I teach passing.",
+     "a": "بعلّم التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "watch",
+    "ar": "يتفرج",
+    "pron": "واتش",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We watch the video.",
+     "a": "بتفرج على الفيديو"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "usually",
+    "ar": "عادة",
+    "pron": "يوجوالي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I usually arrive early.",
+     "a": "عادة بوصل بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "twice",
+    "ar": "مرتين",
+    "pron": "توايس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Twice a week.",
+     "a": "مرتين في الأسبوع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الحاضر البسيط",
+   "body": "I/we/they + فعل · he/she/it + فعل + s. النفي: don't/doesn't + فعل.",
+   "examples": [
+    {
+     "e": "I coach. He coaches.",
+     "a": "أنا بدرّب. هو بيدرّب."
+    },
+    {
+     "e": "We train twice a week.",
+     "a": "بنتدرب مرتين في الأسبوع."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I work every day.",
+     "a": "بشتغل كل يوم."
+    },
+    {
+     "e": "She teaches English.",
+     "a": "هي بتعلّم إنجليزي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We train twice a week.",
+     "a": "بنتدرب مرتين في الأسبوع."
+    },
+    {
+     "e": "He coaches the under-12 team.",
+     "a": "هو بيدرّب فريق تحت 12."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن روتينك",
+    "model": "I coach young players. We train twice a week. I usually arrive early."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي عن يومك في الأكاديمية",
+    "model": "I arrive at five. We train for one hour. I watch the video after."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «coach»؟",
+    "options": [
+     "يدرّب",
+     "يتدرب",
+     "يلعب",
+     "يشتغل"
+    ],
+    "answer": 0,
+    "why": "coach = يدرّب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يتدرب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "coach",
+     "train",
+     "play",
+     "work"
+    ],
+    "answer": 1,
+    "why": "يتدرب = train"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "We",
+     "train",
+     "twice",
+     "week."
+    ],
+    "answer": "We train twice a week.",
+    "ar": "بنتدرب مرتين في الأسبوع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We train twice a week.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يلعب",
+     "يشتغل",
+     "بنتدرب مرتين في الأسبوع.",
+     "بشتغل كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنتدرب مرتين في الأسبوع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يلعب» — تقول إيه في الملعب؟",
+    "options": [
+     "coach",
+     "train",
+     "work",
+     "play"
+    ],
+    "answer": 3,
+    "why": "يلعب = play"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "he + coach =؟",
+    "options": [
+     "he coaches",
+     "he coach",
+     "he coaching"
+    ],
+    "answer": 0,
+    "why": "مع he الفعل بياخد s/es."
+   },
+   {
+    "q": "«بنتدرب مرتين في الأسبوع» =؟",
+    "options": [
+     "We train twice a week.",
+     "We training twice a week.",
+     "We trains twice a week."
+    ],
+    "answer": 0,
+    "why": "we + فعل مجرد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "coach",
+     "back": "يدرّب"
+    },
+    {
+     "front": "train",
+     "back": "يتدرب"
+    },
+    {
+     "front": "play",
+     "back": "يلعب"
+    },
+    {
+     "front": "work",
+     "back": "يشتغل"
+    },
+    {
+     "front": "teach",
+     "back": "يعلّم"
+    },
+    {
+     "front": "watch",
+     "back": "يتفرج"
+    },
+    {
+     "front": "usually",
+     "back": "عادة"
+    },
+    {
+     "front": "twice",
+     "back": "مرتين"
+    }
+   ],
+   "prev": [
+    "U1-3-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "جملة واحدة: I coach.",
+   "bullets": [
+    "I coach · he coaches"
+   ],
+   "examples": [
+    {
+     "e": "I coach every day.",
+     "a": "بدرّب كل يوم."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "They play on Saturday.",
+    "a": "بيلعبوا السبت."
    }
   ]
  }
