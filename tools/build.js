@@ -139,6 +139,11 @@ if (require.main === module) {
   const C = buildCurriculum();
   const specs = loadSpecs();
   const r = buildLessons(C, specs);
+  /* بصمة نسخة جديدة على ملفات JS/CSS عشان الكاش ما يمنعش التحديث */
+  const stamp = new Date().toISOString().replace(/[-:TZ.]/g, "").slice(0, 12);
+  const idxPath = D("index.html");
+  let idx = fs.readFileSync(idxPath, "utf8").replace(/\?v=\d+/g, "?v=" + stamp);
+  fs.writeFileSync(idxPath, idx);
   console.log("curriculum: stages", C.stages.length, "units", C.units.length, "lessons", C.order.length);
   console.log("lessons written:", r.count, r.unknown.length ? "UNKNOWN: " + r.unknown.join(",") : "");
 }
