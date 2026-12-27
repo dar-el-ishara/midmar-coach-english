@@ -1,4 +1,4 @@
-/* دروس a1 — 35 درسًا مكتوبًا */
+/* دروس a1 — 40 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -10569,6 +10569,1507 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Of course, no problem.",
     "a": "طبعًا، مفيش مشكلة."
+   }
+  ]
+ },
+ "U1-4-L06": {
+  "id": "U1-4-L06",
+  "titleEn": "Question words",
+  "goal": "تسأل بـ who / what / where / when صح.",
+  "minutes": 20,
+  "explain": [
+   "who = مين (شخص) · what = إيه (حاجة) · where = فين (مكان) · when = إمتى (وقت).",
+   "الترتيب: كلمة السؤال + is/are/do + الباقي: Where is the pitch? When is training?",
+   "ده أهم 4 كلمات في أي محادثة شغل."
+  ],
+  "words": [
+   {
+    "en": "who",
+    "ar": "مين",
+    "pron": "هو",
+    "pos": "أداة سؤال",
+    "ipa": "",
+    "ex": {
+     "e": "Who is the captain?",
+     "a": "مين الكابتن؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "what",
+    "ar": "إيه",
+    "pron": "وات",
+    "pos": "أداة سؤال",
+    "ipa": "",
+    "ex": {
+     "e": "What is this?",
+     "a": "ده إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "where",
+    "ar": "فين",
+    "pron": "وير",
+    "pos": "أداة سؤال",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the ball?",
+     "a": "فين الكورة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "when",
+    "ar": "إمتى",
+    "pron": "وين",
+    "pos": "أداة سؤال",
+    "ipa": "",
+    "ex": {
+     "e": "When is training?",
+     "a": "التدريب إمتى؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "why",
+    "ar": "ليه",
+    "pron": "واي",
+    "pos": "أداة سؤال",
+    "ipa": "",
+    "ex": {
+     "e": "Why did you stop?",
+     "a": "ليه وقفت؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "how",
+    "ar": "إزاي",
+    "pron": "هاو",
+    "pos": "أداة سؤال",
+    "ipa": "",
+    "ex": {
+     "e": "How do you spell it?",
+     "a": "بتهجيه إزاي؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "كلمة السؤال الأول",
+   "body": "Who (شخص) · What (حاجة) · Where (مكان) · When (وقت) · Why (سبب) · How (طريقة).",
+   "examples": [
+    {
+     "e": "Where is the pitch?",
+     "a": "فين الملعب؟"
+    },
+    {
+     "e": "When is the match?",
+     "a": "المباراة إمتى؟"
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Where is the station?",
+     "a": "فين المحطة؟"
+    },
+    {
+     "e": "When is the bus?",
+     "a": "الأتوبيس إمتى؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Who is the captain?",
+     "a": "مين الكابتن؟"
+    },
+    {
+     "e": "Why did you stop?",
+     "a": "ليه وقفت؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 أسئلة بكلمات مختلفة",
+    "model": "Who is the coach? What is this? Where is the ball? When is training?"
+   },
+   {
+    "type": "say",
+    "prompt": "اسأل 4 أسئلة عن الملعب",
+    "model": "Where is the goal? Who is the goalkeeper? When is the match? What is the plan?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «who»؟",
+    "options": [
+     "مين",
+     "إيه",
+     "فين",
+     "إمتى"
+    ],
+    "answer": 0,
+    "why": "who = مين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إيه» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "who",
+     "what",
+     "where",
+     "when"
+    ],
+    "answer": 1,
+    "why": "إيه = what"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "Who",
+     "the",
+     "captain?"
+    ],
+    "answer": "Who is the captain?",
+    "ar": "مين الكابتن؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Who is the captain?» — إيه اللي بيطلبه؟",
+    "options": [
+     "فين",
+     "إمتى",
+     "مين الكابتن؟",
+     "فين المحطة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مين الكابتن؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «فين» — تقول إيه في الملعب؟",
+    "options": [
+     "who",
+     "what",
+     "when",
+     "where"
+    ],
+    "answer": 3,
+    "why": "فين = where"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مين» =؟",
+    "options": [
+     "who",
+     "what",
+     "where"
+    ],
+    "answer": 0,
+    "why": "who = مين."
+   },
+   {
+    "q": "«إمتى» =؟",
+    "options": [
+     "when",
+     "where",
+     "why"
+    ],
+    "answer": 0,
+    "why": "when = إمتى."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "who",
+     "back": "مين"
+    },
+    {
+     "front": "what",
+     "back": "إيه"
+    },
+    {
+     "front": "where",
+     "back": "فين"
+    },
+    {
+     "front": "when",
+     "back": "إمتى"
+    },
+    {
+     "front": "why",
+     "back": "ليه"
+    },
+    {
+     "front": "how",
+     "back": "إزاي"
+    }
+   ],
+   "prev": [
+    "U1-4-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: who / what / where.",
+   "bullets": [
+    "مين · إيه · فين"
+   ],
+   "examples": [
+    {
+     "e": "Where is the ball?",
+     "a": "فين الكورة؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Why did you stop?",
+    "a": "ليه وقفت؟"
+   }
+  ]
+ },
+ "U1-4-L07": {
+  "id": "U1-4-L07",
+  "titleEn": "Daily life: pharmacy and doctor",
+  "goal": "تشرح وجعك في الصيدلية أو عند الدكتور بالإنجليزي.",
+  "minutes": 20,
+  "explain": [
+   "الصيدلية: pharmacy أو chemist. الدكتور: doctor.",
+   "الجمل المهمة: I have a headache. / My knee hurts. / I need medicine.",
+   "دي جمل بسيطة لكنها بتنقذك في أي سفر."
+  ],
+  "words": [
+   {
+    "en": "pharmacy",
+    "ar": "صيدلية",
+    "pron": "فارمسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the pharmacy?",
+     "a": "فين الصيدلية؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "doctor",
+    "ar": "دكتور",
+    "pron": "داكتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need a doctor.",
+     "a": "محتاج دكتور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "medicine",
+    "ar": "دوا",
+    "pron": "مِدِسِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need medicine.",
+     "a": "محتاج دوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "headache",
+    "ar": "صداع",
+    "pron": "هيديك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have a headache.",
+     "a": "عندي صداع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fever",
+    "ar": "سخونية",
+    "pron": "فيڤر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He has a fever.",
+     "a": "عنده سخونية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pain",
+    "ar": "وجع",
+    "pron": "پين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have pain here.",
+     "a": "عندي وجع هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "appointment",
+    "ar": "ميعاد",
+    "pron": "أپوينتمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have an appointment.",
+     "a": "عندي ميعاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "emergency",
+    "ar": "طوارئ",
+    "pron": "إميرجنسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It is an emergency.",
+     "a": "دي حالة طوارئ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hurt",
+    "ar": "يوجع",
+    "pron": "هيرت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My back hurts.",
+     "a": "ضهري بيوجعني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest",
+    "ar": "راحة",
+    "pron": "رِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "You need rest.",
+     "a": "محتاج راحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sleep",
+    "ar": "ينام",
+    "pron": "سليپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sleep early.",
+     "a": "نام بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "healthy",
+    "ar": "صحي",
+    "pron": "هيلثي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Eat healthy food.",
+     "a": "كل أكل صحي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a headache.",
+     "a": "عندي صداع."
+    },
+    {
+     "e": "Where is the pharmacy?",
+     "a": "فين الصيدلية؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "My knee hurts, I need a rest.",
+     "a": "ركبتي بتوجعني، محتاج راحة."
+    },
+    {
+     "e": "The player has a fever.",
+     "a": "اللاعب عنده سخونية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اشرح وجعك في 3 جمل",
+    "model": "My knee hurts. I have pain here. I need medicine."
+   },
+   {
+    "type": "say",
+    "prompt": "اطلب دكتور بجملتين",
+    "model": "I need a doctor, please. It is an emergency."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «pharmacy»؟",
+    "options": [
+     "صيدلية",
+     "دكتور",
+     "دوا",
+     "صداع"
+    ],
+    "answer": 0,
+    "why": "pharmacy = صيدلية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «دكتور» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "pharmacy",
+     "doctor",
+     "medicine",
+     "headache"
+    ],
+    "answer": 1,
+    "why": "دكتور = doctor"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "My",
+     "knee",
+     "need",
+     "rest.",
+     "hurts,"
+    ],
+    "answer": "My knee hurts, I need a rest.",
+    "ar": "ركبتي بتوجعني، محتاج راحة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «My knee hurts, I need a rest.» — إيه اللي بيطلبه؟",
+    "options": [
+     "دوا",
+     "صداع",
+     "ركبتي بتوجعني، محتاج راحة.",
+     "عندي صداع."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ركبتي بتوجعني، محتاج راحة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «دوا» — تقول إيه في الملعب؟",
+    "options": [
+     "pharmacy",
+     "doctor",
+     "headache",
+     "medicine"
+    ],
+    "answer": 3,
+    "why": "دوا = medicine"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«عندي صداع» =؟",
+    "options": [
+     "I have a headache.",
+     "I am headache.",
+     "My head is headache."
+    ],
+    "answer": 0,
+    "why": "I have a headache."
+   },
+   {
+    "q": "medicine معناها؟",
+    "options": [
+     "دوا",
+     "دكتور",
+     "ميعاد"
+    ],
+    "answer": 0,
+    "why": "medicine = دوا."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "pharmacy",
+     "back": "صيدلية"
+    },
+    {
+     "front": "doctor",
+     "back": "دكتور"
+    },
+    {
+     "front": "medicine",
+     "back": "دوا"
+    },
+    {
+     "front": "headache",
+     "back": "صداع"
+    },
+    {
+     "front": "fever",
+     "back": "سخونية"
+    },
+    {
+     "front": "pain",
+     "back": "وجع"
+    },
+    {
+     "front": "appointment",
+     "back": "ميعاد"
+    },
+    {
+     "front": "emergency",
+     "back": "طوارئ"
+    }
+   ],
+   "prev": [
+    "U1-4-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: pain, medicine, doctor.",
+   "bullets": [
+    "My back hurts. I need medicine. I need a doctor."
+   ],
+   "examples": [
+    {
+     "e": "I need a doctor.",
+     "a": "محتاج دكتور."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "You need rest.",
+    "a": "محتاج راحة."
+   }
+  ]
+ },
+ "U1-4-L08": {
+  "id": "U1-4-L08",
+  "titleEn": "Directions and position",
+  "goal": "توصف المكان والاتجاه: next to, behind, in front of, left, right.",
+  "minutes": 20,
+  "explain": [
+   "الاتجاهات: turn left, turn right, go straight, next to, behind, in front of.",
+   "في الملعب: «The winger is next to the striker.»",
+   "دي كلمات بتستخدمها في التحليل وفي الحياة."
+  ],
+  "words": [
+   {
+    "en": "turn left",
+    "ar": "لُف شمال",
+    "pron": "تورن ليفت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Turn left at the corner.",
+     "a": "لُف شمال عند الركن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "turn right",
+    "ar": "لُف يمين",
+    "pron": "تورن رايت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Turn right, please.",
+     "a": "لُف يمين لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "straight",
+    "ar": "على طول",
+    "pron": "ستريت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Go straight.",
+     "a": "روح على طول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next to",
+    "ar": "جنب",
+    "pron": "نيكست تو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The winger is next to him.",
+     "a": "الجناح جنبه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "behind",
+    "ar": "ورا",
+    "pron": "بِهايند",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He is behind the defence.",
+     "a": "هو ورا الدفاع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in front of",
+    "ar": "قدام",
+    "pron": "إن فرونت أوف",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Stand in front of the goal.",
+     "a": "قف قدام المرمى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "between",
+    "ar": "بين",
+    "pron": "بتويين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Between the lines.",
+     "a": "بين الخطوط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "near",
+    "ar": "قريب",
+    "pron": "نير",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Near the box.",
+     "a": "قريب من منطقة الجزاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "far",
+    "ar": "بعيد",
+    "pron": "فار",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The winger is far.",
+     "a": "الجناح بعيد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inside",
+    "ar": "جوه",
+    "pron": "إنسايد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Inside the box.",
+     "a": "جوه منطقة الجزاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "outside",
+    "ar": "بره",
+    "pron": "آوتسايد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Outside the box.",
+     "a": "بره منطقة الجزاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "over",
+    "ar": "فوق",
+    "pron": "أوڤر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The ball is over the bar.",
+     "a": "الكورة فوق العارضة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Turn left, then straight.",
+     "a": "لُف شمال، وبعدها على طول."
+    },
+    {
+     "e": "The pharmacy is next to the bank.",
+     "a": "الصيدلية جنب البنك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Stand in front of the goal.",
+     "a": "قف قدام المرمى."
+    },
+    {
+     "e": "Play between the lines.",
+     "a": "العب بين الخطوط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اوصف مكان لاعب في جملتين",
+    "model": "The winger is next to the striker. The defender is behind him."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح اتجاهات من الأكاديمية للملعب",
+    "model": "Turn left, go straight, the pitch is next to the club."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «turn left»؟",
+    "options": [
+     "لُف شمال",
+     "لُف يمين",
+     "على طول",
+     "جنب"
+    ],
+    "answer": 0,
+    "why": "turn left = لُف شمال"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «لُف يمين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "turn left",
+     "turn right",
+     "straight",
+     "next to"
+    ],
+    "answer": 1,
+    "why": "لُف يمين = turn right"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "in",
+     "of",
+     "the",
+     "Stand",
+     "front",
+     "goal."
+    ],
+    "answer": "Stand in front of the goal.",
+    "ar": "قف قدام المرمى."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Stand in front of the goal.» — إيه اللي بيطلبه؟",
+    "options": [
+     "على طول",
+     "جنب",
+     "قف قدام المرمى.",
+     "لُف شمال، وبعدها على طول."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قف قدام المرمى."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «على طول» — تقول إيه في الملعب؟",
+    "options": [
+     "turn left",
+     "turn right",
+     "next to",
+     "straight"
+    ],
+    "answer": 3,
+    "why": "على طول = straight"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«جنب» =؟",
+    "options": [
+     "next to",
+     "behind",
+     "inside"
+    ],
+    "answer": 0,
+    "why": "next to = جنب."
+   },
+   {
+    "q": "«بين الخطوط» =؟",
+    "options": [
+     "between the lines",
+     "behind the lines",
+     "over the lines"
+    ],
+    "answer": 0,
+    "why": "between = بين."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "turn left",
+     "back": "لُف شمال"
+    },
+    {
+     "front": "turn right",
+     "back": "لُف يمين"
+    },
+    {
+     "front": "straight",
+     "back": "على طول"
+    },
+    {
+     "front": "next to",
+     "back": "جنب"
+    },
+    {
+     "front": "behind",
+     "back": "ورا"
+    },
+    {
+     "front": "in front of",
+     "back": "قدام"
+    },
+    {
+     "front": "between",
+     "back": "بين"
+    },
+    {
+     "front": "near",
+     "back": "قريب"
+    }
+   ],
+   "prev": [
+    "U1-4-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: left, right, next to.",
+   "bullets": [
+    "شمال · يمين · جنب"
+   ],
+   "examples": [
+    {
+     "e": "Turn left.",
+     "a": "لُف شمال."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Inside the box.",
+    "a": "جوه منطقة الجزاء."
+   }
+  ]
+ },
+ "U1-4-L09": {
+  "id": "U1-4-L09",
+  "titleEn": "Listening: meeting the staff",
+  "goal": "تسمع تعريف بجهاز فني وتطلع الأسماء والوظايف.",
+  "minutes": 20,
+  "explain": [
+   "التعريف في الجهاز الفني: «This is Ali, my assistant.» «He is the physio.»",
+   "خد بالك من: الاسم، الوظيفة، ومين بيشتغل مع مين.",
+   "ده اللي هتعمله في أول اجتماع جهاز."
+  ],
+  "words": [
+   {
+    "en": "meet",
+    "ar": "يقابل",
+    "pron": "ميت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Nice to meet you.",
+     "a": "فرصة سعيدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "staff",
+    "ar": "جهاز فني",
+    "pron": "ستاف",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "This is the staff.",
+     "a": "ده الجهاز الفني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "works with",
+    "ar": "بيشتغل مع",
+    "pron": "ووركس ويذ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He works with the under-12.",
+     "a": "بيشتغل مع تحت 12"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "new",
+    "ar": "جديد",
+    "pron": "نيو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He is new here.",
+     "a": "هو جديد هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "team",
+    "ar": "فريق",
+    "pron": "تيم",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "This is my team.",
+     "a": "ده فريقي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "welcome",
+    "ar": "أهلاً",
+    "pron": "ويلكَم",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Welcome to the academy.",
+     "a": "أهلاً بيك في الأكاديمية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Nice to meet you.",
+     "a": "فرصة سعيدة."
+    },
+    {
+     "e": "Welcome!",
+     "a": "أهلاً!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "This is Ali, my assistant.",
+     "a": "ده علي، مساعدي."
+    },
+    {
+     "e": "He works with the under-12.",
+     "a": "بيشتغل مع تحت 12."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "عرّف زميلك في جملتين",
+    "model": "This is Ali. He is my assistant."
+   },
+   {
+    "type": "say",
+    "prompt": "عرّف جهازك الفني",
+    "model": "This is the staff. Ali is my assistant. Omar is the physio."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «meet»؟",
+    "options": [
+     "يقابل",
+     "جهاز فني",
+     "بيشتغل مع",
+     "جديد"
+    ],
+    "answer": 0,
+    "why": "meet = يقابل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «جهاز فني» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "meet",
+     "staff",
+     "works with",
+     "new"
+    ],
+    "answer": 1,
+    "why": "جهاز فني = staff"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "my",
+     "This",
+     "Ali,",
+     "assistant."
+    ],
+    "answer": "This is Ali, my assistant.",
+    "ar": "ده علي، مساعدي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «This is Ali, my assistant.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بيشتغل مع",
+     "جديد",
+     "ده علي، مساعدي.",
+     "فرصة سعيدة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ده علي، مساعدي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بيشتغل مع» — تقول إيه في الملعب؟",
+    "options": [
+     "meet",
+     "staff",
+     "new",
+     "works with"
+    ],
+    "answer": 3,
+    "why": "بيشتغل مع = works with"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«ده علي، مساعدي» =؟",
+    "options": [
+     "This is Ali, my assistant.",
+     "This Ali my assistant.",
+     "Ali is this my assistant."
+    ],
+    "answer": 0,
+    "why": "This is + الاسم."
+   },
+   {
+    "q": "works with معناها؟",
+    "options": [
+     "بيشتغل مع",
+     "بيلعب مع",
+     "بيسكن مع"
+    ],
+    "answer": 0,
+    "why": "works with = بيشتغل مع."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "meet",
+     "back": "يقابل"
+    },
+    {
+     "front": "staff",
+     "back": "جهاز فني"
+    },
+    {
+     "front": "works with",
+     "back": "بيشتغل مع"
+    },
+    {
+     "front": "new",
+     "back": "جديد"
+    },
+    {
+     "front": "team",
+     "back": "فريق"
+    },
+    {
+     "front": "welcome",
+     "back": "أهلاً"
+    }
+   ],
+   "prev": [
+    "U1-4-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "جملة واحدة: This is Ali.",
+   "bullets": [
+    "This is + اسم"
+   ],
+   "examples": [
+    {
+     "e": "This is Omar.",
+     "a": "ده عمر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Welcome to the academy.",
+    "a": "أهلاً بيك في الأكاديمية."
+   }
+  ]
+ },
+ "U1-4-L10": {
+  "id": "U1-4-L10",
+  "titleEn": "Review and test 2",
+  "goal": "مراجعة الوحدة واختبار: الوظايف، العمر، الملكية، الجمع، الطلب، الأسئلة، الصحة، الاتجاهات.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي خلّت الكلام عن الأكاديمية ممكن: مين فيها، أعمار اللاعيبة، وإزاي تطلب حاجة.",
+   "الاختبار بيقيس الفهم والاستخدام مش الحفظ."
+  ],
+  "words": [
+   {
+    "en": "staff meeting",
+    "ar": "اجتماع الجهاز",
+    "pron": "ستاف ميتينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is staff meeting.",
+     "a": "اجتماع الجهاز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "ريبورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is report.",
+     "a": "تقرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "note",
+    "ar": "ملاحظة",
+    "pron": "نوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is note.",
+     "a": "ملاحظة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "list",
+    "ar": "قائمة",
+    "pron": "ليست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is list.",
+     "a": "قائمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is ready.",
+     "a": "جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next week",
+    "ar": "الأسبوع الجاي",
+    "pron": "نيكست ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is next week.",
+     "a": "الأسبوع الجاي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a list.",
+     "a": "عندي قائمة."
+    },
+    {
+     "e": "See you next week.",
+     "a": "أشوفك الأسبوع الجاي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Staff meeting at five.",
+     "a": "اجتماع الجهاز الساعة خمسة."
+    },
+    {
+     "e": "Write a short report.",
+     "a": "اكتب تقرير قصير."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن الأكاديمية",
+    "model": "Our academy has two pitches. The head coach is Ali. The physio works with the under-12. The staff meeting is at five."
+   },
+   {
+    "type": "say",
+    "prompt": "عرّف أكاديميتك بصوت عالي",
+    "model": "This is our academy. We have two teams. Our coach is Ali."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «staff meeting»؟",
+    "options": [
+     "اجتماع الجهاز",
+     "تقرير",
+     "ملاحظة",
+     "قائمة"
+    ],
+    "answer": 0,
+    "why": "staff meeting = اجتماع الجهاز"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تقرير» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "staff meeting",
+     "report",
+     "note",
+     "list"
+    ],
+    "answer": 1,
+    "why": "تقرير = report"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "at",
+     "Staff",
+     "five.",
+     "meeting"
+    ],
+    "answer": "Staff meeting at five.",
+    "ar": "اجتماع الجهاز الساعة خمسة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Staff meeting at five.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ملاحظة",
+     "قائمة",
+     "اجتماع الجهاز الساعة خمسة.",
+     "عندي قائمة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اجتماع الجهاز الساعة خمسة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ملاحظة» — تقول إيه في الملعب؟",
+    "options": [
+     "staff meeting",
+     "report",
+     "list",
+     "note"
+    ],
+    "answer": 3,
+    "why": "ملاحظة = note"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مين المدرب؟» =؟",
+    "options": [
+     "Who is the coach?",
+     "Where is the coach?",
+     "What is the coach?"
+    ],
+    "answer": 0,
+    "why": "who = مين."
+   },
+   {
+    "q": "«ممكن آخد الملعب؟» =؟",
+    "options": [
+     "Can I have the pitch?",
+     "Can I go the pitch?",
+     "I have pitch?"
+    ],
+    "answer": 0,
+    "why": "Can I have = ممكن آخد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "staff meeting",
+     "back": "اجتماع الجهاز"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    },
+    {
+     "front": "note",
+     "back": "ملاحظة"
+    },
+    {
+     "front": "list",
+     "back": "قائمة"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "next week",
+     "back": "الأسبوع الجاي"
+    }
+   ],
+   "prev": [
+    "U1-4-L01",
+    "U1-4-L02",
+    "U1-4-L03",
+    "U1-4-L04",
+    "U1-4-L05",
+    "U1-4-L06",
+    "U1-4-L07",
+    "U1-4-L08",
+    "U1-4-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 5 حاجات.",
+   "bullets": [
+    "Who is…? · How old is…? · his team · children · Can I have…?"
+   ],
+   "examples": [
+    {
+     "e": "Who is the coach?",
+     "a": "مين المدرب؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The staff meeting is at five.",
+    "a": "اجتماع الجهاز الساعة خمسة."
    }
   ]
  }
