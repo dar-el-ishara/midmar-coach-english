@@ -1,4 +1,4 @@
-/* دروس a1 — 75 درسًا مكتوبًا */
+/* دروس a1 — 80 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -22343,6 +22343,1448 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Control it softly.",
     "a": "تحكم فيها بهدوء."
+   }
+  ]
+ },
+ "U2-3-L06": {
+  "id": "U2-3-L06",
+  "titleEn": "One-word technical correction",
+  "goal": "تصحّح غلط فني بكلمة واحدة تفهم على طول.",
+  "minutes": 20,
+  "explain": [
+   "في الملعب التصحيح السريع بكلمة: «Inside!» «Laces!» «Earlier!»",
+   "الكلمة بتشير للتصحيح مش للغلط: اللاعب فاهم.",
+   "بعدها كلمة تشجيع: «Good, again!»"
+  ],
+  "words": [
+   {
+    "en": "inside",
+    "ar": "بالباطن",
+    "pron": "إنسايد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Inside!",
+     "a": "بالباطن!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "laces",
+    "ar": "بوش القدم",
+    "pron": "ليسز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Laces!",
+     "a": "بوش القدم!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "earlier",
+    "ar": "بدري",
+    "pron": "إيرليَر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Earlier!",
+     "a": "بدري!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wider",
+    "ar": "أوسع",
+    "pron": "وايدر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Wider!",
+     "a": "أوسع!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "higher",
+    "ar": "أعلى",
+    "pron": "هايَر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Higher!",
+     "a": "أعلى!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "again",
+    "ar": "تاني",
+    "pron": "أجين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Again!",
+     "a": "تاني!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "good",
+    "ar": "كويس",
+    "pron": "جود",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Good!",
+     "a": "كويس!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "better",
+    "ar": "أحسن",
+    "pron": "بيتر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Better!",
+     "a": "أحسن!"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Better!",
+     "a": "أحسن!"
+    },
+    {
+     "e": "Again, please.",
+     "a": "تاني لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Inside! Good, again!",
+     "a": "بالباطن! كويس، تاني!"
+    },
+    {
+     "e": "Wider! Earlier!",
+     "a": "أوسع! بدري!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "صحّح 5 أخطاء بكلمة واحدة",
+    "model": "Inside! Laces! Earlier! Wider! Higher!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 3 كلمات تصحيح",
+    "model": "Inside! Laces! Earlier!"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «inside»؟",
+    "options": [
+     "بالباطن",
+     "بوش القدم",
+     "بدري",
+     "أوسع"
+    ],
+    "answer": 0,
+    "why": "inside = بالباطن"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بوش القدم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "inside",
+     "laces",
+     "earlier",
+     "wider"
+    ],
+    "answer": 1,
+    "why": "بوش القدم = laces"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Good,",
+     "again!",
+     "Inside!"
+    ],
+    "answer": "Inside! Good, again!",
+    "ar": "بالباطن! كويس، تاني!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Inside! Good, again!» — إيه اللي بيطلبه؟",
+    "options": [
+     "بدري",
+     "أوسع",
+     "بالباطن! كويس، تاني!",
+     "أحسن!"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بالباطن! كويس، تاني!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بدري» — تقول إيه في الملعب؟",
+    "options": [
+     "inside",
+     "laces",
+     "wider",
+     "earlier"
+    ],
+    "answer": 3,
+    "why": "بدري = earlier"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أسرع تصحيح في الملعب؟",
+    "options": [
+     "كلمة واحدة",
+     "جملة طويلة",
+     "شرح بالعربي"
+    ],
+    "answer": 0,
+    "why": "الكلمة الواحدة بتوصل أسرع."
+   },
+   {
+    "q": "«بدري» =؟",
+    "options": [
+     "earlier",
+     "later",
+     "wider"
+    ],
+    "answer": 0,
+    "why": "earlier = بدري."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "inside",
+     "back": "بالباطن"
+    },
+    {
+     "front": "laces",
+     "back": "بوش القدم"
+    },
+    {
+     "front": "earlier",
+     "back": "بدري"
+    },
+    {
+     "front": "wider",
+     "back": "أوسع"
+    },
+    {
+     "front": "higher",
+     "back": "أعلى"
+    },
+    {
+     "front": "again",
+     "back": "تاني"
+    },
+    {
+     "front": "good",
+     "back": "كويس"
+    },
+    {
+     "front": "better",
+     "back": "أحسن"
+    }
+   ],
+   "prev": [
+    "U2-3-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: inside / again.",
+   "bullets": [
+    "بالباطن · تاني"
+   ],
+   "examples": [
+    {
+     "e": "Inside!",
+     "a": "بالباطن!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Better!",
+    "a": "أحسن!"
+   }
+  ]
+ },
+ "U2-3-L07": {
+  "id": "U2-3-L07",
+  "titleEn": "Daily life: hotel and booking",
+  "goal": "تحجز فندق وتتكلم مع الاستقبال.",
+  "minutes": 20,
+  "explain": [
+   "الحجز: I have a booking. / A room for two nights, please.",
+   "الاستقبال: check in, check out, key, breakfast.",
+   "أسئلة: Is breakfast included? / What time is check-out?"
+  ],
+  "words": [
+   {
+    "en": "hotel",
+    "ar": "فندق",
+    "pron": "هوتيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The hotel is near.",
+     "a": "الفندق قريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "booking",
+    "ar": "حجز",
+    "pron": "بوكينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have a booking.",
+     "a": "عندي حجز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "room",
+    "ar": "أوضة",
+    "pron": "روم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A room for two.",
+     "a": "أوضة لاتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "night",
+    "ar": "ليلة",
+    "pron": "نايت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two nights.",
+     "a": "ليلتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "check in",
+    "ar": "تسجيل دخول",
+    "pron": "تشيك إن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check in at two.",
+     "a": "الدخول الساعة اتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "check out",
+    "ar": "تسجيل خروج",
+    "pron": "تشيك آوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check out at eleven.",
+     "a": "الخروج الساعة حداشر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "key",
+    "ar": "مفتاح",
+    "pron": "كي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The key, please.",
+     "a": "المفتاح لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "breakfast",
+    "ar": "فطار",
+    "pron": "بريكفست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is breakfast included?",
+     "a": "الفطار شامل؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "included",
+    "ar": "شامل",
+    "pron": "إنكلودد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Breakfast is included.",
+     "a": "الفطار شامل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lift",
+    "ar": "أسانسير",
+    "pron": "ليفت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the lift?",
+     "a": "فين الأسانسير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "floor",
+    "ar": "دور",
+    "pron": "فلور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Second floor.",
+     "a": "الدور التاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reservation",
+    "ar": "حجز مسبق",
+    "pron": "ريزيرڤيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A reservation for Ali.",
+     "a": "حجز باسم علي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a booking for two nights.",
+     "a": "عندي حجز لليلتين."
+    },
+    {
+     "e": "Is breakfast included?",
+     "a": "الفطار شامل؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The team hotel is near the pitch.",
+     "a": "فندق الفريق قريب من الملعب."
+    },
+    {
+     "e": "Check-out before training.",
+     "a": "الخروج قبل التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "احجز أوضة لليلتين",
+    "model": "I have a booking. A room for two nights, please."
+   },
+   {
+    "type": "say",
+    "prompt": "اسأل عن الفطار والوقت",
+    "model": "Is breakfast included? What time is check-out?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «hotel»؟",
+    "options": [
+     "فندق",
+     "حجز",
+     "أوضة",
+     "ليلة"
+    ],
+    "answer": 0,
+    "why": "hotel = فندق"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حجز» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "hotel",
+     "booking",
+     "room",
+     "night"
+    ],
+    "answer": 1,
+    "why": "حجز = booking"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "the",
+     "team",
+     "near",
+     "hotel",
+     "pitch."
+    ],
+    "answer": "The team hotel is near the pitch.",
+    "ar": "فندق الفريق قريب من الملعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The team hotel is near the pitch.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أوضة",
+     "ليلة",
+     "فندق الفريق قريب من الملعب.",
+     "عندي حجز لليلتين."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: فندق الفريق قريب من الملعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أوضة» — تقول إيه في الملعب؟",
+    "options": [
+     "hotel",
+     "booking",
+     "night",
+     "room"
+    ],
+    "answer": 3,
+    "why": "أوضة = room"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«الفطار شامل؟» =؟",
+    "options": [
+     "Is breakfast included?",
+     "Is breakfast free?",
+     "Breakfast is?"
+    ],
+    "answer": 0,
+    "why": "included = شامل."
+   },
+   {
+    "q": "check out معناها؟",
+    "options": [
+     "تسجيل خروج",
+     "تسجيل دخول",
+     "حجز"
+    ],
+    "answer": 0,
+    "why": "check out = الخروج."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "hotel",
+     "back": "فندق"
+    },
+    {
+     "front": "booking",
+     "back": "حجز"
+    },
+    {
+     "front": "room",
+     "back": "أوضة"
+    },
+    {
+     "front": "night",
+     "back": "ليلة"
+    },
+    {
+     "front": "check in",
+     "back": "تسجيل دخول"
+    },
+    {
+     "front": "check out",
+     "back": "تسجيل خروج"
+    },
+    {
+     "front": "key",
+     "back": "مفتاح"
+    },
+    {
+     "front": "breakfast",
+     "back": "فطار"
+    }
+   ],
+   "prev": [
+    "U2-3-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: room, booking, key.",
+   "bullets": [
+    "أوضة · حجز · مفتاح"
+   ],
+   "examples": [
+    {
+     "e": "I have a booking.",
+     "a": "عندي حجز."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A room for two nights.",
+    "a": "أوضة لليلتين."
+   }
+  ]
+ },
+ "U2-3-L08": {
+  "id": "U2-3-L08",
+  "titleEn": "Listening: a coach teaching passing",
+  "goal": "تسمع مدرب بيشرح تمرير وتطلع التعليمات الأساسية.",
+  "minutes": 20,
+  "explain": [
+   "الشرح بيتكرر بصيغ مختلفة: «Pass with your inside foot» / «Inside foot, please».",
+   "خد بالك من التصحيح: «Not your toe!» «Inside!»",
+   "ده اللي هتعمله في التمرين بالظبط."
+  ],
+  "words": [
+   {
+    "en": "explain",
+    "ar": "يشرح",
+    "pron": "إكسپلين",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Explain the drill.",
+     "a": "اشرح التمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "show",
+    "ar": "يوضّح",
+    "pron": "شو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Show me, please.",
+     "a": "وريني لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "demonstrate",
+    "ar": "يوضّح بالعمل",
+    "pron": "دِمونستريت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I will demonstrate.",
+     "a": "هوضّح بالعمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "correct",
+    "ar": "يصحح",
+    "pron": "كوركت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Correct the foot.",
+     "a": "صحّح القدم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "repeat",
+    "ar": "يكرر",
+    "pron": "ريپيت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Repeat after me.",
+     "a": "كرر ورايا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "watch",
+    "ar": "يراقب",
+    "pron": "واتش",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Watch my feet.",
+     "a": "بص على قدمي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Show me, please.",
+     "a": "وريني لو سمحت."
+    },
+    {
+     "e": "Watch this.",
+     "a": "بص على ده."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Watch my feet, then repeat.",
+     "a": "بص على قدمي، وبعدها كرر."
+    },
+    {
+     "e": "I will demonstrate first.",
+     "a": "هوضّح بالعمل الأول."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 خطوات لشرح مهارة",
+    "model": "Watch me. Repeat after me. Correct the foot."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرير بالعمل",
+    "model": "Watch my feet. Pass with your inside foot. Repeat after me."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «explain»؟",
+    "options": [
+     "يشرح",
+     "يوضّح",
+     "يوضّح بالعمل",
+     "يصحح"
+    ],
+    "answer": 0,
+    "why": "explain = يشرح"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يوضّح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "explain",
+     "show",
+     "demonstrate",
+     "correct"
+    ],
+    "answer": 1,
+    "why": "يوضّح = show"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "my",
+     "then",
+     "Watch",
+     "feet,",
+     "repeat."
+    ],
+    "answer": "Watch my feet, then repeat.",
+    "ar": "بص على قدمي، وبعدها كرر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Watch my feet, then repeat.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يوضّح بالعمل",
+     "يصحح",
+     "بص على قدمي، وبعدها كرر.",
+     "وريني لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بص على قدمي، وبعدها كرر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يوضّح بالعمل» — تقول إيه في الملعب؟",
+    "options": [
+     "explain",
+     "show",
+     "correct",
+     "demonstrate"
+    ],
+    "answer": 3,
+    "why": "يوضّح بالعمل = demonstrate"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "demonstrate معناها؟",
+    "options": [
+     "يوضّح بالعمل",
+     "يشرح بالكلام",
+     "يصحح"
+    ],
+    "answer": 0,
+    "why": "demonstrate = يعملها قدامك."
+   },
+   {
+    "q": "«كرر ورايا» =؟",
+    "options": [
+     "Repeat after me.",
+     "Repeat me.",
+     "Repeat to me."
+    ],
+    "answer": 0,
+    "why": "repeat after me."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "explain",
+     "back": "يشرح"
+    },
+    {
+     "front": "show",
+     "back": "يوضّح"
+    },
+    {
+     "front": "demonstrate",
+     "back": "يوضّح بالعمل"
+    },
+    {
+     "front": "correct",
+     "back": "يصحح"
+    },
+    {
+     "front": "repeat",
+     "back": "يكرر"
+    },
+    {
+     "front": "watch",
+     "back": "يراقب"
+    }
+   ],
+   "prev": [
+    "U2-3-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين.",
+   "bullets": [
+    "Watch me. Repeat after me."
+   ],
+   "examples": [
+    {
+     "e": "Watch me.",
+     "a": "بص عليّ."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Correct the foot.",
+    "a": "صحّح القدم."
+   }
+  ]
+ },
+ "U2-3-L09": {
+  "id": "U2-3-L09",
+  "titleEn": "Writing: five sentences on a passing drill",
+  "goal": "تكتب 5 جمل عن تمرين تمرير بشكل كامل.",
+  "minutes": 22,
+  "explain": [
+   "الهيكل: الهدف → التنظيم → الخطوات → التصحيح → الوقت.",
+   "استخدم المصطلحات: inside foot, control, one-two.",
+   "دي مسودة خطة حصة حقيقية."
+  ],
+  "words": [
+   {
+    "en": "aim",
+    "ar": "هدف",
+    "pron": "إيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The aim is passing.",
+     "a": "الهدف التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "organisation",
+    "ar": "تنظيم",
+    "pron": "أورجنايزيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Organisation: pairs.",
+     "a": "التنظيم: أزواج"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "correction",
+    "ar": "تصحيح",
+    "pron": "كوريكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One correction only.",
+     "a": "تصحيح واحد بس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "duration",
+    "ar": "مدة",
+    "pron": "ديوريشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Duration: ten minutes.",
+     "a": "المدة: عشر دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good progress.",
+     "a": "تقدم كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "note",
+    "ar": "ملاحظة",
+    "pron": "نوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One note for next time.",
+     "a": "ملاحظة للمرة الجاية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "One note, please.",
+     "a": "ملاحظة واحدة لو سمحت."
+    },
+    {
+     "e": "Good progress.",
+     "a": "تقدم كويس."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The aim is passing with the inside foot.",
+     "a": "الهدف التمرير بالباطن."
+    },
+    {
+     "e": "Duration: ten minutes.",
+     "a": "المدة: عشر دقايق."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن تمرين تمرير",
+    "model": "The aim is passing with the inside foot. Organisation: pairs, ten metres. Pass and follow. Correction: inside foot only. Duration: ten minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا الخمس جمل بصوت عالي",
+    "model": "The aim is passing. Pairs, ten metres. Pass and follow. Inside foot. Ten minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «aim»؟",
+    "options": [
+     "هدف",
+     "تنظيم",
+     "تصحيح",
+     "مدة"
+    ],
+    "answer": 0,
+    "why": "aim = هدف"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تنظيم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "aim",
+     "organisation",
+     "correction",
+     "duration"
+    ],
+    "answer": 1,
+    "why": "تنظيم = organisation"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "aim",
+     "the",
+     "with",
+     "foot.",
+     "inside",
+     "passing"
+    ],
+    "answer": "The aim is passing with the inside foot.",
+    "ar": "الهدف التمرير بالباطن."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The aim is passing with the inside foot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تصحيح",
+     "مدة",
+     "الهدف التمرير بالباطن.",
+     "ملاحظة واحدة لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الهدف التمرير بالباطن."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تصحيح» — تقول إيه في الملعب؟",
+    "options": [
+     "aim",
+     "organisation",
+     "duration",
+     "correction"
+    ],
+    "answer": 3,
+    "why": "تصحيح = correction"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أول جملة في الخطة؟",
+    "options": [
+     "الهدف",
+     "المدة",
+     "التصحيح"
+    ],
+    "answer": 0,
+    "why": "الهدف الأول."
+   },
+   {
+    "q": "duration معناها؟",
+    "options": [
+     "مدة",
+     "هدف",
+     "تصحيح"
+    ],
+    "answer": 0,
+    "why": "duration = مدة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "aim",
+     "back": "هدف"
+    },
+    {
+     "front": "organisation",
+     "back": "تنظيم"
+    },
+    {
+     "front": "correction",
+     "back": "تصحيح"
+    },
+    {
+     "front": "duration",
+     "back": "مدة"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "note",
+     "back": "ملاحظة"
+    }
+   ],
+   "prev": [
+    "U2-3-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس.",
+   "bullets": [
+    "Aim · organisation · duration"
+   ],
+   "examples": [
+    {
+     "e": "Duration: ten minutes.",
+     "a": "المدة: عشر دقايق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Correction: inside foot only.",
+    "a": "التصحيح: الباطن بس."
+   }
+  ]
+ },
+ "U2-3-L10": {
+  "id": "U2-3-L10",
+  "titleEn": "Review; skills test",
+  "goal": "مراجعة وحدة المهارات: تمرير، تسديد، مراوغة، رأس، وتصحيح.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي غطّت المهارات الأربعة الأساسية ومصطلحاتها.",
+   "الاختبار بيقيس إنك تقدر تدّي تعليم مهارة كامل وتصحح."
+  ],
+  "words": [
+   {
+    "en": "skill",
+    "ar": "مهارة",
+    "pron": "سكيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is skill.",
+     "a": "مهارة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "technique",
+    "ar": "تكنيك",
+    "pron": "تكنيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is technique.",
+     "a": "تكنيك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "تدريب",
+    "pron": "پراكتیس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is practice.",
+     "a": "تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يتحسن",
+    "pron": "إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is improve.",
+     "a": "يتحسن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session focus",
+    "ar": "تركيز الحصة",
+    "pron": "سيشن فوكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is session focus.",
+     "a": "تركيز الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quality",
+    "ar": "جودة",
+    "pron": "كوالتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is quality.",
+     "a": "جودة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Practice makes better.",
+     "a": "التدريب بيحسّن."
+    },
+    {
+     "e": "Good quality.",
+     "a": "جودة كويسة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Today's session focus is passing.",
+     "a": "تركيز حصة النهاردة التمرير."
+    },
+    {
+     "e": "Quality before speed.",
+     "a": "الجودة قبل السرعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل: تمرير وتسديد وتصحيح",
+    "model": "Pass with your inside foot. Shoot first time. Control it first. Inside! Good, again!"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرين مهارة كامل",
+    "model": "The aim is passing. Pairs, ten metres. Pass with your inside foot. Ten minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «skill»؟",
+    "options": [
+     "مهارة",
+     "تكنيك",
+     "تدريب",
+     "يتحسن"
+    ],
+    "answer": 0,
+    "why": "skill = مهارة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تكنيك» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "skill",
+     "technique",
+     "practice",
+     "improve"
+    ],
+    "answer": 1,
+    "why": "تكنيك = technique"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "focus",
+     "Today's",
+     "session",
+     "passing."
+    ],
+    "answer": "Today's session focus is passing.",
+    "ar": "تركيز حصة النهاردة التمرير."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Today's session focus is passing.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تدريب",
+     "يتحسن",
+     "تركيز حصة النهاردة التمرير.",
+     "التدريب بيحسّن."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: تركيز حصة النهاردة التمرير."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تدريب» — تقول إيه في الملعب؟",
+    "options": [
+     "skill",
+     "technique",
+     "improve",
+     "practice"
+    ],
+    "answer": 3,
+    "why": "تدريب = practice"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«سدد من أول لمسة» =؟",
+    "options": [
+     "Shoot first time.",
+     "Shoot first touch.",
+     "Shoot one time."
+    ],
+    "answer": 0,
+    "why": "first time."
+   },
+   {
+    "q": "«تحكم فيها الأول» =؟",
+    "options": [
+     "Control it first.",
+     "Control first it.",
+     "It control first."
+    ],
+    "answer": 0,
+    "why": "فعل + مفعول + first."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "skill",
+     "back": "مهارة"
+    },
+    {
+     "front": "technique",
+     "back": "تكنيك"
+    },
+    {
+     "front": "practice",
+     "back": "تدريب"
+    },
+    {
+     "front": "improve",
+     "back": "يتحسن"
+    },
+    {
+     "front": "session focus",
+     "back": "تركيز الحصة"
+    },
+    {
+     "front": "quality",
+     "back": "جودة"
+    }
+   ],
+   "prev": [
+    "U2-3-L01",
+    "U2-3-L02",
+    "U2-3-L03",
+    "U2-3-L04",
+    "U2-3-L05",
+    "U2-3-L06",
+    "U2-3-L07",
+    "U2-3-L08",
+    "U2-3-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 أوامر.",
+   "bullets": [
+    "Pass inside · Shoot first time · Control it · Inside!"
+   ],
+   "examples": [
+    {
+     "e": "Pass inside.",
+     "a": "مرّر بالباطن."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Quality before speed.",
+    "a": "الجودة قبل السرعة."
    }
   ]
  }
