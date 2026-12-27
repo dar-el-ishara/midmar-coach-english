@@ -1,0 +1,144 @@
+/* بناء بيانات التطبيق من ملفات المحتوى + خريطة المتطلبات المعتمدة */
+const fs = require("fs");
+const path = require("path");
+const ROOT = path.resolve(__dirname, "..");
+const D = (p) => path.join(ROOT, p);
+
+function parseCSV(text) {
+  text = text.replace(/^\uFEFF/, "");
+  const rows = [];
+  for (const line of text.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    const cells = []; let cur = "", q = false;
+    for (let j = 0; j < line.length; j++) {
+      const ch = line[j];
+      if (q) { if (ch === '"') { if (line[j + 1] === '"') { cur += '"'; j++; } else q = false; } else cur += ch; }
+      else { if (ch === '"') q = true; else if (ch === ",") { cells.push(cur); cur = ""; } else cur += ch; }
+    }
+    cells.push(cur); rows.push(cells);
+  }
+  const head = rows.shift();
+  return rows.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] || ""])));
+}
+
+const STAGE_INFO = {
+  S0: { cefr: "Pre-A1", ar: "التأسيس: أصوات وحروف وأول كلمات", hours: 60, file: "pre-a1" },
+  S1: { cefr: "A1.1", ar: "البداية: أعرّف نفسي وأدير أوامر الحصة", hours: 70, file: "a1" },
+  S2: { cefr: "A1.2", ar: "الأساس: روتين الحصة ومهارات اللعب", hours: 70, file: "a1" },
+  S3: { cefr: "A2", ar: "الانطلاق: ماضي الحصة والمراكز والتخطيط", hours: 90, file: "a2" },
+  S4: { cefr: "B1", ar: "الاحتراف الجزئي: التقارير والاجتماعات والتخصص", hours: 110, file: "b1" },
+  S5: { cefr: "B2", ar: "الاحتراف: قيادة وتقييم وتحليل وأكاديميات", hours: 120, file: "b2" }
+};
+const EXIT_TESTS = {
+  S0: "اختبار Pre-A1: 40 سؤال استماع وقراءة + 10 أوامر منطوقة",
+  S1: "اختبار A1.1: استماع 15 + قراءة 10 + محادثة دقيقتين + كتابة 8 جمل",
+  S2: "اختبار A1.2: استماع 20 + قراءة 15 + محادثة 3 دقائق + كتابة 10 جمل",
+  S3: "اختبار A2: استماع 25 + قراءة 20 + محادثة 5 دقائق + كتابة 120 كلمة",
+  S4: "اختبار B1: استماع 30 + قراءة 25 + محادثة 8 دقائق + كتابة 180 كلمة",
+  S5: "اختبار B2: استماع 35 + قراءة 30 + محادثة 10 دقائق + كتابة 250 كلمة + مقابلة توظيف"
+};
+
+function buildCurriculum() {
+  const rows = parseCSV(fs.readFileSync("/downloads/prerequisites-12329d4e.csv", "utf8"));
+  const stageOrder = ["S0", "S1", "S2", "S3", "S4", "S5"];
+  const stages = stageOrder.map((id) => {
+    const rs = rows.filter((r) => r.stage === id);
+    return {
+      id, cefr: STAGE_INFO[id].cefr, ar: STAGE_INFO[id].ar, title: STAGE_INFO[id].ar,
+      lessons: rs.length, hours: STAGE_INFO[id].hours, exitTest: EXIT_TESTS[id],
+      goal: rs.length ? `${rs.length} درسًا · ${STAGE_INFO[id].hours} ساعة تقديرية` : ""
+    };
+  });
+  const unitsMap = new Map();
+  rows.forEach((r) => {
+    if (!unitsMap.has(r.unit)) unitsMap.set(r.unit, { id: r.unit, stage: r.stage, title_ar: r.unit_title_ar, lessons: [] });
+    unitsMap.get(r.unit).lessons.push(r.lesson_id);
+  });
+  const units = [...unitsMap.values()].map((u, i) => ({ ...u, n: i + 1 }));
+  const lessonsMeta = {};
+  const order = [];
+  rows.forEach((r) => {
+    order.push(r.lesson_id);
+    lessonsMeta[r.lesson_id] = {
+      stage: r.stage, cefr: r.cefr, unit: r.unit, domain: r.domain, domain_ar: r.domain_ar,
+      title_ar: r.title_ar, focus_en: r.focus_en, new_words: parseInt(r.new_words, 10) || 0,
+      requires: r.requires ? r.requires.split(/[·؛,،|]/).map((s) => s.trim()).filter(Boolean) : [],
+      unlocks: r.unlocks ? r.unlocks.split(/[·؛,،|]/).map((s) => s.trim()).filter(Boolean) : [],
+      mastery_check: r.mastery_check
+    };
+  });
+  const domains = {};
+  rows.forEach((r) => { domains[r.domain] = r.domain_ar; });
+  const extra = JSON.parse(fs.readFileSync(D("content/datasets/extra-sounds.json"), "utf8"));
+  const C = {
+    version: "1.0", built: "2026-12-28",
+    appName: "MIDMAR FOOTBALL COACH ENGLISH", appNameAr: "إنجليزي المدرب",
+    source: "خريطة معتمدة: 320 درسًا في 32 وحدة و6 مراحل (prerequisites.csv)",
+    stages, units, lessonsMeta, order, domains,
+    dims: [
+      { id: "meaning", ar: "فهم المعنى", hint: "تفهم الكلمة من معناها العربي" },
+      { id: "word", ar: "اختيار الكلمة الصحيحة", hint: "تختار الكلمة المناسبة للموقف" },
+      { id: "sentence", ar: "تكوين الجملة", hint: "ترتّب الكلمات جملة صحيحة" },
+      { id: "conversation", ar: "فهم المحادثة", hint: "تفهم الرد المناسب في حوار" },
+      { id: "pitch", ar: "استخدام المصطلح في موقف كروي", hint: "تستخدم الكلمة في الملعب" }
+    ],
+    pronErrors: extra.pronErrors,
+    c1Track: {
+      title: "مسار C1 (بعد B2)",
+      note: "مسار متقدم مخطّط بعد إتمام B2: إدارة اجتماع إنجليزي كامل، إقناع، وتحليل تكتيكي متقدم. لسه مش مكتوب في النسخة دي.",
+      lessons: [
+        "إدارة اجتماع جهاز فني كامل بالإنجليزي",
+        "بناء حجة والرد على اعتراض",
+        "تحليل تكتيكي متقدم: pressing triggers / half-spaces",
+        "كتابة تحليل أداء بمصادر",
+        "المفاوضة في عقد أو ميزانية"
+      ]
+    }
+  };
+  fs.writeFileSync(D("js/data/curriculum.js"),
+    "/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */\nwindow.CURRICULUM = " + JSON.stringify(C, null, 1) + ";\n");
+  return C;
+}
+
+function loadSpecs() {
+  const dir = D("content/lessons");
+  const out = {};
+  if (!fs.existsSync(dir)) return out;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".js")).sort()) {
+    const mod = require(path.join(dir, f));
+    const list = Array.isArray(mod) ? mod : Object.values(mod);
+    for (const les of list) {
+      if (!les || !les.id) continue;
+      out[les.id] = les;
+    }
+  }
+  return out;
+}
+
+function buildLessons(C, specs) {
+  const byFile = {};
+  const meta = C.lessonsMeta;
+  let unknown = [];
+  Object.keys(specs).forEach((id) => {
+    if (!meta[id]) { unknown.push(id); return; }
+    const f = STAGE_INFO[meta[id].stage].file;
+    (byFile[f] = byFile[f] || {})[id] = specs[id];
+  });
+  const files = { "pre-a1": "lessons-pre-a1.js", a1: "lessons-a1.js", a2: "lessons-a2.js", b1: "lessons-b1.js", b2: "lessons-b2.js" };
+  Object.entries(files).forEach(([key, name]) => {
+    const data = byFile[key] || {};
+    fs.writeFileSync(D("js/data/" + name),
+      "/* دروس " + key + " — " + Object.keys(data).length + " درسًا مكتوبًا */\nwindow.LESSONS = Object.assign(window.LESSONS || {}, " + JSON.stringify(data, null, 1) + ");\n");
+  });
+  return { count: Object.keys(specs).length - unknown.length, unknown };
+}
+
+module.exports = { parseCSV, buildCurriculum, buildLessons, loadSpecs, D, STAGE_INFO };
+
+if (require.main === module) {
+  const C = buildCurriculum();
+  const specs = loadSpecs();
+  const r = buildLessons(C, specs);
+  console.log("curriculum: stages", C.stages.length, "units", C.units.length, "lessons", C.order.length);
+  console.log("lessons written:", r.count, r.unknown.length ? "UNKNOWN: " + r.unknown.join(",") : "");
+}

@@ -1,0 +1,27 @@
+{
+ "digraphs":[
+  {"sym":"sh","ipa":"/ʃ/","name_ar":"ش","word":"shoot","word_ar":"يشوط","word_pron":"شوت","tip":"s + h = ش."},
+  {"sym":"ch","ipa":"/tʃ/","name_ar":"تش","word":"change","word_ar":"يغيّر","word_pron":"تشينج","tip":"زي «تش» في تشيك."},
+  {"sym":"th","ipa":"/θ/ أو /ð/","name_ar":"ث / ذ","word":"three","word_ar":"تلاتة","word_pron":"ثري","tip":"اللسان بين الأسنان. مش «ت» ولا «س»."},
+  {"sym":"ph","ipa":"/f/","name_ar":"ف","word":"phase","word_ar":"مرحلة","word_pron":"فيز","tip":"ph = ف."},
+  {"sym":"ng","ipa":"/ŋ/","name_ar":"ن غنّاء","word":"running","word_ar":"جري","word_pron":"رَنينج","tip":"صوت من الأنف في آخر الكلمة، مش «ن» + «ج» منفصلين."},
+  {"sym":"wh","ipa":"/w/","name_ar":"و","word":"whistle","word_ar":"صافرة","word_pron":"ويسل","tip":"wh = و (في اللهجة الأمريكية)."}
+ ],
+ "vowels":[
+  {"sym":"a","ipa":"/æ/","name_ar":"آ قصيرة","word":"pass","word_ar":"تمريرة","word_pron":"پاس","tip":"افتح الفم زي «آ» بس أقصر."},
+  {"sym":"e","ipa":"/e/","name_ar":"إ","word":"ten","word_ar":"عشرة","word_pron":"تين","tip":"زي «إ» في «إنت»."},
+  {"sym":"i","ipa":"/ɪ/","name_ar":"إ قصيرة","word":"kick","word_ar":"يشوط","word_pron":"كيك","tip":"بين «إ» و«ي» بس قصيرة."},
+  {"sym":"o","ipa":"/ɒ/","name_ar":"أو قصيرة","word":"box","word_ar":"منطقة الجزاء","word_pron":"بوكس","tip":"«أو» قصيرة من غير مد."},
+  {"sym":"u","ipa":"/ʌ/","name_ar":"أ قصيرة","word":"run","word_ar":"يجري","word_pron":"رَن","tip":"زي «أ» في «أنا» بس أقصر."}
+ ],
+ "pronErrors":[
+  {"id":"epenthesis","ar":"تحط حركة بين الساكنين","example":"«باس» بدل pass، و«ستوب» بدل stop","fix":"الإنجليزي بيجمع ساكنين ورا بعض من غير حركة: st-op, p-ass. اسحب النفس من غير ما تفتح الفم.","drill":"قول: stop · pass · shoot · team — من غير حركة في النص."},
+  {"id":"p-b","ar":"تنطق P زي B","example":"pass تبقى bass، وpitch تبقى bitch","fix":"P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق.","drill":"قول أزواج: pass/bass · pin/bin · cap/cab."},
+  {"id":"v-f","ar":"تنطق V زي F","example":"voice تبقى «فويس»، very تبقى «فيري»","fix":"V فيها صوت (ڤ): الشفة السفلية على الأسنان العليا واهتزاز في الحلق. F من غير صوت.","drill":"قول: voice · very · save · five."},
+  {"id":"th","ar":"تنطق TH زي T أو S","example":"three تبقى «تري» أو «سري»","fix":"حط طرف اللسان بين الأسنان واطلع هوا (ث) أو شغّل صوت (ذ).","drill":"قول: three · think · this · that."},
+  {"id":"ng","ar":"تنطق NG زي «نج»","example":"running تبقى «رَنينج» بصوت ج واضح","fix":"صوت واحد من الأنف في الآخر، من غير «ج» منفصلة.","drill":"قول: running · passing · playing."},
+  {"id":"vowel-length","ar":"تساوي بين الحركات القصيرة والطويلة","example":"ship/sheet · full/fool","fix":"الحركة الطويلة بتتسحب، القصيرة سريعة: ship (قصيرة) ≠ sheep (طويلة).","drill":"قول: ship/sheep · full/fool · live/leave."},
+  {"id":"final-s","ar":"تنسى صوت -s في الآخر","example":"balls تبقى «بول»","fix":"الجمع والفعل بياخدوا صوت -s أو -z في الآخر.","drill":"قول: balls · cones · passes · runs."},
+  {"id":"stress","ar":"تحط النبرة في المكان الغلط","example":"coach vs co-ACH","fix":"الكلمات القصيرة نبرتها على المقطع الأول غالبًا: CO-ach, TRAIN-ing, SES-sion.","drill":"قول: COACH · TRAINER · SESSION · TRAINING."}
+ ]
+}
