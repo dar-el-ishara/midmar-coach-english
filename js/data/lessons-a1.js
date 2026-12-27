@@ -1,4 +1,4 @@
-/* دروس a1 — 30 درسًا مكتوبًا */
+/* دروس a1 — 35 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -9007,6 +9007,1568 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Training is on Tuesday.",
     "a": "التدريب يوم التلات."
+   }
+  ]
+ },
+ "U1-4-L01": {
+  "id": "U1-4-L01",
+  "titleEn": "Academy roles",
+  "goal": "تعرف وتسمّي كل وظيفة في الأكاديمية وتتكلم مع صاحبها صح.",
+  "minutes": 22,
+  "explain": [
+   "الأكاديمية فيها وظايف: head coach, assistant coach, physio, director, team manager, scout.",
+   "كل وظيفة ليها مسؤولية: المدير بيدير، الأخصائي بيعالج، الكشاف بيدوّر على لاعيبة.",
+   "معرفة الوظايف بتخليك تعرف تكلم مين في إيه."
+  ],
+  "words": [
+   {
+    "en": "head coach",
+    "ar": "المدرب الرئيسي",
+    "pron": "هيد كوتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The head coach is here.",
+     "a": "المدرب الرئيسي هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assistant coach",
+    "ar": "مدرب مساعد",
+    "pron": "أسِستنت كوتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My assistant coach is Ali.",
+     "a": "المدرب المساعد بتاعي علي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "physio",
+    "ar": "أخصائي تأهيل",
+    "pron": "فيزيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The physio checks injuries.",
+     "a": "الأخصائي بيكشف الإصابات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "director",
+    "ar": "مدير",
+    "pron": "دايركتور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The director wants a report.",
+     "a": "المدير عايز تقرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "team manager",
+    "ar": "إداري الفريق",
+    "pron": "تيم مانجر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The team manager books the pitch.",
+     "a": "الإداري بيحجز الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scout",
+    "ar": "كشاف مواهب",
+    "pron": "سكاوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The scout watches the match.",
+     "a": "الكشاف بيتفرج على المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "coach",
+    "ar": "مدرب",
+    "pron": "كوتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am a coach.",
+     "a": "أنا مدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "staff",
+    "ar": "جهاز فني",
+    "pron": "ستاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The staff meeting is at five.",
+     "a": "اجتماع الجهاز الساعة خمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "academy",
+    "ar": "أكاديمية",
+    "pron": "أكاديمي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Our academy is new.",
+     "a": "أكاديميتنا جديدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "club",
+    "ar": "نادي",
+    "pron": "كلَب",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The club has two teams.",
+     "a": "النادي عنده فريقين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "manager",
+    "ar": "مدير",
+    "pron": "مانجر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The manager is busy.",
+     "a": "المدير مشغول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "volunteer",
+    "ar": "متطوع",
+    "pron": "ڤولنتير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A volunteer helps us.",
+     "a": "متطوع بيساعدنا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The manager is busy.",
+     "a": "المدير مشغول."
+    },
+    {
+     "e": "I work with a good team.",
+     "a": "بشتغل مع فريق كويس."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The physio checks the player.",
+     "a": "الأخصائي بيكشف اللاعب."
+    },
+    {
+     "e": "The staff meeting is at five.",
+     "a": "اجتماع الجهاز الساعة خمسة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 وظايف في الأكاديمية",
+    "model": "head coach, assistant coach, physio, director"
+   },
+   {
+    "type": "say",
+    "prompt": "عرّف دورك وزميلك",
+    "model": "I am the head coach. He is my assistant."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «head coach»؟",
+    "options": [
+     "المدرب الرئيسي",
+     "مدرب مساعد",
+     "أخصائي تأهيل",
+     "مدير"
+    ],
+    "answer": 0,
+    "why": "head coach = المدرب الرئيسي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مدرب مساعد» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "head coach",
+     "assistant coach",
+     "physio",
+     "director"
+    ],
+    "answer": 1,
+    "why": "مدرب مساعد = assistant coach"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "the",
+     "physio",
+     "checks",
+     "player."
+    ],
+    "answer": "The physio checks the player.",
+    "ar": "الأخصائي بيكشف اللاعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The physio checks the player.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أخصائي تأهيل",
+     "مدير",
+     "الأخصائي بيكشف اللاعب.",
+     "المدير مشغول."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الأخصائي بيكشف اللاعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أخصائي تأهيل» — تقول إيه في الملعب؟",
+    "options": [
+     "head coach",
+     "assistant coach",
+     "director",
+     "physio"
+    ],
+    "answer": 3,
+    "why": "أخصائي تأهيل = physio"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "physio بيعمل إيه؟",
+    "options": [
+     "بيعالج ويشيك الإصابات",
+     "بيدرّب",
+     "بيحجز الملعب"
+    ],
+    "answer": 0,
+    "why": "physio = أخصائي تأهيل."
+   },
+   {
+    "q": "scout معناها؟",
+    "options": [
+     "كشاف مواهب",
+     "مدير",
+     "إداري"
+    ],
+    "answer": 0,
+    "why": "scout = كشاف."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "head coach",
+     "back": "المدرب الرئيسي"
+    },
+    {
+     "front": "assistant coach",
+     "back": "مدرب مساعد"
+    },
+    {
+     "front": "physio",
+     "back": "أخصائي تأهيل"
+    },
+    {
+     "front": "director",
+     "back": "مدير"
+    },
+    {
+     "front": "team manager",
+     "back": "إداري الفريق"
+    },
+    {
+     "front": "scout",
+     "back": "كشاف مواهب"
+    },
+    {
+     "front": "coach",
+     "back": "مدرب"
+    },
+    {
+     "front": "staff",
+     "back": "جهاز فني"
+    }
+   ],
+   "prev": [
+    "U1-3-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 وظايف: coach, physio, director.",
+   "bullets": [
+    "مدرب · أخصائي · مدير"
+   ],
+   "examples": [
+    {
+     "e": "I am a coach.",
+     "a": "أنا مدرب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The team manager books the pitch.",
+    "a": "الإداري بيحجز الملعب."
+   }
+  ]
+ },
+ "U1-4-L02": {
+  "id": "U1-4-L02",
+  "titleEn": "Age and numbers",
+  "goal": "تسأل عن العمر وتقول عمر اللاعبين.",
+  "minutes": 18,
+  "explain": [
+   "السؤال: How old is he? والرد: He is twelve. أو He is twelve years old.",
+   "للاعبين الصغيرين العمر مهم جدًا في التصنيف: under 12, under 14.",
+   "الأرقام من S0 هي الأساس."
+  ],
+  "words": [
+   {
+    "en": "how old",
+    "ar": "كام سنة",
+    "pron": "هاو أولد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "How old is he?",
+     "a": "هو عنده كام سنة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "years old",
+    "ar": "سنة (عمر)",
+    "pron": "ييرز أولد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He is twelve years old.",
+     "a": "عنده 12 سنة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "age",
+    "ar": "عمر",
+    "pron": "إيج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What is his age?",
+     "a": "عمره كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "young",
+    "ar": "صغير",
+    "pron": "ينج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He is young.",
+     "a": "هو صغير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "old",
+    "ar": "كبير/قديم",
+    "pron": "أولد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He is old for this group.",
+     "a": "هو كبير على المجموعة دي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "under",
+    "ar": "تحت",
+    "pron": "أندر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Under 12 team.",
+     "a": "فريق تحت 12"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "group",
+    "ar": "مجموعة",
+    "pron": "جروب",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "This group is under 14.",
+     "a": "المجموعة دي تحت 14"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "year",
+    "ar": "سنة",
+    "pron": "يير",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "One year with the team.",
+     "a": "سنة مع الفريق"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "How old + be",
+   "body": "How old is he? → He is twelve (years old).",
+   "examples": [
+    {
+     "e": "How old are you?",
+     "a": "عندك كام سنة؟"
+    },
+    {
+     "e": "I am eighteen.",
+     "a": "عندي 18 سنة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "How old is your son?",
+     "a": "ابنك عنده كام سنة؟"
+    },
+    {
+     "e": "He is eight years old.",
+     "a": "عنده تمان سنين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "This is the under-12 group.",
+     "a": "دي مجموعة تحت 12."
+    },
+    {
+     "e": "How old is the new player?",
+     "a": "اللاعب الجديد عنده كام سنة؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اسأل عن عمر لاعب ورد",
+    "model": "How old is he? He is twelve years old."
+   },
+   {
+    "type": "say",
+    "prompt": "قول أعمار مجموعتك",
+    "model": "The under-12 group is eleven to twelve years old."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «how old»؟",
+    "options": [
+     "كام سنة",
+     "سنة (عمر)",
+     "عمر",
+     "صغير"
+    ],
+    "answer": 0,
+    "why": "how old = كام سنة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «سنة (عمر)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "how old",
+     "years old",
+     "age",
+     "young"
+    ],
+    "answer": 1,
+    "why": "سنة (عمر) = years old"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "the",
+     "This",
+     "group.",
+     "under-12"
+    ],
+    "answer": "This is the under-12 group.",
+    "ar": "دي مجموعة تحت 12."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «This is the under-12 group.» — إيه اللي بيطلبه؟",
+    "options": [
+     "عمر",
+     "صغير",
+     "دي مجموعة تحت 12.",
+     "ابنك عنده كام سنة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: دي مجموعة تحت 12."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «عمر» — تقول إيه في الملعب؟",
+    "options": [
+     "how old",
+     "years old",
+     "young",
+     "age"
+    ],
+    "answer": 3,
+    "why": "عمر = age"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«عنده كام سنة؟» =؟",
+    "options": [
+     "How old is he?",
+     "How much is he?",
+     "What old is he?"
+    ],
+    "answer": 0,
+    "why": "How old = كام سنة."
+   },
+   {
+    "q": "under 14 معناها؟",
+    "options": [
+     "تحت 14",
+     "فوق 14",
+     "14 بالظبط"
+    ],
+    "answer": 0,
+    "why": "under = تحت."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "how old",
+     "back": "كام سنة"
+    },
+    {
+     "front": "years old",
+     "back": "سنة (عمر)"
+    },
+    {
+     "front": "age",
+     "back": "عمر"
+    },
+    {
+     "front": "young",
+     "back": "صغير"
+    },
+    {
+     "front": "old",
+     "back": "كبير/قديم"
+    },
+    {
+     "front": "under",
+     "back": "تحت"
+    },
+    {
+     "front": "group",
+     "back": "مجموعة"
+    },
+    {
+     "front": "year",
+     "back": "سنة"
+    }
+   ],
+   "prev": [
+    "U1-4-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "سؤال وجواب.",
+   "bullets": [
+    "How old is he? He is twelve."
+   ],
+   "examples": [
+    {
+     "e": "He is twelve.",
+     "a": "عنده 12 سنة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I am eighteen years old.",
+    "a": "عندي 18 سنة."
+   }
+  ]
+ },
+ "U1-4-L03": {
+  "id": "U1-4-L03",
+  "titleEn": "Possessives in context",
+  "goal": "تستخدم his / her / our / their في الكلام عن الفريق والأكاديمية.",
+  "minutes": 20,
+  "explain": [
+   "رجّعنا الملكية هنا في سياق حقيقي: his team, our academy, their coach.",
+   "الملكية بتتفق مع صاحب الحاجة مش مع الحاجة: Ali → his team، Sara → her team.",
+   "الفرق عن الماضي: my team (بتاعي) ≠ our team (بتاعنا)."
+  ],
+  "words": [
+   {
+    "en": "his team",
+    "ar": "فريقه",
+    "pron": "هيز تيم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "His team is strong.",
+     "a": "فريقه قوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "her team",
+    "ar": "فريقها",
+    "pron": "هير تيم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Her team plays well.",
+     "a": "فريقها بيلعب كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "our academy",
+    "ar": "أكاديميتنا",
+    "pron": "آور أكاديمي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Our academy has two pitches.",
+     "a": "أكاديميتنا فيها ملعبين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "their coach",
+    "ar": "مدربهم",
+    "pron": "ذير كوتش",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Their coach is new.",
+     "a": "مدربهم جديد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "my player",
+    "ar": "لاعبي",
+    "pron": "ماي پلاير",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "My player is ready.",
+     "a": "لاعبي جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "your team",
+    "ar": "فريقك",
+    "pron": "يور تيم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Your team is young.",
+     "a": "فريقك صغير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "own",
+    "ar": "بتاع نفسه",
+    "pron": "أون",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He has his own plan.",
+     "a": "عنده خطته الخاصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "together",
+    "ar": "مع بعض",
+    "pron": "تُجاذر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We work together.",
+     "a": "بنشتغل مع بعض"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My brother and his wife.",
+     "a": "أخويا ومراته."
+    },
+    {
+     "e": "Our house is near.",
+     "a": "بيتنا قريب."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "His team is strong.",
+     "a": "فريقه قوي."
+    },
+    {
+     "e": "We work together.",
+     "a": "بنشتغل مع بعض."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل بالملكية",
+    "model": "His team is strong. Our academy has two pitches. Their coach is new."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي عن فريقك وأكاديميتك",
+    "model": "My team is young. Our academy has two pitches. We work together."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «his team»؟",
+    "options": [
+     "فريقه",
+     "فريقها",
+     "أكاديميتنا",
+     "مدربهم"
+    ],
+    "answer": 0,
+    "why": "his team = فريقه"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «فريقها» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "his team",
+     "her team",
+     "our academy",
+     "their coach"
+    ],
+    "answer": 1,
+    "why": "فريقها = her team"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "His",
+     "team",
+     "strong."
+    ],
+    "answer": "His team is strong.",
+    "ar": "فريقه قوي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «His team is strong.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أكاديميتنا",
+     "مدربهم",
+     "فريقه قوي.",
+     "أخويا ومراته."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: فريقه قوي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أكاديميتنا» — تقول إيه في الملعب؟",
+    "options": [
+     "his team",
+     "her team",
+     "their coach",
+     "our academy"
+    ],
+    "answer": 3,
+    "why": "أكاديميتنا = our academy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Ali → ؟",
+    "options": [
+     "his team",
+     "her team",
+     "their team"
+    ],
+    "answer": 0,
+    "why": "Ali مذكر → his."
+   },
+   {
+    "q": "«أكاديميتنا» =؟",
+    "options": [
+     "our academy",
+     "your academy",
+     "their academy"
+    ],
+    "answer": 0,
+    "why": "our = بتاعنا."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "his team",
+     "back": "فريقه"
+    },
+    {
+     "front": "her team",
+     "back": "فريقها"
+    },
+    {
+     "front": "our academy",
+     "back": "أكاديميتنا"
+    },
+    {
+     "front": "their coach",
+     "back": "مدربهم"
+    },
+    {
+     "front": "my player",
+     "back": "لاعبي"
+    },
+    {
+     "front": "your team",
+     "back": "فريقك"
+    },
+    {
+     "front": "own",
+     "back": "بتاع نفسه"
+    },
+    {
+     "front": "together",
+     "back": "مع بعض"
+    }
+   ],
+   "prev": [
+    "U1-4-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: his / her / our.",
+   "bullets": [
+    "فريقه · فريقها · أكاديميتنا"
+   ],
+   "examples": [
+    {
+     "e": "our academy",
+     "a": "أكاديميتنا"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Their coach is new.",
+    "a": "مدربهم جديد."
+   }
+  ]
+ },
+ "U1-4-L04": {
+  "id": "U1-4-L04",
+  "titleEn": "Regular and irregular plurals",
+  "goal": "تجمع الأسماء صح، وتفرّق بين الجمع المنتظم والشاذ.",
+  "minutes": 20,
+  "explain": [
+   "المنتظم: + s (balls) أو + es بعد s/x/ch/sh (boxes, matches).",
+   "الشاذ: foot → feet · man → men · child → children · person → people.",
+   "في الملعب: players, cones, matches, children, people."
+  ],
+  "words": [
+   {
+    "en": "players",
+    "ar": "لاعيبة",
+    "pron": "پلايرز",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Ten players.",
+     "a": "عشر لاعيبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "matches",
+    "ar": "مباريات",
+    "pron": "ماتشز",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Two matches this week.",
+     "a": "ماتشين الأسبوع ده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "boxes",
+    "ar": "صناديق/مناطق",
+    "pron": "بوكسز",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Two boxes on the pitch.",
+     "a": "منطقتين على الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "children",
+    "ar": "أطفال",
+    "pron": "تشيلدرن",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "The children are ready.",
+     "a": "الأطفال جاهزين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "people",
+    "ar": "ناس",
+    "pron": "پيپل",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Many people here.",
+     "a": "ناس كتير هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "feet",
+    "ar": "أقدام",
+    "pron": "فيت",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Quick feet.",
+     "a": "أقدام سريعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "men",
+    "ar": "رجال",
+    "pron": "مِن",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Two men are waiting.",
+     "a": "اتنين رجالة مستنيين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "teams",
+    "ar": "فرق",
+    "pron": "تيمز",
+    "pos": "اسم جمع",
+    "ipa": "",
+    "ex": {
+     "e": "Four teams.",
+     "a": "أربع فرق"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الجمع",
+   "body": "+s أو +es بعد s/x/ch/sh. والشاذ: foot→feet · man→men · child→children · person→people.",
+   "examples": [
+    {
+     "e": "two boxes",
+     "a": "صندوقين"
+    },
+    {
+     "e": "three children",
+     "a": "تلات أطفال"
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Two children, one adult.",
+     "a": "طفلين وكبير."
+    },
+    {
+     "e": "Many people here.",
+     "a": "ناس كتير هنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Ten players, two teams.",
+     "a": "عشر لاعيبة، فريقين."
+    },
+    {
+     "e": "Quick feet, quick passes.",
+     "a": "أقدام سريعة، تمريرات سريعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب جمع: child, foot, match, player",
+    "model": "children, feet, matches, players"
+   },
+   {
+    "type": "say",
+    "prompt": "قول 5 جموع في الملعب",
+    "model": "players, teams, cones, matches, children"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «players»؟",
+    "options": [
+     "لاعيبة",
+     "مباريات",
+     "صناديق/مناطق",
+     "أطفال"
+    ],
+    "answer": 0,
+    "why": "players = لاعيبة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مباريات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "players",
+     "matches",
+     "boxes",
+     "children"
+    ],
+    "answer": 1,
+    "why": "مباريات = matches"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Ten",
+     "two",
+     "teams.",
+     "players,"
+    ],
+    "answer": "Ten players, two teams.",
+    "ar": "عشر لاعيبة، فريقين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Ten players, two teams.» — إيه اللي بيطلبه؟",
+    "options": [
+     "صناديق/مناطق",
+     "أطفال",
+     "عشر لاعيبة، فريقين.",
+     "طفلين وكبير."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عشر لاعيبة، فريقين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «صناديق/مناطق» — تقول إيه في الملعب؟",
+    "options": [
+     "players",
+     "matches",
+     "children",
+     "boxes"
+    ],
+    "answer": 3,
+    "why": "صناديق/مناطق = boxes"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "جمع child؟",
+    "options": [
+     "children",
+     "childs",
+     "childes"
+    ],
+    "answer": 0,
+    "why": "شاذ: children."
+   },
+   {
+    "q": "جمع match؟",
+    "options": [
+     "matches",
+     "matchs",
+     "matchies"
+    ],
+    "answer": 0,
+    "why": "+es بعد ch."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "players",
+     "back": "لاعيبة"
+    },
+    {
+     "front": "matches",
+     "back": "مباريات"
+    },
+    {
+     "front": "boxes",
+     "back": "صناديق/مناطق"
+    },
+    {
+     "front": "children",
+     "back": "أطفال"
+    },
+    {
+     "front": "people",
+     "back": "ناس"
+    },
+    {
+     "front": "feet",
+     "back": "أقدام"
+    },
+    {
+     "front": "men",
+     "back": "رجال"
+    },
+    {
+     "front": "teams",
+     "back": "فرق"
+    }
+   ],
+   "prev": [
+    "U1-4-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "جمعين: players / children.",
+   "bullets": [
+    "+s · وشاذ children"
+   ],
+   "examples": [
+    {
+     "e": "ten players",
+     "a": "عشر لاعيبة"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "two boxes",
+    "a": "صندوقين"
+   }
+  ]
+ },
+ "U1-4-L05": {
+  "id": "U1-4-L05",
+  "titleEn": "Polite requests",
+  "goal": "تطلب حاجة بأدب: Can I have…? / Could you…?",
+  "minutes": 20,
+  "explain": [
+   "Can I have…? = ممكن آخد…؟ و Could you…? = ممكن تعمل…؟ (أكتر أدبًا).",
+   "في الأكاديمية هتطلب حاجات كتير: ملعب، أدوات، وقت.",
+   "أضف please في الآخر دايمًا — فرق كبير في العلاقة."
+  ],
+  "words": [
+   {
+    "en": "can I have",
+    "ar": "ممكن آخد",
+    "pron": "كان آي هاڤ",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Can I have the ball?",
+     "a": "ممكن آخد الكورة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "could you",
+    "ar": "ممكن تعمل",
+    "pron": "كود يو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Could you help me?",
+     "a": "ممكن تساعدني؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "please",
+    "ar": "لو سمحت",
+    "pron": "پليز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Please, sit down.",
+     "a": "اقعد لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "thank you",
+    "ar": "شكرًا",
+    "pron": "ثانك يو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Thank you for your help.",
+     "a": "شكرًا على مساعدتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "excuse me",
+    "ar": "عن إذنك",
+    "pron": "إكسكيوز مي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Excuse me, can I ask?",
+     "a": "عن إذنك، ممكن أسأل؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "of course",
+    "ar": "طبعًا",
+    "pron": "أوف كورس",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Of course, no problem.",
+     "a": "طبعًا، مفيش مشكلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sorry",
+    "ar": "آسف",
+    "pron": "سوري",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Sorry to bother you.",
+     "a": "آسف على الإزعاج"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "help",
+    "ar": "يساعد",
+    "pron": "هيلپ",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Can you help me?",
+     "a": "تقدر تساعدني؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الطلب المهذب",
+   "body": "Can I have…? / Could you…? + please. والرد: Of course / Sure / No problem.",
+   "examples": [
+    {
+     "e": "Can I have the pitch at six?",
+     "a": "ممكن آخد الملعب الساعة ستة؟"
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Could you help me, please?",
+     "a": "ممكن تساعدني لو سمحت؟"
+    },
+    {
+     "e": "Of course.",
+     "a": "طبعًا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Can I have the cones, please?",
+     "a": "ممكن المخاريط لو سمحت؟"
+    },
+    {
+     "e": "Could you bring the bibs?",
+     "a": "ممكن تجيب الفستات؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اطلب الملعب الساعة 6 بأدب",
+    "model": "Can I have the pitch at six o'clock, please?"
+   },
+   {
+    "type": "say",
+    "prompt": "اطلب مساعدة من مدير الأكاديمية",
+    "model": "Excuse me, could you help me, please?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «can I have»؟",
+    "options": [
+     "ممكن آخد",
+     "ممكن تعمل",
+     "لو سمحت",
+     "شكرًا"
+    ],
+    "answer": 0,
+    "why": "can I have = ممكن آخد"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ممكن تعمل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "can I have",
+     "could you",
+     "please",
+     "thank you"
+    ],
+    "answer": 1,
+    "why": "ممكن تعمل = could you"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "Can",
+     "the",
+     "have",
+     "cones,",
+     "please?"
+    ],
+    "answer": "Can I have the cones, please?",
+    "ar": "ممكن المخاريط لو سمحت؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Can I have the cones, please?» — إيه اللي بيطلبه؟",
+    "options": [
+     "لو سمحت",
+     "شكرًا",
+     "ممكن المخاريط لو سمحت؟",
+     "ممكن تساعدني لو سمحت؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ممكن المخاريط لو سمحت؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لو سمحت» — تقول إيه في الملعب؟",
+    "options": [
+     "can I have",
+     "could you",
+     "thank you",
+     "please"
+    ],
+    "answer": 3,
+    "why": "لو سمحت = please"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أكتر أدبًا؟",
+    "options": [
+     "Could you help me, please?",
+     "Help me!",
+     "You help."
+    ],
+    "answer": 0,
+    "why": "Could you + please = ألطف."
+   },
+   {
+    "q": "«ممكن آخد» =؟",
+    "options": [
+     "Can I have…?",
+     "Can I go…?",
+     "Can I be…?"
+    ],
+    "answer": 0,
+    "why": "Can I have = ممكن آخد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "can I have",
+     "back": "ممكن آخد"
+    },
+    {
+     "front": "could you",
+     "back": "ممكن تعمل"
+    },
+    {
+     "front": "please",
+     "back": "لو سمحت"
+    },
+    {
+     "front": "thank you",
+     "back": "شكرًا"
+    },
+    {
+     "front": "excuse me",
+     "back": "عن إذنك"
+    },
+    {
+     "front": "of course",
+     "back": "طبعًا"
+    },
+    {
+     "front": "sorry",
+     "back": "آسف"
+    },
+    {
+     "front": "help",
+     "back": "يساعد"
+    }
+   ],
+   "prev": [
+    "U1-4-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "جملة واحدة: Can I have…, please?",
+   "bullets": [
+    "ممكن آخد… لو سمحت؟"
+   ],
+   "examples": [
+    {
+     "e": "Can I have water, please?",
+     "a": "ممكن مية لو سمحت؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Of course, no problem.",
+    "a": "طبعًا، مفيش مشكلة."
    }
   ]
  }
