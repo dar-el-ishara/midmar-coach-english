@@ -1,4 +1,4 @@
-/* دروس a1 — 7 درسًا مكتوبًا */
+/* دروس a1 — 14 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -1953,6 +1953,2260 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "It is worse today.",
     "a": "بقى أوحش النهاردة."
+   }
+  ]
+ },
+ "U1-1-L08": {
+  "id": "U1-1-L08",
+  "titleEn": "Daily life: at the shop",
+  "goal": "تشتري من محل بالإنجليزي: تسأل عن السعر وتختار.",
+  "minutes": 20,
+  "explain": [
+   "في المحل تحتاج 3 جمل: How much is this? / This one, please. / Thank you.",
+   "لما تسأل عن حاجة بعيدة: How much is that?",
+   "الأرقام اللي اتعلمتها في S0 هي اللي هتستخدمها هنا."
+  ],
+  "words": [
+   {
+    "en": "how much",
+    "ar": "بكام",
+    "pron": "هاو ماتش",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "How much is this?",
+     "a": "ده بكام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "this one",
+    "ar": "ده/دي",
+    "pron": "ذيس وَن",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "This one, please.",
+     "a": "ده لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "that one",
+    "ar": "ده هناك",
+    "pron": "ذات وَن",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "That one is cheap.",
+     "a": "ده هناك رخيص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "expensive",
+    "ar": "غالي",
+    "pron": "إكسپنسيڤ",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It is expensive.",
+     "a": "ده غالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cheap",
+    "ar": "رخيص",
+    "pron": "تشيپ",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "This is cheap.",
+     "a": "ده رخيص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "money",
+    "ar": "فلوس",
+    "pron": "مَني",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "I have money.",
+     "a": "عندي فلوس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "price",
+    "ar": "سعر",
+    "pron": "برايس",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What is the price?",
+     "a": "السعر كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "change",
+    "ar": "فكة/باقي",
+    "pron": "تشينج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Keep the change.",
+     "a": "خلي الباقي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "size",
+    "ar": "مقاس",
+    "pron": "سايز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What size?",
+     "a": "مقاس إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "big",
+    "ar": "كبير",
+    "pron": "بيج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It is big.",
+     "a": "ده كبير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "small",
+    "ar": "صغير",
+    "pron": "سمول",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "A small one.",
+     "a": "واحد صغير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "buy",
+    "ar": "يشتري",
+    "pron": "باي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "I buy water.",
+     "a": "بشتري مية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "How much is this?",
+     "a": "ده بكام؟"
+    },
+    {
+     "e": "This one, please. Thank you.",
+     "a": "ده لو سمحت. شكرًا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "How much is the ball?",
+     "a": "الكورة بكام؟"
+    },
+    {
+     "e": "This one is cheap.",
+     "a": "ده رخيص."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اسأل عن سعر كورة",
+    "model": "How much is this ball?"
+   },
+   {
+    "type": "say",
+    "prompt": "اشترِ حاجة بجملتين",
+    "model": "How much is this? This one, please."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «how much»؟",
+    "options": [
+     "بكام",
+     "ده/دي",
+     "ده هناك",
+     "غالي"
+    ],
+    "answer": 0,
+    "why": "how much = بكام"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ده/دي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "how much",
+     "this one",
+     "that one",
+     "expensive"
+    ],
+    "answer": 1,
+    "why": "ده/دي = this one"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "How",
+     "the",
+     "much",
+     "ball?"
+    ],
+    "answer": "How much is the ball?",
+    "ar": "الكورة بكام؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «How much is the ball?» — إيه اللي بيطلبه؟",
+    "options": [
+     "ده هناك",
+     "غالي",
+     "الكورة بكام؟",
+     "ده بكام؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الكورة بكام؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ده هناك» — تقول إيه في الملعب؟",
+    "options": [
+     "how much",
+     "this one",
+     "expensive",
+     "that one"
+    ],
+    "answer": 3,
+    "why": "ده هناك = that one"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بكام؟» =؟",
+    "options": [
+     "How much?",
+     "How many?",
+     "Where?"
+    ],
+    "answer": 0,
+    "why": "السعر بـ how much."
+   },
+   {
+    "q": "cheap معناها؟",
+    "options": [
+     "رخيص",
+     "غالي",
+     "كبير"
+    ],
+    "answer": 0,
+    "why": "cheap = رخيص."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "how much",
+     "back": "بكام"
+    },
+    {
+     "front": "this one",
+     "back": "ده/دي"
+    },
+    {
+     "front": "that one",
+     "back": "ده هناك"
+    },
+    {
+     "front": "expensive",
+     "back": "غالي"
+    },
+    {
+     "front": "cheap",
+     "back": "رخيص"
+    },
+    {
+     "front": "money",
+     "back": "فلوس"
+    },
+    {
+     "front": "price",
+     "back": "سعر"
+    },
+    {
+     "front": "change",
+     "back": "فكة/باقي"
+    }
+   ],
+   "prev": [
+    "U1-1-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين: How much? / This one.",
+   "bullets": [
+    "بكام؟ · ده لو سمحت"
+   ],
+   "examples": [
+    {
+     "e": "How much is this?",
+     "a": "ده بكام؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "That one is expensive.",
+    "a": "ده هناك غالي."
+   }
+  ]
+ },
+ "U1-1-L09": {
+  "id": "U1-1-L09",
+  "titleEn": "Listening: describing a player",
+  "goal": "تسمع وصف لاعب في 5 جمل وتطلع منه المعلومات المهمة.",
+  "minutes": 20,
+  "explain": [
+   "الوصف بيبدأ بالاسم والمركز، وبعدها الصفات: fast, strong, good first touch.",
+   "ركز على: المركز (position)، القوة (strength)، ونقطة التحسين (needs work).",
+   "دي نفس الكلمات اللي هتكتبها في تقرير اللاعب بعدين."
+  ],
+  "words": [
+   {
+    "en": "describe",
+    "ar": "يوصف",
+    "pron": "دِسكرايب",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Describe the player.",
+     "a": "اوصف اللاعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "good",
+    "ar": "كويس",
+    "pron": "جود",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He is good.",
+     "a": "هو كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "needs work",
+    "ar": "محتاج شغل",
+    "pron": "نيدز وورك",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "His left foot needs work.",
+     "a": "قدمه الشمال محتاجة شغل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "very",
+    "ar": "جدًا",
+    "pron": "ڤيري",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He is very fast.",
+     "a": "هو سريع جدًا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "best",
+    "ar": "أحسن",
+    "pron": "بيست",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "His best skill is passing.",
+     "a": "أحسن مهارة عنده التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weak",
+    "ar": "ضعيف",
+    "pron": "ويك",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Left foot is weak.",
+     "a": "القدم الشمال ضعيفة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He is very good.",
+     "a": "هو كويس جدًا."
+    },
+    {
+     "e": "This needs work.",
+     "a": "ده محتاج شغل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He is fast and strong.",
+     "a": "هو سريع وقوي."
+    },
+    {
+     "e": "His left foot needs work.",
+     "a": "قدمه الشمال محتاجة شغل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اوصف لاعب في 3 جمل",
+    "model": "He is fast and strong. His best skill is passing. His left foot needs work."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الوصف بصوت عالي",
+    "model": "He is a fast winger. He is good in duels. His left foot needs work."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «describe»؟",
+    "options": [
+     "يوصف",
+     "كويس",
+     "محتاج شغل",
+     "جدًا"
+    ],
+    "answer": 0,
+    "why": "describe = يوصف"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كويس» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "describe",
+     "good",
+     "needs work",
+     "very"
+    ],
+    "answer": 1,
+    "why": "كويس = good"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "is",
+     "and",
+     "fast",
+     "strong."
+    ],
+    "answer": "He is fast and strong.",
+    "ar": "هو سريع وقوي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He is fast and strong.» — إيه اللي بيطلبه؟",
+    "options": [
+     "محتاج شغل",
+     "جدًا",
+     "هو سريع وقوي.",
+     "هو كويس جدًا."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو سريع وقوي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «محتاج شغل» — تقول إيه في الملعب؟",
+    "options": [
+     "describe",
+     "good",
+     "very",
+     "needs work"
+    ],
+    "answer": 3,
+    "why": "محتاج شغل = needs work"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "needs work معناها؟",
+    "options": [
+     "محتاج شغل",
+     "شغال",
+     "تمام"
+    ],
+    "answer": 0,
+    "why": "needs work = محتاج تحسين."
+   },
+   {
+    "q": "weak معناها؟",
+    "options": [
+     "ضعيف",
+     "قوي",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "weak = ضعيف."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "describe",
+     "back": "يوصف"
+    },
+    {
+     "front": "good",
+     "back": "كويس"
+    },
+    {
+     "front": "needs work",
+     "back": "محتاج شغل"
+    },
+    {
+     "front": "very",
+     "back": "جدًا"
+    },
+    {
+     "front": "best",
+     "back": "أحسن"
+    },
+    {
+     "front": "weak",
+     "back": "ضعيف"
+    }
+   ],
+   "prev": [
+    "U1-1-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 صفات: fast, strong, good.",
+   "bullets": [
+    "سريع · قوي · كويس"
+   ],
+   "examples": [
+    {
+     "e": "He is fast.",
+     "a": "هو سريع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "His best skill is passing.",
+    "a": "أحسن مهارة عنده التمرير."
+   }
+  ]
+ },
+ "U1-1-L10": {
+  "id": "U1-1-L10",
+  "titleEn": "Review and test 1",
+  "goal": "مراجعة أول وحدة A1.1 واختبار قصير على be والملكية والوصف.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي غطّت: am/is/are، this/these، الملكية، الصفة قبل الاسم، there is/are، أجزاء الجسم، الألم، المحل، والوصف.",
+   "المراجعة دي اختبار مش قراءة. لو غلطت، ارجع للدرس."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is review.",
+     "a": "مراجعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is test.",
+     "a": "اختبار"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "question",
+    "ar": "سؤال",
+    "pron": "كويستشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is question.",
+     "a": "سؤال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "answer",
+    "ar": "إجابة",
+    "pron": "أنسر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is answer.",
+     "a": "إجابة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "remember",
+    "ar": "يتذكر",
+    "pron": "رِمِمبر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is remember.",
+     "a": "يتذكر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "تدريب",
+    "pron": "پراكتیس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is practice.",
+     "a": "تدريب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Good question.",
+     "a": "سؤال كويس."
+    },
+    {
+     "e": "I remember now.",
+     "a": "افتكرت دلوقتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Practice every day.",
+     "a": "اتدرب كل يوم."
+    },
+    {
+     "e": "Answer the question.",
+     "a": "جاوب على السؤال."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل: أنا مدرب، هو مساعدي، فيه عشر مخاريط",
+    "model": "I am a coach. He is my assistant. There are ten cones."
+   },
+   {
+    "type": "say",
+    "prompt": "وصف لاعب في جملتين",
+    "model": "He is fast and strong. His position is midfield."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "سؤال",
+     "إجابة"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "question",
+     "answer"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "day.",
+     "every",
+     "Practice"
+    ],
+    "answer": "Practice every day.",
+    "ar": "اتدرب كل يوم."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Practice every day.» — إيه اللي بيطلبه؟",
+    "options": [
+     "سؤال",
+     "إجابة",
+     "اتدرب كل يوم.",
+     "سؤال كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اتدرب كل يوم."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «سؤال» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "answer",
+     "question"
+    ],
+    "answer": 3,
+    "why": "سؤال = question"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«فيه عشر مخاريط» =؟",
+    "options": [
+     "There are ten cones.",
+     "There is ten cones.",
+     "Ten cones there."
+    ],
+    "answer": 0,
+    "why": "الجمع + there are."
+   },
+   {
+    "q": "الصح: «جناح سريع»",
+    "options": [
+     "a fast winger",
+     "a winger fast",
+     "fast winger a"
+    ],
+    "answer": 0,
+    "why": "الصفة قبل الاسم."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "question",
+     "back": "سؤال"
+    },
+    {
+     "front": "answer",
+     "back": "إجابة"
+    },
+    {
+     "front": "remember",
+     "back": "يتذكر"
+    },
+    {
+     "front": "practice",
+     "back": "تدريب"
+    }
+   ],
+   "prev": [
+    "U1-1-L01",
+    "U1-1-L02",
+    "U1-1-L03",
+    "U1-1-L04",
+    "U1-1-L05",
+    "U1-1-L06",
+    "U1-1-L07",
+    "U1-1-L08",
+    "U1-1-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 5 حاجات بس.",
+   "bullets": [
+    "I am a coach.",
+    "He is my assistant.",
+    "There are ten cones.",
+    "My team is ready.",
+    "My knee hurts."
+   ],
+   "examples": [
+    {
+     "e": "My team is ready.",
+     "a": "فريقي جاهز."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "This is my ball.",
+    "a": "دي كورتي."
+   }
+  ]
+ },
+ "U1-2-L01": {
+  "id": "U1-2-L01",
+  "titleEn": "30 new pitch commands",
+  "goal": "تضيف 30 أمر جديد لأوامر الملعب اللي عندك.",
+  "minutes": 28,
+  "explain": [
+   "دي أوامر المستوى التاني: close down, drop back, hold the line, switch play, overlap.",
+   "كل أمر بيوصف حركة جماعية مش فردية — دي لغة التكتيك الأولى.",
+   "استخدمها في التمرين: «Drop back!» «Hold the line!»"
+  ],
+  "words": [
+   {
+    "en": "close down",
+    "ar": "اضغط/اقفل المساحة",
+    "pron": "كلوز داون",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Close down the space!",
+     "a": "اقفل المساحة!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drop back",
+    "ar": "ارجع لورا",
+    "pron": "دراپ باك",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Drop back, defence!",
+     "a": "ارجعوا لورا يا دفاع!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hold the line",
+    "ar": "حافظ على الخط",
+    "pron": "هولد ذَ لاين",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Hold the line!",
+     "a": "حافظوا على الخط!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "switch play",
+    "ar": "غيّر اتجاه اللعب",
+    "pron": "سويتش پلاي",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Switch play to the left.",
+     "a": "غيّر اللعب للشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "overlap",
+    "ar": "يجري من ورا",
+    "pron": "أوڤرلاپ",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "The full-back overlaps.",
+     "a": "الظهير بيجري من ورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "press",
+    "ar": "يضغط",
+    "pron": "پريس",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Press high!",
+     "a": "اضغطوا عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cover",
+    "ar": "يغطي",
+    "pron": "كَوَر",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Cover the centre.",
+     "a": "غطي الوسط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mark",
+    "ar": "يراقب لاعب",
+    "pron": "مارك",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Mark the number 9.",
+     "a": "راقب رقم 9"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "track back",
+    "ar": "يرجع يدافع",
+    "pron": "تراك باك",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Track back, winger!",
+     "a": "ارجع يا جناح!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "step up",
+    "ar": "يطلع الخط",
+    "pron": "ستيپ أپ",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Step up together!",
+     "a": "اطلعوا مع بعض!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "spread out",
+    "ar": "افتح اللعب",
+    "pron": "سپرِد آوت",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Spread out wide!",
+     "a": "افتحوا على الجناب!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "keep shape",
+    "ar": "حافظ على الشكل",
+    "pron": "كيپ شيپ",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Keep your shape.",
+     "a": "حافظ على شكلكم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "one touch",
+    "ar": "لمسة واحدة",
+    "pron": "وَن تاتش",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "One touch, quick!",
+     "a": "لمسة واحدة، بسرعة!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "two touches",
+    "ar": "لمستين",
+    "pron": "تو تاتشز",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Two touches max.",
+     "a": "لمستين بالكتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "face forward",
+    "ar": "اتجه لقدام",
+    "pron": "فيس فورورد",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Face forward when you receive.",
+     "a": "اتجه لقدام وإنت بتستلم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scan",
+    "ar": "يبص حواليه",
+    "pron": "سكان",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Scan before the ball.",
+     "a": "ابص حواليك قبل الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "anticipate",
+    "ar": "يتوقع",
+    "pron": "أنتيسيپيت",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Anticipate the pass.",
+     "a": "توقع التمريرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "delay",
+    "ar": "يأخر",
+    "pron": "ديلاي",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Delay the attack.",
+     "a": "أخر الهجمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recover",
+    "ar": "يرجع/يستعيد",
+    "pron": "ريكَڤر",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Recover your position!",
+     "a": "ارجع لمركزك!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "counter",
+    "ar": "هجمة مرتدة",
+    "pron": "كاونتر",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Counter fast!",
+     "a": "اهجم مرتدة بسرعة!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set piece",
+    "ar": "كرة ثابتة",
+    "pron": "سِت پيس",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Set piece practice.",
+     "a": "تدريب الكرات الثابتة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "second ball",
+    "ar": "الكرة الثانية",
+    "pron": "سيكند بول",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Win the second ball!",
+     "a": "اكسب الكورة التانية!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stay compact",
+    "ar": "خليكوا قريبين",
+    "pron": "ستيه كومپاكت",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Stay compact!",
+     "a": "خليكوا قريبين!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "show inside",
+    "ar": "وجّهه لجوه",
+    "pron": "شو إنسايد",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Show him inside.",
+     "a": "وجّهه لجوه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "show outside",
+    "ar": "وجّهه لبره",
+    "pron": "شو آوتسايد",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Show him outside.",
+     "a": "وجّهه لبره"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "win the duel",
+    "ar": "اكسب الالتحام",
+    "pron": "وين ذَ ديوَل",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Win your duels!",
+     "a": "اكسبوا الالتحامات!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "find space",
+    "ar": "لاقي مساحة",
+    "pron": "فايند سپيس",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Find space between the lines.",
+     "a": "لاقي مساحة بين الخطوط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "play out",
+    "ar": "اطلع بالكورة",
+    "pron": "پلاي آوت",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Play out from the back.",
+     "a": "اطلعوا بالكورة من ورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clear the ball",
+    "ar": "شيل الكورة",
+    "pron": "كلير ذَ بول",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Clear the ball!",
+     "a": "شيل الكورة!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "slow it down",
+    "ar": "هدّي اللعب",
+    "pron": "سلو إت داون",
+    "pos": "فعل أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Slow it down, keep the ball.",
+     "a": "هدّي اللعب، حافظ على الكورة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Slow down, please.",
+     "a": "هدّي لو سمحت."
+    },
+    {
+     "e": "Keep going!",
+     "a": "كمّل!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Press high and win the second ball!",
+     "a": "اضغطوا عالي واكسبوا الكورة التانية!"
+    },
+    {
+     "e": "Hold the line, don't drop!",
+     "a": "حافظوا على الخط، مترجعوش!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 10 أوامر من الجداد بسرعة",
+    "model": "Close down! Drop back! Hold the line! Switch play! Press! Cover! Mark! Track back! Stay compact! Win the duel!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب «حافظ على الخط»",
+    "model": "Hold the line."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «close down»؟",
+    "options": [
+     "اضغط/اقفل المساحة",
+     "ارجع لورا",
+     "حافظ على الخط",
+     "غيّر اتجاه اللعب"
+    ],
+    "answer": 0,
+    "why": "close down = اضغط/اقفل المساحة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ارجع لورا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "close down",
+     "drop back",
+     "hold the line",
+     "switch play"
+    ],
+    "answer": 1,
+    "why": "ارجع لورا = drop back"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "win",
+     "the",
+     "high",
+     "Press",
+     "ball!",
+     "second"
+    ],
+    "answer": "Press high and win the second ball!",
+    "ar": "اضغطوا عالي واكسبوا الكورة التانية!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Press high and win the second ball!» — إيه اللي بيطلبه؟",
+    "options": [
+     "حافظ على الخط",
+     "غيّر اتجاه اللعب",
+     "اضغطوا عالي واكسبوا الكورة التانية!",
+     "هدّي لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اضغطوا عالي واكسبوا الكورة التانية!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «حافظ على الخط» — تقول إيه في الملعب؟",
+    "options": [
+     "close down",
+     "drop back",
+     "switch play",
+     "hold the line"
+    ],
+    "answer": 3,
+    "why": "حافظ على الخط = hold the line"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "hold the line معناها؟",
+    "options": [
+     "حافظ على الخط",
+     "اطلع الخط",
+     "ارجع لورا"
+    ],
+    "answer": 0,
+    "why": "hold = حافظ."
+   },
+   {
+    "q": "overlap معناها؟",
+    "options": [
+     "يجري من ورا",
+     "يغطي",
+     "يضغط"
+    ],
+    "answer": 0,
+    "why": "overlap = الجري من خلف الزميل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "close down",
+     "back": "اضغط/اقفل المساحة"
+    },
+    {
+     "front": "drop back",
+     "back": "ارجع لورا"
+    },
+    {
+     "front": "hold the line",
+     "back": "حافظ على الخط"
+    },
+    {
+     "front": "switch play",
+     "back": "غيّر اتجاه اللعب"
+    },
+    {
+     "front": "overlap",
+     "back": "يجري من ورا"
+    },
+    {
+     "front": "press",
+     "back": "يضغط"
+    },
+    {
+     "front": "cover",
+     "back": "يغطي"
+    },
+    {
+     "front": "mark",
+     "back": "يراقب لاعب"
+    }
+   ],
+   "prev": [
+    "U1-1-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "5 أوامر بس: press, cover, mark, drop back, hold the line.",
+   "bullets": [
+    "اضغط · غطي · راقب · ارجع · حافظ على الخط"
+   ],
+   "examples": [
+    {
+     "e": "Press!",
+     "a": "اضغط!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Switch play to the right.",
+    "a": "غيّر اللعب لليمين."
+   }
+  ]
+ },
+ "U1-2-L02": {
+  "id": "U1-2-L02",
+  "titleEn": "Negative imperatives",
+  "goal": "تنهى لاعب عن حاجة: Don't + فعل.",
+  "minutes": 18,
+  "explain": [
+   "النهي في الإنجليزي: Don't + الفعل. Don't stop! = متوقفش.",
+   "مهم جدًا في الملعب: Don't dive in! Don't rush! Don't leave space!",
+   "الفرق بين Stop! (قف) و Don't stop! (متوقفش) — حرف واحد يقلب المعنى."
+  ],
+  "words": [
+   {
+    "en": "don't",
+    "ar": "لا / متـ",
+    "pron": "دونت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Don't stop!",
+     "a": "متوقفش!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "never",
+    "ar": "عمرك ما",
+    "pron": "نيڤر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Never give up.",
+     "a": "متستسلمش أبدًا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rush",
+    "ar": "يستعجل",
+    "pron": "رَش",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Don't rush the pass.",
+     "a": "متستعجلش التمريرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dive in",
+    "ar": "يتدخل بسرعة",
+    "pron": "دايڤ إن",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Don't dive in!",
+     "a": "متدخلش بسرعة!"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "Don't + فعل",
+   "body": "النهي = Don't + الفعل. Don't run · Don't stop · Don't leave space.",
+   "examples": [
+    {
+     "e": "Don't rush.",
+     "a": "متستعجلش."
+    },
+    {
+     "e": "Don't leave space.",
+     "a": "متسيبش مساحة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Don't worry.",
+     "a": "متقلقش."
+    },
+    {
+     "e": "Don't be late.",
+     "a": "متتأخرش."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Don't dive in!",
+     "a": "متدخلش بسرعة!"
+    },
+    {
+     "e": "Don't leave space!",
+     "a": "متسيبش مساحة!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب: متوقفش، متستعجلش",
+    "model": "Don't stop. Don't rush."
+   },
+   {
+    "type": "say",
+    "prompt": "قول 3 أوامر نهي في الملعب",
+    "model": "Don't stop! Don't dive in! Don't leave space!"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «don't»؟",
+    "options": [
+     "لا / متـ",
+     "عمرك ما",
+     "يستعجل",
+     "يتدخل بسرعة"
+    ],
+    "answer": 0,
+    "why": "don't = لا / متـ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عمرك ما» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "don't",
+     "never",
+     "rush",
+     "dive in"
+    ],
+    "answer": 1,
+    "why": "عمرك ما = never"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "in!",
+     "dive",
+     "Don't"
+    ],
+    "answer": "Don't dive in!",
+    "ar": "متدخلش بسرعة!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Don't dive in!» — إيه اللي بيطلبه؟",
+    "options": [
+     "يستعجل",
+     "يتدخل بسرعة",
+     "متدخلش بسرعة!",
+     "متقلقش."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: متدخلش بسرعة!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يستعجل» — تقول إيه في الملعب؟",
+    "options": [
+     "don't",
+     "never",
+     "dive in",
+     "rush"
+    ],
+    "answer": 3,
+    "why": "يستعجل = rush"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«متجريش» =؟",
+    "options": [
+     "Don't run.",
+     "No run.",
+     "Not run."
+    ],
+    "answer": 0,
+    "why": "Don't + فعل."
+   },
+   {
+    "q": "Don't stop معناها؟",
+    "options": [
+     "متوقفش",
+     "قف",
+     "استنى"
+    ],
+    "answer": 0,
+    "why": "النهي = متوقفش."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "don't",
+     "back": "لا / متـ"
+    },
+    {
+     "front": "never",
+     "back": "عمرك ما"
+    },
+    {
+     "front": "rush",
+     "back": "يستعجل"
+    },
+    {
+     "front": "dive in",
+     "back": "يتدخل بسرعة"
+    }
+   ],
+   "prev": [
+    "U1-2-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "قاعدة واحدة: Don't + فعل.",
+   "bullets": [
+    "Don't run = متجريش"
+   ],
+   "examples": [
+    {
+     "e": "Don't worry.",
+     "a": "متقلقش."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Never give up.",
+    "a": "متستسلمش أبدًا."
+   }
+  ]
+ },
+ "U1-2-L03": {
+  "id": "U1-2-L03",
+  "titleEn": "Sequencing words",
+  "goal": "ترتّب الكلام: first, then, next, after that, finally.",
+  "minutes": 20,
+  "explain": [
+   "لما تشرح تمرين، الترتيب هو اللي بيخلي اللاعب يفهم: First… then… after that… finally…",
+   "أربع كلمات بسيطة بتنظّم أي شرح.",
+   "جرّبها في التمرين: «First, pass. Then, move. After that, shoot.»"
+  ],
+  "words": [
+   {
+    "en": "first",
+    "ar": "أولًا",
+    "pron": "فيرست",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "First, pass the ball.",
+     "a": "أولًا، مرّر الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "then",
+    "ar": "بعدها",
+    "pron": "ذِن",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Then, move.",
+     "a": "بعدها، اتحرك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next",
+    "ar": "بعد كده",
+    "pron": "نيكست",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Next, shoot.",
+     "a": "بعد كده، شوط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "after that",
+    "ar": "بعد ده",
+    "pron": "آفتر ذات",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "After that, rest.",
+     "a": "بعد ده، ارتاح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finally",
+    "ar": "في الآخر",
+    "pron": "فاينالي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Finally, cool down.",
+     "a": "في الآخر، تهدئة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "step",
+    "ar": "خطوة",
+    "pron": "ستيپ",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Step one: pass.",
+     "a": "الخطوة الأولى: مرّر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "ترتيب الشرح",
+   "body": "First → then → after that → finally. وكلمة step بتساعد: Step one, step two.",
+   "examples": [
+    {
+     "e": "First, warm up. Then, pass.",
+     "a": "أولًا إحماء. بعدها تمرير."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "First, coffee. Then, work.",
+     "a": "أولًا قهوة. بعدها شغل."
+    },
+    {
+     "e": "Finally, I go home.",
+     "a": "في الآخر، بروح البيت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "First, pass. Then, move.",
+     "a": "أولًا مرّر. بعدها اتحرك."
+    },
+    {
+     "e": "Finally, cool down.",
+     "a": "في الآخر، تهدئة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب شرح تمرين بـ first / then / finally",
+    "model": "First, pass the ball. Then, move to the cone. Finally, shoot."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح 3 خطوات بصوت عالي",
+    "model": "First, warm up. Then, do the drill. Finally, cool down."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «first»؟",
+    "options": [
+     "أولًا",
+     "بعدها",
+     "بعد كده",
+     "بعد ده"
+    ],
+    "answer": 0,
+    "why": "first = أولًا"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بعدها» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "first",
+     "then",
+     "next",
+     "after that"
+    ],
+    "answer": 1,
+    "why": "بعدها = then"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "pass.",
+     "Then,",
+     "move.",
+     "First,"
+    ],
+    "answer": "First, pass. Then, move.",
+    "ar": "أولًا مرّر. بعدها اتحرك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «First, pass. Then, move.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بعد كده",
+     "بعد ده",
+     "أولًا مرّر. بعدها اتحرك.",
+     "أولًا قهوة. بعدها شغل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أولًا مرّر. بعدها اتحرك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بعد كده» — تقول إيه في الملعب؟",
+    "options": [
+     "first",
+     "then",
+     "after that",
+     "next"
+    ],
+    "answer": 3,
+    "why": "بعد كده = next"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بعدها» =؟",
+    "options": [
+     "then",
+     "first",
+     "finally"
+    ],
+    "answer": 0,
+    "why": "then = بعدها."
+   },
+   {
+    "q": "آخر خطوة بتبدأ بـ؟",
+    "options": [
+     "finally",
+     "first",
+     "next"
+    ],
+    "answer": 0,
+    "why": "finally = في الآخر."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "first",
+     "back": "أولًا"
+    },
+    {
+     "front": "then",
+     "back": "بعدها"
+    },
+    {
+     "front": "next",
+     "back": "بعد كده"
+    },
+    {
+     "front": "after that",
+     "back": "بعد ده"
+    },
+    {
+     "front": "finally",
+     "back": "في الآخر"
+    },
+    {
+     "front": "step",
+     "back": "خطوة"
+    }
+   ],
+   "prev": [
+    "U1-2-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: first / then.",
+   "bullets": [
+    "First, pass. Then, move."
+   ],
+   "examples": [
+    {
+     "e": "First, pass.",
+     "a": "أولًا، مرّر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "After that, we rest.",
+    "a": "بعد ده بنرتاح."
+   }
+  ]
+ },
+ "U1-2-L04": {
+  "id": "U1-2-L04",
+  "titleEn": "Three-step drill instructions",
+  "goal": "تشرح تمرين في 3 خطوات واضحة وتتأكد إن اللاعيبة فهموا.",
+  "minutes": 22,
+  "explain": [
+   "الشرح المثالي 3 خطوات: التنظيم، الحركة، الشرط.",
+   "مثال: «Two lines. Pass and follow. Ten minutes.»",
+   "وفي الآخر سؤال واحد: Any questions? — ده بيوفر وقت كبير."
+  ],
+  "words": [
+   {
+    "en": "drill",
+    "ar": "تمرين",
+    "pron": "دريل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This drill is for passing.",
+     "a": "التمرين ده للتمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "line",
+    "ar": "خط",
+    "pron": "لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two lines, please.",
+     "a": "خطين لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "follow",
+    "ar": "اتبع",
+    "pron": "فولو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Follow your pass.",
+     "a": "اتبع تمريرتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "minutes",
+    "ar": "دقايق",
+    "pron": "مينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten minutes.",
+     "a": "عشر دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "any questions",
+    "ar": "في أسئلة؟",
+    "pron": "إني كويستشنز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Any questions?",
+     "a": "في أي أسئلة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "again",
+    "ar": "تاني",
+    "pron": "أجين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Again, please.",
+     "a": "تاني لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready? Go!",
+     "a": "جاهز؟ ابدأ!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "demonstrate",
+    "ar": "يوضّح بالعمل",
+    "pron": "دِمونستريت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will demonstrate.",
+     "a": "هوضّح بالعمل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Any questions?",
+     "a": "في أي أسئلة؟"
+    },
+    {
+     "e": "Again, please.",
+     "a": "تاني لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Two lines. Pass and follow.",
+     "a": "خطين. مرّر واتبع."
+    },
+    {
+     "e": "Ten minutes, then we change.",
+     "a": "عشر دقايق، وبعدها بنغيّر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب شرح تمرين في 3 خطوات",
+    "model": "Two lines. Pass and follow. Ten minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرينك بصوت عالي زي ما هتقوله في الملعب",
+    "model": "Listen. Two lines. Pass and follow. Ten minutes. Any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «drill»؟",
+    "options": [
+     "تمرين",
+     "خط",
+     "اتبع",
+     "دقايق"
+    ],
+    "answer": 0,
+    "why": "drill = تمرين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «خط» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "drill",
+     "line",
+     "follow",
+     "minutes"
+    ],
+    "answer": 1,
+    "why": "خط = line"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Two",
+     "and",
+     "Pass",
+     "lines.",
+     "follow."
+    ],
+    "answer": "Two lines. Pass and follow.",
+    "ar": "خطين. مرّر واتبع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Two lines. Pass and follow.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اتبع",
+     "دقايق",
+     "خطين. مرّر واتبع.",
+     "في أي أسئلة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خطين. مرّر واتبع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اتبع» — تقول إيه في الملعب؟",
+    "options": [
+     "drill",
+     "line",
+     "minutes",
+     "follow"
+    ],
+    "answer": 3,
+    "why": "اتبع = follow"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أهم سؤال بعد الشرح؟",
+    "options": [
+     "Any questions?",
+     "Where is the ball?",
+     "Who is he?"
+    ],
+    "answer": 0,
+    "why": "بيوفر وقت وبيتأكد من الفهم."
+   },
+   {
+    "q": "«اتبع تمريرتك» =؟",
+    "options": [
+     "Follow your pass.",
+     "Pass your follow.",
+     "Run your pass."
+    ],
+    "answer": 0,
+    "why": "follow = اتبع."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "drill",
+     "back": "تمرين"
+    },
+    {
+     "front": "line",
+     "back": "خط"
+    },
+    {
+     "front": "follow",
+     "back": "اتبع"
+    },
+    {
+     "front": "minutes",
+     "back": "دقايق"
+    },
+    {
+     "front": "any questions",
+     "back": "في أسئلة؟"
+    },
+    {
+     "front": "again",
+     "back": "تاني"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "demonstrate",
+     "back": "يوضّح بالعمل"
+    }
+   ],
+   "prev": [
+    "U1-2-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات بس.",
+   "bullets": [
+    "التنظيم · الحركة · الوقت"
+   ],
+   "examples": [
+    {
+     "e": "Two lines. Pass. Ten minutes.",
+     "a": "خطين. مرّر. عشر دقايق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I will demonstrate first.",
+    "a": "هوضّح بالعمل الأول."
    }
   ]
  }
