@@ -11,7 +11,8 @@
       '<div class="row between"><span class="a">' + esc(a) + '</span>' + speakBtn(a, "ar") + '</div></div>';
   }
   function sec(title, num, body) {
-    return '<section class="sec"><div class="sec-h"><span class="num">' + num + '</span><span>' + esc(title) + '</span></div><div class="sec-b">' + body + '</div></section>';
+    var anchor = /الكلمات/.test(title) ? "words" : (/تدريب/.test(title) ? "drills" : (/اختبار/.test(title) ? "quiz" : (/شرح/.test(title) ? "explain" : "")));
+    return '<section class="sec"' + (anchor ? ' data-anchor="' + anchor + '"' : "") + '><div class="sec-h"><span class="num">' + num + '</span><span>' + esc(title) + '</span></div><div class="sec-b">' + body + '</div></section>';
   }
   function pill(txt, cls) { return '<span class="pill ' + (cls || "") + '">' + esc(txt) + '</span>'; }
   function bar(pct) { return '<div class="bar"><i style="width:' + Math.round(pct * 100) + '%"></i></div>'; }

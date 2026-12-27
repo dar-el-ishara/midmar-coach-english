@@ -32,6 +32,11 @@
       a.classList.toggle("active", t === name);
     });
     backBtn.hidden = tabs.indexOf(name) >= 0;
+    var to = (location.search.match(/[?&]to=([a-z]+)/) || [])[1];
+    if (to) {
+      var target = document.querySelector('[data-anchor="' + to + '"]');
+      if (target) { target.scrollIntoView({ block: "start" }); return; }
+    }
     window.scrollTo(0, 0);
     document.title = "إنجليزي المدرب" + (name === "lesson" && MCE.meta(arg).title_ar ? " — " + MCE.meta(arg).title_ar : "");
   }
