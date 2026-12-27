@@ -1,4 +1,4 @@
-/* دروس a1 — 25 درسًا مكتوبًا */
+/* دروس a1 — 30 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -7514,6 +7514,1499 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "They play on Saturday.",
     "a": "بيلعبوا السبت."
+   }
+  ]
+ },
+ "U1-3-L06": {
+  "id": "U1-3-L06",
+  "titleEn": "Adverbs of frequency",
+  "goal": "تقول بتعمل الحاجة قد إيه: always, usually, sometimes, never.",
+  "minutes": 20,
+  "explain": [
+   "الظروف دي بتيجي قبل الفعل الأساسي: I always arrive early. وبعد be: He is always late.",
+   "الترتيب من الأكتر للأقل: always → usually → sometimes → never.",
+   "دي اللي بتخلي كلامك عن الروتين دقيق."
+  ],
+  "words": [
+   {
+    "en": "always",
+    "ar": "دايمًا",
+    "pron": "ألويز",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I always arrive early.",
+     "a": "دايمًا بوصل بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "usually",
+    "ar": "عادة",
+    "pron": "يوجوالي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I usually plan on Sunday.",
+     "a": "عادة بخطّط يوم الأحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sometimes",
+    "ar": "أحيانًا",
+    "pron": "سَمتايمز",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Sometimes we train late.",
+     "a": "أحيانًا بنتدرب متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "never",
+    "ar": "أبدًا",
+    "pron": "نيڤر",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I never cancel training.",
+     "a": "عمري ما ألغي تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "often",
+    "ar": "كتير",
+    "pron": "أوفن",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We often watch video.",
+     "a": "كتير بتفرج على فيديو"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "late",
+    "ar": "متأخر",
+    "pron": "ليت",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "He is always late.",
+     "a": "هو دايمًا متأخر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "مكان الظرف",
+   "body": "قبل الفعل: I always arrive early. بعد be: He is always late.",
+   "examples": [
+    {
+     "e": "I usually plan on Sunday.",
+     "a": "عادة بخطّط يوم الأحد."
+    },
+    {
+     "e": "They are never late.",
+     "a": "هم عمرو ما بيتأخروا."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I always drink coffee.",
+     "a": "دايمًا بشرب قهوة."
+    },
+    {
+     "e": "I never eat late.",
+     "a": "عمري ما باكل متأخر."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I always start with a warm-up.",
+     "a": "دايمًا ببدأ بإحماء."
+    },
+    {
+     "e": "We sometimes play small games.",
+     "a": "أحيانًا بنلعب ألعاب صغيرة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن روتينك بالظروف دي",
+    "model": "I always arrive early. I usually plan on Sunday. I never cancel training."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي روتينك الأسبوعي",
+    "model": "I usually train on Tuesday. I sometimes watch video. I never train on Friday."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «always»؟",
+    "options": [
+     "دايمًا",
+     "عادة",
+     "أحيانًا",
+     "أبدًا"
+    ],
+    "answer": 0,
+    "why": "always = دايمًا"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عادة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "always",
+     "usually",
+     "sometimes",
+     "never"
+    ],
+    "answer": 1,
+    "why": "عادة = usually"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "with",
+     "start",
+     "always",
+     "warm-up."
+    ],
+    "answer": "I always start with a warm-up.",
+    "ar": "دايمًا ببدأ بإحماء."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I always start with a warm-up.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أحيانًا",
+     "أبدًا",
+     "دايمًا ببدأ بإحماء.",
+     "دايمًا بشرب قهوة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: دايمًا ببدأ بإحماء."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أحيانًا» — تقول إيه في الملعب؟",
+    "options": [
+     "always",
+     "usually",
+     "never",
+     "sometimes"
+    ],
+    "answer": 3,
+    "why": "أحيانًا = sometimes"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "مكان الظرف الصح:",
+    "options": [
+     "I always arrive early.",
+     "I arrive always early.",
+     "Always I arrive early."
+    ],
+    "answer": 0,
+    "why": "قبل الفعل الأساسي."
+   },
+   {
+    "q": "never معناها؟",
+    "options": [
+     "أبدًا",
+     "دايمًا",
+     "أحيانًا"
+    ],
+    "answer": 0,
+    "why": "never = أبدًا."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "always",
+     "back": "دايمًا"
+    },
+    {
+     "front": "usually",
+     "back": "عادة"
+    },
+    {
+     "front": "sometimes",
+     "back": "أحيانًا"
+    },
+    {
+     "front": "never",
+     "back": "أبدًا"
+    },
+    {
+     "front": "often",
+     "back": "كتير"
+    },
+    {
+     "front": "late",
+     "back": "متأخر"
+    }
+   ],
+   "prev": [
+    "U1-3-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "ظرفين: always / never.",
+   "bullets": [
+    "I always arrive early.",
+    "I never cancel."
+   ],
+   "examples": [
+    {
+     "e": "I always arrive early.",
+     "a": "دايمًا بوصل بدري."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Sometimes we train late.",
+    "a": "أحيانًا بنتدرب متأخر."
+   }
+  ]
+ },
+ "U1-3-L07": {
+  "id": "U1-3-L07",
+  "titleEn": "Sets, reps and rest",
+  "goal": "تكتب وتشرح الحمل في التمرين: sets × reps + rest.",
+  "minutes": 20,
+  "explain": [
+   "الصيغة اللي بتتقال: three sets of ten reps, with one minute rest.",
+   "sets = مجموعات، reps = تكرارات، rest = راحة.",
+   "دي أهم صيغة في الإعداد البدني، وبتتكتب في خطة الحصة."
+  ],
+  "words": [
+   {
+    "en": "sets",
+    "ar": "مجموعات",
+    "pron": "سِتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three sets.",
+     "a": "تلات مجموعات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reps",
+    "ar": "تكرارات",
+    "pron": "رِيپس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten reps.",
+     "a": "عشر تكرارات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest",
+    "ar": "راحة",
+    "pron": "رِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One minute rest.",
+     "a": "راحة دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "load",
+    "ar": "حمل",
+    "pron": "لود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Low load today.",
+     "a": "حمل خفيف النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "intensity",
+    "ar": "شدة",
+    "pron": "إنتنسِتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "High intensity.",
+     "a": "شدة عالية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recovery",
+    "ar": "استشفاء",
+    "pron": "ريكَڤري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Recovery day.",
+     "a": "يوم استشفاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set of",
+    "ar": "مجموعة من",
+    "pron": "سِت أوف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two sets of eight.",
+     "a": "مجموعتين من تمانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "between",
+    "ar": "بين",
+    "pron": "بتويين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Rest between sets.",
+     "a": "راحة بين المجموعات"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "sets of reps",
+   "body": "3 sets of 10 reps = 3 مجموعات × 10 تكرارات. والراحة: one minute rest between sets.",
+   "examples": [
+    {
+     "e": "Three sets of ten reps.",
+     "a": "تلات مجموعات من عشر تكرارات."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Two sets, then rest.",
+     "a": "مجموعتين، وبعدها راحة."
+    },
+    {
+     "e": "I need a rest day.",
+     "a": "محتاج يوم راحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Three sets of ten, one minute rest.",
+     "a": "تلات مجموعات من عشرة، راحة دقيقة."
+    },
+    {
+     "e": "Low intensity today.",
+     "a": "شدة خفيفة النهاردة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب: 4 مجموعات × 8 تكرارات، راحة دقيقة",
+    "model": "Four sets of eight reps, one minute rest."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الحمل لتمرين بدني",
+    "model": "Three sets of ten reps. One minute rest between sets."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «sets»؟",
+    "options": [
+     "مجموعات",
+     "تكرارات",
+     "راحة",
+     "حمل"
+    ],
+    "answer": 0,
+    "why": "sets = مجموعات"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تكرارات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "sets",
+     "reps",
+     "rest",
+     "load"
+    ],
+    "answer": 1,
+    "why": "تكرارات = reps"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "of",
+     "one",
+     "sets",
+     "ten,",
+     "Three",
+     "rest.",
+     "minute"
+    ],
+    "answer": "Three sets of ten, one minute rest.",
+    "ar": "تلات مجموعات من عشرة، راحة دقيقة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Three sets of ten, one minute rest.» — إيه اللي بيطلبه؟",
+    "options": [
+     "راحة",
+     "حمل",
+     "تلات مجموعات من عشرة، راحة دقيقة.",
+     "مجموعتين، وبعدها راحة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: تلات مجموعات من عشرة، راحة دقيقة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «راحة» — تقول إيه في الملعب؟",
+    "options": [
+     "sets",
+     "reps",
+     "load",
+     "rest"
+    ],
+    "answer": 3,
+    "why": "راحة = rest"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«تلات مجموعات من عشرة» =؟",
+    "options": [
+     "Three sets of ten reps.",
+     "Three reps of ten sets.",
+     "Ten sets of three."
+    ],
+    "answer": 0,
+    "why": "sets of reps."
+   },
+   {
+    "q": "recovery معناها؟",
+    "options": [
+     "استشفاء",
+     "شدة",
+     "حمل"
+    ],
+    "answer": 0,
+    "why": "recovery = استشفاء."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "sets",
+     "back": "مجموعات"
+    },
+    {
+     "front": "reps",
+     "back": "تكرارات"
+    },
+    {
+     "front": "rest",
+     "back": "راحة"
+    },
+    {
+     "front": "load",
+     "back": "حمل"
+    },
+    {
+     "front": "intensity",
+     "back": "شدة"
+    },
+    {
+     "front": "recovery",
+     "back": "استشفاء"
+    },
+    {
+     "front": "set of",
+     "back": "مجموعة من"
+    },
+    {
+     "front": "between",
+     "back": "بين"
+    }
+   ],
+   "prev": [
+    "U1-3-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "صيغة واحدة: 3 sets of 10.",
+   "bullets": [
+    "تلات مجموعات من عشرة"
+   ],
+   "examples": [
+    {
+     "e": "Three sets of ten.",
+     "a": "تلات مجموعات من عشرة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Rest between sets.",
+    "a": "راحة بين المجموعات."
+   }
+  ]
+ },
+ "U1-3-L08": {
+  "id": "U1-3-L08",
+  "titleEn": "Daily life: restaurant and coffee",
+  "goal": "تطلب أكل وشرب في مطعم أو كافيه بجمل قصيرة.",
+  "minutes": 20,
+  "explain": [
+   "الطلب: Can I have a coffee, please? / I would like a sandwich.",
+   "الحساب: The bill, please. و«على حسابي» = It's on me.",
+   "الخدمة: water, bread, chicken, rice, salad."
+  ],
+  "words": [
+   {
+    "en": "menu",
+    "ar": "قائمة",
+    "pron": "مينيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The menu, please.",
+     "a": "القائمة لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "order",
+    "ar": "يطلب",
+    "pron": "أوردر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want to order.",
+     "a": "عايز أطلب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bill",
+    "ar": "الحساب",
+    "pron": "بيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The bill, please.",
+     "a": "الحساب لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "coffee",
+    "ar": "قهوة",
+    "pron": "كوفي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One coffee.",
+     "a": "قهوة واحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tea",
+    "ar": "شاي",
+    "pron": "تي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Tea with milk.",
+     "a": "شاي بلبن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sandwich",
+    "ar": "ساندويتش",
+    "pron": "ساندويتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A chicken sandwich.",
+     "a": "ساندويتش فراخ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "salad",
+    "ar": "سلطة",
+    "pron": "سالاد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small salad.",
+     "a": "سلطة صغيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "water",
+    "ar": "مية",
+    "pron": "ووتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Water, please.",
+     "a": "مية لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "waiter",
+    "ar": "جرسون",
+    "pron": "ويتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Excuse me, waiter.",
+     "a": "لو سمحت يا جرسون"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "table",
+    "ar": "ترابيزة",
+    "pron": "تيبل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A table for two.",
+     "a": "ترابيزة لاتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tip",
+    "ar": "بقشيش",
+    "pron": "تيپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep the tip.",
+     "a": "خلي البقشيش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "delicious",
+    "ar": "لذيذ",
+    "pron": "دِليشس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It is delicious.",
+     "a": "ده لذيذ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hot",
+    "ar": "سخن",
+    "pron": "هوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hot tea.",
+     "a": "شاي سخن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cold",
+    "ar": "بارد",
+    "pron": "كولد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Cold water.",
+     "a": "مية باردة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Can I have a coffee, please?",
+     "a": "ممكن قهوة لو سمحت؟"
+    },
+    {
+     "e": "The bill, please.",
+     "a": "الحساب لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Water for the players, please.",
+     "a": "مية للاعيبة لو سمحت."
+    },
+    {
+     "e": "A table for the staff.",
+     "a": "ترابيزة للجهاز."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اطلب قهوة وساندويتش",
+    "model": "Can I have a coffee and a chicken sandwich, please?"
+   },
+   {
+    "type": "say",
+    "prompt": "اطلب الحساب بأدب",
+    "model": "Excuse me, the bill, please."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «menu»؟",
+    "options": [
+     "قائمة",
+     "يطلب",
+     "الحساب",
+     "قهوة"
+    ],
+    "answer": 0,
+    "why": "menu = قائمة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يطلب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "menu",
+     "order",
+     "bill",
+     "coffee"
+    ],
+    "answer": 1,
+    "why": "يطلب = order"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "for",
+     "the",
+     "Water",
+     "please.",
+     "players,"
+    ],
+    "answer": "Water for the players, please.",
+    "ar": "مية للاعيبة لو سمحت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Water for the players, please.» — إيه اللي بيطلبه؟",
+    "options": [
+     "الحساب",
+     "قهوة",
+     "مية للاعيبة لو سمحت.",
+     "ممكن قهوة لو سمحت؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مية للاعيبة لو سمحت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «الحساب» — تقول إيه في الملعب؟",
+    "options": [
+     "menu",
+     "order",
+     "coffee",
+     "bill"
+    ],
+    "answer": 3,
+    "why": "الحساب = bill"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«الحساب لو سمحت» =؟",
+    "options": [
+     "The bill, please.",
+     "The menu, please.",
+     "The table, please."
+    ],
+    "answer": 0,
+    "why": "bill = الحساب."
+   },
+   {
+    "q": "delicious معناها؟",
+    "options": [
+     "لذيذ",
+     "سخن",
+     "غالي"
+    ],
+    "answer": 0,
+    "why": "delicious = لذيذ."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "menu",
+     "back": "قائمة"
+    },
+    {
+     "front": "order",
+     "back": "يطلب"
+    },
+    {
+     "front": "bill",
+     "back": "الحساب"
+    },
+    {
+     "front": "coffee",
+     "back": "قهوة"
+    },
+    {
+     "front": "tea",
+     "back": "شاي"
+    },
+    {
+     "front": "sandwich",
+     "back": "ساندويتش"
+    },
+    {
+     "front": "salad",
+     "back": "سلطة"
+    },
+    {
+     "front": "water",
+     "back": "مية"
+    }
+   ],
+   "prev": [
+    "U1-3-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: coffee, water, bill.",
+   "bullets": [
+    "قهوة · مية · حساب"
+   ],
+   "examples": [
+    {
+     "e": "Coffee, please.",
+     "a": "قهوة لو سمحت."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A table for two, please.",
+    "a": "ترابيزة لاتنين لو سمحت."
+   }
+  ]
+ },
+ "U1-3-L09": {
+  "id": "U1-3-L09",
+  "titleEn": "Listening: a recorded session plan",
+  "goal": "تسمع خطة حصة مسجلة وتطلع منها الأجزاء والوقت.",
+  "minutes": 20,
+  "explain": [
+   "خطة الحصة بتتقال بالترتيب: warm-up, main part, cool-down + الوقت.",
+   "خد بالك من الأرقام: ten minutes, half an hour.",
+   "ده نفس اللي هتعمله لما تخطط حصتك بنفسك."
+  ],
+  "words": [
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Here is the plan.",
+     "a": "دي الخطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first",
+    "ar": "أول",
+    "pron": "فيرست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "First, warm-up.",
+     "a": "أولًا إحماء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "then",
+    "ar": "بعدها",
+    "pron": "ذِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Then, passing.",
+     "a": "بعدها تمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "after",
+    "ar": "بعد",
+    "pron": "آفتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "After that, a game.",
+     "a": "بعد ده لعبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "total",
+    "ar": "الإجمالي",
+    "pron": "توتال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Total: one hour.",
+     "a": "الإجمالي: ساعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "minutes",
+    "ar": "دقايق",
+    "pron": "مينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten minutes.",
+     "a": "عشر دقايق"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "First, then, after that.",
+     "a": "أولًا، بعدها، بعد ده."
+    },
+    {
+     "e": "Total one hour.",
+     "a": "الإجمالي ساعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "First, warm-up for ten minutes.",
+     "a": "أولًا إحماء عشر دقايق."
+    },
+    {
+     "e": "Total: one hour.",
+     "a": "الإجمالي: ساعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة حصة بالوقت",
+    "model": "First, warm-up for ten minutes. Then, passing for twenty minutes. After that, a game for twenty minutes. Total: fifty minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا خطتك بصوت عالي",
+    "model": "First, warm-up. Then, passing. After that, a game. Total: fifty minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «plan»؟",
+    "options": [
+     "خطة",
+     "أول",
+     "بعدها",
+     "بعد"
+    ],
+    "answer": 0,
+    "why": "plan = خطة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أول» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "plan",
+     "first",
+     "then",
+     "after"
+    ],
+    "answer": 1,
+    "why": "أول = first"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "for",
+     "ten",
+     "First,",
+     "warm-up",
+     "minutes."
+    ],
+    "answer": "First, warm-up for ten minutes.",
+    "ar": "أولًا إحماء عشر دقايق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «First, warm-up for ten minutes.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بعدها",
+     "بعد",
+     "أولًا إحماء عشر دقايق.",
+     "أولًا، بعدها، بعد ده."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أولًا إحماء عشر دقايق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بعدها» — تقول إيه في الملعب؟",
+    "options": [
+     "plan",
+     "first",
+     "after",
+     "then"
+    ],
+    "answer": 3,
+    "why": "بعدها = then"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أول جزء في الحصة؟",
+    "options": [
+     "warm-up",
+     "game",
+     "cool-down"
+    ],
+    "answer": 0,
+    "why": "الإحماء الأول."
+   },
+   {
+    "q": "total معناها؟",
+    "options": [
+     "الإجمالي",
+     "البداية",
+     "النهاية"
+    ],
+    "answer": 0,
+    "why": "total = الإجمالي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "plan",
+     "back": "خطة"
+    },
+    {
+     "front": "first",
+     "back": "أول"
+    },
+    {
+     "front": "then",
+     "back": "بعدها"
+    },
+    {
+     "front": "after",
+     "back": "بعد"
+    },
+    {
+     "front": "total",
+     "back": "الإجمالي"
+    },
+    {
+     "front": "minutes",
+     "back": "دقايق"
+    }
+   ],
+   "prev": [
+    "U1-3-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات بالوقت.",
+   "bullets": [
+    "warm-up 10 · main 20 · game 20"
+   ],
+   "examples": [
+    {
+     "e": "Warm-up for ten minutes.",
+     "a": "إحماء عشر دقايق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Total: one hour.",
+    "a": "الإجمالي: ساعة."
+   }
+  ]
+ },
+ "U1-3-L10": {
+  "id": "U1-3-L10",
+  "titleEn": "Review and test",
+  "goal": "مراجعة وحدة الوقت والحصة: الساعة، المدة، الأجزاء، الأيام، الحاضر البسيط، الحمل.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي غطّت تنظيم الحصة بالكامل: امتى، قد إيه، إيه الأجزاء، وإيه الحمل.",
+   "الاختبار بيقيس اللي هتحتاجه فعليًا في تخطيط حصة. "
+  ],
+  "words": [
+   {
+    "en": "session plan",
+    "ar": "خطة الحصة",
+    "pron": "سيشن پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is session plan.",
+     "a": "خطة الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "duration",
+    "ar": "مدة",
+    "pron": "ديوريشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is duration.",
+     "a": "مدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weekly",
+    "ar": "أسبوعي",
+    "pron": "ويكلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is weekly.",
+     "a": "أسبوعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "routine",
+    "ar": "روتين",
+    "pron": "روتين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is routine.",
+     "a": "روتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "organise",
+    "ar": "ينظّم",
+    "pron": "أورجنايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is organise.",
+     "a": "ينظّم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "check",
+    "ar": "يتأكد",
+    "pron": "تشيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is check.",
+     "a": "يتأكد"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My weekly routine.",
+     "a": "روتيني الأسبوعي."
+    },
+    {
+     "e": "Check the time.",
+     "a": "اتأكد من الوقت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session plan is ready.",
+     "a": "خطة الحصة جاهزة."
+    },
+    {
+     "e": "Check the duration.",
+     "a": "اتأكد من المدة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة حصة كاملة في 4 جمل",
+    "model": "Training is on Tuesday at six o'clock. Warm-up for ten minutes. Main part for thirty minutes. Cool-down for five minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطتك زي ما هتقولها للجهاز",
+    "model": "The session is one hour. Warm-up ten minutes, main part thirty minutes, cool-down five minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «session plan»؟",
+    "options": [
+     "خطة الحصة",
+     "مدة",
+     "أسبوعي",
+     "روتين"
+    ],
+    "answer": 0,
+    "why": "session plan = خطة الحصة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مدة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "session plan",
+     "duration",
+     "weekly",
+     "routine"
+    ],
+    "answer": 1,
+    "why": "مدة = duration"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "plan",
+     "ready.",
+     "session"
+    ],
+    "answer": "The session plan is ready.",
+    "ar": "خطة الحصة جاهزة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session plan is ready.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أسبوعي",
+     "روتين",
+     "خطة الحصة جاهزة.",
+     "روتيني الأسبوعي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خطة الحصة جاهزة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أسبوعي» — تقول إيه في الملعب؟",
+    "options": [
+     "session plan",
+     "duration",
+     "routine",
+     "weekly"
+    ],
+    "answer": 3,
+    "why": "أسبوعي = weekly"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«التدريب الساعة 6:30» =؟",
+    "options": [
+     "Training is at half past six.",
+     "Training is at six half.",
+     "Training half past."
+    ],
+    "answer": 0,
+    "why": "half past six = 6:30."
+   },
+   {
+    "q": "«تلات مجموعات من عشرة» =؟",
+    "options": [
+     "Three sets of ten.",
+     "Ten sets of three.",
+     "Three of ten sets."
+    ],
+    "answer": 0,
+    "why": "sets of reps."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "session plan",
+     "back": "خطة الحصة"
+    },
+    {
+     "front": "duration",
+     "back": "مدة"
+    },
+    {
+     "front": "weekly",
+     "back": "أسبوعي"
+    },
+    {
+     "front": "routine",
+     "back": "روتين"
+    },
+    {
+     "front": "organise",
+     "back": "ينظّم"
+    },
+    {
+     "front": "check",
+     "back": "يتأكد"
+    }
+   ],
+   "prev": [
+    "U1-3-L01",
+    "U1-3-L02",
+    "U1-3-L03",
+    "U1-3-L04",
+    "U1-3-L05",
+    "U1-3-L06",
+    "U1-3-L07",
+    "U1-3-L08",
+    "U1-3-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 5 حاجات.",
+   "bullets": [
+    "6:30 = half past six",
+    "for ten minutes",
+    "warm-up first",
+    "3 sets of 10",
+    "I always arrive early"
+   ],
+   "examples": [
+    {
+     "e": "For ten minutes.",
+     "a": "لمدة عشر دقايق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Training is on Tuesday.",
+    "a": "التدريب يوم التلات."
    }
   ]
  }
