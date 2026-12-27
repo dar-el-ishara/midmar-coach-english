@@ -1,4 +1,4 @@
-/* دروس a1 — 80 درسًا مكتوبًا */
+/* دروس a1 — 85 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -23785,6 +23785,1507 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Quality before speed.",
     "a": "الجودة قبل السرعة."
+   }
+  ]
+ },
+ "U2-4-L01": {
+  "id": "U2-4-L01",
+  "titleEn": "Body parts in detail",
+  "goal": "تسمّي أجزاء الجسم اللي بتتكلم عنها في الإصابات والتحميل.",
+  "minutes": 22,
+  "explain": [
+   "أجزاء مهمة: thigh, hamstring, calf, groin, ankle, knee, shoulder, lower back.",
+   "المصري بيقول «العضلة الخلفية» — بالإنجليزي hamstring.",
+   "دقة الاسم بتوفر وقت مع الأخصائي."
+  ],
+  "words": [
+   {
+    "en": "thigh",
+    "ar": "فخذ",
+    "pron": "ثاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Thigh strain.",
+     "a": "شد في الفخذ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hamstring",
+    "ar": "العضلة الخلفية",
+    "pron": "هامسترينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hamstring injury.",
+     "a": "إصابة العضلة الخلفية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "calf",
+    "ar": "سمانة",
+    "pron": "كاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Calf cramp.",
+     "a": "تشنج في السمانة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "groin",
+    "ar": "أربية",
+    "pron": "جروين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Groin pain.",
+     "a": "وجع في الأربية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ankle",
+    "ar": "كاحل",
+    "pron": "أنكل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ankle sprain.",
+     "a": "التواء الكاحل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "knee",
+    "ar": "ركبة",
+    "pron": "ني",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Knee pain.",
+     "a": "وجع الركبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shoulder",
+    "ar": "كتف",
+    "pron": "شولدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Shoulder knock.",
+     "a": "كدمة في الكتف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lower back",
+    "ar": "أسفل الضهر",
+    "pron": "لوَر باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Lower back pain.",
+     "a": "وجع أسفل الضهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hip",
+    "ar": "حوض",
+    "pron": "هيپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hip injury.",
+     "a": "إصابة الحوض"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wrist",
+    "ar": "رسغ",
+    "pron": "ريست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Wrist pain.",
+     "a": "وجع الرسغ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "neck",
+    "ar": "رقبة",
+    "pron": "نيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Neck strain.",
+     "a": "شد في الرقبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "chest",
+    "ar": "صدر",
+    "pron": "تشيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Chest injury.",
+     "a": "إصابة في الصدر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My calf hurts.",
+     "a": "سمانتي بتوجعني."
+    },
+    {
+     "e": "Lower back pain is common.",
+     "a": "وجع أسفل الضهر شائع."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He has a hamstring strain.",
+     "a": "عنده شد في العضلة الخلفية."
+    },
+    {
+     "e": "Check his ankle.",
+     "a": "اتأكد من كاحله."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 أجزاء جسم بالتفصيل",
+    "model": "thigh, hamstring, calf, ankle, knee"
+   },
+   {
+    "type": "say",
+    "prompt": "قول 6 أجزاء وإنت بتشاور",
+    "model": "thigh, hamstring, calf, groin, ankle, knee"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «thigh»؟",
+    "options": [
+     "فخذ",
+     "العضلة الخلفية",
+     "سمانة",
+     "أربية"
+    ],
+    "answer": 0,
+    "why": "thigh = فخذ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «العضلة الخلفية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "thigh",
+     "hamstring",
+     "calf",
+     "groin"
+    ],
+    "answer": 1,
+    "why": "العضلة الخلفية = hamstring"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "has",
+     "strain.",
+     "hamstring"
+    ],
+    "answer": "He has a hamstring strain.",
+    "ar": "عنده شد في العضلة الخلفية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He has a hamstring strain.» — إيه اللي بيطلبه؟",
+    "options": [
+     "سمانة",
+     "أربية",
+     "عنده شد في العضلة الخلفية.",
+     "سمانتي بتوجعني."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عنده شد في العضلة الخلفية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «سمانة» — تقول إيه في الملعب؟",
+    "options": [
+     "thigh",
+     "hamstring",
+     "groin",
+     "calf"
+    ],
+    "answer": 3,
+    "why": "سمانة = calf"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "hamstring معناها؟",
+    "options": [
+     "العضلة الخلفية للفخذ",
+     "السمانة",
+     "الركبة"
+    ],
+    "answer": 0,
+    "why": "hamstring = العضلة الخلفية."
+   },
+   {
+    "q": "calf معناها؟",
+    "options": [
+     "سمانة",
+     "فخذ",
+     "كتف"
+    ],
+    "answer": 0,
+    "why": "calf = السمانة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "thigh",
+     "back": "فخذ"
+    },
+    {
+     "front": "hamstring",
+     "back": "العضلة الخلفية"
+    },
+    {
+     "front": "calf",
+     "back": "سمانة"
+    },
+    {
+     "front": "groin",
+     "back": "أربية"
+    },
+    {
+     "front": "ankle",
+     "back": "كاحل"
+    },
+    {
+     "front": "knee",
+     "back": "ركبة"
+    },
+    {
+     "front": "shoulder",
+     "back": "كتف"
+    },
+    {
+     "front": "lower back",
+     "back": "أسفل الضهر"
+    }
+   ],
+   "prev": [
+    "U2-3-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: knee, ankle, hamstring.",
+   "bullets": [
+    "ركبة · كاحل · عضلة خلفية"
+   ],
+   "examples": [
+    {
+     "e": "My ankle hurts.",
+     "a": "كاحلي بيوجعني."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Calf cramp.",
+    "a": "تشنج في السمانة."
+   }
+  ]
+ },
+ "U2-4-L02": {
+  "id": "U2-4-L02",
+  "titleEn": "Common injuries",
+  "goal": "تفرّق بين أنواع الإصابات الشائعة في الكورة.",
+  "minutes": 22,
+  "explain": [
+   "sprain = التواء (كاحل) · strain = شد عضلي · knock = كدمة · cramp = تشنج.",
+   "الفرق مهم: sprain في المفصل، strain في العضلة.",
+   "الجمل: He has an ankle sprain. / It is a hamstring strain."
+  ],
+  "words": [
+   {
+    "en": "sprain",
+    "ar": "التواء",
+    "pron": "سپرين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ankle sprain.",
+     "a": "التواء الكاحل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strain",
+    "ar": "شد عضلي",
+    "pron": "سترين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hamstring strain.",
+     "a": "شد في العضلة الخلفية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "knock",
+    "ar": "كدمة",
+    "pron": "نوك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A knock on the knee.",
+     "a": "كدمة في الركبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cramp",
+    "ar": "تشنج",
+    "pron": "كرامپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Calf cramp.",
+     "a": "تشنج في السمانة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "injury",
+    "ar": "إصابة",
+    "pron": "إنجري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small injury.",
+     "a": "إصابة صغيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pain",
+    "ar": "وجع",
+    "pron": "پين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Pain in the groin.",
+     "a": "وجع في الأربية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "swelling",
+    "ar": "ورم",
+    "pron": "سويلينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is swelling.",
+     "a": "فيه ورم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bruise",
+    "ar": "كدمة زرقاء",
+    "pron": "بروز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A big bruise.",
+     "a": "كدمة كبيرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a small injury.",
+     "a": "عندي إصابة صغيرة."
+    },
+    {
+     "e": "There is swelling.",
+     "a": "فيه ورم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He has an ankle sprain.",
+     "a": "عنده التواء في الكاحل."
+    },
+    {
+     "e": "It is only a knock.",
+     "a": "دي كدمة بس."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 أنواع إصابات",
+    "model": "sprain, strain, knock, cramp"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح إصابة لاعب",
+    "model": "He has a hamstring strain. There is no swelling."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «sprain»؟",
+    "options": [
+     "التواء",
+     "شد عضلي",
+     "كدمة",
+     "تشنج"
+    ],
+    "answer": 0,
+    "why": "sprain = التواء"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شد عضلي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "sprain",
+     "strain",
+     "knock",
+     "cramp"
+    ],
+    "answer": 1,
+    "why": "شد عضلي = strain"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "an",
+     "has",
+     "ankle",
+     "sprain."
+    ],
+    "answer": "He has an ankle sprain.",
+    "ar": "عنده التواء في الكاحل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He has an ankle sprain.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كدمة",
+     "تشنج",
+     "عنده التواء في الكاحل.",
+     "عندي إصابة صغيرة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عنده التواء في الكاحل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كدمة» — تقول إيه في الملعب؟",
+    "options": [
+     "sprain",
+     "strain",
+     "cramp",
+     "knock"
+    ],
+    "answer": 3,
+    "why": "كدمة = knock"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "sprain فين؟",
+    "options": [
+     "المفصل (كاحل)",
+     "العضلة",
+     "الجلد"
+    ],
+    "answer": 0,
+    "why": "sprain = التواء مفصل."
+   },
+   {
+    "q": "cramp معناها؟",
+    "options": [
+     "تشنج",
+     "كدمة",
+     "ورم"
+    ],
+    "answer": 0,
+    "why": "cramp = تشنج."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "sprain",
+     "back": "التواء"
+    },
+    {
+     "front": "strain",
+     "back": "شد عضلي"
+    },
+    {
+     "front": "knock",
+     "back": "كدمة"
+    },
+    {
+     "front": "cramp",
+     "back": "تشنج"
+    },
+    {
+     "front": "injury",
+     "back": "إصابة"
+    },
+    {
+     "front": "pain",
+     "back": "وجع"
+    },
+    {
+     "front": "swelling",
+     "back": "ورم"
+    },
+    {
+     "front": "bruise",
+     "back": "كدمة زرقاء"
+    }
+   ],
+   "prev": [
+    "U2-4-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "نوعين: sprain / strain.",
+   "bullets": [
+    "التواء · شد"
+   ],
+   "examples": [
+    {
+     "e": "Ankle sprain.",
+     "a": "التواء الكاحل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It is only a knock.",
+    "a": "دي كدمة بس."
+   }
+  ]
+ },
+ "U2-4-L03": {
+  "id": "U2-4-L03",
+  "titleEn": "First aid basics",
+  "goal": "تشرح الإسعاف الأولي: راحة، تلج، ضغط، رفع.",
+  "minutes": 22,
+  "explain": [
+   "القاعدة المعروفة: rest, ice, compression, elevation (RICE).",
+   "أوامر: Sit down. Put ice on it. Keep it up.",
+   "دي لغة لازم تكون جاهزة قبل ما تحتاجها."
+  ],
+  "words": [
+   {
+    "en": "ice",
+    "ar": "تلج",
+    "pron": "آيس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Put ice on it.",
+     "a": "حط تلج عليه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest",
+    "ar": "راحة",
+    "pron": "رِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He needs rest.",
+     "a": "محتاج راحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bandage",
+    "ar": "رباط",
+    "pron": "باندِج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use a bandage.",
+     "a": "استخدم رباط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "elevate",
+    "ar": "يرفع",
+    "pron": "إليڤيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Elevate the leg.",
+     "a": "ارفع الرجل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "compress",
+    "ar": "يضغط",
+    "pron": "كومپريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Compress the ankle.",
+     "a": "اضغط الكاحل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stretch",
+    "ar": "يطوّل",
+    "pron": "ستريتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Don't stretch now.",
+     "a": "متطوّلش دلوقتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hospital",
+    "ar": "مستشفى",
+    "pron": "هوسپيتل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We go to the hospital.",
+     "a": "بنروح المستشفى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ambulance",
+    "ar": "إسعاف",
+    "pron": "أمبيولانس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Call an ambulance.",
+     "a": "اتصل بالإسعاف"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Put ice on it.",
+     "a": "حط تلج عليه."
+    },
+    {
+     "e": "Call an ambulance!",
+     "a": "اتصل بالإسعاف!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Sit down and put ice on it.",
+     "a": "اقعد وحط تلج عليه."
+    },
+    {
+     "e": "Elevate the leg for ten minutes.",
+     "a": "ارفع الرجل عشر دقايق."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 خطوات إسعاف أولي",
+    "model": "Rest. Ice for ten minutes. Bandage the ankle. Elevate the leg."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح إسعاف أولي للاعب",
+    "model": "Sit down. Put ice on it. Keep it up. You need rest."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «ice»؟",
+    "options": [
+     "تلج",
+     "راحة",
+     "رباط",
+     "يرفع"
+    ],
+    "answer": 0,
+    "why": "ice = تلج"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «راحة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "ice",
+     "rest",
+     "bandage",
+     "elevate"
+    ],
+    "answer": 1,
+    "why": "راحة = rest"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "Sit",
+     "and",
+     "put",
+     "ice",
+     "it.",
+     "down"
+    ],
+    "answer": "Sit down and put ice on it.",
+    "ar": "اقعد وحط تلج عليه."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Sit down and put ice on it.» — إيه اللي بيطلبه؟",
+    "options": [
+     "رباط",
+     "يرفع",
+     "اقعد وحط تلج عليه.",
+     "حط تلج عليه."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اقعد وحط تلج عليه."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «رباط» — تقول إيه في الملعب؟",
+    "options": [
+     "ice",
+     "rest",
+     "elevate",
+     "bandage"
+    ],
+    "answer": 3,
+    "why": "رباط = bandage"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "ice معناها؟",
+    "options": [
+     "تلج",
+     "رباط",
+     "راحة"
+    ],
+    "answer": 0,
+    "why": "ice = تلج."
+   },
+   {
+    "q": "«ارفع الرجل» =؟",
+    "options": [
+     "Elevate the leg.",
+     "Lift the leg up high.",
+     "Raise the foot."
+    ],
+    "answer": 0,
+    "why": "elevate = يرفع."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "ice",
+     "back": "تلج"
+    },
+    {
+     "front": "rest",
+     "back": "راحة"
+    },
+    {
+     "front": "bandage",
+     "back": "رباط"
+    },
+    {
+     "front": "elevate",
+     "back": "يرفع"
+    },
+    {
+     "front": "compress",
+     "back": "يضغط"
+    },
+    {
+     "front": "stretch",
+     "back": "يطوّل"
+    },
+    {
+     "front": "hospital",
+     "back": "مستشفى"
+    },
+    {
+     "front": "ambulance",
+     "back": "إسعاف"
+    }
+   ],
+   "prev": [
+    "U2-4-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: ice, rest, bandage.",
+   "bullets": [
+    "تلج · راحة · رباط"
+   ],
+   "examples": [
+    {
+     "e": "Put ice on it.",
+     "a": "حط تلج عليه."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He needs rest.",
+    "a": "محتاج راحة."
+   }
+  ]
+ },
+ "U2-4-L04": {
+  "id": "U2-4-L04",
+  "titleEn": "Asking for help fast",
+  "goal": "تطلب مساعدة بسرعة في حالة طارئة.",
+  "minutes": 18,
+  "explain": [
+   "جمل الطوارئ: Help! / Call an ambulance! / He is injured. / Quick!",
+   "الإنجليزي في الطوارئ قصير جدًا — كلمة واحدة كفاية.",
+   "اتدرب عليها بصوت عالي لحد ما تطلع تلقائي."
+  ],
+  "words": [
+   {
+    "en": "help",
+    "ar": "مساعدة",
+    "pron": "هيلپ",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Help, please!",
+     "a": "مساعدة لو سمحت!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quick",
+    "ar": "بسرعة",
+    "pron": "كويك",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Quick, come here!",
+     "a": "بسرعة، تعالى!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "emergency",
+    "ar": "طوارئ",
+    "pron": "إميرجنسي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It is an emergency.",
+     "a": "دي حالة طوارئ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "call",
+    "ar": "يتصل",
+    "pron": "كول",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Call the physio.",
+     "a": "اتصل بالأخصائي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "injured",
+    "ar": "مصاب",
+    "pron": "إنجرد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He is injured.",
+     "a": "هو مصاب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "danger",
+    "ar": "خطر",
+    "pron": "دينجر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "No danger.",
+     "a": "مفيش خطر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Help, please!",
+     "a": "مساعدة لو سمحت!"
+    },
+    {
+     "e": "It is an emergency.",
+     "a": "دي حالة طوارئ."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He is injured, call the physio.",
+     "a": "هو مصاب، اتصل بالأخصائي."
+    },
+    {
+     "e": "Quick, stop the session.",
+     "a": "بسرعة، وقّف الحصة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 4 جمل طوارئ بصوت عالي",
+    "model": "Help! He is injured. Call the physio. Quick!"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب «هو مصاب، اتصل بالإسعاف»",
+    "model": "He is injured. Call an ambulance."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «help»؟",
+    "options": [
+     "مساعدة",
+     "بسرعة",
+     "طوارئ",
+     "يتصل"
+    ],
+    "answer": 0,
+    "why": "help = مساعدة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بسرعة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "help",
+     "quick",
+     "emergency",
+     "call"
+    ],
+    "answer": 1,
+    "why": "بسرعة = quick"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "is",
+     "the",
+     "call",
+     "physio.",
+     "injured,"
+    ],
+    "answer": "He is injured, call the physio.",
+    "ar": "هو مصاب، اتصل بالأخصائي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He is injured, call the physio.» — إيه اللي بيطلبه؟",
+    "options": [
+     "طوارئ",
+     "يتصل",
+     "هو مصاب، اتصل بالأخصائي.",
+     "مساعدة لو سمحت!"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو مصاب، اتصل بالأخصائي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «طوارئ» — تقول إيه في الملعب؟",
+    "options": [
+     "help",
+     "quick",
+     "call",
+     "emergency"
+    ],
+    "answer": 3,
+    "why": "طوارئ = emergency"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«هو مصاب» =؟",
+    "options": [
+     "He is injured.",
+     "He is injury.",
+     "He injured."
+    ],
+    "answer": 0,
+    "why": "injured صفة."
+   },
+   {
+    "q": "أسرع طلب مساعدة؟",
+    "options": [
+     "Help!",
+     "Could you possibly assist?",
+     "I need assistance."
+    ],
+    "answer": 0,
+    "why": "في الطوارئ الأقصر أفضل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "help",
+     "back": "مساعدة"
+    },
+    {
+     "front": "quick",
+     "back": "بسرعة"
+    },
+    {
+     "front": "emergency",
+     "back": "طوارئ"
+    },
+    {
+     "front": "call",
+     "back": "يتصل"
+    },
+    {
+     "front": "injured",
+     "back": "مصاب"
+    },
+    {
+     "front": "danger",
+     "back": "خطر"
+    }
+   ],
+   "prev": [
+    "U2-4-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمة واحدة: Help!",
+   "bullets": [
+    "مساعدة!"
+   ],
+   "examples": [
+    {
+     "e": "Help!",
+     "a": "مساعدة!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Quick, come here!",
+    "a": "بسرعة، تعالى!"
+   }
+  ]
+ },
+ "U2-4-L05": {
+  "id": "U2-4-L05",
+  "titleEn": "Daily life: at the doctor",
+  "goal": "تشرح للدكتور الأعراض وتفهم تعليماته.",
+  "minutes": 20,
+  "explain": [
+   "الجمل: It hurts here. / It hurts when I run. / I can't move my ankle.",
+   "الدكتور: Take this medicine. / Rest for three days. / Come back on Monday.",
+   "خد ورقة وقلم — اكتب اللي قاله."
+  ],
+  "words": [
+   {
+    "en": "doctor",
+    "ar": "دكتور",
+    "pron": "داكتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "See a doctor.",
+     "a": "روح لدكتور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hurt",
+    "ar": "يوجع",
+    "pron": "هيرت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It hurts when I run.",
+     "a": "بيوجعني لما بجري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "move",
+    "ar": "يتحرك",
+    "pron": "موڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I can't move it.",
+     "a": "مش قادر أحركه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "medicine",
+    "ar": "دوا",
+    "pron": "مِدِسِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Take this medicine.",
+     "a": "خد الدوا ده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "days",
+    "ar": "أيام",
+    "pron": "ديز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Rest for three days.",
+     "a": "ارتاح تلات أيام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "come back",
+    "ar": "ارجع تاني",
+    "pron": "كَم باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Come back on Monday.",
+     "a": "ارجع يوم الاتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "appointment",
+    "ar": "ميعاد",
+    "pron": "أپوينتمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have an appointment.",
+     "a": "عندي ميعاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "x-ray",
+    "ar": "أشعة",
+    "pron": "إكس راي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "You need an x-ray.",
+     "a": "محتاج أشعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It hurts when I run.",
+     "a": "بيوجعني لما بجري."
+    },
+    {
+     "e": "I have an appointment at four.",
+     "a": "عندي ميعاد الساعة أربعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The doctor said rest for three days.",
+     "a": "الدكتور قال راحة تلات أيام."
+    },
+    {
+     "e": "He needs an x-ray.",
+     "a": "محتاج أشعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل للدكتور",
+    "model": "It hurts here. It hurts when I run. I can't move my ankle."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الأعراض للدكتور",
+    "model": "It hurts when I run. I can't move my ankle. I need an x-ray."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «doctor»؟",
+    "options": [
+     "دكتور",
+     "يوجع",
+     "يتحرك",
+     "دوا"
+    ],
+    "answer": 0,
+    "why": "doctor = دكتور"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يوجع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "doctor",
+     "hurt",
+     "move",
+     "medicine"
+    ],
+    "answer": 1,
+    "why": "يوجع = hurt"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "for",
+     "said",
+     "rest",
+     "three",
+     "days.",
+     "doctor"
+    ],
+    "answer": "The doctor said rest for three days.",
+    "ar": "الدكتور قال راحة تلات أيام."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The doctor said rest for three days.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يتحرك",
+     "دوا",
+     "الدكتور قال راحة تلات أيام.",
+     "بيوجعني لما بجري."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الدكتور قال راحة تلات أيام."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يتحرك» — تقول إيه في الملعب؟",
+    "options": [
+     "doctor",
+     "hurt",
+     "medicine",
+     "move"
+    ],
+    "answer": 3,
+    "why": "يتحرك = move"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بيوجعني لما بجري» =؟",
+    "options": [
+     "It hurts when I run.",
+     "It hurts if I running.",
+     "It pain when run."
+    ],
+    "answer": 0,
+    "why": "when + present simple."
+   },
+   {
+    "q": "come back معناها؟",
+    "options": [
+     "ارجع تاني",
+     "امشي",
+     "اقعد"
+    ],
+    "answer": 0,
+    "why": "come back = ارجع."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "doctor",
+     "back": "دكتور"
+    },
+    {
+     "front": "hurt",
+     "back": "يوجع"
+    },
+    {
+     "front": "move",
+     "back": "يتحرك"
+    },
+    {
+     "front": "medicine",
+     "back": "دوا"
+    },
+    {
+     "front": "days",
+     "back": "أيام"
+    },
+    {
+     "front": "come back",
+     "back": "ارجع تاني"
+    },
+    {
+     "front": "appointment",
+     "back": "ميعاد"
+    },
+    {
+     "front": "x-ray",
+     "back": "أشعة"
+    }
+   ],
+   "prev": [
+    "U2-4-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين للدكتور.",
+   "bullets": [
+    "It hurts here. I can't move it."
+   ],
+   "examples": [
+    {
+     "e": "It hurts here.",
+     "a": "بيوجعني هنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Rest for three days.",
+    "a": "ارتاح تلات أيام."
    }
   ]
  }
