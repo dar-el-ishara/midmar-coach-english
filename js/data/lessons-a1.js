@@ -1,4 +1,4 @@
-/* دروس a1 — 70 درسًا مكتوبًا */
+/* دروس a1 — 75 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -20811,6 +20811,1538 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Everything is ready.",
     "a": "كل حاجة جاهزة."
+   }
+  ]
+ },
+ "U2-3-L01": {
+  "id": "U2-3-L01",
+  "titleEn": "Passing and receiving",
+  "goal": "تشرح تمرير واستقبال الكورة بمصطلحات دقيقة.",
+  "minutes": 22,
+  "explain": [
+   "التمرير مش كلمة واحدة: pass (يمرر), receive (يستقبل), control (يتحكم).",
+   "أنواع: short pass, long pass, through ball, one-two.",
+   "أوامر: Pass with your inside foot. Control it first."
+  ],
+  "words": [
+   {
+    "en": "pass",
+    "ar": "يمرر",
+    "pron": "پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Pass with your inside foot.",
+     "a": "مرّر بباطن قدمك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "receive",
+    "ar": "يستقبل",
+    "pron": "رِسيڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Receive on the half-turn.",
+     "a": "استقبل بنص لفة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "control",
+    "ar": "يتحكم",
+    "pron": "كنترول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Control it first.",
+     "a": "تحكم فيها الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "short pass",
+    "ar": "تمريرة قصيرة",
+    "pron": "شورت پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Short passes, quick.",
+     "a": "تمريرات قصيرة، بسرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "long pass",
+    "ar": "تمريرة طويلة",
+    "pron": "لونج پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Long pass to the winger.",
+     "a": "تمريرة طويلة للجناح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "through ball",
+    "ar": "بينية",
+    "pron": "ثرو بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A through ball behind the defence.",
+     "a": "بينية ورا الدفاع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "one-two",
+    "ar": "واحد-اتنين",
+    "pron": "وَن تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Play a one-two.",
+     "a": "العب واحد-اتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inside foot",
+    "ar": "باطن القدم",
+    "pron": "إنسايد فوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use your inside foot.",
+     "a": "استخدم باطن قدمك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first touch",
+    "ar": "لمسة أولى",
+    "pron": "فيرست تاتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good first touch.",
+     "a": "لمسة أولى كويسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weight of pass",
+    "ar": "قوة التمريرة",
+    "pron": "ويت أوف پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The weight of pass is wrong.",
+     "a": "قوة التمريرة غلط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Pass me the salt.",
+     "a": "مرّرلي الملح."
+    },
+    {
+     "e": "Control your speed.",
+     "a": "تحكم في سرعتك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Pass with your inside foot.",
+     "a": "مرّر بباطن قدمك."
+    },
+    {
+     "e": "Receive, control, pass.",
+     "a": "استقبل، تحكم، مرّر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات تمرير",
+    "model": "Pass with your inside foot. Control it first. Play a one-two."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرين تمرير",
+    "model": "Pass with your inside foot. Control it first. Short passes, quick."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «pass»؟",
+    "options": [
+     "يمرر",
+     "يستقبل",
+     "يتحكم",
+     "تمريرة قصيرة"
+    ],
+    "answer": 0,
+    "why": "pass = يمرر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يستقبل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "pass",
+     "receive",
+     "control",
+     "short pass"
+    ],
+    "answer": 1,
+    "why": "يستقبل = receive"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Pass",
+     "with",
+     "your",
+     "foot.",
+     "inside"
+    ],
+    "answer": "Pass with your inside foot.",
+    "ar": "مرّر بباطن قدمك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Pass with your inside foot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يتحكم",
+     "تمريرة قصيرة",
+     "مرّر بباطن قدمك.",
+     "مرّرلي الملح."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مرّر بباطن قدمك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يتحكم» — تقول إيه في الملعب؟",
+    "options": [
+     "pass",
+     "receive",
+     "short pass",
+     "control"
+    ],
+    "answer": 3,
+    "why": "يتحكم = control"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "receive معناها؟",
+    "options": [
+     "يستقبل",
+     "يمرر",
+     "يسدد"
+    ],
+    "answer": 0,
+    "why": "receive = يستقبل."
+   },
+   {
+    "q": "«بينية» =؟",
+    "options": [
+     "through ball",
+     "long pass",
+     "one-two"
+    ],
+    "answer": 0,
+    "why": "through ball = بينية."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "pass",
+     "back": "يمرر"
+    },
+    {
+     "front": "receive",
+     "back": "يستقبل"
+    },
+    {
+     "front": "control",
+     "back": "يتحكم"
+    },
+    {
+     "front": "short pass",
+     "back": "تمريرة قصيرة"
+    },
+    {
+     "front": "long pass",
+     "back": "تمريرة طويلة"
+    },
+    {
+     "front": "through ball",
+     "back": "بينية"
+    },
+    {
+     "front": "one-two",
+     "back": "واحد-اتنين"
+    },
+    {
+     "front": "inside foot",
+     "back": "باطن القدم"
+    }
+   ],
+   "prev": [
+    "U2-2-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: pass, receive, control.",
+   "bullets": [
+    "مرّر · استقبل · تحكم"
+   ],
+   "examples": [
+    {
+     "e": "Control it first.",
+     "a": "تحكم فيها الأول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Short passes, quick.",
+    "a": "تمريرات قصيرة، بسرعة."
+   }
+  ]
+ },
+ "U2-3-L02": {
+  "id": "U2-3-L02",
+  "titleEn": "Shooting and finishing",
+  "goal": "تشرح التسديد والإنهاء بمصطلحات صح.",
+  "minutes": 22,
+  "explain": [
+   "shoot = يسدد · strike = يضرب الكورة · finish = ينهي الهجمة.",
+   "أنواع: first-time shot, one-on-one, volley, header.",
+   "أوامر: Shoot first time! / Hit the target! / Finish with your laces!"
+  ],
+  "words": [
+   {
+    "en": "shoot",
+    "ar": "يسدد",
+    "pron": "شوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Shoot first time!",
+     "a": "سدد من أول لمسة!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strike",
+    "ar": "يضرب الكورة",
+    "pron": "سترايك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Strike it hard.",
+     "a": "اضربها جامد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finish",
+    "ar": "ينهي",
+    "pron": "فينش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Finish the move.",
+     "a": "انهي الهجمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first-time shot",
+    "ar": "تسديدة من أول لمسة",
+    "pron": "فيرست تايم شوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A first-time shot.",
+     "a": "تسديدة من أول لمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "one-on-one",
+    "ar": "واحد ضد واحد",
+    "pron": "وَن أون وَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One-on-one with the keeper.",
+     "a": "واحد ضد واحد مع الحارس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "volley",
+    "ar": "تسديدة طايرة",
+    "pron": "ڤولي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A volley from the edge.",
+     "a": "تسديدة طايرة من الحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "target",
+    "ar": "الهدف/المرمى",
+    "pron": "تارجت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hit the target!",
+     "a": "سدد على المرمى!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "laces",
+    "ar": "وش القدم",
+    "pron": "ليسز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Shoot with your laces.",
+     "a": "سدد بوش قدمك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "near post",
+    "ar": "القريب",
+    "pron": "نير پوست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Shoot at the near post.",
+     "a": "سدد على القريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "far post",
+    "ar": "البعيد",
+    "pron": "فار پوست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Look at the far post.",
+     "a": "بص على البعيد"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Hit the target.",
+     "a": "اضرب الهدف."
+    },
+    {
+     "e": "Finish the work.",
+     "a": "خلّص الشغل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Shoot with your laces.",
+     "a": "سدد بوش قدمك."
+    },
+    {
+     "e": "Aim for the far post.",
+     "a": "استهدف البعيد."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات تسديد",
+    "model": "Shoot first time. Hit the target. Aim for the far post."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرين تسديد",
+    "model": "Receive, control, shoot first time. Aim for the far post."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «shoot»؟",
+    "options": [
+     "يسدد",
+     "يضرب الكورة",
+     "ينهي",
+     "تسديدة من أول لمسة"
+    ],
+    "answer": 0,
+    "why": "shoot = يسدد"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يضرب الكورة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "shoot",
+     "strike",
+     "finish",
+     "first-time shot"
+    ],
+    "answer": 1,
+    "why": "يضرب الكورة = strike"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "with",
+     "your",
+     "Shoot",
+     "laces."
+    ],
+    "answer": "Shoot with your laces.",
+    "ar": "سدد بوش قدمك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Shoot with your laces.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ينهي",
+     "تسديدة من أول لمسة",
+     "سدد بوش قدمك.",
+     "اضرب الهدف."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: سدد بوش قدمك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ينهي» — تقول إيه في الملعب؟",
+    "options": [
+     "shoot",
+     "strike",
+     "first-time shot",
+     "finish"
+    ],
+    "answer": 3,
+    "why": "ينهي = finish"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "volley معناها؟",
+    "options": [
+     "تسديدة طايرة",
+     "رأسية",
+     "بينية"
+    ],
+    "answer": 0,
+    "why": "volley = تسديدة قبل ما تنزل."
+   },
+   {
+    "q": "«سدد على المرمى» =؟",
+    "options": [
+     "Hit the target.",
+     "Hit the ball.",
+     "Hit the post."
+    ],
+    "answer": 0,
+    "why": "target = المرمى."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "shoot",
+     "back": "يسدد"
+    },
+    {
+     "front": "strike",
+     "back": "يضرب الكورة"
+    },
+    {
+     "front": "finish",
+     "back": "ينهي"
+    },
+    {
+     "front": "first-time shot",
+     "back": "تسديدة من أول لمسة"
+    },
+    {
+     "front": "one-on-one",
+     "back": "واحد ضد واحد"
+    },
+    {
+     "front": "volley",
+     "back": "تسديدة طايرة"
+    },
+    {
+     "front": "target",
+     "back": "الهدف/المرمى"
+    },
+    {
+     "front": "laces",
+     "back": "وش القدم"
+    }
+   ],
+   "prev": [
+    "U2-3-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: shoot, target, finish.",
+   "bullets": [
+    "سدد · المرمى · ينهي"
+   ],
+   "examples": [
+    {
+     "e": "Shoot!",
+     "a": "سدد!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Aim for the far post.",
+    "a": "استهدف البعيد."
+   }
+  ]
+ },
+ "U2-3-L03": {
+  "id": "U2-3-L03",
+  "titleEn": "Dribbling and turning",
+  "goal": "تشرح المراوغة واللف بالمصطلحات الصح.",
+  "minutes": 22,
+  "explain": [
+   "dribble = يراوغ · feint = يعمل حركة تمثيلية · turn = يلف.",
+   "أنواع: take on (يواجه), cut inside (يدخل لجوه), go wide (يخرج للجنب).",
+   "أوامر: Take him on! / Cut inside! / Turn and face!"
+  ],
+  "words": [
+   {
+    "en": "dribble",
+    "ar": "يراوغ",
+    "pron": "دريبِل",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Dribble at speed.",
+     "a": "راوغ بسرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "feint",
+    "ar": "حركة تمثيلية",
+    "pron": "فينت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A quick feint.",
+     "a": "حركة تمثيلية سريعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "turn",
+    "ar": "يلف",
+    "pron": "تورن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Turn with the ball.",
+     "a": "لُف بالكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "take on",
+    "ar": "يواجه لاعب",
+    "pron": "تيك أون",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Take him on!",
+     "a": "واجهه!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cut inside",
+    "ar": "يدخل لجوه",
+    "pron": "كَت إنسايد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Cut inside and shoot.",
+     "a": "ادخل لجوه وسدد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "go wide",
+    "ar": "يخرج للجنب",
+    "pron": "جو وايد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Go wide, winger!",
+     "a": "اخرج للجنب يا جناح!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "close control",
+    "ar": "تحكم قريب",
+    "pron": "كلوز كنترول",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Close control in small spaces.",
+     "a": "تحكم قريب في مساحات صغيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "change of pace",
+    "ar": "تغيير سرعة",
+    "pron": "تشينج أوف پيس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Change of pace to beat him.",
+     "a": "غيّر سرعتك عشان تعديه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "beat the player",
+    "ar": "يعدي اللاعب",
+    "pron": "بيت ذَ پلاير",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Beat the player first.",
+     "a": "عدّي اللاعب الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "face up",
+    "ar": "يواجه",
+    "pron": "فيس أپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Face up to the defender.",
+     "a": "واجه المدافع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Change of pace.",
+     "a": "تغيير سرعة."
+    },
+    {
+     "e": "Turn left here.",
+     "a": "لُف شمال هنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Take him on and cut inside.",
+     "a": "واجهه وادخل لجوه."
+    },
+    {
+     "e": "Close control, quick feet.",
+     "a": "تحكم قريب، أقدام سريعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات مراوغة",
+    "model": "Dribble at speed. Take him on. Cut inside and shoot."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرين مراوغة",
+    "model": "Face up, take him on, change of pace, cut inside."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «dribble»؟",
+    "options": [
+     "يراوغ",
+     "حركة تمثيلية",
+     "يلف",
+     "يواجه لاعب"
+    ],
+    "answer": 0,
+    "why": "dribble = يراوغ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حركة تمثيلية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "dribble",
+     "feint",
+     "turn",
+     "take on"
+    ],
+    "answer": 1,
+    "why": "حركة تمثيلية = feint"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "him",
+     "and",
+     "cut",
+     "Take",
+     "inside."
+    ],
+    "answer": "Take him on and cut inside.",
+    "ar": "واجهه وادخل لجوه."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Take him on and cut inside.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يلف",
+     "يواجه لاعب",
+     "واجهه وادخل لجوه.",
+     "تغيير سرعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: واجهه وادخل لجوه."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يلف» — تقول إيه في الملعب؟",
+    "options": [
+     "dribble",
+     "feint",
+     "take on",
+     "turn"
+    ],
+    "answer": 3,
+    "why": "يلف = turn"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "feint معناها؟",
+    "options": [
+     "حركة تمثيلية",
+     "تمريرة",
+     "تسديدة"
+    ],
+    "answer": 0,
+    "why": "feint = حركة تمثيلية."
+   },
+   {
+    "q": "«ادخل لجوه» =؟",
+    "options": [
+     "Cut inside.",
+     "Go wide.",
+     "Turn back."
+    ],
+    "answer": 0,
+    "why": "cut inside = يدخل لجوه."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "dribble",
+     "back": "يراوغ"
+    },
+    {
+     "front": "feint",
+     "back": "حركة تمثيلية"
+    },
+    {
+     "front": "turn",
+     "back": "يلف"
+    },
+    {
+     "front": "take on",
+     "back": "يواجه لاعب"
+    },
+    {
+     "front": "cut inside",
+     "back": "يدخل لجوه"
+    },
+    {
+     "front": "go wide",
+     "back": "يخرج للجنب"
+    },
+    {
+     "front": "close control",
+     "back": "تحكم قريب"
+    },
+    {
+     "front": "change of pace",
+     "back": "تغيير سرعة"
+    }
+   ],
+   "prev": [
+    "U2-3-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: dribble, turn, take on.",
+   "bullets": [
+    "راوغ · لُف · واجه"
+   ],
+   "examples": [
+    {
+     "e": "Dribble!",
+     "a": "راوغ!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Cut inside and shoot.",
+    "a": "ادخل لجوه وسدد."
+   }
+  ]
+ },
+ "U2-3-L04": {
+  "id": "U2-3-L04",
+  "titleEn": "Heading",
+  "goal": "تشرح الضرب بالراس بأمان وبمصطلحات صح.",
+  "minutes": 20,
+  "explain": [
+   "header = ضربة رأس · head = يضرب بالراس · jump = ينط.",
+   "أنواع: defensive header, attacking header, flick-on.",
+   "أوامر: Jump early! / Head it down! / Head it away!"
+  ],
+  "words": [
+   {
+    "en": "head",
+    "ar": "يضرب بالراس",
+    "pron": "هيد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Head it down.",
+     "a": "اضربها بالراس لتحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "header",
+    "ar": "ضربة رأس",
+    "pron": "هيدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A strong header.",
+     "a": "ضربة رأس قوية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "jump",
+    "ar": "ينط",
+    "pron": "جامپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Jump early.",
+     "a": "انط بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "flick-on",
+    "ar": "تمريرة بالراس",
+    "pron": "فليك أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A flick-on at the near post.",
+     "a": "تمريرة بالراس عند القريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "defensive header",
+    "ar": "رأسية دفاعية",
+    "pron": "ديفنسيڤ هيدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A defensive header away.",
+     "a": "رأسية دفاعية بعيد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attacking header",
+    "ar": "رأسية هجومية",
+    "pron": "أتاكينج هيدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An attacking header on goal.",
+     "a": "رأسية هجومية على المرمى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "timing",
+    "ar": "توقيت",
+    "pron": "تايمينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Timing is everything.",
+     "a": "التوقيت هو كل حاجة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "eyes open",
+    "ar": "عيون مفتوحة",
+    "pron": "آيز أوبن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep your eyes open.",
+     "a": "خلي عينك مفتوحة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Jump and catch.",
+     "a": "انط وامسك."
+    },
+    {
+     "e": "Keep your eyes open.",
+     "a": "خلي عينك مفتوحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Jump early and head it down.",
+     "a": "انط بدري واضربها لتحت."
+    },
+    {
+     "e": "Head it away!",
+     "a": "ابعدها بالراس!"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات رأس",
+    "model": "Jump early. Head it down. Head it away."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تمرين رأس",
+    "model": "Jump early, keep your eyes open, head it down."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «head»؟",
+    "options": [
+     "يضرب بالراس",
+     "ضربة رأس",
+     "ينط",
+     "تمريرة بالراس"
+    ],
+    "answer": 0,
+    "why": "head = يضرب بالراس"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ضربة رأس» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "head",
+     "header",
+     "jump",
+     "flick-on"
+    ],
+    "answer": 1,
+    "why": "ضربة رأس = header"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "it",
+     "and",
+     "Jump",
+     "head",
+     "early",
+     "down."
+    ],
+    "answer": "Jump early and head it down.",
+    "ar": "انط بدري واضربها لتحت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Jump early and head it down.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ينط",
+     "تمريرة بالراس",
+     "انط بدري واضربها لتحت.",
+     "انط وامسك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: انط بدري واضربها لتحت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ينط» — تقول إيه في الملعب؟",
+    "options": [
+     "head",
+     "header",
+     "flick-on",
+     "jump"
+    ],
+    "answer": 3,
+    "why": "ينط = jump"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "header معناها؟",
+    "options": [
+     "ضربة رأس",
+     "راس",
+     "نطة"
+    ],
+    "answer": 0,
+    "why": "header = ضربة رأس."
+   },
+   {
+    "q": "«ابعدها بالراس» =؟",
+    "options": [
+     "Head it away.",
+     "Head it down.",
+     "Head it up."
+    ],
+    "answer": 0,
+    "why": "away = بعيد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "head",
+     "back": "يضرب بالراس"
+    },
+    {
+     "front": "header",
+     "back": "ضربة رأس"
+    },
+    {
+     "front": "jump",
+     "back": "ينط"
+    },
+    {
+     "front": "flick-on",
+     "back": "تمريرة بالراس"
+    },
+    {
+     "front": "defensive header",
+     "back": "رأسية دفاعية"
+    },
+    {
+     "front": "attacking header",
+     "back": "رأسية هجومية"
+    },
+    {
+     "front": "timing",
+     "back": "توقيت"
+    },
+    {
+     "front": "eyes open",
+     "back": "عيون مفتوحة"
+    }
+   ],
+   "prev": [
+    "U2-3-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: head, header, jump.",
+   "bullets": [
+    "اضرب بالراس · ضربة رأس · انط"
+   ],
+   "examples": [
+    {
+     "e": "Head it down.",
+     "a": "اضربها لتحت."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Jump early.",
+    "a": "انط بدري."
+   }
+  ]
+ },
+ "U2-3-L05": {
+  "id": "U2-3-L05",
+  "titleEn": "Verb + object in skill instructions",
+  "goal": "تبني تعليمات المهارة: فعل + مفعول + طريقة.",
+  "minutes": 20,
+  "explain": [
+   "التركيب: فعل + مفعول + (طريقة): Pass the ball with your inside foot.",
+   "المفعول مهم: pass the ball مش pass only.",
+   "الطريقة بتيجي في الآخر: quickly, softly, first time."
+  ],
+  "words": [
+   {
+    "en": "the ball",
+    "ar": "الكورة",
+    "pron": "ذَ بول",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Pass the ball.",
+     "a": "مرّر الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quickly",
+    "ar": "بسرعة",
+    "pron": "كويكلي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Pass quickly.",
+     "a": "مرّر بسرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "softly",
+    "ar": "بهدوء",
+    "pron": "سوفتلي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Pass softly.",
+     "a": "مرّر بهدوء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first time",
+    "ar": "من أول لمسة",
+    "pron": "فيرست تايم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Shoot first time.",
+     "a": "سدد من أول لمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "with your left",
+    "ar": "بشمالك",
+    "pron": "ويذ يور ليفت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Pass with your left.",
+     "a": "مرّر بشمالك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "on the ground",
+    "ar": "على الأرض",
+    "pron": "أون ذَ جراوند",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Pass on the ground.",
+     "a": "مرّر على الأرض"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "فعل + مفعول + طريقة",
+   "body": "Pass the ball + with your inside foot + quickly. الترتيب ده بيخلي الأمر واضح.",
+   "examples": [
+    {
+     "e": "Pass the ball on the ground.",
+     "a": "مرّر الكورة على الأرض."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Write it quickly.",
+     "a": "اكتبه بسرعة."
+    },
+    {
+     "e": "Speak softly, please.",
+     "a": "اتكلم بهدوء لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Pass the ball with your left foot.",
+     "a": "مرّر الكورة بشمالك."
+    },
+    {
+     "e": "Shoot first time, on the ground.",
+     "a": "سدد من أول لمسة، على الأرض."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات بفعل + مفعول + طريقة",
+    "model": "Pass the ball with your left foot. Shoot first time. Control the ball softly."
+   },
+   {
+    "type": "say",
+    "prompt": "ادي 3 تعليمات كاملة",
+    "model": "Pass the ball quickly. Shoot first time. Control it on the ground."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «the ball»؟",
+    "options": [
+     "الكورة",
+     "بسرعة",
+     "بهدوء",
+     "من أول لمسة"
+    ],
+    "answer": 0,
+    "why": "the ball = الكورة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بسرعة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "the ball",
+     "quickly",
+     "softly",
+     "first time"
+    ],
+    "answer": 1,
+    "why": "بسرعة = quickly"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Pass",
+     "ball",
+     "with",
+     "your",
+     "left",
+     "foot."
+    ],
+    "answer": "Pass the ball with your left foot.",
+    "ar": "مرّر الكورة بشمالك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Pass the ball with your left foot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بهدوء",
+     "من أول لمسة",
+     "مرّر الكورة بشمالك.",
+     "اكتبه بسرعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مرّر الكورة بشمالك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بهدوء» — تقول إيه في الملعب؟",
+    "options": [
+     "the ball",
+     "quickly",
+     "first time",
+     "softly"
+    ],
+    "answer": 3,
+    "why": "بهدوء = softly"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الترتيب الصح:",
+    "options": [
+     "Pass the ball quickly.",
+     "Pass quickly the ball.",
+     "The ball pass quickly."
+    ],
+    "answer": 0,
+    "why": "فعل + مفعول + طريقة."
+   },
+   {
+    "q": "«على الأرض» =؟",
+    "options": [
+     "on the ground",
+     "in the ground",
+     "at the ground"
+    ],
+    "answer": 0,
+    "why": "on the ground."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "the ball",
+     "back": "الكورة"
+    },
+    {
+     "front": "quickly",
+     "back": "بسرعة"
+    },
+    {
+     "front": "softly",
+     "back": "بهدوء"
+    },
+    {
+     "front": "first time",
+     "back": "من أول لمسة"
+    },
+    {
+     "front": "with your left",
+     "back": "بشمالك"
+    },
+    {
+     "front": "on the ground",
+     "back": "على الأرض"
+    }
+   ],
+   "prev": [
+    "U2-3-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "فعل + مفعول.",
+   "bullets": [
+    "Pass the ball."
+   ],
+   "examples": [
+    {
+     "e": "Pass the ball.",
+     "a": "مرّر الكورة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Control it softly.",
+    "a": "تحكم فيها بهدوء."
    }
   ]
  }
