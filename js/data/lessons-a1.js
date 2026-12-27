@@ -1,4 +1,4 @@
-/* دروس a1 — 60 درسًا مكتوبًا */
+/* دروس a1 — 65 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -17865,6 +17865,1511 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I like watching matches.",
     "a": "بحب أتفرج على مباريات."
+   }
+  ]
+ },
+ "U2-2-L01": {
+  "id": "U2-2-L01",
+  "titleEn": "Quantifiers with equipment",
+  "goal": "تقول عندك كفاية ولا محتاج أكتر: enough, more, fewer, a lot of.",
+  "minutes": 22,
+  "explain": [
+   "enough = كفاية · more = أكتر · fewer = أقل (للمعدود) · a lot of = كتير.",
+   "أمثلة: We have enough balls. We need more cones. We have fewer bibs than players.",
+   "دي لغة التجهيز اليومي قبل الحصة."
+  ],
+  "words": [
+   {
+    "en": "enough",
+    "ar": "كفاية",
+    "pron": "إنَف",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "We have enough balls.",
+     "a": "عندنا كور كفاية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "more",
+    "ar": "أكتر",
+    "pron": "مور",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "We need more cones.",
+     "a": "محتاجين مخاريط أكتر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fewer",
+    "ar": "أقل",
+    "pron": "فيوَر",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "Fewer bibs than players.",
+     "a": "فستات أقل من اللاعيبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "a lot of",
+    "ar": "كتير من",
+    "pron": "أ لوت أوف",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "A lot of work today.",
+     "a": "شغل كتير النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "some",
+    "ar": "شوية",
+    "pron": "سَم",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "Some balls are old.",
+     "a": "شوية كور قديمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "any",
+    "ar": "أي",
+    "pron": "إني",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "We don't have any cones.",
+     "a": "مفيش عندنا أي مخاريط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "many",
+    "ar": "كتير (معدود)",
+    "pron": "ميني",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "How many balls?",
+     "a": "كام كورة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "much",
+    "ar": "كتير (غير معدود)",
+    "pron": "ماتش",
+    "pos": "تحديد كمية",
+    "ipa": "",
+    "ex": {
+     "e": "Not much time.",
+     "a": "مش وقت كتير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "enough / more / fewer",
+   "body": "enough + اسم · more + اسم · fewer + جمع معدود · a lot of + اسم.",
+   "examples": [
+    {
+     "e": "We need more balls.",
+     "a": "محتاجين كور أكتر."
+    },
+    {
+     "e": "We have enough cones.",
+     "a": "عندنا مخاريط كفاية."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I need more time.",
+     "a": "محتاج وقت أكتر."
+    },
+    {
+     "e": "We have enough food.",
+     "a": "عندنا أكل كفاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We need more cones.",
+     "a": "محتاجين مخاريط أكتر."
+    },
+    {
+     "e": "We have fewer bibs than players.",
+     "a": "الفستات أقل من اللاعيبة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن الأدوات",
+    "model": "We have enough balls. We need more cones. We have fewer bibs than players."
+   },
+   {
+    "type": "say",
+    "prompt": "قول احتياجات الحصة",
+    "model": "We need more balls and some cones. We don't have any bibs."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «enough»؟",
+    "options": [
+     "كفاية",
+     "أكتر",
+     "أقل",
+     "كتير من"
+    ],
+    "answer": 0,
+    "why": "enough = كفاية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أكتر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "enough",
+     "more",
+     "fewer",
+     "a lot of"
+    ],
+    "answer": 1,
+    "why": "أكتر = more"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "need",
+     "more",
+     "cones."
+    ],
+    "answer": "We need more cones.",
+    "ar": "محتاجين مخاريط أكتر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We need more cones.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أقل",
+     "كتير من",
+     "محتاجين مخاريط أكتر.",
+     "محتاج وقت أكتر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: محتاجين مخاريط أكتر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أقل» — تقول إيه في الملعب؟",
+    "options": [
+     "enough",
+     "more",
+     "a lot of",
+     "fewer"
+    ],
+    "answer": 3,
+    "why": "أقل = fewer"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«محتاجين مخاريط أكتر» =؟",
+    "options": [
+     "We need more cones.",
+     "We need much cones.",
+     "We need many cone."
+    ],
+    "answer": 0,
+    "why": "more + اسم."
+   },
+   {
+    "q": "fewer بتستخدم مع؟",
+    "options": [
+     "المعدود",
+     "غير المعدود",
+     "أي حاجة"
+    ],
+    "answer": 0,
+    "why": "fewer + جمع معدود."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "enough",
+     "back": "كفاية"
+    },
+    {
+     "front": "more",
+     "back": "أكتر"
+    },
+    {
+     "front": "fewer",
+     "back": "أقل"
+    },
+    {
+     "front": "a lot of",
+     "back": "كتير من"
+    },
+    {
+     "front": "some",
+     "back": "شوية"
+    },
+    {
+     "front": "any",
+     "back": "أي"
+    },
+    {
+     "front": "many",
+     "back": "كتير (معدود)"
+    },
+    {
+     "front": "much",
+     "back": "كتير (غير معدود)"
+    }
+   ],
+   "prev": [
+    "U2-1-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: more / enough.",
+   "bullets": [
+    "more = أكتر · enough = كفاية"
+   ],
+   "examples": [
+    {
+     "e": "More balls, please.",
+     "a": "كور أكتر لو سمحت."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We don't have any cones.",
+    "a": "مفيش عندنا أي مخاريط."
+   }
+  ]
+ },
+ "U2-2-L02": {
+  "id": "U2-2-L02",
+  "titleEn": "Prepositions of place",
+  "goal": "تحدد مكان الأدوات واللاعيبة بدقة: in, on, under, between, behind.",
+  "minutes": 22,
+  "explain": [
+   "in = جوه · on = على · under = تحت · between = بين · behind = ورا · next to = جنب.",
+   "في التجهيز: Put the cones on the line. The balls are in the bag.",
+   "دقة المكان بتوفر وقت كبير في الحصة."
+  ],
+  "words": [
+   {
+    "en": "in",
+    "ar": "جوه",
+    "pron": "إن",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "The balls are in the bag.",
+     "a": "الكور في الشنطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "on",
+    "ar": "على",
+    "pron": "أون",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "Put the cones on the line.",
+     "a": "حط المخاريط على الخط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "under",
+    "ar": "تحت",
+    "pron": "أندر",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "The ball is under the bench.",
+     "a": "الكورة تحت الدكة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "between",
+    "ar": "بين",
+    "pron": "بتويين",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "Stand between the cones.",
+     "a": "قف بين المخاريط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "behind",
+    "ar": "ورا",
+    "pron": "بِهايند",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "He is behind the goal.",
+     "a": "هو ورا المرمى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next to",
+    "ar": "جنب",
+    "pron": "نيكست تو",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "Next to the box.",
+     "a": "جنب منطقة الجزاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inside",
+    "ar": "جوه (مساحة)",
+    "pron": "إنسايد",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "Inside the box.",
+     "a": "جوه المنطقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "outside",
+    "ar": "بره",
+    "pron": "آوتسايد",
+    "pos": "حرف جر",
+    "ipa": "",
+    "ex": {
+     "e": "Outside the box.",
+     "a": "بره المنطقة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "in / on / under",
+   "body": "in جوه · on على · under تحت · between بين · behind ورا · next to جنب.",
+   "examples": [
+    {
+     "e": "The cones are on the line.",
+     "a": "المخاريط على الخط."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The keys are in the bag.",
+     "a": "المفاتيح في الشنطة."
+    },
+    {
+     "e": "The shop is next to the bank.",
+     "a": "المحل جنب البنك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Put the cones on the line.",
+     "a": "حط المخاريط على الخط."
+    },
+    {
+     "e": "Stand between the cones.",
+     "a": "قف بين المخاريط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب مكان 3 أدوات",
+    "model": "The balls are in the bag. The cones are on the line. The bibs are under the bench."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تجهيز الملعب",
+    "model": "Cones on the line, balls in the bag, bibs next to the bench."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «in»؟",
+    "options": [
+     "جوه",
+     "على",
+     "تحت",
+     "بين"
+    ],
+    "answer": 0,
+    "why": "in = جوه"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «على» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "in",
+     "on",
+     "under",
+     "between"
+    ],
+    "answer": 1,
+    "why": "على = on"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "Put",
+     "the",
+     "the",
+     "cones",
+     "line."
+    ],
+    "answer": "Put the cones on the line.",
+    "ar": "حط المخاريط على الخط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Put the cones on the line.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تحت",
+     "بين",
+     "حط المخاريط على الخط.",
+     "المفاتيح في الشنطة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: حط المخاريط على الخط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تحت» — تقول إيه في الملعب؟",
+    "options": [
+     "in",
+     "on",
+     "between",
+     "under"
+    ],
+    "answer": 3,
+    "why": "تحت = under"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«تحت» =؟",
+    "options": [
+     "under",
+     "on",
+     "in"
+    ],
+    "answer": 0,
+    "why": "under = تحت."
+   },
+   {
+    "q": "«على الخط» =؟",
+    "options": [
+     "on the line",
+     "in the line",
+     "under the line"
+    ],
+    "answer": 0,
+    "why": "on = على."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "in",
+     "back": "جوه"
+    },
+    {
+     "front": "on",
+     "back": "على"
+    },
+    {
+     "front": "under",
+     "back": "تحت"
+    },
+    {
+     "front": "between",
+     "back": "بين"
+    },
+    {
+     "front": "behind",
+     "back": "ورا"
+    },
+    {
+     "front": "next to",
+     "back": "جنب"
+    },
+    {
+     "front": "inside",
+     "back": "جوه (مساحة)"
+    },
+    {
+     "front": "outside",
+     "back": "بره"
+    }
+   ],
+   "prev": [
+    "U2-2-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: in, on, under.",
+   "bullets": [
+    "جوه · على · تحت"
+   ],
+   "examples": [
+    {
+     "e": "In the bag.",
+     "a": "في الشنطة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Behind the goal.",
+    "a": "ورا المرمى."
+   }
+  ]
+ },
+ "U2-2-L03": {
+  "id": "U2-2-L03",
+  "titleEn": "Setting up a pitch step by step",
+  "goal": "تجهّز ملعب تمرين في خطوات وتقولها بالإنجليزي.",
+  "minutes": 22,
+  "explain": [
+   "التجهيز بالترتيب: first the area, then the cones, then the balls, finally the bibs.",
+   "استخدم أوامر قصيرة: Put… / Make… / Place…",
+   "التجهيز المنظم بيوفر 10 دقايق من كل حصة."
+  ],
+  "words": [
+   {
+    "en": "set up",
+    "ar": "يجهّز",
+    "pron": "سِت أپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Set up the pitch.",
+     "a": "جهّز الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "area",
+    "ar": "مساحة",
+    "pron": "إيريا",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A 20x20 area.",
+     "a": "مساحة 20×20"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "place",
+    "ar": "يحط",
+    "pron": "پليس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Place the cones here.",
+     "a": "حط المخاريط هنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mark out",
+    "ar": "يحدد",
+    "pron": "مارك آوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Mark out the area.",
+     "a": "حدد المساحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "corner",
+    "ar": "ركن",
+    "pron": "كورنر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A cone in each corner.",
+     "a": "مخروط في كل ركن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "line up",
+    "ar": "يصطف",
+    "pron": "لاين أپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Line up the balls.",
+     "a": "رتّب الكور في صف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "equipment",
+    "ar": "أدوات",
+    "pron": "إكويپمنت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Check the equipment.",
+     "a": "اتأكد من الأدوات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The pitch is ready.",
+     "a": "الملعب جاهز"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Set up the table.",
+     "a": "جهّز الترابيزة."
+    },
+    {
+     "e": "Everything is ready.",
+     "a": "كل حاجة جاهزة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Mark out a 20x20 area.",
+     "a": "حدد مساحة 20×20."
+    },
+    {
+     "e": "Place a cone in each corner.",
+     "a": "حط مخروط في كل ركن."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطوات تجهيز ملعب",
+    "model": "First, mark out a 20x20 area. Then, place a cone in each corner. After that, line up the balls. Finally, put the bibs near the bench."
+   },
+   {
+    "type": "say",
+    "prompt": "قول خطوات التجهيز للاعيبة",
+    "model": "Mark out the area. Cones in the corners. Balls in the bag. Bibs on the bench."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «set up»؟",
+    "options": [
+     "يجهّز",
+     "مساحة",
+     "يحط",
+     "يحدد"
+    ],
+    "answer": 0,
+    "why": "set up = يجهّز"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مساحة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "set up",
+     "area",
+     "place",
+     "mark out"
+    ],
+    "answer": 1,
+    "why": "مساحة = area"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "out",
+     "Mark",
+     "20x20",
+     "area."
+    ],
+    "answer": "Mark out a 20x20 area.",
+    "ar": "حدد مساحة 20×20."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Mark out a 20x20 area.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يحط",
+     "يحدد",
+     "حدد مساحة 20×20.",
+     "جهّز الترابيزة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: حدد مساحة 20×20."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يحط» — تقول إيه في الملعب؟",
+    "options": [
+     "set up",
+     "area",
+     "mark out",
+     "place"
+    ],
+    "answer": 3,
+    "why": "يحط = place"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«حدد المساحة» =؟",
+    "options": [
+     "Mark out the area.",
+     "Make out the area.",
+     "Put out the area."
+    ],
+    "answer": 0,
+    "why": "mark out = يحدد."
+   },
+   {
+    "q": "set up معناها؟",
+    "options": [
+     "يجهّز",
+     "ينظف",
+     "يقفل"
+    ],
+    "answer": 0,
+    "why": "set up = يجهّز."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "set up",
+     "back": "يجهّز"
+    },
+    {
+     "front": "area",
+     "back": "مساحة"
+    },
+    {
+     "front": "place",
+     "back": "يحط"
+    },
+    {
+     "front": "mark out",
+     "back": "يحدد"
+    },
+    {
+     "front": "corner",
+     "back": "ركن"
+    },
+    {
+     "front": "line up",
+     "back": "يصطف"
+    },
+    {
+     "front": "equipment",
+     "back": "أدوات"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    }
+   ],
+   "prev": [
+    "U2-2-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات.",
+   "bullets": [
+    "Mark out the area · place cones · line up balls"
+   ],
+   "examples": [
+    {
+     "e": "Place the cones.",
+     "a": "حط المخاريط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The pitch is ready.",
+    "a": "الملعب جاهز."
+   }
+  ]
+ },
+ "U2-2-L04": {
+  "id": "U2-2-L04",
+  "titleEn": "Ball types and uses",
+  "goal": "تفرّق بين أنواع الكور وتستخدم كل نوع صح.",
+  "minutes": 20,
+  "explain": [
+   "أنواع: match ball, training ball, futsal ball, size 3/4/5.",
+   "الأطفال بيستخدموا كور أصغر: size 3 للصغيرين، size 5 للكبار.",
+   "الفرق في الوزن والارتداد بيفرق في التدريب."
+  ],
+  "words": [
+   {
+    "en": "match ball",
+    "ar": "كورة المباراة",
+    "pron": "ماتش بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use the match ball.",
+     "a": "استخدم كورة المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "training ball",
+    "ar": "كورة تدريب",
+    "pron": "ترينينج بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Training balls are old.",
+     "a": "كور التدريب قديمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "futsal ball",
+    "ar": "كورة صالة",
+    "pron": "فوتسال بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A futsal ball is heavier.",
+     "a": "كورة الصالة أتقل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "size",
+    "ar": "مقاس",
+    "pron": "سايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Size three for kids.",
+     "a": "مقاس تلاتة للصغيرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weight",
+    "ar": "وزن",
+    "pron": "ويت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The weight is important.",
+     "a": "الوزن مهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bounce",
+    "ar": "ارتداد",
+    "pron": "باونس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check the bounce.",
+     "a": "اتأكد من الارتداد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pump",
+    "ar": "منفاخ",
+    "pron": "پَمپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the pump?",
+     "a": "فين المنفاخ؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "flat",
+    "ar": "مفرغة",
+    "pron": "فلات",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This ball is flat.",
+     "a": "الكورة دي مفرغة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "This ball is flat.",
+     "a": "الكورة دي مفرغة."
+    },
+    {
+     "e": "Where is the pump?",
+     "a": "فين المنفاخ؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Use the match ball for the game.",
+     "a": "استخدم كورة المباراة للعبة."
+    },
+    {
+     "e": "Size three for the under-10.",
+     "a": "مقاس تلاتة لتحت 10."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 أنواع كور واستخدامها",
+    "model": "A match ball is for games. A training ball is for drills. A futsal ball is heavier."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح أنهي كورة تستخدم",
+    "model": "For the under-10, use size three. For the match, use the match ball."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «match ball»؟",
+    "options": [
+     "كورة المباراة",
+     "كورة تدريب",
+     "كورة صالة",
+     "مقاس"
+    ],
+    "answer": 0,
+    "why": "match ball = كورة المباراة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كورة تدريب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "match ball",
+     "training ball",
+     "futsal ball",
+     "size"
+    ],
+    "answer": 1,
+    "why": "كورة تدريب = training ball"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Use",
+     "the",
+     "for",
+     "the",
+     "ball",
+     "match",
+     "game."
+    ],
+    "answer": "Use the match ball for the game.",
+    "ar": "استخدم كورة المباراة للعبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Use the match ball for the game.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كورة صالة",
+     "مقاس",
+     "استخدم كورة المباراة للعبة.",
+     "الكورة دي مفرغة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: استخدم كورة المباراة للعبة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كورة صالة» — تقول إيه في الملعب؟",
+    "options": [
+     "match ball",
+     "training ball",
+     "size",
+     "futsal ball"
+    ],
+    "answer": 3,
+    "why": "كورة صالة = futsal ball"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "flat معناها للكورة؟",
+    "options": [
+     "مفرغة",
+     "جديدة",
+     "ثقيلة"
+    ],
+    "answer": 0,
+    "why": "flat = مفرغة."
+   },
+   {
+    "q": "size 3 لمين؟",
+    "options": [
+     "للصغيرين",
+     "للكبار",
+     "للحراس بس"
+    ],
+    "answer": 0,
+    "why": "المقاسات الأصغر للصغيرين."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "match ball",
+     "back": "كورة المباراة"
+    },
+    {
+     "front": "training ball",
+     "back": "كورة تدريب"
+    },
+    {
+     "front": "futsal ball",
+     "back": "كورة صالة"
+    },
+    {
+     "front": "size",
+     "back": "مقاس"
+    },
+    {
+     "front": "weight",
+     "back": "وزن"
+    },
+    {
+     "front": "bounce",
+     "back": "ارتداد"
+    },
+    {
+     "front": "pump",
+     "back": "منفاخ"
+    },
+    {
+     "front": "flat",
+     "back": "مفرغة"
+    }
+   ],
+   "prev": [
+    "U2-2-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "نوعين: match ball / training ball.",
+   "bullets": [
+    "كورة مباراة · كورة تدريب"
+   ],
+   "examples": [
+    {
+     "e": "Use the match ball.",
+     "a": "استخدم كورة المباراة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "This ball is flat.",
+    "a": "الكورة دي مفرغة."
+   }
+  ]
+ },
+ "U2-2-L05": {
+  "id": "U2-2-L05",
+  "titleEn": "Safety language",
+  "goal": "تتكلم عن الأمان في الملعب: broken, safe, dangerous.",
+  "minutes": 20,
+  "explain": [
+   "كلمات الأمان: safe, dangerous, broken, wet, sharp.",
+   "جمل مهمة: The goal is broken. / The pitch is wet. / That is dangerous.",
+   "الأمان مسؤوليتك — واللغة دي لازم تكون سريعة وواضحة."
+  ],
+  "words": [
+   {
+    "en": "safe",
+    "ar": "آمن",
+    "pron": "سيف",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "The pitch is safe.",
+     "a": "الملعب آمن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dangerous",
+    "ar": "خطير",
+    "pron": "دينجرس",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "That is dangerous.",
+     "a": "ده خطير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "broken",
+    "ar": "مكسور",
+    "pron": "بروكِن",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "The goal is broken.",
+     "a": "المرمى مكسور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wet",
+    "ar": "مبلول",
+    "pron": "ويت",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "The pitch is wet.",
+     "a": "الملعب مبلول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sharp",
+    "ar": "حاد",
+    "pron": "شارپ",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Sharp edges, be careful.",
+     "a": "حواف حادة، خد بالك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "careful",
+    "ar": "خد بالك",
+    "pron": "كيرفول",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Be careful!",
+     "a": "خد بالك!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "check",
+    "ar": "يتأكد",
+    "pron": "تشيك",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Check the goal.",
+     "a": "اتأكد من المرمى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fix",
+    "ar": "يصلّح",
+    "pron": "فيكس",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "We need to fix it.",
+     "a": "محتاجين نصلحه"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Be careful, the road is wet.",
+     "a": "خد بالك، الطريق مبلول."
+    },
+    {
+     "e": "That is dangerous.",
+     "a": "ده خطير."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Check the goal before the session.",
+     "a": "اتأكد من المرمى قبل الحصة."
+    },
+    {
+     "e": "The pitch is wet, be careful.",
+     "a": "الملعب مبلول، خد بالك."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل أمان",
+    "model": "The goal is broken. The pitch is wet. Be careful, that is dangerous."
+   },
+   {
+    "type": "say",
+    "prompt": "حذّر اللاعيبة من خطر",
+    "model": "Careful! The ground is wet. Don't run there."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «safe»؟",
+    "options": [
+     "آمن",
+     "خطير",
+     "مكسور",
+     "مبلول"
+    ],
+    "answer": 0,
+    "why": "safe = آمن"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «خطير» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "safe",
+     "dangerous",
+     "broken",
+     "wet"
+    ],
+    "answer": 1,
+    "why": "خطير = dangerous"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "the",
+     "goal",
+     "Check",
+     "before",
+     "session."
+    ],
+    "answer": "Check the goal before the session.",
+    "ar": "اتأكد من المرمى قبل الحصة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Check the goal before the session.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مكسور",
+     "مبلول",
+     "اتأكد من المرمى قبل الحصة.",
+     "خد بالك، الطريق مبلول."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اتأكد من المرمى قبل الحصة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مكسور» — تقول إيه في الملعب؟",
+    "options": [
+     "safe",
+     "dangerous",
+     "wet",
+     "broken"
+    ],
+    "answer": 3,
+    "why": "مكسور = broken"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«خد بالك» =؟",
+    "options": [
+     "Be careful.",
+     "Be safe.",
+     "Be ready."
+    ],
+    "answer": 0,
+    "why": "be careful = خد بالك."
+   },
+   {
+    "q": "broken معناها؟",
+    "options": [
+     "مكسور",
+     "جديد",
+     "آمن"
+    ],
+    "answer": 0,
+    "why": "broken = مكسور."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "safe",
+     "back": "آمن"
+    },
+    {
+     "front": "dangerous",
+     "back": "خطير"
+    },
+    {
+     "front": "broken",
+     "back": "مكسور"
+    },
+    {
+     "front": "wet",
+     "back": "مبلول"
+    },
+    {
+     "front": "sharp",
+     "back": "حاد"
+    },
+    {
+     "front": "careful",
+     "back": "خد بالك"
+    },
+    {
+     "front": "check",
+     "back": "يتأكد"
+    },
+    {
+     "front": "fix",
+     "back": "يصلّح"
+    }
+   ],
+   "prev": [
+    "U2-2-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: safe, dangerous, broken.",
+   "bullets": [
+    "آمن · خطير · مكسور"
+   ],
+   "examples": [
+    {
+     "e": "Be careful!",
+     "a": "خد بالك!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The goal is broken.",
+    "a": "المرمى مكسور."
    }
   ]
  }
