@@ -1,4 +1,4 @@
-/* دروس a1 — 40 درسًا مكتوبًا */
+/* دروس a1 — 50 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -12070,6 +12070,2859 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "The staff meeting is at five.",
     "a": "اجتماع الجهاز الساعة خمسة."
+   }
+  ]
+ },
+ "U1-5-L01": {
+  "id": "U1-5-L01",
+  "titleEn": "Vocabulary review 1–150",
+  "goal": "تراجع أهم 150 كلمة اتعلمتها من أول التطبيق لحد هنا.",
+  "minutes": 25,
+  "explain": [
+   "المراجعة دي مش درس جديد — دي فرصة تتأكد إن الكلمات الأساسية ثابتة.",
+   "الكلمات اللي هتلاقيها هنا هي الأكتر تكرارًا في شغلك اليومي.",
+   "أي كلمة مش فاكرها، افتح درسها من الخريطة."
+  ],
+  "words": [
+   {
+    "en": "coach",
+    "ar": "مدرب",
+    "pron": "كوتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is coach.",
+     "a": "مدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "player",
+    "ar": "لاعب",
+    "pron": "پلاير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is player.",
+     "a": "لاعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "team",
+    "ar": "فريق",
+    "pron": "تيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is team.",
+     "a": "فريق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "match",
+    "ar": "مباراة",
+    "pron": "ماتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is match.",
+     "a": "مباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pitch",
+    "ar": "ملعب",
+    "pron": "پيتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is pitch.",
+     "a": "ملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ball",
+    "ar": "كورة",
+    "pron": "بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is ball.",
+     "a": "كورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pass",
+    "ar": "تمرير",
+    "pron": "پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is pass.",
+     "a": "تمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shoot",
+    "ar": "شوط",
+    "pron": "شوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is shoot.",
+     "a": "شوط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goal",
+    "ar": "هدف/مرمى",
+    "pron": "جول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is goal.",
+     "a": "هدف/مرمى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "training",
+    "ar": "تدريب",
+    "pron": "ترينينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is training.",
+     "a": "تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session",
+    "ar": "حصة",
+    "pron": "سيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is session.",
+     "a": "حصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drill",
+    "ar": "تمرين",
+    "pron": "دريل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is drill.",
+     "a": "تمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "warm-up",
+    "ar": "إحماء",
+    "pron": "وورم أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is warm-up.",
+     "a": "إحماء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "player position",
+    "ar": "مركز اللاعب",
+    "pron": "پوزيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is player position.",
+     "a": "مركز اللاعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fitness",
+    "ar": "لياقة",
+    "pron": "فيتنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is fitness.",
+     "a": "لياقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "speed",
+    "ar": "سرعة",
+    "pron": "سپيد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is speed.",
+     "a": "سرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينجث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is strength.",
+     "a": "قوة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recovery",
+    "ar": "استشفاء",
+    "pron": "ريكَڤري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is recovery.",
+     "a": "استشفاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "injury",
+    "ar": "إصابة",
+    "pron": "إنجري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is injury.",
+     "a": "إصابة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is plan.",
+     "a": "خطة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I work every day.",
+     "a": "بشتغل كل يوم."
+    },
+    {
+     "e": "I need water.",
+     "a": "محتاج مية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The team is ready for the match.",
+     "a": "الفريق جاهز للمباراة."
+    },
+    {
+     "e": "Plan the session before training.",
+     "a": "خطّط الحصة قبل التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 15 كلمة من غير ما تبص",
+    "model": "coach, player, team, match, pitch, ball, pass, shoot, goal, training, session, drill, warm-up, fitness, plan"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 10 كلمات كورة",
+    "model": "ball, pitch, goal, team, coach, player, match, pass, shoot, drill"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «coach»؟",
+    "options": [
+     "مدرب",
+     "لاعب",
+     "فريق",
+     "مباراة"
+    ],
+    "answer": 0,
+    "why": "coach = مدرب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «لاعب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "coach",
+     "player",
+     "team",
+     "match"
+    ],
+    "answer": 1,
+    "why": "لاعب = player"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "for",
+     "the",
+     "team",
+     "ready",
+     "match."
+    ],
+    "answer": "The team is ready for the match.",
+    "ar": "الفريق جاهز للمباراة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The team is ready for the match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "فريق",
+     "مباراة",
+     "الفريق جاهز للمباراة.",
+     "بشتغل كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الفريق جاهز للمباراة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «فريق» — تقول إيه في الملعب؟",
+    "options": [
+     "coach",
+     "player",
+     "match",
+     "team"
+    ],
+    "answer": 3,
+    "why": "فريق = team"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "session معناها؟",
+    "options": [
+     "حصة تدريب",
+     "مباراة",
+     "ملعب"
+    ],
+    "answer": 0,
+    "why": "session = حصة."
+   },
+   {
+    "q": "recovery معناها؟",
+    "options": [
+     "استشفاء",
+     "إصابة",
+     "سرعة"
+    ],
+    "answer": 0,
+    "why": "recovery = استشفاء."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "coach",
+     "back": "مدرب"
+    },
+    {
+     "front": "player",
+     "back": "لاعب"
+    },
+    {
+     "front": "team",
+     "back": "فريق"
+    },
+    {
+     "front": "match",
+     "back": "مباراة"
+    },
+    {
+     "front": "pitch",
+     "back": "ملعب"
+    },
+    {
+     "front": "ball",
+     "back": "كورة"
+    },
+    {
+     "front": "pass",
+     "back": "تمرير"
+    },
+    {
+     "front": "shoot",
+     "back": "شوط"
+    }
+   ],
+   "prev": [
+    "U1-4-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "10 كلمات بس.",
+   "bullets": [
+    "coach · player · team · ball · pass · shoot · goal · pitch · match · plan"
+   ],
+   "examples": [
+    {
+     "e": "coach",
+     "a": "مدرب"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The drill is ten minutes.",
+    "a": "التمرين عشر دقايق."
+   }
+  ]
+ },
+ "U1-5-L02": {
+  "id": "U1-5-L02",
+  "titleEn": "Review of hard sounds",
+  "goal": "تراجع الأصوات الصعبة P / V / TH / NG وتسمع نفسك.",
+  "minutes": 20,
+  "explain": [
+   "الأصوات دي هي اللي بتفرّق بين مدرب مفهوم ومدرب مش مفهوم.",
+   "P = پ (نفخة)، V = ڤ (صوت)، TH = ث/ذ (لسان بين الأسنان)، NG = صوت أنفي.",
+   "دي مراجعة عملية: قول الأزواج واسمع نفسك."
+  ],
+  "words": [
+   {
+    "en": "pass",
+    "ar": "يمرر",
+    "pron": "پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Pass the ball.",
+     "a": "مرّر الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bass",
+    "ar": "طبقة صوت غليظة",
+    "pron": "باس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Not a football word.",
+     "a": "مش كلمة كورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "voice",
+    "ar": "صوت",
+    "pron": "ڤويس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use your voice.",
+     "a": "استخدم صوتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "face",
+    "ar": "وش",
+    "pron": "فيس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Face the ball.",
+     "a": "اتجه للكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "three",
+    "ar": "تلاتة",
+    "pron": "ثري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three laps.",
+     "a": "تلات لفات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tree",
+    "ar": "شجرة",
+    "pron": "تري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A tree near the pitch.",
+     "a": "شجرة جنب الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "thing",
+    "ar": "حاجة",
+    "pron": "ثينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One thing at a time.",
+     "a": "حاجة واحدة في المرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "running",
+    "ar": "جري",
+    "pron": "رَنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Running drill.",
+     "a": "تمرين جري"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Very good, thank you.",
+     "a": "كويس جدًا، شكرًا."
+    },
+    {
+     "e": "Three tickets, please.",
+     "a": "تلات تذاكر لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Pass with your left foot.",
+     "a": "مرّر بقدمك الشمال."
+    },
+    {
+     "e": "Use your voice on the pitch.",
+     "a": "استخدم صوتك في الملعب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول الأزواج: pass/bass · voice/face · three/tree",
+    "model": "pass, bass, voice, face, three, tree"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 3 كلمات فيها p",
+    "model": "pass, pitch, player"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «pass»؟",
+    "options": [
+     "يمرر",
+     "طبقة صوت غليظة",
+     "صوت",
+     "وش"
+    ],
+    "answer": 0,
+    "why": "pass = يمرر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «طبقة صوت غليظة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "pass",
+     "bass",
+     "voice",
+     "face"
+    ],
+    "answer": 1,
+    "why": "طبقة صوت غليظة = bass"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Pass",
+     "with",
+     "your",
+     "left",
+     "foot."
+    ],
+    "answer": "Pass with your left foot.",
+    "ar": "مرّر بقدمك الشمال."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Pass with your left foot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "صوت",
+     "وش",
+     "مرّر بقدمك الشمال.",
+     "كويس جدًا، شكرًا."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مرّر بقدمك الشمال."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «صوت» — تقول إيه في الملعب؟",
+    "options": [
+     "pass",
+     "bass",
+     "face",
+     "voice"
+    ],
+    "answer": 3,
+    "why": "صوت = voice"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "V بتتنطق؟",
+    "options": [
+     "ڤ",
+     "ف",
+     "ب"
+    ],
+    "answer": 0,
+    "why": "V = ڤ."
+   },
+   {
+    "q": "TH في three؟",
+    "options": [
+     "ث",
+     "ت",
+     "س"
+    ],
+    "answer": 0,
+    "why": "اللسان بين الأسنان."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "pass",
+     "back": "يمرر"
+    },
+    {
+     "front": "bass",
+     "back": "طبقة صوت غليظة"
+    },
+    {
+     "front": "voice",
+     "back": "صوت"
+    },
+    {
+     "front": "face",
+     "back": "وش"
+    },
+    {
+     "front": "three",
+     "back": "تلاتة"
+    },
+    {
+     "front": "tree",
+     "back": "شجرة"
+    },
+    {
+     "front": "thing",
+     "back": "حاجة"
+    },
+    {
+     "front": "running",
+     "back": "جري"
+    }
+   ],
+   "prev": [
+    "U1-5-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "صوت واحد: P.",
+   "bullets": [
+    "pass = پاس مش باس"
+   ],
+   "examples": [
+    {
+     "e": "pass",
+     "a": "پاس"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "voice",
+    "a": "ڤويس"
+   }
+  ]
+ },
+ "U1-5-L03": {
+  "id": "U1-5-L03",
+  "titleEn": "Reading: a short player card",
+  "goal": "تقرأ بطاقة لاعب قصيرة وتطلع منها المعلومات.",
+  "minutes": 20,
+  "explain": [
+   "بطاقة اللاعب فيها: الاسم، العمر، المركز، نقاط القوة، ونقطة التحسين.",
+   "القراءة هنا مش ترجمة كلمة بكلمة — دور على المعلومة.",
+   "ده نفس الشكل اللي هتكتبه في التقرير."
+  ],
+  "words": [
+   {
+    "en": "name",
+    "ar": "اسم",
+    "pron": "نيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His name is Ali.",
+     "a": "اسمه علي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "age",
+    "ar": "عمر",
+    "pron": "إيج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Age: twelve.",
+     "a": "العمر: 12"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "position",
+    "ar": "مركز",
+    "pron": "پوزيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Position: winger.",
+     "a": "المركز: جناح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينجث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Strength: speed.",
+     "a": "القوة: السرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weakness",
+    "ar": "ضعف",
+    "pron": "ويكنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Weakness: left foot.",
+     "a": "الضعف: القدم الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "card",
+    "ar": "بطاقة",
+    "pron": "كارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Player card.",
+     "a": "بطاقة لاعب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Write your name and age.",
+     "a": "اكتب اسمك وعمرك."
+    },
+    {
+     "e": "What is your position?",
+     "a": "مركزك إيه؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Position: central midfielder.",
+     "a": "المركز: وسط ملعب."
+    },
+    {
+     "e": "Strength: passing and vision.",
+     "a": "القوة: التمرير والرؤية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب بطاقة لاعب في 4 سطور",
+    "model": "Name: Ali. Age: twelve. Position: winger. Strength: speed. Weakness: left foot."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا بطاقة لاعب بصوت عالي",
+    "model": "Name: Omar. Age: thirteen. Position: defender. Strength: duels."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «name»؟",
+    "options": [
+     "اسم",
+     "عمر",
+     "مركز",
+     "قوة"
+    ],
+    "answer": 0,
+    "why": "name = اسم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عمر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "name",
+     "age",
+     "position",
+     "strength"
+    ],
+    "answer": 1,
+    "why": "عمر = age"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "central",
+     "Position:",
+     "midfielder."
+    ],
+    "answer": "Position: central midfielder.",
+    "ar": "المركز: وسط ملعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Position: central midfielder.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مركز",
+     "قوة",
+     "المركز: وسط ملعب.",
+     "اكتب اسمك وعمرك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المركز: وسط ملعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مركز» — تقول إيه في الملعب؟",
+    "options": [
+     "name",
+     "age",
+     "strength",
+     "position"
+    ],
+    "answer": 3,
+    "why": "مركز = position"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "strength معناها في البطاقة؟",
+    "options": [
+     "نقطة قوة",
+     "طول",
+     "سرعة"
+    ],
+    "answer": 0,
+    "why": "strength = نقطة القوة."
+   },
+   {
+    "q": "weakness معناها؟",
+    "options": [
+     "نقطة ضعف",
+     "قوة",
+     "مركز"
+    ],
+    "answer": 0,
+    "why": "weakness = نقطة ضعف."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "name",
+     "back": "اسم"
+    },
+    {
+     "front": "age",
+     "back": "عمر"
+    },
+    {
+     "front": "position",
+     "back": "مركز"
+    },
+    {
+     "front": "strength",
+     "back": "قوة"
+    },
+    {
+     "front": "weakness",
+     "back": "ضعف"
+    },
+    {
+     "front": "card",
+     "back": "بطاقة"
+    }
+   ],
+   "prev": [
+    "U1-5-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "4 حقول بس.",
+   "bullets": [
+    "name · age · position · strength"
+   ],
+   "examples": [
+    {
+     "e": "Position: winger.",
+     "a": "المركز: جناح."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Weakness: left foot.",
+    "a": "الضعف: القدم الشمال."
+   }
+  ]
+ },
+ "U1-5-L04": {
+  "id": "U1-5-L04",
+  "titleEn": "Writing: five sentences about me",
+  "goal": "تكتب 5 جمل عن نفسك وشغلك صح.",
+  "minutes": 22,
+  "explain": [
+   "الخمس جمل: اسمك، شغلك، مكانك، فريقك، وحاجة بتحبها في شغلك.",
+   "استخدم اللي اتعلمته: I am · I work · my team · I usually.",
+   "اكتب وبعدها اقرا بصوت عالي — ده بيثبّت الجمل."
+  ],
+  "words": [
+   {
+    "en": "write",
+    "ar": "يكتب",
+    "pron": "رايت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Write five sentences.",
+     "a": "اكتب خمس جمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sentence",
+    "ar": "جملة",
+    "pron": "سنتنس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "One sentence, please.",
+     "a": "جملة واحدة لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "about",
+    "ar": "عن",
+    "pron": "أباوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "About me.",
+     "a": "عني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "favourite",
+    "ar": "المفضل",
+    "pron": "فيڤرت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "My favourite drill.",
+     "a": "تمريني المفضل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "because",
+    "ar": "لأن",
+    "pron": "بيكوز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Because I like passing.",
+     "a": "لأني بحب التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "enjoy",
+    "ar": "يستمتع",
+    "pron": "إنجوي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I enjoy training.",
+     "a": "بستمتع بالتدريب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I enjoy my work.",
+     "a": "بستمتع بشغلي."
+    },
+    {
+     "e": "My favourite food is rice.",
+     "a": "أكلي المفضل الرز."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I enjoy training young players.",
+     "a": "بستمتع بتدريب الصغيرين."
+    },
+    {
+     "e": "My favourite drill is passing.",
+     "a": "تمريني المفضل التمرير."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن نفسك",
+    "model": "My name is Mohamed. I am a football coach. I work in Cairo. My team is under 12. I enjoy training young players."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا الخمس جمل بصوت عالي",
+    "model": "My name is Mohamed. I am a coach. I work with young players. My team is under 12. I enjoy my work."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «write»؟",
+    "options": [
+     "يكتب",
+     "جملة",
+     "عن",
+     "المفضل"
+    ],
+    "answer": 0,
+    "why": "write = يكتب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «جملة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "write",
+     "sentence",
+     "about",
+     "favourite"
+    ],
+    "answer": 1,
+    "why": "جملة = sentence"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "enjoy",
+     "young",
+     "training",
+     "players."
+    ],
+    "answer": "I enjoy training young players.",
+    "ar": "بستمتع بتدريب الصغيرين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I enjoy training young players.» — إيه اللي بيطلبه؟",
+    "options": [
+     "عن",
+     "المفضل",
+     "بستمتع بتدريب الصغيرين.",
+     "بستمتع بشغلي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بستمتع بتدريب الصغيرين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «عن» — تقول إيه في الملعب؟",
+    "options": [
+     "write",
+     "sentence",
+     "favourite",
+     "about"
+    ],
+    "answer": 3,
+    "why": "عن = about"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«أنا بستمتع» =؟",
+    "options": [
+     "I enjoy",
+     "I like it much",
+     "I am enjoy"
+    ],
+    "answer": 0,
+    "why": "I enjoy + اسم/فعل+ing."
+   },
+   {
+    "q": "because بتوضح؟",
+    "options": [
+     "السبب",
+     "المكان",
+     "الوقت"
+    ],
+    "answer": 0,
+    "why": "because = لأن."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "write",
+     "back": "يكتب"
+    },
+    {
+     "front": "sentence",
+     "back": "جملة"
+    },
+    {
+     "front": "about",
+     "back": "عن"
+    },
+    {
+     "front": "favourite",
+     "back": "المفضل"
+    },
+    {
+     "front": "because",
+     "back": "لأن"
+    },
+    {
+     "front": "enjoy",
+     "back": "يستمتع"
+    }
+   ],
+   "prev": [
+    "U1-5-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس.",
+   "bullets": [
+    "My name is… · I am a coach · I work with…"
+   ],
+   "examples": [
+    {
+     "e": "I am a coach.",
+     "a": "أنا مدرب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I enjoy my work because I love football.",
+    "a": "بستمتع بشغلي لأني بحب الكورة."
+   }
+  ]
+ },
+ "U1-5-L05": {
+  "id": "U1-5-L05",
+  "titleEn": "Speaking: 60 seconds about my job",
+  "goal": "تتكلم 60 ثانية عن شغلك من غير توقف.",
+  "minutes": 20,
+  "explain": [
+   "الـ60 ثانية دي هي أول اختبار حقيقي: تقدر تتكلم عن شغلك؟",
+   "الترتيب: مين إنت → بتشتغل فين → مع مين → إيه أصعب حاجة → إيه اللي بتحبه.",
+   "متقلقش من الغلط — قف بس متسكتش."
+  ],
+  "words": [
+   {
+    "en": "speak",
+    "ar": "يتكلم",
+    "pron": "سپيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Speak slowly.",
+     "a": "اتكلم ببطء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "job",
+    "ar": "شغل",
+    "pron": "جوب",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My job is coaching.",
+     "a": "شغلي التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hard",
+    "ar": "صعب",
+    "pron": "هارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The hardest part is planning.",
+     "a": "أصعب حاجة التخطيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "easy",
+    "ar": "سهل",
+    "pron": "إيزي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Passing is easy for him.",
+     "a": "التمرير سهل عليه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "challenge",
+    "ar": "تحدي",
+    "pron": "تشالنج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My challenge is English.",
+     "a": "تحديي الإنجليزي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "pron": "جول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My goal is B1.",
+     "a": "هدفي B1"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My job is good.",
+     "a": "شغلي كويس."
+    },
+    {
+     "e": "The hard part is English.",
+     "a": "الجزء الصعب الإنجليزي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "My goal is to coach in English.",
+     "a": "هدفي أدرب بالإنجليزي."
+    },
+    {
+     "e": "The challenge is the language.",
+     "a": "التحدي هو اللغة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "اتكلم 60 ثانية عن شغلك",
+    "model": "My name is Mohamed. I am a football coach in Cairo. I work with young players, under 12. The hardest part is planning every session. I enjoy training and I want to coach in English."
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب نفس الكلام في 4 جمل",
+    "model": "I am a coach in Cairo. I work with young players. Planning is the hard part. I want to coach in English."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «speak»؟",
+    "options": [
+     "يتكلم",
+     "شغل",
+     "صعب",
+     "سهل"
+    ],
+    "answer": 0,
+    "why": "speak = يتكلم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شغل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "speak",
+     "job",
+     "hard",
+     "easy"
+    ],
+    "answer": 1,
+    "why": "شغل = job"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "My",
+     "is",
+     "to",
+     "in",
+     "goal",
+     "coach",
+     "English."
+    ],
+    "answer": "My goal is to coach in English.",
+    "ar": "هدفي أدرب بالإنجليزي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «My goal is to coach in English.» — إيه اللي بيطلبه؟",
+    "options": [
+     "صعب",
+     "سهل",
+     "هدفي أدرب بالإنجليزي.",
+     "شغلي كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هدفي أدرب بالإنجليزي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «صعب» — تقول إيه في الملعب؟",
+    "options": [
+     "speak",
+     "job",
+     "easy",
+     "hard"
+    ],
+    "answer": 3,
+    "why": "صعب = hard"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أهم حاجة في الكلام 60 ثانية؟",
+    "options": [
+     "متسكتش",
+     "تتكلم بسرعة",
+     "تستخدم كلمات صعبة"
+    ],
+    "answer": 0,
+    "why": "الاستمرار أهم من الكمال."
+   },
+   {
+    "q": "challenge معناها؟",
+    "options": [
+     "تحدي",
+     "سهل",
+     "هدف"
+    ],
+    "answer": 0,
+    "why": "challenge = تحدي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "speak",
+     "back": "يتكلم"
+    },
+    {
+     "front": "job",
+     "back": "شغل"
+    },
+    {
+     "front": "hard",
+     "back": "صعب"
+    },
+    {
+     "front": "easy",
+     "back": "سهل"
+    },
+    {
+     "front": "challenge",
+     "back": "تحدي"
+    },
+    {
+     "front": "goal",
+     "back": "هدف"
+    }
+   ],
+   "prev": [
+    "U1-5-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس في 20 ثانية.",
+   "bullets": [
+    "اسمك · شغلك · فريقك"
+   ],
+   "examples": [
+    {
+     "e": "I am a coach. I work with young players.",
+     "a": "أنا مدرب. بشتغل مع صغيرين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "My goal is B1.",
+    "a": "هدفي B1."
+   }
+  ]
+ },
+ "U1-5-L06": {
+  "id": "U1-5-L06",
+  "titleEn": "Listening: three short exchanges",
+  "goal": "تفهم 3 محادثات قصيرة وتطلع منها المعلومة.",
+  "minutes": 20,
+  "explain": [
+   "المحادثات القصيرة هي الواقع: سؤال ورد، في الملعب أو المكتب.",
+   "اسمع: مين بيسأل، عن إيه، والإجابة إيه.",
+   "لو مفهمتش كلمة، كمّل — المعنى بيوضح من الباقي."
+  ],
+  "words": [
+   {
+    "en": "hear",
+    "ar": "يسمع",
+    "pron": "هير",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I can't hear you.",
+     "a": "مش سامعك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "say",
+    "ar": "يقول",
+    "pron": "سيه",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "What did you say?",
+     "a": "قلت إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mean",
+    "ar": "يعني",
+    "pron": "مين",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "What does it mean?",
+     "a": "معناها إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "repeat",
+    "ar": "يكرر",
+    "pron": "ريپيت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Repeat, please.",
+     "a": "كرر لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "question",
+    "ar": "سؤال",
+    "pron": "كويستشن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "One question.",
+     "a": "سؤال واحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "understand",
+    "ar": "يفهم",
+    "pron": "أندرستاند",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I understand now.",
+     "a": "فهمت دلوقتي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Sorry, what did you say?",
+     "a": "معلش، قلت إيه؟"
+    },
+    {
+     "e": "I understand now.",
+     "a": "فهمت دلوقتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Repeat the instruction, please.",
+     "a": "كرر التعليمات لو سمحت."
+    },
+    {
+     "e": "Do you understand?",
+     "a": "إنت فاهم؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول الجمل اللي تستخدمها لما متفهمش",
+    "model": "Sorry, what did you say? Can you repeat, please? I don't understand."
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب «معناها إيه؟»",
+    "model": "What does it mean?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «hear»؟",
+    "options": [
+     "يسمع",
+     "يقول",
+     "يعني",
+     "يكرر"
+    ],
+    "answer": 0,
+    "why": "hear = يسمع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يقول» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "hear",
+     "say",
+     "mean",
+     "repeat"
+    ],
+    "answer": 1,
+    "why": "يقول = say"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Repeat",
+     "please.",
+     "instruction,"
+    ],
+    "answer": "Repeat the instruction, please.",
+    "ar": "كرر التعليمات لو سمحت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Repeat the instruction, please.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يعني",
+     "يكرر",
+     "كرر التعليمات لو سمحت.",
+     "معلش، قلت إيه؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كرر التعليمات لو سمحت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يعني» — تقول إيه في الملعب؟",
+    "options": [
+     "hear",
+     "say",
+     "repeat",
+     "mean"
+    ],
+    "answer": 3,
+    "why": "يعني = mean"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«قلت إيه؟» =؟",
+    "options": [
+     "What did you say?",
+     "What you said?",
+     "Say what?"
+    ],
+    "answer": 0,
+    "why": "What did you say?"
+   },
+   {
+    "q": "mean معناها؟",
+    "options": [
+     "يعني",
+     "يسمع",
+     "يقول"
+    ],
+    "answer": 0,
+    "why": "mean = يعني."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "hear",
+     "back": "يسمع"
+    },
+    {
+     "front": "say",
+     "back": "يقول"
+    },
+    {
+     "front": "mean",
+     "back": "يعني"
+    },
+    {
+     "front": "repeat",
+     "back": "يكرر"
+    },
+    {
+     "front": "question",
+     "back": "سؤال"
+    },
+    {
+     "front": "understand",
+     "back": "يفهم"
+    }
+   ],
+   "prev": [
+    "U1-5-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "جملة واحدة: Sorry?",
+   "bullets": [
+    "Sorry? = معلش؟"
+   ],
+   "examples": [
+    {
+     "e": "Sorry?",
+     "a": "معلش؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Can you repeat, please?",
+    "a": "ممكن تكرر لو سمحت؟"
+   }
+  ]
+ },
+ "U1-5-L07": {
+  "id": "U1-5-L07",
+  "titleEn": "Common Egyptian-learner errors at A1",
+  "goal": "تتجنب أشهر 8 أخطاء بيعملها المصري في A1.",
+  "minutes": 22,
+  "explain": [
+   "الأخطاء دي مش عيب — دي حاجات كلنا بنعملها، وليها سبب واضح.",
+   "١) تسيب a: «I am coach» → الصح: I am a coach.",
+   "٢) تنطق P زي B. ٣) تضيف حركة بين الساكنين. ٤) تنسى -s مع he/she.",
+   "٥) تقول «I have 18 years» → الصح: I am 18. ٦) تخلط his/her.",
+   "٧) تقول «I go to home» → الصح: I go home. ٨) تترجم حرفيًا من العربي."
+  ],
+  "words": [
+   {
+    "en": "mistake",
+    "ar": "غلط",
+    "pron": "مِستيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One mistake, no problem.",
+     "a": "غلط واحد، مفيش مشكلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "correct",
+    "ar": "صح",
+    "pron": "كوركت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "That is correct.",
+     "a": "ده صح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wrong",
+    "ar": "غلط",
+    "pron": "رونج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is wrong.",
+     "a": "ده غلط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "try",
+    "ar": "يحاول",
+    "pron": "تراي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Try again.",
+     "a": "حاول تاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fix",
+    "ar": "يصلّح",
+    "pron": "فيكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Fix the mistake.",
+     "a": "صلّح الغلط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "careful",
+    "ar": "خد بالك",
+    "pron": "كيرفول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Be careful with a/an.",
+     "a": "خد بالك من a/an"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I am 18 years old.",
+     "a": "عندي 18 سنة."
+    },
+    {
+     "e": "I go home.",
+     "a": "بروح البيت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He passes the ball.",
+     "a": "هو بيمرر الكورة."
+    },
+    {
+     "e": "Her team is ready.",
+     "a": "فريقها جاهز."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "صلّح: I am coach. I have 18 years. He pass the ball.",
+    "model": "I am a coach. I am 18 years old. He passes the ball."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الجمل الصح 3 مرات",
+    "model": "I am a coach. I am eighteen. He passes the ball."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «mistake»؟",
+    "options": [
+     "غلط",
+     "صح",
+     "غلط",
+     "يحاول"
+    ],
+    "answer": 0,
+    "why": "mistake = غلط"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «صح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "mistake",
+     "correct",
+     "wrong",
+     "try"
+    ],
+    "answer": 1,
+    "why": "صح = correct"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "the",
+     "ball.",
+     "passes"
+    ],
+    "answer": "He passes the ball.",
+    "ar": "هو بيمرر الكورة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He passes the ball.» — إيه اللي بيطلبه؟",
+    "options": [
+     "غلط",
+     "يحاول",
+     "هو بيمرر الكورة.",
+     "عندي 18 سنة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو بيمرر الكورة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «غلط» — تقول إيه في الملعب؟",
+    "options": [
+     "mistake",
+     "correct",
+     "try",
+     "wrong"
+    ],
+    "answer": 3,
+    "why": "غلط = wrong"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الصح: «أنا مدرب»",
+    "options": [
+     "I am a coach.",
+     "I am coach.",
+     "I coach am."
+    ],
+    "answer": 0,
+    "why": "لازم a قبل الوظيفة."
+   },
+   {
+    "q": "الصح: «عندي 18 سنة»",
+    "options": [
+     "I am 18 years old.",
+     "I have 18 years.",
+     "I am 18 years."
+    ],
+    "answer": 0,
+    "why": "العمر بـ be مش have."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "mistake",
+     "back": "غلط"
+    },
+    {
+     "front": "correct",
+     "back": "صح"
+    },
+    {
+     "front": "wrong",
+     "back": "غلط"
+    },
+    {
+     "front": "try",
+     "back": "يحاول"
+    },
+    {
+     "front": "fix",
+     "back": "يصلّح"
+    },
+    {
+     "front": "careful",
+     "back": "خد بالك"
+    }
+   ],
+   "prev": [
+    "U1-5-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "خطأين بس: a + العمر.",
+   "bullets": [
+    "I am a coach · I am 18 years old"
+   ],
+   "examples": [
+    {
+     "e": "I am a coach.",
+     "a": "أنا مدرب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He passes the ball.",
+    "a": "هو بيمرر الكورة."
+   }
+  ]
+ },
+ "U1-5-L08": {
+  "id": "U1-5-L08",
+  "titleEn": "Project: explaining a simple drill",
+  "goal": "تشرح تمرين بسيط بالإنجليزي من أوله لآخره — مشروع الوحدة.",
+  "minutes": 25,
+  "explain": [
+   "ده مشروع الوحدة: تختار تمرين، وتشرحه في 5 جمل.",
+   "الهيكل: الهدف → التنظيم → الخطوات → الوقت → سؤال.",
+   "ده نفس اللي هتعمله في الملعب بكرة."
+  ],
+  "words": [
+   {
+    "en": "project",
+    "ar": "مشروع",
+    "pron": "پروجيكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is my project.",
+     "a": "ده مشروعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "aim",
+    "ar": "هدف",
+    "pron": "إيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The aim is passing.",
+     "a": "الهدف التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "organisation",
+    "ar": "تنظيم",
+    "pron": "أورجنايزيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Organisation: two lines.",
+     "a": "التنظيم: خطين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "equipment",
+    "ar": "أدوات",
+    "pron": "إكويپمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Equipment: balls and cones.",
+     "a": "الأدوات: كور ومخاريط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rule",
+    "ar": "قاعدة",
+    "pron": "رول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One rule: two touches.",
+     "a": "قاعدة واحدة: لمستين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good progress today.",
+     "a": "تقدم كويس النهاردة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Good progress!",
+     "a": "تقدم كويس!"
+    },
+    {
+     "e": "What is the aim?",
+     "a": "الهدف إيه؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The aim is passing under pressure.",
+     "a": "الهدف التمرير تحت الضغط."
+    },
+    {
+     "e": "Equipment: ten balls, twenty cones.",
+     "a": "الأدوات: عشر كور، عشرين مخروط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب شرح تمرين في 5 جمل",
+    "model": "The aim is passing. Organisation: two lines, ten metres. Pass and follow. Ten minutes. Any questions?"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح التمرين بصوت عالي كأنك في الملعب",
+    "model": "Listen. The aim is passing. Two lines, ten metres. Pass and follow. Ten minutes. Any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «project»؟",
+    "options": [
+     "مشروع",
+     "هدف",
+     "تنظيم",
+     "أدوات"
+    ],
+    "answer": 0,
+    "why": "project = مشروع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هدف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "project",
+     "aim",
+     "organisation",
+     "equipment"
+    ],
+    "answer": 1,
+    "why": "هدف = aim"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "aim",
+     "under",
+     "passing",
+     "pressure."
+    ],
+    "answer": "The aim is passing under pressure.",
+    "ar": "الهدف التمرير تحت الضغط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The aim is passing under pressure.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تنظيم",
+     "أدوات",
+     "الهدف التمرير تحت الضغط.",
+     "تقدم كويس!"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الهدف التمرير تحت الضغط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تنظيم» — تقول إيه في الملعب؟",
+    "options": [
+     "project",
+     "aim",
+     "equipment",
+     "organisation"
+    ],
+    "answer": 3,
+    "why": "تنظيم = organisation"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أول حاجة في الشرح؟",
+    "options": [
+     "الهدف",
+     "الأدوات",
+     "الوقت"
+    ],
+    "answer": 0,
+    "why": "الهدف الأول."
+   },
+   {
+    "q": "equipment معناها؟",
+    "options": [
+     "أدوات",
+     "هدف",
+     "قاعدة"
+    ],
+    "answer": 0,
+    "why": "equipment = أدوات."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "project",
+     "back": "مشروع"
+    },
+    {
+     "front": "aim",
+     "back": "هدف"
+    },
+    {
+     "front": "organisation",
+     "back": "تنظيم"
+    },
+    {
+     "front": "equipment",
+     "back": "أدوات"
+    },
+    {
+     "front": "rule",
+     "back": "قاعدة"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    }
+   ],
+   "prev": [
+    "U1-5-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس: aim / organisation / time.",
+   "bullets": [
+    "The aim is passing. Two lines. Ten minutes."
+   ],
+   "examples": [
+    {
+     "e": "Ten minutes.",
+     "a": "عشر دقايق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One rule: two touches.",
+    "a": "قاعدة واحدة: لمستين."
+   }
+  ]
+ },
+ "U1-5-L09": {
+  "id": "U1-5-L09",
+  "titleEn": "A1.1 mid-test, four skills",
+  "goal": "اختبار نصفي على 4 مهارات: استماع، قراءة، كتابة، وكلام.",
+  "minutes": 25,
+  "explain": [
+   "الاختبار ده بيجمع كل حاجة في A1.1: be، الملكية، الأوامر، الوقت، الحصة، الوظايف، الأسئلة.",
+   "لو عدّيت، إنت جاهز لـ A1.2 (روتين الحصة ومهارات اللعب).",
+   "لو لأ، التطبيق هيرشح لك الدروس اللي محتاجة مراجعة."
+  ],
+  "words": [
+   {
+    "en": "exam",
+    "ar": "امتحان",
+    "pron": "إجزام",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The exam is short.",
+     "a": "الامتحان قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pass",
+    "ar": "ينجح",
+    "pron": "پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "You pass the test.",
+     "a": "إنت نجحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fail",
+    "ar": "يفشل",
+    "pron": "فيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Don't worry if you fail.",
+     "a": "متقلقش لو فشلت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "score",
+    "ar": "درجة",
+    "pron": "سكور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good score.",
+     "a": "درجة كويسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "skill",
+    "ar": "مهارة",
+    "pron": "سكيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four skills.",
+     "a": "أربع مهارات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "result",
+    "ar": "نتيجة",
+    "pron": "ريزَلت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The result is good.",
+     "a": "النتيجة كويسة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The result is good.",
+     "a": "النتيجة كويسة."
+    },
+    {
+     "e": "I passed!",
+     "a": "نجحت!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Four skills: listening, reading, writing, speaking.",
+     "a": "أربع مهارات: استماع، قراءة، كتابة، كلام."
+    },
+    {
+     "e": "Good score, well done.",
+     "a": "درجة كويسة، برافو."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن شغلك",
+    "model": "I am a coach. I work with young players. My team is under 12. We train twice a week. I enjoy my work."
+   },
+   {
+    "type": "say",
+    "prompt": "اتكلم 60 ثانية عن شغلك",
+    "model": "I am a football coach. I work in Cairo with young players. We train twice a week. My goal is to coach in English."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «exam»؟",
+    "options": [
+     "امتحان",
+     "ينجح",
+     "يفشل",
+     "درجة"
+    ],
+    "answer": 0,
+    "why": "exam = امتحان"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ينجح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "exam",
+     "pass",
+     "fail",
+     "score"
+    ],
+    "answer": 1,
+    "why": "ينجح = pass"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Four",
+     "skills:",
+     "reading,",
+     "writing,",
+     "speaking.",
+     "listening,"
+    ],
+    "answer": "Four skills: listening, reading, writing, speaking.",
+    "ar": "أربع مهارات: استماع، قراءة، كتابة، كلام."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Four skills: listening, reading, writing, speaking.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يفشل",
+     "درجة",
+     "أربع مهارات: استماع، قراءة، كتابة، كلام.",
+     "النتيجة كويسة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أربع مهارات: استماع، قراءة، كتابة، كلام."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يفشل» — تقول إيه في الملعب؟",
+    "options": [
+     "exam",
+     "pass",
+     "score",
+     "fail"
+    ],
+    "answer": 3,
+    "why": "يفشل = fail"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«نجحت» =؟",
+    "options": [
+     "I passed.",
+     "I pass.",
+     "I am pass."
+    ],
+    "answer": 0,
+    "why": "الماضي: passed."
+   },
+   {
+    "q": "score معناها؟",
+    "options": [
+     "درجة/نتيجة",
+     "امتحان",
+     "مهارة"
+    ],
+    "answer": 0,
+    "why": "score = درجة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "exam",
+     "back": "امتحان"
+    },
+    {
+     "front": "pass",
+     "back": "ينجح"
+    },
+    {
+     "front": "fail",
+     "back": "يفشل"
+    },
+    {
+     "front": "score",
+     "back": "درجة"
+    },
+    {
+     "front": "skill",
+     "back": "مهارة"
+    },
+    {
+     "front": "result",
+     "back": "نتيجة"
+    }
+   ],
+   "prev": [
+    "U1-5-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 5 حاجات مهمة.",
+   "bullets": [
+    "I am a coach · my team · he passes · for ten minutes · Can I have…?"
+   ],
+   "examples": [
+    {
+     "e": "I am a coach.",
+     "a": "أنا مدرب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The result is good.",
+    "a": "النتيجة كويسة."
+   }
+  ]
+ },
+ "U1-5-L10": {
+  "id": "U1-5-L10",
+  "titleEn": "Next week plan and error review",
+  "goal": "تخطط أسبوعك الجاي وتراجع أخطاءك بنفسك.",
+  "minutes": 20,
+  "explain": [
+   "الخطة: 3 دروس من A1.2 + مراجعة يومية 10 دقايق.",
+   "مراجعة الأخطاء: افتح «تقدمي» وشوف أنهي بُعد أقل من 80%.",
+   "الخطة المكتوبة بتفرق عن النية — اكتبها في تطبيق الملاحظات."
+  ],
+  "words": [
+   {
+    "en": "next week",
+    "ar": "الأسبوع الجاي",
+    "pron": "نيكست ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Next week, three lessons.",
+     "a": "الأسبوع الجاي، تلات دروس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "daily",
+    "ar": "يومي",
+    "pron": "ديلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Daily review.",
+     "a": "مراجعة يومية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "pron": "جول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My goal is A1.2.",
+     "a": "هدفي A1.2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mistake",
+    "ar": "غلط",
+    "pron": "مِستيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Review your mistakes.",
+     "a": "راجع أخطاءك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Write the plan.",
+     "a": "اكتب الخطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check your progress.",
+     "a": "شوف تقدمك"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Next week I start again.",
+     "a": "الأسبوع الجاي أبدأ تاني."
+    },
+    {
+     "e": "Daily practice.",
+     "a": "تدريب يومي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Plan the week with the staff.",
+     "a": "خطّط الأسبوع مع الجهاز."
+    },
+    {
+     "e": "Review the mistakes from the match.",
+     "a": "راجع أخطاء المباراة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة أسبوعك الجاي في 3 جمل",
+    "model": "Next week I do three lessons. I review every day for ten minutes. My goal is to finish A1.2."
+   },
+   {
+    "type": "say",
+    "prompt": "قول خطتك بصوت عالي",
+    "model": "Next week, three lessons and daily review. My goal is A1.2."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «next week»؟",
+    "options": [
+     "الأسبوع الجاي",
+     "يومي",
+     "هدف",
+     "غلط"
+    ],
+    "answer": 0,
+    "why": "next week = الأسبوع الجاي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يومي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "next week",
+     "daily",
+     "goal",
+     "mistake"
+    ],
+    "answer": 1,
+    "why": "يومي = daily"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "the",
+     "Plan",
+     "week",
+     "with",
+     "staff."
+    ],
+    "answer": "Plan the week with the staff.",
+    "ar": "خطّط الأسبوع مع الجهاز."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Plan the week with the staff.» — إيه اللي بيطلبه؟",
+    "options": [
+     "هدف",
+     "غلط",
+     "خطّط الأسبوع مع الجهاز.",
+     "الأسبوع الجاي أبدأ تاني."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خطّط الأسبوع مع الجهاز."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «هدف» — تقول إيه في الملعب؟",
+    "options": [
+     "next week",
+     "daily",
+     "mistake",
+     "goal"
+    ],
+    "answer": 3,
+    "why": "هدف = goal"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أفضل مراجعة؟",
+    "options": [
+     "يومية قصيرة",
+     "مرة في الشهر طويلة",
+     "قبل الاختبار بس"
+    ],
+    "answer": 0,
+    "why": "المراجعة القصيرة اليومية بتثبّت."
+   },
+   {
+    "q": "daily معناها؟",
+    "options": [
+     "يومي",
+     "أسبوعي",
+     "شهري"
+    ],
+    "answer": 0,
+    "why": "daily = يومي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "next week",
+     "back": "الأسبوع الجاي"
+    },
+    {
+     "front": "daily",
+     "back": "يومي"
+    },
+    {
+     "front": "goal",
+     "back": "هدف"
+    },
+    {
+     "front": "mistake",
+     "back": "غلط"
+    },
+    {
+     "front": "plan",
+     "back": "خطة"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    }
+   ],
+   "prev": [
+    "U1-5-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "خطة في جملة.",
+   "bullets": [
+    "3 دروس + مراجعة 10 دقايق يوميًا"
+   ],
+   "examples": [
+    {
+     "e": "Daily review.",
+     "a": "مراجعة يومية."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "My goal is A1.2.",
+    "a": "هدفي A1.2."
    }
   ]
  }
