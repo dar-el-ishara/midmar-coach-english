@@ -1,4 +1,4 @@
-/* دروس a1 — 50 درسًا مكتوبًا */
+/* دروس a1 — 55 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -14923,6 +14923,1462 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "My goal is A1.2.",
     "a": "هدفي A1.2."
+   }
+  ]
+ },
+ "U2-1-L01": {
+  "id": "U2-1-L01",
+  "titleEn": "Present simple forms",
+  "goal": "تستخدم المضارع البسيط بكل صيغه في الكلام عن شغل الفريق.",
+  "minutes": 22,
+  "explain": [
+   "المضارع البسيط للروتين والحقائق: I coach, you train, he plays, they run.",
+   "مع he/she/it الفعل بياخد s: plays, trains, runs. وممكن es: goes, watches, passes.",
+   "دي القاعدة اللي هتستخدمها في 70% من كلامك اليومي."
+  ],
+  "words": [
+   {
+    "en": "plays",
+    "ar": "يلعب (هو)",
+    "pron": "پلايز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He plays every day.",
+     "a": "هو بيلعب كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trains",
+    "ar": "يتدرب (هو)",
+    "pron": "ترينز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "She trains twice a week.",
+     "a": "هي بتتدرب مرتين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goes",
+    "ar": "يروح (هو)",
+    "pron": "جوز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He goes to the pitch.",
+     "a": "هو بيروح الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "watches",
+    "ar": "يتفرج (هو)",
+    "pron": "واتشز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He watches video.",
+     "a": "هو بيتفرج على فيديو"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "passes",
+    "ar": "يمرر (هو)",
+    "pron": "پاسز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He passes well.",
+     "a": "هو بيمرر كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plays",
+    "ar": "يلعبوا",
+    "pron": "پلايز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They play on Friday.",
+     "a": "بيلعبوا يوم الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "go",
+    "ar": "يروح",
+    "pron": "جو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I go at five.",
+     "a": "بروح الساعة خمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "do",
+    "ar": "يعمل",
+    "pron": "دو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I do my plan.",
+     "a": "بعمل خطتي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "he/she/it + s",
+   "body": "I/we/you/they + فعل مجرد · he/she/it + فعل + s (أو es بعد s/x/ch/sh: passes, watches, goes).",
+   "examples": [
+    {
+     "e": "He plays. They play.",
+     "a": "هو بيلعب. هم بيلعبوا."
+    },
+    {
+     "e": "She watches the match.",
+     "a": "هي بتتفرج على المباراة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He works in a bank.",
+     "a": "هو بيشتغل في بنك."
+    },
+    {
+     "e": "They play football.",
+     "a": "هم بيلعبوا كورة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He passes and moves.",
+     "a": "بيمرر ويتحرك."
+    },
+    {
+     "e": "They train on Tuesday.",
+     "a": "بيتدربوا يوم التلات."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل: I / he / she / they",
+    "model": "I coach. He plays. She trains. They run."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي روتين الفريق",
+    "model": "They train on Tuesday. He plays on Friday. She watches the video."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «plays»؟",
+    "options": [
+     "يلعب (هو)",
+     "يتدرب (هو)",
+     "يروح (هو)",
+     "يتفرج (هو)"
+    ],
+    "answer": 0,
+    "why": "plays = يلعب (هو)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يتدرب (هو)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "plays",
+     "trains",
+     "goes",
+     "watches"
+    ],
+    "answer": 1,
+    "why": "يتدرب (هو) = trains"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "and",
+     "passes",
+     "moves."
+    ],
+    "answer": "He passes and moves.",
+    "ar": "بيمرر ويتحرك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He passes and moves.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يروح (هو)",
+     "يتفرج (هو)",
+     "بيمرر ويتحرك.",
+     "هو بيشتغل في بنك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بيمرر ويتحرك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يروح (هو)» — تقول إيه في الملعب؟",
+    "options": [
+     "plays",
+     "trains",
+     "watches",
+     "goes"
+    ],
+    "answer": 3,
+    "why": "يروح (هو) = goes"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "he + pass =؟",
+    "options": [
+     "he passes",
+     "he pass",
+     "he passing"
+    ],
+    "answer": 0,
+    "why": "+es بعد s."
+   },
+   {
+    "q": "they + train =؟",
+    "options": [
+     "they train",
+     "they trains",
+     "they training"
+    ],
+    "answer": 0,
+    "why": "they + فعل مجرد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "plays",
+     "back": "يلعب (هو)"
+    },
+    {
+     "front": "trains",
+     "back": "يتدرب (هو)"
+    },
+    {
+     "front": "goes",
+     "back": "يروح (هو)"
+    },
+    {
+     "front": "watches",
+     "back": "يتفرج (هو)"
+    },
+    {
+     "front": "passes",
+     "back": "يمرر (هو)"
+    },
+    {
+     "front": "plays",
+     "back": "يلعبوا"
+    },
+    {
+     "front": "go",
+     "back": "يروح"
+    },
+    {
+     "front": "do",
+     "back": "يعمل"
+    }
+   ],
+   "prev": [
+    "U1-5-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين: He plays / They play.",
+   "bullets": [
+    "he + s · they من غير s"
+   ],
+   "examples": [
+    {
+     "e": "He plays.",
+     "a": "هو بيلعب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He goes to the pitch.",
+    "a": "هو بيروح الملعب."
+   }
+  ]
+ },
+ "U2-1-L02": {
+  "id": "U2-1-L02",
+  "titleEn": "do/does questions and negatives",
+  "goal": "تسأل وتنفي بالمضارع البسيط بـ do/does.",
+  "minutes": 22,
+  "explain": [
+   "السؤال: Do you coach? / Does he play? — والفعل بيرجع مجرد بعد does.",
+   "النفي: I don't coach on Sunday. / He doesn't play today.",
+   "الفرق المهم: Does he play? مش Does he plays?"
+  ],
+  "words": [
+   {
+    "en": "do you",
+    "ar": "إنت (سؤال)",
+    "pron": "دو يو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Do you coach here?",
+     "a": "إنت بتدرب هنا؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "does he",
+    "ar": "هو (سؤال)",
+    "pron": "دَز هي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Does he play?",
+     "a": "هو بيلعب؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "don't",
+    "ar": "مش (نفي)",
+    "pron": "دونت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "I don't work on Friday.",
+     "a": "أنا مش بشتغل الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "doesn't",
+    "ar": "مش (هو)",
+    "pron": "دَزنت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He doesn't train today.",
+     "a": "هو مش بيتدرب النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "always",
+    "ar": "دايمًا",
+    "pron": "ألويز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Do you always arrive early?",
+     "a": "بتوصل بدري دايمًا؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "usually",
+    "ar": "عادة",
+    "pron": "يوجوالي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "I usually don't eat late.",
+     "a": "عادة مش باكل متأخر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "do / does",
+   "body": "Do I/you/we/they + فعل؟ · Does he/she/it + فعل؟ والنفي: don't / doesn't + فعل.",
+   "examples": [
+    {
+     "e": "Does he play?",
+     "a": "هو بيلعب؟"
+    },
+    {
+     "e": "He doesn't play today.",
+     "a": "هو مش بيلعب النهاردة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Do you work here?",
+     "a": "إنت بتشتغل هنا؟"
+    },
+    {
+     "e": "I don't drink coffee.",
+     "a": "أنا مش بشرب قهوة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Does he train today?",
+     "a": "هو بيتدرب النهاردة؟"
+    },
+    {
+     "e": "He doesn't pass enough.",
+     "a": "هو مش بيمرر كفاية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اسأل وانفي: هل هو يلعب؟ / هو مش يلعب",
+    "model": "Does he play? He doesn't play."
+   },
+   {
+    "type": "say",
+    "prompt": "اسأل مدرب عن روتينه",
+    "model": "Do you coach every day? Does your team train on Friday?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «do you»؟",
+    "options": [
+     "إنت (سؤال)",
+     "هو (سؤال)",
+     "مش (نفي)",
+     "مش (هو)"
+    ],
+    "answer": 0,
+    "why": "do you = إنت (سؤال)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هو (سؤال)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "do you",
+     "does he",
+     "don't",
+     "doesn't"
+    ],
+    "answer": 1,
+    "why": "هو (سؤال) = does he"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "he",
+     "Does",
+     "train",
+     "today?"
+    ],
+    "answer": "Does he train today?",
+    "ar": "هو بيتدرب النهاردة؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Does he train today?» — إيه اللي بيطلبه؟",
+    "options": [
+     "مش (نفي)",
+     "مش (هو)",
+     "هو بيتدرب النهاردة؟",
+     "إنت بتشتغل هنا؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو بيتدرب النهاردة؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مش (نفي)» — تقول إيه في الملعب؟",
+    "options": [
+     "do you",
+     "does he",
+     "doesn't",
+     "don't"
+    ],
+    "answer": 3,
+    "why": "مش (نفي) = don't"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "السؤال الصح:",
+    "options": [
+     "Does he play?",
+     "Does he plays?",
+     "Do he play?"
+    ],
+    "answer": 0,
+    "why": "does + فعل مجرد."
+   },
+   {
+    "q": "«هو مش بيتدرب» =؟",
+    "options": [
+     "He doesn't train.",
+     "He don't train.",
+     "He not train."
+    ],
+    "answer": 0,
+    "why": "he → doesn't."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "do you",
+     "back": "إنت (سؤال)"
+    },
+    {
+     "front": "does he",
+     "back": "هو (سؤال)"
+    },
+    {
+     "front": "don't",
+     "back": "مش (نفي)"
+    },
+    {
+     "front": "doesn't",
+     "back": "مش (هو)"
+    },
+    {
+     "front": "always",
+     "back": "دايمًا"
+    },
+    {
+     "front": "usually",
+     "back": "عادة"
+    }
+   ],
+   "prev": [
+    "U2-1-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "صيغتين: Do you…? / Does he…?",
+   "bullets": [
+    "Do you coach? · Does he play?"
+   ],
+   "examples": [
+    {
+     "e": "Do you coach?",
+     "a": "إنت بتدرب؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I don't work on Friday.",
+    "a": "أنا مش بشتغل الجمعة."
+   }
+  ]
+ },
+ "U2-1-L03": {
+  "id": "U2-1-L03",
+  "titleEn": "The coach's daily routine",
+  "goal": "تحكي يومك كمدرب من الصبح للليل بجمل مترابطة.",
+  "minutes": 22,
+  "explain": [
+   "الروتين بيتقال بالترتيب: I wake up → I go to the pitch → I plan → I coach → I go home.",
+   "استخدم ظروف التكرار: usually, then, after that, finally.",
+   "دي أهم حاجة هتقولها في مقابلة أو تعريف بنفسك."
+  ],
+  "words": [
+   {
+    "en": "wake up",
+    "ar": "يصحى",
+    "pron": "ويك أپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I wake up at six.",
+     "a": "بصحى الساعة ستة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "arrive",
+    "ar": "يوصل",
+    "pron": "أرايڤ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I arrive at five.",
+     "a": "بوصل الساعة خمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prepare",
+    "ar": "يجهّز",
+    "pron": "پريپير",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I prepare the session.",
+     "a": "بجهّز الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finish",
+    "ar": "يخلص",
+    "pron": "فينش",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I finish at nine.",
+     "a": "بخلص الساعة تسعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "go home",
+    "ar": "يروح البيت",
+    "pron": "جو هوم",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I go home after training.",
+     "a": "بروح البيت بعد التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "eat",
+    "ar": "ياكل",
+    "pron": "إيت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I eat at eight.",
+     "a": "باكل الساعة تمانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sleep",
+    "ar": "ينام",
+    "pron": "سليپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I sleep at eleven.",
+     "a": "بنام الساعة حداشر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "early",
+    "ar": "بدري",
+    "pron": "إيرلي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I wake up early.",
+     "a": "بصحى بدري"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I wake up at six.",
+     "a": "بصحى الساعة ستة."
+    },
+    {
+     "e": "I go home at nine.",
+     "a": "بروح البيت الساعة تسعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I arrive before the players.",
+     "a": "بوصل قبل اللاعيبة."
+    },
+    {
+     "e": "I prepare the session at four.",
+     "a": "بجهّز الحصة الساعة أربعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب روتينك في 5 جمل",
+    "model": "I wake up at six. I arrive at the pitch at five. I prepare the session. I coach for one hour. I go home at nine."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي يومك بصوت عالي",
+    "model": "I wake up early. I arrive at five. I prepare the session. I coach the under-12 team. I go home at nine."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «wake up»؟",
+    "options": [
+     "يصحى",
+     "يوصل",
+     "يجهّز",
+     "يخلص"
+    ],
+    "answer": 0,
+    "why": "wake up = يصحى"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يوصل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "wake up",
+     "arrive",
+     "prepare",
+     "finish"
+    ],
+    "answer": 1,
+    "why": "يوصل = arrive"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "the",
+     "arrive",
+     "before",
+     "players."
+    ],
+    "answer": "I arrive before the players.",
+    "ar": "بوصل قبل اللاعيبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I arrive before the players.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يجهّز",
+     "يخلص",
+     "بوصل قبل اللاعيبة.",
+     "بصحى الساعة ستة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بوصل قبل اللاعيبة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يجهّز» — تقول إيه في الملعب؟",
+    "options": [
+     "wake up",
+     "arrive",
+     "finish",
+     "prepare"
+    ],
+    "answer": 3,
+    "why": "يجهّز = prepare"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بصحى بدري» =؟",
+    "options": [
+     "I wake up early.",
+     "I wake up late.",
+     "I go up early."
+    ],
+    "answer": 0,
+    "why": "wake up = يصحى."
+   },
+   {
+    "q": "«بجهّز الحصة» =؟",
+    "options": [
+     "I prepare the session.",
+     "I finish the session.",
+     "I eat the session."
+    ],
+    "answer": 0,
+    "why": "prepare = يجهّز."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "wake up",
+     "back": "يصحى"
+    },
+    {
+     "front": "arrive",
+     "back": "يوصل"
+    },
+    {
+     "front": "prepare",
+     "back": "يجهّز"
+    },
+    {
+     "front": "finish",
+     "back": "يخلص"
+    },
+    {
+     "front": "go home",
+     "back": "يروح البيت"
+    },
+    {
+     "front": "eat",
+     "back": "ياكل"
+    },
+    {
+     "front": "sleep",
+     "back": "ينام"
+    },
+    {
+     "front": "early",
+     "back": "بدري"
+    }
+   ],
+   "prev": [
+    "U2-1-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات من يومك.",
+   "bullets": [
+    "wake up · arrive · go home"
+   ],
+   "examples": [
+    {
+     "e": "I wake up at six.",
+     "a": "بصحى الساعة ستة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I finish at nine.",
+    "a": "بخلص الساعة تسعة."
+   }
+  ]
+ },
+ "U2-1-L04": {
+  "id": "U2-1-L04",
+  "titleEn": "Free time and hobbies",
+  "goal": "تتكلم عن وقت فراغك وهواياتك مع زمايلك.",
+  "minutes": 20,
+  "explain": [
+   "الهوايات: I like watching football. / I play football. / I read.",
+   "بعد like بنستخدم الفعل + ing: I like watching، مش I like watch.",
+   "الكلام عن الهوايات بيكسر الجليد في أي اجتماع."
+  ],
+  "words": [
+   {
+    "en": "hobby",
+    "ar": "هواية",
+    "pron": "هوبي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My hobby is football.",
+     "a": "هوايتي الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "free time",
+    "ar": "وقت فاضي",
+    "pron": "فري تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In my free time, I read.",
+     "a": "في وقتي الفاضي بقرا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "watch",
+    "ar": "يتفرج",
+    "pron": "واتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I like watching matches.",
+     "a": "بحب أتفرج على مباريات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "read",
+    "ar": "يقرا",
+    "pron": "ريد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I read every day.",
+     "a": "بقرا كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "listen",
+    "ar": "يسمع",
+    "pron": "ليسن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I listen to music.",
+     "a": "بسمع موسيقى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "play",
+    "ar": "يلعب",
+    "pron": "پلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I play football.",
+     "a": "بلعب كورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "like",
+    "ar": "يحب",
+    "pron": "لايك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I like swimming.",
+     "a": "بحب العوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "family time",
+    "ar": "وقت العيلة",
+    "pron": "فاميلي تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Family time on Friday.",
+     "a": "وقت العيلة يوم الجمعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "like + فعل + ing",
+   "body": "I like watching · I enjoy reading · I love playing. بعد like/enjoy/love الفعل بياخد ing.",
+   "examples": [
+    {
+     "e": "I like watching football.",
+     "a": "بحب أتفرج على كورة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I like watching matches.",
+     "a": "بحب أتفرج على مباريات."
+    },
+    {
+     "e": "In my free time, I read.",
+     "a": "في وقتي الفاضي بقرا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I enjoy planning sessions.",
+     "a": "بستمتع بتخطيط الحصص."
+    },
+    {
+     "e": "I like working with kids.",
+     "a": "بحب الشغل مع الأطفال."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 هوايات",
+    "model": "I like watching football. I enjoy reading. I play football with my friends."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي عن وقت فراغك",
+    "model": "In my free time, I watch matches and I read. I like playing football too."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «hobby»؟",
+    "options": [
+     "هواية",
+     "وقت فاضي",
+     "يتفرج",
+     "يقرا"
+    ],
+    "answer": 0,
+    "why": "hobby = هواية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «وقت فاضي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "hobby",
+     "free time",
+     "watch",
+     "read"
+    ],
+    "answer": 1,
+    "why": "وقت فاضي = free time"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "enjoy",
+     "planning",
+     "sessions."
+    ],
+    "answer": "I enjoy planning sessions.",
+    "ar": "بستمتع بتخطيط الحصص."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I enjoy planning sessions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يتفرج",
+     "يقرا",
+     "بستمتع بتخطيط الحصص.",
+     "بحب أتفرج على مباريات."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بستمتع بتخطيط الحصص."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يتفرج» — تقول إيه في الملعب؟",
+    "options": [
+     "hobby",
+     "free time",
+     "read",
+     "watch"
+    ],
+    "answer": 3,
+    "why": "يتفرج = watch"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الصح: «بحب أتفرج»",
+    "options": [
+     "I like watching.",
+     "I like watch.",
+     "I like to watching."
+    ],
+    "answer": 0,
+    "why": "like + ing."
+   },
+   {
+    "q": "hobby معناها؟",
+    "options": [
+     "هواية",
+     "شغل",
+     "وقت"
+    ],
+    "answer": 0,
+    "why": "hobby = هواية."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "hobby",
+     "back": "هواية"
+    },
+    {
+     "front": "free time",
+     "back": "وقت فاضي"
+    },
+    {
+     "front": "watch",
+     "back": "يتفرج"
+    },
+    {
+     "front": "read",
+     "back": "يقرا"
+    },
+    {
+     "front": "listen",
+     "back": "يسمع"
+    },
+    {
+     "front": "play",
+     "back": "يلعب"
+    },
+    {
+     "front": "like",
+     "back": "يحب"
+    },
+    {
+     "front": "family time",
+     "back": "وقت العيلة"
+    }
+   ],
+   "prev": [
+    "U2-1-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "جملة واحدة: I like watching football.",
+   "bullets": [
+    "like + ing"
+   ],
+   "examples": [
+    {
+     "e": "I like reading.",
+     "a": "بحب القراية."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I enjoy my work.",
+    "a": "بستمتع بشغلي."
+   }
+  ]
+ },
+ "U2-1-L05": {
+  "id": "U2-1-L05",
+  "titleEn": "Ordering and frequency",
+  "goal": "ترتّب كلامك وتقول كل حاجة بتحصل قد إيه.",
+  "minutes": 20,
+  "explain": [
+   "الترتيب: first, then, after that, finally — وبتستخدمها في الشرح والروتين.",
+   "التكرار: every day, twice a week, once a month, never.",
+   "الاتنين مع بعض بيخلوا كلامك منظم وواضح."
+  ],
+  "words": [
+   {
+    "en": "every day",
+    "ar": "كل يوم",
+    "pron": "إڤري دي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I train every day.",
+     "a": "بتدرب كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "twice a week",
+    "ar": "مرتين في الأسبوع",
+    "pron": "توايس أ ويك",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We train twice a week.",
+     "a": "بنتدرب مرتين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "once a month",
+    "ar": "مرة في الشهر",
+    "pron": "وَنس أ مَنث",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "One match a month.",
+     "a": "مباراة في الشهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "after that",
+    "ar": "بعد كده",
+    "pron": "آفتر ذات",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "After that, we rest.",
+     "a": "بعد كده بنرتاح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finally",
+    "ar": "في الآخر",
+    "pron": "فاينالي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Finally, we go home.",
+     "a": "في الآخر بنروح البيت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "before",
+    "ar": "قبل",
+    "pron": "بيفور",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Before training, we stretch.",
+     "a": "قبل التدريب بنطوّل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الترتيب + التكرار",
+   "body": "first → then → after that → finally. والتكرار: every day / twice a week / once a month / never.",
+   "examples": [
+    {
+     "e": "First we warm up, then we train.",
+     "a": "أولًا إحماء، بعدها تدريب."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I work every day.",
+     "a": "بشتغل كل يوم."
+    },
+    {
+     "e": "We meet once a month.",
+     "a": "بنتقابل مرة في الشهر."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Before training, we stretch.",
+     "a": "قبل التدريب بنطوّل."
+    },
+    {
+     "e": "Finally, we cool down.",
+     "a": "في الآخر بنهدّي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب روتينك بالترتيب والتكرار",
+    "model": "First, I warm up. Then we train twice a week. After that, we cool down. Finally, I go home."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح أسبوعك",
+    "model": "We train twice a week. Before training we stretch. After that we play a game."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «every day»؟",
+    "options": [
+     "كل يوم",
+     "مرتين في الأسبوع",
+     "مرة في الشهر",
+     "بعد كده"
+    ],
+    "answer": 0,
+    "why": "every day = كل يوم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مرتين في الأسبوع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "every day",
+     "twice a week",
+     "once a month",
+     "after that"
+    ],
+    "answer": 1,
+    "why": "مرتين في الأسبوع = twice a week"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "Before",
+     "stretch.",
+     "training,"
+    ],
+    "answer": "Before training, we stretch.",
+    "ar": "قبل التدريب بنطوّل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Before training, we stretch.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مرة في الشهر",
+     "بعد كده",
+     "قبل التدريب بنطوّل.",
+     "بشتغل كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قبل التدريب بنطوّل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مرة في الشهر» — تقول إيه في الملعب؟",
+    "options": [
+     "every day",
+     "twice a week",
+     "after that",
+     "once a month"
+    ],
+    "answer": 3,
+    "why": "مرة في الشهر = once a month"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مرتين في الأسبوع» =؟",
+    "options": [
+     "twice a week",
+     "two week",
+     "twice week"
+    ],
+    "answer": 0,
+    "why": "twice a week."
+   },
+   {
+    "q": "before معناها؟",
+    "options": [
+     "قبل",
+     "بعد",
+     "في الآخر"
+    ],
+    "answer": 0,
+    "why": "before = قبل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "every day",
+     "back": "كل يوم"
+    },
+    {
+     "front": "twice a week",
+     "back": "مرتين في الأسبوع"
+    },
+    {
+     "front": "once a month",
+     "back": "مرة في الشهر"
+    },
+    {
+     "front": "after that",
+     "back": "بعد كده"
+    },
+    {
+     "front": "finally",
+     "back": "في الآخر"
+    },
+    {
+     "front": "before",
+     "back": "قبل"
+    }
+   ],
+   "prev": [
+    "U2-1-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: every day / before.",
+   "bullets": [
+    "كل يوم · قبل"
+   ],
+   "examples": [
+    {
+     "e": "I train every day.",
+     "a": "بتدرب كل يوم."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Before training, we stretch.",
+    "a": "قبل التدريب بنطوّل."
    }
   ]
  }
