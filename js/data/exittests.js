@@ -83,16 +83,6 @@ window.EXITTESTS = [
        "الجملة مفهومة لمستمع مش مصري",
        "استخدمت مصطلح كروي واحد على الأقل"
       ]
-     },
-     {
-      "prompt": "قول تمرين كامل بالأرقام: 3 مجموعات × 10 تكرارات",
-      "model": "Three sets of ten reps.",
-      "checklist": [
-       "قدرت أبدأ الجملة من غير وقفة طويلة",
-       "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
-       "الجملة مفهومة لمستمع مش مصري",
-       "استخدمت مصطلح كروي واحد على الأقل"
-      ]
      }
     ]
    },
@@ -286,45 +276,6 @@ window.EXITTESTS = [
       ],
       "answer": 0,
       "why": "Good progress today. = تقدم كويس النهاردة"
-     },
-     {
-      "type": "listen",
-      "audio": "Mark the number 9.",
-      "q": "اسمع الجملة واختار معناها",
-      "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
-      ],
-      "answer": 1,
-      "why": "Mark the number 9. = راقب رقم 9"
-     },
-     {
-      "type": "listen",
-      "audio": "Two touches max.",
-      "q": "اسمع الجملة واختار معناها",
-      "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
-      ],
-      "answer": 2,
-      "why": "Two touches max. = لمستين بالكتير"
-     },
-     {
-      "type": "listen",
-      "audio": "Today is Sunday.",
-      "q": "اسمع الجملة واختار معناها",
-      "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
-      ],
-      "answer": 3,
-      "why": "Today is Sunday. = النهاردة الأحد"
      }
     ]
    },
@@ -480,6 +431,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي كروي",
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
+     {
+      "q": "«First» معناها إيه؟",
+      "options": [
+       "حرف E",
+       "آخر ميعاد",
+       "الأول",
+       "سدد"
+      ],
+      "answer": 2,
+      "why": "First = الأول"
+     },
+     {
+      "q": "«Foul» معناها إيه؟",
+      "options": [
+       "كرة",
+       "خمسين",
+       "خطوة",
+       "خطأ / عرقلة"
+      ],
+      "answer": 3,
+      "why": "Foul = خطأ / عرقلة"
+     },
+     {
+      "q": "«item» معناها إيه؟",
+      "options": [
+       "بند/أداة",
+       "عشرة",
+       "الأخير",
+       "مطلوب"
+      ],
+      "answer": 0,
+      "why": "item = بند/أداة"
+     },
+     {
+      "q": "«reps» معناها إيه؟",
+      "options": [
+       "الاستلام",
+       "تكرارات",
+       "هادئ",
+       "حرف J"
+      ],
+      "answer": 1,
+      "why": "reps = تكرارات"
+     },
      {
       "q": "«Rest» معناها إيه؟",
       "options": [
@@ -773,6 +768,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي كروي",
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
+     {
+      "q": "«any questions» معناها إيه؟",
+      "options": [
+       "غيّروا الجهات",
+       "واحد",
+       "أسود",
+       "في أسئلة؟"
+      ],
+      "answer": 3,
+      "why": "any questions = في أسئلة؟"
+     },
+     {
+      "q": "«P» معناها إيه؟",
+      "options": [
+       "حرف P",
+       "إلا ربع",
+       "يتدخل بسرعة",
+       "نفس الفريق"
+      ],
+      "answer": 0,
+      "why": "P = حرف P"
+     },
+     {
+      "q": "«Well Done» معناها إيه؟",
+      "options": [
+       "بص عليّ",
+       "أحسنت",
+       "غيّر",
+       "عضلة"
+      ],
+      "answer": 1,
+      "why": "Well Done = أحسنت"
+     },
+     {
+      "q": "«game» معناها إيه؟",
+      "options": [
+       "قدم",
+       "يتقدم",
+       "لعبة/مباراة",
+       "الإسعافات الأولية"
+      ],
+      "answer": 2,
+      "why": "game = لعبة/مباراة"
+     },
      {
       "q": "«bruise» معناها إيه؟",
       "options": [
@@ -1068,6 +1107,50 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
+      "q": "«voice» معناها إيه؟",
+      "options": [
+       "صوت (إنسان)",
+       "في أسئلة؟",
+       "يتكلم عن",
+       "نصف لف"
+      ],
+      "answer": 0,
+      "why": "voice = صوت (إنسان)"
+     },
+     {
+      "q": "«make it easier» معناها إيه؟",
+      "options": [
+       "مجموعات",
+       "سهّلها",
+       "نهاية المباراة",
+       "اسم"
+      ],
+      "answer": 1,
+      "why": "make it easier = سهّلها"
+     },
+     {
+      "q": "«recycle» معناها إيه؟",
+      "options": [
+       "أبيض",
+       "العب بسرعة",
+       "يعيد التدوير",
+       "العمق"
+      ],
+      "answer": 2,
+      "why": "recycle = يعيد التدوير"
+     },
+     {
+      "q": "«Stop» معناها إيه؟",
+      "options": [
+       "خطر (فوري)",
+       "انط",
+       "حرف G",
+       "توقف"
+      ],
+      "answer": 3,
+      "why": "Stop = توقف"
+     },
+     {
       "q": "«quiet» معناها إيه؟",
       "options": [
        "هادي",
@@ -1213,16 +1296,6 @@ window.EXITTESTS = [
     "items": [
      {
       "prompt": "لخص المقال في <bdi dir=\"ltr\">30</bdi> ثانية",
-      "model": "According to the article, pressing is about running together. A compact block of eight can win the ball in six seconds.",
-      "checklist": [
-       "قدرت أبدأ الجملة من غير وقفة طويلة",
-       "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
-       "الجملة مفهومة لمستمع مش مصري",
-       "استخدمت مصطلح كروي واحد على الأقل"
-      ]
-     },
-     {
-      "prompt": "لخص المقال في 30 ثانية",
       "model": "According to the article, pressing is about running together. A compact block of eight can win the ball in six seconds.",
       "checklist": [
        "قدرت أبدأ الجملة من غير وقفة طويلة",
@@ -1448,6 +1521,50 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
+      "q": "«Out of Possession» معناها إيه؟",
+      "options": [
+       "حافظ على الخط",
+       "بدون كرة",
+       "نجيلة",
+       "وقاية"
+      ],
+      "answer": 1,
+      "why": "Out of Possession = بدون كرة"
+     },
+     {
+      "q": "«Consistent» معناها إيه؟",
+      "options": [
+       "صادق",
+       "القوة",
+       "ثابت / منتظم",
+       "شكرًا (رسمي)"
+      ],
+      "answer": 2,
+      "why": "Consistent = ثابت / منتظم"
+     },
+     {
+      "q": "«run a session» معناها إيه؟",
+      "options": [
+       "مستشفى",
+       "يتابع",
+       "البيانات",
+       "يدير حصة"
+      ],
+      "answer": 3,
+      "why": "run a session = يدير حصة"
+     },
+     {
+      "q": "«thank you all» معناها إيه؟",
+      "options": [
+       "شكرًا للجميع",
+       "حاجز",
+       "متقارب / ضيق (مسافة صغيرة)",
+       "التشكيلة"
+      ],
+      "answer": 0,
+      "why": "thank you all = شكرًا للجميع"
+     },
+     {
       "q": "«Run With It» معناها إيه؟",
       "options": [
        "يعالج",
@@ -1512,57 +1629,6 @@ window.EXITTESTS = [
       ],
       "answer": 3,
       "why": "Foul = خطأ / عرقلة"
-     }
-    ]
-   },
-   {
-    "id": "grammar-kept-kept-kept-kept-kept",
-    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
-    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
-    "items": [
-     {
-      "q": "الجزء اللي بعد if في الشرطية التالتة بياخد إيه؟",
-      "options": [
-       "would have + التصريف التالت",
-       "have + التصريف التالت",
-       "had + التصريف التالت"
-      ],
-      "answer": 2,
-      "why": "if + had + p.p. والجزء التاني would have + p.p."
-     }
-    ]
-   },
-   {
-    "id": "grammar-kept-kept-kept-kept-kept",
-    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
-    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
-    "items": [
-     {
-      "q": "أنهي جملة صح؟",
-      "options": [
-       "The goal was rule out for offside.",
-       "The goal did ruled out for offside.",
-       "The goal was ruled out for offside."
-      ],
-      "answer": 2,
-      "why": "was + التصريف التالت."
-     }
-    ]
-   },
-   {
-    "id": "grammar-kept-kept-kept-kept",
-    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
-    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
-    "items": [
-     {
-      "q": "الجزء اللي بعد <bdi dir=\"ltr\">if</bdi> في الشرطية التالتة بياخد إيه؟",
-      "options": [
-       "<bdi dir=\"ltr\">would have +</bdi> التصريف التالت",
-       "<bdi dir=\"ltr\">have +</bdi> التصريف التالت",
-       "<bdi dir=\"ltr\">had +</bdi> التصريف التالت"
-      ],
-      "answer": 2,
-      "why": "if + had + p.p. والجزء التاني would have + p.p."
      }
     ]
    },
@@ -1642,45 +1708,6 @@ window.EXITTESTS = [
       ],
       "answer": 0,
       "why": "I plan three sessions. = بخطط تلات حصص"
-     },
-     {
-      "type": "listen",
-      "audio": "No later than seven days before.",
-      "q": "اسمع الجملة واختار معناها",
-      "options": [
-       "بخطط تلات حصص",
-       "في موعد أقصاه سبع أيام قبل",
-       "اشتراك سنوي",
-       "مكانش عندنا فكرة إن الخط مكسور"
-      ],
-      "answer": 1,
-      "why": "No later than seven days before. = في موعد أقصاه سبع أيام قبل"
-     },
-     {
-      "type": "listen",
-      "audio": "An annual subscription.",
-      "q": "اسمع الجملة واختار معناها",
-      "options": [
-       "بخطط تلات حصص",
-       "في موعد أقصاه سبع أيام قبل",
-       "اشتراك سنوي",
-       "مكانش عندنا فكرة إن الخط مكسور"
-      ],
-      "answer": 2,
-      "why": "An annual subscription. = اشتراك سنوي"
-     },
-     {
-      "type": "listen",
-      "audio": "Little did we know the line was broken.",
-      "q": "اسمع الجملة واختار معناها",
-      "options": [
-       "بخطط تلات حصص",
-       "في موعد أقصاه سبع أيام قبل",
-       "اشتراك سنوي",
-       "مكانش عندنا فكرة إن الخط مكسور"
-      ],
-      "answer": 3,
-      "why": "Little did we know the line was broken. = مكانش عندنا فكرة إن الخط مكسور"
      }
     ]
    },
@@ -1792,18 +1819,6 @@ window.EXITTESTS = [
     "items": [
      {
       "prompt": "اكتب تحليل مباراة <bdi dir=\"ltr\">400</bdi> كلمة (6 فقرات)",
-      "model": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines.",
-      "words": [
-       "match",
-       "analysis",
-       "academy",
-       "under-",
-       "versus",
-       "nasr"
-      ]
-     },
-     {
-      "prompt": "اكتب تحليل مباراة 400 كلمة (6 فقرات)",
       "model": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines.",
       "words": [
        "match",
@@ -1929,6 +1944,50 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
+      "q": "«Long-Term Development» معناها إيه؟",
+      "options": [
+       "متقارب / ضيق (مسافة صغيرة)",
+       "واضح",
+       "التطوير طويل المدى",
+       "تدريب الحراس"
+      ],
+      "answer": 2,
+      "why": "Long-Term Development = التطوير طويل المدى"
+     },
+     {
+      "q": "«Get Ready» معناها إيه؟",
+      "options": [
+       "البيانات",
+       "قصير المدى",
+       "النزول للعمق",
+       "استعد"
+      ],
+      "answer": 3,
+      "why": "Get Ready = استعد"
+     },
+     {
+      "q": "«Hydration» معناها إيه؟",
+      "options": [
+       "الترطيب",
+       "خلاف",
+       "إيدين أمينة",
+       "التبسيط"
+      ],
+      "answer": 0,
+      "why": "Hydration = الترطيب"
+     },
+     {
+      "q": "«Mentality» معناها إيه؟",
+      "options": [
+       "دايرة",
+       "العقلية",
+       "نصف لف",
+       "النقص العددي"
+      ],
+      "answer": 1,
+      "why": "Mentality = العقلية"
+     },
+     {
       "q": "«any» معناها إيه؟",
       "options": [
        "إيدين أمينة",
@@ -2015,40 +2074,6 @@ window.EXITTESTS = [
       ],
       "answer": 1,
       "why": "small letter = حرف صغير"
-     }
-    ]
-   },
-   {
-    "id": "grammar-kept-kept-kept-kept-kept",
-    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
-    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
-    "items": [
-     {
-      "q": "«كان لازم نقفل» بالإنجليزي إزاي؟",
-      "options": [
-       "We should had closed.",
-       "We should have closed.",
-       "We should close."
-      ],
-      "answer": 1,
-      "why": "should + have + التصريف التالت."
-     }
-    ]
-   },
-   {
-    "id": "grammar-kept-kept-kept-kept-kept",
-    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
-    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
-    "items": [
-     {
-      "q": "أنهي جملة صح؟",
-      "options": [
-       "Not once did we pressed together.",
-       "Not once did we press together.",
-       "Not once we did press together."
-      ],
-      "answer": 1,
-      "why": "بعد أداة النفي: فعل مساعد + فاعل + فعل أساسي في المصدر."
      }
     ]
    },
