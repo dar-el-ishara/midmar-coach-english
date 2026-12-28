@@ -43,7 +43,20 @@ function shuffleOptions(correct, wrongs, seed) {
   return { options: opts, answer: pos };
 }
 
+const STOP = new Set(["the", "and", "a", "an", "of", "to", "in", "on", "for", "with", "is", "are", "was", "were", "we", "i", "he", "she", "they", "it", "my", "our", "this", "that", "at", "by", "from", "as", "be", "have", "has", "had", "will", "would", "can", "could", "not", "no", "yes", "but", "or", "so", "if", "then", "than", "there", "their", "you", "your", "one", "two", "three", "four", "five", "about", "every", "each"]);
 const TESTS = [];
+/* مستوى كل مرحلة ومستويات المعجم: البند لازم يكون في مستوى الاختبار أو أقل.
+   العيب اللي اتلقط: S0 (Pre-A1) كان بيسأل عن conditional وfluency (B2). */
+const STAGE_RANK = { S0: 0, S1: 1, S2: 1, S3: 2, S4: 3, S5: 4 };
+const LEVEL_RANK = { "pre-a1": 0, a1: 1, a2: 2, b1: 3, b2: 4 };
+const gRank = (l) => (LEVEL_RANK[String(l || "").toLowerCase()] !== undefined ? LEVEL_RANK[String(l || "").toLowerCase()] : 4);
+function atLevel(pool, stage) {
+  const max = STAGE_RANK[stage];
+  let out = pool.filter((g) => gRank(g.level) <= max);
+  if (out.length < 12) out = pool.filter((g) => gRank(g.level) <= max + 1);
+  return out;
+}
+const usedTerms = new Set();
 ["S0", "S1", "S2", "S3", "S4", "S5"].forEach((stage, si) => {
   const ids = stageIds(stage);
   const lessons = ids.map((id) => L[id]);
@@ -68,10 +81,22 @@ const TESTS = [];
     return { q: "في الفقرة: «" + s.e + "» — معناها إيه؟", options: o.options, answer: o.answer, why: s.e + " = " + s.a };
   });
 
-  /* ٣ الكتابة: مهمة إنتاج حقيقية من نفس المرحلة + نموذجها */
-  const writeTask = (pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "write" && p.model)), 1, 7 + si)[0] || {}).produce || [];
+  /* ٣ الكتابة: مهمة إنتاج حقيقية من نفس المرحلة + نموذجها + كلمات نفس الدرس */
+  const writeLesson = pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "write" && p.model)), 1, 7 + si)[0] || {};
+  const writeTask = writeLesson.produce || [];
   const wTask = writeTask.filter((p) => p.type === "write" && p.model)[0] || { prompt: "Write five sentences about your week.", model: "This week I worked on passing. We trained twice. The team improved. Next week we play a match. I will work on finishing." };
-  const writing = [{ prompt: wTask.prompt, model: wTask.model, words: (pick(lessons, 1, 5 + si)[0].words || []).map((x) => x.en) }];
+  /* القايمة من نفس الدرس اللي جابت المهمة والنموذج (كانت بتاخد درس تاني فالكلمات مش مطابقة)،
+     وبنسيب فيها الكلمات اللي فعلاً موجودة في النموذج عشان التغذية الراجعة تطابق اللي مكتوب. */
+  const lessonWords = (writeLesson.words || []).map((x) => x.en);
+  const modelLower = String(wTask.model || "").toLowerCase();
+  const modelWords = lessonWords.filter((w) => modelLower.indexOf(String(w).toLowerCase()) >= 0);
+  /* لو كلمات الدرس مش ظاهرة في النموذج، بناخد كلمات النموذج نفسه عشان التغذية الراجعة تطابقه */
+  let writingWords = modelWords;
+  if (writingWords.length < 3) {
+    const toks = modelLower.match(/[a-z][a-z'-]{2,}/g) || [];
+    writingWords = toks.filter((t, i) => !STOP.has(t) && toks.indexOf(t) === i).slice(0, 6);
+  }
+  const writing = [{ prompt: wTask.prompt, model: wTask.model, words: writingWords }];
 
   /* ٤ الكلام: مهمة كلام حقيقية + قائمة تحقق */
   const sayTask = (pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "say")), 1, 23 + si)[0] || {}).produce || [];
@@ -84,11 +109,14 @@ const TESTS = [];
   ] }];
 
   /* ٥ و٦ إنجليزي عام / كروي: من المعجم الحقيقي */
-  const genPool = G.filter((g) => isGeneral(g) && g.ar && g.en);
-  const footPool = G.filter((g) => !isGeneral(g) && g.ar && g.en);
+  const genPool = atLevel(G.filter((g) => isGeneral(g) && g.ar && g.en), stage);
+  const footPool = atLevel(G.filter((g) => !isGeneral(g) && g.ar && g.en), stage);
   function mcqFrom(pool, seed, n) {
-    return pick(pool, n, seed).map((g, i) => {
-      const wrongs = pick(pool.filter((x) => x.ar !== g.ar), 3, seed + i * 29).map((x) => x.ar);
+    const avail = pool.filter((g) => !usedTerms.has(g.id));
+    const picks = pick(avail.length >= n + 4 ? avail : pool, n, seed);
+    picks.forEach((g) => usedTerms.add(g.id));
+    return picks.map((g, i) => {
+      const wrongs = pick(pool.filter((x) => x.ar !== g.ar && x.id !== g.id), 3, seed + i * 29).map((x) => x.ar);
       const o = shuffleOptions(g.ar, wrongs, 2 + i + seed);
       return { q: "«" + g.en + "» معناها إيه؟", options: o.options, answer: o.answer, why: g.en + " = " + g.ar };
     });
@@ -112,11 +140,24 @@ const TESTS = [];
   });
 });
 
-/* ١) الحفاظ على كل بند من النسخة السابقة: أي بند مش موجود في التوليد الجديد بيرجع لنفس القسم */
+/* ١) الحفاظ على بنود النسخة السابقة: البند بيرجع لنفس القسم إلا لو هو نفسه فيه عيب محتوى
+   (مصطلح أعلى من مستوى الاختبار · تكرار لنفس المصطلح في نفس الاختبار) — دي الحالات اللي اتصلحت. */
+const usedInTest = {};
+TESTS.forEach((t) => {
+  usedInTest[t.id] = new Set();
+  (t.sections || []).forEach((s) => (s.items || []).forEach((i) => {
+    const m = String(i.q || "").match(/«([^»]+)»/);
+    const g = m ? G.filter((x) => String(x.en || "").toLowerCase() === m[1].toLowerCase())[0] : null;
+    if (g) usedInTest[t.id].add(g.id);
+  }));
+});
 if (prevTESTS.length) {
+  const byEn = {};
+  G.forEach((g) => { byEn[String(g.en || "").toLowerCase()] = g; });
   TESTS.forEach((t) => {
     const p = prevTESTS.filter((x) => x.id === t.id)[0];
     if (!p) return;
+    const maxRank = STAGE_RANK[t.id];
     const have = new Set();
     t.sections.forEach((s) => (s.items || []).forEach((i) => have.add(String(i.q || i.prompt || i.text || ""))));
     (p.sections || []).forEach((ps) => {
@@ -124,6 +165,23 @@ if (prevTESTS.length) {
       (ps.items || []).forEach((it) => {
         const key = String(it.q || it.prompt || it.text || "");
         if (!key || have.has(key)) return;
+        /* بنود المعجم: ارمي البند لو مصطلحه أعلى من مستوى الاختبار أو مكرر */
+        if (ps.id === "general" || ps.id === "football") {
+          const mm = key.match(/«([^»]+)»/);
+          const g = mm ? byEn[mm[1].toLowerCase()] : null;
+          if (g && gRank(g.level) > maxRank) return;
+          if (g && usedInTest[t.id].has(g.id)) return;
+          if (g) usedInTest[t.id].add(g.id);
+        }
+        if (ps.id === "writing") {
+          const hay = (String(it.prompt || "") + " " + String(it.model || "")).toLowerCase();
+          let ws = (it.words || []).filter((w) => hay.indexOf(String(w).toLowerCase()) >= 0);
+          if (ws.length < 3) {
+            const toks = String(it.model || "").toLowerCase().match(/[a-z][a-z'-]{2,}/g) || [];
+            ws = toks.filter((t, k) => !STOP.has(t) && toks.indexOf(t) === k).slice(0, 6);
+          }
+          it.words = ws;
+        }
         have.add(key);
         if (sec) sec.items.push(it);
         else t.sections.push({ id: ps.id + "-kept", ar: (ps.ar || ps.id) + " (بنود محفوظة)", hint: ps.hint || "", items: [it] });

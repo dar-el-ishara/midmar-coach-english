@@ -75,6 +75,16 @@ window.EXITTESTS = [
     "hint": "قول إجابتك بصوت عالي وبعدين علّم على اللي قدرت عليه. التقييم النهائي للنطق محتاج مدرس.",
     "items": [
      {
+      "prompt": "قول تمرين كامل بالأرقام: 3 مجموعات × <bdi dir=\"ltr\">10</bdi> تكرارات",
+      "model": "Three sets of ten reps.",
+      "checklist": [
+       "قدرت أبدأ الجملة من غير وقفة طويلة",
+       "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
+       "الجملة مفهومة لمستمع مش مصري",
+       "استخدمت مصطلح كروي واحد على الأقل"
+      ]
+     },
+     {
       "prompt": "قول تمرين كامل بالأرقام: 3 مجموعات × 10 تكرارات",
       "model": "Three sets of ten reps.",
       "checklist": [
@@ -136,12 +146,11 @@ window.EXITTESTS = [
       "prompt": "اكتب 5 كلمات كورة",
       "model": "ball, cone, goal, pass, team",
       "words": [
-       "what",
-       "where",
-       "who",
-       "this",
-       "there",
-       "answer"
+       "ball",
+       "cone",
+       "goal",
+       "pass",
+       "team"
       ]
      }
     ]
@@ -152,48 +161,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«conditional» معناها إيه؟",
+      "q": "«isn't» معناها إيه؟",
       "options": [
-       "يتفاوض",
-       "شرطية",
-       "سؤال",
-       "صحفي"
+       "خطة",
+       "مش",
+       "حرف",
+       "خطين"
       ],
       "answer": 1,
-      "why": "conditional = شرطية"
+      "why": "isn't = مش"
      },
      {
-      "q": "«twice a week» معناها إيه؟",
+      "q": "«attack» معناها إيه؟",
       "options": [
-       "كل يوم",
-       "أتوبيس",
-       "مرتين في الأسبوع",
-       "فاضي"
+       "أنا",
+       "تسديدة",
+       "هجوم",
+       "اعمل"
       ],
       "answer": 2,
-      "why": "twice a week = مرتين في الأسبوع"
+      "why": "attack = هجوم"
      },
      {
-      "q": "«fluency» معناها إيه؟",
+      "q": "«sorry» معناها إيه؟",
       "options": [
-       "فين",
-       "دولارات",
-       "ارجع تاني",
-       "طلاقة"
+       "بنت",
+       "مستوى",
+       "أهلاً",
+       "آسف / معلش"
       ],
       "answer": 3,
-      "why": "fluency = طلاقة"
+      "why": "sorry = آسف / معلش"
      },
      {
-      "q": "«steps out» معناها إيه؟",
+      "q": "«coffee» معناها إيه؟",
       "options": [
-       "يطلع (بره)",
-       "بسرعة",
-       "هدف (الكورة في الشبكة)",
-       "الفريق الضيف"
+       "قهوة",
+       "مية (ماء)",
+       "من (ابتداء من)",
+       "حط"
       ],
       "answer": 0,
-      "why": "steps out = يطلع (بره)"
+      "why": "coffee = قهوة"
      }
     ]
    },
@@ -203,48 +212,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«hurt» معناها إيه؟",
+      "q": "«twenty-five» معناها إيه؟",
       "options": [
-       "نهاية المباراة",
-       "يوجع",
-       "علاج طبيعي",
-       "ابقَ في مكانك"
+       "حرف E",
+       "خمسة وعشرين",
+       "حرف M",
+       "يجري (هو)"
       ],
       "answer": 1,
-      "why": "hurt = يوجع"
+      "why": "twenty-five = خمسة وعشرين"
      },
      {
-      "q": "«Pulling Wide» معناها إيه؟",
+      "q": "«W» معناها إيه؟",
       "options": [
-       "فرق (الاختلاف)",
-       "يحلل",
-       "الفتح للطرف",
-       "حارس متقدم"
+       "حرف V",
+       "حرف P",
+       "حرف W",
+       "مخاريط"
       ],
       "answer": 2,
-      "why": "Pulling Wide = الفتح للطرف"
+      "why": "W = حرف W"
      },
      {
-      "q": "«Overload» معناها إيه؟",
+      "q": "«M» معناها إيه؟",
       "options": [
-       "قطط",
-       "النطق",
-       "بين",
-       "تكثيف عددي"
+       "يجري (هو)",
+       "حرف صغير",
+       "خمسة وستين",
+       "حرف M"
       ],
       "answer": 3,
-      "why": "Overload = تكثيف عددي"
+      "why": "M = حرف M"
      },
      {
-      "q": "«Color» معناها إيه؟",
+      "q": "«forty-five» معناها إيه؟",
       "options": [
-       "لون",
-       "حرف A",
-       "بعد ده",
-       "مبادئ الهجوم"
+       "خمسة وأربعين",
+       "حرف L",
+       "أقل (كمية)",
+       "اتبع"
       ],
       "answer": 0,
-      "why": "Color = لون"
+      "why": "forty-five = خمسة وأربعين"
      }
     ]
    }
@@ -386,14 +395,9 @@ window.EXITTESTS = [
       "prompt": "اكتب: أوصل للأكاديمية إزاي؟",
       "model": "How do I get to the academy?",
       "words": [
-       "coach",
-       "train",
-       "play",
-       "work",
-       "teach",
-       "watch",
-       "usually",
-       "twice"
+       "how",
+       "get",
+       "academy"
       ]
      }
     ]
@@ -403,6 +407,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي عام",
     "hint": "مفردات الحياة اليومية.",
     "items": [
+     {
+      "q": "«straight» معناها إيه؟",
+      "options": [
+       "تشرب حاجة؟",
+       "تحت",
+       "على طول",
+       "فلوس"
+      ],
+      "answer": 2,
+      "why": "straight = على طول"
+     },
+     {
+      "q": "«together» معناها إيه؟",
+      "options": [
+       "الاتنين",
+       "تسجيل دخول",
+       "فطار",
+       "مع بعض"
+      ],
+      "answer": 3,
+      "why": "together = مع بعض"
+     },
+     {
+      "q": "«over» معناها إيه؟",
+      "options": [
+       "فوق",
+       "يسحب",
+       "أهلاً",
+       "منطقة الجزاء"
+      ],
+      "answer": 0,
+      "why": "over = فوق"
+     },
+     {
+      "q": "«Result» معناها إيه؟",
+      "options": [
+       "حرف",
+       "نتيجة (الماتش)",
+       "جاكيت",
+       "إمتى"
+      ],
+      "answer": 1,
+      "why": "Result = نتيجة (الماتش)"
+     },
      {
       "q": "«meat» معناها إيه؟",
       "options": [
@@ -415,17 +463,6 @@ window.EXITTESTS = [
       "why": "meat = لحمة"
      },
      {
-      "q": "«was postponed» معناها إيه؟",
-      "options": [
-       "عادةً (ظرف)",
-       "دايمًا",
-       "نقاط",
-       "اتأجل"
-      ],
-      "answer": 3,
-      "why": "was postponed = اتأجل"
-     },
-     {
       "q": "«headache» معناها إيه؟",
       "options": [
        "صداع",
@@ -435,17 +472,6 @@ window.EXITTESTS = [
       ],
       "answer": 0,
       "why": "headache = صداع"
-     },
-     {
-      "q": "«insurance» معناها إيه؟",
-      "options": [
-       "امشي على طول",
-       "تأمين (بوليصة)",
-       "وسط",
-       "أخت"
-      ],
-      "answer": 1,
-      "why": "insurance = تأمين (بوليصة)"
      }
     ]
    },
@@ -455,15 +481,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«Overload» معناها إيه؟",
+      "q": "«Rest» معناها إيه؟",
       "options": [
-       "الحصة الجاية",
-       "يجري",
-       "تكثيف عددي",
-       "وقف (ماضي)"
+       "سبعين",
+       "ارتداد",
+       "يريح",
+       "يفكر"
       ],
       "answer": 2,
-      "why": "Overload = تكثيف عددي"
+      "why": "Rest = يريح"
+     },
+     {
+      "q": "«Dribbling» معناها إيه؟",
+      "options": [
+       "زميل في الفريق",
+       "نعم",
+       "غيّر",
+       "التنطيط"
+      ],
+      "answer": 3,
+      "why": "Dribbling = التنطيط"
+     },
+     {
+      "q": "«listen» معناها إيه؟",
+      "options": [
+       "يسمع (بانتباه)",
+       "أبيض",
+       "يجري (هو)",
+       "رسغ"
+      ],
+      "answer": 0,
+      "why": "listen = يسمع (بانتباه)"
+     },
+     {
+      "q": "«come out» معناها إيه؟",
+      "options": [
+       "قمصان التدريب",
+       "اطلع",
+       "اتنين",
+       "عندك وقت"
+      ],
+      "answer": 1,
+      "why": "come out = اطلع"
      },
      {
       "q": "«shape» معناها إيه؟",
@@ -475,28 +534,6 @@ window.EXITTESTS = [
       ],
       "answer": 3,
       "why": "shape = شكل"
-     },
-     {
-      "q": "«Session Plan» معناها إيه؟",
-      "options": [
-       "خطة الوحدة التدريبية",
-       "أربعة",
-       "حرف O",
-       "نبذة"
-      ],
-      "answer": 0,
-      "why": "Session Plan = خطة الوحدة التدريبية"
-     },
-     {
-      "q": "«Ligament» معناها إيه؟",
-      "options": [
-       "الثلث الدفاعي",
-       "رباط (في الجسم)",
-       "مكمل",
-       "خبرة"
-      ],
-      "answer": 1,
-      "why": "Ligament = رباط (في الجسم)"
      }
     ]
    }
@@ -638,12 +675,11 @@ window.EXITTESTS = [
       "prompt": "اكتب خطوات تجهيز ملعب",
       "model": "First, mark out a 20x20 area. Then, place a cone in each corner. After that, line up the balls. Finally, put the bibs near the bench.",
       "words": [
-       "equipment list",
-       "set-up",
-       "check",
-       "safe",
-       "enough",
-       "ready"
+       "area",
+       "place",
+       "mark out",
+       "corner",
+       "line up"
       ]
      }
     ]
@@ -653,6 +689,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي عام",
     "hint": "مفردات الحياة اليومية.",
     "items": [
+     {
+      "q": "«size» معناها إيه؟",
+      "options": [
+       "دلوقتي",
+       "غالبًا / كتير من الأوقات",
+       "جوه (جوّا حاجة)",
+       "مقاس"
+      ],
+      "answer": 3,
+      "why": "size = مقاس"
+     },
+     {
+      "q": "«now» معناها إيه؟",
+      "options": [
+       "دلوقتي",
+       "عن",
+       "يعني (المعنى)",
+       "كرة القدم (أمريكي)"
+      ],
+      "answer": 0,
+      "why": "now = دلوقتي"
+     },
+     {
+      "q": "«big» معناها إيه؟",
+      "options": [
+       "وسط",
+       "كبير (عام)",
+       "جوه (جوّا حاجة)",
+       "يشرب/مشروب"
+      ],
+      "answer": 1,
+      "why": "big = كبير (عام)"
+     },
+     {
+      "q": "«her team» معناها إيه؟",
+      "options": [
+       "إيه",
+       "قديم",
+       "فريقها",
+       "قميص"
+      ],
+      "answer": 2,
+      "why": "her team = فريقها"
+     },
      {
       "q": "«good morning» معناها إيه؟",
       "options": [
@@ -685,17 +765,6 @@ window.EXITTESTS = [
       ],
       "answer": 1,
       "why": "free time = وقت فاضي"
-     },
-     {
-      "q": "«side» معناها إيه؟",
-      "options": [
-       "اشتراك",
-       "مدرب",
-       "ناحية",
-       "التلات"
-      ],
-      "answer": 2,
-      "why": "side = ناحية"
      }
     ]
    },
@@ -704,6 +773,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي كروي",
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
+     {
+      "q": "«bruise» معناها إيه؟",
+      "options": [
+       "التحكم في الكرة",
+       "كتف",
+       "حاد",
+       "كدمة زرقاء"
+      ],
+      "answer": 3,
+      "why": "bruise = كدمة زرقاء"
+     },
+     {
+      "q": "«Penalty Kick» معناها إيه؟",
+      "options": [
+       "ضربة جزاء",
+       "يضغط",
+       "أبيض",
+       "حرف I"
+      ],
+      "answer": 0,
+      "why": "Penalty Kick = ضربة جزاء"
+     },
+     {
+      "q": "«finally» معناها إيه؟",
+      "options": [
+       "يشرح",
+       "في الآخر",
+       "مفصل",
+       "خمسة وستين"
+      ],
+      "answer": 1,
+      "why": "finally = في الآخر"
+     },
+     {
+      "q": "«Follow» معناها إيه؟",
+      "options": [
+       "قوائم المرمى",
+       "التوقيت",
+       "اتبع",
+       "اتناشر"
+      ],
+      "answer": 2,
+      "why": "Follow = اتبع"
+     },
      {
       "q": "«organization» معناها إيه؟",
       "options": [
@@ -714,39 +827,6 @@ window.EXITTESTS = [
       ],
       "answer": 3,
       "why": "organization = تنظيم"
-     },
-     {
-      "q": "«prevent» معناها إيه؟",
-      "options": [
-       "يمنع",
-       "اجري جري خفيف",
-       "التحول",
-       "في البيت"
-      ],
-      "answer": 0,
-      "why": "prevent = يمنع"
-     },
-     {
-      "q": "«Responsibility» معناها إيه؟",
-      "options": [
-       "خطأ / عرقلة",
-       "المسؤولية",
-       "مرتبط باللعبة",
-       "طويل المدى"
-      ],
-      "answer": 1,
-      "why": "Responsibility = المسؤولية"
-     },
-     {
-      "q": "«Close Him Down» معناها إيه؟",
-      "options": [
-       "الثلث الدفاعي",
-       "الخط التاني",
-       "اقترب منه",
-       "رد الفعل"
-      ],
-      "answer": 2,
-      "why": "Close Him Down = اقترب منه"
      },
      {
       "q": "«organisation» معناها إيه؟",
@@ -899,14 +979,12 @@ window.EXITTESTS = [
       "prompt": "اكتب 4 جمل تحية وفتح",
       "model": "Good evening, Mr Ahmed. Nice to see you. Thanks for coming. I'd like to talk about Omar's progress.",
       "words": [
-       "game plan",
-       "high line",
-       "drop",
-       "side",
-       "simple",
-       "first touch",
-       "second ball",
-       "set piece"
+       "Good evening",
+       "Mr",
+       "nice to see you",
+       "thanks for coming",
+       "progress",
+       "talk about"
       ]
      }
     ]
@@ -916,6 +994,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي عام",
     "hint": "مفردات الحياة اليومية.",
     "items": [
+     {
+      "q": "«children» معناها إيه؟",
+      "options": [
+       "أطفال",
+       "عربية",
+       "أخت",
+       "يوم راحة"
+      ],
+      "answer": 0,
+      "why": "children = أطفال"
+     },
+     {
+      "q": "«large» معناها إيه؟",
+      "options": [
+       "الأسبوع اللي فات",
+       "كبير (حجم)",
+       "سنة",
+       "دوري"
+      ],
+      "answer": 1,
+      "why": "large = كبير (حجم)"
+     },
+     {
+      "q": "«how much» معناها إيه؟",
+      "options": [
+       "آسف / معلش",
+       "لنعد إلى البداية",
+       "بكام",
+       "لُف شمال"
+      ],
+      "answer": 2,
+      "why": "how much = بكام"
+     },
+     {
+      "q": "«fast» معناها إيه؟",
+      "options": [
+       "كبير (عام)",
+       "الأربع",
+       "إنت (سؤال)",
+       "سريع"
+      ],
+      "answer": 3,
+      "why": "fast = سريع"
+     },
      {
       "q": "«record» معناها إيه؟",
       "options": [
@@ -937,28 +1059,6 @@ window.EXITTESTS = [
       ],
       "answer": 1,
       "why": "will = هـ (مستقبل)"
-     },
-     {
-      "q": "«Good Question, Let Us Look» معناها إيه؟",
-      "options": [
-       "كرة القدم (أمريكي)",
-       "أطفال",
-       "سؤال جيد، لننظر",
-       "مشوار"
-      ],
-      "answer": 2,
-      "why": "Good Question, Let Us Look = سؤال جيد، لننظر"
-     },
-     {
-      "q": "«proof of address» معناها إيه؟",
-      "options": [
-       "مؤخرًا",
-       "شامل",
-       "منافسة / مسابقة",
-       "إثبات سكن"
-      ],
-      "answer": 3,
-      "why": "proof of address = إثبات سكن"
      }
     ]
    },
@@ -967,6 +1067,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي كروي",
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
+     {
+      "q": "«quiet» معناها إيه؟",
+      "options": [
+       "هادي",
+       "أستاذ/سيد",
+       "تلاتة",
+       "حرف W"
+      ],
+      "answer": 0,
+      "why": "quiet = هادي"
+     },
+     {
+      "q": "«Man On» معناها إيه؟",
+      "options": [
+       "حاول مرة أخرى",
+       "فيه ضغط وراك",
+       "تنظيم",
+       "الإنهاء"
+      ],
+      "answer": 1,
+      "why": "Man On = فيه ضغط وراك"
+     },
+     {
+      "q": "«Jog» معناها إيه؟",
+      "options": [
+       "وسط مدافع",
+       "نقطة المنتصف",
+       "اجري جري خفيف",
+       "خمسة وتمنين"
+      ],
+      "answer": 2,
+      "why": "Jog = اجري جري خفيف"
+     },
+     {
+      "q": "«Role» معناها إيه؟",
+      "options": [
+       "تمريرة طويلة",
+       "مجموعات",
+       "يواجه",
+       "الدور"
+      ],
+      "answer": 3,
+      "why": "Role = الدور"
+     },
      {
       "q": "«one touch» معناها إيه؟",
       "options": [
@@ -977,28 +1121,6 @@ window.EXITTESTS = [
       ],
       "answer": 0,
       "why": "one touch = لمسة واحدة"
-     },
-     {
-      "q": "«one-to-one» معناها إيه؟",
-      "options": [
-       "اللعب الموضعي",
-       "محادثة فردية",
-       "التحول للدفاع",
-       "يحضّر"
-      ],
-      "answer": 1,
-      "why": "one-to-one = محادثة فردية"
-     },
-     {
-      "q": "«skills» معناها إيه؟",
-      "options": [
-       "شد عضلي",
-       "اللعب المباشر",
-       "مهارات",
-       "مساحة (منطقة)"
-      ],
-      "answer": 2,
-      "why": "skills = مهارات"
      },
      {
       "q": "«your turn» معناها إيه؟",
@@ -1089,6 +1211,16 @@ window.EXITTESTS = [
     "ar": "الكلام",
     "hint": "قول إجابتك بصوت عالي وبعدين علّم على اللي قدرت عليه. التقييم النهائي للنطق محتاج مدرس.",
     "items": [
+     {
+      "prompt": "لخص المقال في <bdi dir=\"ltr\">30</bdi> ثانية",
+      "model": "According to the article, pressing is about running together. A compact block of eight can win the ball in six seconds.",
+      "checklist": [
+       "قدرت أبدأ الجملة من غير وقفة طويلة",
+       "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
+       "الجملة مفهومة لمستمع مش مصري",
+       "استخدمت مصطلح كروي واحد على الأقل"
+      ]
+     },
      {
       "prompt": "لخص المقال في 30 ثانية",
       "model": "According to the article, pressing is about running together. A compact block of eight can win the ball in six seconds.",
@@ -1194,24 +1326,23 @@ window.EXITTESTS = [
       "prompt": "اكتب إيميل مهني 6 سطور",
       "model": "Subject: Friendly match on Friday. Dear Mr Smith, I am writing to confirm the friendly match on Friday at five. Could you please confirm the number of players? The session plan is attached. Thank you. Best regards, Mohamed Ali.",
       "words": [
-       "analysis",
-       "section",
-       "strength",
-       "our plan",
-       "avoid",
-       "focus on"
+       "subject",
+       "I am writing to",
+       "confirm",
+       "attached",
+       "best regards"
       ]
      },
      {
       "prompt": "اكتب 4 جمل بأرقام ونسب",
       "model": "The load increased by ten percent. The average RPE is seven. They run twice as much as us. Our sprint distance is slightly higher.",
       "words": [
-       "if",
-       "will improve",
-       "unless",
-       "if not",
-       "as long as",
-       "result"
+       "load",
+       "increased",
+       "ten",
+       "percent",
+       "average",
+       "rpe"
       ]
      }
     ]
@@ -1221,6 +1352,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي عام",
     "hint": "مفردات الحياة اليومية.",
     "items": [
+     {
+      "q": "«there is» معناها إيه؟",
+      "options": [
+       "استنى لحظة",
+       "فيه (واحد)",
+       "ينتهي",
+       "تاني"
+      ],
+      "answer": 1,
+      "why": "there is = فيه (واحد)"
+     },
+     {
+      "q": "«once a month» معناها إيه؟",
+      "options": [
+       "مرتين",
+       "المتقدم للوظيفة",
+       "مرة في الشهر",
+       "إيه"
+      ],
+      "answer": 2,
+      "why": "once a month = مرة في الشهر"
+     },
+     {
+      "q": "«ended» معناها إيه؟",
+      "options": [
+       "في رأيي",
+       "كمان",
+       "فراخ",
+       "انتهى"
+      ],
+      "answer": 3,
+      "why": "ended = انتهى"
+     },
+     {
+      "q": "«bread» معناها إيه؟",
+      "options": [
+       "عيش",
+       "نعود للمحاولة",
+       "بيتدرب (من فترة)",
+       "يعني (ربط كلام)"
+      ],
+      "answer": 0,
+      "why": "bread = عيش"
+     },
      {
       "q": "«make» معناها إيه؟",
       "options": [
@@ -1273,14 +1448,47 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«Scouting» معناها إيه؟",
+      "q": "«Run With It» معناها إيه؟",
       "options": [
-       "إيدين أمينة",
-       "الاستكشاف / الكشافة",
-       "أنهِ الهجمة",
-       "مسؤول عن"
+       "يعالج",
+       "اجرِ بها",
+       "أربية",
+       "ضربة جزاء"
       ],
       "answer": 1,
+      "why": "Run With It = اجرِ بها"
+     },
+     {
+      "q": "«what time» معناها إيه؟",
+      "options": [
+       "الركن / ضربة ركنية",
+       "قسم",
+       "الساعة كام",
+       "أرِني"
+      ],
+      "answer": 2,
+      "why": "what time = الساعة كام"
+     },
+     {
+      "q": "«who takes this action?» معناها إيه؟",
+      "options": [
+       "اجري جري خفيف",
+       "تغيير الاتجاه",
+       "مناسب للمرحلة السنية",
+       "مين هيعمل المهمة دي؟"
+      ],
+      "answer": 3,
+      "why": "who takes this action? = مين هيعمل المهمة دي؟"
+     },
+     {
+      "q": "«Scouting» معناها إيه؟",
+      "options": [
+       "الاستكشاف / الكشافة",
+       "يعيد التدوير",
+       "العقلية",
+       "العودة المتوقعة"
+      ],
+      "answer": 0,
       "why": "Scouting = الاستكشاف / الكشافة"
      },
      {
@@ -1304,23 +1512,12 @@ window.EXITTESTS = [
       ],
       "answer": 3,
       "why": "Foul = خطأ / عرقلة"
-     },
-     {
-      "q": "«finding» معناها إيه؟",
-      "options": [
-       "نتيجة/استنتاج",
-       "قطع التمريرة",
-       "القدرة الانفجارية",
-       "محدد"
-      ],
-      "answer": 0,
-      "why": "finding = نتيجة/استنتاج"
      }
     ]
    },
    {
-    "id": "grammar",
-    "ar": "قواعد B2",
+    "id": "grammar-kept-kept-kept-kept-kept",
+    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
     "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
     "items": [
      {
@@ -1332,7 +1529,14 @@ window.EXITTESTS = [
       ],
       "answer": 2,
       "why": "if + had + p.p. والجزء التاني would have + p.p."
-     },
+     }
+    ]
+   },
+   {
+    "id": "grammar-kept-kept-kept-kept-kept",
+    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
      {
       "q": "أنهي جملة صح؟",
       "options": [
@@ -1342,13 +1546,57 @@ window.EXITTESTS = [
       ],
       "answer": 2,
       "why": "was + التصريف التالت."
+     }
+    ]
+   },
+   {
+    "id": "grammar-kept-kept-kept-kept",
+    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
+     {
+      "q": "الجزء اللي بعد <bdi dir=\"ltr\">if</bdi> في الشرطية التالتة بياخد إيه؟",
+      "options": [
+       "<bdi dir=\"ltr\">would have +</bdi> التصريف التالت",
+       "<bdi dir=\"ltr\">have +</bdi> التصريف التالت",
+       "<bdi dir=\"ltr\">had +</bdi> التصريف التالت"
+      ],
+      "answer": 2,
+      "why": "if + had + p.p. والجزء التاني would have + p.p."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "ar": "قواعد B2",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
+     {
+      "q": "الجزء اللي بعد <bdi dir=\"ltr\">if</bdi> في الشرطية التالتة بياخد إيه؟",
+      "options": [
+       "<bdi dir=\"ltr\">would have +</bdi> التصريف التالت",
+       "<bdi dir=\"ltr\">have +</bdi> التصريف التالت",
+       "<bdi dir=\"ltr\">had +</bdi> التصريف التالت"
+      ],
+      "answer": 2,
+      "why": "if + had + p.p. والجزء التاني would have + p.p."
      },
      {
       "q": "أنهي جملة صح؟",
       "options": [
-       "He told that we hold the line.",
-       "He said us to hold the line.",
-       "He told us to hold the line."
+       "<bdi dir=\"ltr\">The goal was rule out for offside.</bdi>",
+       "<bdi dir=\"ltr\">The goal did ruled out for offside.</bdi>",
+       "<bdi dir=\"ltr\">The goal was ruled out for offside.</bdi>"
+      ],
+      "answer": 2,
+      "why": "was + التصريف التالت."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "<bdi dir=\"ltr\">He told that we hold the line.</bdi>",
+       "<bdi dir=\"ltr\">He said us to hold the line.</bdi>",
+       "<bdi dir=\"ltr\">He told us to hold the line.</bdi>"
       ],
       "answer": 2,
       "why": "tell + شخص + to."
@@ -1356,9 +1604,9 @@ window.EXITTESTS = [
      {
       "q": "أنهي جملة صح؟",
       "options": [
-       "Ali, that joined in 2023, starts on the left.",
-       "Ali who joined in 2023, starts on the left.",
-       "Ali, who joined in 2023, starts on the left."
+       "<bdi dir=\"ltr\">Ali, that joined in 2023, starts on the left.</bdi>",
+       "<bdi dir=\"ltr\">Ali who joined in 2023, starts on the left.</bdi>",
+       "<bdi dir=\"ltr\">Ali, who joined in 2023, starts on the left.</bdi>"
       ],
       "answer": 2,
       "why": "who بعد فاصلة، وممنوع that."
@@ -1543,30 +1791,39 @@ window.EXITTESTS = [
     "hint": "اكتب إجابتك — التقييم بخمسة معايير مش مطابقة حرفية.",
     "items": [
      {
+      "prompt": "اكتب تحليل مباراة <bdi dir=\"ltr\">400</bdi> كلمة (6 فقرات)",
+      "model": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines.",
+      "words": [
+       "match",
+       "analysis",
+       "academy",
+       "under-",
+       "versus",
+       "nasr"
+      ]
+     },
+     {
       "prompt": "اكتب تحليل مباراة 400 كلمة (6 فقرات)",
       "model": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines.",
       "words": [
-       "I believe in you",
-       "keep going",
-       "well done",
-       "you are improving",
-       "specific praise",
-       "confidence",
-       "encourage",
-       "body language"
+       "match",
+       "analysis",
+       "academy",
+       "under-",
+       "versus",
+       "nasr"
       ]
      },
      {
       "prompt": "اكتب 4 جمل انضباط",
       "model": "This is your warning. If it continues, you will sit out. Every action has a consequence. I will talk to you after the session.",
       "words": [
-       "shot-stopping",
-       "distribution",
-       "commanding the box",
-       "one-v-one",
-       "sweeper-keeper",
-       "set position",
-       "crosses"
+       "warning",
+       "continues",
+       "sit",
+       "out",
+       "action",
+       "consequence"
       ]
      }
     ]
@@ -1576,6 +1833,50 @@ window.EXITTESTS = [
     "ar": "إنجليزي عام",
     "hint": "مفردات الحياة اليومية.",
     "items": [
+     {
+      "q": "«Referee» معناها إيه؟",
+      "options": [
+       "اعمل",
+       "إحنا",
+       "حكم المباراة",
+       "في اللحظة دي"
+      ],
+      "answer": 2,
+      "why": "Referee = حكم المباراة"
+     },
+     {
+      "q": "«Goal» معناها إيه؟",
+      "options": [
+       "هل (ماضي)",
+       "محلل",
+       "غلط",
+       "هدف (الكورة في الشبكة)"
+      ],
+      "answer": 3,
+      "why": "Goal = هدف (الكورة في الشبكة)"
+     },
+     {
+      "q": "«try» معناها إيه؟",
+      "options": [
+       "يحاول",
+       "يستخدم",
+       "أوصل لـ",
+       "إصابة"
+      ],
+      "answer": 0,
+      "why": "try = يحاول"
+     },
+     {
+      "q": "«rent» معناها إيه؟",
+      "options": [
+       "ملعب",
+       "إيجار",
+       "وسط",
+       "يوافق"
+      ],
+      "answer": 1,
+      "why": "rent = إيجار"
+     },
      {
       "q": "«That Is Not What We Trained» معناها إيه؟",
       "options": [
@@ -1628,6 +1929,50 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
+      "q": "«any» معناها إيه؟",
+      "options": [
+       "إيدين أمينة",
+       "استغلال المساحة",
+       "أي",
+       "حافظ على العرض"
+      ],
+      "answer": 2,
+      "why": "any = أي"
+     },
+     {
+      "q": "«watched» معناها إيه؟",
+      "options": [
+       "وقف (ماضي)",
+       "مرّر (ماضي)",
+       "هنبقى نبلغك",
+       "اتفرج (ماضي)"
+      ],
+      "answer": 3,
+      "why": "watched = اتفرج (ماضي)"
+     },
+     {
+      "q": "«Goalkeeper Positioning» معناها إيه؟",
+      "options": [
+       "تمركز الحارس",
+       "يدير حصة",
+       "حرف كبير",
+       "الخط الأول"
+      ],
+      "answer": 0,
+      "why": "Goalkeeper Positioning = تمركز الحارس"
+     },
+     {
+      "q": "«show inside» معناها إيه؟",
+      "options": [
+       "أسلوب اللعب",
+       "وجّهه لجوه",
+       "التهاب",
+       "تمريرة بينية"
+      ],
+      "answer": 1,
+      "why": "show inside = وجّهه لجوه"
+     },
+     {
       "q": "«safe hands» معناها إيه؟",
       "options": [
        "آمن",
@@ -1674,8 +2019,8 @@ window.EXITTESTS = [
     ]
    },
    {
-    "id": "grammar",
-    "ar": "قواعد B2",
+    "id": "grammar-kept-kept-kept-kept-kept",
+    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
     "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
     "items": [
      {
@@ -1687,7 +2032,14 @@ window.EXITTESTS = [
       ],
       "answer": 1,
       "why": "should + have + التصريف التالت."
-     },
+     }
+    ]
+   },
+   {
+    "id": "grammar-kept-kept-kept-kept-kept",
+    "ar": "قواعد B2 (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة) (بنود محفوظة)",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
      {
       "q": "أنهي جملة صح؟",
       "options": [
@@ -1697,13 +2049,40 @@ window.EXITTESTS = [
       ],
       "answer": 1,
       "why": "بعد أداة النفي: فعل مساعد + فاعل + فعل أساسي في المصدر."
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "ar": "قواعد B2",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
+     {
+      "q": "«كان لازم نقفل» بالإنجليزي إزاي؟",
+      "options": [
+       "<bdi dir=\"ltr\">We should had closed.</bdi>",
+       "<bdi dir=\"ltr\">We should have closed.</bdi>",
+       "<bdi dir=\"ltr\">We should close.</bdi>"
+      ],
+      "answer": 1,
+      "why": "should + have + التصريف التالت."
      },
      {
       "q": "أنهي جملة صح؟",
       "options": [
-       "What we lacked was lacking a forward pass.",
-       "What we lacked was a forward pass.",
-       "What we lacked it was a forward pass."
+       "<bdi dir=\"ltr\">Not once did we pressed together.</bdi>",
+       "<bdi dir=\"ltr\">Not once did we press together.</bdi>",
+       "<bdi dir=\"ltr\">Not once we did press together.</bdi>"
+      ],
+      "answer": 1,
+      "why": "بعد أداة النفي: فعل مساعد + فاعل + فعل أساسي في المصدر."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "<bdi dir=\"ltr\">What we lacked was lacking a forward pass.</bdi>",
+       "<bdi dir=\"ltr\">What we lacked was a forward pass.</bdi>",
+       "<bdi dir=\"ltr\">What we lacked it was a forward pass.</bdi>"
       ],
       "answer": 1,
       "why": "What + جملة + was + التركيز، من غير it."
@@ -1711,9 +2090,9 @@ window.EXITTESTS = [
      {
       "q": "أنهي جملة صح؟",
       "options": [
-       "Despite of the pressure, we lost the ball.",
-       "Despite the pressure, we lost the ball.",
-       "Despite we pressed, we lost the ball."
+       "<bdi dir=\"ltr\">Despite of the pressure, we lost the ball.</bdi>",
+       "<bdi dir=\"ltr\">Despite the pressure, we lost the ball.</bdi>",
+       "<bdi dir=\"ltr\">Despite we pressed, we lost the ball.</bdi>"
       ],
       "answer": 1,
       "why": "despite + اسم، ومفيش of بعدها."
