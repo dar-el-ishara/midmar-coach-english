@@ -1,0 +1,139 @@
+{
+ "label": "before",
+ "tests": 6,
+ "items": 121,
+ "aboveLevel": 22,
+ "aboveLevelByStage": {
+  "S0/general": 4,
+  "S0/football": 4,
+  "S1/general": 2,
+  "S1/football": 3,
+  "S2/general": 1,
+  "S2/football": 3,
+  "S3/general": 2,
+  "S3/football": 2,
+  "S4/football": 1
+ },
+ "aboveLevelSample": [
+  {
+   "test": "S0",
+   "section": "general",
+   "term": "conditional",
+   "level": "B2",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "general",
+   "term": "twice a week",
+   "level": "A1",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "general",
+   "term": "fluency",
+   "level": "B2",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "general",
+   "term": "steps out",
+   "level": "B2",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "football",
+   "term": "hurt",
+   "level": "A1",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "football",
+   "term": "Pulling Wide",
+   "level": "B1",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "football",
+   "term": "Overload",
+   "level": "B1",
+   "stageMax": "Pre-A1"
+  },
+  {
+   "test": "S0",
+   "section": "football",
+   "term": "Color",
+   "level": "A1",
+   "stageMax": "Pre-A1"
+  }
+ ],
+ "writingItems": 6,
+ "writingMismatch": 8,
+ "writingSample": [
+  {
+   "test": "S0",
+   "words": 6,
+   "missing": [
+    "what",
+    "where",
+    "who",
+    "this",
+    "there",
+    "answer"
+   ],
+   "missingCount": 6
+  },
+  {
+   "test": "S1",
+   "words": 8,
+   "missing": [
+    "coach",
+    "train",
+    "play",
+    "work",
+    "teach",
+    "watch"
+   ],
+   "missingCount": 8
+  },
+  {
+   "test": "S2",
+   "words": 6,
+   "missing": [
+    "equipment list",
+    "set-up",
+    "check",
+    "safe",
+    "enough",
+    "ready"
+   ],
+   "missingCount": 6
+  },
+  {
+   "test": "S3",
+   "words": 8,
+   "missing": [
+    "game plan",
+    "high line",
+    "drop",
+    "side",
+    "simple",
+    "first touch"
+   ],
+   "missingCount": 8
+  }
+ ],
+ "duplicates": 1,
+ "duplicateSample": [
+  {
+   "term": "Overload",
+   "first": "S0",
+   "second": "S1"
+  }
+ ]
+}
