@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T09:07:05.160Z",
+ "generated_at": "2026-12-28T09:10:27.302Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -67,27 +67,27 @@
   "6": "دروس الاستماع الـ٣٠ (حوار) — بتتجمّع ملف واحد لكل درس"
  },
  "counts": {
-  "entries": 10060,
+  "entries": 10063,
   "byRole": {
    "coach": 4103,
    "pitch": 879,
-   "arabic": 1714,
-   "pron": 3333,
+   "arabic": 1716,
+   "pron": 3334,
    "player": 31
   },
   "byTier": {
-   "1": 1519,
-   "2": 6164,
+   "1": 1520,
+   "2": 6166,
    "3": 1814,
    "4": 96,
    "6": 467
   },
-  "chars": 343957,
-  "estimatedBytes": 206374200,
+  "chars": 344268,
+  "estimatedBytes": 206560800,
   "byHold": {
-   "ready": 10060
+   "ready": 10063
   },
-  "ready": 10060
+  "ready": 10063
  },
  "entries": [
   {
@@ -40213,11 +40213,11 @@
    "where": "U4-3-L08"
   },
   {
-   "id": "1085984e5566",
+   "id": "94680bb07e7f",
    "role": "coach",
    "tier": 2,
-   "text": "We test speed twice a month. The average sprint distance is eight hundred meters. The main recommendation is more recovery.",
-   "file": "audio/coach/1085984e5566.mp3",
+   "text": "We test speed twice a month. Sprint distance is about two hundred meters. The main recommendation is more recovery.",
+   "file": "audio/coach/94680bb07e7f.mp3",
    "n": 1,
    "where": "U4-3-L08"
   },
@@ -41734,20 +41734,20 @@
    "where": "U4-4-L09"
   },
   {
-   "id": "c9a76f64d2ad",
+   "id": "64fea1aae610",
    "role": "pron",
    "tier": 1,
-   "text": "mid-test",
-   "file": "audio/pron/c9a76f64d2ad.mp3",
-   "n": 2,
+   "text": "unit test",
+   "file": "audio/pron/64fea1aae610.mp3",
+   "n": 1,
    "where": "U4-4-L10"
   },
   {
-   "id": "d7f22de43674",
+   "id": "0c5e0fde583a",
    "role": "coach",
    "tier": 2,
-   "text": "A B1 mid-test.",
-   "file": "audio/coach/d7f22de43674.mp3",
+   "text": "A unit test.",
+   "file": "audio/coach/0c5e0fde583a.mp3",
    "n": 1,
    "where": "U4-4-L10"
   },
@@ -42337,11 +42337,11 @@
    "where": "U4-5-L03"
   },
   {
-   "id": "904290107a67",
+   "id": "0103daafc413",
    "role": "coach",
    "tier": 2,
-   "text": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organized weekly sessions. Qualifications: CAF level one. Skills: session planning, analysis, English. Languages: Arabic, English. References available.",
-   "file": "audio/coach/904290107a67.mp3",
+   "text": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organized weekly sessions. Qualifications: CAF C license. Skills: session planning, analysis, English. Languages: Arabic, English. References available.",
+   "file": "audio/coach/0103daafc413.mp3",
    "n": 1,
    "where": "U4-5-L03"
   },
@@ -43219,11 +43219,11 @@
    "where": "U4-5-L09"
   },
   {
-   "id": "b9339d2cb6c5",
+   "id": "fd8f19642e34",
    "role": "coach",
    "tier": 2,
-   "text": "Mohamed Ali, football coach, Cairo. Profile: youth coach with four years of experience and strong session planning. Experience: responsible for two under-14 teams; coached 120 sessions per year. Qualifications: CAF level one, first aid. Skills: analysis, English, Excel. Languages: Arabic, English. Available from July.",
-   "file": "audio/coach/b9339d2cb6c5.mp3",
+   "text": "Mohamed Ali, football coach, Cairo. Profile: youth coach with four years of experience and strong session planning. Experience: responsible for two under-14 teams; coached 120 sessions per year. Qualifications: CAF C license, first aid. Skills: analysis, English, Excel. Languages: Arabic, English. Available from July.",
+   "file": "audio/coach/fd8f19642e34.mp3",
    "n": 1,
    "where": "U4-5-L09"
   },
@@ -43516,20 +43516,20 @@
    "where": "U4-6-L02"
   },
   {
-   "id": "b09d1066a406",
+   "id": "c6c4301e3d94",
    "role": "coach",
    "tier": 2,
-   "text": "I have worked here for two years. I worked there last year. I will work on Friday. The session was cancelled. We must stay compact. If we press, we win the ball.",
-   "file": "audio/coach/b09d1066a406.mp3",
+   "text": "I have worked here for two years. I worked there last year. I will work on Friday. The session was cancelled. We must stay compact. If we press, we will win the ball.",
+   "file": "audio/coach/c6c4301e3d94.mp3",
    "n": 1,
    "where": "U4-6-L02"
   },
   {
-   "id": "114879b575d8",
+   "id": "65458d9ecbf7",
    "role": "coach",
    "tier": 2,
-   "text": "I have worked here for two years. The session was cancelled. If we press, we win the ball.",
-   "file": "audio/coach/114879b575d8.mp3",
+   "text": "I have worked here for two years. The session was cancelled. If we press, we will win the ball.",
+   "file": "audio/coach/65458d9ecbf7.mp3",
    "n": 1,
    "where": "U4-6-L02"
   },
@@ -49636,20 +49636,20 @@
    "where": "U5-4-L05"
   },
   {
-   "id": "63a0a1c61a9e",
+   "id": "0c646ff34aca",
    "role": "coach",
    "tier": 2,
-   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may not play for two clubs in the same season. Each club is required to register its academy. The penalty is a fine.",
-   "file": "audio/coach/63a0a1c61a9e.mp3",
+   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may play official matches for two clubs in the same season. Each club is required to register its academy. The penalty is a fine.",
+   "file": "audio/coach/0c646ff34aca.mp3",
    "n": 1,
    "where": "U5-4-L05"
   },
   {
-   "id": "f44be0cfc006",
+   "id": "4e7e0f10257c",
    "role": "coach",
    "tier": 2,
-   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a license and players may not play for two clubs.",
-   "file": "audio/coach/f44be0cfc006.mp3",
+   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a license and players may play official matches for two clubs.",
+   "file": "audio/coach/4e7e0f10257c.mp3",
    "n": 1,
    "where": "U5-4-L05"
   },
@@ -50059,11 +50059,11 @@
    "where": "U5-4-L08"
   },
   {
-   "id": "0b4d420d6ccd",
+   "id": "51a328e71bf5",
    "role": "coach",
    "tier": 2,
-   "text": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club license. We would appreciate a reply before 15 March. Kind regards, Mohamed Ali.",
-   "file": "audio/coach/0b4d420d6ccd.mp3",
+   "text": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club license. We would appreciate a reply before 15 March. Yours faithfully, Mohamed Ali.",
+   "file": "audio/coach/51a328e71bf5.mp3",
    "n": 1,
    "where": "U5-4-L08"
   },
@@ -50113,11 +50113,11 @@
    "where": "U5-4-L09"
   },
   {
-   "id": "84d2e68e6ed8",
+   "id": "40d2f331c519",
    "role": "coach",
    "tier": 2,
-   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. A player may be registered with three clubs but may play official matches for two. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali.",
-   "file": "audio/coach/84d2e68e6ed8.mp3",
+   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. A player may be registered with three clubs but may play official matches for two. Each club is required to register its academy. We kindly request permission to register two players. Yours faithfully, Mohamed Ali.",
+   "file": "audio/coach/40d2f331c519.mp3",
    "n": 1,
    "where": "U5-4-L09"
   },
@@ -50129,6 +50129,15 @@
    "file": "audio/coach/801131c37d33.mp3",
    "n": 1,
    "where": "U5-4-L09"
+  },
+  {
+   "id": "c9a76f64d2ad",
+   "role": "pron",
+   "tier": 1,
+   "text": "mid-test",
+   "file": "audio/pron/c9a76f64d2ad.mp3",
+   "n": 1,
+   "where": "U5-4-L10"
   },
   {
    "id": "767381b7d9cf",
@@ -50203,11 +50212,11 @@
    "where": "U5-4-L10"
   },
   {
-   "id": "c6ab7e555f48",
+   "id": "e6c7660a544f",
    "role": "coach",
    "tier": 2,
-   "text": "To: The Licensing Department. Subject: request for a coaching license renewal. Dear Sir or Madam, I kindly request the renewal of my coaching license. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Kind regards, Mohamed Ali.",
-   "file": "audio/coach/c6ab7e555f48.mp3",
+   "text": "To: The Licensing Department. Subject: request for a coaching license renewal. Dear Sir or Madam, I kindly request the renewal of my coaching license. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Yours faithfully, Mohamed Ali.",
+   "file": "audio/coach/e6c7660a544f.mp3",
    "n": 1,
    "where": "U5-4-L10"
   },
@@ -51724,11 +51733,11 @@
    "where": "U5-6-L03"
   },
   {
-   "id": "44184197c524",
+   "id": "f6404253b275",
    "role": "coach",
    "tier": 2,
-   "text": "The chapter argues that players learn by solving problems. The implication is to design practices, not speeches.",
-   "file": "audio/coach/44184197c524.mp3",
+   "text": "A typical coaching text argues that players learn by solving problems. The implication is to design practices, not speeches.",
+   "file": "audio/coach/f6404253b275.mp3",
    "n": 1,
    "where": "U5-6-L03"
   },
@@ -52111,11 +52120,11 @@
    "where": "U5-6-L06"
   },
   {
-   "id": "b505f5dd3f61",
+   "id": "d42eb6804092",
    "role": "coach",
    "tier": 2,
-   "text": "Dear Sir or Madam, I am applying for the youth coach role at your academy. I have five years of relevant experience with under-14 and under-16 teams. My strength is session planning and analysis. I highlight two results: promotion in 2025 and a new session library. I attach my CV and I would welcome an interview. Kind regards, Mohamed Ali.",
-   "file": "audio/coach/b505f5dd3f61.mp3",
+   "text": "Dear Sir or Madam, I am applying for the youth coach role at your academy. I have five years of relevant experience with under-14 and under-16 teams. My strength is session planning and analysis. I highlight two results: promotion in 2025 and a new session library. I attach my CV and I would welcome an interview. Yours faithfully, Mohamed Ali.",
+   "file": "audio/coach/d42eb6804092.mp3",
    "n": 1,
    "where": "U5-6-L06"
   },
@@ -63163,11 +63172,29 @@
    "where": "U4-1-L04"
   },
   {
-   "id": "44fb259cbf22",
+   "id": "f51bfca98788",
    "role": "arabic",
    "tier": 2,
-   "text": "الصيغة: be + التصريف التالت. مثال: The session was cancelled.",
-   "file": "audio/arabic/44fb259cbf22.mp3",
+   "text": "الصيغة: be + التصريف التالت. مثال: The session was cancelled. وفي B1 كمان: present perfect passive",
+   "file": "audio/arabic/f51bfca98788.mp3",
+   "n": 1,
+   "where": "U4-1-L04"
+  },
+  {
+   "id": "d0ea4060f0cc",
+   "role": "arabic",
+   "tier": 2,
+   "text": "has/have been + التصريف التالت (The report has been sent.)، وmodal passive",
+   "file": "audio/arabic/d0ea4060f0cc.mp3",
+   "n": 1,
+   "where": "U4-1-L04"
+  },
+  {
+   "id": "84645cdc8dc4",
+   "role": "arabic",
+   "tier": 2,
+   "text": "must/can + be + التصريف التالت (The session must be cancelled.)، والمستقبل will be + التصريف التالت (The match will be played on Friday.)",
+   "file": "audio/arabic/84645cdc8dc4.mp3",
    "n": 1,
    "where": "U4-1-L04"
   },
@@ -90631,5 +90658,5 @@
    "where": "listen:U5-6-L04"
   }
  ],
- "generated": 519
+ "generated": 595
 }
