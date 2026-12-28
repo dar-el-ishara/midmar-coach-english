@@ -1,0 +1,3420 @@
+{
+ "built": "2026-12-28T10:00:52.104Z",
+ "total": 477,
+ "by_situation": {
+  "تأسيس اللغة في الحصة (حروف وأصوات)": {
+   "total": 40,
+   "generated": 40
+  },
+  "شرح القواعد والمفردات في الحصة": {
+   "total": 64,
+   "generated": 62
+  },
+  "الاستماع والتحدث داخل الحصة": {
+   "total": 87,
+   "generated": 59
+  },
+  "تجهيز الملعب والأدوات": {
+   "total": 90,
+   "generated": 70
+  },
+  "أوامر وتعليمات الحصة": {
+   "total": 46,
+   "generated": 20
+  },
+  "تخطيط الحصص": {
+   "total": 24,
+   "generated": 19
+  },
+  "المحادثات اليومية في الأكاديمية": {
+   "total": 31,
+   "generated": 31
+  },
+  "الإصابات والوقاية والتأهيل": {
+   "total": 9,
+   "generated": 9
+  },
+  "علم النفس والقيادة": {
+   "total": 9,
+   "generated": 4
+  },
+  "تدريب حراس المرمى": {
+   "total": 6,
+   "generated": 2
+  },
+  "الإعداد البدني": {
+   "total": 9,
+   "generated": 9
+  },
+  "تدريب المهارات الفنية": {
+   "total": 9,
+   "generated": 9
+  },
+  "تقييم اللاعبين والتقارير": {
+   "total": 13,
+   "generated": 3
+  },
+  "مصطلحات الأكاديميات والاتحادات": {
+   "total": 7,
+   "generated": 1
+  },
+  "التواصل مع أولياء الأمور": {
+   "total": 9,
+   "generated": 8
+  },
+  "تكتيك ومراكز اللعب": {
+   "total": 10,
+   "generated": 10
+  },
+  "تحليل المباريات والأداء": {
+   "total": 10,
+   "generated": 4
+  },
+  "الاجتماعات ومقابلات العمل": {
+   "total": 4,
+   "generated": 0
+  }
+ },
+ "unclassified": [],
+ "items": [
+  {
+   "id": "d473a0b0c43b",
+   "text": "B: ball. C: cone. D: drill.",
+   "where": "U0-1-L01",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "abfd0db294d0",
+   "text": "Put the cone on the line.",
+   "where": "U0-1-L01",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "bddb867f61b5",
+   "text": "Goal! Great kick!",
+   "where": "U0-1-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "02577cd3d0cf",
+   "text": "Jog to the line.",
+   "where": "U0-1-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "123f75c57765",
+   "text": "Pass the ball!",
+   "where": "U0-1-L03",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "7eaa3c38c71d",
+   "text": "Quick, quick! Run!",
+   "where": "U0-1-L03",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "8a4303ae3d44",
+   "text": "Shoot! Shoot now!",
+   "where": "U0-1-L04",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "86265fb0ae8e",
+   "text": "Use your voice.",
+   "where": "U0-1-L04",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "fe7e89b6fc45",
+   "text": "Three laps, then stretching.",
+   "where": "U0-1-L05",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "9bce029bde47",
+   "text": "Change sides!",
+   "where": "U0-1-L05",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "107b88d7dc2c",
+   "text": "Pass the ball.",
+   "where": "U0-1-L06",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "67e2fecf4a52",
+   "text": "Ten reps, quick.",
+   "where": "U0-1-L06",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "6984511937ae",
+   "text": "Pass with your right foot.",
+   "where": "U0-1-L07",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "a3beb1f9eb35",
+   "text": "Coach with a clear voice.",
+   "where": "U0-1-L07",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "a47b568d2ef1",
+   "text": "Three sets of ten.",
+   "where": "U0-1-L07",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "e6796b33bc23",
+   "text": "Running with the ball.",
+   "where": "U0-1-L07",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "ebeb0839c72f",
+   "text": "Three against two.",
+   "where": "U0-1-L07",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "079f27ecd12d",
+   "text": "Look at the cone.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "b30883b021cd",
+   "text": "Look at the goal.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "bf74d53265ab",
+   "text": "Look at the pitch.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "1acb582929e9",
+   "text": "Look at the team.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "160dfe2686fd",
+   "text": "Look at the coach.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "4c0811cf7745",
+   "text": "Look at the player.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "9a627c493d68",
+   "text": "Look at the match.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "ce1bc5384eb3",
+   "text": "Look at the pass.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "83eb41f7497d",
+   "text": "Look at the shoot.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "9152b8a2fdc0",
+   "text": "Look at the run.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "4e193e3105a3",
+   "text": "Look at the stop.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "b2ba02abadaa",
+   "text": "Look at the line.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "7b84c67773fb",
+   "text": "Look at the box.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "07424858f04e",
+   "text": "Look at the net.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "bdc585214828",
+   "text": "Look at the whistle.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "4f227d9b1f63",
+   "text": "Look at the bib.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "b4fa67810e3e",
+   "text": "Look at the drill.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "54176301685c",
+   "text": "Look at the warm-up.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "93d75beb2cc4",
+   "text": "Look at the training.",
+   "where": "U0-1-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "3558651efe9b",
+   "text": "Write the player's name.",
+   "where": "U0-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "7f5a14a8f903",
+   "text": "Spell the team name.",
+   "where": "U0-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "6348dd0ea694",
+   "text": "Circle the letter on the sheet.",
+   "where": "U0-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "a7f894c89059",
+   "text": "First name and last name, please.",
+   "where": "U0-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "359e7249659b",
+   "text": "Check the last name on the list.",
+   "where": "U0-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "a06b5028c399",
+   "text": "Spell the name on the sheet.",
+   "where": "U0-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "7f37fbb1f4ef",
+   "text": "Say the alphabet slowly.",
+   "where": "U0-1-L10",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "98550de675c5",
+   "text": "Listen to the sound.",
+   "where": "U0-1-L10",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "31bbbf599783",
+   "text": "Read the name on the list.",
+   "where": "U0-1-L10",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "31d2fa45d33d",
+   "text": "Write the score.",
+   "where": "U0-1-L10",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "cdebe26d934d",
+   "text": "Say it louder.",
+   "where": "U0-1-L10",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "9dbe3c2445cc",
+   "text": "Read the team list.",
+   "where": "U0-1-L10",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "08178218312f",
+   "text": "Write the name with a capital letter.",
+   "where": "U0-2-L01",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "ece12481caac",
+   "text": "Sign the attendance sheet.",
+   "where": "U0-2-L01",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "9623bb3330ad",
+   "text": "Write the name on the sheet.",
+   "where": "U0-2-L01",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "171ad8ab0c1c",
+   "text": "Collect the balls.",
+   "where": "U0-2-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "a7c28585d9e8",
+   "text": "Put the cones here.",
+   "where": "U0-2-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "7a424a721222",
+   "text": "Pass it first time.",
+   "where": "U0-2-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "e575752c561f",
+   "text": "Pick up the cones.",
+   "where": "U0-2-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "2ee07ca38c71",
+   "text": "Pass it to me.",
+   "where": "U0-2-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "c95f608bbf59",
+   "text": "Training is at six.",
+   "where": "U0-2-L03",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "d16670455870",
+   "text": "Plan the session.",
+   "where": "U0-2-L03",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "ccbd76eb1d0f",
+   "text": "Each player has a ball.",
+   "where": "U0-2-L03",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "68d74296f953",
+   "text": "Listen to the pronunciation.",
+   "where": "U0-2-L04",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "23ce0b0c782e",
+   "text": "Listen to the whistle.",
+   "where": "U0-2-L04",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "0feb82cd69f8",
+   "text": "Repeat the command.",
+   "where": "U0-2-L04",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "11056e60da68",
+   "text": "Listen to the command.",
+   "where": "U0-2-L04",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "db6396bb8fd1",
+   "text": "Do zero reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "db4a44d798c2",
+   "text": "Do one reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "3eec08254aa0",
+   "text": "Do two reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "dfd1c07af324",
+   "text": "Do three reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "a93165bf4f9b",
+   "text": "Do four reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "ff6d20c5a9a6",
+   "text": "Do five reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "db1083330b58",
+   "text": "Do six reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "c10242de0650",
+   "text": "Do seven reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "27a22896ba1e",
+   "text": "Do eight reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "0da8bbd03cce",
+   "text": "Do nine reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "1284369772a5",
+   "text": "Do ten reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "c8fa549cde85",
+   "text": "Do eleven reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "3bf9e6096804",
+   "text": "Do twelve reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "31ffb3d15d31",
+   "text": "Do thirteen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "586a063b5246",
+   "text": "Do fourteen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "ef6313973e08",
+   "text": "Do fifteen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "6c1e9c8d88a7",
+   "text": "Do sixteen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "d5fd100a46cf",
+   "text": "Do seventeen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "c734a8e97ec5",
+   "text": "Do eighteen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "9ba7ee40b714",
+   "text": "Do nineteen reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "153e6b819d76",
+   "text": "Do twenty reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "996445cc20f3",
+   "text": "Ten reps.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "4b200afbbe99",
+   "text": "Two laps, please.",
+   "where": "U0-2-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "7b92d0445382",
+   "text": "Use the red cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "bfea694548a6",
+   "text": "Use the blue cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "a5665db9b704",
+   "text": "Use the green cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "90ea3d8116c6",
+   "text": "Use the yellow cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "aad719b8800b",
+   "text": "Use the white cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "654822ec0a99",
+   "text": "Use the black cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "2dd7f68539f7",
+   "text": "Use the orange cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "7a9737f286fb",
+   "text": "Stand in a circle.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "f596c0d435de",
+   "text": "Play in a square.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "b613b80308cd",
+   "text": "Two lines, please.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "51c2fca0266c",
+   "text": "Set the cones in a triangle.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "9b2d6da5f0e7",
+   "text": "Make the shape with cones.",
+   "where": "U0-2-L07",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "dc1ba7365013",
+   "text": "Stand on the line.",
+   "where": "U0-2-L08",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "ac90b2695915",
+   "text": "Run to the cone.",
+   "where": "U0-2-L08",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "e880b3cc4d06",
+   "text": "Stop! Stop the ball.",
+   "where": "U0-2-L08",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "eff99b1908c5",
+   "text": "Look at the ball.",
+   "where": "U0-2-L08",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "0e8b1b3d67a5",
+   "text": "Listen to me.",
+   "where": "U0-2-L08",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "b1bbb7c1001c",
+   "text": "Do it again.",
+   "where": "U0-2-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "c00f29ac5d7b",
+   "text": "Sorry, say it again.",
+   "where": "U0-2-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "7678cf7de6e0",
+   "text": "Ready? Go!",
+   "where": "U0-2-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "f44e995a1943",
+   "text": "Quick review before the session.",
+   "where": "U0-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "d5dbfda1d7d4",
+   "text": "Test the players' passing.",
+   "where": "U0-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "75d6c68ada28",
+   "text": "Correct position, good.",
+   "where": "U0-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "81538e8fabd1",
+   "text": "One mistake, no problem.",
+   "where": "U0-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "aaf1f29383e7",
+   "text": "Look at the half.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "d8e1faa09a66",
+   "text": "Look at the circle.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "78a035503aa0",
+   "text": "Look at the corner.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "26753e6f06fc",
+   "text": "Look at the sideline.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "946882bca949",
+   "text": "Look at the center spot.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "a9c94b30806d",
+   "text": "Look at the penalty spot.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "a4c29fbe2c27",
+   "text": "Look at the halfway line.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "eae6da078a7e",
+   "text": "Two players in the center circle.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "99504d985a88",
+   "text": "Run to the corner flag.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "5c58922a325d",
+   "text": "Work in the box.",
+   "where": "U0-3-L01",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "6a4ea16f99c2",
+   "text": "Put the ball here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "a295ed7e7495",
+   "text": "Put the cone here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "d17a62e6e210",
+   "text": "Put the bib here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "fed34936b134",
+   "text": "Put the whistle here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "fa807c9e3a07",
+   "text": "Put the ladder here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "91fda9150d04",
+   "text": "Put the marker here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "940d8219e226",
+   "text": "Put the mannequin here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "9ea75172a067",
+   "text": "Put the pole here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "cc4ed2c89ef3",
+   "text": "Put the hurdle here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "e747895dd9bf",
+   "text": "Put the stopwatch here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "22b118b30184",
+   "text": "Put the tactics board here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "201245d138d3",
+   "text": "Put the goal here.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "eaae749cceaf",
+   "text": "Take a bib.",
+   "where": "U0-3-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "8ce115de9ba5",
+   "text": "Run for twenty seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "fdbeda83b095",
+   "text": "Run for twenty-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "aeb767f93429",
+   "text": "Run for thirty seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "0c9136a1ba59",
+   "text": "Run for thirty-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "88922648a293",
+   "text": "Run for forty seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "d6c002e5e1ae",
+   "text": "Run for forty-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "81cae64e7746",
+   "text": "Run for fifty seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "921203bb007b",
+   "text": "Run for fifty-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "0cf45da15dfd",
+   "text": "Run for sixty seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "b9143195e99e",
+   "text": "Run for sixty-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "27f348b86a49",
+   "text": "Run for seventy seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "6f7213c77649",
+   "text": "Run for seventy-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "38244ab182f8",
+   "text": "Run for eighty seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "c509713d647d",
+   "text": "Run for eighty-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "200613f8f8dc",
+   "text": "Run for ninety seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "eb6c7d8e467a",
+   "text": "Run for ninety-five seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "dca121a652e1",
+   "text": "Run for one hundred seconds.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "900b40395b81",
+   "text": "Thirty seconds, go!",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "998e95c8bafd",
+   "text": "Count down from ten.",
+   "where": "U0-3-L03",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": false
+  },
+  {
+   "id": "8266548f6557",
+   "text": "Two laps, easy.",
+   "where": "U0-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": false
+  },
+  {
+   "id": "d948671b82f7",
+   "text": "Three sets, two minutes rest.",
+   "where": "U0-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": false
+  },
+  {
+   "id": "32e50bd843ae",
+   "text": "Ten reps each side.",
+   "where": "U0-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": false
+  },
+  {
+   "id": "29d8381dcd06",
+   "text": "Five minutes work, one minute rest.",
+   "where": "U0-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": false
+  },
+  {
+   "id": "61b8cff0b1ae",
+   "text": "One minute rest.",
+   "where": "U0-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": false
+  },
+  {
+   "id": "e22465095fbe",
+   "text": "Shoot first time.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "acef88cdaa30",
+   "text": "Jog two laps.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "318b9763c65e",
+   "text": "Sprint ten meters.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "7048329a3b5b",
+   "text": "Jump and head the ball.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "c6c700db69cc",
+   "text": "Turn with the ball.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "10769ae831ca",
+   "text": "Kick with your laces.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "1764c20c9415",
+   "text": "Throw the ball in.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "15e2ea6791da",
+   "text": "Catch the ball.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "dba971f67808",
+   "text": "Wait for the pass.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "5dc2b06df4a6",
+   "text": "Start on my signal.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "e327899260e5",
+   "text": "Finish the move.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "2e46581c8236",
+   "text": "Change sides.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "8e8c122a6cf6",
+   "text": "Follow your pass.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "cd8ae81689bc",
+   "text": "Watch the far post.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "70a457832ec6",
+   "text": "Take one step back.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "919aa87aae3e",
+   "text": "Give me the ball.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "7ccf4b271f76",
+   "text": "Come here, please.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "fff765c5eb0f",
+   "text": "Go on my whistle.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "c98d0ea78e9e",
+   "text": "Pass and follow.",
+   "where": "U0-3-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "1b3a4eff22d9",
+   "text": "Please wait here.",
+   "where": "U0-3-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "94df391b0e4f",
+   "text": "Thank you, good session.",
+   "where": "U0-3-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": false
+  },
+  {
+   "id": "dc7594972661",
+   "text": "Clear instructions, please.",
+   "where": "U0-3-L07",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "45c647807398",
+   "text": "Two lines, face each other.",
+   "where": "U0-3-L07",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "c12fb9cf57aa",
+   "text": "One more time, faster.",
+   "where": "U0-3-L07",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "866d60d69f63",
+   "text": "Give the command again.",
+   "where": "U0-3-L10",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "71fec21c970a",
+   "text": "Fast action after the command.",
+   "where": "U0-3-L10",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "af23439817a5",
+   "text": "Speed wins duels.",
+   "where": "U0-4-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "ae8886038acb",
+   "text": "Agility training is twice a week.",
+   "where": "U0-4-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "ac45dcf9c5f4",
+   "text": "Technique comes before speed.",
+   "where": "U0-4-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "bc3c1396b8c5",
+   "text": "Today's session is short.",
+   "where": "U0-4-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "d1947fe8775f",
+   "text": "Good first touch!",
+   "where": "U0-4-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "90092bc47605",
+   "text": "Win the second ball.",
+   "where": "U0-4-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "fc78f1dba14e",
+   "text": "Go to the line.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "223a4cdb4968",
+   "text": "Come here.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "0e52adbde8d3",
+   "text": "Take a cone.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "00da9fa00276",
+   "text": "Put it here.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "f639d549d6e0",
+   "text": "Get the ball.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "1123a27146b2",
+   "text": "Make two lines.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "79042df9f2d5",
+   "text": "Keep the ball.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "84956e62c791",
+   "text": "Hold the ball.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "8a7ab5cece62",
+   "text": "Move faster.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "d7e008503baa",
+   "text": "Turn left.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "401bdd025ab3",
+   "text": "Stay here.",
+   "where": "U0-4-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "716de56c279d",
+   "text": "Hello, coach.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "d45fa3e9e648",
+   "text": "Good morning, team.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "2ede4eafe3c2",
+   "text": "Good evening, coach.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "df82642d740f",
+   "text": "Fine, thank you.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "49da6b984aee",
+   "text": "Nice to meet you.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "f3ff8185c0cd",
+   "text": "See you tomorrow.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "edae4638c169",
+   "text": "Goodbye, coach.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "319fd16fc0f1",
+   "text": "Welcome to the academy.",
+   "where": "U0-4-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "7833b1039245",
+   "text": "Water, please.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "e35b9be3ce4b",
+   "text": "Rice and chicken.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "3352ad474874",
+   "text": "Chicken, please.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "d9a6c577d7c4",
+   "text": "No meat today.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "8cb6b04ced89",
+   "text": "Tea with milk.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "cbaa2ee4732f",
+   "text": "One coffee, please.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "fdae677262ad",
+   "text": "Fruit is good.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "36bf558253f1",
+   "text": "Eat vegetables.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "70412db65586",
+   "text": "Breakfast at seven.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "8958fd10dab0",
+   "text": "Drink water, please.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "3fa94cfc48a3",
+   "text": "Eat fruit after training.",
+   "where": "U0-4-L05",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "86394690fd61",
+   "text": "Answer the question.",
+   "where": "U0-4-L07",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "6e8274d760b9",
+   "text": "Yes, that is the plan.",
+   "where": "U0-4-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "40b2f5c26522",
+   "text": "No, not today.",
+   "where": "U0-4-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "052e1e5f57a3",
+   "text": "Correct, well done.",
+   "where": "U0-4-L08",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "583f69e7e659",
+   "text": "Okay, one more time.",
+   "where": "U0-4-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "6d0904fa7da5",
+   "text": "Stay in your position.",
+   "where": "U0-4-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "fe7b38dddecc",
+   "text": "Drink water after the drill.",
+   "where": "U0-4-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "1b934c6682ce",
+   "text": "Beginners need simple drills.",
+   "where": "U0-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "e42a74bb031a",
+   "text": "Well done, good session.",
+   "where": "U0-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "64830ba9a934",
+   "text": "These are the new bibs.",
+   "where": "U1-1-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "7802cd93ff5f",
+   "text": "These objects are for the drill.",
+   "where": "U1-1-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "59c0c5484aa3",
+   "text": "These are new cones.",
+   "where": "U1-1-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "dcfb3970a253",
+   "text": "These are old bibs.",
+   "where": "U1-1-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "b90c3a77bc3d",
+   "text": "Take these bibs.",
+   "where": "U1-1-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "17f982ce5c19",
+   "text": "These are the bibs.",
+   "where": "U1-1-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "1038ba1417f3",
+   "text": "Their shape is 4-4-2.",
+   "where": "U1-1-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "74dfa2f9fc1d",
+   "text": "young players",
+   "where": "U1-1-L04",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "31f7ba930366",
+   "text": "quick feet",
+   "where": "U1-1-L04",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "a978b25bf6b6",
+   "text": "Head up when you run.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "5d458802f6ca",
+   "text": "Shoulder check before the duel.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "00fe44c333f8",
+   "text": "Bend your knees.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "f13a9938a907",
+   "text": "Strong ankles, quick feet.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "e5253d92061a",
+   "text": "Stretch the thigh.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "c65c93f47e54",
+   "text": "Warm up the hamstring.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "48a9e69d7cc3",
+   "text": "Pass with your left foot.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "556f4116e352",
+   "text": "Straight back, eyes up.",
+   "where": "U1-1-L06",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "144f89f1dd43",
+   "text": "Sore ankle, no training today.",
+   "where": "U1-1-L07",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "e8cc17109e13",
+   "text": "Go to the physio.",
+   "where": "U1-1-L07",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "f2cadf5ffcf5",
+   "text": "Practice every day.",
+   "where": "U1-1-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "97b379b0a618",
+   "text": "Press high and win the second ball!",
+   "where": "U1-2-L01",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "a84d5902e275",
+   "text": "Hold the line, don't drop!",
+   "where": "U1-2-L01",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "1d4240a54482",
+   "text": "Don't dive in!",
+   "where": "U1-2-L02",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "0ee59c881070",
+   "text": "Don't leave space!",
+   "where": "U1-2-L02",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "a318c6725fa2",
+   "text": "First, pass. Then, move.",
+   "where": "U1-2-L03",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "97eccac328a2",
+   "text": "Finally, cool down.",
+   "where": "U1-2-L03",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "44a3876be755",
+   "text": "Two lines. Pass and follow.",
+   "where": "U1-2-L04",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "e4af5f346119",
+   "text": "Ten minutes, then we change.",
+   "where": "U1-2-L04",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "342c5736c4ca",
+   "text": "Loud and clear!",
+   "where": "U1-2-L05",
+   "situation": "علم النفس والقيادة",
+   "generated": true
+  },
+  {
+   "id": "ae05053046f8",
+   "text": "Quiet, listen to me.",
+   "where": "U1-2-L05",
+   "situation": "علم النفس والقيادة",
+   "generated": true
+  },
+  {
+   "id": "c708fd2317c5",
+   "text": "Omar, track back!",
+   "where": "U1-2-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "4b4c7fa21e68",
+   "text": "Well done, Ali!",
+   "where": "U1-2-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "98a545e94e72",
+   "text": "Come out, keeper!",
+   "where": "U1-2-L07",
+   "situation": "تدريب حراس المرمى",
+   "generated": true
+  },
+  {
+   "id": "2d5c6cbe65df",
+   "text": "Quick restart!",
+   "where": "U1-2-L07",
+   "situation": "تدريب حراس المرمى",
+   "generated": true
+  },
+  {
+   "id": "b9020dc1a5f8",
+   "text": "Record your commands.",
+   "where": "U1-2-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "32905be0af5c",
+   "text": "Better this time!",
+   "where": "U1-2-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "255a779dbd5a",
+   "text": "Half-time: two minutes.",
+   "where": "U1-2-L10",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "eb01fb88b4c0",
+   "text": "Training is at six o'clock.",
+   "where": "U1-3-L01",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "fb385e7130c9",
+   "text": "Half an hour, then we finish.",
+   "where": "U1-3-L01",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "cf4ef412e0e8",
+   "text": "Warm-up for ten minutes.",
+   "where": "U1-3-L02",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "b10cdb2d36e5",
+   "text": "Warm-up first, then the main part.",
+   "where": "U1-3-L03",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "10684a143cd1",
+   "text": "Finish with a small game.",
+   "where": "U1-3-L03",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "4863812c05a5",
+   "text": "Training is on Tuesday and Thursday.",
+   "where": "U1-3-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "6f97f553f8a6",
+   "text": "Sunday is a rest day.",
+   "where": "U1-3-L04",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "e685e84b45c3",
+   "text": "Three sets of ten, one minute rest.",
+   "where": "U1-3-L07",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "56c004f1ed5d",
+   "text": "Low intensity today.",
+   "where": "U1-3-L07",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "458c4d66b06c",
+   "text": "Water for the players, please.",
+   "where": "U1-3-L08",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "fc2b0ac9282b",
+   "text": "First, warm-up for ten minutes.",
+   "where": "U1-3-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "bf00661329bf",
+   "text": "Total: one hour.",
+   "where": "U1-3-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "94d2a6d4d99c",
+   "text": "Check the duration.",
+   "where": "U1-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "096ac985d786",
+   "text": "Ten players, two teams.",
+   "where": "U1-4-L04",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "622af2d1938e",
+   "text": "Quick feet, quick passes.",
+   "where": "U1-4-L04",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "ae00d088ecf9",
+   "text": "Stand in front of the goal.",
+   "where": "U1-4-L08",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "993e91ed9b6f",
+   "text": "Play between the lines.",
+   "where": "U1-4-L08",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "3b732ecfefd1",
+   "text": "Staff meeting at five.",
+   "where": "U1-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "fd5635770c76",
+   "text": "Write a short report.",
+   "where": "U1-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "41c8a6812329",
+   "text": "Plan the session before training.",
+   "where": "U1-5-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "d3149d29c0a3",
+   "text": "Use your voice on the pitch.",
+   "where": "U1-5-L02",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "571daeb93356",
+   "text": "Position: central midfielder.",
+   "where": "U1-5-L03",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "e0ca7033f677",
+   "text": "Strength: passing and vision.",
+   "where": "U1-5-L03",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "59c230c6c982",
+   "text": "Repeat the instruction, please.",
+   "where": "U1-5-L06",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "7f49641b757a",
+   "text": "Equipment: ten balls, twenty cones.",
+   "where": "U1-5-L08",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "1db547c6073d",
+   "text": "Four skills: listening, reading, writing, speaking.",
+   "where": "U1-5-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "3dfd1e5663d0",
+   "text": "Good score, well done.",
+   "where": "U1-5-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "f0a857c7ccd7",
+   "text": "Plan the week with the staff.",
+   "where": "U1-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "b874e42a20a6",
+   "text": "Review the mistakes from the match.",
+   "where": "U1-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "aaca982a42bc",
+   "text": "Before training, we stretch.",
+   "where": "U2-1-L05",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "904453e0a89c",
+   "text": "Finally, we cool down.",
+   "where": "U2-1-L05",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "73715a5d978a",
+   "text": "Wear the blue bib.",
+   "where": "U2-1-L07",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "06d2b87863d5",
+   "text": "Bring your shoes and socks.",
+   "where": "U2-1-L07",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "58742de5ac57",
+   "text": "In the afternoon, I coach.",
+   "where": "U2-1-L08",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "97378a4dd0ba",
+   "text": "Put the cones on the line.",
+   "where": "U2-2-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "6a4f87e28f0c",
+   "text": "Stand between the cones.",
+   "where": "U2-2-L02",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "53ff7677f76a",
+   "text": "Mark out a 20x20 area.",
+   "where": "U2-2-L03",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "dbd59a88eea7",
+   "text": "Place a cone in each corner.",
+   "where": "U2-2-L03",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "c3a69436d173",
+   "text": "Use the match ball for the game.",
+   "where": "U2-2-L04",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "18978a9c3d87",
+   "text": "Size three for the under-10 team.",
+   "where": "U2-2-L04",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "3726c9408170",
+   "text": "Check the goal before the session.",
+   "where": "U2-2-L05",
+   "situation": "تجهيز الملعب والأدوات",
+   "generated": true
+  },
+  {
+   "id": "c3db8f253c57",
+   "text": "Keep the receipt for the club.",
+   "where": "U2-2-L06",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "300a9c004c53",
+   "text": "Cones on the line.",
+   "where": "U2-2-L08",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "255b4427abc2",
+   "text": "Bibs on the bench.",
+   "where": "U2-2-L08",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "cacdf0d0f81d",
+   "text": "Check the list before training.",
+   "where": "U2-2-L09",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "19fca8bbba3e",
+   "text": "Pass with your inside foot.",
+   "where": "U2-3-L01",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "567cf0fd6de7",
+   "text": "Receive, control, pass.",
+   "where": "U2-3-L01",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "4f10ce93ae11",
+   "text": "Shoot with your laces.",
+   "where": "U2-3-L02",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "60d5901ff04d",
+   "text": "Aim for the far post.",
+   "where": "U2-3-L02",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "e7143ab6adda",
+   "text": "Take him on and cut inside.",
+   "where": "U2-3-L03",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "cf5956275f2a",
+   "text": "Close control, quick feet.",
+   "where": "U2-3-L03",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "fb4626213130",
+   "text": "Jump early and head it down.",
+   "where": "U2-3-L04",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "431809838547",
+   "text": "Head it away!",
+   "where": "U2-3-L04",
+   "situation": "تدريب المهارات الفنية",
+   "generated": true
+  },
+  {
+   "id": "dc16b093dfdf",
+   "text": "Pass the ball with your left foot.",
+   "where": "U2-3-L05",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "2d5d738f0d84",
+   "text": "Shoot first time, on the ground.",
+   "where": "U2-3-L05",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "3ff6831176c2",
+   "text": "Inside! Good, again!",
+   "where": "U2-3-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "2de24183774f",
+   "text": "Wider! Earlier!",
+   "where": "U2-3-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "85397d0641d9",
+   "text": "Check-out before training.",
+   "where": "U2-3-L07",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "5e4f2cfc3f12",
+   "text": "Watch my feet, then repeat.",
+   "where": "U2-3-L08",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "99680372af18",
+   "text": "Duration: ten minutes.",
+   "where": "U2-3-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "432c54cc523e",
+   "text": "Today's session focus is passing.",
+   "where": "U2-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "230221826cc6",
+   "text": "Quality before speed.",
+   "where": "U2-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "98d6d2e72dc2",
+   "text": "Check his ankle.",
+   "where": "U2-4-L01",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "86ad611a72f0",
+   "text": "Sit down and put ice on it.",
+   "where": "U2-4-L03",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "5c814e00f51a",
+   "text": "Elevate the leg for ten minutes.",
+   "where": "U2-4-L03",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "ecb71961b869",
+   "text": "Quick, stop the session.",
+   "where": "U2-4-L04",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "4b50f98ab286",
+   "text": "Worse after training.",
+   "where": "U2-4-L06",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "da020798a4da",
+   "text": "Stop training and see the physio.",
+   "where": "U2-4-L07",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "e0efc3e27caa",
+   "text": "Ali, ankle sprain, during the match.",
+   "where": "U2-4-L08",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": true
+  },
+  {
+   "id": "9f4347259d5a",
+   "text": "Return on Monday.",
+   "where": "U2-4-L08",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": true
+  },
+  {
+   "id": "32064b0a4a40",
+   "text": "Full assessment before return.",
+   "where": "U2-4-L09",
+   "situation": "تأسيس اللغة في الحصة (حروف وأصوات)",
+   "generated": true
+  },
+  {
+   "id": "6044e595a801",
+   "text": "Write the injury report tonight.",
+   "where": "U2-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "cf8c58a845db",
+   "text": "Assessment before return.",
+   "where": "U2-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "2cf464a9ffb9",
+   "text": "Experience with young players is required.",
+   "where": "U2-5-L02",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": true
+  },
+  {
+   "id": "2c6e82f8e14a",
+   "text": "Training is cancelled today.",
+   "where": "U2-5-L03",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "814430f3020e",
+   "text": "Please confirm the time.",
+   "where": "U2-5-L03",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "87de68152977",
+   "text": "Welcome to the team. This is your group.",
+   "where": "U2-5-L08",
+   "situation": "علم النفس والقيادة",
+   "generated": true
+  },
+  {
+   "id": "fe1a15f9435f",
+   "text": "Be on time and bring water.",
+   "where": "U2-5-L08",
+   "situation": "علم النفس والقيادة",
+   "generated": true
+  },
+  {
+   "id": "fb3c7c6e0b6c",
+   "text": "Use English in training every day.",
+   "where": "U2-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "9b427eebc1ed",
+   "text": "Review the session after training.",
+   "where": "U2-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "5b38b254c09d",
+   "text": "Next session we work on shooting.",
+   "where": "U3-1-L09",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "f928b96a9c17",
+   "text": "Play four-four-two and stay compact.",
+   "where": "U3-2-L02",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "3aa4c2a59b67",
+   "text": "Create width and play with depth.",
+   "where": "U3-2-L04",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "313563447cfc",
+   "text": "Support the ball carrier.",
+   "where": "U3-2-L04",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "5e97d097950b",
+   "text": "Press together and cover the center.",
+   "where": "U3-2-L05",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "e2d69569caa2",
+   "text": "Counter-press immediately after losing the ball.",
+   "where": "U3-2-L05",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "8a2c88227789",
+   "text": "On transition, press the ball.",
+   "where": "U3-2-L06",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "f01cdf8a18f2",
+   "text": "Keep two players for rest defense.",
+   "where": "U3-2-L06",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "b9e1a413b64b",
+   "text": "Turn left to the training ground.",
+   "where": "U3-2-L07",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "6d032fc49372",
+   "text": "Good first touch, keep it simple.",
+   "where": "U3-2-L08",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "0cf2f6ae21fd",
+   "text": "First, we play 4-3-3. The back four stays compact. The front three press because they pass back. Finally, we keep our shape.",
+   "where": "U3-2-L09",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "abe8599d8b3b",
+   "text": "Let's review the game plan.",
+   "where": "U3-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "40c3a40a29b7",
+   "text": "Learn from mistakes.",
+   "where": "U3-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "93c9cb9ca48a",
+   "text": "Technical for fifteen minutes, then tactical.",
+   "where": "U3-3-L02",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "47399e2fdfcd",
+   "text": "Start unopposed, then semi-opposed, then a game.",
+   "where": "U3-3-L03",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "1d2c2923e613",
+   "text": "Add a defender after five minutes.",
+   "where": "U3-3-L03",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "bf4c9ada0b69",
+   "text": "Set up a twenty by thirty area with four cones.",
+   "where": "U3-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "80dd1a46ef3e",
+   "text": "Use half a pitch for the game.",
+   "where": "U3-3-L04",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "1e95005354b5",
+   "text": "Objective, warm-up, technical, tactical, game, cool-down.",
+   "where": "U3-3-L05",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "a010ed23cbf1",
+   "text": "Equipment: twelve balls, twenty cones, twelve bibs.",
+   "where": "U3-3-L05",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "0a5202785f5f",
+   "text": "Make the area bigger and add a defender.",
+   "where": "U3-3-L06",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "16e2fbbb3168",
+   "text": "Today we work on pressing. First, a warm-up. After that, a tactical part.",
+   "where": "U3-3-L08",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "6a21b90e8ec6",
+   "text": "Include the time for each part.",
+   "where": "U3-3-L09",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "2a027729f340",
+   "text": "Let's review the plan.",
+   "where": "U3-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "641d7521949a",
+   "text": "Four minutes of injury time.",
+   "where": "U3-4-L01",
+   "situation": "تحليل المباريات والأداء",
+   "generated": true
+  },
+  {
+   "id": "f43014088027",
+   "text": "In the first half we had possession but no chances.",
+   "where": "U3-4-L05",
+   "situation": "تحليل المباريات والأداء",
+   "generated": true
+  },
+  {
+   "id": "ad9b54e485a7",
+   "text": "Hello, this is Mohamed from Cairo. I'd like to ask about the under-14 sessions.",
+   "where": "U3-4-L07",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "423fb163e187",
+   "text": "Let's review the match report.",
+   "where": "U3-4-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "7ba0de6672ac",
+   "text": "Good evening, Mr Ahmed. Thanks for coming. I'd like to talk about Omar's progress.",
+   "where": "U3-5-L01",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "630522dfaddd",
+   "text": "Please, sit down. Welcome.",
+   "where": "U3-5-L01",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "629dba990491",
+   "text": "Omar has improved a lot. He is more confident on the ball. He needs to work on his left foot.",
+   "where": "U3-5-L02",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "13f670e52455",
+   "text": "Thank you for your time.",
+   "where": "U3-5-L04",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "94b6a457bfba",
+   "text": "Yes, he is improving. He will play on Friday.",
+   "where": "U3-5-L05",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "8f00dcba5297",
+   "text": "Sorry for the change. We can solve this.",
+   "where": "U3-5-L06",
+   "situation": "المحادثات اليومية في الأكاديمية",
+   "generated": true
+  },
+  {
+   "id": "dc42bb021a59",
+   "text": "Good point. We will add more shooting practice.",
+   "where": "U3-5-L07",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "ba3b8a7333f3",
+   "text": "Best regards, Coach Mohamed.",
+   "where": "U3-5-L08",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": true
+  },
+  {
+   "id": "2b0638e0119d",
+   "text": "First, Omar improved his first touch. Also, he is stronger in the air. In my opinion he is ready for the next level.",
+   "where": "U3-5-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "78c26d16cbc2",
+   "text": "For example, his passing is better.",
+   "where": "U3-5-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "91c305fb5d1e",
+   "text": "Let's review the parent meeting.",
+   "where": "U3-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "f14f9bc3613d",
+   "text": "Formation, warm-up, possession, turning point.",
+   "where": "U3-6-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "349e4c7410cf",
+   "text": "Two lines. Pass and move. Again. Well done.",
+   "where": "U3-6-L04",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "e862dfb65445",
+   "text": "Stop. Water break. Next, a game.",
+   "where": "U3-6-L04",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "b11e62a6e2bc",
+   "text": "On Monday we trained pressing. Then we played a small game. We had twelve players.",
+   "where": "U3-6-L05",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "e8ad883d19ae",
+   "text": "Everyone in. Make two groups. Spread out. Ready? Go!",
+   "where": "U3-6-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "e4c6998bcfcb",
+   "text": "Well done. Do it again, but faster.",
+   "where": "U3-6-L06",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "487fcb8a9a1d",
+   "text": "Explain the drill to the players.",
+   "where": "U3-6-L07",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "5bc9b0ba44a3",
+   "text": "Clear instructions save time.",
+   "where": "U3-6-L08",
+   "situation": "تخطيط الحصص",
+   "generated": true
+  },
+  {
+   "id": "bbe0ec285c7c",
+   "text": "Reading, listening, writing and speaking are the four skills.",
+   "where": "U3-6-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "7facbdbd6759",
+   "text": "In the future I will coach abroad.",
+   "where": "U3-6-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "3abead96f4c1",
+   "text": "If he trains every day, he will play on Friday.",
+   "where": "U4-1-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "0df9b274ae10",
+   "text": "Unless we stay compact, they will score.",
+   "where": "U4-1-L03",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "c6cd00506457",
+   "text": "Six players were selected for the tournament.",
+   "where": "U4-1-L04",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": true
+  },
+  {
+   "id": "8e83cc1c8721",
+   "text": "Although we had possession, we did not create chances. Therefore, we changed the shape.",
+   "where": "U4-1-L05",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "9f0ef7b4387e",
+   "text": "According to the article, pressing is collective, not individual.",
+   "where": "U4-1-L06",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "994467abf1af",
+   "text": "Next steps: finishing and set pieces.",
+   "where": "U4-1-L07",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": true
+  },
+  {
+   "id": "6230f2193550",
+   "text": "Let's review the report and the plan.",
+   "where": "U4-1-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "b849a051c535",
+   "text": "If they press, we play a line-breaking pass to the winger.",
+   "where": "U4-2-L01",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "d9daba64dfee",
+   "text": "Compactness and intensity decide second balls.",
+   "where": "U4-2-L03",
+   "situation": "تكتيك ومراكز اللعب",
+   "generated": true
+  },
+  {
+   "id": "3baac2c19e7d",
+   "text": "Hold the line! Don't jump! Win the second ball!",
+   "where": "U4-2-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "f949c87a2121",
+   "text": "Switch it and change the tempo.",
+   "where": "U4-2-L05",
+   "situation": "أوامر وتعليمات الحصة",
+   "generated": true
+  },
+  {
+   "id": "5d7dedc20f72",
+   "text": "Their key player is the number ten and they are strong from set pieces.",
+   "where": "U4-2-L06",
+   "situation": "تحليل المباريات والأداء",
+   "generated": true
+  },
+  {
+   "id": "cdbef9760d69",
+   "text": "Their strength is the right side, so we focus on transitions.",
+   "where": "U4-2-L09",
+   "situation": "تحليل المباريات والأداء",
+   "generated": true
+  },
+  {
+   "id": "63ec441ebbfc",
+   "text": "Let's review the opponent analysis.",
+   "where": "U4-2-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "de25df6d4243",
+   "text": "Readiness is low today, so we reduce the volume.",
+   "where": "U4-3-L02",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "8ec6f3ed2bc3",
+   "text": "Players need protein after training and carbohydrates before a match.",
+   "where": "U4-3-L03",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "4fb5fe9bc438",
+   "text": "Hydration is essential in hot weather.",
+   "where": "U4-3-L03",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "8b8fea9d33fe",
+   "text": "Load management reduces the risk.",
+   "where": "U4-3-L04",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "d8196cf1fddf",
+   "text": "Monday is the highest load and Friday is low intensity.",
+   "where": "U4-3-L05",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "03785d06d75d",
+   "text": "Wednesday is recovery and Sunday is a rest day.",
+   "where": "U4-3-L05",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "d2b8254b31a2",
+   "text": "Monday: strength, high intensity, sixty minutes.",
+   "where": "U4-3-L09",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "4db213cad9f2",
+   "text": "Wednesday: mobility and recovery, low intensity.",
+   "where": "U4-3-L09",
+   "situation": "الإعداد البدني",
+   "generated": true
+  },
+  {
+   "id": "b61d8c511a0d",
+   "text": "Let's review the weekly plan.",
+   "where": "U4-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": true
+  },
+  {
+   "id": "0afc8fe09674",
+   "text": "Calf tightness is common after high load.",
+   "where": "U4-4-L01",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "621f179f28e8",
+   "text": "After a concussion, return to play must be gradual.",
+   "where": "U4-4-L02",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "0d67c1d2b9b2",
+   "text": "Without medical clearance, he does not play.",
+   "where": "U4-4-L03",
+   "situation": "الإصابات والوقاية والتأهيل",
+   "generated": true
+  },
+  {
+   "id": "7828e31b537e",
+   "text": "Omar has a small strain. He was assessed by our physio and he will be back in two weeks.",
+   "where": "U4-4-L08",
+   "situation": "التواصل مع أولياء الأمور",
+   "generated": false
+  },
+  {
+   "id": "1b7aafe7b76b",
+   "text": "Let's review the injury protocol.",
+   "where": "U4-4-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "5b60120431c0",
+   "text": "From my point of view, we press too late and the second line is too deep.",
+   "where": "U4-5-L02",
+   "situation": "الاجتماعات ومقابلات العمل",
+   "generated": false
+  },
+  {
+   "id": "a516234e0f02",
+   "text": "In my last role, I coached under-12s and learned patience.",
+   "where": "U4-5-L05",
+   "situation": "الاجتماعات ومقابلات العمل",
+   "generated": false
+  },
+  {
+   "id": "a7249d769eac",
+   "text": "Let's review the meeting minutes.",
+   "where": "U4-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "6366994f0748",
+   "text": "If we press together, we win the ball.",
+   "where": "U4-6-L02",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": false
+  },
+  {
+   "id": "6fad57e040f6",
+   "text": "Players must be registered before the first match.",
+   "where": "U4-6-L03",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": false
+  },
+  {
+   "id": "86362fcde56e",
+   "text": "Two tasks were assigned with a deadline of Monday.",
+   "where": "U4-6-L04",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "55eb22625ff2",
+   "text": "To sum up, we press higher on Friday. Thank you all.",
+   "where": "U4-6-L05",
+   "situation": "الاجتماعات ومقابلات العمل",
+   "generated": false
+  },
+  {
+   "id": "b950b0417963",
+   "text": "At B2 I will analyze matches in English and argue my point in meetings.",
+   "where": "U4-6-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "642aa3f6bf03",
+   "text": "B2 is the professional level for coaching abroad.",
+   "where": "U4-6-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "9fd36cbbf59c",
+   "text": "Specific praise builds confidence more than general praise.",
+   "where": "U5-1-L01",
+   "situation": "علم النفس والقيادة",
+   "generated": false
+  },
+  {
+   "id": "47e502a97ff2",
+   "text": "When you arrive late, the group waits and the session starts badly.",
+   "where": "U5-1-L02",
+   "situation": "علم النفس والقيادة",
+   "generated": false
+  },
+  {
+   "id": "df438995a215",
+   "text": "Leadership is about trust, not shouting.",
+   "where": "U5-1-L03",
+   "situation": "علم النفس والقيادة",
+   "generated": false
+  },
+  {
+   "id": "c0aa1e0fed88",
+   "text": "Stay calm and consistent, and talk to him after the session.",
+   "where": "U5-1-L04",
+   "situation": "علم النفس والقيادة",
+   "generated": false
+  },
+  {
+   "id": "00542eaf1099",
+   "text": "Let's agree on one target and meet next week for a follow-up.",
+   "where": "U5-1-L05",
+   "situation": "علم النفس والقيادة",
+   "generated": false
+  },
+  {
+   "id": "ee6de49bdc7d",
+   "text": "Confidence is built through evidence, so we review good actions on video.",
+   "where": "U5-1-L07",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "5a137aaeb6fa",
+   "text": "Currently he plays as a winger; the target is to add goals to his game.",
+   "where": "U5-1-L08",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "077b927dc2c2",
+   "text": "If you do this for two games, we will review the video together.",
+   "where": "U5-1-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "901ad2fa4f2a",
+   "text": "Let's review the development plans.",
+   "where": "U5-1-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "bb856c3758c5",
+   "text": "Technically he is strong, but tactically he needs work on positioning.",
+   "where": "U5-2-L01",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "ffecdb367186",
+   "text": "Physically he is ready and mentally he is strong.",
+   "where": "U5-2-L01",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "90f1c789e630",
+   "text": "On a scale of one to five, his pressing is a four.",
+   "where": "U5-2-L02",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "7be1597292f5",
+   "text": "Compared with last season, his passing is slightly better but he is less effective in the air.",
+   "where": "U5-2-L04",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "2d57398f4d05",
+   "text": "During the assessment period he played eight matches and his performance was consistent.",
+   "where": "U5-2-L08",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "e72fd9d953f6",
+   "text": "Let's review the player reports.",
+   "where": "U5-2-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "01c733957c3a",
+   "text": "Observe three clips and note down the evidence before you score.",
+   "where": "U5-2-L10",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "4c33cc96f2e2",
+   "text": "Justify every score with a specific action.",
+   "where": "U5-2-L10",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "42717be425b7",
+   "text": "Their xG was 1.8 from twelve shots, but the sample is small.",
+   "where": "U5-3-L01",
+   "situation": "تحليل المباريات والأداء",
+   "generated": false
+  },
+  {
+   "id": "96fb6115f8ac",
+   "text": "At the start of the clip he is in the left half-space.",
+   "where": "U5-3-L03",
+   "situation": "تحليل المباريات والأداء",
+   "generated": false
+  },
+  {
+   "id": "e433537853c9",
+   "text": "When the ball travels, he steps up too early; the outcome was a chance for them.",
+   "where": "U5-3-L03",
+   "situation": "تحليل المباريات والأداء",
+   "generated": false
+  },
+  {
+   "id": "7f60282b5a8a",
+   "text": "Let's look at the first clip: this shows our press is late, therefore we will change the trigger.",
+   "where": "U5-3-L05",
+   "situation": "تحليل المباريات والأداء",
+   "generated": false
+  },
+  {
+   "id": "8e68bd80c5d8",
+   "text": "Two recommendations: earlier pressing and better cover.",
+   "where": "U5-3-L05",
+   "situation": "تحليل المباريات والأداء",
+   "generated": false
+  },
+  {
+   "id": "cc88fff564a9",
+   "text": "In possession we were patient, but out of possession we pressed late.",
+   "where": "U5-3-L08",
+   "situation": "تحليل المباريات والأداء",
+   "generated": false
+  },
+  {
+   "id": "a3ffa666cf1b",
+   "text": "Let's review the match analysis.",
+   "where": "U5-3-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "6f88285ca86f",
+   "text": "As you can see, the press is late; this leads to chances for them.",
+   "where": "U5-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "05fefc33a04f",
+   "text": "In summary, we press earlier and cover behind.",
+   "where": "U5-3-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "911b0d8fb9f8",
+   "text": "Children must be under supervision at all times.",
+   "where": "U5-4-L02",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": false
+  },
+  {
+   "id": "d40909f24ec7",
+   "text": "One requirement is a medical certificate.",
+   "where": "U5-4-L03",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": false
+  },
+  {
+   "id": "2ed8808347bc",
+   "text": "Clubs shall submit the list no later than seven days before the match.",
+   "where": "U5-4-L05",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "5367f0638fa0",
+   "text": "Coaches must hold a license and comply with the safeguarding rules.",
+   "where": "U5-4-L05",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "9f139e9aece1",
+   "text": "Attachments: player list and medical certificates.",
+   "where": "U5-4-L08",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": false
+  },
+  {
+   "id": "707ff15db0d1",
+   "text": "Let's review the registration file.",
+   "where": "U5-4-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "54769d59c55c",
+   "text": "As a sweeper-keeper he plays high and claims crosses.",
+   "where": "U5-5-L01",
+   "situation": "تدريب حراس المرمى",
+   "generated": false
+  },
+  {
+   "id": "fc728c5f3ba2",
+   "text": "Decision-making under crosses is the priority this month.",
+   "where": "U5-5-L02",
+   "situation": "تدريب حراس المرمى",
+   "generated": false
+  },
+  {
+   "id": "dae85ec895e1",
+   "text": "Monday is handling, Tuesday footwork, Thursday crosses at the highest load.",
+   "where": "U5-5-L03",
+   "situation": "تدريب حراس المرمى",
+   "generated": false
+  },
+  {
+   "id": "9b3e19a02934",
+   "text": "Friday is low volume because Saturday is match day.",
+   "where": "U5-5-L03",
+   "situation": "تدريب حراس المرمى",
+   "generated": false
+  },
+  {
+   "id": "0c243b2e6413",
+   "text": "Two servers, one cone gate; the keeper starts on the line and steps out.",
+   "where": "U5-5-L06",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "d74b98210ce2",
+   "text": "Evidence: four matches, six crosses claimed, two errors.",
+   "where": "U5-5-L07",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "696d1a5451dc",
+   "text": "Let's review the goalkeeper report.",
+   "where": "U5-5-L09",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "f8b240c2124d",
+   "text": "Watch three clips, score each area and justify with one action.",
+   "where": "U5-5-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  },
+  {
+   "id": "867866bdda79",
+   "text": "Compactness and progressive passes decide the game.",
+   "where": "U5-6-L01",
+   "situation": "شرح القواعد والمفردات في الحصة",
+   "generated": false
+  },
+  {
+   "id": "44e42a12f4e2",
+   "text": "Tell me about yourself: I am a youth coach with five years of experience.",
+   "where": "U5-6-L05",
+   "situation": "الاجتماعات ومقابلات العمل",
+   "generated": false
+  },
+  {
+   "id": "b0a80315385e",
+   "text": "On Monday I plan three sessions and on Tuesday I lead the under-14 group.",
+   "where": "U5-6-L07",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": false
+  },
+  {
+   "id": "75dd2f96f41f",
+   "text": "Thursday is the staff meeting and Friday is parent meetings.",
+   "where": "U5-6-L07",
+   "situation": "مصطلحات الأكاديميات والاتحادات",
+   "generated": false
+  },
+  {
+   "id": "6d474ddaa089",
+   "text": "Each document is reviewed against a clear standard.",
+   "where": "U5-6-L08",
+   "situation": "تقييم اللاعبين والتقارير",
+   "generated": false
+  },
+  {
+   "id": "4c5f5f76fb90",
+   "text": "At C1 I will negotiate contracts and give lectures in English.",
+   "where": "U5-6-L10",
+   "situation": "الاستماع والتحدث داخل الحصة",
+   "generated": false
+  }
+ ]
+}
