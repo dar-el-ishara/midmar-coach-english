@@ -1,4 +1,4 @@
-/* دروس b2 — 35 درسًا مكتوبًا */
+/* دروس b2 — 40 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -9871,6 +9871,1373 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "The penalty is a fine.",
     "a": "العقوبة غرامة."
+   }
+  ]
+ },
+ "U5-4-L06": {
+  "id": "U5-4-L06",
+  "titleEn": "Daily life: work permit paperwork",
+  "goal": "تتعامل مع أوراق تصريح العمل والإقامة.",
+  "minutes": 28,
+  "explain": [
+   "الجمل: I applied for a work permit. The application is being processed.",
+   "الكلمات: permit, application, sponsor, biometrics, appointment.",
+   "الأوراق الرسمية محتاجة صبر ودقة."
+  ],
+  "words": [
+   {
+    "en": "work permit",
+    "ar": "تصريح عمل",
+    "pron": "ويرك پِرمِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I applied for a work permit.",
+     "a": "قدمت على تصريح عمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "application",
+    "ar": "طلب",
+    "pron": "أپليكيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The application was submitted.",
+     "a": "الطلب اتقدم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "being processed",
+    "ar": "قيد المعالجة",
+    "pron": "بيينج پروسِسد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It is being processed.",
+     "a": "قيد المعالجة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sponsor",
+    "ar": "الممول/الكفيل",
+    "pron": "سپونسَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The club is my sponsor.",
+     "a": "النادي هو الممول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "biometrics",
+    "ar": "بصمات وصورة",
+    "pron": "بايوميتريكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have a biometrics appointment.",
+     "a": "عندي موعد بصمات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "residence permit",
+    "ar": "تصريح إقامة",
+    "pron": "ريزيدنس پِرمِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A residence permit.",
+     "a": "تصريح إقامة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "submit",
+    "ar": "يقدم",
+    "pron": "سَبمِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Submit the form online.",
+     "a": "قدم النموذج أونلاين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It is being processed.",
+     "a": "قيد المعالجة."
+    },
+    {
+     "e": "I have an appointment on Monday.",
+     "a": "عندي موعد الاتنين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I applied for a work permit and the club is my sponsor.",
+     "a": "قدمت على تصريح عمل والنادي هو الممول."
+    },
+    {
+     "e": "The application is being processed; I have a biometrics appointment next week.",
+     "a": "الطلب قيد المعالجة؛ عندي موعد بصمات الأسبوع الجاي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن تصريح العمل",
+    "model": "I applied for a work permit in June. The club is my sponsor. The application was submitted online. It is being processed. I have a biometrics appointment next week."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح موقفك الرسمي",
+    "model": "I applied for a work permit and the club is my sponsor. The application is being processed."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «work permit»؟",
+    "options": [
+     "تصريح عمل",
+     "طلب",
+     "قيد المعالجة",
+     "الممول/الكفيل"
+    ],
+    "answer": 0,
+    "why": "work permit = تصريح عمل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «طلب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "work permit",
+     "application",
+     "being processed",
+     "sponsor"
+    ],
+    "answer": 1,
+    "why": "طلب = application"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "is",
+     "my",
+     "for",
+     "and",
+     "the",
+     "work",
+     "club",
+     "permit",
+     "applied",
+     "sponsor."
+    ],
+    "answer": "I applied for a work permit and the club is my sponsor.",
+    "ar": "قدمت على تصريح عمل والنادي هو الممول."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I applied for a work permit and the club is my sponsor.» — إيه اللي بيطلبه؟",
+    "options": [
+     "قيد المعالجة",
+     "الممول/الكفيل",
+     "قدمت على تصريح عمل والنادي هو الممول.",
+     "قيد المعالجة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قدمت على تصريح عمل والنادي هو الممول."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «قيد المعالجة» — تقول إيه في الملعب؟",
+    "options": [
+     "work permit",
+     "application",
+     "sponsor",
+     "being processed"
+    ],
+    "answer": 3,
+    "why": "قيد المعالجة = being processed"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "being processed =؟",
+    "options": [
+     "قيد المعالجة",
+     "مرفوض",
+     "مكتمل"
+    ],
+    "answer": 0,
+    "why": "being processed."
+   },
+   {
+    "q": "submit =؟",
+    "options": [
+     "يقدم",
+     "يلغي",
+     "يؤجل"
+    ],
+    "answer": 0,
+    "why": "submit."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "work permit",
+     "back": "تصريح عمل"
+    },
+    {
+     "front": "application",
+     "back": "طلب"
+    },
+    {
+     "front": "being processed",
+     "back": "قيد المعالجة"
+    },
+    {
+     "front": "sponsor",
+     "back": "الممول/الكفيل"
+    },
+    {
+     "front": "biometrics",
+     "back": "بصمات وصورة"
+    },
+    {
+     "front": "residence permit",
+     "back": "تصريح إقامة"
+    },
+    {
+     "front": "submit",
+     "back": "يقدم"
+    }
+   ],
+   "prev": [
+    "U5-4-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: permit, application, submit.",
+   "bullets": [
+    "تصريح · طلب · يقدم"
+   ],
+   "examples": [
+    {
+     "e": "It is being processed.",
+     "a": "قيد المعالجة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The club is my sponsor.",
+    "a": "النادي هو الممول."
+   }
+  ]
+ },
+ "U5-4-L07": {
+  "id": "U5-4-L07",
+  "titleEn": "Listening: an admin meeting",
+  "goal": "تسمع اجتماع إداري وتستخرج المهام.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: The registration deadline is Friday. Two players are still missing documents.",
+   "دوّن: 3 مواعيد، 2 مشاكل، 1 مسؤول.",
+   "الاجتماعات الإدارية بتحدد المسؤوليات."
+  ],
+  "words": [
+   {
+    "en": "deadline",
+    "ar": "موعد نهائي",
+    "pron": "ديدلاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The deadline is Friday.",
+     "a": "الموعد النهائي الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "missing documents",
+    "ar": "مستندات ناقصة",
+    "pron": "ميسينج دوكيومنتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two players are missing documents.",
+     "a": "لاعبين مستنداتهم ناقصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "responsible",
+    "ar": "مسؤول",
+    "pron": "ريسپونسبل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Who is responsible?",
+     "a": "مين المسؤول؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confirm",
+    "ar": "يؤكد",
+    "pron": "كونفِرم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Please confirm by email.",
+     "a": "أكد بالإيميل لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "follow up",
+    "ar": "يتابع",
+    "pron": "فولو أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will follow up with the club.",
+     "a": "هتابع مع النادي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "update",
+    "ar": "تحديث",
+    "pron": "أپديت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Send me an update on Monday.",
+     "a": "ابعتلي تحديث الاتنين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Who is responsible?",
+     "a": "مين المسؤول؟"
+    },
+    {
+     "e": "Send me an update.",
+     "a": "ابعتلي تحديث."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The registration deadline is Friday and two players are missing documents.",
+     "a": "الموعد النهائي للتسجيل الجمعة ولاعبين مستنداتهم ناقصة."
+    },
+    {
+     "e": "The team manager is responsible and will follow up with the club.",
+     "a": "مدير الفريق هو المسؤول وهيتابع مع النادي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من الاجتماع الإداري",
+    "model": "The registration deadline is Friday. Two players are missing documents. The team manager is responsible. He will follow up with the club on Tuesday. I need an update on Monday."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص الاجتماع",
+    "model": "The deadline is Friday and two players are missing documents. The team manager will follow up with the club."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «deadline»؟",
+    "options": [
+     "موعد نهائي",
+     "مستندات ناقصة",
+     "مسؤول",
+     "يؤكد"
+    ],
+    "answer": 0,
+    "why": "deadline = موعد نهائي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مستندات ناقصة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "deadline",
+     "missing documents",
+     "responsible",
+     "confirm"
+    ],
+    "answer": 1,
+    "why": "مستندات ناقصة = missing documents"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "and",
+     "two",
+     "are",
+     "Friday",
+     "players",
+     "missing",
+     "deadline",
+     "documents.",
+     "registration"
+    ],
+    "answer": "The registration deadline is Friday and two players are missing documents.",
+    "ar": "الموعد النهائي للتسجيل الجمعة ولاعبين مستنداتهم ناقصة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The registration deadline is Friday and two players are missing documents.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مسؤول",
+     "يؤكد",
+     "الموعد النهائي للتسجيل الجمعة ولاعبين مستنداتهم ناقصة.",
+     "مين المسؤول؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الموعد النهائي للتسجيل الجمعة ولاعبين مستنداتهم ناقصة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مسؤول» — تقول إيه في الملعب؟",
+    "options": [
+     "deadline",
+     "missing documents",
+     "confirm",
+     "responsible"
+    ],
+    "answer": 3,
+    "why": "مسؤول = responsible"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "missing documents =؟",
+    "options": [
+     "مستندات ناقصة",
+     "مستندات مكتملة",
+     "مستندات قديمة"
+    ],
+    "answer": 0,
+    "why": "missing documents."
+   },
+   {
+    "q": "update =؟",
+    "options": [
+     "تحديث",
+     "موعد",
+     "مشكلة"
+    ],
+    "answer": 0,
+    "why": "update."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "deadline",
+     "back": "موعد نهائي"
+    },
+    {
+     "front": "missing documents",
+     "back": "مستندات ناقصة"
+    },
+    {
+     "front": "responsible",
+     "back": "مسؤول"
+    },
+    {
+     "front": "confirm",
+     "back": "يؤكد"
+    },
+    {
+     "front": "follow up",
+     "back": "يتابع"
+    },
+    {
+     "front": "update",
+     "back": "تحديث"
+    }
+   ],
+   "prev": [
+    "U5-4-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: deadline, missing, update.",
+   "bullets": [
+    "موعد · ناقص · تحديث"
+   ],
+   "examples": [
+    {
+     "e": "The deadline is Friday.",
+     "a": "الموعد النهائي الجمعة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I will follow up with the club.",
+    "a": "هتابع مع النادي."
+   }
+  ]
+ },
+ "U5-4-L08": {
+  "id": "U5-4-L08",
+  "titleEn": "Writing a formal federation request",
+  "goal": "تكتب طلب رسمي للاتحاد بشكل صحيح.",
+  "minutes": 30,
+  "explain": [
+   "الأقسام: الجهة · الموضوع · الطلب · المرفقات · التوقيع.",
+   "عبارات: We kindly request… We would appreciate…",
+   "الطلب الرسمي الواضح بياخد رد أسرع."
+  ],
+  "words": [
+   {
+    "en": "we kindly request",
+    "ar": "نرجو التكرم بـ",
+    "pron": "وي كايندلي ريكوِست",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We kindly request a meeting.",
+     "a": "نرجو التكرم باجتماع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we would appreciate",
+    "ar": "سنقدر",
+    "pron": "وي وود أپريشيت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We would appreciate a reply.",
+     "a": "سنقدر الرد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "subject",
+    "ar": "الموضوع",
+    "pron": "سَبجكت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Subject: request for a friendly match.",
+     "a": "الموضوع: طلب مباراة ودية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attachments",
+    "ar": "مرفقات",
+    "pron": "أتاتشمنتس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Attachments: player list.",
+     "a": "المرفقات: قائمة اللاعيبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "kind regards",
+    "ar": "مع أطيب التحيات",
+    "pron": "كايند ريجاردز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Kind regards, Mohamed Ali.",
+     "a": "مع أطيب التحيات، محمد علي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "formal",
+    "ar": "رسمي",
+    "pron": "فورمل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "A formal request.",
+     "a": "طلب رسمي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "We would appreciate your help.",
+     "a": "سنقدر مساعدتك."
+    },
+    {
+     "e": "Kind regards.",
+     "a": "مع أطيب التحيات."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We kindly request permission to register two new players.",
+     "a": "نرجو التكرم بالموافقة على تسجيل لاعبين جدد."
+    },
+    {
+     "e": "Attachments: player list and medical certificates.",
+     "a": "المرفقات: قائمة اللاعيبة والشهادات الطبية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب طلب رسمي 6 سطور",
+    "model": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club licence. We would appreciate a reply before 15 March. Kind regards, Mohamed Ali."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ الطلب بصوت عالي",
+    "model": "We kindly request permission to register two players. Attachments: player list and medical certificates. We would appreciate a reply."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «we kindly request»؟",
+    "options": [
+     "نرجو التكرم بـ",
+     "سنقدر",
+     "الموضوع",
+     "مرفقات"
+    ],
+    "answer": 0,
+    "why": "we kindly request = نرجو التكرم بـ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «سنقدر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "we kindly request",
+     "we would appreciate",
+     "subject",
+     "attachments"
+    ],
+    "answer": 1,
+    "why": "سنقدر = we would appreciate"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "to",
+     "two",
+     "new",
+     "kindly",
+     "request",
+     "register",
+     "players.",
+     "permission"
+    ],
+    "answer": "We kindly request permission to register two new players.",
+    "ar": "نرجو التكرم بالموافقة على تسجيل لاعبين جدد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We kindly request permission to register two new players.» — إيه اللي بيطلبه؟",
+    "options": [
+     "الموضوع",
+     "مرفقات",
+     "نرجو التكرم بالموافقة على تسجيل لاعبين جدد.",
+     "سنقدر مساعدتك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: نرجو التكرم بالموافقة على تسجيل لاعبين جدد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «الموضوع» — تقول إيه في الملعب؟",
+    "options": [
+     "we kindly request",
+     "we would appreciate",
+     "attachments",
+     "subject"
+    ],
+    "answer": 3,
+    "why": "الموضوع = subject"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "we kindly request =؟",
+    "options": [
+     "نرجو التكرم",
+     "نرفض",
+     "نؤكد"
+    ],
+    "answer": 0,
+    "why": "kindly request."
+   },
+   {
+    "q": "attachments =؟",
+    "options": [
+     "مرفقات",
+     "شروط",
+     "مواعيد"
+    ],
+    "answer": 0,
+    "why": "attachments."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "we kindly request",
+     "back": "نرجو التكرم بـ"
+    },
+    {
+     "front": "we would appreciate",
+     "back": "سنقدر"
+    },
+    {
+     "front": "subject",
+     "back": "الموضوع"
+    },
+    {
+     "front": "attachments",
+     "back": "مرفقات"
+    },
+    {
+     "front": "kind regards",
+     "back": "مع أطيب التحيات"
+    },
+    {
+     "front": "formal",
+     "back": "رسمي"
+    }
+   ],
+   "prev": [
+    "U5-4-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: subject, request, regards.",
+   "bullets": [
+    "موضوع · طلب · تحيات"
+   ],
+   "examples": [
+    {
+     "e": "We would appreciate a reply.",
+     "a": "سنقدر الرد."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A formal request.",
+    "a": "طلب رسمي."
+   }
+  ]
+ },
+ "U5-4-L09": {
+  "id": "U5-4-L09",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة الإدارة واللوائح.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: licensing, safeguarding, documents, formal letters, regulations, work permit, admin meeting.",
+   "اختبر نفسك: اكتب 4 التزامات من لائحة + طلب رسمي في 6 جمل.",
+   "الجاي: اختبار منتصف B2."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for the mid-test.",
+     "a": "جاهز للاختبار النصفي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident with formal writing.",
+     "a": "حاسس بثقة في الكتابة الرسمية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident with formal letters.",
+     "a": "حاسس بثقة في الخطابات الرسمية."
+    },
+    {
+     "e": "Ready for the mid-test.",
+     "a": "جاهز للاختبار النصفي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the registration file.",
+     "a": "خلينا نراجع ملف التسجيل."
+    },
+    {
+     "e": "Your letter is formal and clear.",
+     "a": "خطابك رسمي وواضح."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 التزامات + طلب رسمي",
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid licence. Players may not play for two clubs. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali."
+   },
+   {
+    "type": "say",
+    "prompt": "قولهم بصوت عالي",
+    "model": "Clubs shall submit the list seven days before the match. We kindly request permission to register two players."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "file.",
+     "review",
+     "registration"
+    ],
+    "answer": "Let's review the registration file.",
+    "ar": "خلينا نراجع ملف التسجيل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the registration file.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع ملف التسجيل.",
+     "حاسس بثقة في الخطابات الرسمية."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع ملف التسجيل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "shall =؟",
+    "options": [
+     "يجب",
+     "مسموح",
+     "ممنوع"
+    ],
+    "answer": 0,
+    "why": "shall."
+   },
+   {
+    "q": "safeguarding =؟",
+    "options": [
+     "حماية",
+     "ترخيص",
+     "تسجيل"
+    ],
+    "answer": 0,
+    "why": "safeguarding."
+   },
+   {
+    "q": "valid =؟",
+    "options": [
+     "ساري",
+     "منتهي",
+     "ناقص"
+    ],
+    "answer": 0,
+    "why": "valid."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U5-4-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: licence, safeguarding, shall.",
+   "bullets": [
+    "رخصة · حماية · يجب"
+   ],
+   "examples": [
+    {
+     "e": "Coaches must hold a licence.",
+     "a": "المدربين لازم يكون معاهم رخصة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We kindly request a meeting.",
+    "a": "نرجو التكرم باجتماع."
+   }
+  ]
+ },
+ "U5-4-L10": {
+  "id": "U5-4-L10",
+  "titleEn": "B2 mid-test",
+  "goal": "تختبر مستواك B2 في الأربع مهارات.",
+  "minutes": 32,
+  "explain": [
+   "القراءة: لائحة · الاستماع: اجتماع إداري · الكتابة: طلب رسمي · الكلام: شرح موقف.",
+   "المعيار: 70% جاهزية للتكميل.",
+   "الاختبار بيقيس التقدم."
+  ],
+  "words": [
+   {
+    "en": "mid-test",
+    "ar": "اختبار نصفي",
+    "pron": "ميد تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A B2 mid-test.",
+     "a": "اختبار نصفي B2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "section",
+    "ar": "قسم",
+    "pron": "سيكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four sections.",
+     "a": "أربع أقسام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "score",
+    "ar": "درجة",
+    "pron": "سكور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Your score is seventy-five percent.",
+     "a": "درجتك 75%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "criterion",
+    "ar": "معيار",
+    "pron": "كرايتيريَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Each criterion is marked.",
+     "a": "كل معيار بيتصحح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "feedback",
+    "ar": "ملاحظات",
+    "pron": "فيدباك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Feedback follows the test.",
+     "a": "الملاحظات بعد الاختبار"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يحسن",
+    "pron": "إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need to improve listening.",
+     "a": "محتاج أحسن الاستماع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My score is seventy-five percent.",
+     "a": "درجتي 75%."
+    },
+    {
+     "e": "Feedback follows the test.",
+     "a": "الملاحظات بعد الاختبار."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The test covers regulations, meetings, formal writing and speaking.",
+     "a": "الاختبار بيشمل اللوائح والاجتماعات والكتابة الرسمية والكلام."
+    },
+    {
+     "e": "My score shows I am ready for the final project.",
+     "a": "درجتي بتوضح إني جاهز للمشروع النهائي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب طلب رسمي (اختبار الكتابة)",
+    "model": "To: The Licensing Department. Subject: request for a coaching licence renewal. Dear Sir or Madam, I kindly request the renewal of my coaching licence. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Kind regards, Mohamed Ali."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح موقفك في دقيقة (اختبار الكلام)",
+    "model": "My documents are complete. I hold a UEFA C licence and I applied for renewal. The application is being processed."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «mid-test»؟",
+    "options": [
+     "اختبار نصفي",
+     "قسم",
+     "درجة",
+     "معيار"
+    ],
+    "answer": 0,
+    "why": "mid-test = اختبار نصفي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قسم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "mid-test",
+     "section",
+     "score",
+     "criterion"
+    ],
+    "answer": 1,
+    "why": "قسم = section"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "and",
+     "test",
+     "covers",
+     "formal",
+     "writing",
+     "meetings,",
+     "speaking.",
+     "regulations,"
+    ],
+    "answer": "The test covers regulations, meetings, formal writing and speaking.",
+    "ar": "الاختبار بيشمل اللوائح والاجتماعات والكتابة الرسمية والكلام."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The test covers regulations, meetings, formal writing and speaking.» — إيه اللي بيطلبه؟",
+    "options": [
+     "درجة",
+     "معيار",
+     "الاختبار بيشمل اللوائح والاجتماعات والكتابة الرسمية والكلام.",
+     "درجتي 75%."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الاختبار بيشمل اللوائح والاجتماعات والكتابة الرسمية والكلام."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «درجة» — تقول إيه في الملعب؟",
+    "options": [
+     "mid-test",
+     "section",
+     "criterion",
+     "score"
+    ],
+    "answer": 3,
+    "why": "درجة = score"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "criterion =؟",
+    "options": [
+     "معيار",
+     "درجة",
+     "قسم"
+    ],
+    "answer": 0,
+    "why": "criterion."
+   },
+   {
+    "q": "feedback =؟",
+    "options": [
+     "ملاحظات",
+     "اختبار",
+     "نتيجة"
+    ],
+    "answer": 0,
+    "why": "feedback."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "mid-test",
+     "back": "اختبار نصفي"
+    },
+    {
+     "front": "section",
+     "back": "قسم"
+    },
+    {
+     "front": "score",
+     "back": "درجة"
+    },
+    {
+     "front": "criterion",
+     "back": "معيار"
+    },
+    {
+     "front": "feedback",
+     "back": "ملاحظات"
+    },
+    {
+     "front": "improve",
+     "back": "يحسن"
+    }
+   ],
+   "prev": [
+    "U5-4-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "4 أقسام: reading, listening, writing, speaking.",
+   "bullets": [
+    "قراءة · استماع · كتابة · كلام"
+   ],
+   "examples": [
+    {
+     "e": "My score is seventy-five percent.",
+     "a": "درجتي 75%."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I need to improve listening.",
+    "a": "محتاج أحسن الاستماع."
    }
   ]
  }
