@@ -1,4 +1,4 @@
-/* دروس a2 — 30 درسًا مكتوبًا */
+/* دروس a2 — 35 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -8696,6 +8696,1492 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Practice every day.",
     "a": "اتمرن كل يوم."
+   }
+  ]
+ },
+ "U3-4-L01": {
+  "id": "U3-4-L01",
+  "titleEn": "Match vocabulary",
+  "goal": "تستخدم مصطلحات المباراة: score, half, extra time.",
+  "minutes": 22,
+  "explain": [
+   "first half = الشوط الأول · second half = الشوط التاني · extra time = وقت إضافي · injury time = وقت بدل ضايع.",
+   "الجمل: The score is two-one. We play the second half.",
+   "لغة المباراة أساس أي تحليل."
+  ],
+  "words": [
+   {
+    "en": "score",
+    "ar": "نتيجة",
+    "pron": "سكور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The score is two-one.",
+     "a": "النتيجة 2-1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first half",
+    "ar": "الشوط الأول",
+    "pron": "فيرست هاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We pressed in the first half.",
+     "a": "ضغطنا في الشوط الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "second half",
+    "ar": "الشوط التاني",
+    "pron": "سيكند هاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The second half starts now.",
+     "a": "الشوط التاني بيبدأ دلوقتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "extra time",
+    "ar": "وقت إضافي",
+    "pron": "إكسترا تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We play extra time.",
+     "a": "بنلعب وقت إضافي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "injury time",
+    "ar": "وقت بدل ضايع",
+    "pron": "إنجَري تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four minutes of injury time.",
+     "a": "أربع دقايق وقت بدل ضايع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "full time",
+    "ar": "نهاية المباراة",
+    "pron": "فول تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Full time: two-one.",
+     "a": "نهاية المباراة: 2-1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "kick-off",
+    "ar": "بداية المباراة",
+    "pron": "كيك أوف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Kick-off is at eight.",
+     "a": "بداية المباراة الساعة 8"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "draw",
+    "ar": "تعادل",
+    "pron": "درو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The match ended in a draw.",
+     "a": "المباراة انتهت بتعادل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What's the score?",
+     "a": "النتيجة كام؟"
+    },
+    {
+     "e": "The match is at eight.",
+     "a": "الماتش الساعة 8."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We pressed in the first half and scored in the second half.",
+     "a": "ضغطنا في الشوط الأول وسجلنا في التاني."
+    },
+    {
+     "e": "Four minutes of injury time.",
+     "a": "أربع دقايق وقت بدل ضايع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 مصطلحات مباراة",
+    "model": "first half, second half, extra time, injury time"
+   },
+   {
+    "type": "say",
+    "prompt": "وصف نتيجة المباراة",
+    "model": "The score is two-one at full time. We scored in the second half."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «score»؟",
+    "options": [
+     "نتيجة",
+     "الشوط الأول",
+     "الشوط التاني",
+     "وقت إضافي"
+    ],
+    "answer": 0,
+    "why": "score = نتيجة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الشوط الأول» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "score",
+     "first half",
+     "second half",
+     "extra time"
+    ],
+    "answer": 1,
+    "why": "الشوط الأول = first half"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "in",
+     "in",
+     "the",
+     "and",
+     "the",
+     "half",
+     "first",
+     "half.",
+     "scored",
+     "second",
+     "pressed"
+    ],
+    "answer": "We pressed in the first half and scored in the second half.",
+    "ar": "ضغطنا في الشوط الأول وسجلنا في التاني."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We pressed in the first half and scored in the second half.» — إيه اللي بيطلبه؟",
+    "options": [
+     "الشوط التاني",
+     "وقت إضافي",
+     "ضغطنا في الشوط الأول وسجلنا في التاني.",
+     "النتيجة كام؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ضغطنا في الشوط الأول وسجلنا في التاني."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «الشوط التاني» — تقول إيه في الملعب؟",
+    "options": [
+     "score",
+     "first half",
+     "extra time",
+     "second half"
+    ],
+    "answer": 3,
+    "why": "الشوط التاني = second half"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "injury time =؟",
+    "options": [
+     "وقت بدل ضايع",
+     "وقت إضافي",
+     "الشوط الأول"
+    ],
+    "answer": 0,
+    "why": "injury time."
+   },
+   {
+    "q": "«تعادل» =؟",
+    "options": [
+     "draw",
+     "score",
+     "kick-off"
+    ],
+    "answer": 0,
+    "why": "draw = تعادل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "score",
+     "back": "نتيجة"
+    },
+    {
+     "front": "first half",
+     "back": "الشوط الأول"
+    },
+    {
+     "front": "second half",
+     "back": "الشوط التاني"
+    },
+    {
+     "front": "extra time",
+     "back": "وقت إضافي"
+    },
+    {
+     "front": "injury time",
+     "back": "وقت بدل ضايع"
+    },
+    {
+     "front": "full time",
+     "back": "نهاية المباراة"
+    },
+    {
+     "front": "kick-off",
+     "back": "بداية المباراة"
+    },
+    {
+     "front": "draw",
+     "back": "تعادل"
+    }
+   ],
+   "prev": [
+    "U3-3-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: score, half, full time.",
+   "bullets": [
+    "نتيجة · شوط · نهاية"
+   ],
+   "examples": [
+    {
+     "e": "The score is two-one.",
+     "a": "النتيجة 2-1."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Kick-off is at eight.",
+    "a": "بداية المباراة الساعة 8."
+   }
+  ]
+ },
+ "U3-4-L02": {
+  "id": "U3-4-L02",
+  "titleEn": "Match events",
+  "goal": "توصف أحداث المباراة: goal, assist, foul, card.",
+  "minutes": 24,
+  "explain": [
+   "goal · assist · foul · yellow card · red card · penalty · free kick · corner.",
+   "الجمل: He scored from a corner. That was a foul. The referee gave a yellow card.",
+   "دي اللغة اللي هتشرح بيها أي مباراة."
+  ],
+  "words": [
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "pron": "جول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A great goal.",
+     "a": "هدف جميل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assist",
+    "ar": "صناعة هدف",
+    "pron": "أسِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He got an assist.",
+     "a": "عمل أسيست"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "foul",
+    "ar": "خطأ",
+    "pron": "فاول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "That was a foul.",
+     "a": "ده كان فاول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "yellow card",
+    "ar": "كارت أصفر",
+    "pron": "يلو كارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The referee gave a yellow card.",
+     "a": "الحكم أدى كارت أصفر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "red card",
+    "ar": "كارت أحمر",
+    "pron": "ريد كارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A red card.",
+     "a": "كارت أحمر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "penalty",
+    "ar": "ضربة جزاء",
+    "pron": "پينالتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A penalty for us.",
+     "a": "ضربة جزاء لينا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "free kick",
+    "ar": "ضربة حرة",
+    "pron": "فري كيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A free kick near the box.",
+     "a": "ضربة حرة قريب من المنطقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "corner",
+    "ar": "ضربة ركنية",
+    "pron": "كورنَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He scored from a corner.",
+     "a": "سجل من ركنية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "That was a mistake.",
+     "a": "ده كان غلط."
+    },
+    {
+     "e": "He got a warning.",
+     "a": "خد إنذار."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He scored from a corner and got an assist.",
+     "a": "سجل من ركنية وعمل أسيست."
+    },
+    {
+     "e": "The referee gave a penalty.",
+     "a": "الحكم أدى ضربة جزاء."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 أحداث مباراة بجمل",
+    "model": "He scored a goal. He got an assist. That was a foul. The referee gave a yellow card."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح آخر 5 دقايق",
+    "model": "There was a foul near the box. The referee gave a free kick. Then we scored from a corner."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «goal»؟",
+    "options": [
+     "هدف",
+     "صناعة هدف",
+     "خطأ",
+     "كارت أصفر"
+    ],
+    "answer": 0,
+    "why": "goal = هدف"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «صناعة هدف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "goal",
+     "assist",
+     "foul",
+     "yellow card"
+    ],
+    "answer": 1,
+    "why": "صناعة هدف = assist"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "an",
+     "and",
+     "got",
+     "from",
+     "scored",
+     "corner",
+     "assist."
+    ],
+    "answer": "He scored from a corner and got an assist.",
+    "ar": "سجل من ركنية وعمل أسيست."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He scored from a corner and got an assist.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خطأ",
+     "كارت أصفر",
+     "سجل من ركنية وعمل أسيست.",
+     "ده كان غلط."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: سجل من ركنية وعمل أسيست."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خطأ» — تقول إيه في الملعب؟",
+    "options": [
+     "goal",
+     "assist",
+     "yellow card",
+     "foul"
+    ],
+    "answer": 3,
+    "why": "خطأ = foul"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "assist =؟",
+    "options": [
+     "صناعة هدف",
+     "هدف",
+     "خطأ"
+    ],
+    "answer": 0,
+    "why": "assist = أسيست."
+   },
+   {
+    "q": "«ضربة جزاء» =؟",
+    "options": [
+     "penalty",
+     "corner",
+     "free kick"
+    ],
+    "answer": 0,
+    "why": "penalty."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "goal",
+     "back": "هدف"
+    },
+    {
+     "front": "assist",
+     "back": "صناعة هدف"
+    },
+    {
+     "front": "foul",
+     "back": "خطأ"
+    },
+    {
+     "front": "yellow card",
+     "back": "كارت أصفر"
+    },
+    {
+     "front": "red card",
+     "back": "كارت أحمر"
+    },
+    {
+     "front": "penalty",
+     "back": "ضربة جزاء"
+    },
+    {
+     "front": "free kick",
+     "back": "ضربة حرة"
+    },
+    {
+     "front": "corner",
+     "back": "ضربة ركنية"
+    }
+   ],
+   "prev": [
+    "U3-4-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: goal, foul, card.",
+   "bullets": [
+    "هدف · خطأ · كارت"
+   ],
+   "examples": [
+    {
+     "e": "He scored a goal.",
+     "a": "سجل هدف."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A free kick near the box.",
+    "a": "ضربة حرة قريب من المنطقة."
+   }
+  ]
+ },
+ "U3-4-L03": {
+  "id": "U3-4-L03",
+  "titleEn": "Comparatives",
+  "goal": "تقارن بين لاعبين أو فريقين: better, worse, more than.",
+  "minutes": 24,
+  "explain": [
+   "better (أحسن) · worse (أوحش) · faster (أسرع) · stronger (أقوى).",
+   "more than = أكتر من · less than = أقل من.",
+   "الجمل: They are better on the ball. We are stronger in the air."
+  ],
+  "words": [
+   {
+    "en": "better",
+    "ar": "أحسن",
+    "pron": "بيتَر",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "They are better on the ball.",
+     "a": "هم أحسن بالكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "worse",
+    "ar": "أوحش",
+    "pron": "وِرس",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "We were worse in the second half.",
+     "a": "كنا أوحش في الشوط التاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "faster",
+    "ar": "أسرع",
+    "pron": "فاستَر",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He is faster.",
+     "a": "هو أسرع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stronger",
+    "ar": "أقوى",
+    "pron": "سترونجَر",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "We are stronger in the air.",
+     "a": "إحنا أقوى في الهوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "more than",
+    "ar": "أكتر من",
+    "pron": "مور ذان",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "More possession than them.",
+     "a": "حيازة أكتر منهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "less than",
+    "ar": "أقل من",
+    "pron": "ليس ذان",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Less than forty percent.",
+     "a": "أقل من 40%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "the same as",
+    "ar": "زي",
+    "pron": "ذي سيم آز",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "The same as last week.",
+     "a": "زي الأسبوع اللي فات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "best",
+    "ar": "الأحسن",
+    "pron": "بيست",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "Our best player.",
+     "a": "أحسن لاعب عندنا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "المقارنة",
+   "body": "صفة قصيرة + er (faster) · صفة طويلة: more + صفة (more compact) · شواذ: good→better, bad→worse.",
+   "examples": [
+    {
+     "e": "He is faster than me.",
+     "a": "هو أسرع مني."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "This is better.",
+     "a": "ده أحسن."
+    },
+    {
+     "e": "It's cheaper than that one.",
+     "a": "ده أرخص من ده."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "They are better on the ball but we are stronger in the air.",
+     "a": "هم أحسن بالكورة بس إحنا أقوى في الهوا."
+    },
+    {
+     "e": "We had more possession than them.",
+     "a": "كان عندنا حيازة أكتر منهم."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 مقارنات",
+    "model": "They are better on the ball. We are stronger in the air. He is faster than their striker."
+   },
+   {
+    "type": "say",
+    "prompt": "قارن فريقين",
+    "model": "They are better on the ball, but we are stronger in the air and we press more."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «better»؟",
+    "options": [
+     "أحسن",
+     "أوحش",
+     "أسرع",
+     "أقوى"
+    ],
+    "answer": 0,
+    "why": "better = أحسن"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أوحش» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "better",
+     "worse",
+     "faster",
+     "stronger"
+    ],
+    "answer": 1,
+    "why": "أوحش = worse"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "we",
+     "in",
+     "are",
+     "the",
+     "but",
+     "are",
+     "the",
+     "They",
+     "ball",
+     "air.",
+     "better",
+     "stronger"
+    ],
+    "answer": "They are better on the ball but we are stronger in the air.",
+    "ar": "هم أحسن بالكورة بس إحنا أقوى في الهوا."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «They are better on the ball but we are stronger in the air.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أسرع",
+     "أقوى",
+     "هم أحسن بالكورة بس إحنا أقوى في الهوا.",
+     "ده أحسن."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هم أحسن بالكورة بس إحنا أقوى في الهوا."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أسرع» — تقول إيه في الملعب؟",
+    "options": [
+     "better",
+     "worse",
+     "stronger",
+     "faster"
+    ],
+    "answer": 3,
+    "why": "أسرع = faster"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "worse معناها؟",
+    "options": [
+     "أوحش",
+     "أحسن",
+     "أسرع"
+    ],
+    "answer": 0,
+    "why": "worse = أوحش."
+   },
+   {
+    "q": "«أقوى» =؟",
+    "options": [
+     "stronger",
+     "faster",
+     "better"
+    ],
+    "answer": 0,
+    "why": "stronger."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "better",
+     "back": "أحسن"
+    },
+    {
+     "front": "worse",
+     "back": "أوحش"
+    },
+    {
+     "front": "faster",
+     "back": "أسرع"
+    },
+    {
+     "front": "stronger",
+     "back": "أقوى"
+    },
+    {
+     "front": "more than",
+     "back": "أكتر من"
+    },
+    {
+     "front": "less than",
+     "back": "أقل من"
+    },
+    {
+     "front": "the same as",
+     "back": "زي"
+    },
+    {
+     "front": "best",
+     "back": "الأحسن"
+    }
+   ],
+   "prev": [
+    "U3-4-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: better, worse.",
+   "bullets": [
+    "أحسن · أوحش"
+   ],
+   "examples": [
+    {
+     "e": "This is better.",
+     "a": "ده أحسن."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Less than forty percent.",
+    "a": "أقل من 40%."
+   }
+  ]
+ },
+ "U3-4-L04": {
+  "id": "U3-4-L04",
+  "titleEn": "Basic match statistics",
+  "goal": "تقرأ وتشرح إحصاءات المباراة.",
+  "minutes": 24,
+  "explain": [
+   "possession · shots · shots on target · passes · pass accuracy · duels won.",
+   "الجمل: We had 55 percent possession. They had three shots on target.",
+   "الإحصاء بيدي كلام دقيق في التحليل."
+  ],
+  "words": [
+   {
+    "en": "possession",
+    "ar": "حيازة",
+    "pron": "پوزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "55 percent possession.",
+     "a": "حيازة 55%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shots",
+    "ar": "تسديدات",
+    "pron": "شوتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten shots.",
+     "a": "عشر تسديدات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shots on target",
+    "ar": "تسديدات على المرمى",
+    "pron": "شوتس أون تارجت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three shots on target.",
+     "a": "تلات تسديدات على المرمى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "passes",
+    "ar": "تمريرات",
+    "pron": "پاسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four hundred passes.",
+     "a": "400 تمريرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pass accuracy",
+    "ar": "دقة التمرير",
+    "pron": "پاس أكيورَسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Eighty percent pass accuracy.",
+     "a": "دقة تمرير 80%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "duels won",
+    "ar": "التحامات مكسوبة",
+    "pron": "ديوَلز وون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We won the duels.",
+     "a": "كسبنا التحامات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "percent",
+    "ar": "في المية",
+    "pron": "پِرسِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sixty percent.",
+     "a": "ستين في المية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "statistics",
+    "ar": "إحصاءات",
+    "pron": "ستاتيستِكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Look at the statistics.",
+     "a": "بص على الإحصاءات"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Twenty percent off.",
+     "a": "خصم 20%."
+    },
+    {
+     "e": "The numbers are clear.",
+     "a": "الأرقام واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We had 55 percent possession and 80 percent pass accuracy.",
+     "a": "كان عندنا حيازة 55% ودقة تمرير 80%."
+    },
+    {
+     "e": "They had three shots on target.",
+     "a": "كان عندهم 3 تسديدات على المرمى."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 إحصاءات",
+    "model": "We had 55 percent possession. Ten shots. Three shots on target. 80 percent pass accuracy."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الإحصاءات",
+    "model": "We had more possession, but they had more shots on target."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «possession»؟",
+    "options": [
+     "حيازة",
+     "تسديدات",
+     "تسديدات على المرمى",
+     "تمريرات"
+    ],
+    "answer": 0,
+    "why": "possession = حيازة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تسديدات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "possession",
+     "shots",
+     "shots on target",
+     "passes"
+    ],
+    "answer": 1,
+    "why": "تسديدات = shots"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "55",
+     "80",
+     "had",
+     "and",
+     "pass",
+     "percent",
+     "percent",
+     "accuracy.",
+     "possession"
+    ],
+    "answer": "We had 55 percent possession and 80 percent pass accuracy.",
+    "ar": "كان عندنا حيازة 55% ودقة تمرير 80%."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We had 55 percent possession and 80 percent pass accuracy.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تسديدات على المرمى",
+     "تمريرات",
+     "كان عندنا حيازة 55% ودقة تمرير 80%.",
+     "خصم 20%."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كان عندنا حيازة 55% ودقة تمرير 80%."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تسديدات على المرمى» — تقول إيه في الملعب؟",
+    "options": [
+     "possession",
+     "shots",
+     "passes",
+     "shots on target"
+    ],
+    "answer": 3,
+    "why": "تسديدات على المرمى = shots on target"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "possession =؟",
+    "options": [
+     "حيازة",
+     "تسديد",
+     "تمرير"
+    ],
+    "answer": 0,
+    "why": "possession = حيازة."
+   },
+   {
+    "q": "«على المرمى» =؟",
+    "options": [
+     "on target",
+     "off target",
+     "in the box"
+    ],
+    "answer": 0,
+    "why": "on target."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "possession",
+     "back": "حيازة"
+    },
+    {
+     "front": "shots",
+     "back": "تسديدات"
+    },
+    {
+     "front": "shots on target",
+     "back": "تسديدات على المرمى"
+    },
+    {
+     "front": "passes",
+     "back": "تمريرات"
+    },
+    {
+     "front": "pass accuracy",
+     "back": "دقة التمرير"
+    },
+    {
+     "front": "duels won",
+     "back": "التحامات مكسوبة"
+    },
+    {
+     "front": "percent",
+     "back": "في المية"
+    },
+    {
+     "front": "statistics",
+     "back": "إحصاءات"
+    }
+   ],
+   "prev": [
+    "U3-4-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: possession, shots, passes.",
+   "bullets": [
+    "حيازة · تسديدات · تمريرات"
+   ],
+   "examples": [
+    {
+     "e": "We had 55 percent possession.",
+     "a": "كان عندنا حيازة 55%."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Look at the statistics.",
+    "a": "بص على الإحصاءات."
+   }
+  ]
+ },
+ "U3-4-L05": {
+  "id": "U3-4-L05",
+  "titleEn": "Analysing a half in five sentences",
+  "goal": "تحلل شوط كامل في 5 جمل مرتبة.",
+  "minutes": 26,
+  "explain": [
+   "الترتيب: 1) النتيجة. 2) الحيازة. 3) نقطة قوة. 4) نقطة ضعف. 5) التعديل.",
+   "استخدم: In the first half…, We had…, Our problem was…, We need to…",
+   "دي مهارة المدرب اللي بيفهم المباراة."
+  ],
+  "words": [
+   {
+    "en": "analyse",
+    "ar": "يحلل",
+    "pron": "أنالايز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Let's analyse the half.",
+     "a": "خلينا نحلل الشوط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "problem",
+    "ar": "مشكلة",
+    "pron": "پروبلم",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Our problem was the left side.",
+     "a": "مشكلتنا كانت الناحية الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "need to",
+    "ar": "محتاج",
+    "pron": "نيد تو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We need to press earlier.",
+     "a": "محتاجين نضغط بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "chance",
+    "ar": "فرصة",
+    "pron": "تشانس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We had three chances.",
+     "a": "كان عندنا 3 فرص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weakness",
+    "ar": "نقطة ضعف",
+    "pron": "ويكنس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Their weakness is the right side.",
+     "a": "نقطة ضعفهم الناحية اليمين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "control",
+    "ar": "يتحكم",
+    "pron": "كونترول",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They control the middle.",
+     "a": "هم بيتحكموا في الوسط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Our problem was time.",
+     "a": "مشكلتنا كانت الوقت."
+    },
+    {
+     "e": "We need to start earlier.",
+     "a": "محتاجين نبدأ بدري."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "In the first half we had possession but no chances.",
+     "a": "في الشوط الأول كان عندنا حيازة بس من غير فرص."
+    },
+    {
+     "e": "We need to press earlier in the second half.",
+     "a": "محتاجين نضغط بدري في الشوط التاني."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "حلل شوط في 5 جمل",
+    "model": "In the first half the score was zero-zero. We had 60 percent possession. Our strong point was the right side. Our problem was the final pass. We need to shoot earlier."
+   },
+   {
+    "type": "say",
+    "prompt": "قول التحليل للفريق",
+    "model": "We had possession but no chances. Our problem was the final pass. We need to shoot earlier."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «analyse»؟",
+    "options": [
+     "يحلل",
+     "مشكلة",
+     "محتاج",
+     "فرصة"
+    ],
+    "answer": 0,
+    "why": "analyse = يحلل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مشكلة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "analyse",
+     "problem",
+     "need to",
+     "chance"
+    ],
+    "answer": 1,
+    "why": "مشكلة = problem"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "In",
+     "we",
+     "no",
+     "the",
+     "had",
+     "but",
+     "half",
+     "first",
+     "chances.",
+     "possession"
+    ],
+    "answer": "In the first half we had possession but no chances.",
+    "ar": "في الشوط الأول كان عندنا حيازة بس من غير فرص."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «In the first half we had possession but no chances.» — إيه اللي بيطلبه؟",
+    "options": [
+     "محتاج",
+     "فرصة",
+     "في الشوط الأول كان عندنا حيازة بس من غير فرص.",
+     "مشكلتنا كانت الوقت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في الشوط الأول كان عندنا حيازة بس من غير فرص."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «محتاج» — تقول إيه في الملعب؟",
+    "options": [
+     "analyse",
+     "problem",
+     "chance",
+     "need to"
+    ],
+    "answer": 3,
+    "why": "محتاج = need to"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "weakness =؟",
+    "options": [
+     "نقطة ضعف",
+     "نقطة قوة",
+     "فرصة"
+    ],
+    "answer": 0,
+    "why": "weakness = ضعف."
+   },
+   {
+    "q": "«محتاجين نضغط بدري» =؟",
+    "options": [
+     "We need to press earlier.",
+     "We need to press later.",
+     "We need to drop."
+    ],
+    "answer": 0,
+    "why": "need to press earlier."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "analyse",
+     "back": "يحلل"
+    },
+    {
+     "front": "problem",
+     "back": "مشكلة"
+    },
+    {
+     "front": "need to",
+     "back": "محتاج"
+    },
+    {
+     "front": "chance",
+     "back": "فرصة"
+    },
+    {
+     "front": "weakness",
+     "back": "نقطة ضعف"
+    },
+    {
+     "front": "control",
+     "back": "يتحكم"
+    }
+   ],
+   "prev": [
+    "U3-4-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: score, problem, need to.",
+   "bullets": [
+    "نتيجة · مشكلة · محتاج"
+   ],
+   "examples": [
+    {
+     "e": "We need to press earlier.",
+     "a": "محتاجين نضغط بدري."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "They control the middle.",
+    "a": "هم بيتحكموا في الوسط."
    }
   ]
  }
