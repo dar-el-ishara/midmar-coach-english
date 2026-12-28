@@ -65,9 +65,9 @@
       '<a class="card tight" href="#/pron" style="text-decoration:none;color:inherit"><b>النطق</b><div class="tiny">أخطاء العربي المتوقعة</div></a>' +
       '</div>';
     var AM0 = window.AUDIOMAP || { generated: 0 };
-    h += '<h2>عن الصوت</h2><div class="card tight"><div class="tiny">الصوت هنا «صوت المتصفح» (speechSynthesis) — <b>مش تسجيل بشري</b> ومش صوت مدرب حقيقي. ' +
-      (MCE.speech.supported ? 'المتصفح بيدعمه على الجهاز ده.' : 'المتصفح ده مش بيدعم الصوت، فالأزرار مش هتنطق.') +
-      ' خط الصوت جاهز بأدوار مختلفة (شرح المدرب · أوامر الملعب · لاعب · نطق الكلمات · عربي) وملفات صوت متولّدة: ' + (AM0.generated || 0) + '.</div>' +
+    h += '<h2>عن الصوت</h2><div class="card tight"><div class="tiny">الصوت <b>مولّد بالذكاء الاصطناعي</b> بخمسة أصوات (شرح المدرب · أوامر الملعب · لاعب صغير · نطق الكلمات · الشرح بالعربي) — <b>مش تسجيل بشري</b> ومش صوت مدرب حقيقي. ' +
+      ((AM0.generated || 0) > 0 ? 'ملفات الصوت المتولّدة: ' + AM0.generated + '. ' : 'لسه الملفات ما اتولّدتش، فالأزرار بتستخدم صوت المتصفح (speechSynthesis) مؤقتًا. ') +
+      (MCE.speech.supported ? '' : 'المتصفح ده مش بيدعم صوت المتصفح، فالأزرار هتشتغل لما ملفات الصوت تتولّد.') + '</div>' +
       '<a class="btn ghost small" href="#/audio" style="margin-top:8px">تفاصيل خط الصوت</a></div>';
     return h;
   };
@@ -390,8 +390,9 @@
         '<div class="tiny">' + esc(r.note || "") + ' · سرعة ' + esc(String(r.rate || 1)) + ' · الصوت المعتمد: ' + (r.voice ? '<span class="ltr">' + esc(r.voice) + '</span>' : "لسه ما اتعينش") + '</div></div>';
     }).join("");
     return '<h1>خط الصوت</h1>' +
-      '<div class="card"><b>الحالة: صوت المتصفح (خطة بديلة).</b>' +
-      '<div class="tiny">مفيش ملفات صوت متولّدة لحد الآن. الصوت اللي بتسمعه دلوقتي من المتصفح (speechSynthesis) — <b>مش تسجيل بشري</b>. لما الأصوات تتعتمد وتتولّد، التطبيق هيشغّل الملفات تلقائيًا ويرجع لصوت المتصفح بس لو الملف مش موجود.</div>' +
+      '<div class="card"><b>الصوت: مولّد بالذكاء الاصطناعي (Gemini TTS) — <u>مش تسجيل بشري</u>.</b>' +
+      '<div class="tiny">الأصوات الخمسة معتمدة من محمد (Charon · Orus · Leda · Erinome · Sadachbia) والشرح بالعربي بصوت Sadachbia. ' +
+      (AM.generated ? 'الملفات المتولّدة بتشتغل من التطبيق مباشرة، ولو ملف مش موجود التطبيق بيرجع لصوت المتصفح (speechSynthesis) لحد ما يتولّد.' : 'لسه مفيش ملفات صوت متولّدة، فالتطبيق بيشغّل صوت المتصفح (speechSynthesis) مؤقتًا — برضه مش تسجيل بشري.') + '</div>' +
       '<div class="kv"><span>نصوص في المانيفست</span><b>' + (AM.texts || 0) + '</b></div>' +
       '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + '</b></div></div>' +
       '<h2>الأدوار</h2><div class="card">' + roleRows + '</div>' +
