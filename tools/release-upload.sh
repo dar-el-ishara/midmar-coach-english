@@ -25,8 +25,20 @@ fi
 
 # الأسماء المرفوعة قبل كده
 curl -s -H "Authorization: token $TOKEN" "$API/releases/tags/$TAG" > /tmp/rel-tag.json
-existing=$(jq -r '.assets[]?.name' /tmp/rel-tag.json 2>/dev/null | sort)
 rel_id=$(jq -r '.id // empty' /tmp/rel-tag.json)
+# الأصول بتيجي مقسّمة صفحات (٣٠ في الصفحة) — لازم نلف على كل الصفحات
+existing=""
+page=1
+while : ; do
+  curl -s -H "Authorization: token $TOKEN" "$API/releases/$rel_id/assets?per_page=100&page=$page" > /tmp/rel-assets.json
+  n=$(jq 'length' /tmp/rel-assets.json 2>/dev/null || echo 0)
+  [ "$n" = "0" ] && break
+  existing="$existing$(jq -r '.[].name' /tmp/rel-assets.json)
+"
+  [ "$n" -lt 100 ] && break
+  page=$((page+1))
+done
+existing=$(printf '%s' "$existing" | sort)
 [ -n "$rel_id" ] || { echo "مش لاقي الـrelease $TAG" >&2; exit 1; }
 
 up=0; skip=0; fail=0
