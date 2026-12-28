@@ -10,12 +10,20 @@ W=$(mktemp -d)
 unzip -q "$ZIP" -d "$W"
 MAP=$(find "$W" -name "ingest-map.tsv" | head -1)
 [ -n "$MAP" ] || { echo "مفيش ingest-map.tsv جوه الـzip" >&2; exit 1; }
-# المسارات جوه الـzip ممكن تكون متداخلة — بنلاقي كل ملف باسمه
+# الخريطة ممكن تكون عمودين (key · path) أو أربعة (seq · voice · id · text)
 : > /tmp/mce-batch-map.tsv
-while IFS=$'\t' read -r key rel; do
-  [ -z "$key" ] && continue
-  f=$(find "$W" -type f -name "$(basename "$rel")" | head -1)
-  [ -n "$f" ] && printf '%s\t%s\n' "$key" "$f" >> /tmp/mce-batch-map.tsv
+ncols=$(head -1 "$MAP" | awk -F'\t' '{print NF}')
+while IFS=$'\t' read -r f1 f2 f3 f4; do
+  [ -z "$f1" ] && continue
+  if [ "$ncols" -ge 3 ] && printf '%s' "$f3" | grep -qE '^[0-9a-f]{12}$'; then
+    key="$f3"; seq="$f1"
+    file=$(find "$W" -type f -name "${seq}.mp3" -o -type f -name "${seq}.wav" | head -1)
+    [ -z "$file" ] && file=$(find "$W" -type f -name "mce-*${seq}*.mp3" | head -1)
+  else
+    key="$f1"; rel="$f2"
+    file=$(find "$W" -type f -name "$(basename "$rel")" | head -1)
+  fi
+  [ -n "$file" ] && printf '%s\t%s\n' "$key" "$file" >> /tmp/mce-batch-map.tsv
 done < "$MAP"
 echo "بنود في الخريطة: $(wc -l < /tmp/mce-batch-map.tsv)"
 
