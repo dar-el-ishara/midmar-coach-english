@@ -231,7 +231,7 @@ const HOSTING = {};
   if (!fs.existsSync(hp)) return;
   fs.readFileSync(hp, "utf8").split("\n").filter(Boolean).forEach((ln) => {
     const c = ln.split("\t");
-    if (c[0] && c[1]) HOSTING[c[0]] = c[1];
+    if (c[0] && c[1] && !HOSTING[c[0]]) HOSTING[c[0]] = c[1];   /* أول سطر بيكسب: السجل بيتملى من مصدر الحقيقة */
   });
 })();
 const REPO_SLUG = "dar-el-ishara/midmar-coach-english";

@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T10:10:08.931Z",
+ "generated_at": "2026-12-28T10:14:04.215Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -67,27 +67,27 @@
   "6": "دروس الاستماع الـ٣٠ (حوار) — بتتجمّع ملف واحد لكل درس"
  },
  "counts": {
-  "entries": 9992,
+  "entries": 10256,
   "byRole": {
-   "coach": 4434,
-   "pron": 3334,
-   "arabic": 1716,
-   "pitch": 477,
+   "coach": 4564,
+   "pron": 3380,
+   "arabic": 1783,
+   "pitch": 498,
    "player": 31
   },
   "byTier": {
-   "1": 1493,
-   "2": 6122,
+   "1": 1539,
+   "2": 6340,
    "3": 1814,
    "4": 96,
    "6": 467
   },
-  "chars": 343223,
-  "estimatedBytes": 205933800,
+  "chars": 365537,
+  "estimatedBytes": 219322200,
   "byHold": {
-   "ready": 9992
+   "ready": 10256
   },
-  "ready": 9992
+  "ready": 10256
  },
  "entries": [
   {
@@ -24558,7 +24558,7 @@
    "tier": 2,
    "text": "It hurts when I run.",
    "file": "audio/coach/497a9de9aaa3.mp3",
-   "n": 4,
+   "n": 5,
    "where": "U2-4-L05"
   },
   {
@@ -35682,7 +35682,7 @@
    "tier": 2,
    "text": "The session was cancelled.",
    "file": "audio/coach/be893fa0fe75.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U4-1-L04"
   },
   {
@@ -35853,7 +35853,7 @@
    "tier": 1,
    "text": "although",
    "file": "audio/pron/b4efe13e4c6c.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-1-L05"
   },
   {
@@ -36024,7 +36024,7 @@
    "tier": 2,
    "text": "According to the article, pressing is collective.",
    "file": "audio/coach/81d70c7204a3.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U4-1-L06"
   },
   {
@@ -36096,7 +36096,7 @@
    "tier": 2,
    "text": "Write a short summary.",
    "file": "audio/coach/dd0d69359350.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U4-1-L06"
   },
   {
@@ -36289,11 +36289,11 @@
    "where": "U4-1-L07"
   },
   {
-   "id": "350f618a8d16",
+   "id": "9b87fecd7327",
    "role": "coach",
    "tier": 2,
-   "text": "Weekly report. This week the under-14 team worked on build-up play and pressing. Two sessions were delivered and one match was played. The outcome was positive: we won two-one and the players were more compact. One issue was the pitch, so the last session was moved indoors. Next steps: finishing and set pieces. The plan for next week is attached. Mohamed Ali, coach.",
-   "file": "audio/coach/350f618a8d16.mp3",
+   "text": "Weekly report — under-12 group, week 12. We had three sessions this week: Monday, Tuesday and Thursday, sixty minutes each. Attendance was good: eighteen of twenty players trained on Monday, sixteen on Tuesday and seventeen on Thursday. The focus was passing under pressure. In the Monday session we used a four-versus-two rondo in a ten-by-ten area; by Thursday the players kept the ball for six passes before losing it, up from three passes on Monday. The main problem is the first touch when the ball arrives fast: seven of the ten turnovers in Thursday's practice came from a heavy first touch. Next week we will start every session with a five-minute first-touch wall drill, and I will film the Thursday practice so the players can see their own touches. I will also speak to the two players who missed Thursday, because both of them are starters for the Friday match.",
+   "file": "audio/coach/9b87fecd7327.mp3",
    "n": 1,
    "where": "U4-1-L07"
   },
@@ -37158,7 +37158,7 @@
    "tier": 2,
    "text": "Compactness wins second balls.",
    "file": "audio/coach/9cd49d423d64.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U4-2-L03"
   },
   {
@@ -39039,7 +39039,7 @@
    "tier": 2,
    "text": "Saturday is match day.",
    "file": "audio/coach/559e0a5c55a7.mp3",
-   "n": 4,
+   "n": 3,
    "where": "U4-3-L05"
   },
   {
@@ -41172,7 +41172,7 @@
    "tier": 2,
    "text": "Your score is seventy percent.",
    "file": "audio/coach/56a52b3989ff.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-4-L10"
   },
   {
@@ -41496,7 +41496,7 @@
    "tier": 2,
    "text": "To sum up, we change the shape.",
    "file": "audio/coach/a4f07d246722.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-5-L02"
   },
   {
@@ -42855,7 +42855,7 @@
    "tier": 2,
    "text": "We must stay compact.",
    "file": "audio/coach/e38a58138099.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U4-6-L02"
   },
   {
@@ -43579,11 +43579,11 @@
    "where": "U4-6-L07"
   },
   {
-   "id": "07976a54e336",
+   "id": "adad91969747",
    "role": "coach",
    "tier": 2,
-   "text": "Agenda: last match, injuries, next week's plan. Decisions: press higher, reduce load, two new drills. Tasks: physio updates the injury list, assistant prepares set pieces. Deadline: Monday.",
-   "file": "audio/coach/07976a54e336.mp3",
+   "text": "Training plan for the next two weeks — under-14 group. The objective is to improve the first touch under pressure, because we lost the ball 24 times in the last two matches in the middle third. We will train three times a week, ninety minutes each. Every session starts with a ten-minute rondo in a twelve-by-twelve area with two touches maximum, then a positional game with a rule that the first touch must take the ball away from the pressing player. On Friday we will play an eleven-versus-eleven practice match and count the turnovers in the middle third. The measure of success is simple: turnovers in the middle third below fifteen per match, and first touches that keep the ball within one meter above 70 percent. The main risk is that the players focus on the rule and stop playing forward, so the coach will reward forward passes in every drill. I will review the numbers after the second week and change the area size if the success rate stays below 50 percent.",
+   "file": "audio/coach/adad91969747.mp3",
    "n": 1,
    "where": "U4-6-L07"
   },
@@ -43854,7 +43854,7 @@
    "tier": 2,
    "text": "My main problem is listening.",
    "file": "audio/coach/7d0284dad90e.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U4-6-L10"
   },
   {
@@ -43928,6 +43928,852 @@
    "file": "audio/coach/1bf1b035cc58.mp3",
    "n": 1,
    "where": "U4-6-L10"
+  },
+  {
+   "id": "74ceff38a5fa",
+   "role": "pron",
+   "tier": 1,
+   "text": "if we had pressed",
+   "file": "audio/pron/74ceff38a5fa.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "01d037ac86e3",
+   "role": "coach",
+   "tier": 2,
+   "text": "If we had pressed higher, we would have won the ball.",
+   "file": "audio/coach/01d037ac86e3.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "02fd693f1126",
+   "role": "pron",
+   "tier": 1,
+   "text": "we would have scored",
+   "file": "audio/pron/02fd693f1126.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "0ca649f588d5",
+   "role": "coach",
+   "tier": 2,
+   "text": "We would have scored from that cross.",
+   "file": "audio/coach/0ca649f588d5.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "0838dfb65986",
+   "role": "pron",
+   "tier": 1,
+   "text": "we would not have conceded",
+   "file": "audio/pron/0838dfb65986.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "4bb5c994a640",
+   "role": "coach",
+   "tier": 2,
+   "text": "We would not have conceded from the switch.",
+   "file": "audio/coach/4bb5c994a640.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "2f46732e5eba",
+   "role": "pron",
+   "tier": 1,
+   "text": "if he had held the line",
+   "file": "audio/pron/2f46732e5eba.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "26eeb55707db",
+   "role": "coach",
+   "tier": 2,
+   "text": "If he had held the line, the runner would have been offside.",
+   "file": "audio/coach/26eeb55707db.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "035d801202ce",
+   "role": "pron",
+   "tier": 1,
+   "text": "in hindsight",
+   "file": "audio/pron/035d801202ce.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "69658b6b01c3",
+   "role": "coach",
+   "tier": 2,
+   "text": "In hindsight, the line was too high.",
+   "file": "audio/coach/69658b6b01c3.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "7a18946f1e07",
+   "role": "pron",
+   "tier": 1,
+   "text": "the turning point",
+   "file": "audio/pron/7a18946f1e07.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "1f84588ed02f",
+   "role": "coach",
+   "tier": 2,
+   "text": "The turning point was the substitution.",
+   "file": "audio/coach/1f84588ed02f.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "9ea5211d5ac0",
+   "role": "coach",
+   "tier": 2,
+   "text": "If I had left earlier, I would have caught the train.",
+   "file": "audio/coach/9ea5211d5ac0.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "3150243724d2",
+   "role": "coach",
+   "tier": 2,
+   "text": "In hindsight, I should have checked the time.",
+   "file": "audio/coach/3150243724d2.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "8fdb0e142410",
+   "role": "pitch",
+   "tier": 2,
+   "text": "If we had closed the far side, we would not have conceded.",
+   "file": "audio/pitch/8fdb0e142410.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "7276afd28ae1",
+   "role": "pitch",
+   "tier": 2,
+   "text": "If he had held the line, the runner would have been offside.",
+   "file": "audio/pitch/7276afd28ae1.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "97c1252fde69",
+   "role": "pitch",
+   "tier": 2,
+   "text": "If the midfielder had dropped five meters, the space would have closed.",
+   "file": "audio/pitch/97c1252fde69.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "461ca3f26aec",
+   "role": "coach",
+   "tier": 2,
+   "text": "We would have scored if the cross had been earlier.",
+   "file": "audio/coach/461ca3f26aec.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "8866ee39dc4f",
+   "role": "pitch",
+   "tier": 2,
+   "text": "If I had made the change at half-time, we would have kept the shape.",
+   "file": "audio/pitch/8866ee39dc4f.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "f10994733c10",
+   "role": "pitch",
+   "tier": 2,
+   "text": "In hindsight, we should have trained the far-side switch twice.",
+   "file": "audio/pitch/f10994733c10.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "e88b5979a146",
+   "role": "coach",
+   "tier": 2,
+   "text": "If we had pressed together after the break, we would have kept the ball higher. If the left-back had arrived two seconds earlier, they would not have crossed from the far side. If we had scored the penalty, the game would have been different. In hindsight, the turning point was the substitution in the fifty-fifth minute, when we lost the player in front of the back four.",
+   "file": "audio/coach/e88b5979a146.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "29ecb0e21ffa",
+   "role": "coach",
+   "tier": 2,
+   "text": "If we had closed the far side, we would not have conceded. In hindsight, the turning point was the substitution.",
+   "file": "audio/coach/29ecb0e21ffa.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "7a1786a8496e",
+   "role": "coach",
+   "tier": 2,
+   "text": "If the pass had been earlier, we would have scored.",
+   "file": "audio/coach/7a1786a8496e.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "4d8c18384396",
+   "role": "coach",
+   "tier": 2,
+   "text": "If we had pressed, we would have scored.",
+   "file": "audio/coach/4d8c18384396.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "90734301b491",
+   "role": "pron",
+   "tier": 1,
+   "text": "was scored",
+   "file": "audio/pron/90734301b491.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "2147ca102d47",
+   "role": "coach",
+   "tier": 2,
+   "text": "The first goal was scored from a cut-back.",
+   "file": "audio/coach/2147ca102d47.mp3",
+   "n": 2,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "6c16013597c2",
+   "role": "pron",
+   "tier": 1,
+   "text": "were beaten",
+   "file": "audio/pron/6c16013597c2.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "58a7fed81ad1",
+   "role": "coach",
+   "tier": 2,
+   "text": "They were beaten in the last ten minutes.",
+   "file": "audio/coach/58a7fed81ad1.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "253d564661db",
+   "role": "pron",
+   "tier": 1,
+   "text": "was ruled out",
+   "file": "audio/pron/253d564661db.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "8620d7baf29f",
+   "role": "coach",
+   "tier": 2,
+   "text": "The goal was ruled out for offside.",
+   "file": "audio/coach/8620d7baf29f.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "1bbcbacd14fd",
+   "role": "pron",
+   "tier": 1,
+   "text": "was awarded",
+   "file": "audio/pron/1bbcbacd14fd.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "fb75983aba2f",
+   "role": "coach",
+   "tier": 2,
+   "text": "A penalty was awarded after the foul.",
+   "file": "audio/coach/fb75983aba2f.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "0a1bfce95130",
+   "role": "pron",
+   "tier": 1,
+   "text": "was substituted",
+   "file": "audio/pron/0a1bfce95130.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "aa7a50fae642",
+   "role": "coach",
+   "tier": 2,
+   "text": "He was substituted at half-time.",
+   "file": "audio/coach/aa7a50fae642.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "f20599cbc094",
+   "role": "pron",
+   "tier": 1,
+   "text": "had been warned",
+   "file": "audio/pron/f20599cbc094.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "f8ceb4ea1d74",
+   "role": "coach",
+   "tier": 2,
+   "text": "The bench had been warned twice.",
+   "file": "audio/coach/f8ceb4ea1d74.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "e947e888cfba",
+   "role": "coach",
+   "tier": 2,
+   "text": "The report was sent this morning.",
+   "file": "audio/coach/e947e888cfba.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "ed74b59d84d0",
+   "role": "coach",
+   "tier": 2,
+   "text": "The second goal was ruled out for offside.",
+   "file": "audio/coach/ed74b59d84d0.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "1342185f7ea3",
+   "role": "coach",
+   "tier": 2,
+   "text": "A penalty was awarded in the seventy-eighth minute.",
+   "file": "audio/coach/1342185f7ea3.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "2fe01e10580b",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Two players were substituted at half-time.",
+   "file": "audio/pitch/2fe01e10580b.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "25835d742845",
+   "role": "coach",
+   "tier": 2,
+   "text": "We were beaten by two set pieces.",
+   "file": "audio/coach/25835d742845.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "41819270e284",
+   "role": "coach",
+   "tier": 2,
+   "text": "The area had been warned about the switch before the goal.",
+   "file": "audio/coach/41819270e284.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "a5a1113a0d47",
+   "role": "coach",
+   "tier": 2,
+   "text": "The first goal was scored from a cut-back after a far-side switch. The second was ruled out for offside. A penalty was awarded in the seventy-eighth minute and was converted by our captain. Two players were substituted at half-time. The team had been warned about the switch twice before the goal, so the mistake was repeated.",
+   "file": "audio/coach/a5a1113a0d47.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "52949720bb01",
+   "role": "coach",
+   "tier": 2,
+   "text": "The first goal was scored from a cut-back. A penalty was awarded in the seventy-eighth minute. Two players were substituted at half-time.",
+   "file": "audio/coach/52949720bb01.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "a8fb3b73996c",
+   "role": "coach",
+   "tier": 2,
+   "text": "The meeting was moved to Thursday.",
+   "file": "audio/coach/a8fb3b73996c.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "a28d51f14bbb",
+   "role": "coach",
+   "tier": 2,
+   "text": "The goal was scored early.",
+   "file": "audio/coach/a28d51f14bbb.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "014682c855ff",
+   "role": "pron",
+   "tier": 1,
+   "text": "he told us to",
+   "file": "audio/pron/014682c855ff.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "6bc2ca110b9a",
+   "role": "coach",
+   "tier": 2,
+   "text": "He told us to hold the line.",
+   "file": "audio/coach/6bc2ca110b9a.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "ed3e336f4537",
+   "role": "pron",
+   "tier": 1,
+   "text": "he said that",
+   "file": "audio/pron/ed3e336f4537.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "77635604cd1f",
+   "role": "coach",
+   "tier": 2,
+   "text": "He said that the line was too high.",
+   "file": "audio/coach/77635604cd1f.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "591352030c09",
+   "role": "pron",
+   "tier": 1,
+   "text": "he asked if",
+   "file": "audio/pron/591352030c09.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "bea0da6974a8",
+   "role": "coach",
+   "tier": 2,
+   "text": "He asked if we were ready.",
+   "file": "audio/coach/bea0da6974a8.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "7f53ef5c6b30",
+   "role": "pron",
+   "tier": 1,
+   "text": "he warned us",
+   "file": "audio/pron/7f53ef5c6b30.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "3d15eb22d621",
+   "role": "coach",
+   "tier": 2,
+   "text": "He warned us about the switch.",
+   "file": "audio/coach/3d15eb22d621.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "5568a4e97c0d",
+   "role": "pron",
+   "tier": 1,
+   "text": "he explained that",
+   "file": "audio/pron/5568a4e97c0d.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "75e1277fef4e",
+   "role": "coach",
+   "tier": 2,
+   "text": "He explained that the press started late.",
+   "file": "audio/coach/75e1277fef4e.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "3a1356cb432c",
+   "role": "pron",
+   "tier": 1,
+   "text": "he denied",
+   "file": "audio/pron/3a1356cb432c.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "89842869b408",
+   "role": "coach",
+   "tier": 2,
+   "text": "He denied that the plan had changed.",
+   "file": "audio/coach/89842869b408.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "b84f1725a17d",
+   "role": "coach",
+   "tier": 2,
+   "text": "He told me to wait.",
+   "file": "audio/coach/b84f1725a17d.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "95f91850ff2d",
+   "role": "coach",
+   "tier": 2,
+   "text": "She asked if I was free.",
+   "file": "audio/coach/95f91850ff2d.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "9613de0df07d",
+   "role": "coach",
+   "tier": 2,
+   "text": "He told us to hold the line and stay compact.",
+   "file": "audio/coach/9613de0df07d.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "fa0634eed39a",
+   "role": "coach",
+   "tier": 2,
+   "text": "He said that the far side was arriving late.",
+   "file": "audio/coach/fa0634eed39a.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "77b770f62dba",
+   "role": "coach",
+   "tier": 2,
+   "text": "He asked if we were ready for the second half.",
+   "file": "audio/coach/77b770f62dba.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "1c4a24a8c6af",
+   "role": "coach",
+   "tier": 2,
+   "text": "He warned us that they would switch play early.",
+   "file": "audio/coach/1c4a24a8c6af.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "62dfe93c5ef9",
+   "role": "coach",
+   "tier": 2,
+   "text": "He explained that the press started five meters too deep.",
+   "file": "audio/coach/62dfe93c5ef9.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "99dfb618514b",
+   "role": "coach",
+   "tier": 2,
+   "text": "He denied that he had changed the shape.",
+   "file": "audio/coach/99dfb618514b.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "6629e5a6249e",
+   "role": "coach",
+   "tier": 2,
+   "text": "At half-time the coach told us to hold the line and stay compact. He said that the far side was arriving late and he asked if we were ready to press together. He warned us that they would switch play early. He explained that the press had started five meters too deep. He denied that he had changed the shape, and he told the midfield to drop five meters.",
+   "file": "audio/coach/6629e5a6249e.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "3c2a2aefbbfa",
+   "role": "coach",
+   "tier": 2,
+   "text": "The coach told us to hold the line. He said the far side was arriving late, and he warned us about the switch.",
+   "file": "audio/coach/3c2a2aefbbfa.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "ca54c5c91551",
+   "role": "coach",
+   "tier": 2,
+   "text": "He said that the session was cancelled.",
+   "file": "audio/coach/ca54c5c91551.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "e959bb216e31",
+   "role": "coach",
+   "tier": 2,
+   "text": "He told us to press.",
+   "file": "audio/coach/e959bb216e31.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "e3387e83b0f7",
+   "role": "pron",
+   "tier": 1,
+   "text": "Ali, who joined in 2023,",
+   "file": "audio/pron/e3387e83b0f7.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "6b0c3895f52c",
+   "role": "coach",
+   "tier": 2,
+   "text": "Ali, who joined in 2023, starts on the left.",
+   "file": "audio/coach/6b0c3895f52c.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "a068e8a08632",
+   "role": "pron",
+   "tier": 1,
+   "text": "the match, which we won,",
+   "file": "audio/pron/a068e8a08632.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "72841d8745ae",
+   "role": "coach",
+   "tier": 2,
+   "text": "The match, which we won, was the turning point.",
+   "file": "audio/coach/72841d8745ae.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "4cec44068cc0",
+   "role": "pron",
+   "tier": 1,
+   "text": "whose contract ends in June",
+   "file": "audio/pron/4cec44068cc0.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "0e3c75e0573a",
+   "role": "coach",
+   "tier": 2,
+   "text": "The defender, whose contract ends in June, wants to stay.",
+   "file": "audio/coach/0e3c75e0573a.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "90e3f3834b96",
+   "role": "pron",
+   "tier": 1,
+   "text": "the academy, where he trained,",
+   "file": "audio/pron/90e3f3834b96.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "bec6ebdb7f21",
+   "role": "coach",
+   "tier": 2,
+   "text": "The academy, where he trained, has a new pitch.",
+   "file": "audio/coach/bec6ebdb7f21.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "8d4d66833711",
+   "role": "pron",
+   "tier": 1,
+   "text": "in which we pressed high",
+   "file": "audio/pron/8d4d66833711.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "2f6d0e2c9ae4",
+   "role": "coach",
+   "tier": 2,
+   "text": "The half in which we pressed high was the best.",
+   "file": "audio/coach/2f6d0e2c9ae4.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "37d08b59b20e",
+   "role": "pron",
+   "tier": 1,
+   "text": "all of whom are under sixteen",
+   "file": "audio/pron/37d08b59b20e.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "890154a4a01a",
+   "role": "coach",
+   "tier": 2,
+   "text": "The squad, all of whom are under sixteen, trains twice a day.",
+   "file": "audio/coach/890154a4a01a.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "c31857a42bca",
+   "role": "coach",
+   "tier": 2,
+   "text": "My brother, who lives in Cairo, is a coach.",
+   "file": "audio/coach/c31857a42bca.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "1e33643aa0fa",
+   "role": "coach",
+   "tier": 2,
+   "text": "The course, which starts in May, is online.",
+   "file": "audio/coach/1e33643aa0fa.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "345616619ca9",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Ali, who joined in 2023, starts on the left.",
+   "file": "audio/pitch/345616619ca9.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "6b8ef4f7e978",
+   "role": "coach",
+   "tier": 2,
+   "text": "The second half, in which we pressed high, was our best period.",
+   "file": "audio/coach/6b8ef4f7e978.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "34b1f6142d08",
+   "role": "coach",
+   "tier": 2,
+   "text": "The keeper, whose distribution is excellent, starts every match.",
+   "file": "audio/coach/34b1f6142d08.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "5ad39c59f75f",
+   "role": "coach",
+   "tier": 2,
+   "text": "The academy, where he trained for three years, has four pitches.",
+   "file": "audio/coach/5ad39c59f75f.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "703858f464db",
+   "role": "coach",
+   "tier": 2,
+   "text": "The two wingers, both of whom are left-footed, swap sides.",
+   "file": "audio/coach/703858f464db.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "9a1cccea80d0",
+   "role": "coach",
+   "tier": 2,
+   "text": "The match, which we won in the last minute, changed the table.",
+   "file": "audio/coach/9a1cccea80d0.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "66f5af6be1bf",
+   "role": "coach",
+   "tier": 2,
+   "text": "Ali, who joined in 2023, starts on the left side of the back four. His strongest period is the second half, in which he wins most of his duels. The keeper, whose distribution is excellent, covers the space behind him. The academy, where Ali trained for three years, plays on four pitches. The two wingers, both of whom are left-footed, swap sides every fifteen minutes.",
+   "file": "audio/coach/66f5af6be1bf.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "224bec521f34",
+   "role": "coach",
+   "tier": 2,
+   "text": "Ali, who joined in 2023, starts on the left. The second half, in which we pressed high, was our best period.",
+   "file": "audio/coach/224bec521f34.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "558a39d378d6",
+   "role": "coach",
+   "tier": 2,
+   "text": "The club, which was founded in 1990, has a new academy.",
+   "file": "audio/coach/558a39d378d6.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "ea1e73572a32",
+   "role": "coach",
+   "tier": 2,
+   "text": "Ali, who is sixteen, plays left.",
+   "file": "audio/coach/ea1e73572a32.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
   },
   {
    "id": "1c2d005e688e",
@@ -44115,7 +44961,7 @@
    "tier": 2,
    "text": "The impact is that the group waits.",
    "file": "audio/coach/bddddfaf204c.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-1-L02"
   },
   {
@@ -44295,7 +45141,7 @@
    "tier": 2,
    "text": "Leadership is about trust.",
    "file": "audio/coach/76c664998adb.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U5-1-L03"
   },
   {
@@ -44574,7 +45420,7 @@
    "tier": 2,
    "text": "We need a reset.",
    "file": "audio/coach/9a113b61a63c.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U5-1-L04"
   },
   {
@@ -45906,7 +46752,7 @@
    "tier": 1,
    "text": "whereas",
    "file": "audio/pron/bbf236d1aeed.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-2-L04"
   },
   {
@@ -45951,7 +46797,7 @@
    "tier": 2,
    "text": "He is slightly better at passing.",
    "file": "audio/coach/2c2f84c7fbde.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-2-L04"
   },
   {
@@ -46675,11 +47521,11 @@
    "where": "U5-2-L08"
   },
   {
-   "id": "86f2b7c21087",
+   "id": "d7aed67d4ab0",
    "role": "coach",
    "tier": 2,
-   "text": "Summary: a right-back with strong physical qualities and high potential. Technical: his first touch is reliable and his crossing is consistent. Tactical: positioning is average and he is occasionally late to cover. Physical: endurance is high and he completed ninety minutes in eight matches. Mental: focus is good but he reacts to provocation. Evidence: eight matches and video review. Recommendations: extra positioning work, weaker-foot practice twice a week, and a review in two months.",
-   "file": "audio/coach/86f2b7c21087.mp3",
+   "text": "Player report — Ali Hassan, center-back, under-16 group, season 2026/27. Ali is sixteen and has been with the academy for three years. He plays on the left side of a back four and has also covered left-back in two matches this season. Profile: right-footed, 178 cm, calm in possession and comfortable stepping into midfield with the ball.\n\nStrengths. His first strength is defensive positioning: in the last five matches he made 11 interceptions, more than any other defender in the group. His second strength is his range of passing. He completed 84 percent of his forward passes and switched play to the right side nine times in the last two matches, which is exactly what the team needs against a compact block.\n\nWeaknesses. The first weakness is aerial duels. He won four of nine aerial duels this month, and two of the five he lost led directly to shots. The second weakness is recovery speed when the line is high: in the match against Nasr he was beaten twice in behind, and both times he was three meters behind the runner when the pass was played.\n\nMatch evidence. Against Nasr he was excellent on the ball, with 62 passes and only four lost, but he was exposed twice in behind. Against Ahly he won most of his duels but his distribution was slow under pressure and he played six back passes to the keeper in the first half.\n\nDevelopment plan. For the next six weeks he will do two things: a ten-minute heading program after every session, and a weekly video review of his body shape when the ball travels behind him. Success will be measured by three numbers: aerial duels won above 60 percent, no more than one ball played in behind per match, and forward pass accuracy above 85 percent.",
+   "file": "audio/coach/d7aed67d4ab0.mp3",
    "n": 1,
    "where": "U5-2-L08"
   },
@@ -46882,11 +47728,11 @@
    "where": "U5-2-L10"
   },
   {
-   "id": "5821322a0f9d",
+   "id": "14859c64b990",
    "role": "coach",
    "tier": 2,
-   "text": "Clip one: he wins the second ball, pressing 4. Clip two: he is late to cover, positioning 2. Clip three: he crosses accurately, technical 4. Overall: a reliable defender who needs positioning work. Recommendation: cover drills twice a week.",
-   "file": "audio/coach/5821322a0f9d.mp3",
+   "text": "Clip card 1 · minute 12 · right half-space · he steps in front of the midfielder and wins the second ball · possession kept, no shot · pressing 4.\nClip card 2 · minute 31 · own box, far post · he arrives two meters late to cover the runner · the runner gets a free header · positioning 2.\nClip card 3 · minute 58 · left wing · he crosses first time with the weak foot · the cross finds the striker · technical 4.\nClip card 4 (empty slot for your own clip) · minute — · zone — · action — · outcome — · score —.\nOverall: a reliable defender whose positioning needs work.\nRecommendation: cover drills twice a week for four weeks, and one video review of the two late covers.",
+   "file": "audio/coach/14859c64b990.mp3",
    "n": 1,
    "where": "U5-2-L10"
   },
@@ -47350,11 +48196,11 @@
    "where": "U5-3-L03"
   },
   {
-   "id": "cc517691ca7e",
+   "id": "8e0c6b5f7848",
    "role": "coach",
    "tier": 2,
-   "text": "At the start of the clip he is in the left half-space. When the ball travels to the winger, he steps up too early. The outcome was a chance for them. The alternative was to hold the line. We will train this movement twice a week.",
-   "file": "audio/coach/cc517691ca7e.mp3",
+   "text": "Clip card · minute 0 to 8 seconds · left half-space, level with the last defender · the ball travels to the winger and he steps up too early · the line breaks and they create a chance · decision 2.\nThe five sentences you must produce: (1) where he is at the start, (2) when the ball travels, (3) what he does, (4) the outcome, (5) the alternative. The card gives you all five; the video only confirms them.\nAlternative: hold the line and stay goal-side of the runner.",
+   "file": "audio/coach/8e0c6b5f7848.mp3",
    "n": 1,
    "where": "U5-3-L03"
   },
@@ -48025,11 +48871,11 @@
    "where": "U5-3-L08"
   },
   {
-   "id": "2e70218a70d9",
+   "id": "775b65171534",
    "role": "coach",
    "tier": 2,
-   "text": "Context: a cup match against a compact opponent. In possession we were patient and used the width well. We made fourteen progressive passes but only three shots on target. Out of possession we pressed late and lost the second ball. The evidence is in two clips from the second half. Numbers: xG 1.2, PPDA 9.4, possession 58 percent. Conclusion: the plan worked until the last twenty minutes. Recommendations: earlier pressing, better cover behind the press, and more shooting practice.",
-   "file": "audio/coach/2e70218a70d9.mp3",
+   "text": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines.",
+   "file": "audio/coach/775b65171534.mp3",
    "n": 1,
    "where": "U5-3-L08"
   },
@@ -50694,7 +51540,7 @@
    "tier": 2,
    "text": "Give a score for each area.",
    "file": "audio/coach/43fd1e18936d.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-5-L10"
   },
   {
@@ -50734,11 +51580,11 @@
    "where": "U5-5-L10"
   },
   {
-   "id": "d67774915763",
+   "id": "ea1374f97343",
    "role": "coach",
    "tier": 2,
-   "text": "Clip one: he claims a cross under pressure, box 4. Clip two: his pass goes out, distribution 2. Clip three: he saves one-v-one, decisions 4. Evidence: three clips from two matches. Recommendation: distribution under pressure twice a week.",
-   "file": "audio/coach/d67774915763.mp3",
+   "text": "Clip card 1 · minute 22 · six-yard box · he claims a cross under pressure with two players around him · clean catch, no rebound · box 4.\nClip card 2 · minute 40 · own half · his pass under pressure goes straight out of play · possession lost · distribution 2.\nClip card 3 · minute 71 · one-v-one, edge of the box · he stays big and saves with the left foot · no goal · decisions 4.\nEvidence: three clips from two matches.\nRecommendation: distribution under pressure twice a week, and one-v-one repetition once a week.",
+   "file": "audio/coach/ea1374f97343.mp3",
    "n": 1,
    "where": "U5-5-L10"
   },
@@ -51171,7 +52017,7 @@
    "tier": 2,
    "text": "Data changed our planning.",
    "file": "audio/coach/47ffc4814098.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-6-L04"
   },
   {
@@ -51315,7 +52161,7 @@
    "tier": 2,
    "text": "My goal is to work abroad.",
    "file": "audio/coach/62d70e6d5516.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U5-6-L05"
   },
   {
@@ -51760,11 +52606,11 @@
    "where": "U5-6-L08"
   },
   {
-   "id": "6e5d55df5dd7",
+   "id": "a969f10bc84f",
    "role": "coach",
    "tier": 2,
-   "text": "1. Session plan: clear objective and progression. 2. Player report: four criteria with evidence. 3. Opponent analysis: shape, strengths, plan. 4. Match report: result, turning point, next steps. 5. Formal letter: correct structure and polite request.",
-   "file": "audio/coach/6e5d55df5dd7.mp3",
+   "text": "Graduation project — five documents, each with a length, a structure and four criteria.\n1. Session plan (300 words): objective, group, equipment, three progressions, coaching points, measurement. Criteria: one measurable objective, progression from simple to complex, coaching points in command sentences, a way to measure success.\n2. Player report (300 words): profile, two strengths with numbers, two weaknesses with numbers, match evidence, six-week plan. Criteria: every judgment has evidence, numbers are consistent, the plan is measurable, the language is professional.\n3. Opponent analysis (400 words): shape, build-up, pressing, set pieces, our plan. Criteria: formation named, three patterns with evidence, one plan per pattern, risks named.\n4. Match report (350 words): context, numbers, three phases, turning point, next steps. Criteria: numbers match the narrative, the turning point is identified, actions for next week, no unsupported claims.\n5. Formal letter (150 words): to a club or a federation, a polite request, a clear ask, a deadline, contact details. Criteria: correct formal structure, one clear request, a deadline, polite closing.\nTotal: about 1,500 words. Each document is scored 1 to 4 on its four criteria, and the project passes at an average of 3 with no criterion below 2.",
+   "file": "audio/coach/a969f10bc84f.mp3",
    "n": 1,
    "where": "U5-6-L08"
   },
@@ -51859,11 +52705,11 @@
    "where": "U5-6-L09"
   },
   {
-   "id": "3bf6736db6bf",
+   "id": "3d705377887b",
    "role": "coach",
    "tier": 2,
-   "text": "Context: a league match against a direct rival. In possession we used width and made sixteen progressive passes, but only four shots on target. Out of possession we pressed in the first line and won the second ball eleven times. Numbers: xG 1.4, PPDA 8.1, possession 54 percent. The turning point was the substitution after sixty minutes. Conclusion: the plan worked, but finishing needs work. Recommendations: shooting practice twice a week and earlier pressing triggers.",
-   "file": "audio/coach/3bf6736db6bf.mp3",
+   "text": "Performance analysis — first team, cup match, away, final score 0-2.\n\nContext. We played a mid-table team on a narrow pitch in wet conditions. The coach asked for a compact 4-4-2 block and quick transitions. We trained for that shape twice in the week before the match.\n\nNumbers. We had 46 percent possession, nine shots, two on target, and an expected goals value of 0.7. The opponent had fourteen shots, six on target and an expected goals value of 1.8. Our PPDA was 12.4, which means we did not press high at all. We made only three progressive passes into the final third in the whole first half.\n\nAnalysis. The block was compact in the middle but late on the sides. Both goals came from the same pattern: the opponent switched play to the far full-back, our wide midfielder arrived two seconds late, and the cross came in before our center-backs had set their line. On the ball we were slow: the first pass after a recovery went backwards eleven times out of eighteen, which allowed the opponent to reorganize and press again.\n\nDecision. At half-time we changed the wide midfielder on the left and asked the striker to hold the ball longer. The change improved possession but did not create chances, because the support behind the striker was still twenty meters away and the wide players stayed too wide to combine in the half-spaces.\n\nEvaluation. The plan was correct for the conditions but the execution failed in two measurable places: the delay in closing the far side, and the lack of a forward pass after recovery. Neither is a motivation problem; both are training problems, and both can be measured in the next session.\n\nNext steps. First, a wide-side pressing drill with a two-second rule: the wide midfielder must be within three meters of the full-back when the switch arrives. Second, a transition drill with a rule that the first pass after a recovery must go forward unless the forward pass is blocked. Third, a video review with the two goals and the eleven backward first passes. We will measure the same three numbers in the next match: PPDA below nine, progressive passes above eight in the first half, and no goal conceded from a far-side switch.",
+   "file": "audio/coach/3d705377887b.mp3",
    "n": 1,
    "where": "U5-6-L09"
   },
@@ -52001,6 +52847,816 @@
    "file": "audio/coach/ae998d395f2b.mp3",
    "n": 1,
    "where": "U5-6-L10"
+  },
+  {
+   "id": "a7d48f00874a",
+   "role": "pron",
+   "tier": 1,
+   "text": "we should have closed",
+   "file": "audio/pron/a7d48f00874a.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "8c6967d713b5",
+   "role": "coach",
+   "tier": 2,
+   "text": "We should have closed the far side.",
+   "file": "audio/coach/8c6967d713b5.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "dcd0d527761c",
+   "role": "pron",
+   "tier": 1,
+   "text": "he could have scored",
+   "file": "audio/pron/dcd0d527761c.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "63cbb5d708fd",
+   "role": "coach",
+   "tier": 2,
+   "text": "He could have scored from the cut-back.",
+   "file": "audio/coach/63cbb5d708fd.mp3",
+   "n": 2,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "a258ada66edd",
+   "role": "pron",
+   "tier": 1,
+   "text": "they might have won",
+   "file": "audio/pron/a258ada66edd.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "d89b442551f9",
+   "role": "coach",
+   "tier": 2,
+   "text": "They might have won with a second striker.",
+   "file": "audio/coach/d89b442551f9.mp3",
+   "n": 2,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "031a10c9996f",
+   "role": "pron",
+   "tier": 1,
+   "text": "it must have been",
+   "file": "audio/pron/031a10c9996f.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "33edcc6c1daa",
+   "role": "coach",
+   "tier": 2,
+   "text": "It must have been a penalty.",
+   "file": "audio/coach/33edcc6c1daa.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "778bcc34c069",
+   "role": "pron",
+   "tier": 1,
+   "text": "we needn't have trained",
+   "file": "audio/pron/778bcc34c069.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "e5aaddcefada",
+   "role": "coach",
+   "tier": 2,
+   "text": "We needn't have trained set pieces for two hours.",
+   "file": "audio/coach/e5aaddcefada.mp3",
+   "n": 2,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "761cf4c5a972",
+   "role": "pron",
+   "tier": 1,
+   "text": "we didn't need to change",
+   "file": "audio/pron/761cf4c5a972.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "b6b49b8aa5a0",
+   "role": "coach",
+   "tier": 2,
+   "text": "We didn't need to change the shape.",
+   "file": "audio/coach/b6b49b8aa5a0.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "0aadded0f28a",
+   "role": "coach",
+   "tier": 2,
+   "text": "I should have checked the address.",
+   "file": "audio/coach/0aadded0f28a.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "92819f76a8a7",
+   "role": "coach",
+   "tier": 2,
+   "text": "You needn't have waited.",
+   "file": "audio/coach/92819f76a8a7.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "428a3ca4d50c",
+   "role": "coach",
+   "tier": 2,
+   "text": "We should have closed the far side earlier.",
+   "file": "audio/coach/428a3ca4d50c.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "6390c2236609",
+   "role": "coach",
+   "tier": 2,
+   "text": "It must have been a penalty, the contact was clear.",
+   "file": "audio/coach/6390c2236609.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "9bd91a77443f",
+   "role": "coach",
+   "tier": 2,
+   "text": "We didn't need to change the shape, we needed to press together.",
+   "file": "audio/coach/9bd91a77443f.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "2145e2d1b38b",
+   "role": "coach",
+   "tier": 2,
+   "text": "We should have closed the far side earlier, because both goals came from that switch. He could have scored from the cut-back in the twelfth minute. It must have been a penalty, the contact was clear. They might have won with a second striker. We needn't have trained set pieces for two hours, and we didn't need to change the shape, only the distance between the lines.",
+   "file": "audio/coach/2145e2d1b38b.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "f109eddb7641",
+   "role": "coach",
+   "tier": 2,
+   "text": "We should have closed the far side earlier. He could have scored from the cut-back. We didn't need to change the shape.",
+   "file": "audio/coach/f109eddb7641.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "746339fa9d4b",
+   "role": "coach",
+   "tier": 2,
+   "text": "I could have arrived earlier.",
+   "file": "audio/coach/746339fa9d4b.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "eb4f3364d8af",
+   "role": "coach",
+   "tier": 2,
+   "text": "We should have pressed.",
+   "file": "audio/coach/eb4f3364d8af.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "e11228703517",
+   "role": "pron",
+   "tier": 1,
+   "text": "Not once did we",
+   "file": "audio/pron/e11228703517.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "eb4732e4e939",
+   "role": "coach",
+   "tier": 2,
+   "text": "Not once did we press together.",
+   "file": "audio/coach/eb4732e4e939.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "aedf0f111d89",
+   "role": "pron",
+   "tier": 1,
+   "text": "Never have I seen",
+   "file": "audio/pron/aedf0f111d89.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "7d88235f3a24",
+   "role": "coach",
+   "tier": 2,
+   "text": "Never have I seen a line so high.",
+   "file": "audio/coach/7d88235f3a24.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "57e359182885",
+   "role": "pron",
+   "tier": 1,
+   "text": "Rarely do we",
+   "file": "audio/pron/57e359182885.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "23bcddc4e633",
+   "role": "coach",
+   "tier": 2,
+   "text": "Rarely do we lose the second ball.",
+   "file": "audio/coach/23bcddc4e633.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "5de8337bb1ec",
+   "role": "pron",
+   "tier": 1,
+   "text": "Hardly had we scored when",
+   "file": "audio/pron/5de8337bb1ec.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "6d29f86d56a2",
+   "role": "coach",
+   "tier": 2,
+   "text": "Hardly had we scored when they equalised.",
+   "file": "audio/coach/6d29f86d56a2.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "c89014d62288",
+   "role": "pron",
+   "tier": 1,
+   "text": "No sooner had we scored than",
+   "file": "audio/pron/c89014d62288.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "bc0390b8704f",
+   "role": "coach",
+   "tier": 2,
+   "text": "No sooner had we scored than they equalised.",
+   "file": "audio/coach/bc0390b8704f.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "7b5ad079a46f",
+   "role": "pron",
+   "tier": 1,
+   "text": "Little did we know",
+   "file": "audio/pron/7b5ad079a46f.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "5f122dab8721",
+   "role": "coach",
+   "tier": 2,
+   "text": "Little did we know the line was broken.",
+   "file": "audio/coach/5f122dab8721.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "0270030d6f84",
+   "role": "coach",
+   "tier": 2,
+   "text": "Never have I seen a session like that.",
+   "file": "audio/coach/0270030d6f84.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "ec2fe705c55a",
+   "role": "coach",
+   "tier": 2,
+   "text": "Rarely do I finish before six.",
+   "file": "audio/coach/ec2fe705c55a.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "a689772bf4f5",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Not once did we press together in the second half.",
+   "file": "audio/pitch/a689772bf4f5.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "49528edd8a4b",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Never have I seen a defensive line so high.",
+   "file": "audio/pitch/49528edd8a4b.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "a549bae58dfe",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Rarely do we lose the second ball at home.",
+   "file": "audio/pitch/a549bae58dfe.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "0cd0e7876043",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Hardly had we scored when they equalised from the switch.",
+   "file": "audio/pitch/0cd0e7876043.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "0618ac296d1c",
+   "role": "pitch",
+   "tier": 2,
+   "text": "No sooner had we changed shape than they scored.",
+   "file": "audio/pitch/0618ac296d1c.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "29a1b35e27d3",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Little did we know the runner was already behind the line.",
+   "file": "audio/pitch/29a1b35e27d3.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "191f8840cf88",
+   "role": "coach",
+   "tier": 2,
+   "text": "Not once did we press together in the second half. Never have I seen a defensive line so high against a team that switches play. Hardly had we scored when they equalised from the far side. No sooner had we changed shape than they scored again. Rarely do we lose the second ball at home, so this was unusual. Little did we know the runner was already behind the line.",
+   "file": "audio/coach/191f8840cf88.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "1061bd20c56d",
+   "role": "coach",
+   "tier": 2,
+   "text": "Not once did we press together. Never have I seen a line so high. Hardly had we scored when they equalised.",
+   "file": "audio/coach/1061bd20c56d.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "d8b0ab33f344",
+   "role": "coach",
+   "tier": 2,
+   "text": "Rarely do we train on Sunday.",
+   "file": "audio/coach/d8b0ab33f344.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "9f12384e1896",
+   "role": "coach",
+   "tier": 2,
+   "text": "Never have I seen this.",
+   "file": "audio/coach/9f12384e1896.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "9e438c8739bc",
+   "role": "pron",
+   "tier": 1,
+   "text": "what we lacked was",
+   "file": "audio/pron/9e438c8739bc.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "f59c0f2ced02",
+   "role": "coach",
+   "tier": 2,
+   "text": "What we lacked was a forward pass.",
+   "file": "audio/coach/f59c0f2ced02.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "6602fe7618ed",
+   "role": "pron",
+   "tier": 1,
+   "text": "it was the press that",
+   "file": "audio/pron/6602fe7618ed.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "410e4bb93d33",
+   "role": "coach",
+   "tier": 2,
+   "text": "It was the press that changed the game.",
+   "file": "audio/coach/410e4bb93d33.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "20df4d2a68b8",
+   "role": "pron",
+   "tier": 1,
+   "text": "the reason we lost was",
+   "file": "audio/pron/20df4d2a68b8.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "7c479f371fb9",
+   "role": "coach",
+   "tier": 2,
+   "text": "The reason we lost was the far side.",
+   "file": "audio/coach/7c479f371fb9.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "c2906d7eb089",
+   "role": "pron",
+   "tier": 1,
+   "text": "all we needed was",
+   "file": "audio/pron/c2906d7eb089.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "1a95a769fcad",
+   "role": "coach",
+   "tier": 2,
+   "text": "All we needed was one more pass.",
+   "file": "audio/coach/1a95a769fcad.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "44cf21fb865b",
+   "role": "pron",
+   "tier": 1,
+   "text": "it is in midfield that",
+   "file": "audio/pron/44cf21fb865b.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "11ac4a90fc6c",
+   "role": "coach",
+   "tier": 2,
+   "text": "It is in midfield that we lose the second ball.",
+   "file": "audio/coach/11ac4a90fc6c.mp3",
+   "n": 2,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "121b4af87339",
+   "role": "pron",
+   "tier": 1,
+   "text": "what matters is",
+   "file": "audio/pron/121b4af87339.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "0c8cdda56dcb",
+   "role": "coach",
+   "tier": 2,
+   "text": "What matters is the next match.",
+   "file": "audio/coach/0c8cdda56dcb.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "e3b133ee89af",
+   "role": "coach",
+   "tier": 2,
+   "text": "What I need is more time.",
+   "file": "audio/coach/e3b133ee89af.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "3ca6e8532021",
+   "role": "coach",
+   "tier": 2,
+   "text": "It was the travel that tired us.",
+   "file": "audio/coach/3ca6e8532021.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "280b828523d6",
+   "role": "pitch",
+   "tier": 2,
+   "text": "What we lacked was a forward pass after recovery.",
+   "file": "audio/pitch/280b828523d6.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "8609e3279f21",
+   "role": "coach",
+   "tier": 2,
+   "text": "It was the press that changed the game in the first half.",
+   "file": "audio/coach/8609e3279f21.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "2734e9067a84",
+   "role": "coach",
+   "tier": 2,
+   "text": "The reason we lost was the far side, not the midfield.",
+   "file": "audio/coach/2734e9067a84.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "06ecf481727c",
+   "role": "pitch",
+   "tier": 2,
+   "text": "All we needed was one more pass in the final third.",
+   "file": "audio/pitch/06ecf481727c.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "965a9293ae5f",
+   "role": "pitch",
+   "tier": 2,
+   "text": "What matters is the next match, not this result.",
+   "file": "audio/pitch/965a9293ae5f.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "02304092725a",
+   "role": "coach",
+   "tier": 2,
+   "text": "What we lacked was a forward pass after recovery, because eleven of eighteen first passes went backwards. It was the far-side switch that changed the game, not the midfield. The reason we lost was the two seconds of delay on the far side. All we needed was one more pass in the final third. It is in midfield that we lose the second ball. What matters now is the next match.",
+   "file": "audio/coach/02304092725a.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "f3e6888806f7",
+   "role": "coach",
+   "tier": 2,
+   "text": "What we lacked was a forward pass after recovery. It was the far-side switch that changed the game. What matters now is the next match.",
+   "file": "audio/coach/f3e6888806f7.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "96f595162fc6",
+   "role": "coach",
+   "tier": 2,
+   "text": "It was the second half that decided it.",
+   "file": "audio/coach/96f595162fc6.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "9436b9cf9e6c",
+   "role": "coach",
+   "tier": 2,
+   "text": "What we need is rest.",
+   "file": "audio/coach/9436b9cf9e6c.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "d86cc1d47510",
+   "role": "coach",
+   "tier": 2,
+   "text": "Although we pressed well, we lost the second ball.",
+   "file": "audio/coach/d86cc1d47510.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "33e9720cfb29",
+   "role": "pron",
+   "tier": 1,
+   "text": "even though",
+   "file": "audio/pron/33e9720cfb29.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "e32c566f035a",
+   "role": "coach",
+   "tier": 2,
+   "text": "Even though we scored early, we sat deep.",
+   "file": "audio/coach/e32c566f035a.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "d3dbe5fbe623",
+   "role": "pron",
+   "tier": 1,
+   "text": "despite",
+   "file": "audio/pron/d3dbe5fbe623.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "861559802574",
+   "role": "coach",
+   "tier": 2,
+   "text": "Despite the pressure, we lost the ball.",
+   "file": "audio/coach/861559802574.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "959d5cd4baf0",
+   "role": "pron",
+   "tier": 1,
+   "text": "in spite of",
+   "file": "audio/pron/959d5cd4baf0.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "2d399170993e",
+   "role": "coach",
+   "tier": 2,
+   "text": "In spite of the result, the performance was good.",
+   "file": "audio/coach/2d399170993e.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "48a5b63c2f26",
+   "role": "coach",
+   "tier": 2,
+   "text": "We pressed high, whereas they sat deep.",
+   "file": "audio/coach/48a5b63c2f26.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "f615e59b1be6",
+   "role": "pron",
+   "tier": 1,
+   "text": "while",
+   "file": "audio/pron/f615e59b1be6.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "57299c669553",
+   "role": "coach",
+   "tier": 2,
+   "text": "While we had more possession, they had more shots.",
+   "file": "audio/coach/57299c669553.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "df03a4a8267c",
+   "role": "coach",
+   "tier": 2,
+   "text": "Although I was tired, I finished the report.",
+   "file": "audio/coach/df03a4a8267c.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "22c6742c7a38",
+   "role": "coach",
+   "tier": 2,
+   "text": "Despite the rain, we trained.",
+   "file": "audio/coach/22c6742c7a38.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "973f9eccd8ff",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Although we pressed well, we lost the second ball.",
+   "file": "audio/pitch/973f9eccd8ff.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "5487d152327f",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Even though we scored early, we sat too deep.",
+   "file": "audio/pitch/5487d152327f.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "be1d5660cbca",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Despite the pressure, our first pass went backwards.",
+   "file": "audio/pitch/be1d5660cbca.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "6a19c3b31e31",
+   "role": "pitch",
+   "tier": 2,
+   "text": "In spite of the result, the performance was good.",
+   "file": "audio/pitch/6a19c3b31e31.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "e0416f8bfb86",
+   "role": "coach",
+   "tier": 2,
+   "text": "We pressed high in the first half, whereas they sat deep.",
+   "file": "audio/coach/e0416f8bfb86.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "4223583eae40",
+   "role": "pitch",
+   "tier": 2,
+   "text": "While we had more possession, they had more shots on target.",
+   "file": "audio/pitch/4223583eae40.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "9ed3f9d0cc70",
+   "role": "coach",
+   "tier": 2,
+   "text": "Although we pressed well in the first half, we lost the second ball nine times. Even though we scored early, we sat too deep after the break. Despite the pressure, our first pass went backwards eleven times. In spite of the result, the performance was better than last week. We pressed high, whereas they sat deep and waited for the switch. While we had more possession, they had more shots on target.",
+   "file": "audio/coach/9ed3f9d0cc70.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "289b8285caba",
+   "role": "coach",
+   "tier": 2,
+   "text": "Although we pressed well, we lost the second ball. Despite the result, the performance was better. While we had more possession, they had more shots.",
+   "file": "audio/coach/289b8285caba.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "48a88cdf18e6",
+   "role": "coach",
+   "tier": 2,
+   "text": "Despite the rain, the session went ahead.",
+   "file": "audio/coach/48a88cdf18e6.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "dc1d564ad446",
+   "role": "coach",
+   "tier": 2,
+   "text": "Although we lost, we improved.",
+   "file": "audio/coach/dc1d564ad446.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
   },
   {
    "id": "3d021a04022b",
@@ -65656,6 +67312,321 @@
    "where": "U4-6-L10"
   },
   {
+   "id": "040834f6c54f",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تستخدم الشرطية التالتة تشرح قرار غلط في مباراة خلصت.",
+   "file": "audio/arabic/040834f6c54f.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "441cc55f2b3e",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: If + had + التصريف التالت, would have + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
+   "file": "audio/arabic/441cc55f2b3e.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "73d5209d3a4b",
+   "role": "arabic",
+   "tier": 2,
+   "text": "المعنى: مباراة خلصت وخلاص، فالجملة بتقول اللي كان يحصل لو القرار كان مختلف. مفيش تغيير للمستقبل هنا.",
+   "file": "audio/arabic/73d5209d3a4b.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "937fc38df047",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الفرق عن الشرطية التانية: التانية خيال في الحاضر (If we pressed higher, we would win more balls)، والتالتة ماضي مستحيل يتغير.",
+   "file": "audio/arabic/937fc38df047.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "d3b2b0c067b8",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الغلط الشائع: «If we would have pressed» غلط. الجزء اللي بعد if بياخد had بس، وwould have بتيجي في الجزء التاني.",
+   "file": "audio/arabic/d3b2b0c067b8.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "ed533e62ef23",
+   "role": "arabic",
+   "tier": 2,
+   "text": "في التقرير: جملة شرطية واحدة بأرقام أقوى من خمس جمل وصف، لأنها تربط القرار بالنتيجة.",
+   "file": "audio/arabic/ed533e62ef23.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "7bc1799df0d1",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أجزاء: if + had, would have, النتيجة.",
+   "file": "audio/arabic/7bc1799df0d1.mp3",
+   "n": 1,
+   "where": "U4-7-L01"
+  },
+  {
+   "id": "2365f20f2d03",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تكتب تقرير مباراة بالمبني للمجهول بدل ما تكرر «هم عملوا».",
+   "file": "audio/arabic/2365f20f2d03.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "1cc4c9bdb595",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: was/were + التصريف التالت. المثال: The goal was scored from a cut-back.",
+   "file": "audio/arabic/1cc4c9bdb595.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "6da859cb5cf4",
+   "role": "arabic",
+   "tier": 2,
+   "text": "ليه بنستخدمه: في التقرير الحدث أهم من اللي عمله. «اتسجل هدف» أهم من «الجناح سجل».",
+   "file": "audio/arabic/6da859cb5cf4.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "37a73568b943",
+   "role": "arabic",
+   "tier": 2,
+   "text": "لو الفاعل مهم، بنجيبه بـ by: The substitution was made by the assistant coach.",
+   "file": "audio/arabic/37a73568b943.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "49a5cb0f53fc",
+   "role": "arabic",
+   "tier": 2,
+   "text": "التصريف التالت بييجي من الفعل: score → scored، rule out → ruled out، beat → beaten، hold → held.",
+   "file": "audio/arabic/49a5cb0f53fc.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "de0657a26e4a",
+   "role": "arabic",
+   "tier": 2,
+   "text": "المبني للمجهول في التقرير بيخلي النص هادي ورسمي، وده اللي بيفرق بين تقرير مدرب وتقرير مشجع.",
+   "file": "audio/arabic/de0657a26e4a.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "e1efba5a468e",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أجزاء: was + فعل تالت + النتيجة.",
+   "file": "audio/arabic/e1efba5a468e.mp3",
+   "n": 1,
+   "where": "U4-7-L02"
+  },
+  {
+   "id": "023b57b5331e",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تنقل تعليمات المدرب للاعبين أو للإدارة من غير ما تغير معناها.",
+   "file": "audio/arabic/023b57b5331e.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "df440ade7b45",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: said + (that) + جملة، أو told + الشخص + to + فعل. المثال: He told us to hold the line.",
+   "file": "audio/arabic/df440ade7b45.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "454afcbdeddc",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الزمن بيرجع خطوة: is → was، will → would، can → could، have → had. المثال: He said the line was too high.",
+   "file": "audio/arabic/454afcbdeddc.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "928de35dd70c",
+   "role": "arabic",
+   "tier": 2,
+   "text": "السؤال بيتحول لـ asked if: He asked if we were ready. مفيش علامة سؤال بعدها.",
+   "file": "audio/arabic/928de35dd70c.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "818d9d2e8fe0",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الفرق المهم: say مش بياخد شخص (He said that…)، وtell لازم ياخد شخص (He told us to…).",
+   "file": "audio/arabic/818d9d2e8fe0.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "8857f3a888f7",
+   "role": "arabic",
+   "tier": 2,
+   "text": "في الملعب: النقل الصح بيمنع اللاعبين من إنهم يفهموا التعليم بشكل مختلف، وده أهم من الشكل النحوي نفسه.",
+   "file": "audio/arabic/8857f3a888f7.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "7a9a3259df75",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أشكال: told us to",
+   "file": "audio/arabic/7a9a3259df75.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "4e81ee56bb14",
+   "role": "coach",
+   "tier": 2,
+   "text": "said that",
+   "file": "audio/coach/4e81ee56bb14.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "159efb6dbf54",
+   "role": "coach",
+   "tier": 2,
+   "text": "asked if.",
+   "file": "audio/coach/159efb6dbf54.mp3",
+   "n": 1,
+   "where": "U4-7-L03"
+  },
+  {
+   "id": "97ee6e5672e3",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تضيف معلومة عن لاعب أو مباراة جوه تقرير من غير ما تقطع الكلام.",
+   "file": "audio/arabic/97ee6e5672e3.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "fb29700573a9",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: اسم + , + who/which/whose/where + معلومة + , + باقي الجملة. المثال: Ali, who joined in 2023, starts on the left.",
+   "file": "audio/arabic/fb29700573a9.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "fd0b9e47cb8f",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الفاصلة هي الفرق كله: المعلومة الإضافية مش محتاجة لتحديد الاسم، فلو شلتها الجملة تفضل مفهومة.",
+   "file": "audio/arabic/fd0b9e47cb8f.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "425665c3ac8a",
+   "role": "arabic",
+   "tier": 2,
+   "text": "who للناس",
+   "file": "audio/arabic/425665c3ac8a.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "3e54e4d1190c",
+   "role": "arabic",
+   "tier": 2,
+   "text": "which للأشياء",
+   "file": "audio/arabic/3e54e4d1190c.mp3",
+   "n": 2,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "c0ec121eea1a",
+   "role": "arabic",
+   "tier": 2,
+   "text": "whose للملكية",
+   "file": "audio/arabic/c0ec121eea1a.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "ea7cedb5744a",
+   "role": "arabic",
+   "tier": 2,
+   "text": "where للمكان",
+   "file": "audio/arabic/ea7cedb5744a.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "bb86e5e90962",
+   "role": "arabic",
+   "tier": 2,
+   "text": "in which للطريقة.",
+   "file": "audio/arabic/bb86e5e90962.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "638b8569b4ff",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الغلط الشائع: ممنوع that بعد فاصلة. «Ali, that joined in 2023» غلط.",
+   "file": "audio/arabic/638b8569b4ff.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "9074a1bcf1e7",
+   "role": "arabic",
+   "tier": 2,
+   "text": "في تقرير اللاعب: الجملة دي بتخليك تحط معلومة في سطر واحد بدل ما تعمل سطر جديد ليها.",
+   "file": "audio/arabic/9074a1bcf1e7.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "a0455b59fbe0",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أدوات: who للناس",
+   "file": "audio/arabic/a0455b59fbe0.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
+   "id": "09096ba164d0",
+   "role": "arabic",
+   "tier": 2,
+   "text": "whose للملكية.",
+   "file": "audio/arabic/09096ba164d0.mp3",
+   "n": 1,
+   "where": "U4-7-L04"
+  },
+  {
    "id": "1466b0c907ea",
    "role": "arabic",
    "tier": 2,
@@ -68624,6 +70595,411 @@
    "file": "audio/arabic/36ee711b5866.mp3",
    "n": 1,
    "where": "U5-6-L10"
+  },
+  {
+   "id": "cd81a5e0d763",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تحكم على قرار في مباراة خلصت بـ should have و could have و must have.",
+   "file": "audio/arabic/cd81a5e0d763.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "15d2d8edbd24",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: modal + have + التصريف التالت. المثال: We should have closed the far side.",
+   "file": "audio/arabic/15d2d8edbd24.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "cab4728757bb",
+   "role": "coach",
+   "tier": 2,
+   "text": "should have",
+   "file": "audio/coach/cab4728757bb.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "861526f1c58e",
+   "role": "arabic",
+   "tier": 2,
+   "text": "كان لازم، وده اللي ماعملناهوش. could have",
+   "file": "audio/arabic/861526f1c58e.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "51e1333bea8a",
+   "role": "arabic",
+   "tier": 2,
+   "text": "كان ممكن. might have",
+   "file": "audio/arabic/51e1333bea8a.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "c58331549fe2",
+   "role": "arabic",
+   "tier": 2,
+   "text": "كان يمكن. must have",
+   "file": "audio/arabic/c58331549fe2.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "9b5e976b0693",
+   "role": "arabic",
+   "tier": 2,
+   "text": "أكيد حصل.",
+   "file": "audio/arabic/9b5e976b0693.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "68f6674720b8",
+   "role": "coach",
+   "tier": 2,
+   "text": "needn't have",
+   "file": "audio/coach/68f6674720b8.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "562f3d386839",
+   "role": "arabic",
+   "tier": 2,
+   "text": "عملناه وماكانش له لازمة. وده مختلف عن didn't need to اللي معناها مكانش محتاج أصلًا.",
+   "file": "audio/arabic/562f3d386839.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "be91bf872357",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الفرق عن الشرطية التالتة: الشرطية بتقول «لو»، وperfect modals بتحكم على الفعل نفسه من غير شرط.",
+   "file": "audio/arabic/be91bf872357.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "f18508070ba8",
+   "role": "arabic",
+   "tier": 2,
+   "text": "في التحليل: الجملة دي بتخلي الحكم مبني على دليل، لأنها بتذكر الفعل اللي كان مفروض يحصل.",
+   "file": "audio/arabic/f18508070ba8.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "d782153ec46b",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أدوات: should have",
+   "file": "audio/arabic/d782153ec46b.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "97039b538be3",
+   "role": "coach",
+   "tier": 2,
+   "text": "could have",
+   "file": "audio/coach/97039b538be3.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "be4488aa2f8f",
+   "role": "coach",
+   "tier": 2,
+   "text": "must have.",
+   "file": "audio/coach/be4488aa2f8f.mp3",
+   "n": 1,
+   "where": "U5-7-L01"
+  },
+  {
+   "id": "e83d0a57c83f",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تبدأ جملة بنفي قوي وتقلب ترتيب الفعل والضمير، زي تحليل احترافي.",
+   "file": "audio/arabic/e83d0a57c83f.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "14c4eaef8c62",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: أداة نفي في الأول + فعل مساعد + الفاعل + الفعل الأساسي. المثال: Not once did we press together.",
+   "file": "audio/arabic/14c4eaef8c62.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "7a9ba21c9395",
+   "role": "arabic",
+   "tier": 2,
+   "text": "بعد Never",
+   "file": "audio/arabic/7a9ba21c9395.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "da0385cda441",
+   "role": "coach",
+   "tier": 2,
+   "text": "Rarely",
+   "file": "audio/coach/da0385cda441.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "ef8fb74cfe39",
+   "role": "coach",
+   "tier": 2,
+   "text": "Seldom",
+   "file": "audio/coach/ef8fb74cfe39.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "6ce94dd38a97",
+   "role": "coach",
+   "tier": 2,
+   "text": "Not once",
+   "file": "audio/coach/6ce94dd38a97.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "77317dd5e892",
+   "role": "arabic",
+   "tier": 2,
+   "text": "Little بنقلب الفعل المساعد: Never have I seen a line so high.",
+   "file": "audio/arabic/77317dd5e892.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "4ec815ea46b9",
+   "role": "arabic",
+   "tier": 2,
+   "text": "Hardly had we scored when they equalised، وNo sooner had we scored than they equalised. الاتنين معناهم واحد تقريبًا.",
+   "file": "audio/arabic/4ec815ea46b9.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "a40c9bb6d30c",
+   "role": "arabic",
+   "tier": 2,
+   "text": "من غير القلب الجملة تفضل مفهومة بس عادية: We did not press together once. القلب بيحط التركيز على النفي.",
+   "file": "audio/arabic/a40c9bb6d30c.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "a2d26f490cd3",
+   "role": "arabic",
+   "tier": 2,
+   "text": "في العرض: القلب بيخلي الجملة تُسمع، لكن لو استخدمته في كل سطر بيبقى النص تقيل.",
+   "file": "audio/arabic/a2d26f490cd3.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "8adfaadeda07",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أدوات: Not once",
+   "file": "audio/arabic/8adfaadeda07.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "1a73105cdeeb",
+   "role": "coach",
+   "tier": 2,
+   "text": "Never",
+   "file": "audio/coach/1a73105cdeeb.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "11001356e472",
+   "role": "coach",
+   "tier": 2,
+   "text": "Hardly ... when.",
+   "file": "audio/coach/11001356e472.mp3",
+   "n": 1,
+   "where": "U5-7-L02"
+  },
+  {
+   "id": "ec3c9a1fc0c1",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تحدد بالظبط إيه اللي كان ناقص أو إيه اللي غيّر المباراة، في جملة واحدة.",
+   "file": "audio/arabic/ec3c9a1fc0c1.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "ba0c97b5b520",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: What + الجملة + is/was + التركيز. المثال: What we lacked was a forward pass after recovery.",
+   "file": "audio/arabic/ba0c97b5b520.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "640eaa685c99",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل التاني: It was + التركيز + that + باقي الجملة. المثال: It was the press that changed the game.",
+   "file": "audio/arabic/640eaa685c99.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "89d662648966",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الفايدة: الجملة العادية بتقول المعلومة، والcleft بتقول إيه أهم حاجة فيها. مفيدة في العرض والاجتماع.",
+   "file": "audio/arabic/89d662648966.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "c1740d61b212",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الفرق: What we needed was… بتركز على الحاجة، وIt was X that… بتركز على الفاعل أو السبب.",
+   "file": "audio/arabic/c1740d61b212.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "0dd0a6f1c251",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الغلط الشائع: «What we lacked was a forward pass» صح، لكن «What we lacked it was» غلط لأن it زيادة.",
+   "file": "audio/arabic/0dd0a6f1c251.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "9b8a90028b8f",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أشكال: What we lacked was",
+   "file": "audio/arabic/9b8a90028b8f.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "ea760a5a5f09",
+   "role": "coach",
+   "tier": 2,
+   "text": "It was X that",
+   "file": "audio/coach/ea760a5a5f09.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "531f6b56cce0",
+   "role": "coach",
+   "tier": 2,
+   "text": "All we needed was.",
+   "file": "audio/coach/531f6b56cce0.mp3",
+   "n": 1,
+   "where": "U5-7-L03"
+  },
+  {
+   "id": "3e9dada947c2",
+   "role": "arabic",
+   "tier": 2,
+   "text": "تعترف بنقطة صح للخصم أو للفريق وفي نفس الجملة تقول عكسها.",
+   "file": "audio/arabic/3e9dada947c2.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "f5322b447771",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الشكل: Although / Even though + جملة كاملة، أو Despite / In spite of + اسم أو فعل + ing.",
+   "file": "audio/arabic/f5322b447771.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "ee7c35a57e66",
+   "role": "arabic",
+   "tier": 2,
+   "text": "المثال: Although we pressed well, we lost the second ball. وDespite the pressure, we lost the second ball.",
+   "file": "audio/arabic/ee7c35a57e66.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "30afdbcf2704",
+   "role": "arabic",
+   "tier": 2,
+   "text": "whereas وwhile بيقارنوا بين حاجتين: We pressed high, whereas they sat deep.",
+   "file": "audio/arabic/30afdbcf2704.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "c018e6d56f52",
+   "role": "arabic",
+   "tier": 2,
+   "text": "الغلط الشائع: «Despite we pressed» غلط، لأن despite بياخد اسم أو ing ومش جملة كاملة.",
+   "file": "audio/arabic/c018e6d56f52.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "2092317a3db9",
+   "role": "arabic",
+   "tier": 2,
+   "text": "في التحليل: الجملة دي بتخليك منصف، لأنك بتعترف بنقطة الخصم قبل ما تقول رأيك.",
+   "file": "audio/arabic/2092317a3db9.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "a19ed084c5e1",
+   "role": "arabic",
+   "tier": 2,
+   "text": "3 أدوات: although + جملة",
+   "file": "audio/arabic/a19ed084c5e1.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "a8340e94ef4b",
+   "role": "arabic",
+   "tier": 2,
+   "text": "despite + اسم",
+   "file": "audio/arabic/a8340e94ef4b.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
+  },
+  {
+   "id": "b16528268777",
+   "role": "arabic",
+   "tier": 2,
+   "text": "whereas للمقارنة.",
+   "file": "audio/arabic/b16528268777.mp3",
+   "n": 1,
+   "where": "U5-7-L04"
   },
   {
    "id": "301ecd247995",
@@ -90019,5 +92395,5 @@
    "where": "listen:U5-6-L04"
   }
  ],
- "generated": 1163
+ "generated": 1223
 }
