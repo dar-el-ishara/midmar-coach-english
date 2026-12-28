@@ -1,4 +1,4 @@
-/* دروس b2 — 40 درسًا مكتوبًا */
+/* دروس b2 — 45 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -11238,6 +11238,1389 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I need to improve listening.",
     "a": "محتاج أحسن الاستماع."
+   }
+  ]
+ },
+ "U5-5-L01": {
+  "id": "U5-5-L01",
+  "titleEn": "Goalkeeping vocabulary",
+  "goal": "تستخدم مصطلحات الحراسة الكاملة.",
+  "minutes": 28,
+  "explain": [
+   "المصطلحات: shot-stopping, distribution, commanding the box, one-v-one, sweeper-keeper, set position.",
+   "الجمل: His distribution is excellent but he struggles in one-v-one.",
+   "لغة الحراس تخصص كامل."
+  ],
+  "words": [
+   {
+    "en": "shot-stopping",
+    "ar": "التصدي للتسديد",
+    "pron": "شوت ستوپينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His shot-stopping is excellent.",
+     "a": "تصديه للتسديد ممتاز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "distribution",
+    "ar": "توزيع الكرة",
+    "pron": "ديستريبيوشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His distribution is excellent.",
+     "a": "توزيعه ممتاز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "commanding the box",
+    "ar": "التحكم في المنطقة",
+    "pron": "كوماندينج ذا بوكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He is good at commanding the box.",
+     "a": "هو كويس في التحكم في المنطقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "one-v-one",
+    "ar": "واحد ضد واحد",
+    "pron": "وَن ڤي وَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He struggles in one-v-one.",
+     "a": "بيتعذب في الواحد ضد واحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sweeper-keeper",
+    "ar": "حارس متقدم",
+    "pron": "سويپَر كيپَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A sweeper-keeper plays high.",
+     "a": "الحارس المتقدم بيلعب عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set position",
+    "ar": "وضع الاستعداد",
+    "pron": "سِت پوزيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check his set position.",
+     "a": "شوف وضع استعداده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "crosses",
+    "ar": "عرضيات",
+    "pron": "كروسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He claims crosses well.",
+     "a": "بياخد العرضيات كويس"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "His distribution is good.",
+     "a": "توزيعه كويس."
+    },
+    {
+     "e": "That was a great save.",
+     "a": "ده إنقاذ رائع."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "His distribution is excellent, but he struggles in one-v-one situations.",
+     "a": "توزيعه ممتاز، بس بيتعذب في مواقف الواحد ضد واحد."
+    },
+    {
+     "e": "As a sweeper-keeper he plays high and claims crosses.",
+     "a": "كحارس متقدم بيلعب عالي وبياخد العرضيات."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن حارس",
+    "model": "His shot-stopping is excellent. His distribution is good with both feet. He struggles in one-v-one. He commands the box well on crosses. His set position is occasionally late."
+   },
+   {
+    "type": "say",
+    "prompt": "قيّم الحارس بصوت عالي",
+    "model": "His shot-stopping is excellent and his distribution is good, but he struggles in one-v-one situations."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «shot-stopping»؟",
+    "options": [
+     "التصدي للتسديد",
+     "توزيع الكرة",
+     "التحكم في المنطقة",
+     "واحد ضد واحد"
+    ],
+    "answer": 0,
+    "why": "shot-stopping = التصدي للتسديد"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «توزيع الكرة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "shot-stopping",
+     "distribution",
+     "commanding the box",
+     "one-v-one"
+    ],
+    "answer": 1,
+    "why": "توزيع الكرة = distribution"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "he",
+     "in",
+     "His",
+     "but",
+     "struggles",
+     "one-v-one",
+     "excellent,",
+     "situations.",
+     "distribution"
+    ],
+    "answer": "His distribution is excellent, but he struggles in one-v-one situations.",
+    "ar": "توزيعه ممتاز، بس بيتعذب في مواقف الواحد ضد واحد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «His distribution is excellent, but he struggles in one-v-one situations.» — إيه اللي بيطلبه؟",
+    "options": [
+     "التحكم في المنطقة",
+     "واحد ضد واحد",
+     "توزيعه ممتاز، بس بيتعذب في مواقف الواحد ضد واحد.",
+     "توزيعه كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: توزيعه ممتاز، بس بيتعذب في مواقف الواحد ضد واحد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «التحكم في المنطقة» — تقول إيه في الملعب؟",
+    "options": [
+     "shot-stopping",
+     "distribution",
+     "one-v-one",
+     "commanding the box"
+    ],
+    "answer": 3,
+    "why": "التحكم في المنطقة = commanding the box"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "distribution =؟",
+    "options": [
+     "توزيع الكرة",
+     "التصدي",
+     "التحكم"
+    ],
+    "answer": 0,
+    "why": "distribution."
+   },
+   {
+    "q": "sweeper-keeper =؟",
+    "options": [
+     "حارس متقدم",
+     "حارس بديل",
+     "مدافع"
+    ],
+    "answer": 0,
+    "why": "sweeper-keeper."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "shot-stopping",
+     "back": "التصدي للتسديد"
+    },
+    {
+     "front": "distribution",
+     "back": "توزيع الكرة"
+    },
+    {
+     "front": "commanding the box",
+     "back": "التحكم في المنطقة"
+    },
+    {
+     "front": "one-v-one",
+     "back": "واحد ضد واحد"
+    },
+    {
+     "front": "sweeper-keeper",
+     "back": "حارس متقدم"
+    },
+    {
+     "front": "set position",
+     "back": "وضع الاستعداد"
+    },
+    {
+     "front": "crosses",
+     "back": "عرضيات"
+    }
+   ],
+   "prev": [
+    "U5-4-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: shot-stopping, distribution, crosses.",
+   "bullets": [
+    "تصدي · توزيع · عرضيات"
+   ],
+   "examples": [
+    {
+     "e": "His distribution is excellent.",
+     "a": "توزيعه ممتاز."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He claims crosses well.",
+    "a": "بياخد العرضيات كويس."
+   }
+  ]
+ },
+ "U5-5-L02": {
+  "id": "U5-5-L02",
+  "titleEn": "Specialist goalkeeper coaching",
+  "goal": "تشرح تدريب الحراس النوعي.",
+  "minutes": 28,
+  "explain": [
+   "الأنواع: footwork, handling, positioning, distribution, decision-making.",
+   "الجمل: We do footwork every session. Handling work is progressive.",
+   "الحارس محتاج تدريب مختلف عن الفريق."
+  ],
+  "words": [
+   {
+    "en": "footwork",
+    "ar": "حركة القدمين",
+    "pron": "فوت ويرك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We do footwork every session.",
+     "a": "بنعمل حركة قدمين كل حصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "handling",
+    "ar": "التعامل مع الكرة",
+    "pron": "هاندلينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Handling work is progressive.",
+     "a": "شغل التعامل مع الكورة متدرج"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "positioning",
+    "ar": "التمركز",
+    "pron": "پوزيشِنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Positioning comes before diving.",
+     "a": "التمركز قبل الغطس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decision-making",
+    "ar": "اتخاذ القرار",
+    "pron": "ديسيجن ميكينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Decision-making under crosses.",
+     "a": "اتخاذ القرار تحت العرضيات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reaction",
+    "ar": "رد الفعل",
+    "pron": "ريأكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Reaction drills with a wall.",
+     "a": "تمارين رد فعل بحيطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progressive",
+    "ar": "متدرج",
+    "pron": "پروجريسِڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A progressive practice.",
+     "a": "تمرين متدرج"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Practice footwork every day.",
+     "a": "اتمرن على حركة القدمين كل يوم."
+    },
+    {
+     "e": "Start easy, then progress.",
+     "a": "ابدأ سهل، بعدين تدرج."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We do footwork every session and handling work is progressive.",
+     "a": "بنعمل حركة قدمين كل حصة وشغل التعامل مع الكورة متدرج."
+    },
+    {
+     "e": "Decision-making under crosses is the priority this month.",
+     "a": "اتخاذ القرار تحت العرضيات أولوية الشهر ده."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن تدريب حراس",
+    "model": "We do footwork every session. Handling work is progressive: static, then moving, then with contact. Positioning comes before diving. We use reaction drills with a wall. Decision-making under crosses is the priority."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة النوعية",
+    "model": "We do footwork every session. Handling is progressive and positioning comes before diving."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «footwork»؟",
+    "options": [
+     "حركة القدمين",
+     "التعامل مع الكرة",
+     "التمركز",
+     "اتخاذ القرار"
+    ],
+    "answer": 0,
+    "why": "footwork = حركة القدمين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «التعامل مع الكرة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "footwork",
+     "handling",
+     "positioning",
+     "decision-making"
+    ],
+    "answer": 1,
+    "why": "التعامل مع الكرة = handling"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "do",
+     "is",
+     "and",
+     "work",
+     "every",
+     "session",
+     "footwork",
+     "handling",
+     "progressive."
+    ],
+    "answer": "We do footwork every session and handling work is progressive.",
+    "ar": "بنعمل حركة قدمين كل حصة وشغل التعامل مع الكورة متدرج."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We do footwork every session and handling work is progressive.» — إيه اللي بيطلبه؟",
+    "options": [
+     "التمركز",
+     "اتخاذ القرار",
+     "بنعمل حركة قدمين كل حصة وشغل التعامل مع الكورة متدرج.",
+     "اتمرن على حركة القدمين كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنعمل حركة قدمين كل حصة وشغل التعامل مع الكورة متدرج."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «التمركز» — تقول إيه في الملعب؟",
+    "options": [
+     "footwork",
+     "handling",
+     "decision-making",
+     "positioning"
+    ],
+    "answer": 3,
+    "why": "التمركز = positioning"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "footwork =؟",
+    "options": [
+     "حركة القدمين",
+     "التصدي",
+     "التمركز"
+    ],
+    "answer": 0,
+    "why": "footwork."
+   },
+   {
+    "q": "progressive =؟",
+    "options": [
+     "متدرج",
+     "ثابت",
+     "عشوائي"
+    ],
+    "answer": 0,
+    "why": "progressive."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "footwork",
+     "back": "حركة القدمين"
+    },
+    {
+     "front": "handling",
+     "back": "التعامل مع الكرة"
+    },
+    {
+     "front": "positioning",
+     "back": "التمركز"
+    },
+    {
+     "front": "decision-making",
+     "back": "اتخاذ القرار"
+    },
+    {
+     "front": "reaction",
+     "back": "رد الفعل"
+    },
+    {
+     "front": "progressive",
+     "back": "متدرج"
+    }
+   ],
+   "prev": [
+    "U5-5-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: footwork, handling, positioning.",
+   "bullets": [
+    "قدمين · تعامل · تمركز"
+   ],
+   "examples": [
+    {
+     "e": "We do footwork every session.",
+     "a": "بنعمل حركة قدمين كل حصة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A progressive practice.",
+    "a": "تمرين متدرج."
+   }
+  ]
+ },
+ "U5-5-L03": {
+  "id": "U5-5-L03",
+  "titleEn": "A goalkeeper's weekly plan",
+  "goal": "تبني خطة أسبوعية لحارس.",
+  "minutes": 28,
+  "explain": [
+   "الخطة: Monday handling · Tuesday footwork · Wednesday recovery · Thursday crosses · Friday low · Saturday match.",
+   "الجمل: Thursday is the highest load for crosses.",
+   "الحارس له حمل مختلف."
+  ],
+  "words": [
+   {
+    "en": "weekly plan",
+    "ar": "خطة أسبوعية",
+    "pron": "ويكلي پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A goalkeeper's weekly plan.",
+     "a": "خطة أسبوعية لحارس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "load",
+    "ar": "حمل",
+    "pron": "لود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Thursday is the highest load.",
+     "a": "الخميس أعلى حمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "volume",
+    "ar": "حجم",
+    "pron": "ڤوليوم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Low volume on Friday.",
+     "a": "حجم قليل الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session",
+    "ar": "حصة",
+    "pron": "سيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two short sessions.",
+     "a": "حصتين قصيرتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recovery",
+    "ar": "استشفاء",
+    "pron": "ريكَوَري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Wednesday is recovery.",
+     "a": "الأربع استشفاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "match day",
+    "ar": "يوم الماتش",
+    "pron": "ماتش داي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Saturday is match day.",
+     "a": "السبت يوم الماتش"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My week is planned.",
+     "a": "أسبوعي متخطط."
+    },
+    {
+     "e": "Wednesday is my recovery day.",
+     "a": "الأربع يوم استشفائي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Monday is handling, Tuesday footwork, Thursday crosses at the highest load.",
+     "a": "الاتنين تعامل، التلات قدمين، الخميس عرضيات بأعلى حمل."
+    },
+    {
+     "e": "Friday is low volume because Saturday is match day.",
+     "a": "الجمعة حجم قليل لأن السبت يوم الماتش."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة أسبوع لحارس",
+    "model": "Monday: handling, medium. Tuesday: footwork, high. Wednesday: recovery, low. Thursday: crosses, highest load. Friday: low volume, activation. Saturday: match day. Sunday: rest."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة",
+    "model": "Monday is handling and Tuesday is footwork. Thursday is crosses at the highest load, and Friday is low volume."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «weekly plan»؟",
+    "options": [
+     "خطة أسبوعية",
+     "حمل",
+     "حجم",
+     "حصة"
+    ],
+    "answer": 0,
+    "why": "weekly plan = خطة أسبوعية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حمل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "weekly plan",
+     "load",
+     "volume",
+     "session"
+    ],
+    "answer": 1,
+    "why": "حمل = load"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "at",
+     "the",
+     "load.",
+     "Monday",
+     "Tuesday",
+     "crosses",
+     "highest",
+     "Thursday",
+     "handling,",
+     "footwork,"
+    ],
+    "answer": "Monday is handling, Tuesday footwork, Thursday crosses at the highest load.",
+    "ar": "الاتنين تعامل، التلات قدمين، الخميس عرضيات بأعلى حمل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Monday is handling, Tuesday footwork, Thursday crosses at the highest load.» — إيه اللي بيطلبه؟",
+    "options": [
+     "حجم",
+     "حصة",
+     "الاتنين تعامل، التلات قدمين، الخميس عرضيات بأعلى حمل.",
+     "أسبوعي متخطط."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الاتنين تعامل، التلات قدمين، الخميس عرضيات بأعلى حمل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «حجم» — تقول إيه في الملعب؟",
+    "options": [
+     "weekly plan",
+     "load",
+     "session",
+     "volume"
+    ],
+    "answer": 3,
+    "why": "حجم = volume"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "volume =؟",
+    "options": [
+     "حجم",
+     "شدة",
+     "مدة"
+    ],
+    "answer": 0,
+    "why": "volume."
+   },
+   {
+    "q": "recovery =؟",
+    "options": [
+     "استشفاء",
+     "تدريب",
+     "ماتش"
+    ],
+    "answer": 0,
+    "why": "recovery."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "weekly plan",
+     "back": "خطة أسبوعية"
+    },
+    {
+     "front": "load",
+     "back": "حمل"
+    },
+    {
+     "front": "volume",
+     "back": "حجم"
+    },
+    {
+     "front": "session",
+     "back": "حصة"
+    },
+    {
+     "front": "recovery",
+     "back": "استشفاء"
+    },
+    {
+     "front": "match day",
+     "back": "يوم الماتش"
+    }
+   ],
+   "prev": [
+    "U5-5-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: handling, footwork, recovery.",
+   "bullets": [
+    "تعامل · قدمين · استشفاء"
+   ],
+   "examples": [
+    {
+     "e": "Wednesday is recovery.",
+     "a": "الأربع استشفاء."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Saturday is match day.",
+    "a": "السبت يوم الماتش."
+   }
+  ]
+ },
+ "U5-5-L04": {
+  "id": "U5-5-L04",
+  "titleEn": "Analysing a goalkeeper's performance",
+  "goal": "تحلل أداء حارس بأرقام ولقطات.",
+  "minutes": 30,
+  "explain": [
+   "المعايير: saves, saves from crosses, distribution accuracy, errors leading to shots.",
+   "الجمل: He made four saves and one error leading to a shot.",
+   "التحليل العادل بيمنع الظلم."
+  ],
+  "words": [
+   {
+    "en": "saves",
+    "ar": "إنقاذات",
+    "pron": "سيڤز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He made four saves.",
+     "a": "عمل أربع إنقاذات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "save percentage",
+    "ar": "نسبة الإنقاذ",
+    "pron": "سيڤ پِرسِنتيج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His save percentage is 75.",
+     "a": "نسبة إنقاذه 75"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "error leading to a shot",
+    "ar": "خطأ يؤدي لتسديدة",
+    "pron": "إرَر ليدينج تو أ شوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One error leading to a shot.",
+     "a": "خطأ واحد أدى لتسديدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "distribution accuracy",
+    "ar": "دقة التوزيع",
+    "pron": "ديستريبيوشِن أكيورَسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Distribution accuracy is 68 percent.",
+     "a": "دقة التوزيع 68%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "claim",
+    "ar": "ياخد الكرة",
+    "pron": "كليم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He claimed six crosses.",
+     "a": "أخد ست عرضيات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fair",
+    "ar": "عادل",
+    "pron": "فير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A fair analysis.",
+     "a": "تحليل عادل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "That's a fair point.",
+     "a": "دي نقطة عادلة."
+    },
+    {
+     "e": "The numbers are clear.",
+     "a": "الأرقام واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He made four saves and claimed six crosses, but one error led to a shot.",
+     "a": "عمل أربع إنقاذات وأخد ست عرضيات، بس خطأ واحد أدى لتسديدة."
+    },
+    {
+     "e": "His distribution accuracy is 68 percent, which is average.",
+     "a": "دقة توزيعه 68%، وده متوسط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "حلل حارس في 5 جمل",
+    "model": "He made four saves from six shots. His save percentage is 67 percent. He claimed six crosses. His distribution accuracy is 68 percent. One error led to a shot, but overall the performance was solid."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التحليل",
+    "model": "He made four saves and claimed six crosses. His distribution accuracy is 68 percent. Overall it was a solid performance."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «saves»؟",
+    "options": [
+     "إنقاذات",
+     "نسبة الإنقاذ",
+     "خطأ يؤدي لتسديدة",
+     "دقة التوزيع"
+    ],
+    "answer": 0,
+    "why": "saves = إنقاذات"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «نسبة الإنقاذ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "saves",
+     "save percentage",
+     "error leading to a shot",
+     "distribution accuracy"
+    ],
+    "answer": 1,
+    "why": "نسبة الإنقاذ = save percentage"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "to",
+     "and",
+     "six",
+     "but",
+     "one",
+     "led",
+     "made",
+     "four",
+     "saves",
+     "error",
+     "shot.",
+     "claimed",
+     "crosses,"
+    ],
+    "answer": "He made four saves and claimed six crosses, but one error led to a shot.",
+    "ar": "عمل أربع إنقاذات وأخد ست عرضيات، بس خطأ واحد أدى لتسديدة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He made four saves and claimed six crosses, but one error led to a shot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خطأ يؤدي لتسديدة",
+     "دقة التوزيع",
+     "عمل أربع إنقاذات وأخد ست عرضيات، بس خطأ واحد أدى لتسديدة.",
+     "دي نقطة عادلة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عمل أربع إنقاذات وأخد ست عرضيات، بس خطأ واحد أدى لتسديدة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خطأ يؤدي لتسديدة» — تقول إيه في الملعب؟",
+    "options": [
+     "saves",
+     "save percentage",
+     "distribution accuracy",
+     "error leading to a shot"
+    ],
+    "answer": 3,
+    "why": "خطأ يؤدي لتسديدة = error leading to a shot"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "save percentage =؟",
+    "options": [
+     "نسبة الإنقاذ",
+     "دقة التوزيع",
+     "عدد العرضيات"
+    ],
+    "answer": 0,
+    "why": "save percentage."
+   },
+   {
+    "q": "claim =؟",
+    "options": [
+     "ياخد الكرة",
+     "يسقط",
+     "يصد"
+    ],
+    "answer": 0,
+    "why": "claim."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "saves",
+     "back": "إنقاذات"
+    },
+    {
+     "front": "save percentage",
+     "back": "نسبة الإنقاذ"
+    },
+    {
+     "front": "error leading to a shot",
+     "back": "خطأ يؤدي لتسديدة"
+    },
+    {
+     "front": "distribution accuracy",
+     "back": "دقة التوزيع"
+    },
+    {
+     "front": "claim",
+     "back": "ياخد الكرة"
+    },
+    {
+     "front": "fair",
+     "back": "عادل"
+    }
+   ],
+   "prev": [
+    "U5-5-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: saves, accuracy, error.",
+   "bullets": [
+    "إنقاذات · دقة · خطأ"
+   ],
+   "examples": [
+    {
+     "e": "He made four saves.",
+     "a": "عمل أربع إنقاذات."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A fair analysis.",
+    "a": "تحليل عادل."
+   }
+  ]
+ },
+ "U5-5-L05": {
+  "id": "U5-5-L05",
+  "titleEn": "Daily life: rent and bills",
+  "goal": "تتعامل مع الإيجار والفواتير بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: The rent is due on the first. The electricity bill is higher this month.",
+   "الكلمات: bill, due, meter, standing order, receipt.",
+   "دي مهارات حياة أساسية بره مصر."
+  ],
+  "words": [
+   {
+    "en": "bill",
+    "ar": "فاتورة",
+    "pron": "بيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The electricity bill is high.",
+     "a": "فاتورة الكهربا عالية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "due",
+    "ar": "مستحق",
+    "pron": "ديو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The rent is due on the first.",
+     "a": "الإيجار مستحق أول الشهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "meter",
+    "ar": "عداد",
+    "pron": "ميتَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Read the meter.",
+     "a": "اقرا العداد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "standing order",
+    "ar": "خصم تلقائي",
+    "pron": "ستاندينج أوردَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I set up a standing order.",
+     "a": "عملت خصم تلقائي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "receipt",
+    "ar": "إيصال",
+    "pron": "ريسيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep the receipt.",
+     "a": "احتفظ بالإيصال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "utilities",
+    "ar": "مرافق",
+    "pron": "يوتيليتيز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Utilities are included.",
+     "a": "المرافق مشمولة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "overdue",
+    "ar": "متأخر السداد",
+    "pron": "أوڤَرديو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The bill is overdue.",
+     "a": "الفاتورة متأخرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The rent is due on the first.",
+     "a": "الإيجار مستحق أول الشهر."
+    },
+    {
+     "e": "Keep the receipt.",
+     "a": "احتفظ بالإيصال."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The club pays the rent and utilities for the flat.",
+     "a": "النادي بيدفع الإيجار والمرافق للشقة."
+    },
+    {
+     "e": "I set up a standing order so the rent is never overdue.",
+     "a": "عملت خصم تلقائي عشان الإيجار ما يتأخرش."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن الإيجار والفواتير",
+    "model": "The rent is due on the first of the month. Utilities are included in the rent. The electricity bill was higher this month. I set up a standing order. I keep every receipt."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح ترتيباتك",
+    "model": "The rent is due on the first and utilities are included. I set up a standing order so nothing is overdue."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «bill»؟",
+    "options": [
+     "فاتورة",
+     "مستحق",
+     "عداد",
+     "خصم تلقائي"
+    ],
+    "answer": 0,
+    "why": "bill = فاتورة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مستحق» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "bill",
+     "due",
+     "meter",
+     "standing order"
+    ],
+    "answer": 1,
+    "why": "مستحق = due"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "the",
+     "and",
+     "for",
+     "the",
+     "club",
+     "pays",
+     "rent",
+     "flat.",
+     "utilities"
+    ],
+    "answer": "The club pays the rent and utilities for the flat.",
+    "ar": "النادي بيدفع الإيجار والمرافق للشقة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The club pays the rent and utilities for the flat.» — إيه اللي بيطلبه؟",
+    "options": [
+     "عداد",
+     "خصم تلقائي",
+     "النادي بيدفع الإيجار والمرافق للشقة.",
+     "الإيجار مستحق أول الشهر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: النادي بيدفع الإيجار والمرافق للشقة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «عداد» — تقول إيه في الملعب؟",
+    "options": [
+     "bill",
+     "due",
+     "standing order",
+     "meter"
+    ],
+    "answer": 3,
+    "why": "عداد = meter"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "due =؟",
+    "options": [
+     "مستحق",
+     "مدفوع",
+     "ملغي"
+    ],
+    "answer": 0,
+    "why": "due."
+   },
+   {
+    "q": "utilities =؟",
+    "options": [
+     "مرافق",
+     "إيجار",
+     "إيصال"
+    ],
+    "answer": 0,
+    "why": "utilities."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "bill",
+     "back": "فاتورة"
+    },
+    {
+     "front": "due",
+     "back": "مستحق"
+    },
+    {
+     "front": "meter",
+     "back": "عداد"
+    },
+    {
+     "front": "standing order",
+     "back": "خصم تلقائي"
+    },
+    {
+     "front": "receipt",
+     "back": "إيصال"
+    },
+    {
+     "front": "utilities",
+     "back": "مرافق"
+    },
+    {
+     "front": "overdue",
+     "back": "متأخر السداد"
+    }
+   ],
+   "prev": [
+    "U5-5-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: bill, due, receipt.",
+   "bullets": [
+    "فاتورة · مستحق · إيصال"
+   ],
+   "examples": [
+    {
+     "e": "The rent is due on the first.",
+     "a": "الإيجار مستحق أول الشهر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The bill is overdue.",
+    "a": "الفاتورة متأخرة."
    }
   ]
  }
