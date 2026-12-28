@@ -225,6 +225,19 @@ map.chars = chars;
 map.estimatedBytes = estBytes;
 map.byRole = byRole;
 map.byTier = byTier;
+/* حماية: لو سجل الملفات المولّدة ضاع والملفات موجودة، البناء يفشل بدل ما يمسح الخريطة */
+(function guardAudioState() {
+  const genP = D("audio/generated.json");
+  const mapP = D("js/data/audio-map.js");
+  if (fs.existsSync(genP)) return;
+  if (!fs.existsSync(mapP)) return;
+  const t = fs.readFileSync(mapP, "utf8");
+  const m = t.match(/"generated"\s*:\s*(\d+)/);
+  if (m && parseInt(m[1], 10) > 0) {
+    throw new Error("audio/generated.json مش موجود لكن الخريطة فيها " + m[1] + " ملف — البناء وقف عشان مايمسحش الصوت. رجّع الملف من git.");
+  }
+})();
+
 if (fs.existsSync(D("audio/generated.json"))) {
   try {
     const gen = JSON.parse(fs.readFileSync(D("audio/generated.json"), "utf8"));
