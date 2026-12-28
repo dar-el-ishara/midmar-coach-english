@@ -723,6 +723,59 @@
       if (MCEAudio.status().partial !== (st.generated > 0 && st.generated < st.total)) return "علامة التوليد الناقص غلط";
       return true;
     });
+    t("أول ضغطة على تدريب بتطلع feedback وتعطّل الخيارات", function () {
+      var H = window.MCE_TEST;
+      if (!H || !H.route) return "خطافات الاختبار مش موجودة";
+      var id = (MCE.writtenIds || []).filter(function (x) {
+        var d = (MCE.lesson(x).drills || [])[0];
+        return d && d.options && d.type !== "order" && d.type !== "type";
+      })[0];
+      if (!id) return "مفيش درس فيه تدريب اختيار";
+      var snap = JSON.stringify(MCE.state);
+      /* replaceState مش بيطلق hashchange، فمفيش إعادة تحميل متكررة للصفحة */
+      history.replaceState(null, "", "#/lesson/" + id);
+      H.route();
+      var b = document.querySelector('[data-opt="0:0"]');
+      if (!b) { history.replaceState(null, "", "#/selftest"); return "مفيش أزرار تدريب في الصفحة"; }
+      var threw = null;
+      try { b.click(); } catch (e) { threw = e && e.message; }
+      var node = document.querySelector('[data-fb="0"]');
+      var txt = node ? String(node.textContent || "").trim() : "";
+      var allOff = Array.prototype.every.call(document.querySelectorAll('[data-opt^="0:"]'), function (x) { return x.disabled; });
+      var marked = Array.prototype.some.call(document.querySelectorAll('[data-opt^="0:"]'), function (x) { return x.classList.contains("correct") || x.classList.contains("wrong"); });
+      var st = JSON.parse(snap); Object.keys(st).forEach(function (k) { MCE.state[k] = st[k]; }); MCE.save();
+      history.replaceState(null, "", "#/selftest");
+      if (threw) return "الضغطة رمت خطأ: " + threw;
+      if (!txt) return "مفيش feedback بعد أول ضغطة";
+      if (!allOff) return "الخيارات مش اتعطلت";
+      if (!marked) return "مفيش علامة صح/غلط على الخيارات";
+      return true;
+    });
+    t("أول ضغطة على سؤال فهم بتطلع feedback وتعطّل الخيارات", function () {
+      var H = window.MCE_TEST;
+      if (!H || !H.route) return "خطافات الاختبار مش موجودة";
+      var id = (MCE.writtenIds || []).filter(function (x) {
+        var q = (MCE.lesson(x).quiz || [])[0];
+        return q && q.options && q.type !== "order" && q.type !== "type";
+      })[0];
+      if (!id) return "مفيش درس فيه سؤال فهم";
+      var snap = JSON.stringify(MCE.state);
+      history.replaceState(null, "", "#/lesson/" + id);
+      H.route();
+      var b = document.querySelector('[data-qopt="0:0"]');
+      if (!b) { history.replaceState(null, "", "#/selftest"); return "مفيش أزرار فهم في الصفحة"; }
+      var threw = null;
+      try { b.click(); } catch (e) { threw = e && e.message; }
+      var node = document.querySelector('[data-qfb="0"]');
+      var txt = node ? String(node.textContent || "").trim() : "";
+      var allOff = Array.prototype.every.call(document.querySelectorAll('[data-qopt^="0:"]'), function (x) { return x.disabled; });
+      var st = JSON.parse(snap); Object.keys(st).forEach(function (k) { MCE.state[k] = st[k]; }); MCE.save();
+      history.replaceState(null, "", "#/selftest");
+      if (threw) return "الضغطة رمت خطأ: " + threw;
+      if (!txt) return "مفيش feedback بعد أول ضغطة";
+      if (!allOff) return "الخيارات مش اتعطلت";
+      return true;
+    });
     t("نموذج الإجابة مخفي قبل المحاولة", function () {
       var id = (MCE.writtenIds || []).filter(function (x) { return (MCE.lesson(x).produce || []).some(function (p) { return p.model; }); })[0];
       if (!id) return "مفيش درس فيه نموذج";

@@ -121,7 +121,6 @@
     if (ev.target.id === "dictQ") {
       V._dictState.q = ev.target.value;
       var pos = ev.target.selectionStart;
-      route();
       var q = document.getElementById("dictQ");
       if (q) { q.focus(); q.setSelectionRange(pos, pos); }
     }
@@ -140,6 +139,8 @@
   });
 
   /* ---------- الدرس: تدريبات ---------- */
+  /* كلاس اختياري: classList.add("") بيرمي SyntaxError ويوقف الهاندلر كله */
+  function mark(b, cls) { if (cls) b.classList.add(cls); }
   function lesson() { return MCE.lesson(cur.lesson); }
   function fb(i) { return document.querySelector('[data-fb="' + i + '"]'); }
   function showFb(node, ok, text) {
@@ -157,7 +158,7 @@
     MCE.recordDrill(cur.lesson, d.dim, ok);
     var opts = document.querySelectorAll('[data-opt^="' + i + ':"]');
     Array.prototype.forEach.call(opts, function (b, idx) {
-      b.classList.add(idx === d.answer ? "correct" : (idx === k && !ok ? "wrong" : ""));
+      mark(b, idx === d.answer ? "correct" : (idx === k && !ok ? "wrong" : ""));
       b.disabled = true;
     });
     var node = fb(i);
@@ -238,7 +239,7 @@
     cur.quiz[i] = (k === q.answer);
     var opts = document.querySelectorAll('[data-qopt^="' + i + ':"]');
     Array.prototype.forEach.call(opts, function (b, idx) {
-      b.classList.add(idx === q.answer ? "correct" : (idx === k ? "wrong" : ""));
+      mark(b, idx === q.answer ? "correct" : (idx === k ? "wrong" : ""));
       b.disabled = true;
     });
     var node = document.querySelector('[data-qfb="' + i + '"]');
@@ -262,7 +263,7 @@
     var pr = s.practice[i];
     var opts = document.querySelectorAll('[data-spopt^="' + i + ':"]');
     Array.prototype.forEach.call(opts, function (b, idx) {
-      b.classList.add(idx === pr.answer ? "correct" : (idx === k ? "wrong" : ""));
+      mark(b, idx === pr.answer ? "correct" : (idx === k ? "wrong" : ""));
       b.disabled = true;
     });
     var node = document.querySelector('[data-spfb="' + i + '"]');
@@ -329,7 +330,7 @@
     var btns = document.querySelectorAll('[data-exopt^="' + secId + ":" + ii + ':"]');
     Array.prototype.forEach.call(btns, function (b, idx) {
       b.classList.remove("correct", "wrong");
-      b.classList.add(idx === it.answer ? "correct" : (idx === k ? "wrong" : ""));
+      mark(b, idx === it.answer ? "correct" : (idx === k ? "wrong" : ""));
     });
     var fb = document.querySelector('[data-exfb="' + secId + ":" + ii + '"]');
     if (fb) { fb.hidden = false; fb.className = "feedback " + (k === it.answer ? "ok" : "no"); fb.innerHTML = (k === it.answer ? "صح ✓ " : "الغلط. ") + esc(it.why || ""); }
@@ -442,5 +443,13 @@
     MCE.speech.speak("Listen to me. Pass the ball.", { lang: "en" });
   });
 
+  /* خطافات للاختبار الذاتي فقط — عشان الفحص يضغط زرار حقيقي ويتأكد إن الـfeedback ظهر */
+  window.MCE_TEST = {
+    route: route,
+    answerDrill: answerDrill,
+    answerQuiz: answerQuiz,
+    answerScenario: answerScenario,
+    exAnswer: exAnswer
+  };
   route();
 })();
