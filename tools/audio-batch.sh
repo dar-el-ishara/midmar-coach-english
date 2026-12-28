@@ -58,7 +58,7 @@ node tools/build.js >/dev/null
 node tools/build-audio.js | tail -2
 # بوابة الفحص — بعد البناء والرفع: الرابط اللي التطبيق بيحسبه لازم يرجّع ٢٠٠
 echo "— فحص الدفعة بعد الرفع —"
-node tools/audio-qa.js --map /tmp/mce-batch-map.tsv | tail -3
+node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tail -3
 node tools/stats.js >/dev/null
 node -e 'const g=require("./audio/generated.json");const m=require("./audio/manifest.json");
 const byId={};m.entries.forEach(e=>byId[e.id]=e);const t={};

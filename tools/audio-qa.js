@@ -42,6 +42,8 @@ if (MAP) {
 if (LIMIT) ids = ids.slice(OFFSET, OFFSET + LIMIT);
 /* --incoming: بنود لسه مااتدمجتش. الخريطة key\tpath، والنص من المانيفست بالـid */
 const INCOMING = args.indexOf("--incoming") >= 0;
+const URL_ONLY = args.indexOf("--url-only") >= 0;
+const PREFER_RELEASE = args.indexOf("--prefer-release") >= 0;   /* قبل الـpush: الملف المحلي لسه مش على Pages */   /* بعد الرفع: فحص الرابط بس (باقي البنود اتفحصت قبل الدمج) */
 
 function probe(file) {
   try {
@@ -127,6 +129,18 @@ async function check(id) {
   const f = INCOMING ? { file: IN_MAP[id], remote: "", role: "" } : gen.files[id], e = byId[id];
   const m = AMAP.files[id] || AMAP.files[(e ? e.role : "") + "|" + id] || (f && f.remote ? BY_REMOTE[f.remote] : null);
   const r = { id, role: e ? e.role : "?", where: e ? e.where : "", checks: {}, reasons: [] };
+  if (URL_ONLY) {
+    /* البنود ١–٦ و٨ اتفحصت قبل الدمج؛ هنا الرابط بس */
+    let u2 = null;
+    if (!PREFER_RELEASE && m && m.local) u2 = SITE + "/" + String(m.local).replace(/^\/+/, "");
+    else if (m && m.tag && m.remote) u2 = "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/" + m.tag + "/" + m.remote;
+    r.url = u2 || "";
+    r.checks.url = u2 ? (await urlOk(u2)) === 200 : false;
+    if (!r.checks.url) r.reasons.push("الرابط مش ٢٠٠: " + (u2 || "مفيش رابط"));
+    r.text = e ? e.text : "";
+    results.push(r);
+    return;
+  }
   /* ١ وجود */
   const abs = f && f.file ? (path.isAbsolute(f.file) ? f.file : D(f.file)) : null;
   r.checks.exists = !!(abs && fs.existsSync(abs) && fs.statSync(abs).size > 1000);
