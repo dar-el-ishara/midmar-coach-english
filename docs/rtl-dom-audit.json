@@ -2,7 +2,7 @@
  "lessonsRendered": 328,
  "lessonsWithLatinOutsideBdi": 0,
  "lessonSample": [],
- "glossaryRendered": 1846,
+ "glossaryRendered": 1847,
  "glossaryViolations": 0,
  "mistakesRendered": 8,
  "mistakesViolations": 0,
@@ -12,7 +12,7 @@
  "exitViolations": 0,
  "exitSample": [],
  "errors": [],
- "textsChecked": 41134,
+ "textsChecked": 41148,
  "bdiInLastPage": 44,
- "generated": "2026-12-28T12:50:15"
+ "generated": "2026-12-28T12:55:35"
 }

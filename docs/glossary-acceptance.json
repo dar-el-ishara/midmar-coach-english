@@ -1,11 +1,11 @@
 {
  "summary": {
-  "total": 1846,
-  "withIpa": 1843,
+  "total": 1847,
+  "withIpa": 1844,
   "withoutIpa": 3,
   "ipaFixedNow": 6,
   "needsExpert": 3,
-  "okAllAxes": 1843,
+  "okAllAxes": 1844,
   "needsReview": 3,
   "issues": [
    {
@@ -10653,7 +10653,7 @@
   },
   {
    "id": "organisation",
-   "en": "Organization",
+   "en": "Organisation",
    "ar": "تنظيم",
    "pos": "اسم",
    "level": "A1",
@@ -18494,6 +18494,16 @@
    "pos": "اسم",
    "level": "A2",
    "ipa": "/ˈzoʊn/",
+   "status": "ok",
+   "problems": []
+  },
+  {
+   "id": "organization",
+   "en": "Organization",
+   "ar": "تنظيم",
+   "pos": "اسم",
+   "level": "A1",
+   "ipa": "/ˌɔrɡənɪˈzeɪʃən/",
    "status": "ok",
    "problems": []
   }
