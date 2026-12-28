@@ -45,6 +45,12 @@ const ROLES = {
   }
 };
 
+/* مكان الاستضافة: release assets على GitHub (مش الريبو — الصوت مش هيتحط في الريبو) */
+const AUDIO_CONFIG_PATH = D("audio/config.json");
+const AUDIO_CONFIG = fs.existsSync(AUDIO_CONFIG_PATH)
+  ? JSON.parse(fs.readFileSync(AUDIO_CONFIG_PATH, "utf8"))
+  : { base: null, release_tag: null };
+
 /* مزوّد الصوت المعتمد — الأصوات الخمسة اللي محمد اعتمدها ٢٨/١٢ */
 const PROVIDER = {
   name: "Gemini TTS",
@@ -168,6 +174,8 @@ const manifest = {
   generated_at: new Date().toISOString(),
   note: "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
   provider: PROVIDER,
+  hosting: { mode: "release-assets", base: AUDIO_CONFIG.base, release_tag: AUDIO_CONFIG.release_tag,
+    note: "ملفات الصوت بتتحمل من رابط الـrelease؛ لو الملف مش موجود أو الشبكة واقفة، التطبيق بيرجع لصوت المتصفح." },
   roles: ROLES,
   tiers: TIERS,
   counts: { entries: entries.length, byRole, byTier, chars, estimatedBytes: estBytes, byHold: holdCounts, ready: ready.length },
@@ -178,7 +186,7 @@ fs.mkdirSync(D("audio"), { recursive: true });
 fs.writeFileSync(D("audio/manifest.json"), JSON.stringify(manifest, null, 1));
 
 /* خريطة خفيفة للتطبيق: بس الملفات اللي اتولدت فعلًا (فاضية دلوقتي) */
-const map = { version: "1", generated: 0, roles: ROLES, files: {} };
+const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, files: {} };
 map.texts = entries.length;
 map.chars = chars;
 map.estimatedBytes = estBytes;
@@ -189,7 +197,9 @@ if (fs.existsSync(D("audio/generated.json"))) {
     const gen = JSON.parse(fs.readFileSync(D("audio/generated.json"), "utf8"));
     Object.keys(gen.files || {}).forEach((k) => {
       const v = gen.files[k];
-      map.files[k] = typeof v === "string" ? v : (v && v.file) || null;
+      const path = typeof v === "string" ? v : (v && v.file) || null;
+      const remote = typeof v === "string" ? null : (v && v.remote) || null;
+      map.files[k] = remote ? { remote: remote } : path;
     });
     map.generated = Object.keys(map.files).length;
   } catch (e) {}

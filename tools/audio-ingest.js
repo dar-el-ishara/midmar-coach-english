@@ -33,7 +33,13 @@ rows.forEach((line) => {
     execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "24000", "-b:a", "32k", outAbs], { stdio: "pipe" });
     const d = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", outAbs]).toString().trim()) || 0;
     const size = fs.statSync(outAbs).size;
-    files[id] = { file: outRel, dur: Math.round(d * 100) / 100, bytes: size, voice: (manifest.roles[e.role] || {}).voice || null };
+    files[id] = {
+      file: outRel,
+      remote: "mce-" + e.role + "-" + id + ".mp3",
+      dur: Math.round(d * 100) / 100,
+      bytes: size,
+      voice: (manifest.roles[e.role] || {}).voice || null
+    };
     ok++; bytes += size; seconds += d;
   } catch (err) {
     console.error("فشل التحويل: " + id + " — " + String(err.message).split("\n")[0]);

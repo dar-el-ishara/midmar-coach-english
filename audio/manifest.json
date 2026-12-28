@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T07:53:16.669Z",
+ "generated_at": "2026-12-28T07:54:08.818Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -9,6 +9,12 @@
   "approved_at": "2026-12-28",
   "approved_by": "محمد علي",
   "note": "الصوت مولّد بالذكاء الاصطناعي — مش تسجيل بشري."
+ },
+ "hosting": {
+  "mode": "release-assets",
+  "base": null,
+  "release_tag": null,
+  "note": "ملفات الصوت بتتحمل من رابط الـrelease؛ لو الملف مش موجود أو الشبكة واقفة، التطبيق بيرجع لصوت المتصفح."
  },
  "roles": {
   "coach": {

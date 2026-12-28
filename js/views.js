@@ -394,7 +394,10 @@
       '<div class="tiny">الأصوات الخمسة معتمدة من محمد (Charon · Orus · Leda · Erinome · Sadachbia) والشرح بالعربي بصوت Sadachbia. ' +
       (AM.generated ? 'الملفات المتولّدة بتشتغل من التطبيق مباشرة، ولو ملف مش موجود التطبيق بيرجع لصوت المتصفح (speechSynthesis) لحد ما يتولّد.' : 'لسه مفيش ملفات صوت متولّدة، فالتطبيق بيشغّل صوت المتصفح (speechSynthesis) مؤقتًا — برضه مش تسجيل بشري.') + '</div>' +
       '<div class="kv"><span>نصوص في المانيفست</span><b>' + (AM.texts || 0) + '</b></div>' +
-      '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + '</b></div></div>' +
+      '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + ' / ' + (AM.texts || 0) + '</b></div>' +
+      '<div class="kv"><span>حالة التوليد</span><b>' + (!AM.generated ? 'لسه ما بدأش' : (AM.generated < (AM.texts || 0) ? 'توليد ناقص — الباقي بصوت المتصفح' : 'مكتمل')) + '</b></div>' +
+      '<div class="kv"><span>مكان الملفات</span><b>' + (AM.base ? 'release assets' : 'لسه ما اتحطش') + '</b></div>' +
+      '<div class="tiny" style="margin-top:6px">التطبيق بيشتغل صح لو جزء من الملفات بس موجود: أي ملف ناقص بيرجع لصوت المتصفح لوحده، من غير ما يوقف الدرس.</div></div>' +
       '<h2>الأدوار</h2><div class="card">' + roleRows + '</div>' +
       '<h2>الطبقات (تحميل تدريجي)</h2><div class="card">' +
       '<div class="tiny">١ · الحروف وكلمات الدروس (نطق) — أصغر طبقة وأول ما يتولّد</div>' +
@@ -707,6 +710,17 @@
       if (typeof AM.generated !== "number") return "عدد الملفات مش رقم";
       if (!window.MCEAudio || typeof MCEAudio.play !== "function") return "محرك الصوت مش محمّل";
       if (MCEAudio.available() && AM.generated !== Object.keys(AM.files || {}).length) return "الخريطة مش متسقة";
+      return true;
+    });
+    t("التوليد الناقص مايبوّظش التطبيق", function () {
+      var st = (window.MCEAudio && MCEAudio.status) ? MCEAudio.status() : null;
+      if (!st) return "دالة الحالة مش موجودة";
+      if (typeof st.total !== "number" || typeof st.generated !== "number") return "الحالة مش أرقام";
+      if (st.generated > st.total) return "عدد المولّد أكبر من المانيفست";
+      var miss = MCEAudio.fileFor("نص مش موجود خالص في المانيفست", "coach");
+      if (miss) return "بيرجّع ملف لنص مش موجود";
+      if (MCEAudio.play("نص مش موجود خالص في المانيفست", "coach") !== false) return "المحرك قال إنه لقى ملف";
+      if (MCEAudio.status().partial !== (st.generated > 0 && st.generated < st.total)) return "علامة التوليد الناقص غلط";
       return true;
     });
     t("نموذج الإجابة مخفي قبل المحاولة", function () {
