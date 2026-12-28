@@ -73,7 +73,7 @@
       var done = written.filter(MCE.isDone).length;
       h += '<div class="card"><div class="row between"><div><b>' + esc(stage.cefr + " · " + stage.ar) + '</b>' +
         '<div class="tiny">' + esc(stage.title || "") + '</div></div>' +
-        '<div class="tiny">' + done + '/' + written.length + ' مكتوب</div></div>' +
+        '<div class="tiny">' + done + '/' + written.length + ' مكتمل</div></div>' +
         '<div style="margin:8px 0">' + bar(written.length ? done / written.length : 0) + '</div>' +
         '<div class="tiny">' + esc(stage.goal || "") + '</div></div>';
       units.forEach(function (u) {
