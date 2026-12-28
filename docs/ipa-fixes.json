@@ -1,0 +1,94 @@
+{
+ "applied": 6,
+ "entries": [
+  {
+   "id": "acl-injury",
+   "en": "ACL Injury",
+   "before": {
+    "ipa": "",
+    "ipa_source": "",
+    "ipa_note": "نطق بالحروف بس"
+   },
+   "after": {
+    "ipa": "ˌeɪ siː ˈɛl ˈɪndʒɚi",
+    "ipa_source": "CMUdict 0.7b (أسماء الحروف A وC وL + كلمة injury) · https://en.wiktionary.org/wiki/injury",
+    "ipa_note": "الأحرف من مدخلات CMUdict للحروف، وinjury /ˈɪndʒɚi/ من نفس القاموس"
+   }
+  },
+  {
+   "id": "adductors",
+   "en": "Adductors",
+   "before": {
+    "ipa": "",
+    "ipa_source": "",
+    "ipa_note": "نطق بالحروف بس"
+   },
+   "after": {
+    "ipa": "əˈdʌktəɹz",
+    "ipa_source": "https://en.wiktionary.org/wiki/adductor (General American /əˈdʌktəɹ/) + جمع s",
+    "ipa_note": "الجمع بإضافة z على نهاية المفرد المنشورة"
+   }
+  },
+  {
+   "id": "futsal-ball",
+   "en": "futsal ball",
+   "before": {
+    "ipa": "",
+    "ipa_source": "",
+    "ipa_note": "نطق بالحروف بس"
+   },
+   "after": {
+    "ipa": "ˈfʊtsæl bɔl",
+    "ipa_source": "https://en.wiktionary.org/wiki/futsal (/ˈfʊtsæl/) + CMUdict ball (/ˈbɔl/)",
+    "ipa_note": "كلمتين، كل واحدة من مصدرها"
+   }
+  },
+  {
+   "id": "glutes",
+   "en": "Glutes",
+   "before": {
+    "ipa": "",
+    "ipa_source": "",
+    "ipa_note": "نطق بالحروف بس"
+   },
+   "after": {
+    "ipa": "ɡluːts",
+    "ipa_source": "https://en.wiktionary.org/wiki/glute (/ɡluːt/) + جمع s",
+    "ipa_note": "الجمع بإضافة s على نهاية المفرد المنشورة"
+   }
+  },
+  {
+   "id": "ppda",
+   "en": "PPDA",
+   "before": {
+    "ipa": "",
+    "ipa_source": "",
+    "ipa_note": "نطق بالحروف بس"
+   },
+   "after": {
+    "ipa": "ˌpiː piː ˈdiː ˈeɪ",
+    "ipa_source": "CMUdict 0.7b (أسماء الحروف P وD وA)",
+    "ipa_note": "اختصار بيتنطق حروف، والنطق من مدخلات الحروف"
+   }
+  },
+  {
+   "id": "rpe",
+   "en": "RPE",
+   "before": {
+    "ipa": "",
+    "ipa_source": "",
+    "ipa_note": "نطق بالحروف بس"
+   },
+   "after": {
+    "ipa": "ˌɑr piː ˈiː",
+    "ipa_source": "CMUdict 0.7b (أسماء الحروف R وP وE)",
+    "ipa_note": "اختصار بيتنطق حروف، والنطق من مدخلات الحروف"
+   }
+  }
+ ],
+ "noSource": {
+  "periodization": "ويكاموس فيه الصفحة بس مفيهاش IPA منشور",
+  "plyometrics": "ويكاموس بيقول الصفحة محتاجة تسجيل نطق ومفيش IPA منشور",
+  "zonal-marking": "ويكاموس فيه /ˈzəʊnəl/ بريطاني بس؛ مفيش نطق أمريكي منشور، وممنوع نخترع"
+ }
+}
