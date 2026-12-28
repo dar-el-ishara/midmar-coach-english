@@ -65,7 +65,8 @@ const m=Object.keys(M.files||{}).length;
 console.log("ثبات العدّ: الخريطة " + m + " · المولّد " + g + (m===g?" ✔":" ✘ فرق " + (g-m)));
 if(m!==g) process.exit(1);' || { echo "الخريطة والمولّد مختلفين — وقف" >&2; exit 1; }
 
-# بوابة الفحص — بعد البناء والرفع: الرابط اللي التطبيق بيحسبه لازم يرجّع ٢٠٠
+# بوابة الفحص — بعد البناء والرفع: الرابط اللي التطبيق بيحسبه لازم يرجّع ٢٠٠ (MCE_POST=0 يأجلها للمرحلة التانية)
+if [ "${MCE_POST:-1}" = "1" ]; then
 echo "— فحص الدفعة بعد الرفع —"
 node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tee /tmp/mce-qa-post.txt | tail -3
 # إصلاح تلقائي: أي ملف مااترفعش، بنعيد رفعه مرة ونبني تاني
@@ -78,6 +79,7 @@ if [ -n "$miss" ]; then
   node tools/build.js >/dev/null
   node tools/build-audio.js | tail -1
   node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tail -2
+fi
 fi
 node tools/stats.js >/dev/null
 node -e 'const g=require("./audio/generated.json");const m=require("./audio/manifest.json");
