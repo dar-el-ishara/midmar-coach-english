@@ -9,7 +9,7 @@ module.exports = [
       "الجمل: We reduce the volume before a match. The intensity stays high.",
       "الموازنة بينهم هي مفتاح الإعداد."],
     words: mk([["load", "حمل", "لود", "The training load is high.", "الحمل التدريبي عالي"], ["volume", "حجم", "ڤوليوم", "We reduce the volume.", "بنقلل الحجم"],
-      ["intensity", "شدة", "إنتنسيتي", "The intensity stays high.", "الشدة بتفضل عالية"], ["session load", "حمل الحصة", "سيشن لود", "Session load is measured.", "حمل الحصة بيتقاس"],
+      ["intensity", "شدة", "إنتنسيتي", "The intensity stays high.", "الشدة بتفضل عالية"], ["session load", "حمل الحصة (RPE × عدد الدقايق)", "سيشن لود", "Session load = RPE × minutes.", "حمل الحصة بيتقاس"],
       ["recovery day", "يوم استشفاء", "ريكَوَري داي", "Tomorrow is a recovery day.", "بكرة يوم استشفاء"], ["overload", "زيادة الحمل", "أوڤرلود", "Progressive overload.", "زيادة تدريجية للحمل"],
       ["taper", "تخفيف قبل الماتش", "تيپَر", "We taper before the match.", "بنخفف قبل الماتش"], ["monitor", "يراقب", "مونيتَر", "We monitor the load weekly.", "بنراقب الحمل أسبوعيًا"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "My workload is high this week.", a: "شغلي كتير الأسبوع ده." }, { e: "I need a recovery day.", a: "محتاج يوم استشفاء." }] },
@@ -22,7 +22,7 @@ module.exports = [
 
   V({ id: "U4-3-L02", titleEn: "RPE and recovery", minutes: 26, prev: ["U4-3-L01"],
     goal: "تستخدم مقياس الجهد RPE وتشرح الاستشفاء.",
-    explain: ["RPE = معدل الجهد المتصور من 1 لـ10. اللاعب بيقيّم صعوبة الحصة.",
+    explain: ["RPE = معدل الجهد المتصور من 0 لـ10 (0 = مفيش مجهود، 5 = قوي، 10 = أقصى مجهود). حمل الحصة (sRPE) = RPE × عدد دقايق الحصة.",
       "الجمل: His RPE was eight. He needs more recovery.",
       "الاستشفاء: sleep, nutrition, mobility, rest day."],
     words: mk([["RPE", "مقياس الجهد", "آر پي إي", "His RPE was eight.", "مقياس جهده كان 8"], ["rate", "معدل/يقيّم", "ريت", "Rate the session from one to ten.", "قيّم الحصة من 1 لـ10"],

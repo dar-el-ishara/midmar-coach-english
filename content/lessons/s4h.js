@@ -68,7 +68,7 @@ module.exports = [
     simpler: { intro: "راجع: strain, out for, return.", bullets: ["شد · غياب · عودة"], examples: [{ e: "Out for three weeks.", a: "غياب تلات أسابيع." }] },
     altExamples: [{ e: "He needs medical clearance.", a: "محتاج تصريح طبي." }] }),
 
-  V({ id: "U4-4-L10", titleEn: "B1 mid-test", minutes: 30, prev: ["U4-4-L09"],
+  V({ id: "U4-4-L10", titleEn: "Unit 4 test", minutes: 30, prev: ["U4-4-L09"],
     goal: "تختبر مستواك B1 في الأربع مهارات.",
     explain: ["القراءة: مقال تدريبي · الاستماع: تقرير طبي · الكتابة: تقرير أسبوعي · الكلام: شرح خطة.",
       "المعيار: 70% يعني جاهز للتكميل.",

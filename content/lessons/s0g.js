@@ -1,14 +1,14 @@
 /* S0 · U0-4 · L01–L05 */
 const H = require("./_helpers"), V = H.vocabLesson, E = H.wordEntry;
-const mk = (rows, pos, dom) => rows.map(([en, ar, pron, pitch]) => E({ en, ar, pron, pos: pos || "اسم", ex: { e: pitch || ("This is " + en + "."), a: ar }, pitch: pitch || "" }));
+const mk = (rows, pos, dom) => rows.map(([en, ar, pron, pitch, pitchAr]) => E({ en, ar, pron, pos: pos || "اسم", ex: { e: pitch || ("This is " + en + "."), a: pitchAr || ar }, pitch: pitch || "" }));
 
 const train30 = mk([
   ["session", "حصة تدريب", "سيشن"], ["drill", "تمرين", "دريل"], ["exercise", "تمرين بدني", "إكسِسايز"], ["warm-up", "إحماء", "وورم أپ"],
   ["cool-down", "تهدئة", "كول داون"], ["stretching", "إطالة", "ستريتشينج"], ["fitness", "لياقة", "فيتنس"], ["strength", "قوة", "سترينجث"],
-  ["speed", "سرعة", "سپيد"], ["agility", "رشاقة", "أجيلتي"], ["technique", "مهارة/تكنيك", "تكنيك"], ["tactics", "تكتيك", "تكتيكس"],
+  ["speed", "سرعة", "سپيد", "Speed wins duels.", "السرعة بتكسب الالتحامات"], ["agility", "رشاقة", "أجيلتي", "Agility training is twice a week.", "تدريب الرشاقة مرتين في الأسبوع"], ["technique", "مهارة/تكنيك", "تكنيك", "Technique comes before speed.", "المهارة قبل السرعة"], ["tactics", "تكتيك", "تكتيكس", "We work on tactics every week.", "بنشتغل على التكتيك كل أسبوع"],
   ["formation", "خطة/تشكيل", "فورميشِن"], ["position", "مركز/وضع", "پوزيشِن"], ["movement", "تحرك", "موڤمِنت"], ["recovery", "استشفاء", "ريكَڤري"],
   ["injury", "إصابة", "إنجري"], ["rest", "راحة", "رِست"], ["intensity", "شدة", "إنتنسِتي"], ["load", "حمل", "لود"],
-  ["plan", "خطة", "پلان"], ["goal", "هدف", "جول"], ["target", "مستهدف", "تارجت"], ["progress", "تقدم", "پروجريس"],
+  ["plan", "خطة", "پلان"], ["goal", "مرمى / هدف", "جول"], ["target", "مستهدف", "تارجت"], ["progress", "تقدم", "پروجريس"],
   ["level", "مستوى", "ليفل"], ["group", "مجموعة", "جروب"], ["team", "فريق", "تيم"], ["player", "لاعب", "پلاير"],
   ["coach", "مدرب", "كوتش"], ["staff", "جهاز فني", "ستاف"]
 ], "اسم");
@@ -17,10 +17,10 @@ const play30 = mk([
   ["pass", "تمريرة", "پاس"], ["shot", "تسديدة", "شوت"], ["cross", "عرضية", "كروس"], ["dribble", "مراوغة", "دريبِل"],
   ["tackle", "التحام/افتكاك", "تاكِل"], ["header", "ضربة رأس", "هيدر"], ["save", "تصدي", "سيڤ"], ["corner", "ركنية", "كورنر"],
   ["free kick", "ضربة حرة", "فري كيك"], ["penalty", "ضربة جزاء", "پينالتي"], ["offside", "تسلل", "أوفسايد"], ["foul", "خطأ", "فاول"],
-  ["card", "كارت", "كارد"], ["referee", "حكم", "ريفري"], ["score", "نتيجة/يسجل", "سكور"], ["assist", "صناعة هدف", "أسِست"],
+  ["card", "كارت (أصفر/أحمر)", "كارد"], ["referee", "حكم", "ريفري"], ["score", "نتيجة المباراة / يسجّل", "سكور"], ["assist", "صناعة هدف", "أسِست"],
   ["possession", "استحواذ", "پوزيشِن"], ["attack", "هجوم", "أتاك"], ["defense", "دفاع", "ديفنس"], ["midfield", "وسط الملعب", "ميدفيلد"],
   ["wing", "جناح", "وينج"], ["counter", "هجمة مرتدة", "كاونتر"], ["pressure", "ضغط", "پريشر"], ["space", "مساحة", "سپيس"],
-  ["first touch", "لمسة أولى", "فيرست تاتش"], ["second ball", "الكرة الثانية", "سيكند بول"], ["duel", "التحام ثنائي", "ديوَل"],
+  ["first touch", "لمسة أولى", "فيرست تاتش"], ["second ball", "الكورة التانية", "سيكند بول"], ["duel", "التحام ثنائي", "ديوَل"],
   ["tempo", "إيقاع", "تيمپو"], ["build-up", "بناء الهجمة", "بيلد أپ"], ["finish", "إنهاء", "فينش"]
 ], "اسم");
 
@@ -73,7 +73,7 @@ module.exports = [
       { q: "first touch معناها؟", options: ["لمسة أولى", "أول مباراة", "أول هدف"], answer: 0, why: "first touch = اللمسة الأولى." },
       { q: "possession معناها؟", options: ["استحواذ", "هجوم", "دفاع"], answer: 0, why: "possession = استحواذ." }],
     simpler: { intro: "5 كلمات بس.", bullets: ["pass تمريرة · shot تسديدة · goal هدف · team فريق · match مباراة"], examples: [{ e: "Nice pass!", a: "تمريرة حلوة!" }] },
-    altExamples: [{ e: "Win the duel.", a: "اكسب الالتحام." }] }),
+    altExamples: [{ e: "Win the duel.", a: "اكسب التحام." }] }),
 
   V({ id: "U0-4-L03", titleEn: "Core movement verbs", minutes: 20, prev: ["U0-4-L02"],
     goal: "تستخدم أفعال الحركة الأساسية في الأوامر اليومية.",

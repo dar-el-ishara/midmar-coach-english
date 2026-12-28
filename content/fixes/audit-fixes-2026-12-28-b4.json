@@ -1,0 +1,328 @@
+{
+ "meta": {
+  "name": "تصحيحات التدقيق ٢٨/١٢/٢٠٢٦ — دفعة ٤ (S3: U3-1 … U3-6)",
+  "note": "نفس العقد: رقم الخطأ · الملف · قبل · بعد · السبب."
+ },
+ "entries": [
+  {
+   "err": "E-084",
+   "lesson": "U3-1-L01",
+   "file": "content/lessons/s3a.js",
+   "find": "[\"wanted\", \"أراد (ماضي)\", \"وونتِد\", \"He wanted more.\", \"هو عايز أكتر\"]",
+   "replace": "[\"wanted\", \"أراد (ماضي)\", \"وونتِد\", \"He wanted more.\", \"كان عايز أكتر\"]",
+   "why": "الماضي كان مترجم حاضر، فالدرس بيلغي نفسه."
+  },
+  {
+   "err": "E-085",
+   "lesson": "U3-1-L01",
+   "file": "content/lessons/s3a.js",
+   "find": "دي أهم قاعدة نطق في الماضي — لو غلطت فيها، اللاعب مش هيفهم الزمن.",
+   "replace": "دي قاعدة نطق مهمة في الماضي — لو غلطت فيها، الكلمة تبقى غريبة على ودنه.",
+   "why": "ادعاء مبالغ فيه (أهم قاعدة + اللاعب مش هيفهم)."
+  },
+  {
+   "err": "E-087",
+   "lesson": "U3-1-L02",
+   "file": "content/lessons/s3a.js",
+   "find": "titleEn: \"Thirty irregular verbs\", minutes: 26",
+   "replace": "titleEn: \"Twelve core irregular verbs\", minutes: 26",
+   "why": "العنوان كان بيقول ٣٠ فعل والدرس ١٢."
+  },
+  {
+   "err": "E-087b",
+   "lesson": "U3-1-L02",
+   "file": "content/lessons/s3a.js",
+   "find": "goal: \"تحفظ 30 فعل شاذ في الماضي وتستخدمهم في الحكي.\"",
+   "replace": "goal: \"تحفظ 12 فعل شاذ أساسي في الماضي وتستخدمهم في الحكي.\"",
+   "why": "نفس السبب: توحيد الرقم مع المحتوى."
+  },
+  {
+   "err": "E-088",
+   "lesson": "U3-1-L02",
+   "file": "content/lessons/s3a.js",
+   "find": "\"We lost the ball.\", \"فقدنا الكورة\"",
+   "replace": "\"We lost the ball.\", \"ضيّعنا الكورة\"",
+   "why": "«فقدنا» فصحى؛ المصري «ضيّعنا»."
+  },
+  {
+   "err": "E-089",
+   "lesson": "U3-1-L02",
+   "file": "content/lessons/s3a.js",
+   "find": "[\"scored\", \"سجل\", \"سكورد\", \"He scored twice.\", \"سجل مرتين\"]",
+   "replace": "[\"kept\", \"حافظ على\", \"كيپت\", \"He kept the ball.\", \"حافظ على الكورة\"]",
+   "why": "scored فعل منتظم، ومكانه مش في درس الأفعال الشاذة (القاعدة نفسها بتقول كده)."
+  },
+  {
+   "err": "E-091",
+   "lesson": "U3-1-L04",
+   "file": "content/lessons/s3a.js",
+   "find": "\"didn't\", \"لم (نفي)\"",
+   "replace": "\"didn't\", \"ما…ش (نفي)\"",
+   "why": "«لم» فصحى مش المستخدم في شرح التطبيق."
+  },
+  {
+   "err": "E-092",
+   "lesson": "U3-1-L05",
+   "file": "content/lessons/s3a.js",
+   "find": "{ e: \"The session began at six.\", a: \"الحصة بدأت ستة.\" }",
+   "replace": "{ e: \"The session began at six.\", a: \"الحصة بدأت الساعة ستة.\" }",
+   "why": "الوقت لازم يتقال «الساعة»."
+  },
+  {
+   "err": "E-093",
+   "lesson": "U3-1-L06",
+   "file": "content/lessons/s3b.js",
+   "find": "[\"equalised\", \"تعادل\", \"إيكوالايزد\"",
+   "replace": "[\"equalised\", \"عدّل النتيجة\", \"إيكوالايزد\"",
+   "why": "equalised = عدّل النتيجة، مش «تعادل» (draw)."
+  },
+  {
+   "err": "E-094",
+   "lesson": "U3-1-L07",
+   "file": "content/lessons/s3b.js",
+   "find": "[\"slept\", \"نمت\", \"سليپت\", \"I slept at eleven.\", \"نمt الساعة حداشر\"]",
+   "replace": "[\"slept\", \"نمت\", \"سليپت\", \"I slept at eleven.\", \"نمت الساعة حداشر\"]",
+   "why": "حرف لاتيني داخل الكلمة العربية (نمt)."
+  },
+  {
+   "err": "E-094b",
+   "lesson": "U3-1-L07",
+   "file": "content/lessons/s3b.js",
+   "find": "altExamples: [{ e: \"I slept at eleven.\", a: \"نمt حداشر.\" }]",
+   "replace": "altExamples: [{ e: \"I slept at eleven.\", a: \"نمت الساعة حداشر.\" }]",
+   "why": "نفس الحرف اللاتيني في المثال البديل."
+  },
+  {
+   "err": "E-097",
+   "lesson": "U3-1-L08",
+   "file": "content/lessons/s3b.js",
+   "find": "[\"recount\", \"يحكي\", \"ريكَونت\"",
+   "replace": "[\"recount\", \"يحكي / يوصف\", \"ريكَونت\"",
+   "why": "recount كلمة رسمية نادرة لمستوى A2 — اتوضّح معناها بمرادف مألوف."
+  },
+  {
+   "err": "E-098",
+   "lesson": "U3-1-L09",
+   "file": "content/lessons/s3b.js",
+   "find": "altExamples: [{ e: \"Next session we work on shooting.\", a: \"الحصة الجاية التسديد.\" }]",
+   "replace": "altExamples: [{ e: \"Next session we work on shooting.\", a: \"الحصة الجاية هنشتغل على التسديد.\" }]",
+   "why": "الترجمة كانت ناقصة فعل."
+  },
+  {
+   "err": "E-099",
+   "lesson": "U3-1-L09",
+   "file": "content/lessons/s3b.js",
+   "find": "[\"solution\", \"حل\", \"سوليوشِن\", \"The solution: more reps.\"",
+   "replace": "[\"solution\", \"حل\", \"سوليوشِن\", \"The solution: more repetitions.\"",
+   "why": "reps اختصار غير مشروح — كتبنا repetitions."
+  },
+  {
+   "err": "E-100",
+   "lesson": "U3-1-L10",
+   "file": "content/lessons/s3b.js",
+   "find": "    words: mk([[\"yesterday\", \"إمبارح\", \"يستردي\"], [\"last week\", \"الأسبوع اللي فات\", \"لاست ويك\"], [\"report\", \"تقرير\", \"ريبورت\"],\n      [\"result\", \"نتيجة\", \"ريزَلت\"], [\"match\", \"مباراة\", \"ماتش\"], [\"session\", \"حصة\", \"سيشن\"]], \"اسم\"),",
+   "replace": "    words: mk([[\"yesterday\", \"إمبارح\", \"يستردي\", \"Yesterday was long.\", \"إمبارح كان طويل\"], [\"last week\", \"الأسبوع اللي فات\", \"لاست ويك\", \"Last week was busy.\", \"الأسبوع اللي فات كان مشغول\"], [\"report\", \"تقرير\", \"ريبورت\", \"Write the report.\", \"اكتب التقرير\"],\n      [\"result\", \"نتيجة\", \"ريزَلت\", \"The result was good.\", \"النتيجة كانت كويسة\"], [\"match\", \"مباراة\", \"ماتش\", \"We have a match on Friday.\", \"عندنا مباراة يوم الجمعة\"], [\"session\", \"حصة\", \"سيشن\", \"The session was hard.\", \"الحصة كانت صعبة\"]], \"اسم\"),",
+   "why": "أمثلة «This is yesterday / This is last week» غلط — بقت جمل حقيقية."
+  },
+  {
+   "err": "E-101",
+   "lesson": "U3-2-L01",
+   "file": "content/lessons/s3c.js",
+   "find": "[\"attacking midfielder\", \"وسط مهاجم\", \"أتاكينج ميدفيلدر\", \"The attacking midfielder creates.\", \"الوسط المهاجم بيصنع\"], [\"winger\", \"جناح\", \"وينجر\", \"The winger goes wide.\", \"الجناح بيخرج للجنب\"],",
+   "replace": "[\"attacking midfielder\", \"وسط مهاجم\", \"أتاكينج ميدفيلدر\", \"The attacking midfielder creates.\", \"الوسط المهاجم بيصنع\"], [\"right winger\", \"جناح أيمن\", \"رايت وينجر\", \"The right winger goes wide.\", \"الجناح الأيمن بيخرج للجنب\"], [\"left winger\", \"جناح أيسر\", \"ليفت وينجر\", \"The left winger cuts inside.\", \"الجناح الأيسر بيدخل للوسط\"],",
+   "why": "العنوان بيقول ١١ مركز والدرس كان ١٠ (مفيش RW وLW منفصلين)."
+  },
+  {
+   "err": "E-102",
+   "lesson": "U3-2-L02",
+   "file": "content/lessons/s3c.js",
+   "find": "The front three press high.\", a: \"التلاتة الهجوم بيضغطوا عالي.\"",
+   "replace": "The front three press high.\", a: \"التلاتة الهجومية بيضغطوا عالي.\"",
+   "why": "صفة مؤنثة: التلاتة الهجومية."
+  },
+  {
+   "err": "E-104",
+   "lesson": "U3-2-L03",
+   "file": "content/lessons/s3c.js",
+   "find": " [\"have to\", \"مضطر\", \"هاڤ تو\", \"We have to win.\", \"لازم نكسب\"],",
+   "replace": "",
+   "why": "«have to» معناها «لازم» زي must، فبيخلي سؤال «لازم =؟» فيه إجابتين صح. اتشال من الدرس."
+  },
+  {
+   "err": "E-105",
+   "lesson": "U3-2-L03",
+   "file": "content/lessons/s3c.js",
+   "find": "\"You can play out from the back.\", a: \"تقرروا تطلعوا بالكورة من ورا.\"",
+   "replace": "\"You can play out from the back.\", a: \"تقدروا تطلعوا بالكورة من الخلف.\"",
+   "why": "ترجمة غلط: can = تقدروا، و«من ورا» عامية مش شرح."
+  },
+  {
+   "err": "E-108",
+   "lesson": "U3-2-L05",
+   "file": "content/lessons/s3c.js",
+   "find": "[\"delay\", \"يأخر\", \"ديلاي\", \"Delay the attack.\", \"أخر الهجمة\"]",
+   "replace": "[\"delay\", \"يؤخّر\", \"ديلاي\", \"Delay the attack.\", \"أخّر الهجمة\"]",
+   "why": "إملاء: يؤخّر / أخّر."
+  },
+  {
+   "err": "E-109",
+   "lesson": "U3-2-L06",
+   "file": "content/lessons/s3d.js",
+   "find": "[\"regain\", \"يستعيد\", \"ريجين\", \"Regain possession high.\", \"استعيد الحيازة عالي\"]",
+   "replace": "[\"regain\", \"يسترجع الحيازة\", \"ريجين\", \"Regain possession high.\", \"استرجع الحيازة في ملعبهم\"]",
+   "why": "recover وregain كانوا بنفس الترجمة «يستعيد»."
+  },
+  {
+   "err": "E-110",
+   "lesson": "U3-2-L06",
+   "file": "content/lessons/s3d.js",
+   "find": "altExamples: [{ e: \"Regain possession high.\", a: \"استعيد الحيازة عالي.\" }]",
+   "replace": "altExamples: [{ e: \"Regain possession high.\", a: \"استرجع الحيازة في ملعبهم.\" }]",
+   "why": "«عالي» ترجمة حرفية لـhigh؛ المقصود في ملعب الخصم."
+  },
+  {
+   "err": "E-111",
+   "lesson": "U3-2-L07",
+   "file": "content/lessons/s3d.js",
+   "find": "[\"corner\", \"ناصية\", \"كورنَر\", \"At the corner.\", \"عند الناصية\"]",
+   "replace": "[\"corner\", \"ركن / ركنية\", \"كورنَر\", \"At the corner.\", \"عند الركن\"]",
+   "why": "corner كانت «ناصية» هنا و«ركن» في درس تاني."
+  },
+  {
+   "err": "E-114",
+   "lesson": "U3-2-L09",
+   "file": "content/lessons/s3d.js",
+   "find": "\"بعد كده التلاتة الهجوم بيضغطوا\"",
+   "replace": "\"بعد كده التلاتة الهجومية بيضغطوا\"",
+   "why": "نفس تصحيح الصفة المؤنثة."
+  },
+  {
+   "err": "E-116",
+   "lesson": "U3-3-L02",
+   "file": "content/lessons/s3e.js",
+   "find": "[\"warm-up\", \"تسخين\", \"وورم أپ\", \"Ten-minute warm-up.\", \"تسخين عشر دقايق\"]",
+   "replace": "[\"warm-up\", \"إحماء\", \"وورم أپ\", \"Ten-minute warm-up.\", \"إحماء عشر دقايق\"]",
+   "why": "warm-up كانت «تسخين» هنا و«إحماء» في كل الدروس اللي قبله — وحّدنا على إحماء."
+  },
+  {
+   "err": "E-117",
+   "lesson": "U3-3-L04",
+   "file": "content/lessons/s3e.js",
+   "find": "[\"cone\", \"شلن/كون\", \"كون\", \"Four cones.\", \"أربع كونات\"]",
+   "replace": "[\"cone\", \"مخروط\", \"كون\", \"Four cones.\", \"أربع مخاريط\"]",
+   "why": "cone = مخروط؛ «شلن» عملة و«كون» نقل صوتي."
+  },
+  {
+   "err": "E-117b",
+   "lesson": "U3-3-L04",
+   "file": "content/lessons/s3e.js",
+   "find": "{ q: \"cone معناها؟\", options: [\"كون/شلن\", \"كورة\", \"شبكة\"], answer: 0, why: \"cone = كون.\" }",
+   "replace": "{ q: \"cone معناها؟\", options: [\"مخروط\", \"كورة\", \"شبكة\"], answer: 0, why: \"cone = مخروط.\" }",
+   "why": "نفس الخطأ في سؤال الفهم."
+  },
+  {
+   "err": "E-118",
+   "lesson": "U3-3-L05",
+   "file": "content/lessons/s3e.js",
+   "find": "[\"bibs\", \"بِيبات\", \"بيبز\", \"Twelve bibs.\", \"اتناشر بيبة\"]",
+   "replace": "[\"bibs\", \"فيستات (قمصان تدريب)\", \"بيبز\", \"Twelve bibs.\", \"اتناشر فيست\"]",
+   "why": "«بِيبات» نقل صوتي مش معنى."
+  },
+  {
+   "err": "E-118b",
+   "lesson": "U3-3-L05",
+   "file": "content/lessons/s3e.js",
+   "find": "{ q: \"bibs =؟\", options: [\"بِيبات\", \"كور\", \"كونات\"], answer: 0, why: \"bibs = بِيبات.\" }",
+   "replace": "{ q: \"bibs =؟\", options: [\"فيستات\", \"كور\", \"مخاريط\"], answer: 0, why: \"bibs = فيستات (قمصان تدريب).\" }",
+   "why": "نفس الخطأ في سؤال الفهم."
+  },
+  {
+   "err": "E-123",
+   "lesson": "U3-4-L04",
+   "file": "content/lessons/s3g.js",
+   "find": "[\"possession\", \"حيازة\", \"پوزيشن\", \"55 percent possession.\", \"حيازة 55%\"]",
+   "replace": "[\"possession\", \"حيازة\", \"پوزِشِن\", \"55 percent possession.\", \"حيازة 55%\"]",
+   "why": "«پوزيشن» دي نطق position مش possession."
+  },
+  {
+   "err": "E-124",
+   "lesson": "U3-4-L05",
+   "file": "content/lessons/s3g.js",
+   "find": "{ e: \"Our problem was time.\", a: \"مشكلتنا كانت الوقت.\" }",
+   "replace": "{ e: \"Our problem was time.\", a: \"مشكلتنا كانت في الوقت.\" }",
+   "why": "الترجمة ناقصة حرف جر."
+  },
+  {
+   "err": "E-127",
+   "lesson": "U3-4-L09",
+   "file": "content/lessons/s3h.js",
+   "find": "{ e: \"We won the project.\", a: \"كسبنا المشروع.\" }",
+   "replace": "{ e: \"We won the contract.\", a: \"كسبنا العقد.\" }",
+   "why": "«كسبنا المشروع» مش ترجمة طبيعية لـwon the project في سياق شغل."
+  },
+  {
+   "err": "E-128",
+   "lesson": "U3-4-L09",
+   "file": "content/lessons/s3h.js",
+   "find": "[\"coach said\", \"المدرب قال\", \"كوتش سيد\", \"The coach said we we",
+   "replace": "[\"clean sheet\", \"شبكة نظيفة\", \"كلين شيت\", \"We kept a clean sheet. The coach said we we",
+   "why": "«coach said» مش مصطلح مفردات — بقى مصطلح تقرير حقيقي."
+  },
+  {
+   "err": "E-134",
+   "lesson": "U3-5-L06",
+   "file": "content/lessons/s3j.js",
+   "find": "\"سَگجِست\"",
+   "replace": "\"سَجِست\"",
+   "why": "«گ» مستخدمة هنا بس، وباقي التطبيق بيكتب /dʒ/ بـ«ج» (جود، جيم)."
+  },
+  {
+   "err": "E-134b",
+   "lesson": "U3-5-L06",
+   "file": "content/lessons/s3k.js",
+   "find": "\"سَگجِست\"",
+   "replace": "\"سَجِست\"",
+   "why": "نفس التصحيح في الدرس التاني اللي فيه الكلمة."
+  },
+  {
+   "err": "E-136",
+   "lesson": "U3-6-L01",
+   "file": "content/lessons/s3k.js",
+   "find": "[\"possession\", \"حيازة\", \"پوزيشن\", \"55 percent possession.\", \"حيازة 55%\"]",
+   "replace": "[\"possession\", \"حيازة\", \"پوزِشِن\", \"55 percent possession.\", \"حيازة 55%\"]",
+   "why": "نفس خطأ النطق (position)."
+  },
+  {
+   "err": "E-137",
+   "lesson": "U3-6-L01",
+   "file": "content/lessons/s3k.js",
+   "find": "\"The turning point was the goal.\", \"نقطة التحول كانت الهدف\"",
+   "replace": "\"The turning point was the goal.\", \"نقطة التحول كان الهدف\"",
+   "why": "تطابق المبتدأ والخبر: نقطة التحول (مؤنث) + كان الهدف (خبر مذكر) — الصياغة الصح «كان الهدف»."
+  },
+  {
+   "err": "E-138",
+   "lesson": "U3-6-L01",
+   "file": "content/lessons/s3k.js",
+   "find": "[\"available\", \"متاح\", \"أڤيلبل\", \"Is Friday available?\", \"الجمعة متاح؟\"]",
+   "replace": "[\"available\", \"متاح\", \"أڤيلبل\", \"Is Friday available?\", \"هل الجمعة مناسبة؟\"]",
+   "why": "الترجمة كانت مكسورة (الجمعة متاح؟)."
+  },
+  {
+   "err": "E-141",
+   "lesson": "U3-6-L08",
+   "file": "content/lessons/s3l.js",
+   "find": "\"بجهز الخطة، بيدير الحصة، وبقيّم نفسي.\"",
+   "replace": "\"بجهز الخطة، بدير الحصة، وبقيّم نفسي.\"",
+   "why": "ضمير المتكلم: بدير مش بيدير."
+  },
+  {
+   "err": "E-142",
+   "lesson": "U3-6-L09",
+   "file": "content/lessons/s3l.js",
+   "find": "لو عرفت 70%، انت جاهز لـB1.",
+   "replace": "لو عدّيت الاختبار، تبقى جاهز لـB1.",
+   "why": "شرط ٧٠٪ بلا مصدر — اتحول لشرط النجاح الفعلي."
+  }
+ ]
+}

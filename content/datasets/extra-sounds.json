@@ -16,7 +16,7 @@
  ],
  "pronErrors":[
   {"id":"epenthesis","ar":"تحط حركة بين الساكنين","example":"«باس» بدل pass، و«ستوب» بدل stop","fix":"الإنجليزي بيجمع ساكنين ورا بعض من غير حركة: st-op, p-ass. اسحب النفس من غير ما تفتح الفم.","drill":"قول: stop · pass · shoot · team — من غير حركة في النص."},
-  {"id":"p-b","ar":"تنطق P زي B","example":"pass تبقى bass، وpitch تبقى bitch","fix":"P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق.","drill":"قول أزواج: pass/bass · pin/bin · cap/cab."},
+  {"id":"p-b","ar":"تنطق P زي B","example": "pass تبقى bass، وpitch تبقى كلمة تانية خالص","fix":"P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق.","drill":"قول أزواج: pass/bass · pin/bin · cap/cab."},
   {"id":"v-f","ar":"تنطق V زي F","example":"voice تبقى «فويس»، very تبقى «فيري»","fix":"V فيها صوت (ڤ): الشفة السفلية على الأسنان العليا واهتزاز في الحلق. F من غير صوت.","drill":"قول: voice · very · save · five."},
   {"id":"th","ar":"تنطق TH زي T أو S","example":"three تبقى «تري» أو «سري»","fix":"حط طرف اللسان بين الأسنان واطلع هوا (ث) أو شغّل صوت (ذ).","drill":"قول: three · think · this · that."},
   {"id":"ng","ar":"تنطق NG زي «نج»","example":"running تبقى «رَنينج» بصوت ج واضح","fix":"صوت واحد من الأنف في الآخر، من غير «ج» منفصلة.","drill":"قول: running · passing · playing."},

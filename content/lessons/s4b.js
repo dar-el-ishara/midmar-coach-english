@@ -5,7 +5,7 @@ const mk = (rows, pos) => rows.map(([en, ar, pron, ex, exAr]) => E({ en, ar, pro
 module.exports = [
   V({ id: "U4-1-L06", titleEn: "Reading: a foreign coaching article", minutes: 28, prev: ["U4-1-L05"],
     goal: "تقرأ مقال تدريبي أجنبي وتستخرج الفكرة والأدلة.",
-    explain: ["النص: Modern pressing is not about running more. It is about running together. A compact block of eight players can win the ball in six seconds if the first press is correct.",
+    explain: ["النص: Modern pressing is not about running more. It is about running together. Many coaches aim to win the ball back within five to six seconds if the first press is correct.",
       "اقرأ مرة للفكرة، ومرة للأرقام والكلمات المفتاحية.",
       "بعدها لخص في 3 جمل."],
     words: mk([["article", "مقال", "آرتِكل", "A coaching article.", "مقال تدريبي"], ["according to the article", "حسب المقال", "أكوردينج تو ذي آرتِكل", "According to the article, pressing is collective.", "حسب المقال الضغط جماعي"],
@@ -39,7 +39,7 @@ module.exports = [
     goal: "تحل مشكلة سكن مع المالك بالإنجليزي.",
     explain: ["الجمل: The heating is not working. The water is cold. Could you send someone?",
       "الحل: I would like a repair or a reduction in the rent.",
-      "محتاجة نبرة محترمة وواضحة."],
+      "محتاج نبرة محترمة وواضحة."],
     words: mk([["landlord", "مالك العقار", "لاندلورد", "I called the landlord.", "كلمت المالك"], ["rent", "إيجار", "رِنت", "The rent is due on Friday.", "الإيجار مستحق الجمعة"],
       ["heating", "تدفئة", "هيتينج", "The heating is not working.", "التدفئة مش شغالة"], ["repair", "إصلاح", "رِپير", "I need a repair.", "محتاج إصلاح"],
       ["leak", "تسريب", "ليك", "There is a leak in the bathroom.", "في تسريب في الحمام"], ["deposit", "تأمين", "ديپوزيت", "The deposit was paid.", "التأمين اتدفع"],

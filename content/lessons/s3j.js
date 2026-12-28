@@ -9,7 +9,7 @@ module.exports = [
       "الحل: Can we change the time? I suggest we move the session.",
       "الشكوى الهادية بتوصل أسرع."],
     words: mk([["problem", "مشكلة", "پروبلم", "There is a problem with the pitch.", "في مشكلة في الملعب"], ["complaint", "شكوى", "كومپلينت", "I have a complaint.", "عندي شكوى"],
-      ["suggest", "أقترح", "سَگجِست", "I suggest we change the time.", "أقترح نغير الوقت"], ["change the time", "نغير الوقت", "تشينج ذا تايم", "Can we change the time?", "نقدر نغير الوقت؟"],
+      ["suggest", "أقترح", "سَجِست", "I suggest we change the time.", "أقترح نغير الوقت"], ["change the time", "نغير الوقت", "تشينج ذا تايم", "Can we change the time?", "نقدر نغير الوقت؟"],
       ["sorry for", "آسف على", "سوري فور", "Sorry for the problem.", "آسف على المشكلة"], ["solve", "يحل", "سولڤ", "We can solve this.", "نقدر نحل ده"],
       ["as soon as possible", "في أقرب وقت", "آز سون آز پوسبل", "Please reply as soon as possible.", "رد في أقرب وقت لو سمحت"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "There is a problem with my order.", a: "في مشكلة في طلبي." }, { e: "I suggest we meet tomorrow.", a: "أقترح نتقابل بكرة." }] },

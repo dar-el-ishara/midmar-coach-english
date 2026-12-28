@@ -3,7 +3,7 @@ const H = require("./_helpers"), V = H.vocabLesson, E = H.wordEntry;
 const mk = (rows, pos) => rows.map(([en, ar, pron, ex, exAr]) => E({ en, ar, pron, pos: pos || "اسم", ex: { e: ex || ("This is " + en + "."), a: exAr || ar }, pitch: "" }));
 
 module.exports = [
-  V({ id: "U4-6-L01", titleEn: "Vocabulary review 800–1500", minutes: 26, prev: ["U4-5-L10"],
+  V({ id: "U4-6-L01", titleEn: "Vocabulary review: B1 core words", minutes: 26, prev: ["U4-5-L10"],
     goal: "تراجع أهم كلمات B1 اللي هتحتاجها في الشغل.",
     explain: ["المراجعة على 6 مجموعات: تكتيك، بدني، طبي، إداري، عمل، حياة.",
       "لكل كلمة: معنى + مثال من شغلك.",
@@ -27,7 +27,7 @@ module.exports = [
       "المراجعة دي بتثبت القواعد للأبد."],
     words: mk([["have worked", "اشتغلت (خبرة)", "هاڤ ويركت", "I have worked here for two years.", "اشتغلت هنا سنتين"], ["worked", "اشتغلت (ماضي)", "ويركت", "I worked there last year.", "اشتغلت هناك السنة اللي فاتت"],
       ["will work", "هشتغل", "ويل ويرك", "I will work on Friday.", "هشتغل الجمعة"], ["was cancelled", "اتلغى", "واز كانسِلد", "The session was cancelled.", "الحصة اتلغت"],
-      ["must", "لازم", "مَست", "We must stay compact.", "لازم نفضل قريبين"], ["if", "لو", "إف", "If we press, we win the ball.", "لو ضغطنا نكسب الكورة"]], "فعل"),
+      ["must", "لازم", "مَست", "We must stay compact.", "لازم نفضل قريبين"], ["if", "لو", "إف", "If we press, we will win the ball.", "لو ضغطنا نكسب الكورة"]], "فعل"),
     rule: { title: "خريطة الأزمنة", body: "present perfect (خبرة) · past simple (وقت محدد) · future (will/going to) · passive (be+V3) · modal + مجرد.", examples: [{ e: "I have worked here for two years and I worked there last year.", a: "اشتغلت هنا سنتين واشتغلت هناك السنة اللي فاتت." }] },
     life: { title: "في الحياة اليومية", items: [{ e: "I have worked here for two years.", a: "اشتغلت هنا سنتين." }, { e: "I will work on Friday.", a: "هشتغل الجمعة." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "The session was cancelled, so we will train tomorrow.", a: "الحصة اتلغت، فهنتدرب بكرة." }, { e: "If we press together, we win the ball.", a: "لو ضغطنا مع بعض بنكسب الكورة." }] },

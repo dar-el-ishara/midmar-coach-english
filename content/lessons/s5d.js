@@ -64,7 +64,7 @@ module.exports = [
     pitchUse: { title: "في الملعب", items: [{ e: "Let's review the player reports.", a: "خلينا نراجع تقارير اللاعيبة." }, { e: "Your wording is precise and neutral.", a: "كلامك دقيق ومحايد." }] },
     produce: [{ type: "write", prompt: "قيّم لاعب في 6 جمل", model: "Technically he is a four: his first touch is reliable. Tactically he is a three: he is occasionally late. Physically he is a four. Mentally he is a three under pressure. Evidence: eight matches and video. Priority: positioning, because it affects the block." }, { type: "say", prompt: "اقرأ التقييم بصوت عالي", model: "Technically he is a four and tactically a three. My first priority is positioning because it affects the block." }],
     quiz: [{ q: "criteria =؟", options: ["معايير", "تقارير", "أرقام"], answer: 0, why: "criteria." },
-      { q: "«محايد» في المقارنة يعني؟", options: ["whereas / compared with", "bad / good", "best / worst"], answer: 0, why: "لغة محايدة." },
+      { q: "أي عبارة بتخلي المقارنة محايدة؟", options: ["less effective in the air", "bad in the air", "weak in the air"], answer: 0, why: "less effective وصف محايد، وbad/weak أحكام." },
       { q: "impact =؟", options: ["أثر", "هدف", "دليل"], answer: 0, why: "impact." }],
     simpler: { intro: "راجع: criteria, evidence, priority.", bullets: ["معايير · دليل · أولوية"], examples: [{ e: "Evidence: eight matches.", a: "الدليل: تمانية ماتشات." }] },
     altExamples: [{ e: "His performance is consistent.", a: "أداؤه ثابت." }] }),
