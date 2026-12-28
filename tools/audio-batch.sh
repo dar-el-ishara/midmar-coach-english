@@ -9,7 +9,8 @@ ZIP="${1:?zip required}"
 W=$(mktemp -d)
 unzip -q "$ZIP" -d "$W"
 MAP=$(find "$W" -name "ingest-map.tsv" | head -1)
-[ -n "$MAP" ] || { echo "مفيش ingest-map.tsv جوه الـzip" >&2; exit 1; }
+[ -z "$MAP" ] && MAP=$(find "$W" -name "map.tsv" | head -1)
+[ -n "$MAP" ] || { echo "مفيش ingest-map.tsv ولا map.tsv جوه الـzip" >&2; exit 1; }
 # الخريطة ممكن تكون عمودين (key · path) أو أربعة (seq · voice · id · text)
 : > /tmp/mce-batch-map.tsv
 ncols=$(head -1 "$MAP" | awk -F'\t' '{print NF}')

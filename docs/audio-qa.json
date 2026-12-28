@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T10:49:12.059Z",
+ "generatedAt": "2026-12-28T10:51:51.500Z",
  "scope": "batch:mce-batch-map.tsv",
  "silentThresholdDb": -45,
  "counts": {
@@ -13,184 +13,184 @@
  },
  "failSample": [
   {
-   "id": "2b53dee7a4e8",
+   "id": "1cf3a194fd7e",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2b53dee7a4e8.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1cf3a194fd7e.mp3"
    ]
   },
   {
-   "id": "834427f5c30f",
+   "id": "9694bda7cf28",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/834427f5c30f.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9694bda7cf28.mp3"
    ]
   },
   {
-   "id": "4e755e2fee73",
+   "id": "db09a7fad7fb",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4e755e2fee73.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/db09a7fad7fb.mp3"
    ]
   },
   {
-   "id": "d30c999f8e1d",
+   "id": "79add24e7089",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d30c999f8e1d.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/79add24e7089.mp3"
    ]
   },
   {
-   "id": "c8df66df50b3",
+   "id": "4f22528d90e8",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c8df66df50b3.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4f22528d90e8.mp3"
    ]
   },
   {
-   "id": "93f80e92630e",
+   "id": "c2cf25417e0b",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/93f80e92630e.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c2cf25417e0b.mp3"
    ]
   },
   {
-   "id": "e6db284ccdfe",
+   "id": "48e542d3cdf1",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e6db284ccdfe.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/48e542d3cdf1.mp3"
    ]
   },
   {
-   "id": "0d16e870cb55",
+   "id": "5aa435200128",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0d16e870cb55.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5aa435200128.mp3"
    ]
   },
   {
-   "id": "9ae06080db94",
+   "id": "f83487c47cd2",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9ae06080db94.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f83487c47cd2.mp3"
    ]
   },
   {
-   "id": "295a98021794",
+   "id": "f747c821ae14",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/295a98021794.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f747c821ae14.mp3"
    ]
   },
   {
-   "id": "002b80055ebb",
+   "id": "35ffb4118103",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/002b80055ebb.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/35ffb4118103.mp3"
    ]
   },
   {
-   "id": "a84bd718d516",
+   "id": "b0af7279658a",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a84bd718d516.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b0af7279658a.mp3"
    ]
   },
   {
-   "id": "e8ee25279215",
+   "id": "80c9d1726a2e",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e8ee25279215.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/80c9d1726a2e.mp3"
    ]
   },
   {
-   "id": "b387323981df",
+   "id": "08f98f34436b",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b387323981df.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/08f98f34436b.mp3"
    ]
   },
   {
-   "id": "440701fff8d0",
+   "id": "30d9404f62ea",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/440701fff8d0.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/30d9404f62ea.mp3"
    ]
   },
   {
-   "id": "20c561559355",
+   "id": "8cf98043ba63",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/20c561559355.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8cf98043ba63.mp3"
    ]
   },
   {
-   "id": "6d8ca558f8f6",
+   "id": "7038da613e24",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6d8ca558f8f6.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7038da613e24.mp3"
    ]
   },
   {
-   "id": "b8ea7e1c8d2e",
+   "id": "61c9c75a14fb",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b8ea7e1c8d2e.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/61c9c75a14fb.mp3"
    ]
   },
   {
-   "id": "3483e6f77fc1",
+   "id": "62155d1409e3",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3483e6f77fc1.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/62155d1409e3.mp3"
    ]
   },
   {
-   "id": "793fd735433c",
+   "id": "7a68d051baa6",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/793fd735433c.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7a68d051baa6.mp3"
    ]
   },
   {
-   "id": "2d53baf2ae3d",
+   "id": "5d11ff35577d",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2d53baf2ae3d.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5d11ff35577d.mp3"
    ]
   },
   {
-   "id": "6615733e4af1",
+   "id": "8e94052f4771",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6615733e4af1.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8e94052f4771.mp3"
    ]
   },
   {
-   "id": "675055f32de6",
+   "id": "8c77e5786bce",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/675055f32de6.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8c77e5786bce.mp3"
    ]
   },
   {
-   "id": "34d735b07c1f",
+   "id": "c9a5285cc49e",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/34d735b07c1f.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c9a5285cc49e.mp3"
    ]
   },
   {
-   "id": "9bd87c714d3a",
+   "id": "bbb2856750a6",
    "where": "glossary",
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9bd87c714d3a.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/bbb2856750a6.mp3"
    ]
   }
  ],
  "results": [
   {
-   "id": "2b53dee7a4e8",
+   "id": "1cf3a194fd7e",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -203,90 +203,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2b53dee7a4e8.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1cf3a194fd7e.mp3"
    ],
-   "dur": 1.56,
-   "codec": "mp3",
-   "mean": -17.7,
-   "max": -1.8,
-   "sha": "ac9d7df3745fcf60cfd9dc26be78279efccb84678855b27d0baf36fe3f6248fb",
-   "text": "E. eleven",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2b53dee7a4e8.mp3"
-  },
-  {
-   "id": "834427f5c30f",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/834427f5c30f.mp3"
-   ],
-   "dur": 4.32,
-   "codec": "mp3",
-   "mean": -18.2,
-   "max": -0.4,
-   "sha": "e58f41a7f21b5fc41e5fc438f24ab3ccbaae9f3ef8ca9c913dbf9aeb32c39231",
-   "text": "dull. A dull pain.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/834427f5c30f.mp3"
-  },
-  {
-   "id": "4e755e2fee73",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4e755e2fee73.mp3"
-   ],
-   "dur": 7.64,
-   "codec": "mp3",
-   "mean": -18.7,
-   "max": -0.3,
-   "sha": "89b37b86ba4ce41fb52bd9b7fdd65fec9a70990568d667243dcfb0d4f5bc2b5a",
-   "text": "Dropout. Most dropout happens between twelve and fifteen.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4e755e2fee73.mp3"
-  },
-  {
-   "id": "d30c999f8e1d",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d30c999f8e1d.mp3"
-   ],
-   "dur": 2.72,
+   "dur": 6.04,
    "codec": "mp3",
    "mean": -18,
-   "max": -0.3,
-   "sha": "8e586845ec4b3e5c27c96dc11b708367b626bb33ca5bf712de7acb9548f89c5b",
-   "text": "Dropping Deep",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d30c999f8e1d.mp3"
+   "max": 0,
+   "sha": "f585650f196d2d09f64e9986246ed4e155555b5dbf8727e5b0f45135008916d2",
+   "text": "face each other. Stand and face each other.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1cf3a194fd7e.mp3"
   },
   {
-   "id": "c8df66df50b3",
+   "id": "9694bda7cf28",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -299,186 +227,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c8df66df50b3.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9694bda7cf28.mp3"
    ],
-   "dur": 4.36,
+   "dur": 5.56,
    "codec": "mp3",
-   "mean": -16.3,
-   "max": -0.2,
-   "sha": "be9905e0a53edadecb57fab97ba37132253ca92b600fb18a99c3fba00f1a72f5",
-   "text": "during. During the match.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c8df66df50b3.mp3"
-  },
-  {
-   "id": "93f80e92630e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/93f80e92630e.mp3"
-   ],
-   "dur": 5.52,
-   "codec": "mp3",
-   "mean": -17.5,
-   "max": -0.4,
-   "sha": "ab24f2ce0bbb50b108ac1d5530e121ae57a9ff9277d024dc284a7d4eb7821353",
-   "text": "due. The rent is due on the first.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/93f80e92630e.mp3"
-  },
-  {
-   "id": "e6db284ccdfe",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e6db284ccdfe.mp3"
-   ],
-   "dur": 3.96,
-   "codec": "mp3",
-   "mean": -17.1,
-   "max": -0.4,
-   "sha": "b7c08570895281137c9fe087b30a0e892c1fe2c627671564101040fc1a42812a",
-   "text": "Duel. Win your duels.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e6db284ccdfe.mp3"
-  },
-  {
-   "id": "0d16e870cb55",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0d16e870cb55.mp3"
-   ],
-   "dur": 8.56,
-   "codec": "mp3",
-   "mean": -18.3,
-   "max": -0.8,
-   "sha": "5b84e01d59d7df8dd9cb269cae715a98dd737121e4c1c8b58fcbba827abe8cbb",
-   "text": "Duration. The duration of the session is ninety minutes.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0d16e870cb55.mp3"
-  },
-  {
-   "id": "9ae06080db94",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9ae06080db94.mp3"
-   ],
-   "dur": 4.4,
-   "codec": "mp3",
-   "mean": -19.4,
-   "max": -0.2,
-   "sha": "21675f18cffca854eeff90ce73bd5f57d5d3f07a67f006377b6d4ec3a5241617",
-   "text": "eight. Number 8: eight.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9ae06080db94.mp3"
-  },
-  {
-   "id": "295a98021794",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/295a98021794.mp3"
-   ],
-   "dur": 4.72,
-   "codec": "mp3",
-   "mean": -17.3,
-   "max": -0.3,
-   "sha": "b43b61ef9ede35683224f17b6fdfe3c8b94ab414c20f9ee670bc8fac13c4866b",
-   "text": "early. I am early.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/295a98021794.mp3"
-  },
-  {
-   "id": "002b80055ebb",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/002b80055ebb.mp3"
-   ],
-   "dur": 5.68,
-   "codec": "mp3",
-   "mean": -18.5,
-   "max": -1,
-   "sha": "a3796e4162cb74f18a3b3c1e203a3e7668c80f326bd4878dd2f76a1a224b3068",
-   "text": "eighteen. Number 18: eighteen.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/002b80055ebb.mp3"
-  },
-  {
-   "id": "a84bd718d516",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a84bd718d516.mp3"
-   ],
-   "dur": 4.92,
-   "codec": "mp3",
-   "mean": -18.6,
+   "mean": -18.2,
    "max": -0.5,
-   "sha": "0a97facb6c5da9a1b2e06488c9ecd571cbd9c55067dab99f9b7819c3242ebff3",
-   "text": "easy. Passing is easy for him.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a84bd718d516.mp3"
+   "sha": "b5907d96b3bda3c1c7c5cf1abcd3387a3893c5dbb526255c1975c381c20bf48b",
+   "text": "eyes open. Keep your eyes open.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9694bda7cf28.mp3"
   },
   {
-   "id": "e8ee25279215",
+   "id": "db09a7fad7fb",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -491,18 +251,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e8ee25279215.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/db09a7fad7fb.mp3"
    ],
    "dur": 3,
    "codec": "mp3",
-   "mean": -15.6,
-   "max": -0.4,
-   "sha": "0c2ac6f5b870d38c103152a0906afc252141b1b34bc27bbfc6fb38868d95b110",
-   "text": "earlier. Earlier!",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e8ee25279215.mp3"
+   "mean": -20.4,
+   "max": 0,
+   "sha": "8a239b8eca7a1f766b8aad6e16734cecf82dc0be53c688029c53b574c1d66720",
+   "text": "F. foot",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/db09a7fad7fb.mp3"
   },
   {
-   "id": "b387323981df",
+   "id": "79add24e7089",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -515,18 +275,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b387323981df.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/79add24e7089.mp3"
    ],
-   "dur": 4.48,
+   "dur": 5.92,
    "codec": "mp3",
-   "mean": -19.3,
-   "max": -0.4,
-   "sha": "95435d7c90c552eedbe9656edf6c826a3a821b061fdd2874073f081597aff396",
-   "text": "eat. I eat at eight.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b387323981df.mp3"
+   "mean": -16.5,
+   "max": 0,
+   "sha": "f60234d7b290a9b2e52ce974e9c156668b567be5ee931a90fab2cd5479e2083b",
+   "text": "face forward. Face forward when you receive.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/79add24e7089.mp3"
   },
   {
-   "id": "440701fff8d0",
+   "id": "4f22528d90e8",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -539,90 +299,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/440701fff8d0.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4f22528d90e8.mp3"
    ],
-   "dur": 6,
-   "codec": "mp3",
-   "mean": -19.5,
-   "max": -0.4,
-   "sha": "ca877f7011938b65851f06b12e00459986397221ec7e27f4bf7ad431164d74be",
-   "text": "effectiveness. The effectiveness of the press.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/440701fff8d0.mp3"
-  },
-  {
-   "id": "20c561559355",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/20c561559355.mp3"
-   ],
-   "dur": 4.76,
-   "codec": "mp3",
-   "mean": -17.7,
-   "max": -0.3,
-   "sha": "0dcfec0865d1bfe392541c2bd3206b1e30eaf197ea499ae65df3adb1aacd2356",
-   "text": "eighty. We have eighty minutes.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/20c561559355.mp3"
-  },
-  {
-   "id": "6d8ca558f8f6",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6d8ca558f8f6.mp3"
-   ],
-   "dur": 4.48,
-   "codec": "mp3",
-   "mean": -18.1,
-   "max": -0.4,
-   "sha": "a6dcb5d58c83767ed9253279831d33617ffcb5bf63bb09534052f7f54ab128a9",
-   "text": "empty. The box is empty.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6d8ca558f8f6.mp3"
-  },
-  {
-   "id": "b8ea7e1c8d2e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "exists": true,
-    "valid": true,
-    "audible": true,
-    "text": true,
-    "url": false,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b8ea7e1c8d2e.mp3"
-   ],
-   "dur": 5.4,
+   "dur": 5.48,
    "codec": "mp3",
    "mean": -18.2,
-   "max": -0.4,
-   "sha": "b97c6adfcb62aca3bc5b65c438adeebdbc4f22d7fc59acb1dc2880c2f92495f4",
-   "text": "eighty-five. We have eighty-five minutes.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b8ea7e1c8d2e.mp3"
+   "max": 0,
+   "sha": "c819ca803085619d51f1e1b62e1b9a0278c4c84dff98e37d49448d541590011c",
+   "text": "face up. Face up to the defender.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4f22528d90e8.mp3"
   },
   {
-   "id": "3483e6f77fc1",
+   "id": "c2cf25417e0b",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -635,18 +323,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3483e6f77fc1.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c2cf25417e0b.mp3"
    ],
-   "dur": 5.84,
+   "dur": 4.24,
    "codec": "mp3",
-   "mean": -16.6,
-   "max": -0.4,
-   "sha": "68e6df504231a7a69068e51a6442b73f7c33274b86b204aa242d58e0519bd446",
-   "text": "eleven. Number 11: eleven.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3483e6f77fc1.mp3"
+   "mean": -18,
+   "max": 0,
+   "sha": "26f8a92e306765e76896c1d46ff8308f8cde8cc5a009023c2dcec474833cb515",
+   "text": "face. Face the ball.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c2cf25417e0b.mp3"
   },
   {
-   "id": "793fd735433c",
+   "id": "48e542d3cdf1",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -659,18 +347,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/793fd735433c.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/48e542d3cdf1.mp3"
    ],
-   "dur": 4.64,
+   "dur": 6.16,
    "codec": "mp3",
-   "mean": -17.5,
-   "max": -0.4,
-   "sha": "a2e11c8e8341af314ad130671c0aac12020b79ae9fe8a45c53eeaacb9178a1d0",
-   "text": "emergency. It is an emergency.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/793fd735433c.mp3"
+   "mean": -16.4,
+   "max": 0,
+   "sha": "f8a433436794ce17b0191ceaf67b8993875138271cb9c14171b22eea558f7890",
+   "text": "Face the Ball. Face the ball when you defend.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/48e542d3cdf1.mp3"
   },
   {
-   "id": "2d53baf2ae3d",
+   "id": "5aa435200128",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -683,18 +371,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2d53baf2ae3d.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5aa435200128.mp3"
    ],
-   "dur": 5.08,
+   "dur": 5.96,
    "codec": "mp3",
-   "mean": -16.6,
-   "max": -0.4,
-   "sha": "242d843a54a28088600897b9776676abf472389b2e158cfd04bd1d1762c8e4d0",
-   "text": "enclose. I enclose the documents.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2d53baf2ae3d.mp3"
+   "mean": -16.5,
+   "max": 0,
+   "sha": "45ecece625044272bc32873f7ff66f66e1f11b12cfcb3a436c6560a6856aedd3",
+   "text": "fail. Don't worry if you fail.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5aa435200128.mp3"
   },
   {
-   "id": "6615733e4af1",
+   "id": "f83487c47cd2",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -707,18 +395,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6615733e4af1.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f83487c47cd2.mp3"
    ],
    "dur": 4.72,
    "codec": "mp3",
-   "mean": -16.6,
-   "max": -0.4,
-   "sha": "2c325f3cd9bfc0f3d03ac889e2d12df25b3f02a327b5359fe1331ce4d7019479",
-   "text": "encourage. Encourage the quiet players.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6615733e4af1.mp3"
+   "mean": -17.8,
+   "max": 0,
+   "sha": "8a5ada72a565b1610dab447d77ecd42d433f4ac095782f8fd495a7ff332902df",
+   "text": "far. The pitch is far.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f83487c47cd2.mp3"
   },
   {
-   "id": "675055f32de6",
+   "id": "f747c821ae14",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -731,18 +419,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/675055f32de6.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f747c821ae14.mp3"
    ],
-   "dur": 4.96,
+   "dur": 7.04,
    "codec": "mp3",
-   "mean": -17.7,
-   "max": -0.4,
-   "sha": "e55bd2b952a6e973529214905a744dc2295ca8355b47944cd90ed2adc846506d",
-   "text": "elevate. Elevate the leg.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/675055f32de6.mp3"
+   "mean": -16.3,
+   "max": -0.1,
+   "sha": "77650254cbc475de9700de5fe2e69d0d7234c3324f76cdd819e66cac4a16e2b7",
+   "text": "failure to. Failure to register results in a fine.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f747c821ae14.mp3"
   },
   {
-   "id": "34d735b07c1f",
+   "id": "35ffb4118103",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -755,18 +443,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/34d735b07c1f.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/35ffb4118103.mp3"
    ],
-   "dur": 5.52,
+   "dur": 5.44,
    "codec": "mp3",
-   "mean": -17.1,
-   "max": -0.3,
-   "sha": "e0f0377e064638d12fc4b36eb76af5738c9d1c162da813bf277337b31d1d3dba",
-   "text": "Email. Send me an email with the plan.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/34d735b07c1f.mp3"
+   "mean": -18.2,
+   "max": -0.2,
+   "sha": "534e7cf37e9666d23097b63eace548598f58cd3f1b56d7bdf7eb2aedb9cdf9c3",
+   "text": "family. My family is small.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/35ffb4118103.mp3"
   },
   {
-   "id": "9bd87c714d3a",
+   "id": "b0af7279658a",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -779,18 +467,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9bd87c714d3a.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b0af7279658a.mp3"
    ],
-   "dur": 6.12,
+   "dur": 5.08,
    "codec": "mp3",
-   "mean": -16.8,
-   "max": -0.4,
-   "sha": "d12d760af639fab328f211f4c7be6f231fcc4f44c0cb753ffc757b82d7bbc314",
-   "text": "Endurance. Endurance is the base for pressing.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9bd87c714d3a.mp3"
+   "mean": -16,
+   "max": -0.1,
+   "sha": "b0e6736a3dc263a51fbeb8ab565738ec74134e9a9b9ef8a65a0cc09b3fe5135b",
+   "text": "far post. Look at the far post.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b0af7279658a.mp3"
   },
   {
-   "id": "9ae155746f6e",
+   "id": "80c9d1726a2e",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -803,18 +491,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9ae155746f6e.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/80c9d1726a2e.mp3"
    ],
-   "dur": 4.48,
+   "dur": 4.2,
    "codec": "mp3",
-   "mean": -18.3,
-   "max": -0.4,
-   "sha": "dab8c386fa3ac1edd31e5bf1932c0afb089b29db1f3891710b1e11f051c5b304",
-   "text": "end. It ends at nine.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9ae155746f6e.mp3"
+   "mean": -19.9,
+   "max": 0,
+   "sha": "0d54680fb0d451e769778877048152047897ad1513ef23082cb449cd8ac0a2be",
+   "text": "fast. He is fast.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/80c9d1726a2e.mp3"
   },
   {
-   "id": "5de01fdd840d",
+   "id": "08f98f34436b",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -827,18 +515,18 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5de01fdd840d.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/08f98f34436b.mp3"
    ],
-   "dur": 3.88,
+   "dur": 4.28,
    "codec": "mp3",
-   "mean": -17.2,
-   "max": -0.4,
-   "sha": "aa221770283df8af46dc557efbc68575c54c2b80f73c1001facc4c1a47c2c91d",
-   "text": "enough. That is enough.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5de01fdd840d.mp3"
+   "mean": -17.6,
+   "max": -0.2,
+   "sha": "013279f05c47858fa34f8d2d76ba4b386d8f229d696a52fd6902645333e3f449",
+   "text": "faster. He is faster.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/08f98f34436b.mp3"
   },
   {
-   "id": "5896dd9e1c48",
+   "id": "30d9404f62ea",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -851,18 +539,42 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5896dd9e1c48.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/30d9404f62ea.mp3"
+   ],
+   "dur": 4.08,
+   "codec": "mp3",
+   "mean": -16.5,
+   "max": 0,
+   "sha": "3f7af09460423b7e1729d224754359182f0867567b0f458f4455a1293a79c306",
+   "text": "fair. A fair assessment.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/30d9404f62ea.mp3"
+  },
+  {
+   "id": "8cf98043ba63",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8cf98043ba63.mp3"
    ],
    "dur": 5.2,
    "codec": "mp3",
-   "mean": -18.1,
-   "max": -0.4,
-   "sha": "7bd2e3804e432acf7ac4b75e4d8344c72e8922117829ed21075990f43f6da8f7",
-   "text": "ended. The session ended at seven.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5896dd9e1c48.mp3"
+   "mean": -17.8,
+   "max": 0,
+   "sha": "440afb34040c1351ab1d6be1f0b5e5fb19a242ef8c36bc38e029c2c99bfd69a1",
+   "text": "family time. Family time on Friday.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8cf98043ba63.mp3"
   },
   {
-   "id": "c6babcb6f180",
+   "id": "7038da613e24",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -875,18 +587,114 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c6babcb6f180.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7038da613e24.mp3"
    ],
-   "dur": 7.68,
+   "dur": 6.04,
+   "codec": "mp3",
+   "mean": -17.3,
+   "max": -0.2,
+   "sha": "97be73d2d985820e8ccead897e49c86a8c95aa5e6115133de2f4a8a09d992603",
+   "text": "father. My father is a teacher.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7038da613e24.mp3"
+  },
+  {
+   "id": "61c9c75a14fb",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/61c9c75a14fb.mp3"
+   ],
+   "dur": 3.92,
+   "codec": "mp3",
+   "mean": -17.8,
+   "max": 0,
+   "sha": "58f76d9009532614817325ca1d1ba72608a42bc729a9ec9bf42c7149017aaf2c",
+   "text": "fees. Are there monthly fees?",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/61c9c75a14fb.mp3"
+  },
+  {
+   "id": "62155d1409e3",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/62155d1409e3.mp3"
+   ],
+   "dur": 6.4,
+   "codec": "mp3",
+   "mean": -18.5,
+   "max": 0,
+   "sha": "d67aebb1f22933f50da6baa7f27cfe789830f992bc4cf35e76f9fdb4c5e530c1",
+   "text": "Feedback Session. The feedback session has three parts.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/62155d1409e3.mp3"
+  },
+  {
+   "id": "7a68d051baa6",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7a68d051baa6.mp3"
+   ],
+   "dur": 4.48,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": 0,
+   "sha": "c9375e46691dba4c9581b792dd5c59ca186f604ba98b85faacdaddd5e413de89",
+   "text": "feel. I feel pain.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7a68d051baa6.mp3"
+  },
+  {
+   "id": "5d11ff35577d",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5d11ff35577d.mp3"
+   ],
+   "dur": 6.56,
    "codec": "mp3",
    "mean": -18.1,
-   "max": -0.3,
-   "sha": "6094ac4b881c56c257cc6728e365a5b2c6665e64b5333bcff3ab06513451b89c",
-   "text": "Encouragement. Encouragement after a mistake keeps him trying.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c6babcb6f180.mp3"
+   "max": -0.1,
+   "sha": "da25c47e829dd0df1f93cc58fb2eba2ded9e540383e590f79244681b5853e6df",
+   "text": "Feedback. Feedback must be specific and short.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5d11ff35577d.mp3"
   },
   {
-   "id": "3d5e405419a1",
+   "id": "8e94052f4771",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -899,15 +707,207 @@
     "uniqueText": true
    },
    "reasons": [
-    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3d5e405419a1.mp3"
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8e94052f4771.mp3"
+   ],
+   "dur": 4,
+   "codec": "mp3",
+   "mean": -18.6,
+   "max": -0.1,
+   "sha": "3a14d12d68706b38db7ea1bb15cb496a7fb65449392b6b2701105050afda35f3",
+   "text": "fatigue. Fatigue is high.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8e94052f4771.mp3"
+  },
+  {
+   "id": "8c77e5786bce",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8c77e5786bce.mp3"
+   ],
+   "dur": 5.48,
+   "codec": "mp3",
+   "mean": -17.1,
+   "max": -0.1,
+   "sha": "b79040f3881f2aca80e178173ffdfdb6e4b4ababa3789ad5c9d2c192622c57be",
+   "text": "favorite. My favorite drill.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8c77e5786bce.mp3"
+  },
+  {
+   "id": "c9a5285cc49e",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c9a5285cc49e.mp3"
+   ],
+   "dur": 3.76,
+   "codec": "mp3",
+   "mean": -18.8,
+   "max": 0,
+   "sha": "d7d5c7c67a7e77b33ede7fe1ffe64d132df50e8a44e3073b5fb77e800c114da5",
+   "text": "fats. Healthy fats.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c9a5285cc49e.mp3"
+  },
+  {
+   "id": "bbb2856750a6",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/bbb2856750a6.mp3"
+   ],
+   "dur": 4.92,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": 0,
+   "sha": "ba9694656aaaf29825b026defcdaeacc3ed3aabcebdcb5a1aec8a9d5e9e740c8",
+   "text": "fever. He has a fever.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/bbb2856750a6.mp3"
+  },
+  {
+   "id": "aa63e9776384",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/aa63e9776384.mp3"
+   ],
+   "dur": 3.08,
+   "codec": "mp3",
+   "mean": -20.8,
+   "max": -0.7,
+   "sha": "9afda08b54eb79589013a00a90600f0aa24b67d726700b399077cfaec87dcb3b",
+   "text": "feet. Quick feet.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/aa63e9776384.mp3"
+  },
+  {
+   "id": "0439954537d9",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0439954537d9.mp3"
+   ],
+   "dur": 5.32,
+   "codec": "mp3",
+   "mean": -16.4,
+   "max": -0.1,
+   "sha": "e0265adaec509dab45fe94db0cce5329760bc3b202331a7fc69399bef505a5ad",
+   "text": "fewer. Fewer bibs than players.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0439954537d9.mp3"
+  },
+  {
+   "id": "24370b9a406a",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/24370b9a406a.mp3"
    ],
    "dur": 5.68,
    "codec": "mp3",
-   "mean": -17.5,
-   "max": -0.3,
-   "sha": "581ca99a15dfe7b40bd0832dac61ce1c5c5fe33735bac928a59d6dd1bdcfe565",
-   "text": "enjoy. I enjoy training.",
-   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3d5e405419a1.mp3"
+   "mean": -17.9,
+   "max": 0,
+   "sha": "fc7d99a881d18cf902f4d02aa66ff7040f0c796b09f2a27cb3387bd6de38df43",
+   "text": "Feint. Use a feint before the cross.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/24370b9a406a.mp3"
+  },
+  {
+   "id": "022cf6d8f376",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/022cf6d8f376.mp3"
+   ],
+   "dur": 6.28,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": -0.1,
+   "sha": "ad06f5fa0b6d0f0ab242524a86aa47163873284374b3a5de3d15a8256a623898",
+   "text": "fifteen. Number 15: fifteen.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/022cf6d8f376.mp3"
+  },
+  {
+   "id": "bdb5a6874784",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/bdb5a6874784.mp3"
+   ],
+   "dur": 5.04,
+   "codec": "mp3",
+   "mean": -18.9,
+   "max": -0.7,
+   "sha": "5220511c54888c114dce79c89e546132b1df7770b9f8077eafa10c7114ef8a29",
+   "text": "fifty. We have fifty minutes.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/bdb5a6874784.mp3"
   }
  ]
 }
