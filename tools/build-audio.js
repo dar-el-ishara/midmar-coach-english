@@ -94,8 +94,16 @@ function addOne(text, role, tier, where, hold) {
 }
 
 /* سطر مخلوط (إنجليزي + عربي) بيتقسم لبندين عشان كل لغة تاخد صوتها */
+/* الوسوم اللي بقت جوه بيانات الدروس (عزل اتجاه النص <bdi>) مالهاش لازمة في الصوت */
+function stripTags(t) {
+  return String(t || "")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&lt;[^&]*?&gt;/g, "")
+    .replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/\s+/g, " ").trim();
+}
 function add(text, role, tier, where, hold) {
-  const raw = String(text || "").trim();
+  const raw = stripTags(text);
   if (!raw) return;
   if (AR_RE.test(raw) && /[A-Za-z]{2,}/.test(raw)) {
     const parts = raw.split(/\s+[—–]\s+|\s*[|=·]\s*/).map((x) => x.trim()).filter(Boolean);
