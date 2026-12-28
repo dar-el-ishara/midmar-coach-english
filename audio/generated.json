@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T08:43:43.564Z",
+ "updated_at": "2026-12-28T08:46:09.296Z",
  "provider": {
   "name": "Gemini TTS",
   "model": "gemini-tts",
@@ -9,8 +9,8 @@
   "note": "الصوت مولّد بالذكاء الاصطناعي — مش تسجيل بشري."
  },
  "note": "الصوت مولّد بالذكاء الاصطناعي (Gemini TTS) — مش تسجيل بشري.",
- "count": 250,
- "bytes": 5762516,
+ "count": 280,
+ "bytes": 6859802,
  "listening": {
   "U1-1-L09": {
    "file": "audio/listening/U1-1-L09.mp3",
@@ -56,6 +56,11 @@
    "file": "audio/listening/U3-4-L08.mp3",
    "dur": 79.2,
    "bytes": 317229
+  },
+  "U3-5-L07": {
+   "file": "audio/listening/U3-5-L07.mp3",
+   "dur": 87.2,
+   "bytes": 349293
   }
  },
  "files": {
@@ -1807,6 +1812,216 @@
    "remote": "mce-coach-409a1bc012f7.mp3",
    "dur": 3.36,
    "bytes": 27501,
+   "voice": "Charon"
+  },
+  "bcb0dfeb8e0e": {
+   "file": "audio/coach/bcb0dfeb8e0e.mp3",
+   "remote": "mce-coach-bcb0dfeb8e0e.mp3",
+   "dur": 6.36,
+   "bytes": 51501,
+   "voice": "Charon"
+  },
+  "1cefea176d2a": {
+   "file": "audio/coach/1cefea176d2a.mp3",
+   "remote": "mce-coach-1cefea176d2a.mp3",
+   "dur": 4.28,
+   "bytes": 34989,
+   "voice": "Charon"
+  },
+  "eadf1911f33a": {
+   "file": "audio/coach/eadf1911f33a.mp3",
+   "remote": "mce-coach-eadf1911f33a.mp3",
+   "dur": 5.68,
+   "bytes": 46125,
+   "voice": "Charon"
+  },
+  "6986d8e519b3": {
+   "file": "audio/coach/6986d8e519b3.mp3",
+   "remote": "mce-coach-6986d8e519b3.mp3",
+   "dur": 2.24,
+   "bytes": 18669,
+   "voice": "Charon"
+  },
+  "6818d8521060": {
+   "file": "audio/coach/6818d8521060.mp3",
+   "remote": "mce-coach-6818d8521060.mp3",
+   "dur": 5.84,
+   "bytes": 47469,
+   "voice": "Charon"
+  },
+  "b4040150b9fc": {
+   "file": "audio/coach/b4040150b9fc.mp3",
+   "remote": "mce-coach-b4040150b9fc.mp3",
+   "dur": 2.84,
+   "bytes": 23469,
+   "voice": "Charon"
+  },
+  "8270d1cac9af": {
+   "file": "audio/coach/8270d1cac9af.mp3",
+   "remote": "mce-coach-8270d1cac9af.mp3",
+   "dur": 5.64,
+   "bytes": 45741,
+   "voice": "Charon"
+  },
+  "39702c905072": {
+   "file": "audio/coach/39702c905072.mp3",
+   "remote": "mce-coach-39702c905072.mp3",
+   "dur": 4.68,
+   "bytes": 38061,
+   "voice": "Charon"
+  },
+  "3267f18ff841": {
+   "file": "audio/coach/3267f18ff841.mp3",
+   "remote": "mce-coach-3267f18ff841.mp3",
+   "dur": 5.36,
+   "bytes": 43629,
+   "voice": "Charon"
+  },
+  "c0c08ef26b6f": {
+   "file": "audio/coach/c0c08ef26b6f.mp3",
+   "remote": "mce-coach-c0c08ef26b6f.mp3",
+   "dur": 2.8,
+   "bytes": 23085,
+   "voice": "Charon"
+  },
+  "56904f5f9f8d": {
+   "file": "audio/coach/56904f5f9f8d.mp3",
+   "remote": "mce-coach-56904f5f9f8d.mp3",
+   "dur": 5.64,
+   "bytes": 45741,
+   "voice": "Charon"
+  },
+  "a2ee44b41af3": {
+   "file": "audio/coach/a2ee44b41af3.mp3",
+   "remote": "mce-coach-a2ee44b41af3.mp3",
+   "dur": 4.28,
+   "bytes": 34989,
+   "voice": "Charon"
+  },
+  "3de2f58958e1": {
+   "file": "audio/coach/3de2f58958e1.mp3",
+   "remote": "mce-coach-3de2f58958e1.mp3",
+   "dur": 7.32,
+   "bytes": 59181,
+   "voice": "Charon"
+  },
+  "eab1b2953ee6": {
+   "file": "audio/coach/eab1b2953ee6.mp3",
+   "remote": "mce-coach-eab1b2953ee6.mp3",
+   "dur": 3.8,
+   "bytes": 31149,
+   "voice": "Charon"
+  },
+  "8f35be26e24d": {
+   "file": "audio/coach/8f35be26e24d.mp3",
+   "remote": "mce-coach-8f35be26e24d.mp3",
+   "dur": 5.52,
+   "bytes": 44781,
+   "voice": "Charon"
+  },
+  "2289f8ea1775": {
+   "file": "audio/coach/2289f8ea1775.mp3",
+   "remote": "mce-coach-2289f8ea1775.mp3",
+   "dur": 2.68,
+   "bytes": 22125,
+   "voice": "Charon"
+  },
+  "f99087ff7668": {
+   "file": "audio/coach/f99087ff7668.mp3",
+   "remote": "mce-coach-f99087ff7668.mp3",
+   "dur": 5.6,
+   "bytes": 45549,
+   "voice": "Charon"
+  },
+  "fe20d28557a6": {
+   "file": "audio/coach/fe20d28557a6.mp3",
+   "remote": "mce-coach-fe20d28557a6.mp3",
+   "dur": 5.52,
+   "bytes": 44781,
+   "voice": "Charon"
+  },
+  "e0d60f6cd49b": {
+   "file": "audio/coach/e0d60f6cd49b.mp3",
+   "remote": "mce-coach-e0d60f6cd49b.mp3",
+   "dur": 3.84,
+   "bytes": 31341,
+   "voice": "Charon"
+  },
+  "5b491598225f": {
+   "file": "audio/coach/5b491598225f.mp3",
+   "remote": "mce-coach-5b491598225f.mp3",
+   "dur": 3.2,
+   "bytes": 26349,
+   "voice": "Charon"
+  },
+  "55e99ff7f42f": {
+   "file": "audio/coach/55e99ff7f42f.mp3",
+   "remote": "mce-coach-55e99ff7f42f.mp3",
+   "dur": 6.2,
+   "bytes": 50349,
+   "voice": "Charon"
+  },
+  "94951e8f506a": {
+   "file": "audio/coach/94951e8f506a.mp3",
+   "remote": "mce-coach-94951e8f506a.mp3",
+   "dur": 4.24,
+   "bytes": 34605,
+   "voice": "Charon"
+  },
+  "33b6a1ad86d9": {
+   "file": "audio/coach/33b6a1ad86d9.mp3",
+   "remote": "mce-coach-33b6a1ad86d9.mp3",
+   "dur": 4.2,
+   "bytes": 34221,
+   "voice": "Charon"
+  },
+  "17cb676fcec4": {
+   "file": "audio/coach/17cb676fcec4.mp3",
+   "remote": "mce-coach-17cb676fcec4.mp3",
+   "dur": 2.6,
+   "bytes": 21549,
+   "voice": "Charon"
+  },
+  "4b5682fbc647": {
+   "file": "audio/coach/4b5682fbc647.mp3",
+   "remote": "mce-coach-4b5682fbc647.mp3",
+   "dur": 4.32,
+   "bytes": 35181,
+   "voice": "Charon"
+  },
+  "7f845a0ee37d": {
+   "file": "audio/coach/7f845a0ee37d.mp3",
+   "remote": "mce-coach-7f845a0ee37d.mp3",
+   "dur": 5.68,
+   "bytes": 46125,
+   "voice": "Charon"
+  },
+  "7069a94d141e": {
+   "file": "audio/coach/7069a94d141e.mp3",
+   "remote": "mce-coach-7069a94d141e.mp3",
+   "dur": 5.2,
+   "bytes": 42285,
+   "voice": "Charon"
+  },
+  "01133e46beaf": {
+   "file": "audio/coach/01133e46beaf.mp3",
+   "remote": "mce-coach-01133e46beaf.mp3",
+   "dur": 3.04,
+   "bytes": 25005,
+   "voice": "Charon"
+  },
+  "b64ee00f3c5c": {
+   "file": "audio/coach/b64ee00f3c5c.mp3",
+   "remote": "mce-coach-b64ee00f3c5c.mp3",
+   "dur": 3.48,
+   "bytes": 28461,
+   "voice": "Charon"
+  },
+  "b20a85b17447": {
+   "file": "audio/coach/b20a85b17447.mp3",
+   "remote": "mce-coach-b20a85b17447.mp3",
+   "dur": 2.52,
+   "bytes": 20781,
    "voice": "Charon"
   }
  }
