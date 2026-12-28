@@ -98,6 +98,7 @@ const RATE = (function () {
   return out;
 })();
 const MIN_WPM = parseFloat(arg("--min-wpm", "75"));   /* أرضية معدل الكلام: أقل من كده = محتمل مقطوع/ناقص */
+const MIN_WORDS_FOR_WPM = parseInt(arg("--min-words", "8"), 10);   /* الأرضية للنصوص من ٨ كلمات — المدخلات القصيرة مقياسها مختلف */
 /* مدة الكلام الفعلي: المدة ناقص الصمت (silencedetect) — عشان الصمت في الأول والآخر ما يخفّضش المعدل */
 function speechDur(file) {
   try {
@@ -158,7 +159,8 @@ async function check(id) {
   /* ٨ أرضية معدل الكلام: أقل من ٧٥ كلمة/دقيقة = محتمل مقطوع → مراجعة (مش فشل) */
   if (r.checks.exists && r.dur && e && e.text) {
     const rate = wpm(e.text, r.dur);
-    if (rate !== null) {
+    const words = String(e.text).trim().split(/\s+/).filter(Boolean).length;
+    if (rate !== null && words >= MIN_WORDS_FOR_WPM) {
       r.wpm = Math.round(rate);
       if (rate < MIN_WPM) {
         /* المرشح: نقيس معدل الكلام بدون الصمت قبل ما نعلّم عليه */
@@ -213,6 +215,7 @@ async function check(id) {
     silentThresholdDb: SILENT_DB,
     counts: { checked: results.length, pass: pass.length, fail: fail.length, review: review.length },
     minWordsPerMinute: MIN_WPM,
+    minWordsForFloor: MIN_WORDS_FOR_WPM,
     reviewSample: review.slice(0, 15).map((r) => ({ id: r.id, where: r.where, dur: r.dur, wpm: r.wpm, notes: r.review })),
     humanListening: "لا — فحص آلي بالكامل (ffprobe + volumedetect + HTTP). مفيش سماع بشري.",
     reasonTally, failSample: fail.slice(0, 25).map((r) => ({ id: r.id, where: r.where, reasons: r.reasons })),
