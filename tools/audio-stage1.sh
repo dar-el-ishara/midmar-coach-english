@@ -4,6 +4,7 @@ set -uo pipefail
 cd "$(dirname "$0")/.." || exit 1
 ZIP="${1:?zip required}"
 W=$(mktemp -d); unzip -q "$ZIP" -d "$W"
+[ -n "${2:-}" ] && [ -f "${2}" ] && cp "$2" "$W/ingest-map.tsv"
 MAP=$(find "$W" -name "ingest-map.tsv" | head -1); [ -z "$MAP" ] && MAP=$(find "$W" -name "map.tsv" | head -1)
 [ -n "$MAP" ] || { echo "مفيش خريطة" >&2; exit 1; }
 : > /tmp/mce-batch-map.tsv
