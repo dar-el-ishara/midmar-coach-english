@@ -67,7 +67,18 @@ if(m!==g) process.exit(1);' || { echo "الخريطة والمولّد مختل�
 
 # بوابة الفحص — بعد البناء والرفع: الرابط اللي التطبيق بيحسبه لازم يرجّع ٢٠٠
 echo "— فحص الدفعة بعد الرفع —"
-node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tail -3
+node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tee /tmp/mce-qa-post.txt | tail -3
+# إصلاح تلقائي: أي ملف مااترفعش، بنعيد رفعه مرة ونبني تاني
+miss=$(node -e 'const q=require("./docs/audio-qa.json");const bad=q.results.filter(r=>r.reasons&&r.reasons.length);process.stdout.write(bad.map(r=>r.id).join(" "))')
+if [ -n "$miss" ]; then
+  echo "إصلاح تلقائي لـ: $miss"
+  rm -rf /tmp/repair-up && mkdir -p /tmp/repair-up
+  for id in $miss; do node -e 'const fs=require("fs"),g=require("./audio/generated.json");const f=g.files[process.argv[1]];if(f)fs.copyFileSync(f.file,"/tmp/repair-up/"+f.remote)' "$id"; done
+  bash tools/release-upload.sh audio-v3 /tmp/repair-up | tail -2
+  node tools/build.js >/dev/null
+  node tools/build-audio.js | tail -1
+  node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tail -2
+fi
 node tools/stats.js >/dev/null
 node -e 'const g=require("./audio/generated.json");const m=require("./audio/manifest.json");
 const byId={};m.entries.forEach(e=>byId[e.id]=e);const t={};
