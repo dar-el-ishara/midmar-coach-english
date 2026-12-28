@@ -81,7 +81,11 @@ function addOne(text, role, tier, where, hold) {
   const t = String(text || "").trim();
   if (!t || t.length < 2) return;
   const isAr = AR_RE.test(t);
-  const r = isAr ? "arabic" : (role === "arabic" ? "coach" : role);
+  let r = isAr ? "arabic" : (role === "arabic" ? "coach" : role);
+  /* كلمة واحدة مالهاش معنى «أمر ملعب» — تتحول للنطق (قرار main ٢٨/١٢) */
+  if (r === "pitch" && !/\s/.test(t)) r = "pron";
+  /* جملة مش أمر (سؤال أو جملة اسمية/خبرية) تروح لصوت الشرح مش نبرة الأمر */
+  if (r === "pitch" && (/\?$/.test(t) || /^(I|You|He|She|It|We|They|The|My|This|That|There|A|An|His|Her|Our|Your|Its)\b/i.test(t))) r = "coach";
   const key = id(t, r);
   if (seen.has(key)) { seen.get(key).n++; return; }
   const e = { id: key, role: r, tier, text: t, file: "audio/" + r + "/" + key + ".mp3", n: 1, where: where || "" };
