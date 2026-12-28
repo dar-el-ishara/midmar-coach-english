@@ -1,0 +1,2081 @@
+n	file	role	voice	id	tier	where	text
+0001	mce-coach-0001.mp3	coach	Charon	eb4acf318ab7	4	sc-academy-manager	Good morning. Welcome to the academy.
+0002	mce-coach-0002.mp3	coach	Charon	d1df2bb5b19d	4	sc-academy-manager	Good morning. My name is Mohamed Ali. Nice to meet you.
+0003	mce-coach-0003.mp3	coach	Charon	2e9070aed6e2	4	sc-academy-manager	Nice to meet you too. What is your experience?
+0004	mce-coach-0004.mp3	coach	Charon	bfb305ff8fb2	4	sc-academy-manager	I am a football coach from Egypt. I work with young players, under 12.
+0005	mce-coach-0005.mp3	coach	Charon	1810ba649b40	4	sc-academy-manager	Good. Do you speak English?
+0006	mce-coach-0006.mp3	coach	Charon	e4efc9f99ad8	4	sc-academy-manager	A little. I am learning every day.
+0007	mce-coach-0007.mp3	coach	Charon	33a83e698bb8	4	sc-academy-manager	Good morning. My name is Mohamed Ali.
+0008	mce-coach-0008.mp3	coach	Charon	b0bae0f29d49	4	sc-academy-manager	I am a football coach from Egypt.
+0009	mce-coach-0009.mp3	coach	Charon	f89089161abf	4	sc-academy-manager	Can you show me the pitch, please?
+0010	mce-coach-0010.mp3	coach	Charon	7fe774cc21c2	4	sc-correct-player	Good effort. Come here one second.
+0011	mce-coach-0011.mp3	coach	Charon	300c3cb693ef	4	sc-correct-player	No problem. Look forward first. If the pass is on, play it.
+0012	mce-coach-0012.mp3	coach	Charon	ff82dfafbb27	4	sc-correct-player	I know. Try and lose it — that is fine. Never looking is the problem.
+0013	mce-coach-0013.mp3	coach	Charon	b7f85b529d06	4	sc-correct-player	Good effort. Try again.
+0014	mce-coach-0014.mp3	coach	Charon	91270bb1fb44	4	sc-correct-player	Look forward first.
+0015	mce-coach-0015.mp3	coach	Charon	c6801b24cf0a	4	sc-correct-player	If the pass is on, play it.
+0016	mce-coach-0016.mp3	coach	Charon	462904962192	4	sc-correct-player	Keep your head up.
+0017	mce-coach-0017.mp3	coach	Charon	27a1da0e7b6c	4	sc-correct-player	I would rather you try and lose it than never look.
+0018	mce-coach-0018.mp3	coach	Charon	6d6dfc07f575	4	sc-daily-contact	Good morning. I am sorry, I will be 10 minutes late.
+0019	mce-coach-0019.mp3	coach	Charon	166fa5bf8e4d	4	sc-daily-contact	No problem. The pitch is free.
+0020	mce-coach-0020.mp3	coach	Charon	2a5d93e52fbf	4	sc-daily-contact	Thank you. Can we also get more cones, please?
+0021	mce-coach-0021.mp3	coach	Charon	2442c79879a8	4	sc-daily-contact	Yes, I will bring them.
+0022	mce-coach-0022.mp3	coach	Charon	32816a698247	4	sc-daily-contact	Thank you for your help. See you tomorrow.
+0023	mce-coach-0023.mp3	coach	Charon	d2b27150c40e	4	sc-daily-contact	Can we move the session to 6 pm?
+0024	mce-coach-0024.mp3	coach	Charon	de57c0593ce2	4	sc-daily-contact	We need more cones, please.
+0025	mce-coach-0025.mp3	coach	Charon	4ff201661542	4	sc-explain-drill	Listen, please. This drill is for passing. Work in pairs.
+0026	mce-coach-0026.mp3	coach	Charon	6d5cc36a8601	4	sc-explain-drill	One ball for each pair. Pass, then move.
+0027	mce-coach-0027.mp3	coach	Charon	01fa3eeea665	4	sc-explain-drill	Ten minutes. Then we change.
+0028	mce-coach-0028.mp3	coach	Charon	dc02ca363280	4	sc-explain-drill	Listen, please. This drill is for passing.
+0029	mce-coach-0029.mp3	coach	Charon	375c7d4bf3bc	4	sc-explain-drill	Work in pairs.
+0030	mce-coach-0030.mp3	coach	Charon	392429efab0f	4	sc-explain-drill	One ball for each pair.
+0031	mce-coach-0031.mp3	coach	Charon	498dec58d592	4	sc-explain-drill	Pass with your right foot, then move.
+0032	mce-coach-0032.mp3	coach	Charon	eef4d807b66f	4	sc-job-interview	My name is Mohamed Ali. I am a football coach from Egypt.
+0033	mce-coach-0033.mp3	coach	Charon	6e4179237c50	4	sc-job-interview	What is your strength?
+0034	mce-coach-0034.mp3	coach	Charon	ceb79a61ccb3	4	sc-job-interview	My strength is working with young players. I plan sessions with a clear objective.
+0035	mce-coach-0035.mp3	coach	Charon	3de437eefe27	4	sc-job-interview	And your weakness?
+0036	mce-coach-0036.mp3	coach	Charon	a53066af8e62	4	sc-job-interview	My English is still improving. I learn from my mistakes every day.
+0037	mce-coach-0037.mp3	coach	Charon	b5d081242aec	4	sc-job-interview	My strength is working with young players.
+0038	mce-coach-0038.mp3	coach	Charon	71260cb5b6d7	4	sc-job-interview	I plan sessions with a clear objective.
+0039	mce-coach-0039.mp3	coach	Charon	e1e359d15369	4	sc-job-interview	I learn from my mistakes.
+0040	mce-coach-0040.mp3	coach	Charon	e81a943496da	4	sc-match-analysis	We had 60 percent possession, but we lost the ball in midfield.
+0041	mce-coach-0041.mp3	coach	Charon	5e98256115bf	4	sc-match-analysis	And the goal?
+0042	mce-coach-0042.mp3	coach	Charon	531c9836c91f	4	sc-match-analysis	They scored from a counter-attack. That's why we changed the shape.
+0043	mce-coach-0043.mp3	coach	Charon	6809c8953b20	4	sc-match-analysis	What do we work on this week?
+0044	mce-coach-0044.mp3	coach	Charon	760fd2c2b0e8	4	sc-match-analysis	First touches and passing under pressure.
+0045	mce-coach-0045.mp3	coach	Charon	be2d86d3c440	4	sc-match-analysis	We had 60 percent possession.
+0046	mce-coach-0046.mp3	coach	Charon	ae41fa7870fd	4	sc-match-analysis	We lost the ball in midfield.
+0047	mce-coach-0047.mp3	coach	Charon	e61fce7ca0bc	4	sc-match-analysis	They scored from a counter-attack.
+0048	mce-coach-0048.mp3	coach	Charon	372b5c7e36cc	4	sc-match-analysis	That's why we changed the shape.
+0049	mce-coach-0049.mp3	coach	Charon	a9b2fd34d309	4	sc-match-analysis	We need better first touches.
+0050	mce-coach-0050.mp3	coach	Charon	2fc63d615d48	4	sc-match-instructions	Stay compact! Don't leave space between the lines.
+0051	mce-coach-0051.mp3	coach	Charon	a683128b33cd	4	sc-match-instructions	Yes, press the ball. Two minutes left. Keep going!
+0052	mce-coach-0052.mp3	coach	Charon	ca491c9fa5dc	4	sc-match-instructions	Play forward, not back!
+0053	mce-coach-0053.mp3	coach	Charon	8edd3db674a6	4	sc-match-instructions	Stay compact! Don't leave space.
+0054	mce-coach-0054.mp3	coach	Charon	fa6e1431ba49	4	sc-match-instructions	Press the ball!
+0055	mce-coach-0055.mp3	coach	Charon	92300c1fb392	4	sc-match-instructions	Two minutes left. Keep going!
+0056	mce-coach-0056.mp3	coach	Charon	4606ac4ee07b	4	sc-match-instructions	Well done, keep this shape.
+0057	mce-coach-0057.mp3	coach	Charon	39d8457ede92	4	sc-parent	Why is my son not playing?
+0058	mce-coach-0058.mp3	coach	Charon	07cb3ddd1423	4	sc-parent	I understand your concern. He is improving in training.
+0059	mce-coach-0059.mp3	coach	Charon	771057ee7e14	4	sc-parent	But he plays at home every day.
+0060	mce-coach-0060.mp3	coach	Charon	1f22281bf9fe	4	sc-parent	That is good. He needs more time with the ball and more confidence.
+0061	mce-coach-0061.mp3	coach	Charon	15a388ecd8d6	4	sc-parent	So, will he play?
+0062	mce-coach-0062.mp3	coach	Charon	118efb470271	4	sc-parent	Yes. We will give him minutes this month. Thank you for coming.
+0063	mce-coach-0063.mp3	coach	Charon	d5a183abfd33	4	sc-parent	I understand your concern.
+0064	mce-coach-0064.mp3	coach	Charon	90acdf60e261	4	sc-parent	He is improving in training.
+0065	mce-coach-0065.mp3	coach	Charon	501911a953b0	4	sc-parent	He needs more time with the ball.
+0066	mce-coach-0066.mp3	coach	Charon	2c19dfbc4324	4	sc-parent	We will give him minutes this month.
+0067	mce-coach-0067.mp3	coach	Charon	834242c35927	4	sc-parent	Thank you for coming.
+0068	mce-coach-0068.mp3	coach	Charon	9fa70cb97b4b	4	sc-player-report	Can you write a short report on Youssef?
+0069	mce-coach-0069.mp3	coach	Charon	b3ad3605e9d4	4	sc-player-report	Yes. Strength, area to improve, and a recommendation.
+0070	mce-coach-0070.mp3	coach	Charon	34884cd1b965	4	sc-player-report	Keep it short, please.
+0071	mce-coach-0071.mp3	coach	Charon	57aacc416fbc	4	sc-player-report	He is strong in one-v-one duels. His first touch needs work. He listens and improves quickly.
+0072	mce-coach-0072.mp3	coach	Charon	eff0b7370910	4	sc-player-report	Recommendation?
+0073	mce-coach-0073.mp3	coach	Charon	837c58eadb31	4	sc-player-report	Keep him with the under-14 group. Overall, a positive month.
+0074	mce-coach-0074.mp3	coach	Charon	02a3d355bf70	4	sc-player-report	He is strong in one-v-one duels.
+0075	mce-coach-0075.mp3	coach	Charon	ff89bad139ae	4	sc-player-report	His first touch needs work.
+0076	mce-coach-0076.mp3	coach	Charon	7debd5b60d31	4	sc-player-report	He listens and improves quickly.
+0077	mce-coach-0077.mp3	coach	Charon	1ff17f9beefc	4	sc-player-report	Recommendation: keep him with the under-14 group.
+0078	mce-coach-0078.mp3	coach	Charon	0bc43e0af056	4	sc-player-report	Overall, a positive month.
+0079	mce-coach-0079.mp3	coach	Charon	1182bb223adb	4	sc-staff-meeting	Let's start with the video from Saturday.
+0080	mce-coach-0080.mp3	coach	Charon	d89da33a19e9	4	sc-staff-meeting	The pressing was late in the second half.
+0081	mce-coach-0081.mp3	coach	Charon	006ea7cfb12a	4	sc-staff-meeting	I agree, but I would add recovery. The players were tired.
+0082	mce-coach-0082.mp3	coach	Charon	e4f1d6786421	4	sc-staff-meeting	I can take the recovery session on Tuesday.
+0083	mce-coach-0083.mp3	coach	Charon	5ad431c84205	4	sc-staff-meeting	Good. Can you take the warm-up on Thursday too?
+0084	mce-coach-0084.mp3	coach	Charon	d11ce846b9d6	4	sc-staff-meeting	Yes, no problem.
+0085	mce-coach-0085.mp3	coach	Charon	b1c6582b12f6	4	sc-staff-meeting	So, we agree on this plan.
+0086	mce-coach-0086.mp3	coach	Charon	78a7a7decf6c	4	sc-staff-meeting	I think we need more work on pressing.
+0087	mce-coach-0087.mp3	coach	Charon	32298c27a7df	4	sc-staff-meeting	I agree, but I would add recovery.
+0088	mce-coach-0088.mp3	coach	Charon	27379a7304cb	4	sc-staff-meeting	Can you take the warm-up?
+0089	mce-coach-0089.mp3	coach	Charon	df6da71dd43d	4	sc-staff-meeting	Let's start with the video.
+0001	mce-player-0001.mp3	player	Leda	ca2cd7e6d791	4	sc-correct-player	Sorry, coach.
+0002	mce-player-0002.mp3	player	Leda	bd7e8cfc7c05	4	sc-correct-player	Okay, coach. I am scared to lose the ball.
+0003	mce-player-0003.mp3	player	Leda	0e3636b1e208	4	sc-correct-player	Okay. I will try.
+0004	mce-player-0004.mp3	player	Leda	14353a3a6fd4	4	sc-explain-drill	Coach, one ball or two?
+0005	mce-player-0005.mp3	player	Leda	45e4f693e80c	4	sc-explain-drill	How many minutes?
+0006	mce-player-0006.mp3	player	Leda	0db195112d38	4	sc-match-instructions	Coach, press now?
+0007	mce-player-0007.mp3	player	Leda	3ad1d2bf9d6d	4	sc-match-instructions	Okay!
+0090	mce-coach-0090.mp3	coach	Charon	419fc0fb033d	6	listen:U0-2-L09	Listen, please. Look at me.
+0091	mce-coach-0091.mp3	coach	Charon	4082824566fa	6	listen:U0-2-L09	Stand on the line. Ready? Go.
+0092	mce-coach-0092.mp3	coach	Charon	946743f9a173	6	listen:U0-2-L09	Run to the cone. Stop. Good.
+0093	mce-coach-0093.mp3	coach	Charon	c96c2ed0b4c6	6	listen:U0-2-L09	Look at the ball. Now listen.
+0094	mce-coach-0094.mp3	coach	Charon	671b25a5233e	6	listen:U0-2-L09	Two lines. Face each other.
+0095	mce-coach-0095.mp3	coach	Charon	28a6074ce191	6	listen:U0-2-L09	Pass the ball. Stop. Again, please.
+0096	mce-coach-0096.mp3	coach	Charon	c843fc1e39b7	6	listen:U0-2-L09	One more time. Pass, stop, look. Good.
+0097	mce-coach-0097.mp3	coach	Charon	2c8afd0ce207	6	listen:U0-3-L07	Okay, listen. Two lines, face each other. One ball for each pair.
+0098	mce-coach-0098.mp3	coach	Charon	965d96ec228b	6	listen:U0-3-L07	Pass with your right foot. One touch, then pass.
+0099	mce-coach-0099.mp3	coach	Charon	1868eae232df	6	listen:U0-3-L07	Don't stop the ball. Keep moving.
+0100	mce-coach-0100.mp3	coach	Charon	8eeb7730a86e	6	listen:U0-3-L07	Good. Now, one more time, faster.
+0101	mce-coach-0101.mp3	coach	Charon	e562b9648862	6	listen:U0-3-L07	If you lose the ball, don't stop. Run and get it.
+0102	mce-coach-0102.mp3	coach	Charon	9ac73e626b38	6	listen:U0-3-L07	No problem. One more time, slowly: pass, move, get the ball.
+0103	mce-coach-0103.mp3	coach	Charon	8c0308489615	6	listen:U0-4-L09	Are you okay? You look tired.
+0104	mce-coach-0104.mp3	coach	Charon	5f9289943d8a	6	listen:U0-4-L09	Okay. Stay in your position and pass the ball. Don't run.
+0105	mce-coach-0105.mp3	coach	Charon	e163c981210a	6	listen:U0-4-L09	Sure. One minute. Then come back, same position.
+0106	mce-coach-0106.mp3	coach	Charon	aa3d73e4d166	6	listen:U1-1-L09	Let me describe Omar for you. He is twelve years old.
+0107	mce-coach-0107.mp3	coach	Charon	d8015f4598a4	6	listen:U1-1-L09	He is fast and strong, and he plays on the left side.
+0108	mce-coach-0108.mp3	coach	Charon	3649e51cb7e3	6	listen:U1-1-L09	His first touch is very good, and he works hard in training.
+0109	mce-coach-0109.mp3	coach	Charon	523cdca44fb4	6	listen:U1-1-L09	But his right foot needs work. He doesn't use it much.
+0110	mce-coach-0110.mp3	coach	Charon	39ddc6ef7b28	6	listen:U1-1-L09	Is he good in the games?
+0111	mce-coach-0111.mp3	coach	Charon	62a6be7c920b	6	listen:U1-1-L09	Yes. In the last game he scored one goal and made two chances.
+0112	mce-coach-0112.mp3	coach	Charon	68c5c079a769	6	listen:U1-1-L09	So what do we work on this week?
+0113	mce-coach-0113.mp3	coach	Charon	74ae73f36875	6	listen:U1-1-L09	Left-foot passing, and shooting with the right. Ten minutes every session.
+0114	mce-coach-0114.mp3	coach	Charon	9680da7025ad	6	listen:U1-1-L09	And his position?
+0115	mce-coach-0115.mp3	coach	Charon	256f51323551	6	listen:U1-1-L09	Left winger. He is the best player in the under-12 group.
+0116	mce-coach-0116.mp3	coach	Charon	c474870f2f32	6	listen:U1-3-L09	This is the plan for Tuesday. We start at five o'clock.
+0117	mce-coach-0117.mp3	coach	Charon	97d9dd3d42b8	6	listen:U1-3-L09	First, a warm-up for ten minutes: running and stretching.
+0118	mce-coach-0118.mp3	coach	Charon	bb835fc42f22	6	listen:U1-3-L09	Then, passing in pairs for fifteen minutes. Two touches maximum.
+0119	mce-coach-0119.mp3	coach	Charon	6806d73b4eff	6	listen:U1-3-L09	After that, a small game, four against four, for twenty minutes.
+0120	mce-coach-0120.mp3	coach	Charon	414a1bc9948c	6	listen:U1-3-L09	The last part is finishing. Ten minutes, two lines, one shot each.
+0121	mce-coach-0121.mp3	coach	Charon	a038127cbe1c	6	listen:U1-3-L09	How long is the whole session?
+0122	mce-coach-0122.mp3	coach	Charon	1e0319e598ef	6	listen:U1-3-L09	Fifty-five minutes on the field, then ten minutes for water and a short talk.
+0123	mce-coach-0123.mp3	coach	Charon	420ace8a3708	6	listen:U1-3-L09	What about the goalkeepers?
+0124	mce-coach-0124.mp3	coach	Charon	c77efffb4bab	6	listen:U1-3-L09	They work with Sami on the other half, same time.
+0125	mce-coach-0125.mp3	coach	Charon	876bb7d923e5	6	listen:U1-3-L09	And the total?
+0126	mce-coach-0126.mp3	coach	Charon	265b4af94ccc	6	listen:U1-3-L09	One hour and five minutes. Please put the plan on the board.
+0127	mce-coach-0127.mp3	coach	Charon	1057ac41a3a1	6	listen:U1-4-L09	Good morning, everyone. This is our new fitness coach.
+0128	mce-coach-0128.mp3	coach	Charon	32d0f316e0ec	6	listen:U1-4-L09	His name is Karim, and he works with the under-14 team.
+0129	mce-coach-0129.mp3	coach	Charon	881b520d5dd0	6	listen:U1-4-L09	Hello. Nice to meet you all. I start on Monday.
+0130	mce-coach-0130.mp3	coach	Charon	02485591301a	6	listen:U1-4-L09	Karim works with the players before and after training.
+0131	mce-coach-0131.mp3	coach	Charon	bc0d221cdfeb	6	listen:U1-4-L09	This is Nadia, our physio. She works with all the teams.
+0132	mce-coach-0132.mp3	coach	Charon	ab9dc31ccd36	6	listen:U1-4-L09	Hi. If a player has pain, send him to me. Please don't wait.
+0133	mce-coach-0133.mp3	coach	Charon	ad31b4036173	6	listen:U1-4-L09	And this is Youssef, the analyst. He works with the first team.
+0134	mce-coach-0134.mp3	coach	Charon	cb7704be35c4	6	listen:U1-4-L09	I watch the games and write short reports. Two pages maximum.
+0135	mce-coach-0135.mp3	coach	Charon	74443bbea57e	6	listen:U1-4-L09	Welcome to the staff, Karim. Any questions, come to me.
+0136	mce-coach-0136.mp3	coach	Charon	0b85947b1d86	6	listen:U1-5-L06	It is the ball after a header or a save. The next ball.
+0137	mce-coach-0137.mp3	coach	Charon	d1f795143572	6	listen:U1-5-L06	Now repeat the instruction for me, please.
+0138	mce-coach-0138.mp3	coach	Charon	d4692e80d8cd	6	listen:U1-5-L06	Good. That's right.
+0139	mce-coach-0139.mp3	coach	Charon	617818e1e108	6	listen:U1-5-L06	Sorry, what did you say? Training at five or six?
+0140	mce-coach-0140.mp3	coach	Charon	90e6c3064af5	6	listen:U1-5-L06	At five, not six. The gate opens at four thirty.
+0141	mce-coach-0141.mp3	coach	Charon	21a041812984	6	listen:U1-5-L06	Thank you. And the match is on Friday?
+0142	mce-coach-0142.mp3	coach	Charon	0b30fab91818	6	listen:U1-5-L06	Yes, Friday at ten in the morning.
+0143	mce-coach-0143.mp3	coach	Charon	26b9fc4f37c9	6	listen:U2-1-L08	My day starts early. I get up at five thirty and I have breakfast.
+0144	mce-coach-0144.mp3	coach	Charon	026e0f4fedc6	6	listen:U2-1-L08	At seven, I drive to the academy. The gate opens at seven thirty.
+0145	mce-coach-0145.mp3	coach	Charon	9d23cd0cf5ed	6	listen:U2-1-L08	In the morning, I work with the under-12 team. We train for an hour and a half.
+0146	mce-coach-0146.mp3	coach	Charon	073e19d2fbe0	6	listen:U2-1-L08	At twelve, I have lunch with the other coaches. Then I watch videos for forty minutes.
+0147	mce-coach-0147.mp3	coach	Charon	124ed8ad1a47	6	listen:U2-1-L08	In the afternoon, I work with the first team. That is the hardest part of my day.
+0148	mce-coach-0148.mp3	coach	Charon	95a47c5178fd	6	listen:U2-1-L08	In the evening, I go home at eight. I rest and I write notes for the next day.
+0149	mce-coach-0149.mp3	coach	Charon	9000d36ccba9	6	listen:U2-1-L08	Do you work on Sunday?
+0150	mce-coach-0150.mp3	coach	Charon	c37eaea03901	6	listen:U2-1-L08	No. Sunday is my free day. I sleep and I see my family.
+0151	mce-coach-0151.mp3	coach	Charon	7beaaccd17fd	6	listen:U2-1-L08	That is a long day.
+0152	mce-coach-0152.mp3	coach	Charon	ac76df918681	6	listen:U2-1-L08	Yes, but I love it. Eleven hours at the academy, and I am still happy.
+0153	mce-coach-0153.mp3	coach	Charon	b3f7e9ce5dfb	6	listen:U2-1-L08	And the players? Do they train every day?
+0154	mce-coach-0154.mp3	coach	Charon	47173b0b1d84	6	listen:U2-1-L08	No, five days a week. They need rest too.
+0155	mce-coach-0155.mp3	coach	Charon	7b926e5be4af	6	listen:U2-2-L08	Okay, listen. We have twenty minutes before the players come.
+0156	mce-coach-0156.mp3	coach	Charon	992aac1a7acc	6	listen:U2-2-L08	Put the red cones on the line, ten meters apart.
+0157	mce-coach-0157.mp3	coach	Charon	4143886280b0	6	listen:U2-2-L08	Bring the bibs and put them on the bench. Eight blue and eight yellow.
+0158	mce-coach-0158.mp3	coach	Charon	28f47b02c227	6	listen:U2-2-L08	Take the balls from the bag and count them, please. We need twelve.
+0159	mce-coach-0159.mp3	coach	Charon	a7abf531d20a	6	listen:U2-2-L08	Where do you want the goals?
+0160	mce-coach-0160.mp3	coach	Charon	6597d7dc24bb	6	listen:U2-2-L08	Put the small goals on the other half, near the trees.
+0161	mce-coach-0161.mp3	coach	Charon	9c4b289ac91f	6	listen:U2-2-L08	And the water?
+0162	mce-coach-0162.mp3	coach	Charon	230d3391e8a0	6	listen:U2-2-L08	Put the water here, next to the bench, not on the grass.
+0163	mce-coach-0163.mp3	coach	Charon	8f25a404e02c	6	listen:U2-2-L08	Okay. What about the flags?
+0164	mce-coach-0164.mp3	coach	Charon	411ff305649b	6	listen:U2-2-L08	Take the four flags and place them in the corners. Then come back to me.
+0165	mce-coach-0165.mp3	coach	Charon	d08463a8d185	6	listen:U2-2-L08	Red cones on the line, bibs on the bench, water here. Right?
+0166	mce-coach-0166.mp3	coach	Charon	05e94a04e7c4	6	listen:U2-2-L08	Right. And check the grass for stones. The players run there.
+0167	mce-coach-0167.mp3	coach	Charon	20404c602673	6	listen:U2-3-L08	Watch me first. I don't want you to talk. Just watch.
+0168	mce-coach-0168.mp3	coach	Charon	75ec782f7137	6	listen:U2-3-L08	I pass with the inside of my foot, and the ball stays on the ground.
+0169	mce-coach-0169.mp3	coach	Charon	333c7bdae8b6	6	listen:U2-3-L08	My first touch is with the other foot, and it goes forward, not back.
+0170	mce-coach-0170.mp3	coach	Charon	6fd92a1de8e0	6	listen:U2-3-L08	Now watch again. Pass, touch, pass. Slow.
+0171	mce-coach-0171.mp3	coach	Charon	ca9c9384f268	6	listen:U2-3-L08	Okay, your turn. Two players, one ball. Ten passes, then change.
+0172	mce-coach-0172.mp3	coach	Charon	7f8c63338810	6	listen:U2-3-L08	That is because your foot is under the ball. Put your foot on top of the ball, then push.
+0173	mce-coach-0173.mp3	coach	Charon	9586343780cb	6	listen:U2-3-L08	Better. Again. Keep the ball on the ground and pass with the inside.
+0174	mce-coach-0174.mp3	coach	Charon	299ee2ad987a	6	listen:U2-3-L08	Good. Now do it with your left foot. Ten passes.
+0175	mce-coach-0175.mp3	coach	Charon	f6770ba868ea	6	listen:U2-3-L08	I know. That is why we practice. Five minutes, then we play a game.
+0176	mce-coach-0176.mp3	coach	Charon	c18195ed8068	6	listen:U2-4-L07	Sure. What is wrong?
+0177	mce-coach-0177.mp3	coach	Charon	34ab254cb1a4	6	listen:U2-4-L07	Can you run?
+0178	mce-coach-0178.mp3	coach	Charon	d4f590f26b5e	6	listen:U2-4-L07	Okay. Stop training now. Don't run and don't shoot today.
+0179	mce-coach-0179.mp3	coach	Charon	6b53a98fc737	6	listen:U2-4-L07	I know. The match is in three days. That is why you stop now. Go to Nadia, the physio, and tell her everything.
+0180	mce-coach-0180.mp3	coach	Charon	c918604f448c	6	listen:U2-4-L07	Yes, come in the morning. If the pain is better, you can do light work. If not, we check again.
+0181	mce-coach-0181.mp3	coach	Charon	d44d958887ed	6	listen:U2-4-L07	And don't hide pain next time. Tell me early.
+0182	mce-coach-0182.mp3	coach	Charon	a3127fdcdee9	6	listen:U2-5-L05	Good evening. This is your short sports bulletin for Monday.
+0183	mce-coach-0183.mp3	coach	Charon	c098a8661667	6	listen:U2-5-L05	In the under-16 league, our academy team won two-one against Nasr Club.
+0184	mce-coach-0184.mp3	coach	Charon	0b13eae8ba6c	6	listen:U2-5-L05	Youssef scored in the first half, and Karim scored the second goal in minute seventy.
+0185	mce-coach-0185.mp3	coach	Charon	b53455999886	6	listen:U2-5-L05	The team is now third in the table, with twenty-two points from twelve games.
+0186	mce-coach-0186.mp3	coach	Charon	f3a07b68c0a1	6	listen:U2-5-L05	In other news, the under-14 team drew zero-zero with City Academy. They played well, but they didn't score.
+0187	mce-coach-0187.mp3	coach	Charon	4f804d5bc4d0	6	listen:U2-5-L05	The first team lost one-three in a friendly match on Sunday. The coach said the players were tired.
+0188	mce-coach-0188.mp3	coach	Charon	13751fda1b50	6	listen:U2-5-L05	Next match: the under-16 team plays on Friday at four in the afternoon, here at our academy.
+0189	mce-coach-0189.mp3	coach	Charon	8209901c97f1	6	listen:U2-5-L05	That is all for today. Thank you for listening.
+0190	mce-coach-0190.mp3	coach	Charon	293a7c283969	6	listen:U3-1-L08	Let me tell you about Tuesday's session. It was not good at the start.
+0191	mce-coach-0191.mp3	coach	Charon	983b78d1c38a	6	listen:U3-1-L08	We wanted to work on pressing, but the players were late. Ten minutes late.
+0192	mce-coach-0192.mp3	coach	Charon	5bd65815b409	6	listen:U3-1-L08	Two players were with the physio, so we had fourteen. That is not enough for eleven against eleven.
+0193	mce-coach-0193.mp3	coach	Charon	11e4596c6ab7	6	listen:U3-1-L08	The warm-up was short, and the first drill was too fast for them.
+0194	mce-coach-0194.mp3	coach	Charon	6be91fd1ce26	6	listen:U3-1-L08	The problem was simple: they didn't understand the trigger. They pressed one by one.
+0195	mce-coach-0195.mp3	coach	Charon	529d19c23631	6	listen:U3-1-L08	I stopped the drill and showed them on the board. When the ball goes to the full-back, we press together. Not one player. Three players.
+0196	mce-coach-0196.mp3	coach	Charon	6b30d1d2b53d	6	listen:U3-1-L08	After that, it improved. In the last fifteen minutes we won the ball six times.
+0197	mce-coach-0197.mp3	coach	Charon	e1e222b497e7	6	listen:U3-1-L08	So the session was okay in the end?
+0198	mce-coach-0198.mp3	coach	Charon	099ec0f94970	6	listen:U3-1-L08	Yes, but we lost twenty minutes. Next time I start with the board, not the cones.
+0199	mce-coach-0199.mp3	coach	Charon	292478872762	6	listen:U3-1-L08	And the players?
+0200	mce-coach-0200.mp3	coach	Charon	2d83d9424a9c	6	listen:U3-1-L08	They were tired, but they listened. That is a good sign.
+0201	mce-coach-0201.mp3	coach	Charon	156316e7167d	6	listen:U3-1-L08	Do we repeat it on Thursday?
+0202	mce-coach-0202.mp3	coach	Charon	f824291026c0	6	listen:U3-1-L08	Yes. Same idea, shorter. Ten minutes of pressing, then a game.
+0203	mce-coach-0203.mp3	coach	Charon	10c9ece2c72e	6	listen:U3-2-L08	Okay, listen. This is the plan for Saturday, and I want it simple.
+0204	mce-coach-0204.mp3	coach	Charon	2e097430f94c	6	listen:U3-2-L08	We play four-four-two. No high line in the first ten minutes. We drop, we stay compact, and we wait.
+0205	mce-coach-0205.mp3	coach	Charon	1010f82f67c4	6	listen:U3-2-L08	When they pass to their left side, our right winger presses. The striker goes with the other center-back.
+0206	mce-coach-0206.mp3	coach	Charon	af2c6f601ef0	6	listen:U3-2-L08	If we win the ball, first touch forward. If not, we keep it simple and we play to the sides.
+0207	mce-coach-0207.mp3	coach	Charon	7330d1a2d547	6	listen:U3-2-L08	Their number ten is good between the lines. Our number six must stay close to him, all game.
+0208	mce-coach-0208.mp3	coach	Charon	24adbcf53340	6	listen:U3-2-L08	On set pieces, we mark man to man, and one player stays on the halfway line.
+0209	mce-coach-0209.mp3	coach	Charon	9fc250d15c38	6	listen:U3-2-L08	And the second ball?
+0210	mce-coach-0210.mp3	coach	Charon	784635e6b5cf	6	listen:U3-2-L08	Good question. When the ball comes out of the box, we win the second ball. That is where we score.
+0211	mce-coach-0211.mp3	coach	Charon	d8e4b86e8559	6	listen:U3-2-L08	What about the last twenty minutes?
+0212	mce-coach-0212.mp3	coach	Charon	c2fc0f7296dd	6	listen:U3-2-L08	If we are winning, we drop a little more and we keep the ball. If we are losing, we press higher and we put a second striker on.
+0213	mce-coach-0213.mp3	coach	Charon	70852a7fcc13	6	listen:U3-2-L08	And if they change their shape?
+0214	mce-coach-0214.mp3	coach	Charon	3888a5fb8e3d	6	listen:U3-2-L08	Then we wait five minutes and we look at it. No panic. The captain calls it.
+0215	mce-coach-0215.mp3	coach	Charon	0a14904acc40	6	listen:U3-2-L08	Any questions? Good. We train this tomorrow at five, on the small pitch.
+0216	mce-coach-0216.mp3	coach	Charon	eb1e3e9231f4	6	listen:U3-3-L08	Good morning. Sit down, please. Today I want to present the plan for the next month.
+0217	mce-coach-0217.mp3	coach	Charon	cbe31161ef49	6	listen:U3-3-L08	First, this week we work on pressing. Two sessions, Tuesday and Thursday.
+0218	mce-coach-0218.mp3	coach	Charon	ec9765822bc1	6	listen:U3-3-L08	After that, next week we work on the build-up from the goalkeeper. Three sessions, and we watch one video.
+0219	mce-coach-0219.mp3	coach	Charon	235a1238c08a	6	listen:U3-3-L08	In the third week, we play two friendly matches. One on Wednesday, one on Saturday.
+0220	mce-coach-0220.mp3	coach	Charon	2ba6bfe583cc	6	listen:U3-3-L08	The last week is light. One session only, then the league match on Friday.
+0221	mce-coach-0221.mp3	coach	Charon	cc6807fcc7b8	6	listen:U3-3-L08	Because we lose the ball in the middle, and then we run back forty meters. Pressing saves that run.
+0222	mce-coach-0222.mp3	coach	Charon	7f2f6469d933	6	listen:U3-3-L08	Yes. Every player plays at least forty-five minutes. I want to see everyone.
+0223	mce-coach-0223.mp3	coach	Charon	a994e331e6aa	6	listen:U3-3-L08	Two. One after the first friendly, one before the league match.
+0224	mce-coach-0224.mp3	coach	Charon	7b7df0896f29	6	listen:U3-3-L08	They train separately with Nadia. No player comes back before she says okay.
+0225	mce-coach-0225.mp3	coach	Charon	5e103ef8a4cc	6	listen:U3-3-L08	Any other questions? No? Good. Let's start. Ten minutes of running, then the ball.
+0226	mce-coach-0226.mp3	coach	Charon	bf1d027b48ad	6	listen:U3-4-L08	Welcome to the second half. The score is one-one.
+0227	mce-coach-0227.mp3	coach	Charon	00df02026d87	6	listen:U3-4-L08	United start with the ball, playing from right to left on your screen.
+0228	mce-coach-0228.mp3	coach	Charon	f6fb5c6eafc6	6	listen:U3-4-L08	The number eight plays it wide to the winger. He takes on the full-back, and he crosses.
+0229	mce-coach-0229.mp3	coach	Charon	569b2dc5cc7d	6	listen:U3-4-L08	The striker jumps, but the keeper saves with one hand. Great save.
+0230	mce-coach-0230.mp3	coach	Charon	31827183f833	6	listen:U3-4-L08	City go forward now. The number ten finds space between the lines, and he shoots from twenty meters. Just wide.
+0231	mce-coach-0231.mp3	coach	Charon	5aa4b4cfc140	6	listen:U3-4-L08	United win the ball back. The captain plays it forward, the striker holds it, and the winger runs behind.
+0232	mce-coach-0232.mp3	coach	Charon	1ec98abc268f	6	listen:U3-4-L08	The cross comes in, and it is a header! Goal! Two-one United, in the eighty-third minute.
+0233	mce-coach-0233.mp3	coach	Charon	59b3c3890f06	6	listen:U3-4-L08	The crowd is on their feet. What a finish from the young striker.
+0234	mce-coach-0234.mp3	coach	Charon	d5697b0c69f9	6	listen:U3-4-L08	City make a change. Two substitutions, and they go with three at the back.
+0235	mce-coach-0235.mp3	coach	Charon	4cfaf8618816	6	listen:U3-4-L08	United drop deep now. They defend the box, and they clear every ball.
+0236	mce-coach-0236.mp3	coach	Charon	8464d4fe6577	6	listen:U3-4-L08	One minute left. City have a corner. The keeper comes up.
+0237	mce-coach-0237.mp3	coach	Charon	d8dcbb1ff4d0	6	listen:U3-4-L08	The corner is short, the shot is blocked, and the referee blows the whistle. United win two-one.
+0238	mce-coach-0238.mp3	coach	Charon	8cb6561a3ba2	6	listen:U3-5-L07	Good evening, Mr. Hassan. Please, sit down.
+0239	mce-coach-0239.mp3	coach	Charon	409a1bc012f7	6	listen:U3-5-L07	Thank you. I want to talk about my son, Ali.
+0240	mce-coach-0240.mp3	coach	Charon	bcb0dfeb8e0e	6	listen:U3-5-L07	Of course. Ali is a good player. He works hard, and he never misses a session.
+0241	mce-coach-0241.mp3	coach	Charon	1cefea176d2a	6	listen:U3-5-L07	But he doesn't play in the matches. He sits on the bench.
+0242	mce-coach-0242.mp3	coach	Charon	eadf1911f33a	6	listen:U3-5-L07	I understand your point. He is thirteen, and the other midfielders are stronger now.
+0243	mce-coach-0243.mp3	coach	Charon	6986d8e519b3	6	listen:U3-5-L07	So what is the plan for him?
+0244	mce-coach-0244.mp3	coach	Charon	6818d8521060	6	listen:U3-5-L07	We work on his first touch and his left foot. In training he is better every week.
+0245	mce-coach-0245.mp3	coach	Charon	b4040150b9fc	6	listen:U3-5-L07	And the matches? He needs minutes.
+0246	mce-coach-0246.mp3	coach	Charon	8270d1cac9af	6	listen:U3-5-L07	I agree. Next month we have two friendly matches. He will start one of them.
+0247	mce-coach-0247.mp3	coach	Charon	39702c905072	6	listen:U3-5-L07	That is good. But I want to hear it from you, not from him.
+0248	mce-coach-0248.mp3	coach	Charon	3267f18ff841	6	listen:U3-5-L07	That is fair. I will call you after the first friendly, and we look at the video together.
+0249	mce-coach-0249.mp3	coach	Charon	c0c08ef26b6f	6	listen:U3-5-L07	Okay. And if he doesn't improve?
+0250	mce-coach-0250.mp3	coach	Charon	56904f5f9f8d	6	listen:U3-5-L07	Then we try a different position. He is fast, maybe as a winger.
+0251	mce-coach-0251.mp3	coach	Charon	a2ee44b41af3	6	listen:U3-5-L07	He wants to play in the middle. He says the middle is his position.
+0252	mce-coach-0252.mp3	coach	Charon	3de2f58958e1	6	listen:U3-5-L07	I know. But at thirteen, one match in the middle and one on the wing is normal. He learns both.
+0253	mce-coach-0253.mp3	coach	Charon	eab1b2953ee6	6	listen:U3-5-L07	Fine. And the school? He has exams next month.
+0254	mce-coach-0254.mp3	coach	Charon	8f35be26e24d	6	listen:U3-5-L07	I know about the exams. In that week he trains two days, not four.
+0255	mce-coach-0255.mp3	coach	Charon	2289f8ea1775	6	listen:U3-5-L07	Thank you, coach. That is clear.
+0256	mce-coach-0256.mp3	coach	Charon	f99087ff7668	6	listen:U3-5-L07	Thank you for coming. Next time bring Ali with you. He must hear the plan too.
+0257	mce-coach-0257.mp3	coach	Charon	fe20d28557a6	6	listen:U3-6-L04	Okay, two lines. Face each other. One ball for each pair.
+0258	mce-coach-0258.mp3	coach	Charon	e0d60f6cd49b	6	listen:U3-6-L04	Pass and move. Pass and move. Don't stand.
+0259	mce-coach-0259.mp3	coach	Charon	5b491598225f	6	listen:U3-6-L04	Again. Faster. One touch.
+0260	mce-coach-0260.mp3	coach	Charon	55e99ff7f42f	6	listen:U3-6-L04	Stop. Stop. Look at me. The pass is good, the movement is slow.
+0261	mce-coach-0261.mp3	coach	Charon	94951e8f506a	6	listen:U3-6-L04	When you pass, you move. Not before. After.
+0262	mce-coach-0262.mp3	coach	Charon	33b6a1ad86d9	6	listen:U3-6-L04	Okay, again. Ten passes. Count them.
+0263	mce-coach-0263.mp3	coach	Charon	17cb676fcec4	6	listen:U3-6-L04	Ten. Then we change.
+0264	mce-coach-0264.mp3	coach	Charon	4b5682fbc647	6	listen:U3-6-L04	Good. Well done. Now water, two minutes.
+0265	mce-coach-0265.mp3	coach	Charon	7f845a0ee37d	6	listen:U3-6-L04	Next: four against four in this square. Two touches maximum.
+0266	mce-coach-0266.mp3	coach	Charon	7069a94d141e	6	listen:U3-6-L04	If you lose the ball, press immediately. Five seconds, not ten.
+0267	mce-coach-0267.mp3	coach	Charon	01133e46beaf	6	listen:U3-6-L04	Good. Well done. Again.
+0268	mce-coach-0268.mp3	coach	Charon	b64ee00f3c5c	6	listen:U3-6-L04	Stop. Last one. Then we finish.
+0269	mce-coach-0269.mp3	coach	Charon	b20a85b17447	6	listen:U3-6-L04	One more. Then we talk.
+0270	mce-coach-0270.mp3	coach	Charon	5b4266418854	6	listen:U3-6-L04	Okay, sit down. Two things. One: the passing was good today.
+0271	mce-coach-0271.mp3	coach	Charon	07a40748fbe5	6	listen:U3-6-L04	Two: when we lose the ball, we are slow. In the match, that is a goal for them.
+0272	mce-coach-0272.mp3	coach	Charon	635a894dc6ae	6	listen:U3-6-L04	Tomorrow we do the same, but we start with the pressing. Five seconds, together.
+0273	mce-coach-0273.mp3	coach	Charon	a984dfb5ac03	6	listen:U3-6-L04	Saturday we play the same way. Simple passes, fast pressing, and no long balls.
+0274	mce-coach-0274.mp3	coach	Charon	8337fb400dc8	6	listen:U3-6-L04	Okay, that is all. Stretch for five minutes, then go home.
+0275	mce-coach-0275.mp3	coach	Charon	7b03fde9a0e7	6	listen:U4-1-L09	Welcome back to The Coaching Room. I'm your host, and today our guest is a youth coach who works with under-16 players. Welcome.
+0276	mce-coach-0276.mp3	coach	Charon	30e983bf1709	6	listen:U4-1-L09	Thank you. Happy to be here.
+0277	mce-coach-0277.mp3	coach	Charon	e68c2d50dd9a	6	listen:U4-1-L09	Your last article was about pressing. A lot of coaches say "we press", but the pitch tells a different story. What is the main idea?
+0278	mce-coach-0278.mp3	coach	Charon	61b2c2972bfa	6	listen:U4-1-L09	The main idea is simple: pressing is collective, or it is nothing. One player pressing alone is not pressing. It is a gift to the other team.
+0279	mce-coach-0279.mp3	coach	Charon	6c6adba483c8	6	listen:U4-1-L09	Explain that.
+0280	mce-coach-0280.mp3	coach	Charon	187ab527fce6	6	listen:U4-1-L09	If one player runs at the ball and the other ten stay, the opponent has a free pass behind him. So the first player loses energy, and the team loses its shape. Pressing only works when the ball, the space, and the teammates move together.
+0281	mce-coach-0281.mp3	coach	Charon	1f193914296b	6	listen:U4-1-L09	So what do you train first?
+0282	mce-coach-0282.mp3	coach	Charon	7dadfefe1122	6	listen:U4-1-L09	The trigger. We spend two weeks on the trigger only. When the ball goes to a full-back with his back to the pitch, that is the signal. Everyone moves on the same signal. Not before, not after.
+0283	mce-coach-0283.mp3	coach	Charon	42508ad17d6d	6	listen:U4-1-L09	Two weeks on one idea. Some coaches will say that is too slow.
+0284	mce-coach-0284.mp3	coach	Charon	2da7b6b5a4c7	6	listen:U4-1-L09	It is slow in the calendar and fast on the pitch. If the players learn the signal, we can add everything later: the second line, the offside trap, the counter-press. If they don't learn the signal, every session starts from zero again.
+0285	mce-coach-0285.mp3	coach	Charon	896a9b1f96f3	6	listen:U4-1-L09	How do you measure it?
+0286	mce-coach-0286.mp3	coach	Charon	d050525f82a3	6	listen:U4-1-L09	Two numbers. First, how many seconds from the trigger to the first pressure. We want under one and a half seconds. Second, how many players move with the first presser. We want at least three. If we have three, we usually win the ball in five seconds.
+0287	mce-coach-0287.mp3	coach	Charon	81c86fa7dc0d	6	listen:U4-1-L09	And in matches?
+0288	mce-coach-0288.mp3	coach	Charon	15d8308f368b	6	listen:U4-1-L09	In matches, we count the regains in the opponent's half. Last season we had four per game. This season, after six months, we have nine. That is the number that changed our results.
+0289	mce-coach-0289.mp3	coach	Charon	b7b8dab53068	6	listen:U4-1-L09	What about the risk? Pressing high leaves space behind.
+0290	mce-coach-0290.mp3	coach	Charon	1dd82d1e87f7	6	listen:U4-1-L09	Yes, and that is why the goalkeeper is part of the press. If he stays on his line, the space behind is a problem. If he stands ten meters outside his box and plays as a sweeper, the space is smaller. We train that every session: three minutes of high ball, and the keeper defends it.
+0291	mce-coach-0291.mp3	coach	Charon	149645fb0a25	6	listen:U4-1-L09	Let's talk about transitions. You said in your article that most goals come in the eight seconds after a regain.
+0292	mce-coach-0292.mp3	coach	Charon	c1b838365fe1	6	listen:U4-1-L09	In our games, yes. We watched all our goals and all the goals against us. Fifty-eight percent of the goals we scored came in the first eight seconds after we won the ball. And most of the goals we conceded came in the same window. So the transition is the most important moment, and it was the moment we trained the least. That was uncomfortable to see.
+0293	mce-coach-0293.mp3	coach	Charon	3f6771e1c1af	6	listen:U4-1-L09	How did you change the training?
+0294	mce-coach-0294.mp3	coach	Charon	47ccfaae1d97	6	listen:U4-1-L09	We added a transition game to every session. Twenty minutes, four against four plus two goalkeepers, and one rule: when you win the ball, you have eight seconds to shoot. If you don't shoot, the ball goes to the other team.
+0295	mce-coach-0295.mp3	coach	Charon	f43f38f60c09	6	listen:U4-1-L09	That sounds hard.
+0296	mce-coach-0296.mp3	coach	Charon	7045945d4f39	6	listen:U4-1-L09	The first month was terrible. The players lost the ball, they argued, they stopped. Then they started to look forward before they received the ball. That is the habit we wanted.
+0297	mce-coach-0297.mp3	coach	Charon	896499d602fc	6	listen:U4-1-L09	What do you say to a coach who has one session a week and eleven players?
+0298	mce-coach-0298.mp3	coach	Charon	3bb7caa3d8c4	6	listen:U4-1-L09	Start with one thing. One trigger, one reaction, ten minutes at the start of the session, every week. Don't change it for a month. Then look at the video of one game and count. If the number goes up, keep it. If it doesn't, change the exercise, not the idea.
+0299	mce-coach-0299.mp3	coach	Charon	0d159c32cf3f	6	listen:U4-1-L09	And the recommendation at the end of the article? You wrote: "train transitions every session".
+0300	mce-coach-0300.mp3	coach	Charon	94b6e0dadd0b	6	listen:U4-1-L09	Yes. It is the cheapest improvement in football. It costs twenty minutes, it needs no special equipment, and it changes the score. My recommendation is: plan less, practice more, and count one number every week.
+0301	mce-coach-0301.mp3	coach	Charon	430fa695ab1f	6	listen:U4-1-L09	One number. Which number?
+0302	mce-coach-0302.mp3	coach	Charon	e1ecc3b0dcad	6	listen:U4-1-L09	Regains in the opponent's half. It tells you if the idea is working, not if the session looked nice.
+0303	mce-coach-0303.mp3	coach	Charon	68e4c560ccfd	6	listen:U4-1-L09	Thank you. That was clear and practical.
+0304	mce-coach-0304.mp3	coach	Charon	a8546d1c1880	6	listen:U4-1-L09	Thank you for having me.
+0305	mce-coach-0305.mp3	coach	Charon	9a9eaae82380	6	listen:U4-2-L08	Good evening. Short opening, then questions.
+0306	mce-coach-0306.mp3	coach	Charon	3c793e50af03	6	listen:U4-2-L08	We lost because we were not compact. That is my responsibility, not the players'.
+0307	mce-coach-0307.mp3	coach	Charon	90e4938cbc03	6	listen:U4-2-L08	You changed the shape at half-time. Why?
+0308	mce-coach-0308.mp3	coach	Charon	1cf48ddad07e	6	listen:U4-2-L08	We were too open on the left. We moved to a back three and we pressed higher. It worked for twenty minutes.
+0309	mce-coach-0309.mp3	coach	Charon	03cf394aedd4	6	listen:U4-2-L08	Some people say your team is too young for this style.
+0310	mce-coach-0310.mp3	coach	Charon	1614bc28861e	6	listen:U4-2-L08	I believe in this style, and I believe in the players. Age is not the problem. The problem is the detail.
+0311	mce-coach-0311.mp3	coach	Charon	22d705118d4b	6	listen:U4-2-L08	What detail?
+0312	mce-coach-0312.mp3	coach	Charon	ec9d114781be	6	listen:U4-2-L08	The distance between the lines. Today it was fifteen meters. It must be eight. With eight meters, the second ball is ours. With fifteen, it is theirs.
+0313	mce-coach-0313.mp3	coach	Charon	6b1e3788459f	6	listen:U4-2-L08	Your striker didn't score for five games. Is that a problem?
+0314	mce-coach-0314.mp3	coach	Charon	6db8a6a691aa	6	listen:U4-2-L08	No. He is nineteen, and he is doing the work that the team needs. He runs, he holds the ball, and he opens space for the wingers. The goals will come.
+0315	mce-coach-0315.mp3	coach	Charon	d6302aad400e	6	listen:U4-2-L08	And the table? You are four points from the bottom.
+0316	mce-coach-0316.mp3	coach	Charon	f684e22617a8	6	listen:U4-2-L08	In December the table is a photo. In May it is the truth. We work every day, and the photo will change.
+0317	mce-coach-0317.mp3	coach	Charon	cf8057a20ab8	6	listen:U4-2-L08	The fans were not happy at the end of the match.
+0318	mce-coach-0318.mp3	coach	Charon	84a66993997e	6	listen:U4-2-L08	I understand them. They pay to see the team win, and we didn't win. My answer is work, not words.
+0319	mce-coach-0319.mp3	coach	Charon	f029df3053aa	6	listen:U4-2-L08	What is the plan for the next match?
+0320	mce-coach-0320.mp3	coach	Charon	31df2583fd07	6	listen:U4-2-L08	Five days. Two sessions on compactness, one on set pieces, one day of recovery. Simple plan, hard work.
+0321	mce-coach-0321.mp3	coach	Charon	4825368298a3	6	listen:U4-2-L08	Thank you, coach.
+0322	mce-coach-0322.mp3	coach	Charon	1b4a35324d49	6	listen:U4-3-L08	Good morning. Today: testing, data, and the mistakes we see in youth football.
+0323	mce-coach-0323.mp3	coach	Charon	4396357d5fe3	6	listen:U4-3-L08	We test speed twice a month: a ten-meter sprint, a thirty-meter sprint, and a change of direction test.
+0324	mce-coach-0324.mp3	coach	Charon	ce80ac59268c	6	listen:U4-3-L08	The average sprint distance in a match for an under-16 midfielder is eight hundred meters. Not eight kilometers. Eight hundred meters, in short efforts of two to four seconds.
+0325	mce-coach-0325.mp3	coach	Charon	36e933e782d3	6	listen:U4-3-L08	When we looked at the data from six academies, we found the same pattern: the players who trained more than four days a week had more injuries, not fewer.
+0326	mce-coach-0326.mp3	coach	Charon	fccda950003c	6	listen:U4-3-L08	That is a warning sign, not a rule. Training load is not only the number of days. It is the number of high-intensity minutes.
+0327	mce-coach-0327.mp3	coach	Charon	44d4ece2e218	6	listen:U4-3-L08	Our recommendation: two high-intensity sessions a week, one strength session, and one recovery day after every match.
+0328	mce-coach-0328.mp3	coach	Charon	97aa7196693f	6	listen:U4-3-L08	And sleep. Eight to nine hours. Players who sleep less than seven hours have twice the injury risk in our data.
+0329	mce-coach-0329.mp3	coach	Charon	76394056522c	6	listen:U4-3-L08	What about the warm-up?
+0330	mce-coach-0330.mp3	coach	Charon	3d1d851ee86c	6	listen:U4-3-L08	Fifteen minutes, with the ball, and include one sprint. Static stretching before the session is not useful.
+0331	mce-coach-0331.mp3	coach	Charon	c842179ecea5	6	listen:U4-3-L08	And hydration?
+0332	mce-coach-0332.mp3	coach	Charon	765ec1f71cd8	6	listen:U4-3-L08	Two hundred milliliters every twenty minutes in hot weather. In our region, that is not optional. We measured players losing two kilos in one session.
+0333	mce-coach-0333.mp3	coach	Charon	5dbb6ff31393	6	listen:U4-3-L08	What about the growth spurt?
+0334	mce-coach-0334.mp3	coach	Charon	d2fe8244c2f9	6	listen:U4-3-L08	Good question. Between thirteen and fifteen, the bones grow faster than the muscles. That is why we reduce jumping volume in that period, and we watch the knees.
+0335	mce-coach-0335.mp3	coach	Charon	37f1b9b8d5c4	6	listen:U4-3-L08	To summarize: test every month, count high-intensity minutes, protect sleep, and reduce load during growth spurts.
+0336	mce-coach-0336.mp3	coach	Charon	c8a0212722c0	6	listen:U4-3-L08	Data is not the coach. Data is a warning light. When the light is red, you change the plan, not the player.
+0337	mce-coach-0337.mp3	coach	Charon	cbe04710292d	6	listen:U4-3-L08	Thank you. The slides will be with your clubs tomorrow.
+0338	mce-coach-0338.mp3	coach	Charon	20545f9ab0ae	6	listen:U4-4-L06	Here is the report on Karim. He has a grade two strain in his right hamstring.
+0339	mce-coach-0339.mp3	coach	Charon	6e5794cc04d2	6	listen:U4-4-L06	He felt it in the match on Saturday, in the second half, when he sprinted. He stopped immediately, which is good.
+0340	mce-coach-0340.mp3	coach	Charon	bb5d79e6c398	6	listen:U4-4-L06	How long is he out?
+0341	mce-coach-0341.mp3	coach	Charon	91d1daeeba62	6	listen:U4-4-L06	Three to four weeks. In the first ten days, no running. He can swim, and he can do strength work in the gym.
+0342	mce-coach-0342.mp3	coach	Charon	731e63064346	6	listen:U4-4-L06	And after ten days?
+0343	mce-coach-0343.mp3	coach	Charon	ce6102a8314a	6	listen:U4-4-L06	After ten days, we test him: light jogging, then straight-line running. No sprinting before day eighteen.
+0344	mce-coach-0344.mp3	coach	Charon	fd75f0b0b2de	6	listen:U4-4-L06	When can he train with the team?
+0345	mce-coach-0345.mp3	coach	Charon	472d651506a8	6	listen:U4-4-L06	If the test is good, in week three he does the warm-up with the team, and he continues alone.
+0346	mce-coach-0346.mp3	coach	Charon	34998ac2485b	6	listen:U4-4-L06	What about the match on the twenty-second?
+0347	mce-coach-0347.mp3	coach	Charon	c8b2dcd8c3c3	6	listen:U4-4-L06	Too early. That is day twenty-one. The restriction is clear: no sprinting before day eighteen, and no match before day twenty-four.
+0348	mce-coach-0348.mp3	coach	Charon	b6b2536116ac	6	listen:U4-4-L06	And the follow-up?
+0349	mce-coach-0349.mp3	coach	Charon	70d85ea10d38	6	listen:U4-4-L06	A review every week. I send you a short message after each session: green, yellow, or red.
+0350	mce-coach-0350.mp3	coach	Charon	50eca5c16359	6	listen:U4-4-L06	What do I tell the player?
+0351	mce-coach-0351.mp3	coach	Charon	ec1104f7f665	6	listen:U4-4-L06	Tell him the truth. If he hides pain and plays, he will be out for three months, not three weeks.
+0352	mce-coach-0352.mp3	coach	Charon	837456fb77c9	6	listen:U4-4-L06	And the other player, the one with the ankle?
+0353	mce-coach-0353.mp3	coach	Charon	3c58270cdfdf	6	listen:U4-4-L06	Different case. Grade one, two weeks, and he can run in the pool from tomorrow.
+0354	mce-coach-0354.mp3	coach	Charon	10481b8b1dd6	6	listen:U4-4-L06	Thank you. Send me the plan in writing, please.
+0355	mce-coach-0355.mp3	coach	Charon	542ae8c85684	6	listen:U4-4-L06	Tonight. And I need one thing from you: no shooting practice for Karim when he comes back. Shooting is the movement that hurt him.
+0356	mce-coach-0356.mp3	coach	Charon	a105be42724b	6	listen:U4-4-L06	Understood. I will tell the assistant coach today.
+0357	mce-coach-0357.mp3	coach	Charon	1fcf3eebb876	6	listen:U4-5-L08	Come in, please. Sit down. Tell me about your experience.
+0358	mce-coach-0358.mp3	coach	Charon	fc7c1b1d3846	6	listen:U4-5-L08	Thank you. I worked for four years in a youth academy in Cairo. I coached the under-14 team for two seasons, and I was assistant for the under-16 team.
+0359	mce-coach-0359.mp3	coach	Charon	c23042d8c038	6	listen:U4-5-L08	Why did you leave?
+0360	mce-coach-0360.mp3	coach	Charon	f98e96039527	6	listen:U4-5-L08	The academy closed its youth section. I wanted to stay in coaching, so I moved to a club with a smaller budget and more work.
+0361	mce-coach-0361.mp3	coach	Charon	fe33c0e0a377	6	listen:U4-5-L08	Can you give an example of a session you planned and what changed?
+0362	mce-coach-0362.mp3	coach	Charon	10b3f170fa0b	6	listen:U4-5-L08	Yes. We had a problem with the build-up. The goalkeeper played long balls. I planned a session with three zones and one rule: the goalkeeper must pass short. In six weeks, our build-up success went from forty percent to sixty-five.
+0363	mce-coach-0363.mp3	coach	Charon	2e462d83f89c	6	listen:U4-5-L08	How did you measure that?
+0364	mce-coach-0364.mp3	coach	Charon	3651b04dbbf4	6	listen:U4-5-L08	A student filmed the games, and I counted the passes. Simple, but it worked.
+0365	mce-coach-0365.mp3	coach	Charon	eee12c4df5c5	6	listen:U4-5-L08	Tell me about a training plan you wrote for a full month.
+0366	mce-coach-0366.mp3	coach	Charon	ea8968e3702a	6	listen:U4-5-L08	I plan in blocks of four weeks. Three weeks of load, one week lighter. Every session has one objective, one exercise, and one number that I count.
+0367	mce-coach-0367.mp3	coach	Charon	94e31688a496	6	listen:U4-5-L08	And the parents? How do you work with them?
+0368	mce-coach-0368.mp3	coach	Charon	b1d4910a17c8	6	listen:U4-5-L08	With clear messages. One meeting at the start of the season, one call every two months, and no promises about playing time.
+0369	mce-coach-0369.mp3	coach	Charon	7639226bc3d2	6	listen:U4-5-L08	What is your biggest weakness?
+0370	mce-coach-0370.mp3	coach	Charon	b2c1889e9c94	6	listen:U4-5-L08	I talk too much in the session. I know it, so I write the key points on the board before training, and I keep my voice for the important moments.
+0371	mce-coach-0371.mp3	coach	Charon	103ce932ce6b	6	listen:U4-5-L08	Salary expectations?
+0372	mce-coach-0372.mp3	coach	Charon	29e82ccc5f1f	6	listen:U4-5-L08	I am flexible. I want a fair salary for the role, and I want a budget for coach education.
+0373	mce-coach-0373.mp3	coach	Charon	bc20dd1f480d	6	listen:U4-5-L08	And when can you start?
+0374	mce-coach-0374.mp3	coach	Charon	2c6df6a4ea9d	6	listen:U4-5-L08	In July. I have a contract until the end of June, and I will finish it.
+0375	mce-coach-0375.mp3	coach	Charon	825b01408cd5	6	listen:U4-5-L08	Do you have questions for us?
+0376	mce-coach-0376.mp3	coach	Charon	d3c6f65e3598	6	listen:U4-5-L08	Yes. How many coaches work with the under-16 team, and do I have video support?
+0377	mce-coach-0377.mp3	coach	Charon	a6c9913f5088	6	listen:U4-5-L08	One assistant and one analyst. Video is available for every match.
+0378	mce-coach-0378.mp3	coach	Charon	9d541891c49d	6	listen:U4-5-L08	That is good. That is the structure I need.
+0379	mce-coach-0379.mp3	coach	Charon	4668e5791ad5	6	listen:U4-5-L08	Thank you. We will call you on Thursday.
+0380	mce-coach-0380.mp3	coach	Charon	d7b30978801d	6	listen:U4-6-L04	Good morning. Let's start. First item: the last match.
+0381	mce-coach-0381.mp3	coach	Charon	6ce0f821bddd	6	listen:U4-6-L04	We lost two-one. The first goal came from a set piece, the second from a transition. We had nineteen shots, but only four on target.
+0382	mce-coach-0382.mp3	coach	Charon	1361f98dc6b8	6	listen:U4-6-L04	The data says we lost the ball in the middle third eleven times. Their number eight had too much space.
+0383	mce-coach-0383.mp3	coach	Charon	23ac222c0c7b	6	listen:U4-6-L04	Decision one: we work on the rest defense this week. Agreed?
+0384	mce-coach-0384.mp3	coach	Charon	92654ebfd3c9	6	listen:U4-6-L04	Agreed.
+0385	mce-coach-0385.mp3	coach	Charon	9a7bf7b1def0	6	listen:U4-6-L04	Second item: the under-14 tournament. The deadline for registration is Monday.
+0386	mce-coach-0386.mp3	coach	Charon	8a6b44ea8f20	6	listen:U4-6-L04	Two players are missing documents: the birth certificate and the medical form.
+0387	mce-coach-0387.mp3	coach	Charon	02317e001a94	6	listen:U4-6-L04	Assign that to you. Deadline Friday. Confirm with the parents in writing.
+0388	mce-coach-0388.mp3	coach	Charon	efd16c472d40	6	listen:U4-6-L04	Understood. I will call them today and send an email.
+0389	mce-coach-0389.mp3	coach	Charon	7abf7f76f208	6	listen:U4-6-L04	Third item: the fitness coach's report.
+0390	mce-coach-0390.mp3	coach	Charon	40e4921ed61b	6	listen:U4-6-L04	Three players are in the red zone: two hamstrings and one ankle. I recommend a light week for them.
+0391	mce-coach-0391.mp3	coach	Charon	0eb6ebc80ab4	6	listen:U4-6-L04	They don't play Saturday, then.
+0392	mce-coach-0392.mp3	coach	Charon	a44b80c4f6d9	6	listen:U4-6-L04	Correct. I will send the list tonight.
+0393	mce-coach-0393.mp3	coach	Charon	24eb3e3c790c	6	listen:U4-6-L04	Fourth item: the pitch. The grass on the far side is not safe. We move training to the small pitch until Friday.
+0394	mce-coach-0394.mp3	coach	Charon	ac07d2a72b26	6	listen:U4-6-L04	The small pitch is fine for the passing session, but not for eleven against eleven.
+0395	mce-coach-0395.mp3	coach	Charon	6a6b0d58e96d	6	listen:U4-6-L04	Then we use the small pitch, and we cancel the eleven against eleven. Any other business?
+0396	mce-coach-0396.mp3	coach	Charon	1aeef0a220f6	6	listen:U4-6-L04	The referee report from Saturday. We want to send a complaint about the second goal.
+0397	mce-coach-0397.mp3	coach	Charon	58e7d380d7c0	6	listen:U4-6-L04	Is there video?
+0398	mce-coach-0398.mp3	coach	Charon	354af2ac6e77	6	listen:U4-6-L04	Yes, clear video. The player was two meters offside.
+0399	mce-coach-0399.mp3	coach	Charon	1584954d76c3	6	listen:U4-6-L04	Then send the complaint today. Not tomorrow. Deadline today.
+0400	mce-coach-0400.mp3	coach	Charon	816695e63230	6	listen:U4-6-L04	I need thirty minutes with the video of the last match before Thursday.
+0401	mce-coach-0401.mp3	coach	Charon	5e6c894b382d	6	listen:U4-6-L04	Noted. Decision: video session Thursday at nine.
+0402	mce-coach-0402.mp3	coach	Charon	f6bb18562c49	6	listen:U4-6-L04	And the trial player? The boy from the school tournament.
+0403	mce-coach-0403.mp3	coach	Charon	bf4cbf3869bd	6	listen:U4-6-L04	He trains with us on Wednesday. One session only, then we decide.
+0404	mce-coach-0404.mp3	coach	Charon	5d6143c58b2f	6	listen:U4-6-L04	The budget for the tournament is not approved yet.
+0405	mce-coach-0405.mp3	coach	Charon	07c3ac82f459	6	listen:U4-6-L04	Fifth item: the schedule for next month. The league match is on the twelfth, not the nineteenth.
+0406	mce-coach-0406.mp3	coach	Charon	bb05cc366cac	6	listen:U4-6-L04	The hotel for the away match is booked for eleven people. The squad is eighteen.
+0407	mce-coach-0407.mp3	coach	Charon	f49d4ac972fd	6	listen:U4-6-L04	Then book seven more rooms today. Send me the new price before you pay.
+0408	mce-coach-0408.mp3	coach	Charon	34153e2d57fc	6	listen:U4-6-L04	Understood. I will send it before five.
+0409	mce-coach-0409.mp3	coach	Charon	57c58f7e77a7	6	listen:U4-6-L04	One more thing. Two players were late for training twice this week.
+0410	mce-coach-0410.mp3	coach	Charon	c9f27ff6bfd7	6	listen:U4-6-L04	Talk to them today, and write it in the report. No fine this time, but the next time there is a fine.
+0411	mce-coach-0411.mp3	coach	Charon	d8083a89a2ea	6	listen:U4-6-L04	I will speak to both of them after the session.
+0412	mce-coach-0412.mp3	coach	Charon	992af9c2cf39	6	listen:U4-6-L04	And the gym equipment? The treadmill is broken.
+0413	mce-coach-0413.mp3	coach	Charon	3793454a9302	6	listen:U4-6-L04	Send the request to the club manager. Copy me. If it is under the limit, we buy it this week.
+0414	mce-coach-0414.mp3	coach	Charon	658221e4f350	6	listen:U4-6-L04	I also need the video from the under-16 match for the analysis on Thursday.
+0415	mce-coach-0415.mp3	coach	Charon	6b24f9edb2bf	6	listen:U4-6-L04	Ask the media team. They have it on Sunday evening.
+0416	mce-coach-0416.mp3	coach	Charon	393311105ad0	6	listen:U4-6-L04	Send it to me tonight, and I will approve it tomorrow morning. Two tasks assigned, three deadlines: today for the complaint, Friday for the documents, Monday for the registration. Next meeting Monday at ten.
+0417	mce-coach-0417.mp3	coach	Charon	d457dbdce235	6	listen:U5-1-L07	Today we look at confidence, anxiety, and the tools we can teach in ten minutes a week.
+0418	mce-coach-0418.mp3	coach	Charon	fe56b72f2a8f	6	listen:U5-1-L07	Confidence is not a feeling you give a player. It is evidence. When a player sees himself do the thing, he believes he can do it again. That is why we review good actions on video, not only mistakes.
+0419	mce-coach-0419.mp3	coach	Charon	6b82ba54a821	6	listen:U5-1-L07	Anxiety before a match is normal. The problem is not the feeling, it is the interpretation. A player who says "I am nervous, that means I am ready" performs better than a player who says "I am nervous, that means I will fail".
+0420	mce-coach-0420.mp3	coach	Charon	1a0dce98f106	6	listen:U5-1-L07	Self-talk is the cheapest tool. Three short phrases, practiced every day: "next ball", "my job", "breathe and look". We ask the players to write them on their boots.
+0421	mce-coach-0421.mp3	coach	Charon	d0de0aa8cf8c	6	listen:U5-1-L07	Routine is the second tool. Same actions in the same order before every match: kit, food, warm-up, music, first touch. The routine tells the brain that the match is normal.
+0422	mce-coach-0422.mp3	coach	Charon	e50e15a802db	6	listen:U5-1-L07	Focus is the third tool. One cue per half. In the first half: "first touch". In the second half: "second ball". One cue, not ten.
+0423	mce-coach-0423.mp3	coach	Charon	72b7aa2b260c	6	listen:U5-1-L07	And pressure? Pressure is a privilege, but that sentence is useless to a fifteen-year-old. What helps is a smaller task: the next five minutes, the next pass, the next duel.
+0424	mce-coach-0424.mp3	coach	Charon	81c16a177c51	6	listen:U5-1-L07	Resilience is built after the match, not during it. We use three questions: what did you control, what did you learn, and what will you do differently on Wednesday?
+0425	mce-coach-0425.mp3	coach	Charon	2453f79fcf89	6	listen:U5-1-L07	How do you work with a player who has lost confidence completely?
+0426	mce-coach-0426.mp3	coach	Charon	c69ee6cc2932	6	listen:U5-1-L07	We lower the difficulty. We find one action he can do well, and we repeat it until it is boring. Then we add one small step. Confidence comes from success, not from speeches.
+0427	mce-coach-0427.mp3	coach	Charon	5897e928f14f	6	listen:U5-1-L07	And the parents?
+0428	mce-coach-0428.mp3	coach	Charon	f97b008b353f	6	listen:U5-1-L07	We ask them for one sentence after the match: "I liked your effort". Not "you were the best", and not "you made a mistake".
+0429	mce-coach-0429.mp3	coach	Charon	37dd9d5a1ce6	6	listen:U5-1-L07	To summarize: evidence builds confidence, routine reduces anxiety, one cue protects focus, and three questions build resilience. Ten minutes a week, every week.
+0430	mce-coach-0430.mp3	coach	Charon	de5f90658317	6	listen:U5-1-L07	And the coach? What if the coach is anxious before a big match?
+0431	mce-coach-0431.mp3	coach	Charon	0d0fddf5e072	6	listen:U5-1-L07	Then the players read it in ten seconds. The coach's routine matters more than his words. Same warm-up, same voice, same first question: what do we control today?
+0432	mce-coach-0432.mp3	coach	Charon	a0465e933644	6	listen:U5-1-L07	One warning. Do not punish mistakes in the first ten minutes of a session. A player who is afraid to try will not learn anything new, and he will hide from the ball.
+0433	mce-coach-0433.mp3	coach	Charon	56e8988e73ff	6	listen:U5-1-L07	Team climate is the base of all of this. If a player makes a mistake and the bench laughs, no tool in this lecture will work.
+0434	mce-coach-0434.mp3	coach	Charon	81b4e868faa8	6	listen:U5-1-L07	Thank you. Questions after the break.
+0435	mce-coach-0435.mp3	coach	Charon	e9034991e85d	6	listen:U5-2-L07	Let's review Ahmed's appraisal. Technical, tactical, physical, and behavior.
+0436	mce-coach-0436.mp3	coach	Charon	ed5009451cd4	6	listen:U5-2-L07	Technical: high. His first touch and his passing are above the level of the group.
+0437	mce-coach-0437.mp3	coach	Charon	7de201d12705	6	listen:U5-2-L07	Tactical?
+0438	mce-coach-0438.mp3	coach	Charon	e5919c7a3c67	6	listen:U5-2-L07	Average. He needs too long to read the second ball. In the last three matches he was late twice, and both times we conceded a chance.
+0439	mce-coach-0439.mp3	coach	Charon	2498f5edeba2	6	listen:U5-2-L07	Physical?
+0440	mce-coach-0440.mp3	coach	Charon	41ed2a759282	6	listen:U5-2-L07	Good. He runs eleven kilometers per match, and his sprint data is in the top five of the squad.
+0441	mce-coach-0441.mp3	coach	Charon	c3562c6ab59e	6	listen:U5-2-L07	Behavior?
+0442	mce-coach-0442.mp3	coach	Charon	9a324be6cc17	6	listen:U5-2-L07	Very good. He helps the younger players, and he is never late.
+0443	mce-coach-0443.mp3	coach	Charon	64bdd2934ccb	6	listen:U5-2-L07	So the question is promotion. The under-19 team needs a midfielder in January.
+0444	mce-coach-0444.mp3	coach	Charon	d13264c24673	6	listen:U5-2-L07	I would promote him, but with a condition: three months of tactical work, and a review every month.
+0445	mce-coach-0445.mp3	coach	Charon	c923712c18e8	6	listen:U5-2-L07	What evidence do we need before we decide?
+0446	mce-coach-0446.mp3	coach	Charon	052388163937	6	listen:U5-2-L07	Two things: his reaction after a lost ball, and his position without the ball. If both improve, he is ready. If one of them is still average, he stays with the under-17 team until the summer.
+0447	mce-coach-0447.mp3	coach	Charon	ca9e8f32f494	6	listen:U5-2-L07	And the salary?
+0448	mce-coach-0448.mp3	coach	Charon	1555ffff7a5a	6	listen:U5-2-L07	A small increase when he plays five matches with the under-19 team. Not before.
+0449	mce-coach-0449.mp3	coach	Charon	fa1a6a2f1b9a	6	listen:U5-2-L07	Agreed. Write the plan, and send it to me before Friday. We will tell the player together, and we will give him the same two criteria.
+0450	mce-coach-0450.mp3	coach	Charon	550faa800e6b	6	listen:U5-2-L07	And his parents? They asked about the promotion last month.
+0451	mce-coach-0451.mp3	coach	Charon	ee5f15be73e8	6	listen:U5-2-L07	What does the fitness report say about him?
+0452	mce-coach-0452.mp3	coach	Charon	b8dab63d60d2	6	listen:U5-2-L07	Two hamstring warnings in the last two months, both after tournaments. He plays too many matches in the summer.
+0453	mce-coach-0453.mp3	coach	Charon	bc04a14f03be	6	listen:U5-2-L07	Then the plan includes a rest week in January. Write that in the document.
+0454	mce-coach-0454.mp3	coach	Charon	806735a45465	6	listen:U5-2-L07	And the second player, Omar? His appraisal is next week.
+0455	mce-coach-0455.mp3	coach	Charon	d8597a46090a	6	listen:U5-2-L07	Same process. Evidence first, then a decision. I don't want a promotion based on one good match.
+0456	mce-coach-0456.mp3	coach	Charon	1a66a1f97057	6	listen:U5-2-L07	Agreed. I will bring the video of the last five matches for both players.
+0457	mce-coach-0457.mp3	coach	Charon	427c3ea2fe5d	6	listen:U5-2-L07	We tell them the plan, not the promise. That is the rule in this academy.
+0458	mce-coach-0458.mp3	coach	Charon	92cf356c67e8	6	listen:U5-3-L07	Let's look at the first goal again. It starts with a goal kick, and it ends in the net in eleven seconds.
+0459	mce-coach-0459.mp3	coach	Charon	1e266a5cd1ed	6	listen:U5-3-L07	The striker drops to the left, and the center-back follows him. That is the first mistake, because the space in the middle opens.
+0460	mce-coach-0460.mp3	coach	Charon	622649e90abd	6	listen:U5-3-L07	The number ten receives between the lines, and nobody presses him. He has three seconds and ten meters of space.
+0461	mce-coach-0461.mp3	coach	Charon	f19b0ff8604d	6	listen:U5-3-L07	The pass to the far post is excellent, and the winger arrives late. That is a training detail: the late run from the weak side.
+0462	mce-coach-0462.mp3	coach	Charon	37cc1da0d6d4	6	listen:U5-3-L07	For sixty minutes, the away team was compact and disciplined. They defended the box well, and they won the second ball.
+0463	mce-coach-0463.mp3	coach	Charon	eadb99603724	6	listen:U5-3-L07	But the second goal changed the game, and it came from a substitution. The new winger attacked the full-back immediately, and the full-back was on a yellow card.
+0464	mce-coach-0464.mp3	coach	Charon	0bd96e36ced8	6	listen:U5-3-L07	Some people will argue that the turning point was the goal. I argue that the turning point was the substitution, because it changed the space, not the score.
+0465	mce-coach-0465.mp3	coach	Charon	897b21b4952a	6	listen:U5-3-L07	Look at the shape after the change: four attackers, one midfielder, and five defenders. That is not a plan, that is a reaction.
+0466	mce-coach-0466.mp3	coach	Charon	5bcb7beeed85	6	listen:U5-3-L07	The home team had two chances in the last ten minutes, and both came from the same space: behind the right-back.
+0467	mce-coach-0467.mp3	coach	Charon	ff51a625aec7	6	listen:U5-3-L07	So the question for the coach is simple: why did nobody cover that space? The answer is not fitness, and it is not luck. It is organization.
+0468	mce-coach-0468.mp3	coach	Charon	1aa948e998c8	6	listen:U5-3-L07	And the goalkeeper? He was criticized for the second goal.
+0469	mce-coach-0469.mp3	coach	Charon	289b81b71884	6	listen:U5-3-L07	Wrong target. The shot came from eight meters, after a cutback. No goalkeeper saves that. The mistake was the space in front of the defense, not the dive.
+0470	mce-coach-0470.mp3	coach	Charon	4b7e4be078a5	6	listen:U5-3-L07	So who is responsible?
+0471	mce-coach-0471.mp3	coach	Charon	94c54747a61e	6	listen:U5-3-L07	The midfield line. When they drop too early, the space between the lines becomes a corridor. That is a coaching problem, and it is fixable in one session.
+0472	mce-coach-0472.mp3	coach	Charon	a929a7bd33a9	6	listen:U5-3-L07	To summarize: one mistake in the build-up, one late run, and one substitution. That is the match in three pictures.
+0473	mce-coach-0473.mp3	coach	Charon	fe9ec54f0b48	6	listen:U5-4-L07	Good morning. Three items today: registration, licenses, and the academy schedule.
+0474	mce-coach-0474.mp3	coach	Charon	df55e9f42988	6	listen:U5-4-L07	The registration deadline is Friday. Two players are missing documents, and one coach has not sent his license.
+0475	mce-coach-0475.mp3	coach	Charon	e2bc36f9ad5d	6	listen:U5-4-L07	Who is responsible for the documents?
+0476	mce-coach-0476.mp3	coach	Charon	324a5d24a688	6	listen:U5-4-L07	I am responsible for the players. The coach's license is with the technical director.
+0477	mce-coach-0477.mp3	coach	Charon	6a0280f8fc01	6	listen:U5-4-L07	I will confirm it today. The license expires in March, so we need the renewal now, not in April.
+0478	mce-coach-0478.mp3	coach	Charon	d132b006c409	6	listen:U5-4-L07	Send me an update on Thursday, not Friday. Friday is too late.
+0479	mce-coach-0479.mp3	coach	Charon	98b551b20d18	6	listen:U5-4-L07	Understood. I will send the list of missing documents today.
+0480	mce-coach-0480.mp3	coach	Charon	b71ba8e99a9c	6	listen:U5-4-L07	Second item: the schedule. The under-12 group trains at four, and the under-16 at six. The pitch is used twice, and the lights on the far side are not working.
+0481	mce-coach-0481.mp3	coach	Charon	d0f5addf40de	6	listen:U5-4-L07	The lights are the club's responsibility. I sent two emails and I have no answer.
+0482	mce-coach-0482.mp3	coach	Charon	64e89b6f8db4	6	listen:U5-4-L07	Then call them today, and write the answer in an email. If there is no answer by Monday, we move the under-16 session to the small pitch.
+0483	mce-coach-0483.mp3	coach	Charon	3d2d231ca179	6	listen:U5-4-L07	The small pitch is not good for the tactical work. It is too narrow.
+0484	mce-coach-0484.mp3	coach	Charon	ae9aa421d20f	6	listen:U5-4-L07	Two weeks only. After that we decide again.
+0485	mce-coach-0485.mp3	coach	Charon	357fdcdfce7d	6	listen:U5-4-L07	Third item: the insurance for the tournament. We need the list of players and the medical forms.
+0486	mce-coach-0486.mp3	coach	Charon	5f29e6115559	6	listen:U5-4-L07	I will follow up with the parents this week. Twelve players are confirmed, and four are missing.
+0487	mce-coach-0487.mp3	coach	Charon	a6413ec54e29	6	listen:U5-4-L07	Confirm every player in writing. No confirmation, no participation. That is the rule, and I will not change it.
+0488	mce-coach-0488.mp3	coach	Charon	a78207c77801	6	listen:U5-4-L07	And the budget for the trip? The bus and the hotel.
+0489	mce-coach-0489.mp3	coach	Charon	c5e37736b28b	6	listen:U5-4-L07	Send me the numbers by Wednesday. If the total is under the limit, I approve it the same day.
+0490	mce-coach-0490.mp3	coach	Charon	aa90ea2e0573	6	listen:U5-4-L07	I will send it tonight.
+0491	mce-coach-0491.mp3	coach	Charon	54da41965611	6	listen:U5-4-L07	Good. So: documents today, license today, lights today, insurance by Friday, budget by Wednesday. Next meeting on Monday at nine.
+0492	mce-coach-0492.mp3	coach	Charon	c366a6007c28	6	listen:U5-5-L06	Let me explain the drill. Two servers, one cone gate, and one goalkeeper.
+0493	mce-coach-0493.mp3	coach	Charon	3a7eda732d01	6	listen:U5-5-L06	The first server is on the left, with a ball. The second server is in front, ten meters away.
+0494	mce-coach-0494.mp3	coach	Charon	a0bb5b62c192	6	listen:U5-5-L06	The keeper starts on the line. On my signal, he steps out to the near post, and he sets his feet before the shot.
+0495	mce-coach-0495.mp3	coach	Charon	98c095f6f8a3	6	listen:U5-5-L06	The first server shoots low, to the far corner. The keeper saves, and he recovers immediately, because the second ball comes in two seconds.
+0496	mce-coach-0496.mp3	coach	Charon	71ea3a29718b	6	listen:U5-5-L06	The second server can shoot or cross. The keeper must decide: stay, or come and catch.
+0497	mce-coach-0497.mp3	coach	Charon	726a14a38711	6	listen:U5-5-L06	The criterion is not the save. The criterion is a clean catch with the correct footwork. If he saves with the wrong foot, the repetition does not count.
+0498	mce-coach-0498.mp3	coach	Charon	596bf7c24010	6	listen:U5-5-L06	Three sets of six repetitions, and then we change the angle. Total: eighteen balls, four minutes.
+0499	mce-coach-0499.mp3	coach	Charon	4aa00475fc7d	6	listen:U5-5-L06	And if the keeper is young?
+0500	mce-coach-0500.mp3	coach	Charon	a30efd3bd731	6	listen:U5-5-L06	Then we use a softer ball, and we start with the ball in the hands. We add the shot after two weeks.
+0501	mce-coach-0501.mp3	coach	Charon	36048c2bc92f	6	listen:U5-5-L06	What do you watch on the video?
+0502	mce-coach-0502.mp3	coach	Charon	985df82f6a11	6	listen:U5-5-L06	The first step. If the first step is late, everything after it is a reaction. If the first step is early, the save looks easy.
+0503	mce-coach-0503.mp3	coach	Charon	b7cce6b6663f	6	listen:U5-5-L06	And the cone gate?
+0504	mce-coach-0504.mp3	coach	Charon	067d4935b36f	6	listen:U5-5-L06	It marks the line of the near post. The keeper must not cross it before the shot. That is the rule that teaches position, not diving.
+0505	mce-coach-0505.mp3	coach	Charon	1fb6464ff914	6	listen:U5-5-L06	How many keepers in one group?
+0506	mce-coach-0506.mp3	coach	Charon	82cfb0886633	6	listen:U5-5-L06	Three. One works, one rests, one watches and counts the repetitions. The watching keeper learns faster than the working one.
+0507	mce-coach-0507.mp3	coach	Charon	83ba5ccb5720	6	listen:U5-6-L04	Good morning, and thank you for having me. I have one sentence today, and the rest is evidence: plan less, practice more.
+0508	mce-coach-0508.mp3	coach	Charon	dd466031b31b	6	listen:U5-6-L04	I work with an academy of two hundred players, from under-9 to under-19. Three years ago we changed how we plan. Not the philosophy, the paperwork.
+0509	mce-coach-0509.mp3	coach	Charon	9abd80543eb6	6	listen:U5-6-L04	Our first finding: we were planning too many objectives. In one session plan, we had five objectives. The players remembered one, if we were lucky.
+0510	mce-coach-0510.mp3	coach	Charon	71c329435f42	6	listen:U5-6-L04	We counted. Over forty sessions, the average number of objectives was four point six. After the change, it is one point two. And the players' retention, measured in the next match, went up.
+0511	mce-coach-0511.mp3	coach	Charon	b1c21b50b278	6	listen:U5-6-L04	The second finding: our sessions had too much talking. We recorded twelve sessions with a microphone on the coach. The average was eighteen minutes of talking in a ninety-minute session. Eighteen minutes of a coach's voice, in a session of ninety.
+0512	mce-coach-0512.mp3	coach	Charon	db87086792eb	6	listen:U5-6-L04	We set a rule: three minutes of talking, then the ball. Three minutes at the start, two minutes at the half, three minutes at the end. Eight minutes maximum.
+0513	mce-coach-0513.mp3	coach	Charon	e5ee4779a46a	6	listen:U5-6-L04	The coaches hated it for two weeks. Then they saw the sessions. The players were playing more minutes, and the coach was watching more.
+0514	mce-coach-0514.mp3	coach	Charon	f14c824ed75a	6	listen:U5-6-L04	The third finding: the data we collected was not used. We had GPS, we had video, we had tests. But nobody read the reports.
+0515	mce-coach-0515.mp3	coach	Charon	47ef049988c9	6	listen:U5-6-L04	So we reduced the data to three numbers per player, per month: total minutes, high-intensity minutes, and one technical number. Three numbers, one page, one conversation.
+0516	mce-coach-0516.mp3	coach	Charon	ddeff30422cc	6	listen:U5-6-L04	Now the practical part. Two things you can do on Monday.
+0517	mce-coach-0517.mp3	coach	Charon	19254f5edd5f	6	listen:U5-6-L04	First, write one objective per session, and put it on the board before the players arrive. One sentence. If you cannot write it in one sentence, it is not an objective, it is a wish.
+0518	mce-coach-0518.mp3	coach	Charon	34e9f6197bc9	6	listen:U5-6-L04	Second, count one number in every session. Not ten. One. Passes forward, regains, shots, whatever fits the objective. Write it on the board at the end.
+0519	mce-coach-0519.mp3	coach	Charon	116943b71813	6	listen:U5-6-L04	Let me give you an example. A session for under-13 players. Objective: pass forward under pressure. Warm-up with the ball, eight minutes. Two games of four against four with one rule: a pass back is a free ball for the other team. Twenty minutes. Then a game with two goals, and the number we count is forward passes.
+0520	mce-coach-0520.mp3	coach	Charon	6507e585a740	6	listen:U5-6-L04	The plan is half a page. The players understand it in ten seconds. The coach can see it from the side of the pitch.
+0521	mce-coach-0521.mp3	coach	Charon	d9d809f05335	6	listen:U5-6-L04	What did we lose with this change? We lost the beautiful plans. Some coaches love a plan with fifteen exercises and four objectives. That plan looks professional. It doesn't work with fourteen-year-olds.
+0522	mce-coach-0522.mp3	coach	Charon	055593127223	6	listen:U5-6-L04	We also lost some control. When the players play more, the coach talks less, and the session is noisier. That is uncomfortable for a coach who likes order. It is good for learning.
+0523	mce-coach-0523.mp3	coach	Charon	ae15fca089f4	6	listen:U5-6-L04	What about the trend in our data? Over two seasons, our players played more minutes in matches, and we had fewer soft-tissue injuries in the under-15 and under-17 groups. I will not claim that one change caused the other. We changed many things.
+0524	mce-coach-0524.mp3	coach	Charon	fd95f0c0b312	6	listen:U5-6-L04	But the direction is clear. More practice minutes, less talking, one objective, one number.
+0525	mce-coach-0525.mp3	coach	Charon	a6b55d21977a	6	listen:U5-6-L04	How do you convince coaches who have worked the same way for twenty years?
+0526	mce-coach-0526.mp3	coach	Charon	4a27ea635d9c	6	listen:U5-6-L04	You don't convince them with a talk. You show them one session. One session, one objective, one number, and then you show them the video of their players. The video is the argument.
+0527	mce-coach-0527.mp3	coach	Charon	5f467fbae375	6	listen:U5-6-L04	And the parents, when they ask about results?
+0528	mce-coach-0528.mp3	coach	Charon	c3fa15485928	6	listen:U5-6-L04	We show them the same three numbers. Minutes, high-intensity minutes, and the technical number. It is not a promise, it is a picture of the work.
+0529	mce-coach-0529.mp3	coach	Charon	9469088ebfc6	6	listen:U5-6-L04	If you remember one thing from this talk, remember the sentence: plan less, practice more. Write it on your office wall, and check your session plan against it every week.
+0530	mce-coach-0530.mp3	coach	Charon	c4190ac947be	6	listen:U5-6-L04	One more note for the coaches in the room. Write the objective before the session, not after. After the session you write a report, and a report is not a plan.
+0531	mce-coach-0531.mp3	coach	Charon	48e6f2416c94	6	listen:U5-6-L04	And keep one page per session. If the plan needs two pages, the players will not read it, and honestly, neither will you on a cold Tuesday in January.
+0532	mce-coach-0532.mp3	coach	Charon	9a12cbacbec4	6	listen:U5-6-L04	Thank you. I have time for one more question.
+0008	mce-player-0008.mp3	player	Leda	c8b6acb300e9	6	listen:U0-2-L09	Sorry, again?
+0009	mce-player-0009.mp3	player	Leda	56c591859fd3	6	listen:U0-3-L07	Coach, I don't understand the last part.
+0010	mce-player-0010.mp3	player	Leda	334e22aeca95	6	listen:U0-3-L07	Okay, I understand now.
+0011	mce-player-0011.mp3	player	Leda	5599695a2c3f	6	listen:U0-4-L09	I'm a little tired, coach. I can't run fast today.
+0012	mce-player-0012.mp3	player	Leda	410a17e53954	6	listen:U0-4-L09	Okay. One minute, please.
+0013	mce-player-0013.mp3	player	Leda	e208cb4e7513	6	listen:U0-4-L09	Thank you, coach.
+0014	mce-player-0014.mp3	player	Leda	520974e7e1bd	6	listen:U1-5-L06	Coach, what does "second ball" mean?
+0015	mce-player-0015.mp3	player	Leda	736a58f22e3a	6	listen:U1-5-L06	Okay, I understand now. Thank you.
+0016	mce-player-0016.mp3	player	Leda	fd5389207dc6	6	listen:U1-5-L06	Two lines, pass and move.
+0017	mce-player-0017.mp3	player	Leda	09d2c4ea87c0	6	listen:U2-3-L08	Coach, my pass goes too high.
+0018	mce-player-0018.mp3	player	Leda	ef066b7149e7	6	listen:U2-3-L08	Like this?
+0019	mce-player-0019.mp3	player	Leda	33aea126e788	6	listen:U2-3-L08	It is difficult.
+0020	mce-player-0020.mp3	player	Leda	613f2f289010	6	listen:U2-4-L07	Coach, can I talk to you? I have a problem with my leg.
+0021	mce-player-0021.mp3	player	Leda	a1d7f2e19314	6	listen:U2-4-L07	I feel pain here, in the back of my leg. It started two days ago.
+0022	mce-player-0022.mp3	player	Leda	7cf49e082312	6	listen:U2-4-L07	I can run slowly, but I can't sprint. It is worse when I shoot.
+0023	mce-player-0023.mp3	player	Leda	35d900b1f6d4	6	listen:U2-4-L07	But we have a match on Saturday.
+0024	mce-player-0024.mp3	player	Leda	8035b7f3906e	6	listen:U2-4-L07	Okay. Do I come tomorrow?
+0025	mce-player-0025.mp3	player	Leda	973a47ef1300	6	listen:U3-3-L08	Coach, why so much pressing?
+0026	mce-player-0026.mp3	player	Leda	1289a684740c	6	listen:U3-3-L08	And the friendly matches, are they for all the players?
+0027	mce-player-0027.mp3	player	Leda	70085cf66b42	6	listen:U3-3-L08	Do we have video sessions?
+0028	mce-player-0028.mp3	player	Leda	4d1d6f198b6f	6	listen:U3-3-L08	And the players with injuries?
+0029	mce-player-0029.mp3	player	Leda	2ba602102512	6	listen:U3-6-L04	Coach, ten?
+0030	mce-player-0030.mp3	player	Leda	5b3c85fbe450	6	listen:U3-6-L04	Coach, one more?
+0031	mce-player-0031.mp3	player	Leda	a19a24552ef1	6	listen:U3-6-L04	Coach, what about the match on Saturday?
+0001	mce-arabic-0001.mp3	arabic	Sadachbia	937717803df4	1	U0-1-L07	«باس» بدل pass، و«ستوب» بدل stop
+0002	mce-arabic-0002.mp3	arabic	Sadachbia	e7e7d12cd08e	1	U0-1-L07	pass تبقى bass، وpitch تبقى bitch
+0003	mce-arabic-0003.mp3	arabic	Sadachbia	8c44a863e97d	1	U0-1-L07	voice تبقى «فويس»، very تبقى «فيري»
+0004	mce-arabic-0004.mp3	arabic	Sadachbia	34ba149ead33	1	U0-1-L07	three تبقى «تري» أو «سري»
+0001	mce-pron-0001.mp3	pron	Erinome	5e1eaff2026c	1	U0-1-L01	apple
+0002	mce-pron-0002.mp3	pron	Erinome	e1f6b7f5000d	1	U0-1-L01	ball
+0003	mce-pron-0003.mp3	pron	Erinome	354d06330b85	1	U0-1-L01	cone
+0004	mce-pron-0004.mp3	pron	Erinome	8f63c98b7899	1	U0-1-L01	drill
+0005	mce-pron-0005.mp3	pron	Erinome	cc33513cbfbc	1	U0-1-L01	eleven
+0006	mce-pron-0006.mp3	pron	Erinome	ef5b264e8609	1	U0-1-L01	foot
+0007	mce-pron-0007.mp3	pron	Erinome	a0eb693eb52d	1	U0-1-L02	goal
+0008	mce-pron-0008.mp3	pron	Erinome	3ef402c81dcc	1	U0-1-L02	half
+0009	mce-pron-0009.mp3	pron	Erinome	d59a98e6cbb2	1	U0-1-L02	in
+0010	mce-pron-0010.mp3	pron	Erinome	0ff0f84f93a1	1	U0-1-L02	jog
+0011	mce-pron-0011.mp3	pron	Erinome	8d4521d26c97	1	U0-1-L02	kick
+0012	mce-pron-0012.mp3	pron	Erinome	d7907e16222f	1	U0-1-L02	line
+0013	mce-pron-0013.mp3	pron	Erinome	dc902a20529f	1	U0-1-L03	match
+0014	mce-pron-0014.mp3	pron	Erinome	a31c9d2e4097	1	U0-1-L03	net
+0015	mce-pron-0015.mp3	pron	Erinome	6450bebce6ee	1	U0-1-L03	on
+0016	mce-pron-0016.mp3	pron	Erinome	8d565a70d068	1	U0-1-L03	pass
+0017	mce-pron-0017.mp3	pron	Erinome	31a21fc8108d	1	U0-1-L03	quick
+0018	mce-pron-0018.mp3	pron	Erinome	7a3ff071b36c	1	U0-1-L03	run
+0019	mce-pron-0019.mp3	pron	Erinome	10dbf97e5dc9	1	U0-1-L04	sun
+0020	mce-pron-0020.mp3	pron	Erinome	9071a852fbdb	1	U0-1-L04	team
+0021	mce-pron-0021.mp3	pron	Erinome	506aea4492e9	1	U0-1-L04	up
+0022	mce-pron-0022.mp3	pron	Erinome	c7b1443eba90	1	U0-1-L04	voice
+0023	mce-pron-0023.mp3	pron	Erinome	eb2aa93039bc	1	U0-1-L04	warm-up
+0024	mce-pron-0024.mp3	pron	Erinome	0bf9bbffb7f1	1	U0-1-L04	box
+0025	mce-pron-0025.mp3	pron	Erinome	8481e1c3e3ec	1	U0-1-L05	yellow
+0026	mce-pron-0026.mp3	pron	Erinome	fda571faf2a3	1	U0-1-L05	zone
+0027	mce-pron-0027.mp3	pron	Erinome	1e9d1dc62b3f	1	U0-1-L06	ten
+0028	mce-pron-0028.mp3	pron	Erinome	ba70fc078bd0	1	U0-1-L07	three
+0029	mce-pron-0029.mp3	pron	Erinome	01343c0b6f32	1	U0-1-L07	running
+0030	mce-pron-0030.mp3	pron	Erinome	6dce0803bdbc	1	U0-1-L08	pitch
+0031	mce-pron-0031.mp3	pron	Erinome	80c2a07d00b5	1	U0-1-L08	coach
+0032	mce-pron-0032.mp3	pron	Erinome	29a94cf6ce87	1	U0-1-L08	player
+0033	mce-pron-0033.mp3	pron	Erinome	bee249aa1336	1	U0-1-L08	shoot
+0034	mce-pron-0034.mp3	pron	Erinome	21f0f6fe02e9	1	U0-1-L08	stop
+0035	mce-pron-0035.mp3	pron	Erinome	aeee09045f50	1	U0-1-L08	whistle
+0036	mce-pron-0036.mp3	pron	Erinome	d8717d403bab	1	U0-1-L08	bib
+0037	mce-pron-0037.mp3	pron	Erinome	58b756f75fec	1	U0-1-L08	training
+0038	mce-pron-0038.mp3	pron	Erinome	9ded281ee444	1	U0-1-L09	name
+0039	mce-pron-0039.mp3	pron	Erinome	500272823227	1	U0-1-L09	spell
+0040	mce-pron-0040.mp3	pron	Erinome	12c52091434a	1	U0-1-L09	letter
+0041	mce-pron-0041.mp3	pron	Erinome	2da442eb41b0	1	U0-1-L09	first name
+0042	mce-pron-0042.mp3	pron	Erinome	5e003d25e79b	1	U0-1-L09	last name
+0043	mce-pron-0043.mp3	pron	Erinome	6b919b3a7299	1	U0-1-L10	alphabet
+0044	mce-pron-0044.mp3	pron	Erinome	908e2ed8603a	1	U0-1-L10	sound
+0045	mce-pron-0045.mp3	pron	Erinome	e28d94ae296b	1	U0-1-L10	read
+0046	mce-pron-0046.mp3	pron	Erinome	96483ff8b4a0	1	U0-1-L10	write
+0047	mce-pron-0047.mp3	pron	Erinome	47a005ce6a78	1	U0-1-L10	say
+0048	mce-pron-0048.mp3	pron	Erinome	eeafbe3b16a8	1	U0-2-L01	capital letter
+0049	mce-pron-0049.mp3	pron	Erinome	94221bca5c6b	1	U0-2-L01	small letter
+0050	mce-pron-0050.mp3	pron	Erinome	e29714d260af	1	U0-2-L01	sign
+0051	mce-pron-0051.mp3	pron	Erinome	eef26502d42a	1	U0-2-L02	balls
+0052	mce-pron-0052.mp3	pron	Erinome	5e2b0cd5968b	1	U0-2-L02	cones
+0053	mce-pron-0053.mp3	pron	Erinome	5cd2540067b7	1	U0-2-L02	pass it
+0054	mce-pron-0054.mp3	pron	Erinome	e29ef2a1bbe9	1	U0-2-L02	pick up
+0055	mce-pron-0055.mp3	pron	Erinome	0944f204f0fd	1	U0-2-L03	session
+0056	mce-pron-0056.mp3	pron	Erinome	4c5c2b2518ef	1	U0-2-L04	pronunciation
+0057	mce-pron-0057.mp3	pron	Erinome	a80b28d1fbc0	1	U0-2-L04	listen
+0058	mce-pron-0058.mp3	pron	Erinome	b9d3c3f96c8f	1	U0-2-L04	repeat
+0059	mce-pron-0059.mp3	pron	Erinome	349b8ea4ef5c	1	U0-2-L05	I am
+0060	mce-pron-0060.mp3	pron	Erinome	10103f9d34e3	1	U0-2-L05	a coach
+0061	mce-pron-0061.mp3	pron	Erinome	955ca9be8f43	1	U0-2-L05	from
+0062	mce-pron-0062.mp3	pron	Erinome	22e9ea2fe2c1	1	U0-2-L05	here
+0063	mce-pron-0063.mp3	pron	Erinome	4a02f91e9449	1	U0-2-L05	new
+0064	mce-pron-0064.mp3	pron	Erinome	7cc253cdb0bb	1	U0-2-L06	zero
+0065	mce-pron-0065.mp3	pron	Erinome	5bac4e0d076b	1	U0-2-L06	one
+0066	mce-pron-0066.mp3	pron	Erinome	efd989515714	1	U0-2-L06	two
+0067	mce-pron-0067.mp3	pron	Erinome	46385c7d0067	1	U0-2-L06	four
+0068	mce-pron-0068.mp3	pron	Erinome	26c90d0b9c71	1	U0-2-L06	five
+0069	mce-pron-0069.mp3	pron	Erinome	2ea344c8fbb7	1	U0-2-L06	six
+0070	mce-pron-0070.mp3	pron	Erinome	82a73af509c5	1	U0-2-L06	seven
+0071	mce-pron-0071.mp3	pron	Erinome	1c2a27928daf	1	U0-2-L06	eight
+0072	mce-pron-0072.mp3	pron	Erinome	1daeee323570	1	U0-2-L06	nine
+0073	mce-pron-0073.mp3	pron	Erinome	f271f458cdf4	1	U0-2-L06	twelve
+0074	mce-pron-0074.mp3	pron	Erinome	80ade30a948d	1	U0-2-L06	thirteen
+0075	mce-pron-0075.mp3	pron	Erinome	9c65697f304a	1	U0-2-L06	fourteen
+0076	mce-pron-0076.mp3	pron	Erinome	2062d512ee73	1	U0-2-L06	fifteen
+0077	mce-pron-0077.mp3	pron	Erinome	0f2142660f8e	1	U0-2-L06	sixteen
+0078	mce-pron-0078.mp3	pron	Erinome	23e175ded539	1	U0-2-L06	seventeen
+0079	mce-pron-0079.mp3	pron	Erinome	1a6dab3e0fdb	1	U0-2-L06	eighteen
+0080	mce-pron-0080.mp3	pron	Erinome	20046f58254d	1	U0-2-L06	nineteen
+0081	mce-pron-0081.mp3	pron	Erinome	b31cdfb579c4	1	U0-2-L06	twenty
+0082	mce-pron-0082.mp3	pron	Erinome	d0fd3f571f4b	1	U0-2-L07	red
+0083	mce-pron-0083.mp3	pron	Erinome	b44635ecdb3e	1	U0-2-L07	blue
+0084	mce-pron-0084.mp3	pron	Erinome	04e5253be7fa	1	U0-2-L07	green
+0085	mce-pron-0085.mp3	pron	Erinome	5366bf99df3c	1	U0-2-L07	white
+0086	mce-pron-0086.mp3	pron	Erinome	8ba904411b94	1	U0-2-L07	black
+0087	mce-pron-0087.mp3	pron	Erinome	c8d2dabb19d8	1	U0-2-L07	orange
+0088	mce-pron-0088.mp3	pron	Erinome	8a4225a84156	1	U0-2-L07	circle
+0089	mce-pron-0089.mp3	pron	Erinome	55b662df2be2	1	U0-2-L07	square
+0090	mce-pron-0090.mp3	pron	Erinome	09e281709157	1	U0-2-L07	shape
+0091	mce-pron-0091.mp3	pron	Erinome	f38edc1f5b28	1	U0-2-L08	Stand
+0092	mce-pron-0092.mp3	pron	Erinome	88e17ab57fb8	1	U0-2-L08	Run
+0093	mce-pron-0093.mp3	pron	Erinome	45670bdd8fa7	1	U0-2-L08	Stop
+0094	mce-pron-0094.mp3	pron	Erinome	563b35b24c55	1	U0-2-L08	Look
+0095	mce-pron-0095.mp3	pron	Erinome	8f9088cdf423	1	U0-2-L08	Listen
+0096	mce-pron-0096.mp3	pron	Erinome	5019a4cde1fc	1	U0-2-L09	again
+0097	mce-pron-0097.mp3	pron	Erinome	c155d994407f	1	U0-2-L09	sorry
+0098	mce-pron-0098.mp3	pron	Erinome	88b6227389b8	1	U0-2-L09	understand
+0099	mce-pron-0099.mp3	pron	Erinome	bdb77bc49b6a	1	U0-2-L09	ready
+0100	mce-pron-0100.mp3	pron	Erinome	4654ab065bd2	1	U0-2-L10	review
+0101	mce-pron-0101.mp3	pron	Erinome	743c926901fd	1	U0-2-L10	test
+0102	mce-pron-0102.mp3	pron	Erinome	c362e4fd8178	1	U0-2-L10	correct
+0103	mce-pron-0103.mp3	pron	Erinome	9a57c76778c5	1	U0-2-L10	mistake
+0104	mce-pron-0104.mp3	pron	Erinome	0afac3d4e4cf	1	U0-3-L01	corner
+0105	mce-pron-0105.mp3	pron	Erinome	a72882e6ad0c	1	U0-3-L01	sideline
+0106	mce-pron-0106.mp3	pron	Erinome	77c3b4ff023e	1	U0-3-L01	center spot
+0107	mce-pron-0107.mp3	pron	Erinome	5ce3aca93770	1	U0-3-L01	penalty spot
+0108	mce-pron-0108.mp3	pron	Erinome	7557cf82bd1f	1	U0-3-L01	halfway line
+0109	mce-pron-0109.mp3	pron	Erinome	c203ec08d761	1	U0-3-L01	center circle
+0110	mce-pron-0110.mp3	pron	Erinome	498c0198f8ce	1	U0-3-L01	corner flag
+0111	mce-pron-0111.mp3	pron	Erinome	88e1a165a32f	1	U0-3-L02	ladder
+0112	mce-pron-0112.mp3	pron	Erinome	353f89ce1d85	1	U0-3-L02	marker
+0113	mce-pron-0113.mp3	pron	Erinome	4f34e04beaa8	1	U0-3-L02	mannequin
+0114	mce-pron-0114.mp3	pron	Erinome	f83efb40317d	1	U0-3-L02	pole
+0115	mce-pron-0115.mp3	pron	Erinome	765835987256	1	U0-3-L02	hurdle
+0116	mce-pron-0116.mp3	pron	Erinome	13523156641c	1	U0-3-L02	stopwatch
+0117	mce-pron-0117.mp3	pron	Erinome	483e13224e99	1	U0-3-L02	tactics board
+0118	mce-pron-0118.mp3	pron	Erinome	60e0479073d7	1	U0-3-L03	twenty-five
+0119	mce-pron-0119.mp3	pron	Erinome	1ab219522133	1	U0-3-L03	thirty
+0120	mce-pron-0120.mp3	pron	Erinome	447308960edc	1	U0-3-L03	thirty-five
+0121	mce-pron-0121.mp3	pron	Erinome	dff494fcc6c9	1	U0-3-L03	forty
+0122	mce-pron-0122.mp3	pron	Erinome	83d66792ef8c	1	U0-3-L03	forty-five
+0123	mce-pron-0123.mp3	pron	Erinome	e1a90e2ae95a	1	U0-3-L03	fifty
+0124	mce-pron-0124.mp3	pron	Erinome	68e662b05aeb	1	U0-3-L03	fifty-five
+0125	mce-pron-0125.mp3	pron	Erinome	3d55a49d3b32	1	U0-3-L03	sixty
+0126	mce-pron-0126.mp3	pron	Erinome	e84a2f5644a0	1	U0-3-L03	sixty-five
+0127	mce-pron-0127.mp3	pron	Erinome	457bf29b1fd7	1	U0-3-L03	seventy
+0128	mce-pron-0128.mp3	pron	Erinome	2d32eaf10503	1	U0-3-L03	seventy-five
+0129	mce-pron-0129.mp3	pron	Erinome	a3cb418ccef0	1	U0-3-L03	eighty
+0130	mce-pron-0130.mp3	pron	Erinome	52d3a3fa9fc0	1	U0-3-L03	eighty-five
+0131	mce-pron-0131.mp3	pron	Erinome	f6f73820947b	1	U0-3-L03	ninety
+0132	mce-pron-0132.mp3	pron	Erinome	c93ba5939a8f	1	U0-3-L03	ninety-five
+0133	mce-pron-0133.mp3	pron	Erinome	d9c85c30e3fa	1	U0-3-L03	one hundred
+0134	mce-pron-0134.mp3	pron	Erinome	89bae26dc520	1	U0-3-L04	lap
+0135	mce-pron-0135.mp3	pron	Erinome	735f1b83aaee	1	U0-3-L04	set
+0136	mce-pron-0136.mp3	pron	Erinome	51e2ca2e2152	1	U0-3-L04	rep
+0137	mce-pron-0137.mp3	pron	Erinome	f007b419cb8b	1	U0-3-L04	minute
+0138	mce-pron-0138.mp3	pron	Erinome	c7e6188a234b	1	U0-3-L04	rest
+0139	mce-pron-0139.mp3	pron	Erinome	4d04f5b07cb9	1	U0-3-L05	Pass
+0140	mce-pron-0140.mp3	pron	Erinome	f26740906077	1	U0-3-L05	Shoot
+0141	mce-pron-0141.mp3	pron	Erinome	fea5c48c205e	1	U0-3-L05	Jog
+0142	mce-pron-0142.mp3	pron	Erinome	6accf63fbe8e	1	U0-3-L05	Sprint
+0143	mce-pron-0143.mp3	pron	Erinome	67c170db53b1	1	U0-3-L05	Jump
+0144	mce-pron-0144.mp3	pron	Erinome	6f10a898596b	1	U0-3-L05	Turn
+0145	mce-pron-0145.mp3	pron	Erinome	e844b2a2b704	1	U0-3-L05	Kick
+0146	mce-pron-0146.mp3	pron	Erinome	4f26ac516e42	1	U0-3-L05	Throw
+0147	mce-pron-0147.mp3	pron	Erinome	b9f26a534d61	1	U0-3-L05	Catch
+0148	mce-pron-0148.mp3	pron	Erinome	4b1e468f861d	1	U0-3-L05	Wait
+0149	mce-pron-0149.mp3	pron	Erinome	9173a6912fa4	1	U0-3-L05	Start
+0150	mce-pron-0150.mp3	pron	Erinome	363a2841b5eb	1	U0-3-L05	Finish
+0151	mce-pron-0151.mp3	pron	Erinome	e0eb63e2dea5	1	U0-3-L05	Change
+0152	mce-pron-0152.mp3	pron	Erinome	16a9cc23363b	1	U0-3-L05	Follow
+0153	mce-pron-0153.mp3	pron	Erinome	8842afd80b81	1	U0-3-L05	Watch
+0154	mce-pron-0154.mp3	pron	Erinome	2b3ad4c9eff2	1	U0-3-L05	Take
+0155	mce-pron-0155.mp3	pron	Erinome	539567dc9fff	1	U0-3-L05	Give
+0156	mce-pron-0156.mp3	pron	Erinome	1c390f9a648f	1	U0-3-L05	Come
+0157	mce-pron-0157.mp3	pron	Erinome	f3cd268f0348	1	U0-3-L05	Go
+0158	mce-pron-0158.mp3	pron	Erinome	2c42bf7201d3	1	U0-3-L06	please
+0159	mce-pron-0159.mp3	pron	Erinome	545cb570d8fa	1	U0-3-L06	thank you
+0160	mce-pron-0160.mp3	pron	Erinome	cf0d2a9ab696	1	U0-3-L06	excuse me
+0161	mce-pron-0161.mp3	pron	Erinome	2de8027c6201	1	U0-3-L06	can you
+0162	mce-pron-0162.mp3	pron	Erinome	f819d16b9f7f	1	U0-3-L07	instructions
+0163	mce-pron-0163.mp3	pron	Erinome	ec017fc7e07f	1	U0-3-L07	two lines
+0164	mce-pron-0164.mp3	pron	Erinome	040027cf1db6	1	U0-3-L07	face each other
+0165	mce-pron-0165.mp3	pron	Erinome	e4b53e8603ec	1	U0-3-L07	one more time
+0166	mce-pron-0166.mp3	pron	Erinome	1b7a629d9432	1	U0-3-L08	cats
+0167	mce-pron-0167.mp3	pron	Erinome	84796289cf51	1	U0-3-L08	passes
+0168	mce-pron-0168.mp3	pron	Erinome	66771746dca5	1	U0-3-L08	runs
+0169	mce-pron-0169.mp3	pron	Erinome	78715731c7b9	1	U0-3-L09	My name is
+0170	mce-pron-0170.mp3	pron	Erinome	f6a0ea3efba2	1	U0-3-L09	I work with
+0171	mce-pron-0171.mp3	pron	Erinome	20eca1677845	1	U0-3-L09	young players
+0172	mce-pron-0172.mp3	pron	Erinome	c5357fa6e436	1	U0-3-L09	years
+0173	mce-pron-0173.mp3	pron	Erinome	36270bf0c56f	1	U0-3-L10	command
+0174	mce-pron-0174.mp3	pron	Erinome	6301fda64fd6	1	U0-3-L10	action
+0175	mce-pron-0175.mp3	pron	Erinome	2b30a796fffa	1	U0-3-L10	practice
+0176	mce-pron-0176.mp3	pron	Erinome	7568631ce9d7	1	U0-4-L01	exercise
+0177	mce-pron-0177.mp3	pron	Erinome	e54b967c235a	1	U0-4-L01	cool-down
+0178	mce-pron-0178.mp3	pron	Erinome	8f590dd29755	1	U0-4-L01	stretching
+0179	mce-pron-0179.mp3	pron	Erinome	9e705923cf98	1	U0-4-L01	fitness
+0180	mce-pron-0180.mp3	pron	Erinome	de73c85d8734	1	U0-4-L01	strength
+0181	mce-pron-0181.mp3	pron	Erinome	d2bd93e5b62d	1	U0-4-L01	speed
+0182	mce-pron-0182.mp3	pron	Erinome	850154a0da83	1	U0-4-L01	agility
+0183	mce-pron-0183.mp3	pron	Erinome	4d0f0ccc319a	1	U0-4-L01	technique
+0184	mce-pron-0184.mp3	pron	Erinome	46fad51ae1a5	1	U0-4-L01	tactics
+0185	mce-pron-0185.mp3	pron	Erinome	8ce9ff059d4b	1	U0-4-L01	formation
+0186	mce-pron-0186.mp3	pron	Erinome	3ef09c4fcd47	1	U0-4-L01	position
+0187	mce-pron-0187.mp3	pron	Erinome	1ae2133d95b0	1	U0-4-L01	movement
+0188	mce-pron-0188.mp3	pron	Erinome	d24c7fc163dd	1	U0-4-L01	recovery
+0189	mce-pron-0189.mp3	pron	Erinome	9191193071c9	1	U0-4-L01	injury
+0190	mce-pron-0190.mp3	pron	Erinome	d23fcac0e937	1	U0-4-L01	intensity
+0191	mce-pron-0191.mp3	pron	Erinome	e9f0b9ae41e1	1	U0-4-L01	load
+0192	mce-pron-0192.mp3	pron	Erinome	d3559b70054e	1	U0-4-L01	plan
+0193	mce-pron-0193.mp3	pron	Erinome	f1326c905ee6	1	U0-4-L01	target
+0194	mce-pron-0194.mp3	pron	Erinome	dc44c82f3517	1	U0-4-L01	progress
+0195	mce-pron-0195.mp3	pron	Erinome	63f289adc110	1	U0-4-L01	level
+0196	mce-pron-0196.mp3	pron	Erinome	eaef256f845a	1	U0-4-L01	group
+0197	mce-pron-0197.mp3	pron	Erinome	10702f77f0d2	1	U0-4-L01	staff
+0198	mce-pron-0198.mp3	pron	Erinome	1c3377be8289	1	U0-4-L02	shot
+0199	mce-pron-0199.mp3	pron	Erinome	3e052a6f5b26	1	U0-4-L02	cross
+0200	mce-pron-0200.mp3	pron	Erinome	938fcb004159	1	U0-4-L02	dribble
+0201	mce-pron-0201.mp3	pron	Erinome	f59444aa1fb1	1	U0-4-L02	tackle
+0202	mce-pron-0202.mp3	pron	Erinome	c573a37c97de	1	U0-4-L02	header
+0203	mce-pron-0203.mp3	pron	Erinome	ad2a50e28133	1	U0-4-L02	save
+0204	mce-pron-0204.mp3	pron	Erinome	5bc5fb9f0b0a	1	U0-4-L02	free kick
+0205	mce-pron-0205.mp3	pron	Erinome	b8fdc2b8256d	1	U0-4-L02	penalty
+0206	mce-pron-0206.mp3	pron	Erinome	5d5878ce7a56	1	U0-4-L02	offside
+0207	mce-pron-0207.mp3	pron	Erinome	d07200fb59ff	1	U0-4-L02	foul
+0208	mce-pron-0208.mp3	pron	Erinome	6729f69f88f2	1	U0-4-L02	card
+0209	mce-pron-0209.mp3	pron	Erinome	6e937c917529	1	U0-4-L02	referee
+0210	mce-pron-0210.mp3	pron	Erinome	b8fb816d61c9	1	U0-4-L02	score
+0211	mce-pron-0211.mp3	pron	Erinome	36a7f25a55d5	1	U0-4-L02	assist
+0212	mce-pron-0212.mp3	pron	Erinome	8fc5d9249784	1	U0-4-L02	possession
+0213	mce-pron-0213.mp3	pron	Erinome	a2194cf17d34	1	U0-4-L02	attack
+0214	mce-pron-0214.mp3	pron	Erinome	959f0eb1627e	1	U0-4-L02	defense
+0215	mce-pron-0215.mp3	pron	Erinome	aee58bff2f7a	1	U0-4-L02	midfield
+0216	mce-pron-0216.mp3	pron	Erinome	30ee697c6120	1	U0-4-L02	wing
+0217	mce-pron-0217.mp3	pron	Erinome	13bd01c0b3bf	1	U0-4-L02	counter
+0218	mce-pron-0218.mp3	pron	Erinome	fa80c38cebcc	1	U0-4-L02	pressure
+0219	mce-pron-0219.mp3	pron	Erinome	443b38556763	1	U0-4-L02	space
+0220	mce-pron-0220.mp3	pron	Erinome	4ac4e8a8dda9	1	U0-4-L02	first touch
+0221	mce-pron-0221.mp3	pron	Erinome	76fba807fb53	1	U0-4-L02	second ball
+0222	mce-pron-0222.mp3	pron	Erinome	2639129802e2	1	U0-4-L02	duel
+0223	mce-pron-0223.mp3	pron	Erinome	a40e9a90134c	1	U0-4-L02	tempo
+0224	mce-pron-0224.mp3	pron	Erinome	ee0b53d47e86	1	U0-4-L02	build-up
+0225	mce-pron-0225.mp3	pron	Erinome	c0310c18d81e	1	U0-4-L02	finish
+0226	mce-pron-0226.mp3	pron	Erinome	668bc847baba	1	U0-4-L03	go
+0227	mce-pron-0227.mp3	pron	Erinome	4ff82c4e08d4	1	U0-4-L03	come
+0228	mce-pron-0228.mp3	pron	Erinome	c7abac0b253e	1	U0-4-L03	give
+0229	mce-pron-0229.mp3	pron	Erinome	f62f7979308d	1	U0-4-L03	take
+0230	mce-pron-0230.mp3	pron	Erinome	aeb6fcf4e9be	1	U0-4-L03	put
+0231	mce-pron-0231.mp3	pron	Erinome	6e013fab5eaf	1	U0-4-L03	get
+0232	mce-pron-0232.mp3	pron	Erinome	08f77f1bdcef	1	U0-4-L03	make
+0233	mce-pron-0233.mp3	pron	Erinome	6d9a5a9028a4	1	U0-4-L03	keep
+0234	mce-pron-0234.mp3	pron	Erinome	9ae04c48bb3d	1	U0-4-L03	hold
+0235	mce-pron-0235.mp3	pron	Erinome	3332a0670bb2	1	U0-4-L03	move
+0236	mce-pron-0236.mp3	pron	Erinome	77f38887a23b	1	U0-4-L03	turn
+0237	mce-pron-0237.mp3	pron	Erinome	d0633f13629d	1	U0-4-L03	stay
+0238	mce-pron-0238.mp3	pron	Erinome	27b0e48c999b	1	U0-4-L04	hello
+0239	mce-pron-0239.mp3	pron	Erinome	53b22774db74	1	U0-4-L04	hi
+0240	mce-pron-0240.mp3	pron	Erinome	cf40308b1df9	1	U0-4-L04	good morning
+0241	mce-pron-0241.mp3	pron	Erinome	7728766c0ea9	1	U0-4-L04	good evening
+0242	mce-pron-0242.mp3	pron	Erinome	4ba9d4bd9c9a	1	U0-4-L04	how are you
+0243	mce-pron-0243.mp3	pron	Erinome	7bd00a8fd734	1	U0-4-L04	fine, thank you
+0244	mce-pron-0244.mp3	pron	Erinome	5289cdad8e33	1	U0-4-L04	nice to meet you
+0245	mce-pron-0245.mp3	pron	Erinome	f4493513f715	1	U0-4-L04	see you
+0246	mce-pron-0246.mp3	pron	Erinome	61e33a81853c	1	U0-4-L04	goodbye
+0247	mce-pron-0247.mp3	pron	Erinome	b1e1f1a026d7	1	U0-4-L04	welcome
+0248	mce-pron-0248.mp3	pron	Erinome	77b105d994ff	1	U0-4-L05	water
+0249	mce-pron-0249.mp3	pron	Erinome	58f0d53cd5a8	1	U0-4-L05	bread
+0250	mce-pron-0250.mp3	pron	Erinome	e67eb43a148a	1	U0-4-L05	rice
+0251	mce-pron-0251.mp3	pron	Erinome	fe8fc36144b5	1	U0-4-L05	chicken
+0252	mce-pron-0252.mp3	pron	Erinome	24fb6cdd8a82	1	U0-4-L05	meat
+0253	mce-pron-0253.mp3	pron	Erinome	b3a746ab0a3c	1	U0-4-L05	fish
+0254	mce-pron-0254.mp3	pron	Erinome	3e493215d7d1	1	U0-4-L05	milk
+0255	mce-pron-0255.mp3	pron	Erinome	4f19873284fb	1	U0-4-L05	tea
+0256	mce-pron-0256.mp3	pron	Erinome	f45c917b97f0	1	U0-4-L05	coffee
+0257	mce-pron-0257.mp3	pron	Erinome	201ee0287d7d	1	U0-4-L05	fruit
+0258	mce-pron-0258.mp3	pron	Erinome	8a22d1b97f6c	1	U0-4-L05	vegetables
+0259	mce-pron-0259.mp3	pron	Erinome	5bcb07d5d135	1	U0-4-L05	breakfast
+0260	mce-pron-0260.mp3	pron	Erinome	570367935efd	1	U0-4-L06	family
+0261	mce-pron-0261.mp3	pron	Erinome	ea772c44b0a8	1	U0-4-L06	father
+0262	mce-pron-0262.mp3	pron	Erinome	4c278685ccba	1	U0-4-L06	mother
+0263	mce-pron-0263.mp3	pron	Erinome	91c020e5ad9a	1	U0-4-L06	brother
+0264	mce-pron-0264.mp3	pron	Erinome	a25f23dcc88f	1	U0-4-L06	sister
+0265	mce-pron-0265.mp3	pron	Erinome	840fa2c0d6b6	1	U0-4-L06	son
+0266	mce-pron-0266.mp3	pron	Erinome	399b03e29cf3	1	U0-4-L06	daughter
+0267	mce-pron-0267.mp3	pron	Erinome	b8c5ca737a4a	1	U0-4-L06	wife
+0268	mce-pron-0268.mp3	pron	Erinome	70dec05567d0	1	U0-4-L06	home
+0269	mce-pron-0269.mp3	pron	Erinome	532b3dd99925	1	U0-4-L06	house
+0270	mce-pron-0270.mp3	pron	Erinome	aa48268120de	1	U0-4-L06	room
+0271	mce-pron-0271.mp3	pron	Erinome	81e458e6ec59	1	U0-4-L06	car
+0272	mce-pron-0272.mp3	pron	Erinome	47172998c8c3	1	U0-4-L07	what
+0273	mce-pron-0273.mp3	pron	Erinome	8096e280faf1	1	U0-4-L07	where
+0274	mce-pron-0274.mp3	pron	Erinome	6c5a64d0797d	1	U0-4-L07	who
+0275	mce-pron-0275.mp3	pron	Erinome	5c492fc58a4c	1	U0-4-L07	this
+0276	mce-pron-0276.mp3	pron	Erinome	2a92e6be91be	1	U0-4-L07	there
+0277	mce-pron-0277.mp3	pron	Erinome	7e7e7e9e7be8	1	U0-4-L07	answer
+0278	mce-pron-0278.mp3	pron	Erinome	ee4e1b579a7f	1	U0-4-L08	yes
+0279	mce-pron-0279.mp3	pron	Erinome	b7b5bffcc120	1	U0-4-L08	no
+0280	mce-pron-0280.mp3	pron	Erinome	2c4983800a66	1	U0-4-L08	is it
+0281	mce-pron-0281.mp3	pron	Erinome	bc6a26806cb8	1	U0-4-L08	isn't
+0282	mce-pron-0282.mp3	pron	Erinome	6b9ff59aaa12	1	U0-4-L08	are you
+0283	mce-pron-0283.mp3	pron	Erinome	d32d001a7448	1	U0-4-L09	tired
+0284	mce-pron-0284.mp3	pron	Erinome	372c00ee7160	1	U0-4-L09	okay
+0285	mce-pron-0285.mp3	pron	Erinome	07e56b15262d	1	U0-4-L10	beginner
+0286	mce-pron-0286.mp3	pron	Erinome	78e0dbdd7fb5	1	U0-4-L10	ready for
+0287	mce-pron-0287.mp3	pron	Erinome	0d4df981581c	1	U0-4-L10	well done
+0288	mce-pron-0288.mp3	pron	Erinome	b812f0f36e54	1	U1-1-L01	you are
+0289	mce-pron-0289.mp3	pron	Erinome	2ec37b183ce3	1	U1-1-L01	he is
+0290	mce-pron-0290.mp3	pron	Erinome	4c9640c58f59	1	U1-1-L01	she is
+0291	mce-pron-0291.mp3	pron	Erinome	df96953107fa	1	U1-1-L01	we are
+0292	mce-pron-0292.mp3	pron	Erinome	fb27a9eb6f61	1	U1-1-L01	they are
+0293	mce-pron-0293.mp3	pron	Erinome	757c38cf5253	1	U1-1-L02	this is
+0294	mce-pron-0294.mp3	pron	Erinome	15e6a093b245	1	U1-1-L02	these are
+0295	mce-pron-0295.mp3	pron	Erinome	954d467ead77	1	U1-1-L02	object
+0296	mce-pron-0296.mp3	pron	Erinome	b357d4f43a90	1	U1-1-L02	old
+0297	mce-pron-0297.mp3	pron	Erinome	cde41a3ab4fa	1	U1-1-L02	bibs
+0298	mce-pron-0298.mp3	pron	Erinome	04c49428ec3e	1	U1-1-L03	my
+0299	mce-pron-0299.mp3	pron	Erinome	8a0bdc69415a	1	U1-1-L03	your
+0300	mce-pron-0300.mp3	pron	Erinome	f2e48a9fe38d	1	U1-1-L03	his
+0301	mce-pron-0301.mp3	pron	Erinome	222cbbd42b7b	1	U1-1-L03	her
+0302	mce-pron-0302.mp3	pron	Erinome	a079e72f4be2	1	U1-1-L03	our
+0303	mce-pron-0303.mp3	pron	Erinome	687d8f484581	1	U1-1-L03	their
+0304	mce-pron-0304.mp3	pron	Erinome	67af92c06a70	1	U1-1-L04	fast
+0305	mce-pron-0305.mp3	pron	Erinome	fd8369969a35	1	U1-1-L04	strong
+0306	mce-pron-0306.mp3	pron	Erinome	fbc2640f4f10	1	U1-1-L04	tall
+0307	mce-pron-0307.mp3	pron	Erinome	788173392ae7	1	U1-1-L04	short
+0308	mce-pron-0308.mp3	pron	Erinome	f889717e8292	1	U1-1-L04	young
+0309	mce-pron-0309.mp3	pron	Erinome	a102d10b4264	1	U1-1-L05	there is
+0310	mce-pron-0310.mp3	pron	Erinome	dc21f2f0ebba	1	U1-1-L05	there are
+0311	mce-pron-0311.mp3	pron	Erinome	baf55a031f16	1	U1-1-L05	empty
+0312	mce-pron-0312.mp3	pron	Erinome	81a55fb7e82c	1	U1-1-L05	full
+0313	mce-pron-0313.mp3	pron	Erinome	89a5c81c5412	1	U1-1-L05	near
+0314	mce-pron-0314.mp3	pron	Erinome	422fb6d3e75b	1	U1-1-L05	far
+0315	mce-pron-0315.mp3	pron	Erinome	6ab456c10d04	1	U1-1-L06	head
+0316	mce-pron-0316.mp3	pron	Erinome	a39e04b7b5f7	1	U1-1-L06	shoulder
+0317	mce-pron-0317.mp3	pron	Erinome	8fd801fc896c	1	U1-1-L06	knee
+0318	mce-pron-0318.mp3	pron	Erinome	7fc92adf2df0	1	U1-1-L06	ankle
+0319	mce-pron-0319.mp3	pron	Erinome	460d805ed187	1	U1-1-L06	thigh
+0320	mce-pron-0320.mp3	pron	Erinome	a413cca7a3b2	1	U1-1-L06	hamstring
+0321	mce-pron-0321.mp3	pron	Erinome	853fc793dc20	1	U1-1-L06	back
+0322	mce-pron-0322.mp3	pron	Erinome	a8fffe7b7db5	1	U1-1-L07	hurt
+0323	mce-pron-0323.mp3	pron	Erinome	052e6f43429b	1	U1-1-L07	pain
+0324	mce-pron-0324.mp3	pron	Erinome	9d62b9c2884c	1	U1-1-L07	sore
+0325	mce-pron-0325.mp3	pron	Erinome	edfcf5df1833	1	U1-1-L07	better
+0326	mce-pron-0326.mp3	pron	Erinome	601007963f32	1	U1-1-L07	worse
+0327	mce-pron-0327.mp3	pron	Erinome	10140156400e	1	U1-1-L07	physio
+0328	mce-pron-0328.mp3	pron	Erinome	40de99a88071	1	U1-1-L08	how much
+0329	mce-pron-0329.mp3	pron	Erinome	59e2d49851d1	1	U1-1-L08	this one
+0330	mce-pron-0330.mp3	pron	Erinome	dd3052f9d347	1	U1-1-L08	that one
+0331	mce-pron-0331.mp3	pron	Erinome	7e09a51c483c	1	U1-1-L08	expensive
+0332	mce-pron-0332.mp3	pron	Erinome	54c68b5dc339	1	U1-1-L08	cheap
+0333	mce-pron-0333.mp3	pron	Erinome	9940cc84ea16	1	U1-1-L08	money
+0334	mce-pron-0334.mp3	pron	Erinome	5c01215f6afd	1	U1-1-L08	price
+0335	mce-pron-0335.mp3	pron	Erinome	fa7e062e53e3	1	U1-1-L08	change
+0336	mce-pron-0336.mp3	pron	Erinome	1eec21879c04	1	U1-1-L08	size
+0337	mce-pron-0337.mp3	pron	Erinome	b350b5e6b69e	1	U1-1-L08	big
+0338	mce-pron-0338.mp3	pron	Erinome	86fe6e08ab3b	1	U1-1-L08	small
+0339	mce-pron-0339.mp3	pron	Erinome	7b29097d7c33	1	U1-1-L08	buy
+0340	mce-pron-0340.mp3	pron	Erinome	6fc73dc5cf42	1	U1-1-L09	describe
+0341	mce-pron-0341.mp3	pron	Erinome	1b4f31c0ff1f	1	U1-1-L09	good
+0342	mce-pron-0342.mp3	pron	Erinome	60c6ea959cc0	1	U1-1-L09	needs work
+0343	mce-pron-0343.mp3	pron	Erinome	01786efa3220	1	U1-1-L09	very
+0344	mce-pron-0344.mp3	pron	Erinome	028eaadd9142	1	U1-1-L09	best
+0345	mce-pron-0345.mp3	pron	Erinome	cee0f1812e3e	1	U1-1-L09	weak
+0346	mce-pron-0346.mp3	pron	Erinome	5de0fde8ef67	1	U1-1-L10	question
+0347	mce-pron-0347.mp3	pron	Erinome	19d94c173628	1	U1-1-L10	remember
+0348	mce-pron-0348.mp3	pron	Erinome	819698330b37	1	U1-2-L01	close down
+0349	mce-pron-0349.mp3	pron	Erinome	823b68d2f2bd	1	U1-2-L01	drop back
+0350	mce-pron-0350.mp3	pron	Erinome	392b49c669ae	1	U1-2-L01	hold the line
+0351	mce-pron-0351.mp3	pron	Erinome	7502a8cc5d08	1	U1-2-L01	switch play
+0352	mce-pron-0352.mp3	pron	Erinome	84531f54a11b	1	U1-2-L01	overlap
+0353	mce-pron-0353.mp3	pron	Erinome	1ed248dd91d6	1	U1-2-L01	press
+0354	mce-pron-0354.mp3	pron	Erinome	08e4963b012d	1	U1-2-L01	cover
+0355	mce-pron-0355.mp3	pron	Erinome	fddba43b4d3e	1	U1-2-L01	mark
+0356	mce-pron-0356.mp3	pron	Erinome	eccf35bc4163	1	U1-2-L01	track back
+0357	mce-pron-0357.mp3	pron	Erinome	a7f36a5fd967	1	U1-2-L01	step up
+0358	mce-pron-0358.mp3	pron	Erinome	d95e324dbe41	1	U1-2-L01	spread out
+0359	mce-pron-0359.mp3	pron	Erinome	0e40bf519be1	1	U1-2-L01	keep shape
+0360	mce-pron-0360.mp3	pron	Erinome	f2802d5f2398	1	U1-2-L01	one touch
+0361	mce-pron-0361.mp3	pron	Erinome	b99270272ac2	1	U1-2-L01	two touches
+0362	mce-pron-0362.mp3	pron	Erinome	3b108884ae8d	1	U1-2-L01	face forward
+0363	mce-pron-0363.mp3	pron	Erinome	e182def574d3	1	U1-2-L01	scan
+0364	mce-pron-0364.mp3	pron	Erinome	72326b3ffe8d	1	U1-2-L01	anticipate
+0365	mce-pron-0365.mp3	pron	Erinome	cfe982ee47df	1	U1-2-L01	delay
+0366	mce-pron-0366.mp3	pron	Erinome	4b9f89fcabba	1	U1-2-L01	recover
+0367	mce-pron-0367.mp3	pron	Erinome	da3b9bec01d7	1	U1-2-L01	set piece
+0368	mce-pron-0368.mp3	pron	Erinome	a5b78ecb17c4	1	U1-2-L01	stay compact
+0369	mce-pron-0369.mp3	pron	Erinome	398ef0983942	1	U1-2-L01	show inside
+0370	mce-pron-0370.mp3	pron	Erinome	f297ecfe6682	1	U1-2-L01	show outside
+0371	mce-pron-0371.mp3	pron	Erinome	fa097bff5548	1	U1-2-L01	win the duel
+0372	mce-pron-0372.mp3	pron	Erinome	b6d65552159d	1	U1-2-L01	find space
+0373	mce-pron-0373.mp3	pron	Erinome	2ec4ca5554d2	1	U1-2-L01	play out
+0374	mce-pron-0374.mp3	pron	Erinome	bbb1818e14b2	1	U1-2-L01	clear the ball
+0375	mce-pron-0375.mp3	pron	Erinome	605ed40ae995	1	U1-2-L01	slow it down
+0376	mce-pron-0376.mp3	pron	Erinome	f1be0f934ac0	1	U1-2-L02	don't
+0377	mce-pron-0377.mp3	pron	Erinome	dde3e0e366d5	1	U1-2-L02	never
+0378	mce-pron-0378.mp3	pron	Erinome	af77737b614f	1	U1-2-L02	rush
+0379	mce-pron-0379.mp3	pron	Erinome	37508ae73783	1	U1-2-L02	dive in
+0380	mce-pron-0380.mp3	pron	Erinome	951ab4571f38	1	U1-2-L03	first
+0381	mce-pron-0381.mp3	pron	Erinome	0b0ae71209ad	1	U1-2-L03	then
+0382	mce-pron-0382.mp3	pron	Erinome	dd3f8c7a0f49	1	U1-2-L03	next
+0383	mce-pron-0383.mp3	pron	Erinome	e8fe91dd0722	1	U1-2-L03	after that
+0384	mce-pron-0384.mp3	pron	Erinome	d8982d578faf	1	U1-2-L03	finally
+0385	mce-pron-0385.mp3	pron	Erinome	736ccc9790a8	1	U1-2-L03	step
+0386	mce-pron-0386.mp3	pron	Erinome	decef622221c	1	U1-2-L04	follow
+0387	mce-pron-0387.mp3	pron	Erinome	5a9bf14f8379	1	U1-2-L04	minutes
+0388	mce-pron-0388.mp3	pron	Erinome	9e31733c0c63	1	U1-2-L04	any questions
+0389	mce-pron-0389.mp3	pron	Erinome	b178a5f43657	1	U1-2-L04	demonstrate
+0390	mce-pron-0390.mp3	pron	Erinome	eb9fe215279c	1	U1-2-L05	loud
+0391	mce-pron-0391.mp3	pron	Erinome	be57549aef14	1	U1-2-L05	clear
+0392	mce-pron-0392.mp3	pron	Erinome	0a0d2b41ed3d	1	U1-2-L05	slow
+0393	mce-pron-0393.mp3	pron	Erinome	ca2d3e6578e5	1	U1-2-L05	quiet
+0394	mce-pron-0394.mp3	pron	Erinome	86198e7b9d27	1	U1-2-L06	come here
+0395	mce-pron-0395.mp3	pron	Erinome	ed5fc56dd80d	1	U1-2-L06	your turn
+0396	mce-pron-0396.mp3	pron	Erinome	529fa3640957	1	U1-2-L06	listen to me
+0397	mce-pron-0397.mp3	pron	Erinome	3b230e341635	1	U1-2-L06	look at me
+0398	mce-pron-0398.mp3	pron	Erinome	4f48cb1c7814	1	U1-2-L06	good job
+0399	mce-pron-0399.mp3	pron	Erinome	2cab2ddf1b2d	1	U1-2-L07	goalkeeper
+0400	mce-pron-0400.mp3	pron	Erinome	9202fd61ae85	1	U1-2-L07	come out
+0401	mce-pron-0401.mp3	pron	Erinome	1e57aff6cd5f	1	U1-2-L07	catch
+0402	mce-pron-0402.mp3	pron	Erinome	ed35515fd437	1	U1-2-L07	throw
+0403	mce-pron-0403.mp3	pron	Erinome	e36c4764b2ab	1	U1-2-L07	punch
+0404	mce-pron-0404.mp3	pron	Erinome	bbc257b8d2b2	1	U1-2-L07	safe hands
+0405	mce-pron-0405.mp3	pron	Erinome	5297fd544726	1	U1-2-L07	quick restart
+0406	mce-pron-0406.mp3	pron	Erinome	332743e6ff79	1	U1-2-L08	bus
+0407	mce-pron-0407.mp3	pron	Erinome	3d1e282ee427	1	U1-2-L08	taxi
+0408	mce-pron-0408.mp3	pron	Erinome	db41fc728ade	1	U1-2-L08	metro
+0409	mce-pron-0409.mp3	pron	Erinome	670ae2acc1b4	1	U1-2-L08	train
+0410	mce-pron-0410.mp3	pron	Erinome	c4245c7ffc16	1	U1-2-L08	walk
+0411	mce-pron-0411.mp3	pron	Erinome	58451ef733ed	1	U1-2-L08	trip
+0412	mce-pron-0412.mp3	pron	Erinome	393a5a8c100f	1	U1-2-L08	station
+0413	mce-pron-0413.mp3	pron	Erinome	52e2da83b9bf	1	U1-2-L08	ticket
+0414	mce-pron-0414.mp3	pron	Erinome	b87fb3dc9a46	1	U1-2-L08	time
+0415	mce-pron-0415.mp3	pron	Erinome	84707c7ed3b0	1	U1-2-L08	late
+0416	mce-pron-0416.mp3	pron	Erinome	cafb22414172	1	U1-2-L08	early
+0417	mce-pron-0417.mp3	pron	Erinome	462d997fa5ee	1	U1-2-L08	how do I get to
+0418	mce-pron-0418.mp3	pron	Erinome	32638ab59d17	1	U1-2-L09	record
+0419	mce-pron-0419.mp3	pron	Erinome	7e162511e8d8	1	U1-2-L10	instruction
+0420	mce-pron-0420.mp3	pron	Erinome	d1b4dafce6a0	1	U1-2-L10	team talk
+0421	mce-pron-0421.mp3	pron	Erinome	4627cfead68a	1	U1-2-L10	signal
+0422	mce-pron-0422.mp3	pron	Erinome	a2289529b6ca	1	U1-2-L10	half-time
+0423	mce-pron-0423.mp3	pron	Erinome	8b03d4825d01	1	U1-3-L01	o'clock
+0424	mce-pron-0424.mp3	pron	Erinome	6483f5e13365	1	U1-3-L01	half past
+0425	mce-pron-0425.mp3	pron	Erinome	00fd6761239d	1	U1-3-L01	quarter past
+0426	mce-pron-0426.mp3	pron	Erinome	e62c3b23521f	1	U1-3-L01	quarter to
+0427	mce-pron-0427.mp3	pron	Erinome	b12ffaf25933	1	U1-3-L01	what time
+0428	mce-pron-0428.mp3	pron	Erinome	984184afe666	1	U1-3-L01	hour
+0429	mce-pron-0429.mp3	pron	Erinome	dc1079477147	1	U1-3-L02	for
+0430	mce-pron-0430.mp3	pron	Erinome	58f44bfa2fbe	1	U1-3-L02	last
+0431	mce-pron-0431.mp3	pron	Erinome	3d044c979d46	1	U1-3-L02	long
+0432	mce-pron-0432.mp3	pron	Erinome	eec3592c124a	1	U1-3-L03	main part
+0433	mce-pron-0433.mp3	pron	Erinome	a8bf60498015	1	U1-3-L03	game
+0434	mce-pron-0434.mp3	pron	Erinome	f2e704351242	1	U1-3-L03	start
+0435	mce-pron-0435.mp3	pron	Erinome	8106cabc634a	1	U1-3-L03	break
+0436	mce-pron-0436.mp3	pron	Erinome	44f19b9f6f91	1	U1-3-L04	Sunday
+0437	mce-pron-0437.mp3	pron	Erinome	968662b76ef9	1	U1-3-L04	Monday
+0438	mce-pron-0438.mp3	pron	Erinome	065f131023d5	1	U1-3-L04	Tuesday
+0439	mce-pron-0439.mp3	pron	Erinome	91a06b7c83c5	1	U1-3-L04	Wednesday
+0440	mce-pron-0440.mp3	pron	Erinome	721fc743f499	1	U1-3-L04	Thursday
+0441	mce-pron-0441.mp3	pron	Erinome	530eab20c1d4	1	U1-3-L04	Friday
+0442	mce-pron-0442.mp3	pron	Erinome	5edd8ac755ec	1	U1-3-L04	Saturday
+0443	mce-pron-0443.mp3	pron	Erinome	2a3aef24f09b	1	U1-3-L04	week
+0444	mce-pron-0444.mp3	pron	Erinome	d49a0f2427df	1	U1-3-L04	today
+0445	mce-pron-0445.mp3	pron	Erinome	e1361eae9526	1	U1-3-L04	tomorrow
+0446	mce-pron-0446.mp3	pron	Erinome	e9cf9c79f8ea	1	U1-3-L04	every
+0447	mce-pron-0447.mp3	pron	Erinome	94d2ee127148	1	U1-3-L04	schedule
+0448	mce-pron-0448.mp3	pron	Erinome	780fc5c5814f	1	U1-3-L04	training day
+0449	mce-pron-0449.mp3	pron	Erinome	51d9ccbc1a86	1	U1-3-L04	rest day
+0450	mce-pron-0450.mp3	pron	Erinome	b3e44c8286b7	1	U1-3-L05	play
+0451	mce-pron-0451.mp3	pron	Erinome	2c6a6f5ec7ec	1	U1-3-L05	work
+0452	mce-pron-0452.mp3	pron	Erinome	f344c9cf84df	1	U1-3-L05	teach
+0453	mce-pron-0453.mp3	pron	Erinome	d15b73a838c8	1	U1-3-L05	watch
+0454	mce-pron-0454.mp3	pron	Erinome	18da6f552a17	1	U1-3-L05	usually
+0455	mce-pron-0455.mp3	pron	Erinome	13231d96bf1f	1	U1-3-L05	twice
+0456	mce-pron-0456.mp3	pron	Erinome	50f4850e5125	1	U1-3-L06	always
+0457	mce-pron-0457.mp3	pron	Erinome	64fad5003d4d	1	U1-3-L06	sometimes
+0458	mce-pron-0458.mp3	pron	Erinome	9ca9d0180f4f	1	U1-3-L06	often
+0459	mce-pron-0459.mp3	pron	Erinome	85559970b3bc	1	U1-3-L07	sets
+0460	mce-pron-0460.mp3	pron	Erinome	ddbdca483efc	1	U1-3-L07	reps
+0461	mce-pron-0461.mp3	pron	Erinome	880f6443a4c0	1	U1-3-L07	set of
+0462	mce-pron-0462.mp3	pron	Erinome	d704ae0cf796	1	U1-3-L07	between
+0463	mce-pron-0463.mp3	pron	Erinome	e34fcc130658	1	U1-3-L08	menu
+0464	mce-pron-0464.mp3	pron	Erinome	65717fc6fdd3	1	U1-3-L08	order
+0465	mce-pron-0465.mp3	pron	Erinome	1aca2497052a	1	U1-3-L08	bill
+0466	mce-pron-0466.mp3	pron	Erinome	b5919b1ce4fe	1	U1-3-L08	sandwich
+0467	mce-pron-0467.mp3	pron	Erinome	877f8b4e2f2c	1	U1-3-L08	salad
+0468	mce-pron-0468.mp3	pron	Erinome	797a202663b5	1	U1-3-L08	waiter
+0469	mce-pron-0469.mp3	pron	Erinome	65241851b7cf	1	U1-3-L08	table
+0470	mce-pron-0470.mp3	pron	Erinome	b2c937ca5260	1	U1-3-L08	tip
+0471	mce-pron-0471.mp3	pron	Erinome	66594166c162	1	U1-3-L08	delicious
+0472	mce-pron-0472.mp3	pron	Erinome	bc2bcd9a17a6	1	U1-3-L08	hot
+0473	mce-pron-0473.mp3	pron	Erinome	28e097213dfc	1	U1-3-L08	cold
+0474	mce-pron-0474.mp3	pron	Erinome	863d80d22fc7	1	U1-3-L09	after
+0475	mce-pron-0475.mp3	pron	Erinome	a33fb9a5acb6	1	U1-3-L09	total
+0476	mce-pron-0476.mp3	pron	Erinome	5408480cf85b	1	U1-3-L10	session plan
+0477	mce-pron-0477.mp3	pron	Erinome	3be672f2d5f8	1	U1-3-L10	duration
+0478	mce-pron-0478.mp3	pron	Erinome	59f8c3b25c19	1	U1-3-L10	weekly
+0479	mce-pron-0479.mp3	pron	Erinome	ad662960d2b9	1	U1-3-L10	routine
+0480	mce-pron-0480.mp3	pron	Erinome	3f17a7f71cb7	1	U1-3-L10	organize
+0481	mce-pron-0481.mp3	pron	Erinome	1655a1610881	1	U1-3-L10	check
+0482	mce-pron-0482.mp3	pron	Erinome	a0d69efd18fc	1	U1-4-L01	head coach
+0483	mce-pron-0483.mp3	pron	Erinome	3b0452c2489e	1	U1-4-L01	assistant coach
+0484	mce-pron-0484.mp3	pron	Erinome	eca8568590b8	1	U1-4-L01	director
+0485	mce-pron-0485.mp3	pron	Erinome	02ebe69fcda6	1	U1-4-L01	team manager
+0486	mce-pron-0486.mp3	pron	Erinome	cee1dacb3676	1	U1-4-L01	scout
+0487	mce-pron-0487.mp3	pron	Erinome	3945714b67be	1	U1-4-L01	academy
+0488	mce-pron-0488.mp3	pron	Erinome	25a3b815d0f4	1	U1-4-L01	club
+0489	mce-pron-0489.mp3	pron	Erinome	0888810464df	1	U1-4-L01	manager
+0490	mce-pron-0490.mp3	pron	Erinome	2d6724ec3ad8	1	U1-4-L01	volunteer
+0491	mce-pron-0491.mp3	pron	Erinome	f8e18cac83fd	1	U1-4-L02	how old
+0492	mce-pron-0492.mp3	pron	Erinome	2590bf14ecd6	1	U1-4-L02	years old
+0493	mce-pron-0493.mp3	pron	Erinome	680ceea818ae	1	U1-4-L02	age
+0494	mce-pron-0494.mp3	pron	Erinome	f3e8c571a420	1	U1-4-L02	under
+0495	mce-pron-0495.mp3	pron	Erinome	71060fb8f8ea	1	U1-4-L02	year
+0496	mce-pron-0496.mp3	pron	Erinome	508da983eeb0	1	U1-4-L03	his team
+0497	mce-pron-0497.mp3	pron	Erinome	294e72622dee	1	U1-4-L03	her team
+0498	mce-pron-0498.mp3	pron	Erinome	e4a53e067482	1	U1-4-L03	our academy
+0499	mce-pron-0499.mp3	pron	Erinome	3000f4867eab	1	U1-4-L03	their coach
+0500	mce-pron-0500.mp3	pron	Erinome	7114192b32fb	1	U1-4-L03	my player
+0501	mce-pron-0501.mp3	pron	Erinome	65bb16d214f1	1	U1-4-L03	your team
+0502	mce-pron-0502.mp3	pron	Erinome	8dcf77bb93b9	1	U1-4-L03	own
+0503	mce-pron-0503.mp3	pron	Erinome	095bd5fcd63c	1	U1-4-L03	together
+0504	mce-pron-0504.mp3	pron	Erinome	fac40f42497d	1	U1-4-L04	players
+0505	mce-pron-0505.mp3	pron	Erinome	b2eb46b114ca	1	U1-4-L04	matches
+0506	mce-pron-0506.mp3	pron	Erinome	891bd70c4b4a	1	U1-4-L04	boxes
+0507	mce-pron-0507.mp3	pron	Erinome	eeb3700ad0ae	1	U1-4-L04	children
+0508	mce-pron-0508.mp3	pron	Erinome	119d1b58f008	1	U1-4-L04	people
+0509	mce-pron-0509.mp3	pron	Erinome	6fb5ca58a526	1	U1-4-L04	feet
+0510	mce-pron-0510.mp3	pron	Erinome	4135ee9a7c6e	1	U1-4-L04	men
+0511	mce-pron-0511.mp3	pron	Erinome	97f20308e8d1	1	U1-4-L04	teams
+0512	mce-pron-0512.mp3	pron	Erinome	50c80d10a598	1	U1-4-L05	can I have
+0513	mce-pron-0513.mp3	pron	Erinome	9bde098b873e	1	U1-4-L05	could you
+0514	mce-pron-0514.mp3	pron	Erinome	444e4d3fd1e5	1	U1-4-L05	of course
+0515	mce-pron-0515.mp3	pron	Erinome	2bc92c7b037e	1	U1-4-L05	help
+0516	mce-pron-0516.mp3	pron	Erinome	77de471ff7bd	1	U1-4-L06	when
+0517	mce-pron-0517.mp3	pron	Erinome	4585eac4cec0	1	U1-4-L06	why
+0518	mce-pron-0518.mp3	pron	Erinome	f97a68f1a9f3	1	U1-4-L06	how
+0519	mce-pron-0519.mp3	pron	Erinome	64ee926e29ef	1	U1-4-L07	pharmacy
+0520	mce-pron-0520.mp3	pron	Erinome	d0114275d9a4	1	U1-4-L07	doctor
+0521	mce-pron-0521.mp3	pron	Erinome	72626e858c77	1	U1-4-L07	medicine
+0522	mce-pron-0522.mp3	pron	Erinome	f7c7070acc53	1	U1-4-L07	headache
+0523	mce-pron-0523.mp3	pron	Erinome	183df4dd573c	1	U1-4-L07	fever
+0524	mce-pron-0524.mp3	pron	Erinome	94a4f22334b8	1	U1-4-L07	appointment
+0525	mce-pron-0525.mp3	pron	Erinome	009983a0f783	1	U1-4-L07	emergency
+0526	mce-pron-0526.mp3	pron	Erinome	a914eabeb9d8	1	U1-4-L07	sleep
+0527	mce-pron-0527.mp3	pron	Erinome	6f0431d1db54	1	U1-4-L07	healthy
+0528	mce-pron-0528.mp3	pron	Erinome	b40a4beb4fb7	1	U1-4-L08	turn left
+0529	mce-pron-0529.mp3	pron	Erinome	fe6fcbe43a1e	1	U1-4-L08	turn right
+0530	mce-pron-0530.mp3	pron	Erinome	dfcfd4b8aafb	1	U1-4-L08	straight
+0531	mce-pron-0531.mp3	pron	Erinome	f70b2ddd9717	1	U1-4-L08	next to
+0532	mce-pron-0532.mp3	pron	Erinome	7a0d51c0c934	1	U1-4-L08	behind
+0533	mce-pron-0533.mp3	pron	Erinome	86354997d5de	1	U1-4-L08	in front of
+0534	mce-pron-0534.mp3	pron	Erinome	12d72fc83db4	1	U1-4-L08	inside
+0535	mce-pron-0535.mp3	pron	Erinome	e68a9776e9f6	1	U1-4-L08	outside
+0536	mce-pron-0536.mp3	pron	Erinome	b9f16b79f8fe	1	U1-4-L08	over
+0537	mce-pron-0537.mp3	pron	Erinome	78b109fca717	1	U1-4-L09	meet
+0538	mce-pron-0538.mp3	pron	Erinome	81b138978f0d	1	U1-4-L09	works with
+0539	mce-pron-0539.mp3	pron	Erinome	c34bcd426c8d	1	U1-4-L10	staff meeting
+0540	mce-pron-0540.mp3	pron	Erinome	ec79094c5d03	1	U1-4-L10	report
+0541	mce-pron-0541.mp3	pron	Erinome	e1fb073ac0f6	1	U1-4-L10	note
+0542	mce-pron-0542.mp3	pron	Erinome	81599245fbd6	1	U1-4-L10	list
+0543	mce-pron-0543.mp3	pron	Erinome	0c166ec95508	1	U1-4-L10	next week
+0544	mce-pron-0544.mp3	pron	Erinome	4e861b3e2a84	1	U1-5-L01	player position
+0545	mce-pron-0545.mp3	pron	Erinome	31b17ab88d0a	1	U1-5-L02	bass
+0546	mce-pron-0546.mp3	pron	Erinome	5b809ca9b143	1	U1-5-L02	face
+0547	mce-pron-0547.mp3	pron	Erinome	8ea223181bdd	1	U1-5-L02	tree
+0548	mce-pron-0548.mp3	pron	Erinome	1f9de32c8733	1	U1-5-L02	thing
+0549	mce-pron-0549.mp3	pron	Erinome	bb3f82da13e8	1	U1-5-L03	weakness
+0550	mce-pron-0550.mp3	pron	Erinome	4f506d18061f	1	U1-5-L04	sentence
+0551	mce-pron-0551.mp3	pron	Erinome	4f0beb482528	1	U1-5-L04	about
+0552	mce-pron-0552.mp3	pron	Erinome	c4a8e538cb8d	1	U1-5-L04	favorite
+0553	mce-pron-0553.mp3	pron	Erinome	18ed8b26dfcf	1	U1-5-L04	because
+0554	mce-pron-0554.mp3	pron	Erinome	66a9ea3adfc9	1	U1-5-L04	enjoy
+0555	mce-pron-0555.mp3	pron	Erinome	df13c362f044	1	U1-5-L05	speak
+0556	mce-pron-0556.mp3	pron	Erinome	096a65528c82	1	U1-5-L05	job
+0557	mce-pron-0557.mp3	pron	Erinome	009b61b2bad6	1	U1-5-L05	hard
+0558	mce-pron-0558.mp3	pron	Erinome	27c9faadeb89	1	U1-5-L05	easy
+0559	mce-pron-0559.mp3	pron	Erinome	6aa1bc9cd43b	1	U1-5-L05	challenge
+0560	mce-pron-0560.mp3	pron	Erinome	e0fae61f4d77	1	U1-5-L06	hear
+0561	mce-pron-0561.mp3	pron	Erinome	ac818598fb5e	1	U1-5-L06	mean
+0562	mce-pron-0562.mp3	pron	Erinome	894d6f8785b9	1	U1-5-L07	wrong
+0563	mce-pron-0563.mp3	pron	Erinome	d8c10ac6d83a	1	U1-5-L07	try
+0564	mce-pron-0564.mp3	pron	Erinome	95ebd0a0a94c	1	U1-5-L07	fix
+0565	mce-pron-0565.mp3	pron	Erinome	5df1134dee11	1	U1-5-L07	careful
+0566	mce-pron-0566.mp3	pron	Erinome	247c023a8187	1	U1-5-L08	project
+0567	mce-pron-0567.mp3	pron	Erinome	1e4903cecdb1	1	U1-5-L08	aim
+0568	mce-pron-0568.mp3	pron	Erinome	1b2c158abca6	1	U1-5-L08	organisation
+0569	mce-pron-0569.mp3	pron	Erinome	0eb418cf6922	1	U1-5-L08	equipment
+0570	mce-pron-0570.mp3	pron	Erinome	1946472966ba	1	U1-5-L08	rule
+0571	mce-pron-0571.mp3	pron	Erinome	939e1b30cf99	1	U1-5-L09	exam
+0572	mce-pron-0572.mp3	pron	Erinome	da597ae0f739	1	U1-5-L09	fail
+0573	mce-pron-0573.mp3	pron	Erinome	d665c0381fe5	1	U1-5-L09	skill
+0574	mce-pron-0574.mp3	pron	Erinome	db73e25a8408	1	U1-5-L09	result
+0575	mce-pron-0575.mp3	pron	Erinome	1353129e165c	1	U1-5-L10	daily
+0576	mce-pron-0576.mp3	pron	Erinome	1269877f7e22	1	U2-1-L01	plays
+0577	mce-pron-0577.mp3	pron	Erinome	eb519304a3b7	1	U2-1-L01	trains
+0578	mce-pron-0578.mp3	pron	Erinome	bdbc1a9f6dfd	1	U2-1-L01	goes
+0579	mce-pron-0579.mp3	pron	Erinome	943de1ff13a7	1	U2-1-L01	watches
+0580	mce-pron-0580.mp3	pron	Erinome	7ac849d768da	1	U2-1-L01	do
+0581	mce-pron-0581.mp3	pron	Erinome	38387bde08a4	1	U2-1-L02	do you
+0582	mce-pron-0582.mp3	pron	Erinome	128d119e400a	1	U2-1-L02	does he
+0583	mce-pron-0583.mp3	pron	Erinome	239b0c4b9128	1	U2-1-L02	doesn't
+0584	mce-pron-0584.mp3	pron	Erinome	19782b226a07	1	U2-1-L03	wake up
+0585	mce-pron-0585.mp3	pron	Erinome	3c3a5fdd7ed1	1	U2-1-L03	arrive
+0586	mce-pron-0586.mp3	pron	Erinome	632dbb075f77	1	U2-1-L03	prepare
+0587	mce-pron-0587.mp3	pron	Erinome	dd55dfcc3460	1	U2-1-L03	go home
+0588	mce-pron-0588.mp3	pron	Erinome	a70fce34fba2	1	U2-1-L03	eat
+0589	mce-pron-0589.mp3	pron	Erinome	c651ccda87d4	1	U2-1-L04	hobby
+0590	mce-pron-0590.mp3	pron	Erinome	c1c5556373aa	1	U2-1-L04	free time
+0591	mce-pron-0591.mp3	pron	Erinome	2311e5f5eed3	1	U2-1-L04	like
+0592	mce-pron-0592.mp3	pron	Erinome	8f02fabd4240	1	U2-1-L04	family time
+0593	mce-pron-0593.mp3	pron	Erinome	87f3d366ae1d	1	U2-1-L05	every day
+0594	mce-pron-0594.mp3	pron	Erinome	b04ed7203c5d	1	U2-1-L05	twice a week
+0595	mce-pron-0595.mp3	pron	Erinome	93135bde6557	1	U2-1-L05	once a month
+0596	mce-pron-0596.mp3	pron	Erinome	8bf5a40bb3b6	1	U2-1-L05	before
+0597	mce-pron-0597.mp3	pron	Erinome	51da2e4d8f85	1	U2-1-L06	would like
+0598	mce-pron-0598.mp3	pron	Erinome	c024f3d42d73	1	U2-1-L06	anything to drink
+0599	mce-pron-0599.mp3	pron	Erinome	a64c7de45b4e	1	U2-1-L06	just water
+0600	mce-pron-0600.mp3	pron	Erinome	d8a5bbc8b7f1	1	U2-1-L06	starter
+0601	mce-pron-0601.mp3	pron	Erinome	9405a0790f1f	1	U2-1-L06	main course
+0602	mce-pron-0602.mp3	pron	Erinome	e628b1860270	1	U2-1-L06	dessert
+0603	mce-pron-0603.mp3	pron	Erinome	1fcede8d164d	1	U2-1-L06	drink
+0604	mce-pron-0604.mp3	pron	Erinome	4eb9e449fda3	1	U2-1-L06	spicy
+0605	mce-pron-0605.mp3	pron	Erinome	a4c4015f7cba	1	U2-1-L06	enough
+0606	mce-pron-0606.mp3	pron	Erinome	d70c18016ea4	1	U2-1-L07	shirt
+0607	mce-pron-0607.mp3	pron	Erinome	c6d2df536652	1	U2-1-L07	shorts
+0608	mce-pron-0608.mp3	pron	Erinome	ae95487a38b6	1	U2-1-L07	socks
+0609	mce-pron-0609.mp3	pron	Erinome	117c919e11dd	1	U2-1-L07	jacket
+0610	mce-pron-0610.mp3	pron	Erinome	f4c4253d6a79	1	U2-1-L07	shoes
+0611	mce-pron-0611.mp3	pron	Erinome	2d990497e8ea	1	U2-1-L07	cap
+0612	mce-pron-0612.mp3	pron	Erinome	8c4f2e43930e	1	U2-1-L07	medium
+0613	mce-pron-0613.mp3	pron	Erinome	0a32feedd3e7	1	U2-1-L07	large
+0614	mce-pron-0614.mp3	pron	Erinome	bc4da7cd11b1	1	U2-1-L07	try on
+0615	mce-pron-0615.mp3	pron	Erinome	3231d17738a7	1	U2-1-L07	pair
+0616	mce-pron-0616.mp3	pron	Erinome	d01fb97636aa	1	U2-1-L07	wear
+0617	mce-pron-0617.mp3	pron	Erinome	eb62888f9735	1	U2-1-L08	morning
+0618	mce-pron-0618.mp3	pron	Erinome	49ae05984114	1	U2-1-L08	afternoon
+0619	mce-pron-0619.mp3	pron	Erinome	0b3576ab739a	1	U2-1-L08	evening
+0620	mce-pron-0620.mp3	pron	Erinome	d5a5a6f6ad9c	1	U2-1-L08	day
+0621	mce-pron-0621.mp3	pron	Erinome	a765bd0c31f9	1	U2-1-L08	busy
+0622	mce-pron-0622.mp3	pron	Erinome	8e947d4022b2	1	U2-1-L09	end
+0623	mce-pron-0623.mp3	pron	Erinome	4f3384d927c2	1	U2-1-L09	lunch
+0624	mce-pron-0624.mp3	pron	Erinome	d1faa73a8c20	1	U2-1-L09	dinner
+0625	mce-pron-0625.mp3	pron	Erinome	fa297f1b0cea	1	U2-1-L10	task
+0626	mce-pron-0626.mp3	pron	Erinome	013c11441a73	1	U2-2-L01	more
+0627	mce-pron-0627.mp3	pron	Erinome	3d2c31163137	1	U2-2-L01	fewer
+0628	mce-pron-0628.mp3	pron	Erinome	24592cf98b44	1	U2-2-L01	a lot of
+0629	mce-pron-0629.mp3	pron	Erinome	c833459d514e	1	U2-2-L01	some
+0630	mce-pron-0630.mp3	pron	Erinome	0caec16ff21e	1	U2-2-L01	any
+0631	mce-pron-0631.mp3	pron	Erinome	be68554c2991	1	U2-2-L01	many
+0632	mce-pron-0632.mp3	pron	Erinome	c76d95c44c7a	1	U2-2-L01	much
+0633	mce-pron-0633.mp3	pron	Erinome	9f4fc2f663ff	1	U2-2-L03	set up
+0634	mce-pron-0634.mp3	pron	Erinome	ec2fd5eea570	1	U2-2-L03	area
+0635	mce-pron-0635.mp3	pron	Erinome	b62c864a38c1	1	U2-2-L03	place
+0636	mce-pron-0636.mp3	pron	Erinome	b2667529fbf4	1	U2-2-L03	mark out
+0637	mce-pron-0637.mp3	pron	Erinome	f9f14f000a2d	1	U2-2-L03	line up
+0638	mce-pron-0638.mp3	pron	Erinome	0c8a305a59f4	1	U2-2-L04	match ball
+0639	mce-pron-0639.mp3	pron	Erinome	2a252742a878	1	U2-2-L04	training ball
+0640	mce-pron-0640.mp3	pron	Erinome	c414d3d215fe	1	U2-2-L04	futsal ball
+0641	mce-pron-0641.mp3	pron	Erinome	c7d9023e534a	1	U2-2-L04	weight
+0642	mce-pron-0642.mp3	pron	Erinome	ef05c38191cb	1	U2-2-L04	bounce
+0643	mce-pron-0643.mp3	pron	Erinome	5dcaf191c920	1	U2-2-L04	pump
+0644	mce-pron-0644.mp3	pron	Erinome	6aa2163bb7ed	1	U2-2-L04	flat
+0645	mce-pron-0645.mp3	pron	Erinome	df7f58c19a8d	1	U2-2-L05	safe
+0646	mce-pron-0646.mp3	pron	Erinome	006fd2480fb6	1	U2-2-L05	dangerous
+0647	mce-pron-0647.mp3	pron	Erinome	f07e39702839	1	U2-2-L05	broken
+0648	mce-pron-0648.mp3	pron	Erinome	4e14d4b0ffc8	1	U2-2-L05	wet
+0649	mce-pron-0649.mp3	pron	Erinome	27e917a82a6d	1	U2-2-L05	sharp
+0650	mce-pron-0650.mp3	pron	Erinome	d37624e35efa	1	U2-2-L06	bank
+0651	mce-pron-0651.mp3	pron	Erinome	37297ff58d8e	1	U2-2-L06	account
+0652	mce-pron-0652.mp3	pron	Erinome	3c3e492ecec8	1	U2-2-L06	cash
+0653	mce-pron-0653.mp3	pron	Erinome	920b20a32365	1	U2-2-L06	transfer
+0654	mce-pron-0654.mp3	pron	Erinome	b2566fa08a63	1	U2-2-L06	withdraw
+0655	mce-pron-0655.mp3	pron	Erinome	7715d9464a45	1	U2-2-L06	pay
+0656	mce-pron-0656.mp3	pron	Erinome	c46e4e1281c1	1	U2-2-L06	salary
+0657	mce-pron-0657.mp3	pron	Erinome	c635eb35fbc4	1	U2-2-L06	receipt
+0658	mce-pron-0658.mp3	pron	Erinome	21e3aa4d4ecc	1	U2-2-L06	cost
+0659	mce-pron-0659.mp3	pron	Erinome	27d2369bbdb5	1	U2-2-L07	call
+0660	mce-pron-0660.mp3	pron	Erinome	be2c343c8ac3	1	U2-2-L07	speak to
+0661	mce-pron-0661.mp3	pron	Erinome	80f21615a11f	1	U2-2-L07	message
+0662	mce-pron-0662.mp3	pron	Erinome	720cea417fed	1	U2-2-L07	call back
+0663	mce-pron-0663.mp3	pron	Erinome	d9a6af6474f5	1	U2-2-L07	hold on
+0664	mce-pron-0664.mp3	pron	Erinome	f78323fbdee0	1	U2-2-L07	wrong number
+0665	mce-pron-0665.mp3	pron	Erinome	a5212b5abf2b	1	U2-2-L07	available
+0666	mce-pron-0666.mp3	pron	Erinome	470fe7f29c9e	1	U2-2-L08	bring
+0667	mce-pron-0667.mp3	pron	Erinome	b717a54f800f	1	U2-2-L09	need
+0668	mce-pron-0668.mp3	pron	Erinome	9ee2dcbf80fe	1	U2-2-L09	item
+0669	mce-pron-0669.mp3	pron	Erinome	6341b023471e	1	U2-2-L10	equipment list
+0670	mce-pron-0670.mp3	pron	Erinome	f4dd8f6cc428	1	U2-2-L10	set-up
+0671	mce-pron-0671.mp3	pron	Erinome	05ca007a27b4	1	U2-3-L01	receive
+0672	mce-pron-0672.mp3	pron	Erinome	bba9ab9e85e0	1	U2-3-L01	control
+0673	mce-pron-0673.mp3	pron	Erinome	6a2a77776156	1	U2-3-L01	short pass
+0674	mce-pron-0674.mp3	pron	Erinome	6496e36c7c76	1	U2-3-L01	long pass
+0675	mce-pron-0675.mp3	pron	Erinome	8133950fd224	1	U2-3-L01	through ball
+0676	mce-pron-0676.mp3	pron	Erinome	46dd95583cc2	1	U2-3-L01	one-two
+0677	mce-pron-0677.mp3	pron	Erinome	29da2ea4e0b6	1	U2-3-L01	inside foot
+0678	mce-pron-0678.mp3	pron	Erinome	127c7cfbd0a8	1	U2-3-L01	weight of pass
+0679	mce-pron-0679.mp3	pron	Erinome	f3b1352e1764	1	U2-3-L02	strike
+0680	mce-pron-0680.mp3	pron	Erinome	ecc65c24bd3e	1	U2-3-L02	first-time shot
+0681	mce-pron-0681.mp3	pron	Erinome	525f21b28f26	1	U2-3-L02	one-on-one
+0682	mce-pron-0682.mp3	pron	Erinome	dd82d1ed781c	1	U2-3-L02	volley
+0683	mce-pron-0683.mp3	pron	Erinome	d2127b060ae5	1	U2-3-L02	laces
+0684	mce-pron-0684.mp3	pron	Erinome	c254ef133fc0	1	U2-3-L02	near post
+0685	mce-pron-0685.mp3	pron	Erinome	396b11760157	1	U2-3-L02	far post
+0686	mce-pron-0686.mp3	pron	Erinome	e3f2105f6beb	1	U2-3-L03	feint
+0687	mce-pron-0687.mp3	pron	Erinome	3498610222d0	1	U2-3-L03	take on
+0688	mce-pron-0688.mp3	pron	Erinome	3f824a3e451a	1	U2-3-L03	cut inside
+0689	mce-pron-0689.mp3	pron	Erinome	af1cdf7fe6db	1	U2-3-L03	go wide
+0690	mce-pron-0690.mp3	pron	Erinome	0761adf251e7	1	U2-3-L03	close control
+0691	mce-pron-0691.mp3	pron	Erinome	24cb281c548e	1	U2-3-L03	change of pace
+0692	mce-pron-0692.mp3	pron	Erinome	93fc08a704be	1	U2-3-L03	beat the player
+0693	mce-pron-0693.mp3	pron	Erinome	2445ccec2d61	1	U2-3-L03	face up
+0694	mce-pron-0694.mp3	pron	Erinome	9e948823c61a	1	U2-3-L04	jump
+0695	mce-pron-0695.mp3	pron	Erinome	fa6c61ce6861	1	U2-3-L04	flick-on
+0696	mce-pron-0696.mp3	pron	Erinome	068356eea3a8	1	U2-3-L04	defensive header
+0697	mce-pron-0697.mp3	pron	Erinome	7f3e85234087	1	U2-3-L04	attacking header
+0698	mce-pron-0698.mp3	pron	Erinome	075379b82be6	1	U2-3-L04	timing
+0699	mce-pron-0699.mp3	pron	Erinome	6afd450c587d	1	U2-3-L04	eyes open
+0700	mce-pron-0700.mp3	pron	Erinome	7c4076a46783	1	U2-3-L05	the ball
+0701	mce-pron-0701.mp3	pron	Erinome	be18b07adccb	1	U2-3-L05	quickly
+0702	mce-pron-0702.mp3	pron	Erinome	6a60a1678465	1	U2-3-L05	softly
+0703	mce-pron-0703.mp3	pron	Erinome	8ff00e3d34a8	1	U2-3-L05	first time
+0704	mce-pron-0704.mp3	pron	Erinome	68c21583d2f1	1	U2-3-L05	with your left
+0705	mce-pron-0705.mp3	pron	Erinome	e09bcddb3978	1	U2-3-L05	on the ground
+0706	mce-pron-0706.mp3	pron	Erinome	aef7f62f48cf	1	U2-3-L06	earlier
+0707	mce-pron-0707.mp3	pron	Erinome	d6d7c7c40ff6	1	U2-3-L06	wider
+0708	mce-pron-0708.mp3	pron	Erinome	033dc304a3a2	1	U2-3-L06	higher
+0709	mce-pron-0709.mp3	pron	Erinome	5b5d8c0ef413	1	U2-3-L07	hotel
+0710	mce-pron-0710.mp3	pron	Erinome	5d85bcf9cc26	1	U2-3-L07	booking
+0711	mce-pron-0711.mp3	pron	Erinome	3867de5c1e7f	1	U2-3-L07	night
+0712	mce-pron-0712.mp3	pron	Erinome	b42e546c506f	1	U2-3-L07	check in
+0713	mce-pron-0713.mp3	pron	Erinome	01f6ba06244a	1	U2-3-L07	check out
+0714	mce-pron-0714.mp3	pron	Erinome	8d40824bd016	1	U2-3-L07	key
+0715	mce-pron-0715.mp3	pron	Erinome	984cbec39c92	1	U2-3-L07	included
+0716	mce-pron-0716.mp3	pron	Erinome	c77d353b0ac4	1	U2-3-L07	lift
+0717	mce-pron-0717.mp3	pron	Erinome	9d1bcf44d0ee	1	U2-3-L07	floor
+0718	mce-pron-0718.mp3	pron	Erinome	8af897e79c83	1	U2-3-L07	reservation
+0719	mce-pron-0719.mp3	pron	Erinome	49b09ef7b879	1	U2-3-L08	explain
+0720	mce-pron-0720.mp3	pron	Erinome	27e7a56ffb11	1	U2-3-L08	show
+0721	mce-pron-0721.mp3	pron	Erinome	90c87729a34f	1	U2-3-L09	correction
+0722	mce-pron-0722.mp3	pron	Erinome	53d010c710d5	1	U2-3-L10	improve
+0723	mce-pron-0723.mp3	pron	Erinome	fae3001882b2	1	U2-3-L10	session focus
+0724	mce-pron-0724.mp3	pron	Erinome	db1719078217	1	U2-3-L10	quality
+0725	mce-pron-0725.mp3	pron	Erinome	a936940972a3	1	U2-4-L01	calf
+0726	mce-pron-0726.mp3	pron	Erinome	66795f1484ca	1	U2-4-L01	groin
+0727	mce-pron-0727.mp3	pron	Erinome	6ef993dd80e2	1	U2-4-L01	lower back
+0728	mce-pron-0728.mp3	pron	Erinome	69b1474138ca	1	U2-4-L01	hip
+0729	mce-pron-0729.mp3	pron	Erinome	b6bd5a44629f	1	U2-4-L01	wrist
+0730	mce-pron-0730.mp3	pron	Erinome	803d83859abe	1	U2-4-L01	neck
+0731	mce-pron-0731.mp3	pron	Erinome	c03bdd1ee8e9	1	U2-4-L01	chest
+0732	mce-pron-0732.mp3	pron	Erinome	135a7d5fdbb8	1	U2-4-L02	sprain
+0733	mce-pron-0733.mp3	pron	Erinome	eb1fa3f99362	1	U2-4-L02	strain
+0734	mce-pron-0734.mp3	pron	Erinome	7e3a2af2e2aa	1	U2-4-L02	knock
+0735	mce-pron-0735.mp3	pron	Erinome	0b371eba89f2	1	U2-4-L02	cramp
+0736	mce-pron-0736.mp3	pron	Erinome	5d2fd178d552	1	U2-4-L02	swelling
+0737	mce-pron-0737.mp3	pron	Erinome	452c86de4af6	1	U2-4-L02	bruise
+0738	mce-pron-0738.mp3	pron	Erinome	cc1fc86412d7	1	U2-4-L03	ice
+0739	mce-pron-0739.mp3	pron	Erinome	a153333ee21c	1	U2-4-L03	bandage
+0740	mce-pron-0740.mp3	pron	Erinome	c05d5aa9c568	1	U2-4-L03	elevate
+0741	mce-pron-0741.mp3	pron	Erinome	959282a94e2b	1	U2-4-L03	compress
+0742	mce-pron-0742.mp3	pron	Erinome	2a0a4176d95f	1	U2-4-L03	stretch
+0743	mce-pron-0743.mp3	pron	Erinome	94de257e6f47	1	U2-4-L03	hospital
+0744	mce-pron-0744.mp3	pron	Erinome	11c9b0a3a675	1	U2-4-L03	ambulance
+0745	mce-pron-0745.mp3	pron	Erinome	eb3fd14a906b	1	U2-4-L04	injured
+0746	mce-pron-0746.mp3	pron	Erinome	07d2f343524a	1	U2-4-L04	danger
+0747	mce-pron-0747.mp3	pron	Erinome	859a1a8af73f	1	U2-4-L05	days
+0748	mce-pron-0748.mp3	pron	Erinome	6b3c2383434d	1	U2-4-L05	come back
+0749	mce-pron-0749.mp3	pron	Erinome	034bd9ba1d57	1	U2-4-L05	x-ray
+0750	mce-pron-0750.mp3	pron	Erinome	a27b06028efe	1	U2-4-L06	started
+0751	mce-pron-0751.mp3	pron	Erinome	0ffcad11b8f7	1	U2-4-L06	a little
+0752	mce-pron-0752.mp3	pron	Erinome	6dade8d853a6	1	U2-4-L06	a lot
+0753	mce-pron-0753.mp3	pron	Erinome	3ef3c687487d	1	U2-4-L07	feel
+0754	mce-pron-0754.mp3	pron	Erinome	40d5ac1396b6	1	U2-4-L07	can't
+0755	mce-pron-0755.mp3	pron	Erinome	24cf3a0f41a1	1	U2-4-L07	since
+0756	mce-pron-0756.mp3	pron	Erinome	2ac0a36a8b8c	1	U2-4-L08	during
+0757	mce-pron-0757.mp3	pron	Erinome	7bbac40da970	1	U2-4-L08	decision
+0758	mce-pron-0758.mp3	pron	Erinome	e8e98cb4473d	1	U2-4-L08	return
+0759	mce-pron-0759.mp3	pron	Erinome	edc4502633e4	1	U2-4-L08	follow-up
+0760	mce-pron-0760.mp3	pron	Erinome	73ec9b7c9742	1	U2-4-L09	rehabilitation
+0761	mce-pron-0761.mp3	pron	Erinome	774f46a0c3f3	1	U2-4-L09	physiotherapy
+0762	mce-pron-0762.mp3	pron	Erinome	b3530a5971ba	1	U2-4-L09	prevention
+0763	mce-pron-0763.mp3	pron	Erinome	edf88071be06	1	U2-4-L09	assessment
+0764	mce-pron-0764.mp3	pron	Erinome	cb6258575c1f	1	U2-4-L09	inflammation
+0765	mce-pron-0765.mp3	pron	Erinome	54a449c9a195	1	U2-4-L10	injury report
+0766	mce-pron-0766.mp3	pron	Erinome	ed12a1395560	1	U2-4-L10	first aid
+0767	mce-pron-0767.mp3	pron	Erinome	819e9de17e16	1	U2-5-L02	looking for
+0768	mce-pron-0768.mp3	pron	Erinome	490ddf633bc6	1	U2-5-L02	required
+0769	mce-pron-0769.mp3	pron	Erinome	596a3c0d2067	1	U2-5-L02	experience
+0770	mce-pron-0770.mp3	pron	Erinome	eb1c36adee0a	1	U2-5-L02	apply
+0771	mce-pron-0771.mp3	pron	Erinome	3a01da178e2b	1	U2-5-L02	contact
+0772	mce-pron-0772.mp3	pron	Erinome	ff8c90634b5e	1	U2-5-L02	part-time
+0773	mce-pron-0773.mp3	pron	Erinome	275486aee94a	1	U2-5-L02	full-time
+0774	mce-pron-0774.mp3	pron	Erinome	73e56957ea76	1	U2-5-L02	closing date
+0775	mce-pron-0775.mp3	pron	Erinome	def904d80b33	1	U2-5-L03	inform
+0776	mce-pron-0776.mp3	pron	Erinome	17c6536c9ced	1	U2-5-L03	cancel
+0777	mce-pron-0777.mp3	pron	Erinome	17fac6159eb3	1	U2-5-L03	confirm
+0778	mce-pron-0778.mp3	pron	Erinome	259ebbdcc470	1	U2-5-L03	regards
+0779	mce-pron-0779.mp3	pron	Erinome	0a4537039f5e	1	U2-5-L04	get to
+0780	mce-pron-0780.mp3	pron	Erinome	46ab301a308e	1	U2-5-L04	traffic light
+0781	mce-pron-0781.mp3	pron	Erinome	c7b016f59323	1	U2-5-L04	opposite
+0782	mce-pron-0782.mp3	pron	Erinome	94b57e773e4f	1	U2-5-L04	so
+0783	mce-pron-0783.mp3	pron	Erinome	17b58b569ff9	1	U2-5-L04	thanks
+0784	mce-pron-0784.mp3	pron	Erinome	71c11f99bfcc	1	U2-5-L05	won
+0785	mce-pron-0785.mp3	pron	Erinome	1cb5f5e301e0	1	U2-5-L05	lost
+0786	mce-pron-0786.mp3	pron	Erinome	522ad76755a2	1	U2-5-L05	drew
+0787	mce-pron-0787.mp3	pron	Erinome	d85c7bcae2ed	1	U2-5-L05	scored
+0788	mce-pron-0788.mp3	pron	Erinome	840d3bc11efb	1	U2-5-L05	match report
+0789	mce-pron-0789.mp3	pron	Erinome	b00ea293dab4	1	U2-5-L05	next match
+0790	mce-pron-0790.mp3	pron	Erinome	02650f4631e8	1	U2-5-L06	pounds
+0791	mce-pron-0791.mp3	pron	Erinome	0e1797c117f0	1	U2-5-L06	dollars
+0792	mce-pron-0792.mp3	pron	Erinome	bf1ac33a1f29	1	U2-5-L06	hundred
+0793	mce-pron-0793.mp3	pron	Erinome	2f58d7e93024	1	U2-5-L06	quarter
+0794	mce-pron-0794.mp3	pron	Erinome	9c60caa9111f	1	U2-5-L07	now
+0795	mce-pron-0795.mp3	pron	Erinome	45d5a099a06a	1	U2-5-L07	at the moment
+0796	mce-pron-0796.mp3	pron	Erinome	4513649f5e04	1	U2-5-L08	on time
+0797	mce-pron-0797.mp3	pron	Erinome	598712cb3873	1	U2-5-L08	ask
+0798	mce-pron-0798.mp3	pron	Erinome	1a72a05ba0d9	1	U2-5-L08	anything
+0799	mce-pron-0799.mp3	pron	Erinome	37771b32b530	1	U2-5-L08	team-mate
+0800	mce-pron-0800.mp3	pron	Erinome	3230cb26618d	1	U2-5-L10	use
+0801	mce-pron-0801.mp3	pron	Erinome	36de4942e32a	1	U3-1-L01	passed
+0802	mce-pron-0802.mp3	pron	Erinome	a7c7ae336ec8	1	U3-1-L01	trained
+0803	mce-pron-0803.mp3	pron	Erinome	a153141dfbb1	1	U3-1-L01	played
+0804	mce-pron-0804.mp3	pron	Erinome	1fb12e9c41ee	1	U3-1-L01	wanted
+0805	mce-pron-0805.mp3	pron	Erinome	241d091d3fd8	1	U3-1-L01	finished
+0806	mce-pron-0806.mp3	pron	Erinome	646562e2a321	1	U3-1-L01	watched
+0807	mce-pron-0807.mp3	pron	Erinome	393f286ead92	1	U3-1-L01	stopped
+0808	mce-pron-0808.mp3	pron	Erinome	a33ed38adad2	1	U3-1-L02	went
+0809	mce-pron-0809.mp3	pron	Erinome	92912b1c88b2	1	U3-1-L02	saw
+0810	mce-pron-0810.mp3	pron	Erinome	d4a9c357f5fd	1	U3-1-L02	took
+0811	mce-pron-0811.mp3	pron	Erinome	252f208ec6c5	1	U3-1-L02	made
+0812	mce-pron-0812.mp3	pron	Erinome	5d3810623f47	1	U3-1-L02	gave
+0813	mce-pron-0813.mp3	pron	Erinome	06fb4c56958c	1	U3-1-L02	came
+0814	mce-pron-0814.mp3	pron	Erinome	1f1c63abd5f6	1	U3-1-L02	ran
+0815	mce-pron-0815.mp3	pron	Erinome	7b2fe4272ff6	1	U3-1-L02	got
+0816	mce-pron-0816.mp3	pron	Erinome	de74f033193e	1	U3-1-L02	said
+0817	mce-pron-0817.mp3	pron	Erinome	2d92bc794257	1	U3-1-L03	was
+0818	mce-pron-0818.mp3	pron	Erinome	38206be72fb8	1	U3-1-L03	were
+0819	mce-pron-0819.mp3	pron	Erinome	44725b6144fb	1	U3-1-L03	bad
+0820	mce-pron-0820.mp3	pron	Erinome	574869a0a928	1	U3-1-L04	did
+0821	mce-pron-0821.mp3	pron	Erinome	4130cbab03ba	1	U3-1-L04	didn't
+0822	mce-pron-0822.mp3	pron	Erinome	05b4a164ad8c	1	U3-1-L04	yesterday
+0823	mce-pron-0823.mp3	pron	Erinome	fa6b39e0d5da	1	U3-1-L04	last week
+0824	mce-pron-0824.mp3	pron	Erinome	915903a88a30	1	U3-1-L04	last night
+0825	mce-pron-0825.mp3	pron	Erinome	54cc63a9582c	1	U3-1-L04	ago
+0826	mce-pron-0826.mp3	pron	Erinome	4f1e2a45a3e0	1	U3-1-L05	began
+0827	mce-pron-0827.mp3	pron	Erinome	a4e0c14a9625	1	U3-1-L05	arrived
+0828	mce-pron-0828.mp3	pron	Erinome	f4d4451a4e05	1	U3-1-L05	worked
+0829	mce-pron-0829.mp3	pron	Erinome	85afbdf29038	1	U3-1-L05	noticed
+0830	mce-pron-0830.mp3	pron	Erinome	519476412b0d	1	U3-1-L05	ended
+0831	mce-pron-0831.mp3	pron	Erinome	33b1ca721a0e	1	U3-1-L05	improved
+0832	mce-pron-0832.mp3	pron	Erinome	c78f2cc6b1ad	1	U3-1-L06	conceded
+0833	mce-pron-0833.mp3	pron	Erinome	f7eaee279904	1	U3-1-L06	equalised
+0834	mce-pron-0834.mp3	pron	Erinome	829e03282bf9	1	U3-1-L06	dominated
+0835	mce-pron-0835.mp3	pron	Erinome	4fd51478317e	1	U3-1-L06	missed
+0836	mce-pron-0836.mp3	pron	Erinome	8a5ee4f6cd0b	1	U3-1-L06	changed
+0837	mce-pron-0837.mp3	pron	Erinome	d13bb2e99d6a	1	U3-1-L07	woke up
+0838	mce-pron-0838.mp3	pron	Erinome	ef273390250d	1	U3-1-L07	met
+0839	mce-pron-0839.mp3	pron	Erinome	accc4871b0da	1	U3-1-L07	ate
+0840	mce-pron-0840.mp3	pron	Erinome	c657663daa51	1	U3-1-L07	drank
+0841	mce-pron-0841.mp3	pron	Erinome	5dddf30aa742	1	U3-1-L07	bought
+0842	mce-pron-0842.mp3	pron	Erinome	4661e779badb	1	U3-1-L07	slept
+0843	mce-pron-0843.mp3	pron	Erinome	02f9c5f07141	1	U3-1-L08	recount
+0844	mce-pron-0844.mp3	pron	Erinome	cb864a7599d0	1	U3-1-L08	problem
+0845	mce-pron-0845.mp3	pron	Erinome	13efa19f55a0	1	U3-1-L08	solution
+0846	mce-pron-0846.mp3	pron	Erinome	f082e109804d	1	U3-1-L09	attendance
+0847	mce-pron-0847.mp3	pron	Erinome	872c9ec11b00	1	U3-1-L09	next session
+0848	mce-pron-0848.mp3	pron	Erinome	fc0997666333	1	U3-2-L01	right-back
+0849	mce-pron-0849.mp3	pron	Erinome	b230e82207ba	1	U3-2-L01	center-back
+0850	mce-pron-0850.mp3	pron	Erinome	1f8d71325a2f	1	U3-2-L01	left-back
+0851	mce-pron-0851.mp3	pron	Erinome	017ea889de65	1	U3-2-L01	defensive midfielder
+0852	mce-pron-0852.mp3	pron	Erinome	1dd58c836bfe	1	U3-2-L01	central midfielder
+0853	mce-pron-0853.mp3	pron	Erinome	088456b93461	1	U3-2-L01	attacking midfielder
+0854	mce-pron-0854.mp3	pron	Erinome	aa725b07b7dc	1	U3-2-L01	winger
+0855	mce-pron-0855.mp3	pron	Erinome	19cf7255ff83	1	U3-2-L01	striker
+0856	mce-pron-0856.mp3	pron	Erinome	431b512ad76a	1	U3-2-L01	full-back
+0857	mce-pron-0857.mp3	pron	Erinome	9267748a901f	1	U3-2-L02	back four
+0858	mce-pron-0858.mp3	pron	Erinome	31c6df1d764c	1	U3-2-L02	midfield three
+0859	mce-pron-0859.mp3	pron	Erinome	731c76606ed3	1	U3-2-L02	front three
+0860	mce-pron-0860.mp3	pron	Erinome	2e953ff39e37	1	U3-2-L02	switch
+0861	mce-pron-0861.mp3	pron	Erinome	b7a0c986c48d	1	U3-2-L02	compact
+0862	mce-pron-0862.mp3	pron	Erinome	e877730b9150	1	U3-2-L03	can
+0863	mce-pron-0863.mp3	pron	Erinome	df54fa36dbfc	1	U3-2-L03	must
+0864	mce-pron-0864.mp3	pron	Erinome	92b0dd9787b3	1	U3-2-L03	should
+0865	mce-pron-0865.mp3	pron	Erinome	0b3a4cb9de7a	1	U3-2-L03	have to
+0866	mce-pron-0866.mp3	pron	Erinome	f08f3a86387c	1	U3-2-L03	need to
+0867	mce-pron-0867.mp3	pron	Erinome	7eae6e751e4f	1	U3-2-L03	allowed
+0868	mce-pron-0868.mp3	pron	Erinome	f3275ba37bc7	1	U3-2-L04	width
+0869	mce-pron-0869.mp3	pron	Erinome	af2c00478df0	1	U3-2-L04	depth
+0870	mce-pron-0870.mp3	pron	Erinome	083779b8c341	1	U3-2-L04	penetration
+0871	mce-pron-0871.mp3	pron	Erinome	fe6b0d8d771a	1	U3-2-L04	mobility
+0872	mce-pron-0872.mp3	pron	Erinome	aa13c2d15e91	1	U3-2-L04	support
+0873	mce-pron-0873.mp3	pron	Erinome	607735675e57	1	U3-2-L04	overload
+0874	mce-pron-0874.mp3	pron	Erinome	730713af74ef	1	U3-2-L05	balance
+0875	mce-pron-0875.mp3	pron	Erinome	bf77a3b5630e	1	U3-2-L05	press trigger
+0876	mce-pron-0876.mp3	pron	Erinome	b5a56655c6a2	1	U3-2-L05	cover shadow
+0877	mce-pron-0877.mp3	pron	Erinome	998259192d60	1	U3-2-L05	compact block
+0878	mce-pron-0878.mp3	pron	Erinome	83ab140df7ce	1	U3-2-L05	counter-press
+0879	mce-pron-0879.mp3	pron	Erinome	6b1b6c661a39	1	U3-2-L06	transition
+0880	mce-pron-0880.mp3	pron	Erinome	9df7cfec9873	1	U3-2-L06	counter-attack
+0881	mce-pron-0881.mp3	pron	Erinome	45c085a8a6c0	1	U3-2-L06	recycle
+0882	mce-pron-0882.mp3	pron	Erinome	be1f2cd3030f	1	U3-2-L06	rest defense
+0883	mce-pron-0883.mp3	pron	Erinome	35a03762a1d8	1	U3-2-L06	lose shape
+0884	mce-pron-0884.mp3	pron	Erinome	4ccc764dc78e	1	U3-2-L06	quick break
+0885	mce-pron-0885.mp3	pron	Erinome	1d0af39cf2a9	1	U3-2-L06	regain
+0886	mce-pron-0886.mp3	pron	Erinome	b58efe2108bf	1	U3-2-L07	go straight
+0887	mce-pron-0887.mp3	pron	Erinome	2f4b74cac1a4	1	U3-2-L07	nearby
+0888	mce-pron-0888.mp3	pron	Erinome	b46afff212ce	1	U3-2-L08	game plan
+0889	mce-pron-0889.mp3	pron	Erinome	e2dd3d4a47aa	1	U3-2-L08	high line
+0890	mce-pron-0890.mp3	pron	Erinome	98859ebf5152	1	U3-2-L08	drop
+0891	mce-pron-0891.mp3	pron	Erinome	4c12ebba6dba	1	U3-2-L08	side
+0892	mce-pron-0892.mp3	pron	Erinome	7589f7140f65	1	U3-2-L08	simple
+0893	mce-pron-0893.mp3	pron	Erinome	f9b12f7f764c	1	U3-2-L09	strong point
+0894	mce-pron-0894.mp3	pron	Erinome	e174656b79a2	1	U3-2-L10	confident
+0895	mce-pron-0895.mp3	pron	Erinome	29d9fb87a190	1	U3-3-L01	objective
+0896	mce-pron-0896.mp3	pron	Erinome	944a08ee40ee	1	U3-3-L01	by the end of
+0897	mce-pron-0897.mp3	pron	Erinome	5530d0d99c90	1	U3-3-L01	be able to
+0898	mce-pron-0898.mp3	pron	Erinome	2db734c9eb32	1	U3-3-L01	focus on
+0899	mce-pron-0899.mp3	pron	Erinome	8dc4d7f37234	1	U3-3-L01	outcome
+0900	mce-pron-0900.mp3	pron	Erinome	63b1adc2c847	1	U3-3-L02	technical
+0901	mce-pron-0901.mp3	pron	Erinome	a9dbac95d82b	1	U3-3-L02	tactical
+0902	mce-pron-0902.mp3	pron	Erinome	67d25e74edad	1	U3-3-L02	block
+0903	mce-pron-0903.mp3	pron	Erinome	17d948542438	1	U3-3-L02	start with
+0904	mce-pron-0904.mp3	pron	Erinome	7759e66bd30b	1	U3-3-L02	finish with
+0905	mce-pron-0905.mp3	pron	Erinome	f68245f7ec33	1	U3-3-L03	progression
+0906	mce-pron-0906.mp3	pron	Erinome	ca3489b4344a	1	U3-3-L03	unopposed
+0907	mce-pron-0907.mp3	pron	Erinome	38cc6691d450	1	U3-3-L03	passive
+0908	mce-pron-0908.mp3	pron	Erinome	03ffc5eb51db	1	U3-3-L03	semi-opposed
+0909	mce-pron-0909.mp3	pron	Erinome	9104b92d4ac4	1	U3-3-L03	add a defender
+0910	mce-pron-0910.mp3	pron	Erinome	4c83766d2df4	1	U3-3-L03	game-related
+0911	mce-pron-0911.mp3	pron	Erinome	c1310cf2ace4	1	U3-3-L04	meters
+0912	mce-pron-0912.mp3	pron	Erinome	18c6531563cb	1	U3-3-L04	half a pitch
+0913	mce-pron-0913.mp3	pron	Erinome	c7dae0492c6a	1	U3-3-L04	wide
+0914	mce-pron-0914.mp3	pron	Erinome	ddc2259d74b5	1	U3-3-L05	grid
+0915	mce-pron-0915.mp3	pron	Erinome	2f3fb798105b	1	U3-3-L05	notes
+0916	mce-pron-0916.mp3	pron	Erinome	4d36d8407c5e	1	U3-3-L06	make it easier
+0917	mce-pron-0917.mp3	pron	Erinome	b4b9535e16c7	1	U3-3-L06	make it harder
+0918	mce-pron-0918.mp3	pron	Erinome	6d50d19681b5	1	U3-3-L06	water break
+0919	mce-pron-0919.mp3	pron	Erinome	650e961afe97	1	U3-3-L06	too easy
+0920	mce-pron-0920.mp3	pron	Erinome	8c5a98c85418	1	U3-3-L06	adjust
+0921	mce-pron-0921.mp3	pron	Erinome	c43a7d6d7c7b	1	U3-3-L07	airport
+0922	mce-pron-0922.mp3	pron	Erinome	8993c750c3a0	1	U3-3-L07	flight
+0923	mce-pron-0923.mp3	pron	Erinome	b0fb029e3a9e	1	U3-3-L07	boarding pass
+0924	mce-pron-0924.mp3	pron	Erinome	3e3575b2c4de	1	U3-3-L07	gate
+0925	mce-pron-0925.mp3	pron	Erinome	a15800c0bf5c	1	U3-3-L07	passport
+0926	mce-pron-0926.mp3	pron	Erinome	a3a6cfeed349	1	U3-3-L07	luggage
+0927	mce-pron-0927.mp3	pron	Erinome	94c498e2f789	1	U3-3-L07	check-in desk
+0928	mce-pron-0928.mp3	pron	Erinome	893ae31fa843	1	U3-3-L07	delayed
+0929	mce-pron-0929.mp3	pron	Erinome	33642c8e71d8	1	U3-3-L08	present
+0930	mce-pron-0930.mp3	pron	Erinome	5a799865dce9	1	U3-3-L08	questions
+0931	mce-pron-0931.mp3	pron	Erinome	5be4f3a3fe43	1	U3-3-L09	include
+0932	mce-pron-0932.mp3	pron	Erinome	d80cc70c10fe	1	U3-3-L09	part
+0933	mce-pron-0933.mp3	pron	Erinome	38a84bbae56a	1	U3-3-L09	complete
+0934	mce-pron-0934.mp3	pron	Erinome	0381a73bd5b4	1	U3-4-L01	first half
+0935	mce-pron-0935.mp3	pron	Erinome	c9f66b2a76b5	1	U3-4-L01	second half
+0936	mce-pron-0936.mp3	pron	Erinome	b9cb05bd4200	1	U3-4-L01	extra time
+0937	mce-pron-0937.mp3	pron	Erinome	c979f40ecce6	1	U3-4-L01	injury time
+0938	mce-pron-0938.mp3	pron	Erinome	e2803356933d	1	U3-4-L01	full time
+0939	mce-pron-0939.mp3	pron	Erinome	4cd1647f1d83	1	U3-4-L01	kick-off
+0940	mce-pron-0940.mp3	pron	Erinome	d68934533374	1	U3-4-L01	draw
+0941	mce-pron-0941.mp3	pron	Erinome	2c8ec6ec6025	1	U3-4-L02	yellow card
+0942	mce-pron-0942.mp3	pron	Erinome	ac96dbb4aede	1	U3-4-L02	red card
+0943	mce-pron-0943.mp3	pron	Erinome	b254308a6728	1	U3-4-L03	faster
+0944	mce-pron-0944.mp3	pron	Erinome	0cb1a3e217eb	1	U3-4-L03	stronger
+0945	mce-pron-0945.mp3	pron	Erinome	ce29924ec33f	1	U3-4-L03	more than
+0946	mce-pron-0946.mp3	pron	Erinome	96645e7a3a0b	1	U3-4-L03	less than
+0947	mce-pron-0947.mp3	pron	Erinome	766a2a6368dc	1	U3-4-L03	the same as
+0948	mce-pron-0948.mp3	pron	Erinome	a93c64be38e1	1	U3-4-L04	shots
+0949	mce-pron-0949.mp3	pron	Erinome	85fe2a5ce2f9	1	U3-4-L04	shots on target
+0950	mce-pron-0950.mp3	pron	Erinome	ca232d51bc06	1	U3-4-L04	pass accuracy
+0951	mce-pron-0951.mp3	pron	Erinome	b9388c9f0002	1	U3-4-L04	duels won
+0952	mce-pron-0952.mp3	pron	Erinome	25a71447d305	1	U3-4-L04	percent
+0953	mce-pron-0953.mp3	pron	Erinome	7e385fa78e86	1	U3-4-L04	statistics
+0954	mce-pron-0954.mp3	pron	Erinome	1cfa80c20858	1	U3-4-L05	analyze
+0955	mce-pron-0955.mp3	pron	Erinome	b632b4b32331	1	U3-4-L05	chance
+0956	mce-pron-0956.mp3	pron	Erinome	eebca8b687c2	1	U3-4-L06	will
+0957	mce-pron-0957.mp3	pron	Erinome	32ced2aea829	1	U3-4-L06	going to
+0958	mce-pron-0958.mp3	pron	Erinome	16214ee9135c	1	U3-4-L06	plan to
+0959	mce-pron-0959.mp3	pron	Erinome	6dbe65692e45	1	U3-4-L06	probably
+0960	mce-pron-0960.mp3	pron	Erinome	4b8c5b6e97bf	1	U3-4-L07	I'd like to
+0961	mce-pron-0961.mp3	pron	Erinome	04fe13c484d1	1	U3-4-L07	ask about
+0962	mce-pron-0962.mp3	pron	Erinome	dca46356b4c4	1	U3-4-L07	visit
+0963	mce-pron-0963.mp3	pron	Erinome	e630c5a91613	1	U3-4-L08	commentary
+0964	mce-pron-0964.mp3	pron	Erinome	b630b7b270cf	1	U3-4-L08	plays it wide
+0965	mce-pron-0965.mp3	pron	Erinome	399ff351dbbe	1	U3-4-L08	shoots
+0966	mce-pron-0966.mp3	pron	Erinome	949828810075	1	U3-4-L08	saves
+0967	mce-pron-0967.mp3	pron	Erinome	c7af200da247	1	U3-4-L08	scores
+0968	mce-pron-0968.mp3	pron	Erinome	33739771aa37	1	U3-4-L08	crowd
+0969	mce-pron-0969.mp3	pron	Erinome	c133329f847b	1	U3-4-L09	turning point
+0970	mce-pron-0970.mp3	pron	Erinome	53865f9ce53f	1	U3-4-L09	man of the match
+0971	mce-pron-0971.mp3	pron	Erinome	c07bfc4e751e	1	U3-4-L09	coach said
+0972	mce-pron-0972.mp3	pron	Erinome	06a8177e3527	1	U3-5-L01	Good evening
+0973	mce-pron-0973.mp3	pron	Erinome	24fb04ab8ae0	1	U3-5-L01	Mr
+0974	mce-pron-0974.mp3	pron	Erinome	5d61f21d3bbb	1	U3-5-L01	nice to see you
+0975	mce-pron-0975.mp3	pron	Erinome	6219c25fb14c	1	U3-5-L01	thanks for coming
+0976	mce-pron-0976.mp3	pron	Erinome	cda2b2dfdbec	1	U3-5-L01	talk about
+0977	mce-pron-0977.mp3	pron	Erinome	7e0bf06b3301	1	U3-5-L02	work on
+0978	mce-pron-0978.mp3	pron	Erinome	6e7954b62e9c	1	U3-5-L03	Could you
+0979	mce-pron-0979.mp3	pron	Erinome	ab34aa81a24a	1	U3-5-L03	Would you mind
+0980	mce-pron-0980.mp3	pron	Erinome	183effa60965	1	U3-5-L03	I'm sorry about
+0981	mce-pron-0981.mp3	pron	Erinome	c99fc93de454	1	U3-5-L03	apologize
+0982	mce-pron-0982.mp3	pron	Erinome	30cb05eda432	1	U3-5-L03	won't happen again
+0983	mce-pron-0983.mp3	pron	Erinome	38b4dbd0214e	1	U3-5-L03	no problem
+0984	mce-pron-0984.mp3	pron	Erinome	5bac93e6fcc9	1	U3-5-L04	meeting
+0985	mce-pron-0985.mp3	pron	Erinome	cf7f758297aa	1	U3-5-L04	doing well
+0986	mce-pron-0986.mp3	pron	Erinome	95e06d6cfbc3	1	U3-5-L04	working on
+0987	mce-pron-0987.mp3	pron	Erinome	a86e88afd707	1	U3-5-L05	Is he improving?
+0988	mce-pron-0988.mp3	pron	Erinome	aab0e2269c97	1	U3-5-L05	Will he play?
+0989	mce-pron-0989.mp3	pron	Erinome	643e4e42b151	1	U3-5-L05	How can I help?
+0990	mce-pron-0990.mp3	pron	Erinome	61470bb7f389	1	U3-5-L05	I think
+0991	mce-pron-0991.mp3	pron	Erinome	aa34b1cc5983	1	U3-5-L05	at home
+0992	mce-pron-0992.mp3	pron	Erinome	a4c3b33dff17	1	U3-5-L06	complaint
+0993	mce-pron-0993.mp3	pron	Erinome	d47c787ed6ad	1	U3-5-L06	suggest
+0994	mce-pron-0994.mp3	pron	Erinome	e9980a97a975	1	U3-5-L06	change the time
+0995	mce-pron-0995.mp3	pron	Erinome	bde1e37ad370	1	U3-5-L06	sorry for
+0996	mce-pron-0996.mp3	pron	Erinome	50459bfcf708	1	U3-5-L06	solve
+0997	mce-pron-0997.mp3	pron	Erinome	3a0d04eed266	1	U3-5-L06	as soon as possible
+0998	mce-pron-0998.mp3	pron	Erinome	b61c6e7feace	1	U3-5-L07	parent
+0999	mce-pron-0999.mp3	pron	Erinome	daa0e8b77da9	1	U3-5-L07	point
+1000	mce-pron-1000.mp3	pron	Erinome	fe95c534b216	1	U3-5-L07	agree
+1001	mce-pron-1001.mp3	pron	Erinome	50404d27184d	1	U3-5-L07	next month
+1002	mce-pron-1002.mp3	pron	Erinome	2c9d815d3920	1	U3-5-L08	this month
+1003	mce-pron-1003.mp3	pron	Erinome	0537433fe8f1	1	U3-5-L08	keep going
+1004	mce-pron-1004.mp3	pron	Erinome	38979bf0fe17	1	U3-5-L09	also
+1005	mce-pron-1005.mp3	pron	Erinome	5a036cc35bec	1	U3-5-L09	in my opinion
+1006	mce-pron-1006.mp3	pron	Erinome	3353c64a3cfd	1	U3-5-L09	for example
+1007	mce-pron-1007.mp3	pron	Erinome	3db3a8048557	1	U3-6-L02	every game
+1008	mce-pron-1008.mp3	pron	Erinome	0156a913d583	1	U3-6-L02	already
+1009	mce-pron-1009.mp3	pron	Erinome	7d83142c745c	1	U3-6-L03	patient
+1010	mce-pron-1010.mp3	pron	Erinome	f2298d957267	1	U3-6-L03	according to
+1011	mce-pron-1011.mp3	pron	Erinome	c12e6d95aa2e	1	U3-6-L03	main idea
+1012	mce-pron-1012.mp3	pron	Erinome	9057cf218dab	1	U3-6-L04	pass and move
+1013	mce-pron-1013.mp3	pron	Erinome	c7c95c9be13e	1	U3-6-L05	On Monday
+1014	mce-pron-1014.mp3	pron	Erinome	821183f167be	1	U3-6-L05	we had
+1015	mce-pron-1015.mp3	pron	Erinome	bdc68ba31fb2	1	U3-6-L06	everyone in
+1016	mce-pron-1016.mp3	pron	Erinome	4feb6afb82f9	1	U3-6-L06	two groups
+1017	mce-pron-1017.mp3	pron	Erinome	de7be32b56ea	1	U3-6-L07	explain to
+1018	mce-pron-1018.mp3	pron	Erinome	21879f5df407	1	U3-6-L07	for two years
+1019	mce-pron-1019.mp3	pron	Erinome	3aeec66677e6	1	U3-6-L07	didn't go
+1020	mce-pron-1020.mp3	pron	Erinome	3030a13b137a	1	U3-6-L08	run a session
+1021	mce-pron-1021.mp3	pron	Erinome	5842b914717d	1	U3-6-L08	evaluate
+1022	mce-pron-1022.mp3	pron	Erinome	5aefe10c8353	1	U3-6-L09	reading
+1023	mce-pron-1023.mp3	pron	Erinome	6f247a643944	1	U3-6-L09	listening
+1024	mce-pron-1024.mp3	pron	Erinome	f65c86621381	1	U3-6-L09	writing
+1025	mce-pron-1025.mp3	pron	Erinome	a79fface162b	1	U3-6-L09	speaking
+1026	mce-pron-1026.mp3	pron	Erinome	05387a88f559	1	U3-6-L10	continue
+1027	mce-pron-1027.mp3	pron	Erinome	b866b08ab349	1	U3-6-L10	future
+1028	mce-pron-1028.mp3	pron	Erinome	58050bdb20eb	1	U4-1-L01	have coached
+1029	mce-pron-1029.mp3	pron	Erinome	b6a302d21477	1	U4-1-L01	yet
+1030	mce-pron-1030.mp3	pron	Erinome	6536580cfaac	1	U4-1-L01	ever
+1031	mce-pron-1031.mp3	pron	Erinome	dcc0641106d1	1	U4-1-L02	has been training
+1032	mce-pron-1032.mp3	pron	Erinome	6d420fa4c4ff	1	U4-1-L02	has been complaining
+1033	mce-pron-1033.mp3	pron	Erinome	00931d5561a1	1	U4-1-L02	since January
+1034	mce-pron-1034.mp3	pron	Erinome	01396e37b188	1	U4-1-L02	all week
+1035	mce-pron-1035.mp3	pron	Erinome	97c3a2843266	1	U4-1-L02	lately
+1036	mce-pron-1036.mp3	pron	Erinome	dc4aab084370	1	U4-1-L02	recently
+1037	mce-pron-1037.mp3	pron	Erinome	015529576fa3	1	U4-1-L03	if
+1038	mce-pron-1038.mp3	pron	Erinome	e6faf1fcfd28	1	U4-1-L03	will improve
+1039	mce-pron-1039.mp3	pron	Erinome	551220ef8478	1	U4-1-L03	unless
+1040	mce-pron-1040.mp3	pron	Erinome	1927bfab977c	1	U4-1-L03	if not
+1041	mce-pron-1041.mp3	pron	Erinome	6240bd9689ce	1	U4-1-L03	as long as
+1042	mce-pron-1042.mp3	pron	Erinome	a6545c0449d8	1	U4-1-L04	was cancelled
+1043	mce-pron-1043.mp3	pron	Erinome	acd1c51c963e	1	U4-1-L04	was postponed
+1044	mce-pron-1044.mp3	pron	Erinome	af1dc9a3fad8	1	U4-1-L04	is organized
+1045	mce-pron-1045.mp3	pron	Erinome	be740716a7d1	1	U4-1-L04	was injured
+1046	mce-pron-1046.mp3	pron	Erinome	a932366b33f3	1	U4-1-L04	were selected
+1047	mce-pron-1047.mp3	pron	Erinome	f6beb98aecd0	1	U4-1-L04	by
+1048	mce-pron-1048.mp3	pron	Erinome	b4efe13e4c6c	1	U4-1-L05	although
+1049	mce-pron-1049.mp3	pron	Erinome	00f0f70acffe	1	U4-1-L05	however
+1050	mce-pron-1050.mp3	pron	Erinome	d3288330a8cf	1	U4-1-L05	therefore
+1051	mce-pron-1051.mp3	pron	Erinome	7558d1ee69a5	1	U4-1-L05	in addition
+1052	mce-pron-1052.mp3	pron	Erinome	b68b8babde35	1	U4-1-L06	article
+1053	mce-pron-1053.mp3	pron	Erinome	6ecf492cf9a1	1	U4-1-L06	according to the article
+1054	mce-pron-1054.mp3	pron	Erinome	b7bf8001da91	1	U4-1-L06	key point
+1055	mce-pron-1055.mp3	pron	Erinome	cdf0ccc91017	1	U4-1-L06	evidence
+1056	mce-pron-1056.mp3	pron	Erinome	656e21c62e20	1	U4-1-L06	claim
+1057	mce-pron-1057.mp3	pron	Erinome	8688a7931711	1	U4-1-L06	summary
+1058	mce-pron-1058.mp3	pron	Erinome	dab14522ec7b	1	U4-1-L07	weekly report
+1059	mce-pron-1059.mp3	pron	Erinome	9b8d3085dbd0	1	U4-1-L07	this week
+1060	mce-pron-1060.mp3	pron	Erinome	5e5fbd97bc60	1	U4-1-L07	issue
+1061	mce-pron-1061.mp3	pron	Erinome	c876838fb1a1	1	U4-1-L07	next steps
+1062	mce-pron-1062.mp3	pron	Erinome	9487647c3730	1	U4-1-L07	attach
+1063	mce-pron-1063.mp3	pron	Erinome	34b560151931	1	U4-1-L08	landlord
+1064	mce-pron-1064.mp3	pron	Erinome	9ac042536e69	1	U4-1-L08	rent
+1065	mce-pron-1065.mp3	pron	Erinome	3fd51fc2b0a6	1	U4-1-L08	heating
+1066	mce-pron-1066.mp3	pron	Erinome	148b4d7ede9b	1	U4-1-L08	repair
+1067	mce-pron-1067.mp3	pron	Erinome	f4eb6116584e	1	U4-1-L08	leak
+1068	mce-pron-1068.mp3	pron	Erinome	3ebf297bdb5a	1	U4-1-L08	deposit
+1069	mce-pron-1069.mp3	pron	Erinome	3ce3ba08bc84	1	U4-1-L08	contract
+1070	mce-pron-1070.mp3	pron	Erinome	516bdb8f24cb	1	U4-1-L08	notice
+1071	mce-pron-1071.mp3	pron	Erinome	d2418c6dea8d	1	U4-1-L09	podcast
+1072	mce-pron-1072.mp3	pron	Erinome	2f1c1e735523	1	U4-1-L09	episode
+1073	mce-pron-1073.mp3	pron	Erinome	08ec9237756e	1	U4-1-L09	host
+1074	mce-pron-1074.mp3	pron	Erinome	361a43316571	1	U4-1-L09	guest
+1075	mce-pron-1075.mp3	pron	Erinome	083447001d6e	1	U4-1-L09	recommendation
+1076	mce-pron-1076.mp3	pron	Erinome	78dffa1bf722	1	U4-2-L01	split center-backs
+1077	mce-pron-1077.mp3	pron	Erinome	c8baf9018f8d	1	U4-2-L01	pivot
+1078	mce-pron-1078.mp3	pron	Erinome	2a1033d62e59	1	U4-2-L01	third man run
+1079	mce-pron-1079.mp3	pron	Erinome	54ab39c29a9c	1	U4-2-L01	line-breaking pass
+1080	mce-pron-1080.mp3	pron	Erinome	2bdc37e8b6f5	1	U4-2-L01	progress the ball
+1081	mce-pron-1081.mp3	pron	Erinome	8d488fe2be7d	1	U4-2-L01	outlet
+1082	mce-pron-1082.mp3	pron	Erinome	d5d8c59dec0f	1	U4-2-L01	press-resistant
+1083	mce-pron-1083.mp3	pron	Erinome	9bc46148ebb9	1	U4-2-L02	first line
+1084	mce-pron-1084.mp3	pron	Erinome	16698e5c419a	1	U4-2-L02	second line
+1085	mce-pron-1085.mp3	pron	Erinome	95358832965b	1	U4-2-L02	trigger
+1086	mce-pron-1086.mp3	pron	Erinome	32fbdbbe434e	1	U4-2-L02	trap
+1087	mce-pron-1087.mp3	pron	Erinome	9317dfc169e6	1	U4-2-L02	touchline
+1088	mce-pron-1088.mp3	pron	Erinome	69a0bac25e60	1	U4-2-L02	cover behind
+1089	mce-pron-1089.mp3	pron	Erinome	9f77084bce83	1	U4-2-L02	screen
+1090	mce-pron-1090.mp3	pron	Erinome	913797239e39	1	U4-2-L03	pressing
+1091	mce-pron-1091.mp3	pron	Erinome	0314279d4a46	1	U4-2-L03	coverage
+1092	mce-pron-1092.mp3	pron	Erinome	b25190c22f42	1	U4-2-L03	compactness
+1093	mce-pron-1093.mp3	pron	Erinome	f0521e4f4e7e	1	U4-2-L03	decision-making
+1094	mce-pron-1094.mp3	pron	Erinome	4ca180a0cb8d	1	U4-2-L03	effectiveness
+1095	mce-pron-1095.mp3	pron	Erinome	c74c757b100b	1	U4-2-L04	principle
+1096	mce-pron-1096.mp3	pron	Erinome	c75757e18bd2	1	U4-2-L04	common mistake
+1097	mce-pron-1097.mp3	pron	Erinome	a6b5119b7f19	1	U4-2-L04	measure
+1098	mce-pron-1098.mp3	pron	Erinome	9e6891348b10	1	U4-2-L04	in conclusion
+1099	mce-pron-1099.mp3	pron	Erinome	f810f286cb1c	1	U4-2-L05	man on
+1100	mce-pron-1100.mp3	pron	Erinome	921cc243659c	1	U4-2-L05	tight
+1101	mce-pron-1101.mp3	pron	Erinome	73094a665713	1	U4-2-L06	opponent
+1102	mce-pron-1102.mp3	pron	Erinome	1cff3256b4a9	1	U4-2-L06	pattern
+1103	mce-pron-1103.mp3	pron	Erinome	ce4d6c9264e9	1	U4-2-L06	key player
+1104	mce-pron-1104.mp3	pron	Erinome	3affc6fa7366	1	U4-2-L06	exploit
+1105	mce-pron-1105.mp3	pron	Erinome	75328837845f	1	U4-2-L06	space behind
+1106	mce-pron-1106.mp3	pron	Erinome	cb671cdee5fb	1	U4-2-L06	report on
+1107	mce-pron-1107.mp3	pron	Erinome	d25e57f42870	1	U4-2-L07	bank account
+1108	mce-pron-1108.mp3	pron	Erinome	8f6eef659afc	1	U4-2-L07	proof of address
+1109	mce-pron-1109.mp3	pron	Erinome	4afa1f3925ca	1	U4-2-L07	statement
+1110	mce-pron-1110.mp3	pron	Erinome	e5cb5cc53bdd	1	U4-2-L07	fees
+1111	mce-pron-1111.mp3	pron	Erinome	fcbcc6ca15c6	1	U4-2-L07	debit card
+1112	mce-pron-1112.mp3	pron	Erinome	59a6c795a67d	1	U4-2-L08	press conference
+1113	mce-pron-1113.mp3	pron	Erinome	72d0d5c2fbd9	1	U4-2-L08	believe in
+1114	mce-pron-1114.mp3	pron	Erinome	61c963500681	1	U4-2-L08	journalist
+1115	mce-pron-1115.mp3	pron	Erinome	7f2f3cab46d3	1	U4-2-L09	analysis
+1116	mce-pron-1116.mp3	pron	Erinome	8ed25a362830	1	U4-2-L09	section
+1117	mce-pron-1117.mp3	pron	Erinome	06c8438a87b4	1	U4-2-L09	our plan
+1118	mce-pron-1118.mp3	pron	Erinome	f835da1edf48	1	U4-2-L09	avoid
+1119	mce-pron-1119.mp3	pron	Erinome	7476697ccbfe	1	U4-3-L01	volume
+1120	mce-pron-1120.mp3	pron	Erinome	9a42aef57fb3	1	U4-3-L01	session load
+1121	mce-pron-1121.mp3	pron	Erinome	7670bc4afcb3	1	U4-3-L01	recovery day
+1122	mce-pron-1122.mp3	pron	Erinome	7e93ff7a8639	1	U4-3-L01	taper
+1123	mce-pron-1123.mp3	pron	Erinome	88fad5d58458	1	U4-3-L01	monitor
+1124	mce-pron-1124.mp3	pron	Erinome	ca2846b8d5d0	1	U4-3-L02	RPE
+1125	mce-pron-1125.mp3	pron	Erinome	8fd6fb9d7a36	1	U4-3-L02	rate
+1126	mce-pron-1126.mp3	pron	Erinome	c0eba1eeff60	1	U4-3-L02	soreness
+1127	mce-pron-1127.mp3	pron	Erinome	736cd88e3a87	1	U4-3-L02	sleep quality
+1128	mce-pron-1128.mp3	pron	Erinome	7e988d3076ed	1	U4-3-L02	fatigue
+1129	mce-pron-1129.mp3	pron	Erinome	9ba14599b57c	1	U4-3-L02	readiness
+1130	mce-pron-1130.mp3	pron	Erinome	330c46caabc3	1	U4-3-L03	nutrition
+1131	mce-pron-1131.mp3	pron	Erinome	e85f0f9763b8	1	U4-3-L03	protein
+1132	mce-pron-1132.mp3	pron	Erinome	5da620fb4c61	1	U4-3-L03	carbohydrates
+1133	mce-pron-1133.mp3	pron	Erinome	a63d2bff26be	1	U4-3-L03	fats
+1134	mce-pron-1134.mp3	pron	Erinome	95f213a187c4	1	U4-3-L03	hydration
+1135	mce-pron-1135.mp3	pron	Erinome	740a664decf1	1	U4-3-L03	meal
+1136	mce-pron-1136.mp3	pron	Erinome	eb7a79f6e99f	1	U4-3-L03	supplement
+1137	mce-pron-1137.mp3	pron	Erinome	2d7e2153c22e	1	U4-3-L03	balanced diet
+1138	mce-pron-1138.mp3	pron	Erinome	9cd1d1868458	1	U4-3-L04	injury prevention
+1139	mce-pron-1139.mp3	pron	Erinome	6bd5d11885bf	1	U4-3-L04	screening
+1140	mce-pron-1140.mp3	pron	Erinome	30ebd8ab3d13	1	U4-3-L04	activation
+1141	mce-pron-1141.mp3	pron	Erinome	5966e9df87c3	1	U4-3-L04	load management
+1142	mce-pron-1142.mp3	pron	Erinome	d3bb5c65e68d	1	U4-3-L04	strength work
+1143	mce-pron-1143.mp3	pron	Erinome	52e0944624ad	1	U4-3-L04	risk
+1144	mce-pron-1144.mp3	pron	Erinome	680790f36320	1	U4-3-L04	prevent
+1145	mce-pron-1145.mp3	pron	Erinome	ea82f50b7143	1	U4-3-L05	weekly plan
+1146	mce-pron-1146.mp3	pron	Erinome	a01bc8d1157e	1	U4-3-L05	high load
+1147	mce-pron-1147.mp3	pron	Erinome	6acf87a9f728	1	U4-3-L05	low intensity
+1148	mce-pron-1148.mp3	pron	Erinome	501f9aa9a235	1	U4-3-L05	match day
+1149	mce-pron-1149.mp3	pron	Erinome	cae095dbc116	1	U4-3-L05	plan for
+1150	mce-pron-1150.mp3	pron	Erinome	f4a1986b2b40	1	U4-3-L06	three times
+1151	mce-pron-1151.mp3	pron	Erinome	7403faf4e72b	1	U4-3-L06	slightly
+1152	mce-pron-1152.mp3	pron	Erinome	2bdeb314b62f	1	U4-3-L06	average
+1153	mce-pron-1153.mp3	pron	Erinome	d6853c2c1c0d	1	U4-3-L06	increase
+1154	mce-pron-1154.mp3	pron	Erinome	108f35918baa	1	U4-3-L06	decrease
+1155	mce-pron-1155.mp3	pron	Erinome	002762232295	1	U4-3-L07	it hurts
+1156	mce-pron-1156.mp3	pron	Erinome	94efa8b74027	1	U4-3-L07	dull
+1157	mce-pron-1157.mp3	pron	Erinome	e19014a57590	1	U4-3-L07	prescription
+1158	mce-pron-1158.mp3	pron	Erinome	54957fa870e0	1	U4-3-L08	lecture
+1159	mce-pron-1159.mp3	pron	Erinome	462aa5dd2edc	1	U4-3-L08	sprint distance
+1160	mce-pron-1160.mp3	pron	Erinome	9083482d980b	1	U4-3-L08	warning
+1161	mce-pron-1161.mp3	pron	Erinome	feeb0c9bf27f	1	U4-3-L08	data
+1162	mce-pron-1162.mp3	pron	Erinome	cdfa27ff8949	1	U4-3-L09	session type
+1163	mce-pron-1163.mp3	pron	Erinome	c6f1023b2efe	1	U4-3-L09	endurance
+1164	mce-pron-1164.mp3	pron	Erinome	b0927dc37946	1	U4-4-L01	quadriceps
+1165	mce-pron-1165.mp3	pron	Erinome	2585c5df96d4	1	U4-4-L01	joint
+1166	mce-pron-1166.mp3	pron	Erinome	41db09794cd6	1	U4-4-L01	muscle
+1167	mce-pron-1167.mp3	pron	Erinome	2c3cd303408a	1	U4-4-L02	tear
+1168	mce-pron-1168.mp3	pron	Erinome	50685bdb51bc	1	U4-4-L02	fracture
+1169	mce-pron-1169.mp3	pron	Erinome	d6e78de34fa9	1	U4-4-L02	concussion
+1170	mce-pron-1170.mp3	pron	Erinome	413815a10e5b	1	U4-4-L02	out for
+1171	mce-pron-1171.mp3	pron	Erinome	7b0fc4423121	1	U4-4-L02	sidelined
+1172	mce-pron-1172.mp3	pron	Erinome	aa70b8b1174c	1	U4-4-L02	return in
+1173	mce-pron-1173.mp3	pron	Erinome	bb5f36107d3c	1	U4-4-L03	return to play
+1174	mce-pron-1174.mp3	pron	Erinome	11aa3c8b28d7	1	U4-4-L03	phase
+1175	mce-pron-1175.mp3	pron	Erinome	2baf5fac988c	1	U4-4-L03	light work
+1176	mce-pron-1176.mp3	pron	Erinome	216933951de4	1	U4-4-L03	change of direction
+1177	mce-pron-1177.mp3	pron	Erinome	cb87d3315dce	1	U4-4-L03	full training
+1178	mce-pron-1178.mp3	pron	Erinome	4a9847b5355a	1	U4-4-L03	clearance
+1179	mce-pron-1179.mp3	pron	Erinome	617baf684549	1	U4-4-L03	setback
+1180	mce-pron-1180.mp3	pron	Erinome	496ee6b30191	1	U4-4-L04	medical staff
+1181	mce-pron-1181.mp3	pron	Erinome	2b02833c863d	1	U4-4-L04	assess
+1182	mce-pron-1182.mp3	pron	Erinome	0d7dc4f0e140	1	U4-4-L04	treat
+1183	mce-pron-1183.mp3	pron	Erinome	cb45e673d332	1	U4-4-L04	session report
+1184	mce-pron-1184.mp3	pron	Erinome	9efabbd5b949	1	U4-4-L05	insurance
+1185	mce-pron-1185.mp3	pron	Erinome	7bcf1b51ebae	1	U4-4-L05	policy
+1186	mce-pron-1186.mp3	pron	Erinome	1a03de7b5c06	1	U4-4-L05	form
+1187	mce-pron-1187.mp3	pron	Erinome	84b6d2fc63f3	1	U4-4-L05	expiry date
+1188	mce-pron-1188.mp3	pron	Erinome	110845afcc1b	1	U4-4-L05	documents
+1189	mce-pron-1189.mp3	pron	Erinome	a90cab501711	1	U4-4-L06	grade two
+1190	mce-pron-1190.mp3	pron	Erinome	095bf2d1c64a	1	U4-4-L06	no running
+1191	mce-pron-1191.mp3	pron	Erinome	dcb1ae04c13a	1	U4-4-L06	restriction
+1192	mce-pron-1192.mp3	pron	Erinome	04a82855fbe9	1	U4-4-L07	assessed
+1193	mce-pron-1193.mp3	pron	Erinome	5175ce265c9d	1	U4-4-L07	requested
+1194	mce-pron-1194.mp3	pron	Erinome	07d69e44bcce	1	U4-4-L07	mechanism
+1195	mce-pron-1195.mp3	pron	Erinome	91590fa5e8b5	1	U4-4-L07	expected return
+1196	mce-pron-1196.mp3	pron	Erinome	4476d3d44a6f	1	U4-4-L07	signature
+1197	mce-pron-1197.mp3	pron	Erinome	17ba61cff083	1	U4-4-L08	what happened
+1198	mce-pron-1198.mp3	pron	Erinome	e72a78412d65	1	U4-4-L08	small strain
+1199	mce-pron-1199.mp3	pron	Erinome	7ba20c262141	1	U4-4-L08	assessed by
+1200	mce-pron-1200.mp3	pron	Erinome	831aaf0bb5a9	1	U4-4-L08	back in
+1201	mce-pron-1201.mp3	pron	Erinome	208c056d3f5c	1	U4-4-L08	don't worry
+1202	mce-pron-1202.mp3	pron	Erinome	e7d7345dbbcd	1	U4-4-L08	we will keep you updated
+1203	mce-pron-1203.mp3	pron	Erinome	c9a76f64d2ad	1	U4-4-L10	mid-test
+1204	mce-pron-1204.mp3	pron	Erinome	462a9926c6aa	1	U4-5-L01	agenda
+1205	mce-pron-1205.mp3	pron	Erinome	14ae5911ebb7	1	U4-5-L01	action points
+1206	mce-pron-1206.mp3	pron	Erinome	76dd20f3be97	1	U4-5-L01	chair
+1207	mce-pron-1207.mp3	pron	Erinome	4e5d004bd6f1	1	U4-5-L01	follow up
+1208	mce-pron-1208.mp3	pron	Erinome	fe5619d46afa	1	U4-5-L01	deadline
+1209	mce-pron-1209.mp3	pron	Erinome	bd50505a1815	1	U4-5-L02	Can I add something?
+1210	mce-pron-1210.mp3	pron	Erinome	bab249398a66	1	U4-5-L02	I agree with that
+1211	mce-pron-1211.mp3	pron	Erinome	1555f6994486	1	U4-5-L02	from my point of view
+1212	mce-pron-1212.mp3	pron	Erinome	4976f3917eb9	1	U4-5-L02	I see your point, but
+1213	mce-pron-1213.mp3	pron	Erinome	7bf857ea17ec	1	U4-5-L02	in my experience
+1214	mce-pron-1214.mp3	pron	Erinome	eea997e138d8	1	U4-5-L02	to sum up
+1215	mce-pron-1215.mp3	pron	Erinome	03e195d44d62	1	U4-5-L03	CV
+1216	mce-pron-1216.mp3	pron	Erinome	03ea005687a5	1	U4-5-L03	profile
+1217	mce-pron-1217.mp3	pron	Erinome	c80dba8ecf85	1	U4-5-L03	qualifications
+1218	mce-pron-1218.mp3	pron	Erinome	2b34b5ce473b	1	U4-5-L03	skills
+1219	mce-pron-1219.mp3	pron	Erinome	fe842d6a6905	1	U4-5-L03	references
+1220	mce-pron-1220.mp3	pron	Erinome	f4492ee3650f	1	U4-5-L03	coached
+1221	mce-pron-1221.mp3	pron	Erinome	310777ae470a	1	U4-5-L03	achieved
+1222	mce-pron-1222.mp3	pron	Erinome	c91477c33e16	1	U4-5-L04	Tell me about yourself
+1223	mce-pron-1223.mp3	pron	Erinome	82e8e9b9cc3a	1	U4-5-L04	Why do you want this job?
+1224	mce-pron-1224.mp3	pron	Erinome	cccd4c56f48f	1	U4-5-L04	strengths
+1225	mce-pron-1225.mp3	pron	Erinome	d17bb70388fe	1	U4-5-L04	teamwork
+1226	mce-pron-1226.mp3	pron	Erinome	f188899963c4	1	U4-5-L04	motivated
+1227	mce-pron-1227.mp3	pron	Erinome	41ff332230f0	1	U4-5-L05	That's a good question
+1228	mce-pron-1228.mp3	pron	Erinome	f31db20a7ae3	1	U4-5-L05	in my last role
+1229	mce-pron-1229.mp3	pron	Erinome	b12cbdf31ffc	1	U4-5-L05	I handled it by
+1230	mce-pron-1230.mp3	pron	Erinome	86e6a4ccfa21	1	U4-5-L05	what I learned
+1231	mce-pron-1231.mp3	pron	Erinome	f042819b1c54	1	U4-5-L05	honestly
+1232	mce-pron-1232.mp3	pron	Erinome	ad0cfd3b50d0	1	U4-5-L06	subject
+1233	mce-pron-1233.mp3	pron	Erinome	5f7405e0a00c	1	U4-5-L06	I am writing to
+1234	mce-pron-1234.mp3	pron	Erinome	9358f7121f06	1	U4-5-L06	attached
+1235	mce-pron-1235.mp3	pron	Erinome	a8fb7dee1f1e	1	U4-5-L06	looking forward
+1236	mce-pron-1236.mp3	pron	Erinome	b44b681d7098	1	U4-5-L06	best regards
+1237	mce-pron-1237.mp3	pron	Erinome	ef16ed6ed7cd	1	U4-5-L06	reply
+1238	mce-pron-1238.mp3	pron	Erinome	4dfbfba440e6	1	U4-5-L06	request
+1239	mce-pron-1239.mp3	pron	Erinome	b818295ae3f4	1	U4-5-L07	purpose of visit
+1240	mce-pron-1240.mp3	pron	Erinome	49e22a0a2ba8	1	U4-5-L07	sponsor
+1241	mce-pron-1241.mp3	pron	Erinome	74442a043d17	1	U4-5-L07	return ticket
+1242	mce-pron-1242.mp3	pron	Erinome	e090224b06b0	1	U4-5-L07	visa
+1243	mce-pron-1243.mp3	pron	Erinome	7c7626902497	1	U4-5-L07	course
+1244	mce-pron-1244.mp3	pron	Erinome	54d20becb392	1	U4-5-L08	interviewer
+1245	mce-pron-1245.mp3	pron	Erinome	cdcb4120334d	1	U4-5-L08	candidate
+1246	mce-pron-1246.mp3	pron	Erinome	7dcb25b7b539	1	U4-5-L08	example
+1247	mce-pron-1247.mp3	pron	Erinome	6ea36a3d3d02	1	U4-5-L08	start date
+1248	mce-pron-1248.mp3	pron	Erinome	aed4d7bcf1b4	1	U4-5-L09	apply for
+1249	mce-pron-1249.mp3	pron	Erinome	8f6a40047bd6	1	U4-5-L09	role
+1250	mce-pron-1250.mp3	pron	Erinome	1ce29714dfb1	1	U4-5-L09	responsible for
+1251	mce-pron-1251.mp3	pron	Erinome	4ce7e112ed02	1	U4-5-L09	achievement
+1252	mce-pron-1252.mp3	pron	Erinome	8dfb19f648a0	1	U4-5-L09	languages
+1253	mce-pron-1253.mp3	pron	Erinome	f20d1e5cb980	1	U4-6-L01	negotiate
+1254	mce-pron-1254.mp3	pron	Erinome	227943ab5c10	1	U4-6-L01	feedback
+1255	mce-pron-1255.mp3	pron	Erinome	e72fde55d04a	1	U4-6-L01	priority
+1256	mce-pron-1256.mp3	pron	Erinome	1f1ed70b7e21	1	U4-6-L02	have worked
+1257	mce-pron-1257.mp3	pron	Erinome	0c3f705649b6	1	U4-6-L02	will work
+1258	mce-pron-1258.mp3	pron	Erinome	becaf790489c	1	U4-6-L03	regulation
+1259	mce-pron-1259.mp3	pron	Erinome	cfa226ec94c9	1	U4-6-L03	registered
+1260	mce-pron-1260.mp3	pron	Erinome	95ef9a224fd7	1	U4-6-L03	substitute
+1261	mce-pron-1261.mp3	pron	Erinome	b6f26dc242d8	1	U4-6-L03	fine
+1262	mce-pron-1262.mp3	pron	Erinome	24f480438f52	1	U4-6-L03	failure to
+1263	mce-pron-1263.mp3	pron	Erinome	f83cd8e5e9d2	1	U4-6-L03	may
+1264	mce-pron-1264.mp3	pron	Erinome	935b24dcbf6d	1	U4-6-L03	shall
+1265	mce-pron-1265.mp3	pron	Erinome	52b00b7b8a92	1	U4-6-L04	first item
+1266	mce-pron-1266.mp3	pron	Erinome	8905a1096196	1	U4-6-L04	assign
+1267	mce-pron-1267.mp3	pron	Erinome	a01317cd6068	1	U4-6-L04	any other business
+1268	mce-pron-1268.mp3	pron	Erinome	b53680439f2f	1	U4-6-L05	let's start
+1269	mce-pron-1269.mp3	pron	Erinome	4fcf4a490df6	1	U4-6-L05	next item
+1270	mce-pron-1270.mp3	pron	Erinome	80b748cf5734	1	U4-6-L05	who takes this action?
+1271	mce-pron-1271.mp3	pron	Erinome	d0d1c8070df7	1	U4-6-L05	thank you all
+1272	mce-pron-1272.mp3	pron	Erinome	93c1b9d3e901	1	U4-6-L05	we are done
+1273	mce-pron-1273.mp3	pron	Erinome	7915b2805ed5	1	U4-6-L06	gone
+1274	mce-pron-1274.mp3	pron	Erinome	d29cdf8f5db7	1	U4-6-L06	information
+1275	mce-pron-1275.mp3	pron	Erinome	43bdb259b7ed	1	U4-6-L06	advice
+1276	mce-pron-1276.mp3	pron	Erinome	3ad9960fe9be	1	U4-6-L07	summarize
+1277	mce-pron-1277.mp3	pron	Erinome	fa2bd2767e8a	1	U4-6-L09	debate
+1278	mce-pron-1278.mp3	pron	Erinome	3c8d5adde9c8	1	U4-6-L09	argue
+1279	mce-pron-1279.mp3	pron	Erinome	09c3efa215e5	1	U4-6-L09	complex
+1280	mce-pron-1280.mp3	pron	Erinome	6b5d3af66627	1	U4-6-L09	professional
+1281	mce-pron-1281.mp3	pron	Erinome	b9035bc4629d	1	U4-6-L10	error
+1282	mce-pron-1282.mp3	pron	Erinome	d04c56f295e4	1	U4-6-L10	main
+1283	mce-pron-1283.mp3	pron	Erinome	1c2d005e688e	1	U5-1-L01	I believe in you
+1284	mce-pron-1284.mp3	pron	Erinome	f9c62371de22	1	U5-1-L01	you are improving
+1285	mce-pron-1285.mp3	pron	Erinome	8c7ed05a4dc2	1	U5-1-L01	specific praise
+1286	mce-pron-1286.mp3	pron	Erinome	edd1c79813dc	1	U5-1-L01	confidence
+1287	mce-pron-1287.mp3	pron	Erinome	9bac25138478	1	U5-1-L01	encourage
+1288	mce-pron-1288.mp3	pron	Erinome	ac4b4b6b64f4	1	U5-1-L01	body language
+1289	mce-pron-1289.mp3	pron	Erinome	f8093767f5e9	1	U5-1-L02	the impact is
+1290	mce-pron-1290.mp3	pron	Erinome	83d3507b4fb8	1	U5-1-L02	I need you to
+1291	mce-pron-1291.mp3	pron	Erinome	d440806ba276	1	U5-1-L02	alternative
+1292	mce-pron-1292.mp3	pron	Erinome	8dfee46381eb	1	U5-1-L02	accountability
+1293	mce-pron-1293.mp3	pron	Erinome	a3f552e46ee8	1	U5-1-L02	honest
+1294	mce-pron-1294.mp3	pron	Erinome	fda99063b6d3	1	U5-1-L02	private
+1295	mce-pron-1295.mp3	pron	Erinome	aa0f2f684308	1	U5-1-L03	captain
+1296	mce-pron-1296.mp3	pron	Erinome	9b4450178f88	1	U5-1-L03	leadership
+1297	mce-pron-1297.mp3	pron	Erinome	10a5a8c8dc60	1	U5-1-L03	responsibility
+1298	mce-pron-1298.mp3	pron	Erinome	7de09d51a53c	1	U5-1-L03	set an example
+1299	mce-pron-1299.mp3	pron	Erinome	dcdc0e8b28b7	1	U5-1-L03	standards
+1300	mce-pron-1300.mp3	pron	Erinome	b18c0fe6d7e4	1	U5-1-L03	trust
+1301	mce-pron-1301.mp3	pron	Erinome	ca9e2abbc883	1	U5-1-L03	lead by example
+1302	mce-pron-1302.mp3	pron	Erinome	0e6599bedceb	1	U5-1-L03	respect
+1303	mce-pron-1303.mp3	pron	Erinome	aa3539432b2e	1	U5-1-L04	behavior
+1304	mce-pron-1304.mp3	pron	Erinome	d77571c09154	1	U5-1-L04	discipline
+1305	mce-pron-1305.mp3	pron	Erinome	4e94d269b57e	1	U5-1-L04	consequence
+1306	mce-pron-1306.mp3	pron	Erinome	aa0d44d9328b	1	U5-1-L04	sit out
+1307	mce-pron-1307.mp3	pron	Erinome	dbfd4e94ae94	1	U5-1-L04	consistent
+1308	mce-pron-1308.mp3	pron	Erinome	4a909ddeae7e	1	U5-1-L04	calm
+1309	mce-pron-1309.mp3	pron	Erinome	eedb0c90b1b5	1	U5-1-L04	reset
+1310	mce-pron-1310.mp3	pron	Erinome	f864e0cfe1a9	1	U5-1-L05	one-to-one
+1311	mce-pron-1311.mp3	pron	Erinome	29a55d53f783	1	U5-1-L05	how do you feel
+1312	mce-pron-1312.mp3	pron	Erinome	89e3641f520b	1	U5-1-L05	what do you think
+1313	mce-pron-1313.mp3	pron	Erinome	2c3fa0350ed0	1	U5-1-L05	agree on
+1314	mce-pron-1314.mp3	pron	Erinome	c411b4591e0c	1	U5-1-L06	conflict
+1315	mce-pron-1315.mp3	pron	Erinome	40c31516e61a	1	U5-1-L06	misunderstanding
+1316	mce-pron-1316.mp3	pron	Erinome	fd19a767c83d	1	U5-1-L06	common ground
+1317	mce-pron-1317.mp3	pron	Erinome	de4dae04a433	1	U5-1-L06	agreement
+1318	mce-pron-1318.mp3	pron	Erinome	d28905087005	1	U5-1-L06	escalate
+1319	mce-pron-1319.mp3	pron	Erinome	94da644c67bb	1	U5-1-L07	anxiety
+1320	mce-pron-1320.mp3	pron	Erinome	9992f8610d14	1	U5-1-L07	self-talk
+1321	mce-pron-1321.mp3	pron	Erinome	f408dd74208d	1	U5-1-L07	focus
+1322	mce-pron-1322.mp3	pron	Erinome	0b06e973e826	1	U5-1-L07	resilience
+1323	mce-pron-1323.mp3	pron	Erinome	a8d4e0312bd9	1	U5-1-L08	individual development plan
+1324	mce-pron-1324.mp3	pron	Erinome	2b5b2e1ec9f7	1	U5-1-L08	currently
+1325	mce-pron-1325.mp3	pron	Erinome	cb196907cefa	1	U5-1-L08	will work on
+1326	mce-pron-1326.mp3	pron	Erinome	3970cb15c53b	1	U5-1-L08	measured by
+1327	mce-pron-1327.mp3	pron	Erinome	3a5d440423ad	1	U5-1-L08	timeline
+1328	mce-pron-1328.mp3	pron	Erinome	cdec27e4ad47	1	U5-1-L09	I hear you
+1329	mce-pron-1329.mp3	pron	Erinome	7d8064c0e0c4	1	U5-1-L09	the reason is
+1330	mce-pron-1330.mp3	pron	Erinome	2d2a3e2c54c8	1	U5-1-L09	if you do this
+1331	mce-pron-1331.mp3	pron	Erinome	550aac934f99	1	U5-1-L09	benefit
+1332	mce-pron-1332.mp3	pron	Erinome	0e42a1b23e7f	1	U5-1-L09	convince
+1333	mce-pron-1333.mp3	pron	Erinome	65ff7ca6245d	1	U5-1-L09	agree to
+1334	mce-pron-1334.mp3	pron	Erinome	1b09cecc9ff4	1	U5-2-L01	physical
+1335	mce-pron-1335.mp3	pron	Erinome	15abe661ab4a	1	U5-2-L01	mental
+1336	mce-pron-1336.mp3	pron	Erinome	86e7afdc4ee9	1	U5-2-L01	criterion
+1337	mce-pron-1337.mp3	pron	Erinome	398669c5b043	1	U5-2-L01	area to improve
+1338	mce-pron-1338.mp3	pron	Erinome	9228776effdd	1	U5-2-L02	scale
+1339	mce-pron-1339.mp3	pron	Erinome	3166ffbf1e49	1	U5-2-L02	consistently
+1340	mce-pron-1340.mp3	pron	Erinome	18e46e11615e	1	U5-2-L02	occasionally
+1341	mce-pron-1341.mp3	pron	Erinome	f5110dccd186	1	U5-2-L02	under pressure
+1342	mce-pron-1342.mp3	pron	Erinome	640a4839c622	1	U5-2-L02	without support
+1343	mce-pron-1343.mp3	pron	Erinome	2514b5516a1c	1	U5-2-L02	reliable
+1344	mce-pron-1344.mp3	pron	Erinome	f7b4ef45eaf7	1	U5-2-L02	inconsistent
+1345	mce-pron-1345.mp3	pron	Erinome	9dfa2da8bc5d	1	U5-2-L03	conclusion
+1346	mce-pron-1346.mp3	pron	Erinome	bbf236d1aeed	1	U5-2-L04	whereas
+1347	mce-pron-1347.mp3	pron	Erinome	322e0cad36cf	1	U5-2-L04	compared with
+1348	mce-pron-1348.mp3	pron	Erinome	c71c68ab3a0f	1	U5-2-L04	slightly better
+1349	mce-pron-1349.mp3	pron	Erinome	46f24540b1df	1	U5-2-L04	less effective
+1350	mce-pron-1350.mp3	pron	Erinome	14ef021ea10d	1	U5-2-L04	similar
+1351	mce-pron-1351.mp3	pron	Erinome	93cb3e7793b6	1	U5-2-L04	difference
+1352	mce-pron-1352.mp3	pron	Erinome	a708ef43b78b	1	U5-2-L05	impact
+1353	mce-pron-1353.mp3	pron	Erinome	655230b4390f	1	U5-2-L05	affects
+1354	mce-pron-1354.mp3	pron	Erinome	224a5bc98643	1	U5-2-L05	realistic
+1355	mce-pron-1355.mp3	pron	Erinome	7874d45b090d	1	U5-2-L05	short-term
+1356	mce-pron-1356.mp3	pron	Erinome	85a0fe87d4a1	1	U5-2-L05	long-term
+1357	mce-pron-1357.mp3	pron	Erinome	a1d74dfcd404	1	U5-2-L05	order of importance
+1358	mce-pron-1358.mp3	pron	Erinome	29a2d76f2d97	1	U5-2-L06	admin
+1359	mce-pron-1359.mp3	pron	Erinome	1272a755c405	1	U5-2-L06	registration
+1360	mce-pron-1360.mp3	pron	Erinome	90beace8cfa0	1	U5-2-L06	incomplete
+1361	mce-pron-1361.mp3	pron	Erinome	a968591b30bb	1	U5-2-L06	urgent
+1362	mce-pron-1362.mp3	pron	Erinome	6ba6f8ed2444	1	U5-2-L06	process
+1363	mce-pron-1363.mp3	pron	Erinome	371f569a6484	1	U5-2-L07	appraisal
+1364	mce-pron-1364.mp3	pron	Erinome	71a694428f57	1	U5-2-L07	awareness
+1365	mce-pron-1365.mp3	pron	Erinome	fa5736a42f4a	1	U5-2-L07	promote
+1366	mce-pron-1366.mp3	pron	Erinome	fb9a2349dabd	1	U5-2-L07	condition
+1367	mce-pron-1367.mp3	pron	Erinome	e932011ab492	1	U5-2-L08	paragraph
+1368	mce-pron-1368.mp3	pron	Erinome	82934b42bc90	1	U5-2-L08	performance
+1369	mce-pron-1369.mp3	pron	Erinome	aada44a656ca	1	U5-2-L08	potential
+1370	mce-pron-1370.mp3	pron	Erinome	d90953258400	1	U5-2-L08	develop
+1371	mce-pron-1371.mp3	pron	Erinome	93112be0a618	1	U5-2-L08	assessment period
+1372	mce-pron-1372.mp3	pron	Erinome	bb7b09753e3b	1	U5-2-L10	practical
+1373	mce-pron-1373.mp3	pron	Erinome	6725a32f7379	1	U5-2-L10	observe
+1374	mce-pron-1374.mp3	pron	Erinome	a07cd59c93e4	1	U5-2-L10	note down
+1375	mce-pron-1375.mp3	pron	Erinome	e9ea90758020	1	U5-2-L10	justify
+1376	mce-pron-1376.mp3	pron	Erinome	fafa29c3fb14	1	U5-2-L10	fair
+1377	mce-pron-1377.mp3	pron	Erinome	bb704a38c6dd	1	U5-3-L01	expected goals (xG)
+1378	mce-pron-1378.mp3	pron	Erinome	f75e28832843	1	U5-3-L01	PPDA
+1379	mce-pron-1379.mp3	pron	Erinome	ab0cd6ee9567	1	U5-3-L01	progressive passes
+1380	mce-pron-1380.mp3	pron	Erinome	052fe5526171	1	U5-3-L01	metric
+1381	mce-pron-1381.mp3	pron	Erinome	0020d1ae6194	1	U5-3-L01	sample
+1382	mce-pron-1382.mp3	pron	Erinome	85c5b5d3d886	1	U5-3-L01	context
+1383	mce-pron-1383.mp3	pron	Erinome	74047fb5fc66	1	U5-3-L02	phases
+1384	mce-pron-1384.mp3	pron	Erinome	a769f75750bb	1	U5-3-L02	key metrics
+1385	mce-pron-1385.mp3	pron	Erinome	ebb9d1ac8d39	1	U5-3-L02	individual notes
+1386	mce-pron-1386.mp3	pron	Erinome	ed09c9a2ee3c	1	U5-3-L02	highlight
+1387	mce-pron-1387.mp3	pron	Erinome	3796084d59bf	1	U5-3-L02	finding
+1388	mce-pron-1388.mp3	pron	Erinome	b16a3d9325ac	1	U5-3-L03	clip
+1389	mce-pron-1389.mp3	pron	Erinome	24684ffc9dcc	1	U5-3-L03	half-space
+1390	mce-pron-1390.mp3	pron	Erinome	979af8605b1a	1	U5-3-L03	steps up
+1391	mce-pron-1391.mp3	pron	Erinome	7faaba570c07	1	U5-3-L03	when the ball travels
+1392	mce-pron-1392.mp3	pron	Erinome	da18c0a28fec	1	U5-3-L04	interpret
+1393	mce-pron-1393.mp3	pron	Erinome	174e9d136f9a	1	U5-3-L04	add
+1394	mce-pron-1394.mp3	pron	Erinome	583a1a3633c3	1	U5-3-L04	reduce
+1395	mce-pron-1395.mp3	pron	Erinome	04054cf91cda	1	U5-3-L04	concede
+1396	mce-pron-1396.mp3	pron	Erinome	5a43bcd76bda	1	U5-3-L04	measure the effect
+1397	mce-pron-1397.mp3	pron	Erinome	bbfdb8c21eee	1	U5-3-L05	let's look at
+1398	mce-pron-1398.mp3	pron	Erinome	31cc50c87c65	1	U5-3-L05	this shows
+1399	mce-pron-1399.mp3	pron	Erinome	12c7f9a9e5ba	1	U5-3-L06	quote
+1400	mce-pron-1400.mp3	pron	Erinome	1e27bd56089c	1	U5-3-L06	package
+1401	mce-pron-1401.mp3	pron	Erinome	56371a78e5ca	1	U5-3-L06	subscription
+1402	mce-pron-1402.mp3	pron	Erinome	d6cca0a5dc74	1	U5-3-L06	trial
+1403	mce-pron-1403.mp3	pron	Erinome	8a0295a5673a	1	U5-3-L06	terms
+1404	mce-pron-1404.mp3	pron	Erinome	3822d9dd46c9	1	U5-3-L06	discount
+1405	mce-pron-1405.mp3	pron	Erinome	fc4d55154003	1	U5-3-L07	analyst
+1406	mce-pron-1406.mp3	pron	Erinome	569b0eeec70d	1	U5-3-L07	changed the game
+1407	mce-pron-1407.mp3	pron	Erinome	561374917ca1	1	U5-3-L07	for sixty minutes
+1408	mce-pron-1408.mp3	pron	Erinome	555aac4cff21	1	U5-3-L08	in possession
+1409	mce-pron-1409.mp3	pron	Erinome	413bfffb3460	1	U5-3-L08	out of possession
+1410	mce-pron-1410.mp3	pron	Erinome	e681cb6e04f7	1	U5-3-L10	as you can see
+1411	mce-pron-1411.mp3	pron	Erinome	c96317aa5d03	1	U5-3-L10	this leads to
+1412	mce-pron-1412.mp3	pron	Erinome	af478e9d78c5	1	U5-3-L10	in summary
+1413	mce-pron-1413.mp3	pron	Erinome	150b59818500	1	U5-3-L10	slide
+1414	mce-pron-1414.mp3	pron	Erinome	986824da9a0d	1	U5-3-L10	key message
+1415	mce-pron-1415.mp3	pron	Erinome	b2492e7ef13a	1	U5-4-L01	license
+1416	mce-pron-1416.mp3	pron	Erinome	e1036169ac9e	1	U5-4-L01	coaching badge
+1417	mce-pron-1417.mp3	pron	Erinome	55b1f0d178ce	1	U5-4-L01	prerequisite
+1418	mce-pron-1418.mp3	pron	Erinome	14d37cbfc97c	1	U5-4-L01	portfolio
+1419	mce-pron-1419.mp3	pron	Erinome	c90b1431c26a	1	U5-4-L01	renew
+1420	mce-pron-1420.mp3	pron	Erinome	5f8a907ac4aa	1	U5-4-L01	pathway
+1421	mce-pron-1421.mp3	pron	Erinome	6b2e57b8c4c0	1	U5-4-L02	safeguarding
+1422	mce-pron-1422.mp3	pron	Erinome	d47593409359	1	U5-4-L02	certificate
+1423	mce-pron-1423.mp3	pron	Erinome	639c3dba9206	1	U5-4-L02	mandatory
+1424	mce-pron-1424.mp3	pron	Erinome	f675f5999427	1	U5-4-L02	report a concern
+1425	mce-pron-1425.mp3	pron	Erinome	b478e1279fb4	1	U5-4-L02	supervision
+1426	mce-pron-1426.mp3	pron	Erinome	4175176d9045	1	U5-4-L02	code of conduct
+1427	mce-pron-1427.mp3	pron	Erinome	f7a5be42b0be	1	U5-4-L02	background check
+1428	mce-pron-1428.mp3	pron	Erinome	dc7bb81e79fb	1	U5-4-L03	valid
+1429	mce-pron-1429.mp3	pron	Erinome	295002d0db70	1	U5-4-L03	original
+1430	mce-pron-1430.mp3	pron	Erinome	1efa06e62631	1	U5-4-L03	copy
+1431	mce-pron-1431.mp3	pron	Erinome	e9a0d65502e1	1	U5-4-L03	requirement
+1432	mce-pron-1432.mp3	pron	Erinome	a8e4418064a1	1	U5-4-L04	on behalf of
+1433	mce-pron-1433.mp3	pron	Erinome	071ae398669b	1	U5-4-L04	I would be grateful
+1434	mce-pron-1434.mp3	pron	Erinome	520a4f7e7d6a	1	U5-4-L04	enclose
+1435	mce-pron-1435.mp3	pron	Erinome	e0e72b8986a6	1	U5-4-L04	Yours faithfully
+1436	mce-pron-1436.mp3	pron	Erinome	7dfc32676d70	1	U5-4-L04	reference number
+1437	mce-pron-1437.mp3	pron	Erinome	891da0e5dcec	1	U5-4-L05	may not
+1438	mce-pron-1438.mp3	pron	Erinome	6b334ccedf85	1	U5-4-L05	is required to
+1439	mce-pron-1439.mp3	pron	Erinome	aabfe7deab95	1	U5-4-L05	no later than
+1440	mce-pron-1440.mp3	pron	Erinome	f9aa2b1689f0	1	U5-4-L05	comply with
+1441	mce-pron-1441.mp3	pron	Erinome	f335432967c5	1	U5-4-L06	work permit
+1442	mce-pron-1442.mp3	pron	Erinome	fa3d74457ddb	1	U5-4-L06	application
+1443	mce-pron-1443.mp3	pron	Erinome	18906203e509	1	U5-4-L06	being processed
+1444	mce-pron-1444.mp3	pron	Erinome	fc5d954d327d	1	U5-4-L06	biometrics
+1445	mce-pron-1445.mp3	pron	Erinome	b86e77e2a842	1	U5-4-L06	residence permit
+1446	mce-pron-1446.mp3	pron	Erinome	459109445466	1	U5-4-L06	submit
+1447	mce-pron-1447.mp3	pron	Erinome	52d13629ee52	1	U5-4-L07	missing documents
+1448	mce-pron-1448.mp3	pron	Erinome	f97d332b9cee	1	U5-4-L07	responsible
+1449	mce-pron-1449.mp3	pron	Erinome	86fd93e1f25e	1	U5-4-L07	update
+1450	mce-pron-1450.mp3	pron	Erinome	7cfe5af844ed	1	U5-4-L08	we kindly request
+1451	mce-pron-1451.mp3	pron	Erinome	2218058e6c62	1	U5-4-L08	we would appreciate
+1452	mce-pron-1452.mp3	pron	Erinome	bf7e9d8c0eaa	1	U5-4-L08	attachments
+1453	mce-pron-1453.mp3	pron	Erinome	d891b792f00f	1	U5-4-L08	kind regards
+1454	mce-pron-1454.mp3	pron	Erinome	5c992da1ee3b	1	U5-4-L08	formal
+1455	mce-pron-1455.mp3	pron	Erinome	60850de9b53f	1	U5-5-L01	shot-stopping
+1456	mce-pron-1456.mp3	pron	Erinome	fc354511e93f	1	U5-5-L01	distribution
+1457	mce-pron-1457.mp3	pron	Erinome	0dedcc03e295	1	U5-5-L01	commanding the box
+1458	mce-pron-1458.mp3	pron	Erinome	0592f775216c	1	U5-5-L01	one-v-one
+1459	mce-pron-1459.mp3	pron	Erinome	10751ca9d7ff	1	U5-5-L01	sweeper-keeper
+1460	mce-pron-1460.mp3	pron	Erinome	86efcc6c8940	1	U5-5-L01	set position
+1461	mce-pron-1461.mp3	pron	Erinome	05c392327a5e	1	U5-5-L01	crosses
+1462	mce-pron-1462.mp3	pron	Erinome	bf2349aff8cd	1	U5-5-L02	footwork
+1463	mce-pron-1463.mp3	pron	Erinome	1502ae0a5b7f	1	U5-5-L02	handling
+1464	mce-pron-1464.mp3	pron	Erinome	a54a0f900afe	1	U5-5-L02	positioning
+1465	mce-pron-1465.mp3	pron	Erinome	4acfb8d6b889	1	U5-5-L02	reaction
+1466	mce-pron-1466.mp3	pron	Erinome	5b052d76da49	1	U5-5-L02	progressive
+1467	mce-pron-1467.mp3	pron	Erinome	733d4463469c	1	U5-5-L04	save percentage
+1468	mce-pron-1468.mp3	pron	Erinome	7b7774b66755	1	U5-5-L04	error leading to a shot
+1469	mce-pron-1469.mp3	pron	Erinome	01aae3b61517	1	U5-5-L04	distribution accuracy
+1470	mce-pron-1470.mp3	pron	Erinome	a849a7f5d1b0	1	U5-5-L05	due
+1471	mce-pron-1471.mp3	pron	Erinome	b25ea37dc432	1	U5-5-L05	meter
+1472	mce-pron-1472.mp3	pron	Erinome	310859312e22	1	U5-5-L05	standing order
+1473	mce-pron-1473.mp3	pron	Erinome	4c9c5d3f04b2	1	U5-5-L05	utilities
+1474	mce-pron-1474.mp3	pron	Erinome	9383a1669b2a	1	U5-5-L05	overdue
+1475	mce-pron-1475.mp3	pron	Erinome	0943fb586ac9	1	U5-5-L06	server
+1476	mce-pron-1476.mp3	pron	Erinome	91f4814a1486	1	U5-5-L06	cone gate
+1477	mce-pron-1477.mp3	pron	Erinome	f185d27572af	1	U5-5-L06	on the line
+1478	mce-pron-1478.mp3	pron	Erinome	67da1fdb8d46	1	U5-5-L06	steps out
+1479	mce-pron-1479.mp3	pron	Erinome	b696440f97e5	1	U5-5-L07	goalkeeper report
+1480	mce-pron-1480.mp3	pron	Erinome	f570aec4f64e	1	U5-5-L08	content
+1481	mce-pron-1481.mp3	pron	Erinome	d2c6411dce94	1	U5-5-L08	frequency
+1482	mce-pron-1482.mp3	pron	Erinome	af7093a94757	1	U5-5-L10	practical test
+1483	mce-pron-1483.mp3	pron	Erinome	b6279a335aa4	1	U5-6-L01	xG
+1484	mce-pron-1484.mp3	pron	Erinome	24c4f4b38f7a	1	U5-6-L02	reported speech
+1485	mce-pron-1485.mp3	pron	Erinome	24a95b01286a	1	U5-6-L02	relative clause
+1486	mce-pron-1486.mp3	pron	Erinome	fa357492b87d	1	U5-6-L02	had been cancelled
+1487	mce-pron-1487.mp3	pron	Erinome	4b47cc74433c	1	U5-6-L02	conditional
+1488	mce-pron-1488.mp3	pron	Erinome	62496b99bb34	1	U5-6-L02	clause
+1489	mce-pron-1489.mp3	pron	Erinome	8acd5457115d	1	U5-6-L03	chapter
+1490	mce-pron-1490.mp3	pron	Erinome	cea303935e11	1	U5-6-L03	author
+1491	mce-pron-1491.mp3	pron	Erinome	de99a0cb9348	1	U5-6-L03	implication
+1492	mce-pron-1492.mp3	pron	Erinome	0309cf61bb42	1	U5-6-L04	conference
+1493	mce-pron-1493.mp3	pron	Erinome	927b7055b6bd	1	U5-6-L04	talk
+1494	mce-pron-1494.mp3	pron	Erinome	d062a5a00608	1	U5-6-L04	speaker
+1495	mce-pron-1495.mp3	pron	Erinome	3c536615222f	1	U5-6-L04	trend
+1496	mce-pron-1496.mp3	pron	Erinome	e06fd9c49caf	1	U5-6-L04	takeaway
+1497	mce-pron-1497.mp3	pron	Erinome	3c8264cbeeee	1	U5-6-L05	tell me about yourself
+1498	mce-pron-1498.mp3	pron	Erinome	117ace567e74	1	U5-6-L05	why us
+1499	mce-pron-1499.mp3	pron	Erinome	9ee08f2ead5f	1	U5-6-L05	difficult situation
+1500	mce-pron-1500.mp3	pron	Erinome	f452f06bca0b	1	U5-6-L06	cover letter
+1501	mce-pron-1501.mp3	pron	Erinome	5a86c02e32bb	1	U5-6-L06	relevant experience
+1502	mce-pron-1502.mp3	pron	Erinome	c533c5f2bffb	1	U5-6-L06	interview
+1503	mce-pron-1503.mp3	pron	Erinome	712b6986ca8e	1	U5-6-L07	lead
+1504	mce-pron-1504.mp3	pron	Erinome	a8de8f64bf24	1	U5-6-L07	plan sessions
+1505	mce-pron-1505.mp3	pron	Erinome	031ef98bbf64	1	U5-6-L07	parents
+1506	mce-pron-1506.mp3	pron	Erinome	b36826d9c1fb	1	U5-6-L08	graduation project
+1507	mce-pron-1507.mp3	pron	Erinome	4fe0c157cf48	1	U5-6-L08	document
+1508	mce-pron-1508.mp3	pron	Erinome	7b2ec7f97f82	1	U5-6-L08	standard
+1509	mce-pron-1509.mp3	pron	Erinome	849c95b156f9	1	U5-6-L09	final test
+1510	mce-pron-1510.mp3	pron	Erinome	0bb3c41a5c38	1	U5-6-L10	advanced
+1511	mce-pron-1511.mp3	pron	Erinome	8c767a26a76d	1	U5-6-L10	academic writing
+1512	mce-pron-1512.mp3	pron	Erinome	73c8ae9dc620	1	U5-6-L10	fluency
+1513	mce-pron-1513.mp3	pron	Erinome	0606aceafc5a	1	U5-6-L10	habit
