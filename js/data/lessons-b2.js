@@ -1,4 +1,4 @@
-/* دروس b2 — 25 درسًا مكتوبًا */
+/* دروس b2 — 30 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -7062,6 +7062,1381 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Two recommendations.",
     "a": "توصيتين."
+   }
+  ]
+ },
+ "U5-3-L06": {
+  "id": "U5-3-L06",
+  "titleEn": "Daily life: buying a service",
+  "goal": "تشتري خدمة (تحليل، برنامج، اشتراك) وتتفاوض.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: How much does it cost? What is included? Is there a trial?",
+   "الكلمات: quote, package, subscription, trial, terms.",
+   "التفاوض الواضح بيوفر فلوس."
+  ],
+  "words": [
+   {
+    "en": "quote",
+    "ar": "عرض سعر",
+    "pron": "كووت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can you send a quote?",
+     "a": "ممكن تبعت عرض سعر؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "package",
+    "ar": "باقة",
+    "pron": "پاكيج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A monthly package.",
+     "a": "باقة شهرية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "subscription",
+    "ar": "اشتراك",
+    "pron": "سَبسكريپشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An annual subscription.",
+     "a": "اشتراك سنوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trial",
+    "ar": "تجربة",
+    "pron": "ترايَل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is there a free trial?",
+     "a": "في تجربة مجانية؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "included",
+    "ar": "مشمول",
+    "pron": "إنكلودِد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is analysis included?",
+     "a": "التحليل مشمول؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "terms",
+    "ar": "شروط",
+    "pron": "تِرمز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "What are the terms?",
+     "a": "إيه الشروط؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "discount",
+    "ar": "خصم",
+    "pron": "ديسكاونت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is there a discount?",
+     "a": "في خصم؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "How much does it cost?",
+     "a": "بكام؟"
+    },
+    {
+     "e": "Is there a free trial?",
+     "a": "في تجربة مجانية؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The analysis package includes three matches and a video review.",
+     "a": "باقة التحليل بتشمل تلات ماتشات ومراجعة فيديو."
+    },
+    {
+     "e": "Can you send a quote and the terms?",
+     "a": "ممكن تبعت عرض سعر والشروط؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب حوار شراء خدمة 5 سطور",
+    "model": "Hello, I am interested in the analysis package. How much does it cost? Is there a free trial? Is video review included? Can you send a quote and the terms? Thank you."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل الحوار بصوت عالي",
+    "model": "Hello, I am interested in the monthly package. How much does it cost and is there a trial? Thank you."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «quote»؟",
+    "options": [
+     "عرض سعر",
+     "باقة",
+     "اشتراك",
+     "تجربة"
+    ],
+    "answer": 0,
+    "why": "quote = عرض سعر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «باقة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "quote",
+     "package",
+     "subscription",
+     "trial"
+    ],
+    "answer": 1,
+    "why": "باقة = package"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "The",
+     "and",
+     "three",
+     "video",
+     "package",
+     "matches",
+     "review.",
+     "analysis",
+     "includes"
+    ],
+    "answer": "The analysis package includes three matches and a video review.",
+    "ar": "باقة التحليل بتشمل تلات ماتشات ومراجعة فيديو."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The analysis package includes three matches and a video review.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اشتراك",
+     "تجربة",
+     "باقة التحليل بتشمل تلات ماتشات ومراجعة فيديو.",
+     "بكام؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: باقة التحليل بتشمل تلات ماتشات ومراجعة فيديو."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اشتراك» — تقول إيه في الملعب؟",
+    "options": [
+     "quote",
+     "package",
+     "trial",
+     "subscription"
+    ],
+    "answer": 3,
+    "why": "اشتراك = subscription"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "quote =؟",
+    "options": [
+     "عرض سعر",
+     "خصم",
+     "تجربة"
+    ],
+    "answer": 0,
+    "why": "quote."
+   },
+   {
+    "q": "included =؟",
+    "options": [
+     "مشمول",
+     "منفصل",
+     "مجاني"
+    ],
+    "answer": 0,
+    "why": "included."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "quote",
+     "back": "عرض سعر"
+    },
+    {
+     "front": "package",
+     "back": "باقة"
+    },
+    {
+     "front": "subscription",
+     "back": "اشتراك"
+    },
+    {
+     "front": "trial",
+     "back": "تجربة"
+    },
+    {
+     "front": "included",
+     "back": "مشمول"
+    },
+    {
+     "front": "terms",
+     "back": "شروط"
+    },
+    {
+     "front": "discount",
+     "back": "خصم"
+    }
+   ],
+   "prev": [
+    "U5-3-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: quote, package, trial.",
+   "bullets": [
+    "عرض سعر · باقة · تجربة"
+   ],
+   "examples": [
+    {
+     "e": "Is there a free trial?",
+     "a": "في تجربة مجانية؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "What are the terms?",
+    "a": "إيه الشروط؟"
+   }
+  ]
+ },
+ "U5-3-L07": {
+  "id": "U5-3-L07",
+  "titleEn": "Listening: TV match analysis",
+  "goal": "تسمع تحليل مباراة تلفزيوني وتستخرج الحجج.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: They were compact for sixty minutes, but the second goal changed the game.",
+   "دوّن: 3 حجج، 2 أرقام، 1 سؤال محلل.",
+   "التعليق التلفزيوني سريع ومليان مصطلحات."
+  ],
+  "words": [
+   {
+    "en": "analyst",
+    "ar": "محلل",
+    "pron": "أناليست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The analyst said the press was late.",
+     "a": "المحلل قال إن الضغط كان متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "changed the game",
+    "ar": "غيّر المباراة",
+    "pron": "تشينجد ذا جيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The second goal changed the game.",
+     "a": "الهدف التاني غيّر المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "for sixty minutes",
+    "ar": "لمدة ستين دقيقة",
+    "pron": "فور سيكستي مينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "They were compact for sixty minutes.",
+     "a": "كانوا قريبين ستين دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "argue",
+    "ar": "يرى/يقدم حجة",
+    "pron": "آرجيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Some analysts argue the opposite.",
+     "a": "بعض المحللين لهم رأي عكسي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "turning point",
+    "ar": "نقطة التحول",
+    "pron": "تَرنينج پوينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The red card was the turning point.",
+     "a": "الكارت الأحمر كان نقطة التحول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "summarise",
+    "ar": "يلخص",
+    "pron": "سَمَرايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Summarise the analysis.",
+     "a": "لخص التحليل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "That changed everything.",
+     "a": "ده غير كل حاجة."
+    },
+    {
+     "e": "The analyst was clear.",
+     "a": "المحلل كان واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "They were compact for sixty minutes, but the second goal changed the game.",
+     "a": "كانوا قريبين ستين دقيقة، بس الهدف التاني غير المباراة."
+    },
+    {
+     "e": "The turning point was the substitution, not the goal.",
+     "a": "نقطة التحول كانت التبديل، مش الهدف."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من التحليل",
+    "model": "They were compact for sixty minutes. The second goal changed the game. The turning point was the substitution. The analyst argued that the press was late. Two numbers: xG 1.8 and possession 58 percent."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص التحليل في 40 ثانية",
+    "model": "They were compact for sixty minutes, but the second goal changed the game. The turning point was the substitution."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «analyst»؟",
+    "options": [
+     "محلل",
+     "غيّر المباراة",
+     "لمدة ستين دقيقة",
+     "يرى/يقدم حجة"
+    ],
+    "answer": 0,
+    "why": "analyst = محلل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «غيّر المباراة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "analyst",
+     "changed the game",
+     "for sixty minutes",
+     "argue"
+    ],
+    "answer": 1,
+    "why": "غيّر المباراة = changed the game"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "for",
+     "but",
+     "the",
+     "the",
+     "They",
+     "were",
+     "goal",
+     "sixty",
+     "game.",
+     "second",
+     "compact",
+     "changed",
+     "minutes,"
+    ],
+    "answer": "They were compact for sixty minutes, but the second goal changed the game.",
+    "ar": "كانوا قريبين ستين دقيقة، بس الهدف التاني غير المباراة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «They were compact for sixty minutes, but the second goal changed the game.» — إيه اللي بيطلبه؟",
+    "options": [
+     "لمدة ستين دقيقة",
+     "يرى/يقدم حجة",
+     "كانوا قريبين ستين دقيقة، بس الهدف التاني غير المباراة.",
+     "ده غير كل حاجة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كانوا قريبين ستين دقيقة، بس الهدف التاني غير المباراة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لمدة ستين دقيقة» — تقول إيه في الملعب؟",
+    "options": [
+     "analyst",
+     "changed the game",
+     "argue",
+     "for sixty minutes"
+    ],
+    "answer": 3,
+    "why": "لمدة ستين دقيقة = for sixty minutes"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "turning point =؟",
+    "options": [
+     "نقطة التحول",
+     "النتيجة",
+     "التحليل"
+    ],
+    "answer": 0,
+    "why": "turning point."
+   },
+   {
+    "q": "analyst =؟",
+    "options": [
+     "محلل",
+     "لاعب",
+     "حكم"
+    ],
+    "answer": 0,
+    "why": "analyst."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "analyst",
+     "back": "محلل"
+    },
+    {
+     "front": "changed the game",
+     "back": "غيّر المباراة"
+    },
+    {
+     "front": "for sixty minutes",
+     "back": "لمدة ستين دقيقة"
+    },
+    {
+     "front": "argue",
+     "back": "يرى/يقدم حجة"
+    },
+    {
+     "front": "turning point",
+     "back": "نقطة التحول"
+    },
+    {
+     "front": "summarise",
+     "back": "يلخص"
+    }
+   ],
+   "prev": [
+    "U5-3-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: analyst, turning point, changed the game.",
+   "bullets": [
+    "محلل · نقطة تحول · غير المباراة"
+   ],
+   "examples": [
+    {
+     "e": "The second goal changed the game.",
+     "a": "الهدف التاني غير المباراة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "They were compact for sixty minutes.",
+    "a": "كانوا قريبين ستين دقيقة."
+   }
+  ]
+ },
+ "U5-3-L08": {
+  "id": "U5-3-L08",
+  "titleEn": "Writing a 400-word match analysis",
+  "goal": "تكتب تحليل مباراة 400 كلمة.",
+  "minutes": 32,
+  "explain": [
+   "التوزيع: السياق 60 · الحيازة والفقد 150 · الأرقام 80 · اللقطات 60 · القرارات 50.",
+   "استخدم أدوات الربط والمجهول والأرقام.",
+   "400 كلمة = 6 فقرات قصيرة."
+  ],
+  "words": [
+   {
+    "en": "context",
+    "ar": "سياق",
+    "pron": "كونتيكست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The context was a cup match.",
+     "a": "السياق كان ماتش كأس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in possession",
+    "ar": "في الحيازة",
+    "pron": "إن پوزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In possession we were patient.",
+     "a": "في الحيازة كنا صابرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "out of possession",
+    "ar": "في الفقد",
+    "pron": "آوت أوف پوزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Out of possession we pressed high.",
+     "a": "في الفقد ضغطنا عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "pron": "إڤيدنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The evidence is in two clips.",
+     "a": "الدليل في مقطعين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three recommendations.",
+     "a": "تلات توصيات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "conclusion",
+    "ar": "خلاصة",
+    "pron": "كونكلوجن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The conclusion is clear.",
+     "a": "الخلاصة واضحة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The context is important.",
+     "a": "السياق مهم."
+    },
+    {
+     "e": "The conclusion is clear.",
+     "a": "الخلاصة واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "In possession we were patient, but out of possession we pressed late.",
+     "a": "في الحيازة كنا صابرين، بس في الفقد ضغطنا متأخر."
+    },
+    {
+     "e": "The evidence is in two clips from the second half.",
+     "a": "الدليل في مقطعين من الشوط التاني."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تحليل مباراة 400 كلمة (6 فقرات)",
+    "model": "Context: a cup match against a compact opponent. In possession we were patient and used the width well. We made fourteen progressive passes but only three shots on target. Out of possession we pressed late and lost the second ball. The evidence is in two clips from the second half. Numbers: xG 1.2, PPDA 9.4, possession 58 percent. Conclusion: the plan worked until the last twenty minutes. Recommendations: earlier pressing, better cover behind the press, and more shooting practice."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التحليل في 90 ثانية",
+    "model": "In possession we were patient and used the width. Out of possession we pressed late. My recommendations are earlier pressing and more shooting practice."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «context»؟",
+    "options": [
+     "سياق",
+     "في الحيازة",
+     "في الفقد",
+     "دليل"
+    ],
+    "answer": 0,
+    "why": "context = سياق"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «في الحيازة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "context",
+     "in possession",
+     "out of possession",
+     "evidence"
+    ],
+    "answer": 1,
+    "why": "في الحيازة = in possession"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "In",
+     "we",
+     "of",
+     "we",
+     "but",
+     "out",
+     "were",
+     "late.",
+     "pressed",
+     "patient,",
+     "possession",
+     "possession"
+    ],
+    "answer": "In possession we were patient, but out of possession we pressed late.",
+    "ar": "في الحيازة كنا صابرين، بس في الفقد ضغطنا متأخر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «In possession we were patient, but out of possession we pressed late.» — إيه اللي بيطلبه؟",
+    "options": [
+     "في الفقد",
+     "دليل",
+     "في الحيازة كنا صابرين، بس في الفقد ضغطنا متأخر.",
+     "السياق مهم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في الحيازة كنا صابرين، بس في الفقد ضغطنا متأخر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «في الفقد» — تقول إيه في الملعب؟",
+    "options": [
+     "context",
+     "in possession",
+     "evidence",
+     "out of possession"
+    ],
+    "answer": 3,
+    "why": "في الفقد = out of possession"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "out of possession =؟",
+    "options": [
+     "في الفقد",
+     "في الحيازة",
+     "في الراحة"
+    ],
+    "answer": 0,
+    "why": "out of possession."
+   },
+   {
+    "q": "conclusion =؟",
+    "options": [
+     "خلاصة",
+     "سياق",
+     "دليل"
+    ],
+    "answer": 0,
+    "why": "conclusion."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "context",
+     "back": "سياق"
+    },
+    {
+     "front": "in possession",
+     "back": "في الحيازة"
+    },
+    {
+     "front": "out of possession",
+     "back": "في الفقد"
+    },
+    {
+     "front": "evidence",
+     "back": "دليل"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    },
+    {
+     "front": "conclusion",
+     "back": "خلاصة"
+    }
+   ],
+   "prev": [
+    "U5-3-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: context, evidence, recommendations.",
+   "bullets": [
+    "سياق · دليل · توصيات"
+   ],
+   "examples": [
+    {
+     "e": "In possession we were patient.",
+     "a": "في الحيازة كنا صابرين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The conclusion is clear.",
+    "a": "الخلاصة واضحة."
+   }
+  ]
+ },
+ "U5-3-L09": {
+  "id": "U5-3-L09",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة التحليل وتختبر نفسك.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: metrics, reports, video description, decisions, presentation, buying a service, TV analysis, 400-word analysis.",
+   "اختبر نفسك: اشرح 3 مقاييس وقرار في 6 جمل.",
+   "الجاي: العرض التقديمي."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for the presentation.",
+     "a": "جاهز للعرض"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident with metrics.",
+     "a": "حاسس بثقة في المقاييس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident with numbers.",
+     "a": "حاسس بثقة في الأرقام."
+    },
+    {
+     "e": "Ready for the presentation.",
+     "a": "جاهز للعرض."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the match analysis.",
+     "a": "خلينا نراجع تحليل المباراة."
+    },
+    {
+     "e": "Your analysis is precise now.",
+     "a": "تحليلك دقيق دلوقتي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اشرح 3 مقاييس وقرار في 6 جمل",
+    "model": "Our xG was 1.2 from nine shots. Our PPDA was 9.4, which means the press was late. We had 58 percent possession. We conceded from a corner. Therefore we will add set-piece sessions. We will measure the effect in four weeks."
+   },
+   {
+    "type": "say",
+    "prompt": "قول التحليل بصوت عالي",
+    "model": "Our xG was 1.2 and our PPDA was 9.4. We conceded from a corner, so we will add set-piece sessions."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "match",
+     "review",
+     "analysis."
+    ],
+    "answer": "Let's review the match analysis.",
+    "ar": "خلينا نراجع تحليل المباراة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the match analysis.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع تحليل المباراة.",
+     "حاسس بثقة في الأرقام."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع تحليل المباراة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "xG =؟",
+    "options": [
+     "الأهداف المتوقعة",
+     "الحيازة",
+     "التمريرات"
+    ],
+    "answer": 0,
+    "why": "xG."
+   },
+   {
+    "q": "interpret =؟",
+    "options": [
+     "يفسر",
+     "يضيف",
+     "يقيس"
+    ],
+    "answer": 0,
+    "why": "interpret."
+   },
+   {
+    "q": "concede =؟",
+    "options": [
+     "يستقبل هدف",
+     "يسجل",
+     "يصدد"
+    ],
+    "answer": 0,
+    "why": "concede."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U5-3-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: xG, PPDA, decision.",
+   "bullets": [
+    "أهداف متوقعة · PPDA · قرار"
+   ],
+   "examples": [
+    {
+     "e": "Our xG was 1.2.",
+     "a": "أهدافنا المتوقعة 1.2."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We will measure the effect.",
+    "a": "هنقيس الأثر."
+   }
+  ]
+ },
+ "U5-3-L10": {
+  "id": "U5-3-L10",
+  "titleEn": "A ten-minute presentation",
+  "goal": "تقدم عرض 10 دقايق عن تحليل أو خطة.",
+  "minutes": 34,
+  "explain": [
+   "الهيكل: مقدمة 1د · المشكلة 2د · الأدلة 3د · الحل 3د · الخلاصة والأسئلة 1د.",
+   "استخدم: as you can see · this leads to · in summary · any questions?",
+   "العرض الطويل محتاج تنظيم صارم."
+  ],
+  "words": [
+   {
+    "en": "as you can see",
+    "ar": "زي ما شايفين",
+    "pron": "آز يو كان سي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "As you can see, the press is late.",
+     "a": "زي ما شايفين الضغط متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "this leads to",
+    "ar": "ده يؤدي لـ",
+    "pron": "ذيس ليدز تو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "This leads to chances for them.",
+     "a": "ده يؤدي لفرص ليهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in summary",
+    "ar": "في الملخص",
+    "pron": "إن سَمَري",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "In summary, we press earlier.",
+     "a": "في الملخص، بنضغط أبدر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "any questions",
+    "ar": "أي أسئلة",
+    "pron": "إني كوِسچنز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Any questions?",
+     "a": "أي أسئلة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "slide",
+    "ar": "شريحة",
+    "pron": "سلايد",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "This slide shows the data.",
+     "a": "الشريحة دي بتوضح البيانات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "key message",
+    "ar": "الرسالة الأساسية",
+    "pron": "كي ميسِج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The key message is simple.",
+     "a": "الرسالة الأساسية بسيطة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "As you can see, it works.",
+     "a": "زي ما شايفين، ده بيشتغل."
+    },
+    {
+     "e": "Any questions?",
+     "a": "أي أسئلة؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "As you can see, the press is late; this leads to chances for them.",
+     "a": "زي ما شايفين، الضغط متأخر؛ وده يؤدي لفرص ليهم."
+    },
+    {
+     "e": "In summary, we press earlier and cover behind.",
+     "a": "في الملخص، بنضغط أبدر وبنغطي ورا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سكريبت عرض 10 دقايق",
+    "model": "Introduction: our last four matches. The problem: we press late and lose the second ball. As you can see on this slide, our PPDA is 9.4. This leads to chances for the opponent. The solution: change the trigger and add cover drills. In summary, we press earlier and cover behind. The key message is simple: press together. Any questions?"
+   },
+   {
+    "type": "say",
+    "prompt": "قدم العرض بصوت عالي",
+    "model": "As you can see, our PPDA is 9.4. This leads to chances for them. In summary, we press earlier. Any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «as you can see»؟",
+    "options": [
+     "زي ما شايفين",
+     "ده يؤدي لـ",
+     "في الملخص",
+     "أي أسئلة"
+    ],
+    "answer": 0,
+    "why": "as you can see = زي ما شايفين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ده يؤدي لـ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "as you can see",
+     "this leads to",
+     "in summary",
+     "any questions"
+    ],
+    "answer": 1,
+    "why": "ده يؤدي لـ = this leads to"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "As",
+     "is",
+     "to",
+     "you",
+     "can",
+     "the",
+     "for",
+     "see,",
+     "this",
+     "press",
+     "late;",
+     "leads",
+     "them.",
+     "chances"
+    ],
+    "answer": "As you can see, the press is late; this leads to chances for them.",
+    "ar": "زي ما شايفين، الضغط متأخر؛ وده يؤدي لفرص ليهم."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «As you can see, the press is late; this leads to chances for them.» — إيه اللي بيطلبه؟",
+    "options": [
+     "في الملخص",
+     "أي أسئلة",
+     "زي ما شايفين، الضغط متأخر؛ وده يؤدي لفرص ليهم.",
+     "زي ما شايفين، ده بيشتغل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: زي ما شايفين، الضغط متأخر؛ وده يؤدي لفرص ليهم."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «في الملخص» — تقول إيه في الملعب؟",
+    "options": [
+     "as you can see",
+     "this leads to",
+     "any questions",
+     "in summary"
+    ],
+    "answer": 3,
+    "why": "في الملخص = in summary"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«في الملخص» =؟",
+    "options": [
+     "In summary",
+     "In fact",
+     "In time"
+    ],
+    "answer": 0,
+    "why": "In summary."
+   },
+   {
+    "q": "key message =؟",
+    "options": [
+     "الرسالة الأساسية",
+     "الشريحة",
+     "السؤال"
+    ],
+    "answer": 0,
+    "why": "key message."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "as you can see",
+     "back": "زي ما شايفين"
+    },
+    {
+     "front": "this leads to",
+     "back": "ده يؤدي لـ"
+    },
+    {
+     "front": "in summary",
+     "back": "في الملخص"
+    },
+    {
+     "front": "any questions",
+     "back": "أي أسئلة"
+    },
+    {
+     "front": "slide",
+     "back": "شريحة"
+    },
+    {
+     "front": "key message",
+     "back": "الرسالة الأساسية"
+    }
+   ],
+   "prev": [
+    "U5-3-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: as you can see, in summary, any questions.",
+   "bullets": [
+    "زي ما شايفين · ملخص · أسئلة"
+   ],
+   "examples": [
+    {
+     "e": "Any questions?",
+     "a": "أي أسئلة؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "This slide shows the data.",
+    "a": "الشريحة دي بتوضح البيانات."
    }
   ]
  }
