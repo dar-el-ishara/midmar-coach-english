@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:25:41.865Z",
+ "updated_at": "2026-12-28T20:29:17.770Z",
  "provider": {
   "name": "Gemini TTS",
   "model": "gemini-tts",
@@ -9,8 +9,8 @@
   "note": "الصوت مولّد بالذكاء الاصطناعي — مش تسجيل بشري."
  },
  "note": "الصوت مولّد بالذكاء الاصطناعي (Gemini TTS) — مش تسجيل بشري.",
- "count": 7513,
- "bytes": 169018535,
+ "count": 7573,
+ "bytes": 169418195,
  "listening": {
   "U0-2-L09": {
    "file": "audio/listening/U0-2-L09.mp3",
@@ -52753,6 +52753,426 @@
    "remote": "mce-pron-eb1c36adee0a.mp3",
    "dur": 1.44,
    "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "3a01da178e2b": {
+   "file": "audio/pron/3a01da178e2b.mp3",
+   "remote": "mce-pron-3a01da178e2b.mp3",
+   "dur": 1.8,
+   "bytes": 7629,
+   "voice": "Erinome"
+  },
+  "ff8c90634b5e": {
+   "file": "audio/pron/ff8c90634b5e.mp3",
+   "remote": "mce-pron-ff8c90634b5e.mp3",
+   "dur": 1.72,
+   "bytes": 7341,
+   "voice": "Erinome"
+  },
+  "275486aee94a": {
+   "file": "audio/pron/275486aee94a.mp3",
+   "remote": "mce-pron-275486aee94a.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "73e56957ea76": {
+   "file": "audio/pron/73e56957ea76.mp3",
+   "remote": "mce-pron-73e56957ea76.mp3",
+   "dur": 2.16,
+   "bytes": 9069,
+   "voice": "Erinome"
+  },
+  "def904d80b33": {
+   "file": "audio/pron/def904d80b33.mp3",
+   "remote": "mce-pron-def904d80b33.mp3",
+   "dur": 1.8,
+   "bytes": 7629,
+   "voice": "Erinome"
+  },
+  "17c6536c9ced": {
+   "file": "audio/pron/17c6536c9ced.mp3",
+   "remote": "mce-pron-17c6536c9ced.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "17fac6159eb3": {
+   "file": "audio/pron/17fac6159eb3.mp3",
+   "remote": "mce-pron-17fac6159eb3.mp3",
+   "dur": 1.68,
+   "bytes": 7149,
+   "voice": "Erinome"
+  },
+  "259ebbdcc470": {
+   "file": "audio/pron/259ebbdcc470.mp3",
+   "remote": "mce-pron-259ebbdcc470.mp3",
+   "dur": 1.76,
+   "bytes": 7533,
+   "voice": "Erinome"
+  },
+  "0a4537039f5e": {
+   "file": "audio/pron/0a4537039f5e.mp3",
+   "remote": "mce-pron-0a4537039f5e.mp3",
+   "dur": 1.68,
+   "bytes": 7149,
+   "voice": "Erinome"
+  },
+  "46ab301a308e": {
+   "file": "audio/pron/46ab301a308e.mp3",
+   "remote": "mce-pron-46ab301a308e.mp3",
+   "dur": 1.84,
+   "bytes": 7821,
+   "voice": "Erinome"
+  },
+  "c7b016f59323": {
+   "file": "audio/pron/c7b016f59323.mp3",
+   "remote": "mce-pron-c7b016f59323.mp3",
+   "dur": 1.76,
+   "bytes": 7533,
+   "voice": "Erinome"
+  },
+  "94b57e773e4f": {
+   "file": "audio/pron/94b57e773e4f.mp3",
+   "remote": "mce-pron-94b57e773e4f.mp3",
+   "dur": 1.24,
+   "bytes": 5421,
+   "voice": "Erinome"
+  },
+  "17b58b569ff9": {
+   "file": "audio/pron/17b58b569ff9.mp3",
+   "remote": "mce-pron-17b58b569ff9.mp3",
+   "dur": 1.32,
+   "bytes": 5709,
+   "voice": "Erinome"
+  },
+  "71c11f99bfcc": {
+   "file": "audio/pron/71c11f99bfcc.mp3",
+   "remote": "mce-pron-71c11f99bfcc.mp3",
+   "dur": 1.2,
+   "bytes": 5229,
+   "voice": "Erinome"
+  },
+  "1cb5f5e301e0": {
+   "file": "audio/pron/1cb5f5e301e0.mp3",
+   "remote": "mce-pron-1cb5f5e301e0.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "522ad76755a2": {
+   "file": "audio/pron/522ad76755a2.mp3",
+   "remote": "mce-pron-522ad76755a2.mp3",
+   "dur": 1.32,
+   "bytes": 5709,
+   "voice": "Erinome"
+  },
+  "d85c7bcae2ed": {
+   "file": "audio/pron/d85c7bcae2ed.mp3",
+   "remote": "mce-pron-d85c7bcae2ed.mp3",
+   "dur": 1.68,
+   "bytes": 7149,
+   "voice": "Erinome"
+  },
+  "840d3bc11efb": {
+   "file": "audio/pron/840d3bc11efb.mp3",
+   "remote": "mce-pron-840d3bc11efb.mp3",
+   "dur": 2.08,
+   "bytes": 8781,
+   "voice": "Erinome"
+  },
+  "b00ea293dab4": {
+   "file": "audio/pron/b00ea293dab4.mp3",
+   "remote": "mce-pron-b00ea293dab4.mp3",
+   "dur": 2.36,
+   "bytes": 9933,
+   "voice": "Erinome"
+  },
+  "02650f4631e8": {
+   "file": "audio/pron/02650f4631e8.mp3",
+   "remote": "mce-pron-02650f4631e8.mp3",
+   "dur": 1.84,
+   "bytes": 7821,
+   "voice": "Erinome"
+  },
+  "0e1797c117f0": {
+   "file": "audio/pron/0e1797c117f0.mp3",
+   "remote": "mce-pron-0e1797c117f0.mp3",
+   "dur": 1.32,
+   "bytes": 5709,
+   "voice": "Erinome"
+  },
+  "bf1ac33a1f29": {
+   "file": "audio/pron/bf1ac33a1f29.mp3",
+   "remote": "mce-pron-bf1ac33a1f29.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "2f58d7e93024": {
+   "file": "audio/pron/2f58d7e93024.mp3",
+   "remote": "mce-pron-2f58d7e93024.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "9c60caa9111f": {
+   "file": "audio/pron/9c60caa9111f.mp3",
+   "remote": "mce-pron-9c60caa9111f.mp3",
+   "dur": 1.24,
+   "bytes": 5421,
+   "voice": "Erinome"
+  },
+  "45d5a099a06a": {
+   "file": "audio/pron/45d5a099a06a.mp3",
+   "remote": "mce-pron-45d5a099a06a.mp3",
+   "dur": 2.24,
+   "bytes": 9453,
+   "voice": "Erinome"
+  },
+  "4513649f5e04": {
+   "file": "audio/pron/4513649f5e04.mp3",
+   "remote": "mce-pron-4513649f5e04.mp3",
+   "dur": 1.84,
+   "bytes": 7821,
+   "voice": "Erinome"
+  },
+  "598712cb3873": {
+   "file": "audio/pron/598712cb3873.mp3",
+   "remote": "mce-pron-598712cb3873.mp3",
+   "dur": 1.4,
+   "bytes": 6093,
+   "voice": "Erinome"
+  },
+  "1a72a05ba0d9": {
+   "file": "audio/pron/1a72a05ba0d9.mp3",
+   "remote": "mce-pron-1a72a05ba0d9.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "37771b32b530": {
+   "file": "audio/pron/37771b32b530.mp3",
+   "remote": "mce-pron-37771b32b530.mp3",
+   "dur": 1.64,
+   "bytes": 7053,
+   "voice": "Erinome"
+  },
+  "3230cb26618d": {
+   "file": "audio/pron/3230cb26618d.mp3",
+   "remote": "mce-pron-3230cb26618d.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "36de4942e32a": {
+   "file": "audio/pron/36de4942e32a.mp3",
+   "remote": "mce-pron-36de4942e32a.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "a7c7ae336ec8": {
+   "file": "audio/pron/a7c7ae336ec8.mp3",
+   "remote": "mce-pron-a7c7ae336ec8.mp3",
+   "dur": 1.6,
+   "bytes": 6861,
+   "voice": "Erinome"
+  },
+  "a153141dfbb1": {
+   "file": "audio/pron/a153141dfbb1.mp3",
+   "remote": "mce-pron-a153141dfbb1.mp3",
+   "dur": 1.52,
+   "bytes": 6573,
+   "voice": "Erinome"
+  },
+  "1fb12e9c41ee": {
+   "file": "audio/pron/1fb12e9c41ee.mp3",
+   "remote": "mce-pron-1fb12e9c41ee.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "241d091d3fd8": {
+   "file": "audio/pron/241d091d3fd8.mp3",
+   "remote": "mce-pron-241d091d3fd8.mp3",
+   "dur": 1.52,
+   "bytes": 6573,
+   "voice": "Erinome"
+  },
+  "646562e2a321": {
+   "file": "audio/pron/646562e2a321.mp3",
+   "remote": "mce-pron-646562e2a321.mp3",
+   "dur": 1.52,
+   "bytes": 6573,
+   "voice": "Erinome"
+  },
+  "393f286ead92": {
+   "file": "audio/pron/393f286ead92.mp3",
+   "remote": "mce-pron-393f286ead92.mp3",
+   "dur": 1.56,
+   "bytes": 6669,
+   "voice": "Erinome"
+  },
+  "a33ed38adad2": {
+   "file": "audio/pron/a33ed38adad2.mp3",
+   "remote": "mce-pron-a33ed38adad2.mp3",
+   "dur": 1.28,
+   "bytes": 5613,
+   "voice": "Erinome"
+  },
+  "92912b1c88b2": {
+   "file": "audio/pron/92912b1c88b2.mp3",
+   "remote": "mce-pron-92912b1c88b2.mp3",
+   "dur": 1.36,
+   "bytes": 5901,
+   "voice": "Erinome"
+  },
+  "d4a9c357f5fd": {
+   "file": "audio/pron/d4a9c357f5fd.mp3",
+   "remote": "mce-pron-d4a9c357f5fd.mp3",
+   "dur": 1.04,
+   "bytes": 4653,
+   "voice": "Erinome"
+  },
+  "252f208ec6c5": {
+   "file": "audio/pron/252f208ec6c5.mp3",
+   "remote": "mce-pron-252f208ec6c5.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "5d3810623f47": {
+   "file": "audio/pron/5d3810623f47.mp3",
+   "remote": "mce-pron-5d3810623f47.mp3",
+   "dur": 1.68,
+   "bytes": 7149,
+   "voice": "Erinome"
+  },
+  "06fb4c56958c": {
+   "file": "audio/pron/06fb4c56958c.mp3",
+   "remote": "mce-pron-06fb4c56958c.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "1f1c63abd5f6": {
+   "file": "audio/pron/1f1c63abd5f6.mp3",
+   "remote": "mce-pron-1f1c63abd5f6.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "bdd8c03e0ee4": {
+   "file": "audio/pron/bdd8c03e0ee4.mp3",
+   "remote": "mce-pron-bdd8c03e0ee4.mp3",
+   "dur": 1.52,
+   "bytes": 6573,
+   "voice": "Erinome"
+  },
+  "7b2fe4272ff6": {
+   "file": "audio/pron/7b2fe4272ff6.mp3",
+   "remote": "mce-pron-7b2fe4272ff6.mp3",
+   "dur": 1.2,
+   "bytes": 5229,
+   "voice": "Erinome"
+  },
+  "de74f033193e": {
+   "file": "audio/pron/de74f033193e.mp3",
+   "remote": "mce-pron-de74f033193e.mp3",
+   "dur": 1.32,
+   "bytes": 5709,
+   "voice": "Erinome"
+  },
+  "2d92bc794257": {
+   "file": "audio/pron/2d92bc794257.mp3",
+   "remote": "mce-pron-2d92bc794257.mp3",
+   "dur": 1.24,
+   "bytes": 5421,
+   "voice": "Erinome"
+  },
+  "38206be72fb8": {
+   "file": "audio/pron/38206be72fb8.mp3",
+   "remote": "mce-pron-38206be72fb8.mp3",
+   "dur": 1.28,
+   "bytes": 5613,
+   "voice": "Erinome"
+  },
+  "44725b6144fb": {
+   "file": "audio/pron/44725b6144fb.mp3",
+   "remote": "mce-pron-44725b6144fb.mp3",
+   "dur": 1.52,
+   "bytes": 6573,
+   "voice": "Erinome"
+  },
+  "574869a0a928": {
+   "file": "audio/pron/574869a0a928.mp3",
+   "remote": "mce-pron-574869a0a928.mp3",
+   "dur": 1.28,
+   "bytes": 5613,
+   "voice": "Erinome"
+  },
+  "4130cbab03ba": {
+   "file": "audio/pron/4130cbab03ba.mp3",
+   "remote": "mce-pron-4130cbab03ba.mp3",
+   "dur": 1.4,
+   "bytes": 6093,
+   "voice": "Erinome"
+  },
+  "05b4a164ad8c": {
+   "file": "audio/pron/05b4a164ad8c.mp3",
+   "remote": "mce-pron-05b4a164ad8c.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "fa6b39e0d5da": {
+   "file": "audio/pron/fa6b39e0d5da.mp3",
+   "remote": "mce-pron-fa6b39e0d5da.mp3",
+   "dur": 1.96,
+   "bytes": 8301,
+   "voice": "Erinome"
+  },
+  "915903a88a30": {
+   "file": "audio/pron/915903a88a30.mp3",
+   "remote": "mce-pron-915903a88a30.mp3",
+   "dur": 1.84,
+   "bytes": 7821,
+   "voice": "Erinome"
+  },
+  "54cc63a9582c": {
+   "file": "audio/pron/54cc63a9582c.mp3",
+   "remote": "mce-pron-54cc63a9582c.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "4f1e2a45a3e0": {
+   "file": "audio/pron/4f1e2a45a3e0.mp3",
+   "remote": "mce-pron-4f1e2a45a3e0.mp3",
+   "dur": 1.48,
+   "bytes": 6381,
+   "voice": "Erinome"
+  },
+  "a4e0c14a9625": {
+   "file": "audio/pron/a4e0c14a9625.mp3",
+   "remote": "mce-pron-a4e0c14a9625.mp3",
+   "dur": 1.52,
+   "bytes": 6573,
+   "voice": "Erinome"
+  },
+  "f4d4451a4e05": {
+   "file": "audio/pron/f4d4451a4e05.mp3",
+   "remote": "mce-pron-f4d4451a4e05.mp3",
+   "dur": 1.44,
+   "bytes": 6189,
+   "voice": "Erinome"
+  },
+  "85afbdf29038": {
+   "file": "audio/pron/85afbdf29038.mp3",
+   "remote": "mce-pron-85afbdf29038.mp3",
+   "dur": 1.64,
+   "bytes": 7053,
    "voice": "Erinome"
   }
  }
