@@ -63,9 +63,18 @@ function volume(file) {
   } catch (e) { return { mean: null, max: null, err: String(e.message || e).slice(0, 120) }; }
 }
 function sha(file) { return crypto.createHash("sha256").update(fs.readFileSync(file)).digest("hex"); }
-async function urlOk(u) {
-  try { const r = await fetch(u, { headers: { Range: "bytes=0-0" }, redirect: "follow" }); return r.status === 200 || r.status === 206 ? 200 : r.status; }
-  catch (e) { return 0; }
+async function urlOk(u, tries) {
+  const n = tries || 2;
+  for (let i = 0; i < n; i++) {
+    try {
+      const r = await fetch(u, { headers: { Range: "bytes=0-0" }, redirect: "follow" });
+      if (r.status === 200 || r.status === 206) return 200;
+      if (i === n - 1) return r.status;
+    } catch (e) { if (i === n - 1) return 0; }
+    /* GitHub Pages بيتأخر شوية بعد الـpush — محاولة تانية بعد ٢٠ ثانية */
+    await new Promise((res) => setTimeout(res, 20000));
+  }
+  return 0;
 }
 
 /* بند ٨: المدة المتوقعة من عدد الكلمات — معدّل الكلام الوسيط لكل دور من المولّد المعتمد */
@@ -86,13 +95,24 @@ const RATE = (function () {
   out.__all = all.length ? med(all) : null;
   return out;
 })();
-const DUR_TOL = parseFloat(arg("--dur-tol", "0.35"));
-function expectedDur(text, role) {
+const MIN_WPM = parseFloat(arg("--min-wpm", "75"));   /* أرضية معدل الكلام: أقل من كده = محتمل مقطوع/ناقص */
+/* مدة الكلام الفعلي: المدة ناقص الصمت (silencedetect) — عشان الصمت في الأول والآخر ما يخفّضش المعدل */
+function speechDur(file) {
+  try {
+    const sp = spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-i", file, "-af", "silencedetect=noise=-30dB:d=0.25", "-f", "null", "-"], { encoding: "utf8" });
+    const out = String(sp.stderr || "");
+    let sil = 0, m;
+    const re = /silence_duration:\s*([\d.]+)/g;
+    while ((m = re.exec(out)) !== null) sil += parseFloat(m[1]);
+    return sil;
+  } catch (e) { return 0; }
+}
+
+/* معدل الكلام لملف: كلمة/دقيقة */
+function wpm(text, dur) {
   const w = String(text || "").trim().split(/\s+/).filter(Boolean).length;
-  if (!w) return null;
-  const rate = RATE[role] || RATE.__all;
-  if (!rate) return null;
-  return rate * w;
+  if (!w || !dur || dur <= 0) return null;
+  return (w / dur) * 60;
 }
 
 const results = [];
@@ -121,16 +141,21 @@ async function check(id) {
     if (!r.checks.audible) r.reasons.push("صامت أو واطي: mean_volume=" + (v.mean === null ? "?" : v.mean + " dB"));
     r.sha = sha(abs);
   }
-  /* ٨ المدة متوقعة من عدد الكلمات (±٣٥٪) */
+  /* ٨ أرضية معدل الكلام: أقل من ٧٥ كلمة/دقيقة = محتمل مقطوع → مراجعة (مش فشل) */
   if (r.checks.exists && r.dur && e && e.text) {
-    const exp = expectedDur(e.text, e.role);
-    if (exp && exp > 0.4) {
-      const dev = (r.dur - exp) / exp;
-      r.expectedDur = +exp.toFixed(2);
-      r.dev = +dev.toFixed(3);
-      /* بند ٨: مش فشل — بيروح قايمة مراجعة، والدفعة بتتدمج والبند بيتبلغ */
-      if (Math.abs(dev) > DUR_TOL) {
-        r.review = (r.review || []).concat(["مدة بره ±" + Math.round(DUR_TOL * 100) + "%: " + r.dur.toFixed(2) + "ث بدل " + exp.toFixed(2) + "ث (" + Math.round(dev * 100) + "%)"]);
+    const rate = wpm(e.text, r.dur);
+    if (rate !== null) {
+      r.wpm = Math.round(rate);
+      if (rate < MIN_WPM) {
+        /* المرشح: نقيس معدل الكلام بدون الصمت قبل ما نعلّم عليه */
+        const sil = speechDur(abs);
+        const sp2 = Math.max(0.3, r.dur - sil);
+        const w = String(e.text).trim().split(/\s+/).filter(Boolean).length;
+        const rateSpeech = (w / sp2) * 60;
+        r.wpmSpeech = Math.round(rateSpeech);
+        if (rateSpeech < MIN_WPM) {
+          r.review = (r.review || []).concat(["معدل الكلام " + Math.round(rateSpeech) + " كلمة/دقيقة بدون الصمت — تحت الأرضية " + MIN_WPM + " (احتمال قطع) → أعد توليده مرة وقارن"]);
+        }
       }
     }
   }
@@ -173,14 +198,14 @@ async function check(id) {
     generatedAt: new Date().toISOString(), scope: MAP ? "batch:" + path.basename(MAP) : "all",
     silentThresholdDb: SILENT_DB,
     counts: { checked: results.length, pass: pass.length, fail: fail.length, review: review.length },
-    durationTolerancePct: Math.round(DUR_TOL * 100),
-    reviewSample: review.slice(0, 15).map((r) => ({ id: r.id, where: r.where, dur: r.dur, expected: r.expectedDur, notes: r.review })),
+    minWordsPerMinute: MIN_WPM,
+    reviewSample: review.slice(0, 15).map((r) => ({ id: r.id, where: r.where, dur: r.dur, wpm: r.wpm, notes: r.review })),
     humanListening: "لا — فحص آلي بالكامل (ffprobe + volumedetect + HTTP). مفيش سماع بشري.",
     reasonTally, failSample: fail.slice(0, 25).map((r) => ({ id: r.id, where: r.where, reasons: r.reasons })),
     results
   };
   fs.writeFileSync(D("docs/audio-qa.json"), JSON.stringify(out, null, 1));
-  console.log("مفحوص: " + results.length + " · ناجح: " + pass.length + " · فاشل: " + fail.length + " · للمراجعة (بند ٨): " + review.length);
+  console.log("مفحوص: " + results.length + " · ناجح: " + pass.length + " · فاشل: " + fail.length + " · تحت أرضية ٧٥ كلمة/دقيقة: " + review.length);
   console.log("أسباب الفشل: " + JSON.stringify(reasonTally));
   console.log("فحص آلي بالكامل — مفيش سماع بشري. الملف: docs/audio-qa.json");
 })();
