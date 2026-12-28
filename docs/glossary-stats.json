@@ -1,25 +1,25 @@
 {
-  "total": 1279,
+  "total": 1298,
   "fromOld": 559,
-  "fromLessons": 720,
-  "merged": 507,
+  "fromLessons": 739,
+  "merged": 528,
   "withIpa": 30,
-  "withUsage": 1279,
-  "withLife": 1279,
-  "withPitch": 1279,
+  "withUsage": 1298,
+  "withLife": 1298,
+  "withPitch": 1298,
   "withConf": 559,
-  "withMist": 420,
+  "withMist": 429,
   "withRelated": 559,
   "byLevel": {
     "Pre-A1": 251,
     "A1": 659,
     "B2": 89,
     "B1": 143,
-    "A2": 137
+    "A2": 156
   },
   "byDomain": {
     "D01": 86,
-    "D02": 197,
+    "D02": 202,
     "D06": 129,
     "D03": 91,
     "D10": 34,
@@ -32,7 +32,7 @@
     "D14": 36,
     "D16": 24,
     "D18": 28,
-    "D08": 90,
+    "D08": 104,
     "D12": 22,
     "D17": 4,
     "D15": 3

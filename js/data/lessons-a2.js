@@ -1,4 +1,4 @@
-/* دروس a2 — 10 درسًا مكتوبًا */
+/* دروس a2 — 15 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -2877,6 +2877,1503 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "The passing improved.",
     "a": "التمرير اتحسن."
+   }
+  ]
+ },
+ "U3-2-L01": {
+  "id": "U3-2-L01",
+  "titleEn": "The eleven positions",
+  "goal": "تسمّي المراكز الأحد عشر بالإنجليزي وتشرح دور كل واحد.",
+  "minutes": 24,
+  "explain": [
+   "المراكز: goalkeeper, right-back, centre-back, left-back, defensive midfielder, central midfielder, attacking midfielder, right winger, left winger, striker.",
+   "الاختصارات اللي هتسمعها: GK, RB, CB, LB, DM, CM, AM, RW, LW, ST.",
+   "معرفة الاسم الصح بتخليك تفهم أي خطة بسرعة."
+  ],
+  "words": [
+   {
+    "en": "goalkeeper",
+    "ar": "حارس مرمى",
+    "pron": "جولكيپر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The goalkeeper is ready.",
+     "a": "الحارس جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "right-back",
+    "ar": "ظهير أيمن",
+    "pron": "رايت باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The right-back overlaps.",
+     "a": "الظهير الأيمن بيطلع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "centre-back",
+    "ar": "قلب دفاع",
+    "pron": "سنتر باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two centre-backs.",
+     "a": "قلبي دفاع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "left-back",
+    "ar": "ظهير أيسر",
+    "pron": "ليفت باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The left-back is fast.",
+     "a": "الظهير الأيسر سريع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "defensive midfielder",
+    "ar": "وسط مدافع",
+    "pron": "ديفنسيڤ ميدفيلدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The defensive midfielder covers.",
+     "a": "الوسط المدافع بيغطي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "central midfielder",
+    "ar": "وسط ملعب",
+    "pron": "سنترال ميدفيلدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The central midfielder passes.",
+     "a": "وسط الملعب بيمرر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attacking midfielder",
+    "ar": "وسط مهاجم",
+    "pron": "أتاكينج ميدفيلدر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The attacking midfielder creates.",
+     "a": "الوسط المهاجم بيصنع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "winger",
+    "ar": "جناح",
+    "pron": "وينجر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The winger goes wide.",
+     "a": "الجناح بيخرج للجنب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "striker",
+    "ar": "مهاجم",
+    "pron": "سترايكر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The striker finishes.",
+     "a": "المهاجم بينهي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "full-back",
+    "ar": "ظهير",
+    "pron": "فول باك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The full-backs push up.",
+     "a": "الظهيرين بيطلعوا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He plays as a striker.",
+     "a": "بيلعب مهاجم."
+    },
+    {
+     "e": "My position is midfield.",
+     "a": "مركزي الوسط."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The right-back overlaps the winger.",
+     "a": "الظهير الأيمن بيطلع ورا الجناح."
+    },
+    {
+     "e": "The striker stays central.",
+     "a": "المهاجم بيفضل في النص."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 مراكز",
+    "model": "goalkeeper, right-back, centre-back, midfielder, winger, striker"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح مركزين ودورهم",
+    "model": "The defensive midfielder covers the centre. The striker finishes the attacks."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «goalkeeper»؟",
+    "options": [
+     "حارس مرمى",
+     "ظهير أيمن",
+     "قلب دفاع",
+     "ظهير أيسر"
+    ],
+    "answer": 0,
+    "why": "goalkeeper = حارس مرمى"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ظهير أيمن» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "goalkeeper",
+     "right-back",
+     "centre-back",
+     "left-back"
+    ],
+    "answer": 1,
+    "why": "ظهير أيمن = right-back"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "the",
+     "winger.",
+     "overlaps",
+     "right-back"
+    ],
+    "answer": "The right-back overlaps the winger.",
+    "ar": "الظهير الأيمن بيطلع ورا الجناح."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The right-back overlaps the winger.» — إيه اللي بيطلبه؟",
+    "options": [
+     "قلب دفاع",
+     "ظهير أيسر",
+     "الظهير الأيمن بيطلع ورا الجناح.",
+     "بيلعب مهاجم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الظهير الأيمن بيطلع ورا الجناح."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «قلب دفاع» — تقول إيه في الملعب؟",
+    "options": [
+     "goalkeeper",
+     "right-back",
+     "left-back",
+     "centre-back"
+    ],
+    "answer": 3,
+    "why": "قلب دفاع = centre-back"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "striker معناها؟",
+    "options": [
+     "مهاجم",
+     "مدافع",
+     "جناح"
+    ],
+    "answer": 0,
+    "why": "striker = مهاجم."
+   },
+   {
+    "q": "«وسط مدافع» =؟",
+    "options": [
+     "defensive midfielder",
+     "attacking midfielder",
+     "centre-back"
+    ],
+    "answer": 0,
+    "why": "defensive midfielder."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "goalkeeper",
+     "back": "حارس مرمى"
+    },
+    {
+     "front": "right-back",
+     "back": "ظهير أيمن"
+    },
+    {
+     "front": "centre-back",
+     "back": "قلب دفاع"
+    },
+    {
+     "front": "left-back",
+     "back": "ظهير أيسر"
+    },
+    {
+     "front": "defensive midfielder",
+     "back": "وسط مدافع"
+    },
+    {
+     "front": "central midfielder",
+     "back": "وسط ملعب"
+    },
+    {
+     "front": "attacking midfielder",
+     "back": "وسط مهاجم"
+    },
+    {
+     "front": "winger",
+     "back": "جناح"
+    }
+   ],
+   "prev": [
+    "U3-1-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "4 مراكز: GK, CB, CM, ST.",
+   "bullets": [
+    "حارس · قلب دفاع · وسط · مهاجم"
+   ],
+   "examples": [
+    {
+     "e": "He is a striker.",
+     "a": "هو مهاجم."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The winger goes wide.",
+    "a": "الجناح بيخرج للجنب."
+   }
+  ]
+ },
+ "U3-2-L02": {
+  "id": "U3-2-L02",
+  "titleEn": "Formations",
+  "goal": "تشرح التشكيلات: 4-4-2 و 4-3-3 و 4-2-3-1.",
+  "minutes": 24,
+  "explain": [
+   "التشكيل بيتقال بالأرقام: four-four-two، four-three-three، four-two-three-one.",
+   "كل رقم = عدد اللاعيبة في خط: دفاع، وسط، هجوم.",
+   "أوامر: Play four-four-two. Switch to four-three-three."
+  ],
+  "words": [
+   {
+    "en": "formation",
+    "ar": "تشكيل",
+    "pron": "فورميشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We play 4-4-2.",
+     "a": "بنلعب 4-4-2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shape",
+    "ar": "شكل",
+    "pron": "شيپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep your shape.",
+     "a": "حافظ على شكلكم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "line",
+    "ar": "خط",
+    "pron": "لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The back line is high.",
+     "a": "خط الدفاع عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "back four",
+    "ar": "الرباعي الدفاعي",
+    "pron": "باك فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The back four is compact.",
+     "a": "الرباعي الدفاعي قريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "midfield three",
+    "ar": "تلاتة وسط",
+    "pron": "ميدفيلد ثري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A midfield three.",
+     "a": "تلاتة في الوسط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "front three",
+    "ar": "تلاتة هجوم",
+    "pron": "فرونت ثري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The front three press.",
+     "a": "التلاتة الهجوم بيضغطوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "switch",
+    "ar": "يغيّر",
+    "pron": "سويتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Switch to 4-3-3.",
+     "a": "غيّر لـ4-3-3"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "compact",
+    "ar": "قريب/متلاصق",
+    "pron": "كومپاكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Stay compact.",
+     "a": "خليكوا قريبين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "قراءة التشكيل",
+   "body": "4-4-2 = 4 دفاع · 4 وسط · 2 هجوم. وبتتقال: four-four-two.",
+   "examples": [
+    {
+     "e": "We play four-three-three.",
+     "a": "بنلعب 4-3-3."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Switch to plan B.",
+     "a": "غيّر لخطة ب."
+    },
+    {
+     "e": "Keep your shape.",
+     "a": "حافظ على شكلك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Play four-four-two and stay compact.",
+     "a": "العبوا 4-4-2 وخليكوا قريبين."
+    },
+    {
+     "e": "The front three press high.",
+     "a": "التلاتة الهجوم بيضغطوا عالي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تشكيلات بالحروف",
+    "model": "four-four-two, four-three-three, four-two-three-one"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح التشكيل والدور",
+    "model": "We play four-three-three. The front three press and the back four stays compact."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «formation»؟",
+    "options": [
+     "تشكيل",
+     "شكل",
+     "خط",
+     "الرباعي الدفاعي"
+    ],
+    "answer": 0,
+    "why": "formation = تشكيل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شكل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "formation",
+     "shape",
+     "line",
+     "back four"
+    ],
+    "answer": 1,
+    "why": "شكل = shape"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "Play",
+     "stay",
+     "compact.",
+     "four-four-two"
+    ],
+    "answer": "Play four-four-two and stay compact.",
+    "ar": "العبوا 4-4-2 وخليكوا قريبين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Play four-four-two and stay compact.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خط",
+     "الرباعي الدفاعي",
+     "العبوا 4-4-2 وخليكوا قريبين.",
+     "غيّر لخطة ب."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: العبوا 4-4-2 وخليكوا قريبين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خط» — تقول إيه في الملعب؟",
+    "options": [
+     "formation",
+     "shape",
+     "back four",
+     "line"
+    ],
+    "answer": 3,
+    "why": "خط = line"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "4-3-3 فيها كام في الوسط؟",
+    "options": [
+     "3",
+     "4",
+     "2"
+    ],
+    "answer": 0,
+    "why": "الرقم التاني = الوسط."
+   },
+   {
+    "q": "compact معناها؟",
+    "options": [
+     "قريب/متلاصق",
+     "واسع",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "compact = متلاصق."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "formation",
+     "back": "تشكيل"
+    },
+    {
+     "front": "shape",
+     "back": "شكل"
+    },
+    {
+     "front": "line",
+     "back": "خط"
+    },
+    {
+     "front": "back four",
+     "back": "الرباعي الدفاعي"
+    },
+    {
+     "front": "midfield three",
+     "back": "تلاتة وسط"
+    },
+    {
+     "front": "front three",
+     "back": "تلاتة هجوم"
+    },
+    {
+     "front": "switch",
+     "back": "يغيّر"
+    },
+    {
+     "front": "compact",
+     "back": "قريب/متلاصق"
+    }
+   ],
+   "prev": [
+    "U3-2-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "تشكيل واحد: 4-4-2.",
+   "bullets": [
+    "four-four-two"
+   ],
+   "examples": [
+    {
+     "e": "We play 4-4-2.",
+     "a": "بنلعب 4-4-2."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Switch to 4-3-3.",
+    "a": "غيّر لـ4-3-3."
+   }
+  ]
+ },
+ "U3-2-L03": {
+  "id": "U3-2-L03",
+  "titleEn": "Modals for instructions",
+  "goal": "تستخدم can / must / should في التعليمات والتحليل.",
+  "minutes": 22,
+  "explain": [
+   "can = يقدر · must = لازم · should = يفضل/الأفضل.",
+   "أمثلة: You can pass first time. You must stay compact. You should scan before the ball.",
+   "دي لغة التدريب المحترف: مش أوامر بس، لكن توجيه."
+  ],
+  "words": [
+   {
+    "en": "can",
+    "ar": "يقدر",
+    "pron": "كان",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "You can pass first time.",
+     "a": "تقدر تمرر من أول لمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "must",
+    "ar": "لازم",
+    "pron": "مَست",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "You must stay compact.",
+     "a": "لازم تفضلوا قريبين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "should",
+    "ar": "يفضل",
+    "pron": "شود",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "You should scan early.",
+     "a": "يفضل تبص بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "have to",
+    "ar": "مضطر",
+    "pron": "هاڤ تو",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "We have to win.",
+     "a": "لازم نكسب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "need to",
+    "ar": "محتاج",
+    "pron": "نيد تو",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "We need to press.",
+     "a": "محتاجين نضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "allowed",
+    "ar": "مسموح",
+    "pron": "ألاود",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "You are not allowed to dive in.",
+     "a": "مش مسموح تتدخل بسرعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "can / must / should",
+   "body": "can (قدرة) · must (إلزام) · should (نصيحة) + فعل مجرد.",
+   "examples": [
+    {
+     "e": "You must stay compact.",
+     "a": "لازم تفضلوا قريبين."
+    },
+    {
+     "e": "You should scan.",
+     "a": "يفضل تبص."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "You should rest.",
+     "a": "يفضل ترتاح."
+    },
+    {
+     "e": "You must be on time.",
+     "a": "لازم تكون في الميعاد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "You must hold the line.",
+     "a": "لازم تحافظوا على الخط."
+    },
+    {
+     "e": "You can play out from the back.",
+     "a": "تقرروا تطلعوا بالكورة من ورا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات بـ can/must/should",
+    "model": "You can pass first time. You must stay compact. You should scan early."
+   },
+   {
+    "type": "say",
+    "prompt": "ادي 3 تعليمات للفريق",
+    "model": "You must stay compact. You should press together. You can play out from the back."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «can»؟",
+    "options": [
+     "يقدر",
+     "لازم",
+     "يفضل",
+     "مضطر"
+    ],
+    "answer": 0,
+    "why": "can = يقدر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «لازم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "can",
+     "must",
+     "should",
+     "have to"
+    ],
+    "answer": 1,
+    "why": "لازم = must"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "You",
+     "the",
+     "must",
+     "hold",
+     "line."
+    ],
+    "answer": "You must hold the line.",
+    "ar": "لازم تحافظوا على الخط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «You must hold the line.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يفضل",
+     "مضطر",
+     "لازم تحافظوا على الخط.",
+     "يفضل ترتاح."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: لازم تحافظوا على الخط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يفضل» — تقول إيه في الملعب؟",
+    "options": [
+     "can",
+     "must",
+     "have to",
+     "should"
+    ],
+    "answer": 3,
+    "why": "يفضل = should"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«لازم» =؟",
+    "options": [
+     "must",
+     "can",
+     "should"
+    ],
+    "answer": 0,
+    "why": "must = لازم."
+   },
+   {
+    "q": "«يفضل» =؟",
+    "options": [
+     "should",
+     "must",
+     "can"
+    ],
+    "answer": 0,
+    "why": "should = نصيحة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "can",
+     "back": "يقدر"
+    },
+    {
+     "front": "must",
+     "back": "لازم"
+    },
+    {
+     "front": "should",
+     "back": "يفضل"
+    },
+    {
+     "front": "have to",
+     "back": "مضطر"
+    },
+    {
+     "front": "need to",
+     "back": "محتاج"
+    },
+    {
+     "front": "allowed",
+     "back": "مسموح"
+    }
+   ],
+   "prev": [
+    "U3-2-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: must / should.",
+   "bullets": [
+    "لازم · يفضل"
+   ],
+   "examples": [
+    {
+     "e": "You must stay compact.",
+     "a": "لازم تفضلوا قريبين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "You can pass first time.",
+    "a": "تقدر تمرر من أول لمسة."
+   }
+  ]
+ },
+ "U3-2-L04": {
+  "id": "U3-2-L04",
+  "titleEn": "Principles of play",
+  "goal": "تشرح مبادئ اللعب: العرض، العمق، الاختراق.",
+  "minutes": 24,
+  "explain": [
+   "المبادئ: width (عرض), depth (عمق), penetration (اختراق), mobility (حركة), support (مساندة).",
+   "الجمل: Create width. Play with depth. Penetrate the line.",
+   "دي لغة التحليل التكتيكي الأولى."
+  ],
+  "words": [
+   {
+    "en": "width",
+    "ar": "عرض",
+    "pron": "ويدث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Create width on the right.",
+     "a": "اعمل عرض على اليمين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "depth",
+    "ar": "عمق",
+    "pron": "ديبث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Play with depth.",
+     "a": "العب بعمق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "penetration",
+    "ar": "اختراق",
+    "pron": "پِنِتريشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Penetration through the middle.",
+     "a": "اختراق من النص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mobility",
+    "ar": "حركة",
+    "pron": "موبيليتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Mobility off the ball.",
+     "a": "حركة بدون كرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "support",
+    "ar": "مساندة",
+    "pron": "سوپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Support the player with the ball.",
+     "a": "ساند اللاعب اللي معاه الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "space",
+    "ar": "مساحة",
+    "pron": "سپيس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use the space.",
+     "a": "استخدم المساحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "overload",
+    "ar": "زيادة عددية",
+    "pron": "أوڤرلود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Create an overload.",
+     "a": "اعمل زيادة عددية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "switch play",
+    "ar": "تغيير اتجاه اللعب",
+    "pron": "سويتش پلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Switch play to the far side.",
+     "a": "غيّر اللعب للناحية البعيدة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Use the space.",
+     "a": "استخدم المساحة."
+    },
+    {
+     "e": "Support each other.",
+     "a": "ساندوا بعض."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Create width and play with depth.",
+     "a": "اعملوا عرض والعبوا بعمق."
+    },
+    {
+     "e": "Support the ball carrier.",
+     "a": "ساندوا اللي معاه الكورة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 مبادئ لعب",
+    "model": "width, depth, penetration, support"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح 3 مبادئ بجمل",
+    "model": "Create width on the right. Play with depth. Support the ball carrier."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «width»؟",
+    "options": [
+     "عرض",
+     "عمق",
+     "اختراق",
+     "حركة"
+    ],
+    "answer": 0,
+    "why": "width = عرض"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عمق» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "width",
+     "depth",
+     "penetration",
+     "mobility"
+    ],
+    "answer": 1,
+    "why": "عمق = depth"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "play",
+     "with",
+     "width",
+     "Create",
+     "depth."
+    ],
+    "answer": "Create width and play with depth.",
+    "ar": "اعملوا عرض والعبوا بعمق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Create width and play with depth.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اختراق",
+     "حركة",
+     "اعملوا عرض والعبوا بعمق.",
+     "استخدم المساحة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اعملوا عرض والعبوا بعمق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اختراق» — تقول إيه في الملعب؟",
+    "options": [
+     "width",
+     "depth",
+     "mobility",
+     "penetration"
+    ],
+    "answer": 3,
+    "why": "اختراق = penetration"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "width معناها؟",
+    "options": [
+     "عرض",
+     "عمق",
+     "اختراق"
+    ],
+    "answer": 0,
+    "why": "width = عرض."
+   },
+   {
+    "q": "«ساند اللاعب» =؟",
+    "options": [
+     "Support the player.",
+     "Penetrate the player.",
+     "Overload the player."
+    ],
+    "answer": 0,
+    "why": "support = ساند."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "width",
+     "back": "عرض"
+    },
+    {
+     "front": "depth",
+     "back": "عمق"
+    },
+    {
+     "front": "penetration",
+     "back": "اختراق"
+    },
+    {
+     "front": "mobility",
+     "back": "حركة"
+    },
+    {
+     "front": "support",
+     "back": "مساندة"
+    },
+    {
+     "front": "space",
+     "back": "مساحة"
+    },
+    {
+     "front": "overload",
+     "back": "زيادة عددية"
+    },
+    {
+     "front": "switch play",
+     "back": "تغيير اتجاه اللعب"
+    }
+   ],
+   "prev": [
+    "U3-2-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 مبادئ: width, depth, support.",
+   "bullets": [
+    "عرض · عمق · مساندة"
+   ],
+   "examples": [
+    {
+     "e": "Create width.",
+     "a": "اعمل عرض."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Switch play to the far side.",
+    "a": "غيّر اللعب للناحية البعيدة."
+   }
+  ]
+ },
+ "U3-2-L05": {
+  "id": "U3-2-L05",
+  "titleEn": "Pressing and defending as a unit",
+  "goal": "تشرح الضغط والدفاع الجماعي بلغة دقيقة.",
+  "minutes": 24,
+  "explain": [
+   "الضغط مش فردي: press together, cover, balance.",
+   "مصطلحات: press trigger, cover shadow, compact block, counter-press.",
+   "أوامر: Press together! Cover the centre! Don't dive in!"
+  ],
+  "words": [
+   {
+    "en": "press",
+    "ar": "يضغط",
+    "pron": "پريس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Press together!",
+     "a": "اضغطوا مع بعض!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cover",
+    "ar": "يغطي",
+    "pron": "كَوَر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Cover the centre.",
+     "a": "غطي الوسط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "balance",
+    "ar": "توازن",
+    "pron": "بالانس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Keep the balance.",
+     "a": "حافظ على التوازن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "press trigger",
+    "ar": "مُحفّز الضغط",
+    "pron": "پريس تريجَر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The press trigger is a bad touch.",
+     "a": "محفّز الضغط لمسة غلط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cover shadow",
+    "ar": "ظل التغطية",
+    "pron": "كَوَر شادو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Stand in the cover shadow.",
+     "a": "قف في ظل التغطية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "compact block",
+    "ar": "كتلة قريبة",
+    "pron": "كومپاكت بلوك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A compact block of eight.",
+     "a": "كتلة قريبة من تمانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "counter-press",
+    "ar": "ضغط بعد الفقد",
+    "pron": "كاونتر پريس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Counter-press immediately.",
+     "a": "اضغط فورًا بعد الفقد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "delay",
+    "ar": "يأخر",
+    "pron": "ديلاي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Delay the attack.",
+     "a": "أخر الهجمة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Work together.",
+     "a": "اشتغلوا مع بعض."
+    },
+    {
+     "e": "Keep your balance.",
+     "a": "حافظ على توازنك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Press together and cover the centre.",
+     "a": "اضغطوا مع بعض وغطوا الوسط."
+    },
+    {
+     "e": "Counter-press immediately after losing the ball.",
+     "a": "اضغطوا فورًا بعد فقد الكورة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعليمات ضغط",
+    "model": "Press together. Cover the centre. Counter-press immediately."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة الضغط",
+    "model": "When they pass back, press together. Cover the centre and stay compact."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «press»؟",
+    "options": [
+     "يضغط",
+     "يغطي",
+     "توازن",
+     "مُحفّز الضغط"
+    ],
+    "answer": 0,
+    "why": "press = يضغط"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يغطي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "press",
+     "cover",
+     "balance",
+     "press trigger"
+    ],
+    "answer": 1,
+    "why": "يغطي = cover"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "the",
+     "Press",
+     "cover",
+     "centre.",
+     "together"
+    ],
+    "answer": "Press together and cover the centre.",
+    "ar": "اضغطوا مع بعض وغطوا الوسط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Press together and cover the centre.» — إيه اللي بيطلبه؟",
+    "options": [
+     "توازن",
+     "مُحفّز الضغط",
+     "اضغطوا مع بعض وغطوا الوسط.",
+     "اشتغلوا مع بعض."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اضغطوا مع بعض وغطوا الوسط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «توازن» — تقول إيه في الملعب؟",
+    "options": [
+     "press",
+     "cover",
+     "press trigger",
+     "balance"
+    ],
+    "answer": 3,
+    "why": "توازن = balance"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "counter-press معناها؟",
+    "options": [
+     "ضغط فوري بعد فقد الكورة",
+     "دفاع عميق",
+     "تبديل",
+     "هجمة مرتدة"
+    ],
+    "answer": 0,
+    "why": "counter-press = الضغط بعد الفقد."
+   },
+   {
+    "q": "«غطي الوسط» =؟",
+    "options": [
+     "Cover the centre.",
+     "Press the centre.",
+     "Delay the centre."
+    ],
+    "answer": 0,
+    "why": "cover = غطي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "press",
+     "back": "يضغط"
+    },
+    {
+     "front": "cover",
+     "back": "يغطي"
+    },
+    {
+     "front": "balance",
+     "back": "توازن"
+    },
+    {
+     "front": "press trigger",
+     "back": "مُحفّز الضغط"
+    },
+    {
+     "front": "cover shadow",
+     "back": "ظل التغطية"
+    },
+    {
+     "front": "compact block",
+     "back": "كتلة قريبة"
+    },
+    {
+     "front": "counter-press",
+     "back": "ضغط بعد الفقد"
+    },
+    {
+     "front": "delay",
+     "back": "يأخر"
+    }
+   ],
+   "prev": [
+    "U3-2-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: press, cover.",
+   "bullets": [
+    "اضغط · غطي"
+   ],
+   "examples": [
+    {
+     "e": "Press together!",
+     "a": "اضغطوا مع بعض!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Stay compact.",
+    "a": "خليكوا قريبين."
    }
   ]
  }
