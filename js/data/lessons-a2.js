@@ -1,4 +1,4 @@
-/* دروس a2 — 5 درسًا مكتوبًا */
+/* دروس a2 — 10 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -1503,6 +1503,1373 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     {
      "e": "The session began at six.",
      "a": "الحصة بدأت ستة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The passing improved.",
+    "a": "التمرير اتحسن."
+   }
+  ]
+ },
+ "U3-1-L06": {
+  "id": "U3-1-L06",
+  "titleEn": "Past tense in a match report",
+  "goal": "تكتب فقرات تقرير مباراة بالماضي.",
+  "minutes": 24,
+  "explain": [
+   "تقرير المباراة كله ماضي: We started well. They scored first. We equalised.",
+   "أفعال التقرير: scored, conceded, equalised, dominated, missed.",
+   "الترتيب الزمني هو اللي بيخلي التقرير مفهوم."
+  ],
+  "words": [
+   {
+    "en": "started",
+    "ar": "بدأ",
+    "pron": "ستارتِد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We started well.",
+     "a": "بدأنا كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scored",
+    "ar": "سجل",
+    "pron": "سكورد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They scored first.",
+     "a": "هم سجلوا الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "conceded",
+    "ar": "استقبل هدف",
+    "pron": "كونسيدِد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We conceded early.",
+     "a": "استقبلنا هدف بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "equalised",
+    "ar": "تعادل",
+    "pron": "إيكوالايزد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We equalised in the second half.",
+     "a": "تعادلنا في الشوط التاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dominated",
+    "ar": "سيطر",
+    "pron": "دومينيتِد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We dominated possession.",
+     "a": "سيطرنا على الاستحواذ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "missed",
+    "ar": "أهدر",
+    "pron": "ميست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He missed a chance.",
+     "a": "أهدر فرصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "changed",
+    "ar": "غيّر",
+    "pron": "تشينجد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We changed the shape.",
+     "a": "غيّرنا الشكل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lost",
+    "ar": "خسر",
+    "pron": "لوست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We lost 1-0.",
+     "a": "خسرنا 1-0"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I missed the bus.",
+     "a": "فاتني الأتوبيس."
+    },
+    {
+     "e": "We changed the plan.",
+     "a": "غيّرنا الخطة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We conceded early and equalised late.",
+     "a": "استقبلنا بدري وتعادلنا متأخر."
+    },
+    {
+     "e": "We dominated but missed chances.",
+     "a": "سيطرنا لكن أهدرنا فرص."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل تقرير مباراة",
+    "model": "We started well. They scored first. We equalised in the second half. We dominated but missed chances."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي المباراة في 4 جمل",
+    "model": "We started well. They scored first. We changed the shape and equalised. We lost on a late goal."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «started»؟",
+    "options": [
+     "بدأ",
+     "سجل",
+     "استقبل هدف",
+     "تعادل"
+    ],
+    "answer": 0,
+    "why": "started = بدأ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «سجل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "started",
+     "scored",
+     "conceded",
+     "equalised"
+    ],
+    "answer": 1,
+    "why": "سجل = scored"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "and",
+     "early",
+     "late.",
+     "conceded",
+     "equalised"
+    ],
+    "answer": "We conceded early and equalised late.",
+    "ar": "استقبلنا بدري وتعادلنا متأخر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We conceded early and equalised late.» — إيه اللي بيطلبه؟",
+    "options": [
+     "استقبل هدف",
+     "تعادل",
+     "استقبلنا بدري وتعادلنا متأخر.",
+     "فاتني الأتوبيس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: استقبلنا بدري وتعادلنا متأخر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «استقبل هدف» — تقول إيه في الملعب؟",
+    "options": [
+     "started",
+     "scored",
+     "equalised",
+     "conceded"
+    ],
+    "answer": 3,
+    "why": "استقبل هدف = conceded"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "conceded معناها؟",
+    "options": [
+     "استقبل هدف",
+     "سجل",
+     "أهدر"
+    ],
+    "answer": 0,
+    "why": "conceded = استقبل هدف."
+   },
+   {
+    "q": "«سيطرنا على الاستحواذ» =؟",
+    "options": [
+     "We dominated possession.",
+     "We dominate possession.",
+     "We dominating possession."
+    ],
+    "answer": 0,
+    "why": "الماضي dominated."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "started",
+     "back": "بدأ"
+    },
+    {
+     "front": "scored",
+     "back": "سجل"
+    },
+    {
+     "front": "conceded",
+     "back": "استقبل هدف"
+    },
+    {
+     "front": "equalised",
+     "back": "تعادل"
+    },
+    {
+     "front": "dominated",
+     "back": "سيطر"
+    },
+    {
+     "front": "missed",
+     "back": "أهدر"
+    },
+    {
+     "front": "changed",
+     "back": "غيّر"
+    },
+    {
+     "front": "lost",
+     "back": "خسر"
+    }
+   ],
+   "prev": [
+    "U3-1-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أفعال: scored, conceded, equalised.",
+   "bullets": [
+    "سجل · استقبل · تعادل"
+   ],
+   "examples": [
+    {
+     "e": "They scored first.",
+     "a": "هم سجلوا الأول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He missed a chance.",
+    "a": "أهدر فرصة."
+   }
+  ]
+ },
+ "U3-1-L07": {
+  "id": "U3-1-L07",
+  "titleEn": "Daily life: talking about yesterday",
+  "goal": "تحكي عن يومك إمبارح بجمل بسيطة.",
+  "minutes": 20,
+  "explain": [
+   "استخدم الماضي: I woke up at six. I went to the pitch. I met the players.",
+   "اربط بـ then و after that.",
+   "دي أسهل طريقة تتدرب على الماضي كل يوم."
+  ],
+  "words": [
+   {
+    "en": "woke up",
+    "ar": "صحيت",
+    "pron": "ووك أپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I woke up at six.",
+     "a": "صحيت الساعة ستة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "met",
+    "ar": "قابلت",
+    "pron": "ميت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I met the players.",
+     "a": "قابلت اللاعيبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ate",
+    "ar": "أكلت",
+    "pron": "إيت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I ate at eight.",
+     "a": "أكلت الساعة تمانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drank",
+    "ar": "شربت",
+    "pron": "درانك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I drank water.",
+     "a": "شربت مية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bought",
+    "ar": "اشتريت",
+    "pron": "بوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I bought a ball.",
+     "a": "اشتريت كورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "slept",
+    "ar": "نمت",
+    "pron": "سليپت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I slept at eleven.",
+     "a": "نمt الساعة حداشر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I woke up late.",
+     "a": "صحيت متأخر."
+    },
+    {
+     "e": "I bought bread.",
+     "a": "اشتريت عيش."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I met the new player yesterday.",
+     "a": "قابلت اللاعب الجديد إمبارح."
+    },
+    {
+     "e": "I drank water after training.",
+     "a": "شربت مية بعد التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن إمبارح",
+    "model": "I woke up at six. I went to the pitch. I met the players. I coached for one hour. I slept at eleven."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي يومك إمبارح",
+    "model": "I woke up at six. I went to the pitch and met the players. I coached for one hour. Then I went home."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «woke up»؟",
+    "options": [
+     "صحيت",
+     "قابلت",
+     "أكلت",
+     "شربت"
+    ],
+    "answer": 0,
+    "why": "woke up = صحيت"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قابلت» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "woke up",
+     "met",
+     "ate",
+     "drank"
+    ],
+    "answer": 1,
+    "why": "قابلت = met"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "met",
+     "the",
+     "new",
+     "player",
+     "yesterday."
+    ],
+    "answer": "I met the new player yesterday.",
+    "ar": "قابلت اللاعب الجديد إمبارح."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I met the new player yesterday.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أكلت",
+     "شربت",
+     "قابلت اللاعب الجديد إمبارح.",
+     "صحيت متأخر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قابلت اللاعب الجديد إمبارح."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أكلت» — تقول إيه في الملعب؟",
+    "options": [
+     "woke up",
+     "met",
+     "drank",
+     "ate"
+    ],
+    "answer": 3,
+    "why": "أكلت = ate"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "ماضي eat؟",
+    "options": [
+     "ate",
+     "eated",
+     "eaten"
+    ],
+    "answer": 0,
+    "why": "eat → ate."
+   },
+   {
+    "q": "«اشتريت كورة» =؟",
+    "options": [
+     "I bought a ball.",
+     "I buy a ball.",
+     "I bought ball."
+    ],
+    "answer": 0,
+    "why": "bought + a."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "woke up",
+     "back": "صحيت"
+    },
+    {
+     "front": "met",
+     "back": "قابلت"
+    },
+    {
+     "front": "ate",
+     "back": "أكلت"
+    },
+    {
+     "front": "drank",
+     "back": "شربت"
+    },
+    {
+     "front": "bought",
+     "back": "اشتريت"
+    },
+    {
+     "front": "slept",
+     "back": "نمت"
+    }
+   ],
+   "prev": [
+    "U3-1-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أفعال: woke up, went, met.",
+   "bullets": [
+    "صحيت · رحت · قابلت"
+   ],
+   "examples": [
+    {
+     "e": "I woke up at six.",
+     "a": "صحيت ستة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I slept at eleven.",
+    "a": "نمt حداشر."
+   }
+  ]
+ },
+ "U3-1-L08": {
+  "id": "U3-1-L08",
+  "titleEn": "Listening: a coach recounts a session",
+  "goal": "تسمع مدرب بيحكي حصة وتطلع الأحداث بالترتيب.",
+  "minutes": 20,
+  "explain": [
+   "الحكي فيه: بداية، مشكلة، تصحيح، نتيجة.",
+   "كلمات مفتاحية: we started, they were tired, I changed, it improved.",
+   "اسمع الأفعال الماضية — هي العمود الفقري."
+  ],
+  "words": [
+   {
+    "en": "recount",
+    "ar": "يحكي",
+    "pron": "ريكَونت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Recount the session.",
+     "a": "احكي الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "problem",
+    "ar": "مشكلة",
+    "pron": "پرابلَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One problem today.",
+     "a": "مشكلة واحدة النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "solution",
+    "ar": "حل",
+    "pron": "سوليوشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The solution was simple.",
+     "a": "الحل كان بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improved",
+    "ar": "اتحسن",
+    "pron": "إمپروڤد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It improved after that.",
+     "a": "اتحسن بعد كده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "because",
+    "ar": "لأن",
+    "pron": "بيكوز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Because they were tired.",
+     "a": "لأنهم كانوا تعبانين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "so",
+    "ar": "عشان كده",
+    "pron": "سو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "So I changed the drill.",
+     "a": "عشان كده غيّرت التمرين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "One problem, one solution.",
+     "a": "مشكلة واحدة، حل واحد."
+    },
+    {
+     "e": "It improved.",
+     "a": "اتحسن."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The players were tired, so I changed the drill.",
+     "a": "اللاعيبة كانوا تعبانين، عشان كده غيّرت التمرين."
+    },
+    {
+     "e": "It improved after that.",
+     "a": "اتحسن بعد كده."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب مشكلة وحل في 3 جمل",
+    "model": "The players were tired. So I changed the drill. The passing improved."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي حصة بمشكلة وحل",
+    "model": "We started with passing. The players were tired, so I changed the drill. It improved after that."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «recount»؟",
+    "options": [
+     "يحكي",
+     "مشكلة",
+     "حل",
+     "اتحسن"
+    ],
+    "answer": 0,
+    "why": "recount = يحكي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مشكلة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "recount",
+     "problem",
+     "solution",
+     "improved"
+    ],
+    "answer": 1,
+    "why": "مشكلة = problem"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "so",
+     "The",
+     "the",
+     "were",
+     "tired,",
+     "drill.",
+     "players",
+     "changed"
+    ],
+    "answer": "The players were tired, so I changed the drill.",
+    "ar": "اللاعيبة كانوا تعبانين، عشان كده غيّرت التمرين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The players were tired, so I changed the drill.» — إيه اللي بيطلبه؟",
+    "options": [
+     "حل",
+     "اتحسن",
+     "اللاعيبة كانوا تعبانين، عشان كده غيّرت التمرين.",
+     "مشكلة واحدة، حل واحد."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اللاعيبة كانوا تعبانين، عشان كده غيّرت التمرين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «حل» — تقول إيه في الملعب؟",
+    "options": [
+     "recount",
+     "problem",
+     "improved",
+     "solution"
+    ],
+    "answer": 3,
+    "why": "حل = solution"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "so معناها؟",
+    "options": [
+     "عشان كده",
+     "لأن",
+     "لكن"
+    ],
+    "answer": 0,
+    "why": "so = عشان كده (نتيجة)."
+   },
+   {
+    "q": "because معناها؟",
+    "options": [
+     "لأن",
+     "عشان كده",
+     "بعد"
+    ],
+    "answer": 0,
+    "why": "because = السبب."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "recount",
+     "back": "يحكي"
+    },
+    {
+     "front": "problem",
+     "back": "مشكلة"
+    },
+    {
+     "front": "solution",
+     "back": "حل"
+    },
+    {
+     "front": "improved",
+     "back": "اتحسن"
+    },
+    {
+     "front": "because",
+     "back": "لأن"
+    },
+    {
+     "front": "so",
+     "back": "عشان كده"
+    }
+   ],
+   "prev": [
+    "U3-1-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين.",
+   "bullets": [
+    "They were tired, so I changed. · It improved."
+   ],
+   "examples": [
+    {
+     "e": "It improved.",
+     "a": "اتحسن."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The solution was simple.",
+    "a": "الحل كان بسيط."
+   }
+  ]
+ },
+ "U3-1-L09": {
+  "id": "U3-1-L09",
+  "titleEn": "Writing: six-line session report",
+  "goal": "تكتب تقرير حصة في 6 جمل بالماضي.",
+  "minutes": 24,
+  "explain": [
+   "التقرير: الهدف → الحضور → ما تم → المشكلة → الحل → الخطة القادمة.",
+   "كله ماضي ما عدا الخطة القادمة (مستقبل بسيط بـ will).",
+   "ده الشكل اللي الأكاديمية بتطلبه."
+  ],
+  "words": [
+   {
+    "en": "attendance",
+    "ar": "الحضور",
+    "pron": "أتندنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Attendance was good.",
+     "a": "الحضور كان كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "aim",
+    "ar": "هدف",
+    "pron": "إيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The aim was passing.",
+     "a": "الهدف كان التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "problem",
+    "ar": "مشكلة",
+    "pron": "پرابلَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One problem: first touch.",
+     "a": "مشكلة واحدة: اللمسة الأولى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "solution",
+    "ar": "حل",
+    "pron": "سوليوشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The solution: more reps.",
+     "a": "الحل: تكرارات أكتر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next session",
+    "ar": "الحصة الجاية",
+    "pron": "نيكست سيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Next session we work on shooting.",
+     "a": "الحصة الجاية هنشتغل على التسديد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "ريبورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short report.",
+     "a": "تقرير قصير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Attendance was good.",
+     "a": "الحضور كان كويس."
+    },
+    {
+     "e": "Next week, same time.",
+     "a": "الأسبوع الجاي، نفس الوقت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The aim was passing under pressure.",
+     "a": "الهدف كان التمرير تحت الضغط."
+    },
+    {
+     "e": "Next session we work on shooting.",
+     "a": "الحصة الجاية هنشتغل على التسديد."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير حصة في 6 جمل",
+    "model": "The aim was passing. Attendance was good. We worked on short passes. The problem was the first touch. The solution was more reps. Next session we work on shooting."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا التقرير بصوت عالي",
+    "model": "The aim was passing. We worked on short passes. The first touch was the problem. Next session we work on shooting."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «attendance»؟",
+    "options": [
+     "الحضور",
+     "هدف",
+     "مشكلة",
+     "حل"
+    ],
+    "answer": 0,
+    "why": "attendance = الحضور"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هدف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "attendance",
+     "aim",
+     "problem",
+     "solution"
+    ],
+    "answer": 1,
+    "why": "هدف = aim"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "aim",
+     "was",
+     "under",
+     "passing",
+     "pressure."
+    ],
+    "answer": "The aim was passing under pressure.",
+    "ar": "الهدف كان التمرير تحت الضغط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The aim was passing under pressure.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مشكلة",
+     "حل",
+     "الهدف كان التمرير تحت الضغط.",
+     "الحضور كان كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الهدف كان التمرير تحت الضغط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مشكلة» — تقول إيه في الملعب؟",
+    "options": [
+     "attendance",
+     "aim",
+     "solution",
+     "problem"
+    ],
+    "answer": 3,
+    "why": "مشكلة = problem"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "التقرير كله في أي زمن؟",
+    "options": [
+     "الماضي (ما عدا الخطة)",
+     "الحاضر",
+     "المستقبل"
+    ],
+    "answer": 0,
+    "why": "الماضي للحكي، والمستقبل للخطة."
+   },
+   {
+    "q": "attendance معناها؟",
+    "options": [
+     "الحضور",
+     "الهدف",
+     "الحل"
+    ],
+    "answer": 0,
+    "why": "attendance = الحضور."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "attendance",
+     "back": "الحضور"
+    },
+    {
+     "front": "aim",
+     "back": "هدف"
+    },
+    {
+     "front": "problem",
+     "back": "مشكلة"
+    },
+    {
+     "front": "solution",
+     "back": "حل"
+    },
+    {
+     "front": "next session",
+     "back": "الحصة الجاية"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    }
+   ],
+   "prev": [
+    "U3-1-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 سطور بس.",
+   "bullets": [
+    "Aim · problem · next session"
+   ],
+   "examples": [
+    {
+     "e": "The aim was passing.",
+     "a": "الهدف كان التمرير."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Next session we work on shooting.",
+    "a": "الحصة الجاية التسديد."
+   }
+  ]
+ },
+ "U3-1-L10": {
+  "id": "U3-1-L10",
+  "titleEn": "Review and test",
+  "goal": "مراجعة وحدة الماضي: منتظم، شاذ، was/were، did، تقرير الحصة والمباراة.",
+  "minutes": 22,
+  "explain": [
+   "الوحدة دي خلّتك تحكي أي حاجة حصلت — حصة أو مباراة أو يومك.",
+   "الاختبار بيقيس الأفعال والنطق والترتيب."
+  ],
+  "words": [
+   {
+    "en": "yesterday",
+    "ar": "إمبارح",
+    "pron": "يستردي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is yesterday.",
+     "a": "إمبارح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "last week",
+    "ar": "الأسبوع اللي فات",
+    "pron": "لاست ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is last week.",
+     "a": "الأسبوع اللي فات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "ريبورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is report.",
+     "a": "تقرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "result",
+    "ar": "نتيجة",
+    "pron": "ريزَلت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is result.",
+     "a": "نتيجة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "match",
+    "ar": "مباراة",
+    "pron": "ماتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is match.",
+     "a": "مباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session",
+    "ar": "حصة",
+    "pron": "سيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is session.",
+     "a": "حصة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Yesterday was long.",
+     "a": "إمبارح كان طويل."
+    },
+    {
+     "e": "Last week was busy.",
+     "a": "الأسبوع اللي فات كان مشغول."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We trained and the passing improved.",
+     "a": "اتدربنا والتمرير اتحسن."
+    },
+    {
+     "e": "We conceded early and lost.",
+     "a": "استقبلنا بدري وخسرنا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل ماضي عن حصة ومباراة",
+    "model": "We trained on Tuesday. The session was hard. We played a match on Friday. We won 2-1."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي أسبوعك الماضي",
+    "model": "We trained twice last week. The sessions were hard. We played on Friday and we won."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «yesterday»؟",
+    "options": [
+     "إمبارح",
+     "الأسبوع اللي فات",
+     "تقرير",
+     "نتيجة"
+    ],
+    "answer": 0,
+    "why": "yesterday = إمبارح"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الأسبوع اللي فات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "yesterday",
+     "last week",
+     "report",
+     "result"
+    ],
+    "answer": 1,
+    "why": "الأسبوع اللي فات = last week"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "and",
+     "the",
+     "trained",
+     "passing",
+     "improved."
+    ],
+    "answer": "We trained and the passing improved.",
+    "ar": "اتدربنا والتمرير اتحسن."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We trained and the passing improved.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تقرير",
+     "نتيجة",
+     "اتدربنا والتمرير اتحسن.",
+     "إمبارح كان طويل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اتدربنا والتمرير اتحسن."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تقرير» — تقول إيه في الملعب؟",
+    "options": [
+     "yesterday",
+     "last week",
+     "result",
+     "report"
+    ],
+    "answer": 3,
+    "why": "تقرير = report"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الصح:",
+    "options": [
+     "Did you train yesterday?",
+     "Did you trained yesterday?",
+     "Did you training yesterday?"
+    ],
+    "answer": 0,
+    "why": "بعد did فعل مجرد."
+   },
+   {
+    "q": "«الحصة كانت صعبة» =؟",
+    "options": [
+     "The session was hard.",
+     "The session were hard.",
+     "The session is hard."
+    ],
+    "answer": 0,
+    "why": "was للواحد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "yesterday",
+     "back": "إمبارح"
+    },
+    {
+     "front": "last week",
+     "back": "الأسبوع اللي فات"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    },
+    {
+     "front": "result",
+     "back": "نتيجة"
+    },
+    {
+     "front": "match",
+     "back": "مباراة"
+    },
+    {
+     "front": "session",
+     "back": "حصة"
+    }
+   ],
+   "prev": [
+    "U3-1-L01",
+    "U3-1-L02",
+    "U3-1-L03",
+    "U3-1-L04",
+    "U3-1-L05",
+    "U3-1-L06",
+    "U3-1-L07",
+    "U3-1-L08",
+    "U3-1-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 حاجات.",
+   "bullets": [
+    "went · was · Did you…? · didn't"
+   ],
+   "examples": [
+    {
+     "e": "We won.",
+     "a": "كسبنا."
     }
    ]
   },
