@@ -33,7 +33,7 @@ echo "بنود في الخريطة: $(wc -l < /tmp/mce-batch-map.tsv)"
 
 # بوابة الفحص — قبل الدمج: وجود · سلامة · مش صامت · تكرار · النص مطابق
 echo "— فحص الدفعة قبل الدمج —"
-if ! node tools/audio-qa.js --incoming --map /tmp/mce-batch-map.tsv | tee /tmp/mce-qa-pre.txt | tail -3; then
+if !  node tools/audio-qa.js --incoming --map /tmp/mce-batch-map.tsv --conc 12 | tee /tmp/mce-qa-pre.txt | tail -3; then
   echo "الفحص فشل — الدفعة مااتدمجتش" >&2; exit 1
 fi
 prefail=$(grep -o 'فاشل: [0-9]*' /tmp/mce-qa-pre.txt | grep -o '[0-9]*' | tail -1)
