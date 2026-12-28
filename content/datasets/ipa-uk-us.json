@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "source": "English Wiktionary, English section pronunciation templates",
+  "url_pattern": "https://en.wiktionary.org/wiki/<word>",
+  "fetched_at": "2026-12-28",
+  "license": "CC BY-SA 4.0",
+  "note": "بس الكلمات اللي النطق فيها بيختلف فعلًا بين أمريكي وبريطاني. الفاضي معناه إن ويكاموس مالقاش النطق بالتصنيف."
+ },
+ "words": {
+  "mobile": {
+   "us": "/ˈmoʊ.bəl/",
+   "uk": "/ˈməʊ.baɪl/",
+   "url": "https://en.wiktionary.org/wiki/mobile"
+  },
+  "ask": {
+   "us": "/æsk/",
+   "uk": "/ɑːsk/",
+   "url": "https://en.wiktionary.org/wiki/ask"
+  },
+  "after": {
+   "us": "/ˈæftəɹ/",
+   "uk": "/ˈɑːftə/",
+   "url": "https://en.wiktionary.org/wiki/after"
+  },
+  "tomato": {
+   "us": "/təˈmeɪ.toʊ/",
+   "uk": "/təˈmɑː.təʊ/",
+   "url": "https://en.wiktionary.org/wiki/tomato"
+  },
+  "advertisement": {
+   "us": "/ˈædvɚˌtaɪzmənt/",
+   "uk": "/ˈædvəˌtaɪzmənt/",
+   "url": "https://en.wiktionary.org/wiki/advertisement"
+  },
+  "z": {
+   "us": "/ziː/",
+   "uk": "/zɛd/",
+   "url": "https://en.wiktionary.org/wiki/z"
+  },
+  "half": {
+   "us": "/ˈhæf/",
+   "uk": "/ˈhɑːf/",
+   "url": "https://en.wiktionary.org/wiki/half"
+  },
+  "can't": {
+   "us": "",
+   "uk": "/kɑːnt/",
+   "url": "https://en.wiktionary.org/wiki/can't"
+  },
+  "figure": {
+   "us": "/ˈfɪɡɚ/",
+   "uk": "/ˈfɪɡə/",
+   "url": "https://en.wiktionary.org/wiki/figure"
+  },
+  "data": {
+   "us": "/ˈdætə/",
+   "uk": "/ˈdɑːtə/",
+   "url": "https://en.wiktionary.org/wiki/data"
+  },
+  "either": {
+   "us": "/ˈaɪ.ðɚ/",
+   "uk": "/ˈaɪ.ðə/",
+   "url": "https://en.wiktionary.org/wiki/either"
+  },
+  "route": {
+   "us": "/ɹut/",
+   "uk": "/ɹuːt/",
+   "url": "https://en.wiktionary.org/wiki/route"
+  },
+  "schedule": {
+   "us": "/ˈskɛd͡ʒʊl/",
+   "uk": "",
+   "url": "https://en.wiktionary.org/wiki/schedule"
+  },
+  "vitamin": {
+   "us": "/ˈvaɪ.tə.mɪn/",
+   "uk": "",
+   "url": "https://en.wiktionary.org/wiki/vitamin"
+  },
+  "garage": {
+   "us": "/ɡəˈɹɑʒ/",
+   "uk": "/ˈɡæ.ɹɪdʒ/",
+   "url": "https://en.wiktionary.org/wiki/garage"
+  },
+  "water": {
+   "us": "",
+   "uk": "/ˈwɔː.tə/",
+   "url": "https://en.wiktionary.org/wiki/water"
+  }
+ }
+}

@@ -32,6 +32,7 @@
       } catch (e) {}
     }
     else if (name === "term") html = V.term(arg);
+    else if (name === "mistakes" && arg) html = V.mistakeType(arg);
     else if (name === "scenario") html = V.scenario(arg);
     else if (name === "exittest") { exState = { answers: {}, checks: {}, writing: null }; html = V.exittest(arg); }
     else if (V[name]) html = V[name]();

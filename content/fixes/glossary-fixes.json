@@ -1,0 +1,649 @@
+{
+ "meta": {
+  "built": "2026-12-28",
+  "note": "تصحيحات المعجم المنسوخة يدويًا. كل مفتاح هنا = الكلمة الإنجليزية بحروف صغيرة. السكربت tools/apply-glossary-fixes.js بيطبّقها ويسجّل قبل/بعد في docs/glossary-fix-log.json.",
+  "rules": [
+   "ممنوع حذف معنى صحيح: لو الكلمة ليها أكتر من معنى، الاتنين بيتكتبوا.",
+   "النطق أمريكي (القرار: أمريكي أساس).",
+   "IPA من CMUdict أو ويكاموس بس، ومفيش رمز مخترع."
+  ]
+ },
+ "merge": {
+  "center-back": [
+   "Center Back"
+  ],
+  "full-back": [
+   "Full Back"
+  ],
+  "left-back": [
+   "Left Back"
+  ],
+  "right-back": [
+   "Right Back"
+  ],
+  "full-time": [
+   "Full-Time"
+  ],
+  "shot-stopping": [
+   "Shot Stopping"
+  ],
+  "sweeper-keeper": [
+   "Sweeper Keeper"
+  ],
+  "rest-defense": [
+   "Rest Defense"
+  ],
+  "expected-goals": [
+   "Expected Goals",
+   "expected goals (xG)",
+   "xG"
+  ],
+  "command-the-box": [
+   "Command the Box",
+   "commanding the box"
+  ],
+  "hamstring": [
+   "Hamstrings"
+  ]
+ },
+ "pron_keep_glossary": [
+  "bibs",
+  "agenda",
+  "calm"
+ ],
+ "pron": {
+  "eight": "إيت",
+  "eighteen": "إيتين",
+  "eighty": "إيتي",
+  "eighty-five": "إيتي فايڤ",
+  "eleven": "إليڤن",
+  "fifteen": "فيفتين",
+  "fifty": "فيفتي",
+  "fifty-five": "فيفتي فايڤ",
+  "five": "فايڤ",
+  "forty": "فورتي",
+  "forty-five": "فورتي فايڤ",
+  "four": "فور",
+  "fourteen": "فورتين",
+  "nine": "ناين",
+  "nineteen": "ناينتين",
+  "ninety": "ناينتي",
+  "ninety-five": "ناينتي فايڤ",
+  "one": "وَن",
+  "one hundred": "وَن هَندرِد",
+  "seven": "سِڤِن",
+  "seventeen": "سِڤِنتين",
+  "seventy": "سِڤِنتي",
+  "seventy-five": "سِڤِنتي فايڤ",
+  "six": "سِكس",
+  "sixteen": "سِكستين",
+  "sixty": "سِكستي",
+  "sixty-five": "سِكستي فايڤ",
+  "ten": "تِن",
+  "thirteen": "ثيرتين",
+  "thirty": "ثيرتي",
+  "thirty-five": "ثيرتي فايڤ",
+  "twelve": "توِلف",
+  "twenty": "توِنتي",
+  "twenty-five": "توِنتي فايڤ",
+  "two": "تو",
+  "zero": "زيرو",
+  "bibs": "بيبز",
+  "strength": "سترينغث",
+  "substitute": "سَبستيتيوت",
+  "record": "رِكورد",
+  "present": "پريزِنت",
+  "close control": "كلوس كنترول",
+  "possession": "پوزيشِن",
+  "position": "پوزيشِن",
+  "positioning": "پوزيشِنينج",
+  "pain": "پين",
+  "cup": "كَپ",
+  "cover": "كَڤَر",
+  "neck": "نِك",
+  "club": "كلَب",
+  "clearance": "كليَرنس",
+  "kick": "كيك",
+  "minute": "مينِت",
+  "minutes": "مينِتس",
+  "muscle": "مَسِل",
+  "referee": "رِفَري",
+  "footwork": "فوت ويرك",
+  "touchline": "تاتشلاين",
+  "stopwatch": "ستوپ واتش",
+  "compactness": "كومپاكتمِس",
+  "duration": "ديوريشِن",
+  "injury prevention": "إنجَري پريڤنشن",
+  "come here": "كَم هير",
+  "signal": "سيجنال",
+  "decision": "دِسيژِن",
+  "alphabet": "آلفابِت",
+  "pharmacy": "فارمَسي",
+  "physio": "فيزيو",
+  "physical": "فيزيكَل",
+  "phase": "فيز",
+  "attacking": "أتَكينج",
+  "assistant coach": "أسِستنت كوتش",
+  "prevention": "پريڤنشن",
+  "physiotherapy": "فيزيوثيرَبي",
+  "hamstring": "هامستريتج"
+ },
+ "pos": {
+  "check": "فعل",
+  "improve": "فعل",
+  "remember": "فعل",
+  "urgent": "صفة",
+  "wrong": "صفة",
+  "assess": "فعل",
+  "bibs": "اسم جمع",
+  "can": "فعل مساعد",
+  "challenge": "اسم/فعل",
+  "correct": "صفة/فعل",
+  "feint": "اسم/فعل",
+  "finish": "فعل/اسم",
+  "first": "صفة/ظرف",
+  "last": "صفة/ظرف",
+  "lead": "فعل/اسم",
+  "need": "فعل/اسم",
+  "overlap": "اسم/فعل",
+  "patient": "صفة/اسم",
+  "press": "فعل/اسم",
+  "rest": "فعل/اسم",
+  "run": "فعل/اسم",
+  "stop": "فعل/اسم",
+  "strengths": "اسم جمع",
+  "describe": "فعل",
+  "daily": "صفة",
+  "day": "اسم",
+  "match day": "اسم",
+  "recovery day": "اسم",
+  "process": "اسم/فعل",
+  "drink": "فعل/اسم",
+  "order": "فعل/اسم",
+  "may": "فعل مساعد",
+  "like": "فعل",
+  "spread out": "فعل أمر",
+  "stay compact": "فعل أمر",
+  "step up": "فعل أمر",
+  "track back": "فعل أمر",
+  "this": "ضمير",
+  "this is": "تعبير",
+  "alphabet": "اسم",
+  "bass": "اسم",
+  "capital letter": "اسم",
+  "small letter": "اسم",
+  "pronunciation": "اسم",
+  "sound": "اسم"
+ },
+ "ar": {
+  "clearance": "إبعاد الكرة (دفاع) · تصريح طبي (عودة للعب)",
+  "kick": "يرفس / يشوط الكورة",
+  "cone": "مخروط (كون)",
+  "often": "غالبًا / كتير من الأوقات",
+  "some": "بعض / شوية (مع الأسماء)",
+  "hundred": "مية (١٠٠)",
+  "water": "مية (ماء)",
+  "score": "نتيجة المباراة / يسجل",
+  "minutes": "محضر الاجتماع",
+  "bass": "صوت غليظ (موسيقى)",
+  "near": "قريب (مسافة)",
+  "nearby": "قريب من هنا",
+  "tight": "متقارب / ضيق (مسافة صغيرة)",
+  "coach": "مدرب",
+  "trainer": "مدرب لياقة",
+  "often used": "بيتقال كتير",
+  "train": "قطر / يتدرب",
+  "wrong": "غلط",
+  "mistake": "غلطة",
+  "drill": "تمرين (تدريب)",
+  "exercise": "تمرين (بدني / عام)",
+  "play": "يلعب",
+  "plays": "يلعب (هو)",
+  "match": "مباراة",
+  "meter": "متر (وحدة قياس)",
+  "meters": "متر (جمع)",
+  "this": "ده / دي",
+  "this is": "ده / دي (تعريف)",
+  "this one": "ده بالتحديد",
+  "neck": "رقبة (تتنطق نِك، مش نيك)",
+  "a coach": "مدرب (مع أداة التنكير a)",
+  "aim": "هدف (النية / الغرض)",
+  "goal": "هدف (الكورة في الشبكة)",
+  "in addition": "بالإضافة لكده",
+  "application": "طلب (استمارة / ورق)",
+  "request": "طلب (تطلب حاجة)",
+  "area": "مساحة (منطقة)",
+  "space": "مساحة (فراغ في الملعب)",
+  "back in": "يرجع خلال (بعد كام يوم)",
+  "return in": "يرجع في (تاريخ محدد)",
+  "bandage": "رباط (شاش)",
+  "ligament": "رباط (في الجسم)",
+  "began": "بدأ (ماضي begin)",
+  "started": "بدأ (ماضي start)",
+  "best": "الأحسن (أعلى من الكل)",
+  "better": "أحسن (بين اتنين)",
+  "regards": "تحياتي (رسمي)",
+  "large": "كبير (حجم)",
+  "big": "كبير (عام)",
+  "penalty area": "منطقة الجزاء (الاسم الرسمي)",
+  "slow down": "اهدى / بطّأ",
+  "catch": "امسك (حاجة في الهوا)",
+  "hold": "امسك (ماسك حاجة)",
+  "changed": "غيّر (ماضي)",
+  "restriction": "قيد (منع)",
+  "constraint": "قيد (تحديد)",
+  "counter": "هجمة مرتدة (اختصار)",
+  "width": "العرض (اتساع الملعب)",
+  "risk": "خطر (احتمال)",
+  "danger": "خطر (فوري)",
+  "delayed": "متأخر (اتأجل)",
+  "late": "متأخر (وصل بعد الوقت)",
+  "deposit": "تأمين (مقدم حجز)",
+  "insurance": "تأمين (بوليصة)",
+  "teams": "فرق (جمع فريق)",
+  "difference": "فرق (الاختلاف)",
+  "manager": "مدير (فريق)",
+  "director": "مدير (إداري / فني)",
+  "drew": "تعادل (ماضي draw)",
+  "equalised": "تعادل (ساوى النتيجة)",
+  "earlier": "قبل كده (أبدر)",
+  "early": "بدري",
+  "fewer": "أقل (عدد معدود)",
+  "less": "أقل (كمية)",
+  "frequency": "معدل التكرار",
+  "rep": "تكرار (عدة واحدة)",
+  "since": "من (من وقت كذا)",
+  "from": "من (ابتداء من)",
+  "group": "مجموعة (أشخاص)",
+  "set": "مجموعة (سِت)",
+  "usually": "عادةً (ظرف)",
+  "habit": "عادة (اسم)",
+  "hear": "يسمع (الصوت بيوصله)",
+  "listen": "يسمع (بانتباه)",
+  "inside": "جوه (جوّا حاجة)",
+  "in": "في",
+  "instruction": "تعليمة واحدة",
+  "instructions": "تعليمات (جمع)",
+  "issue": "مشكلة (أمر معلّق)",
+  "problem": "مشكلة",
+  "lecture": "محاضرة (علمية)",
+  "talk": "كلمة / حديث",
+  "tall": "طويل (طول شخص)",
+  "long": "طويل (مسافة / وقت)",
+  "so": "يعني (ربط كلام)",
+  "mean": "يعني (المعنى)",
+  "observe": "يراقب (يشوف)",
+  "monitor": "يراقب (متابعة مستمرة)",
+  "strain": "شد (عام)",
+  "muscle strain": "شد عضلي",
+  "scores": "يسجل (هدف)",
+  "note down": "يسجل (ملاحظة)",
+  "occasionally": "من وقت للتانى (أقل من sometimes)",
+  "sometimes": "أحيانًا",
+  "one more": "واحد كمان",
+  "one more rep": "عدة زيادة",
+  "outcome": "نتيجة (حاصل)",
+  "result": "نتيجة (الماتش)",
+  "pass completion": "نسبة اكتمال التمرير",
+  "pass accuracy": "دقة التمرير",
+  "signal": "إشارة (علامة)",
+  "small": "صغير (حجم)",
+  "young": "صغير (سن)",
+  "voice": "صوت (إنسان)",
+  "sound": "صوت (عام)",
+  "steps up": "يطلع (لفوق / يقدم)",
+  "steps out": "يطلع (بره)",
+  "thanks": "شكرًا (عامية)",
+  "thank you": "شكرًا (رسمي)",
+  "third man run": "حركة اللاعب الثالث (جري)",
+  "third man movement": "حركة اللاعب الثالث",
+  "winger": "جناح (لاعب)",
+  "wing": "جناح (المنطقة)",
+  "keep the line": "حافظ على الخط (الأمر)",
+  "hold the line": "حافظ على الخط",
+  "i'm sorry about": "آسف على (حاجة)",
+  "sorry for": "آسف على (سبب)",
+  "bring": "يجيب",
+  "menu": "قائمة (أكل)",
+  "list": "قائمة (كتابة)"
+ },
+ "level": {
+  "bass": "A1",
+  "alphabet": "Pre-A1"
+ },
+ "section": {
+  "a": "general",
+  "b": "general",
+  "c": "general",
+  "d": "general",
+  "e": "general",
+  "f": "general",
+  "g": "general",
+  "h": "general",
+  "i": "general",
+  "j": "general",
+  "k": "general",
+  "l": "general",
+  "m": "general",
+  "n": "general",
+  "o": "general",
+  "p": "general",
+  "q": "general",
+  "r": "general",
+  "s": "general",
+  "t": "general",
+  "u": "general",
+  "v": "general",
+  "w": "general",
+  "x": "general",
+  "y": "general",
+  "z": "general",
+  "alphabet": "general",
+  "capital letter": "general",
+  "small letter": "general",
+  "pronunciation": "general",
+  "bass": "general",
+  "face": "general",
+  "tree": "general",
+  "thing": "general",
+  "cats": "general",
+  "sound": "general",
+  "read": "general",
+  "write": "general",
+  "say": "general",
+  "repeat": "general",
+  "listen": "general",
+  "sign": "general",
+  "be": "general",
+  "can": "general",
+  "do": "general",
+  "have": "general",
+  "know": "general",
+  "last": "general",
+  "less": "general",
+  "more": "general",
+  "name": "general",
+  "need": "general",
+  "no": "general",
+  "see": "general",
+  "start": "general",
+  "take": "general",
+  "think": "general",
+  "want": "general",
+  "work": "general",
+  "yes": "general",
+  "give": "general",
+  "go": "general",
+  "help": "general",
+  "first": "general",
+  "three": "general",
+  "voice": "general"
+ },
+ "example": {
+  "assist": {
+   "e": "He gave the assist for the first goal.",
+   "a": "عمل الأسِست للهدف الأول."
+  },
+  "attack": {
+   "e": "We attack down the right side.",
+   "a": "بنهجم من الناحية اليمين."
+  },
+  "box": {
+   "e": "The striker waits inside the box.",
+   "a": "المهاجم مستني جوه المنطقة."
+  },
+  "center spot": {
+   "e": "The referee puts the ball on the center spot.",
+   "a": "الحكم بيحط الكورة على نقطة المنتصف."
+  },
+  "check": {
+   "e": "Check the cones before the session.",
+   "a": "اتأكد من المخاريط قبل الحصة."
+  },
+  "corner": {
+   "e": "We scored from a corner.",
+   "a": "سجلنا من ضربة ركنية."
+  },
+  "counter": {
+   "e": "We scored from a fast counter.",
+   "a": "سجلنا من هجمة مرتدة سريعة."
+  },
+  "defense": {
+   "e": "Our defense stays compact.",
+   "a": "دفاعنا بيفضل متقارب."
+  },
+  "dribble": {
+   "e": "His dribble beat two players.",
+   "a": "مراوغته عدّت لاعبين."
+  },
+  "fitness": {
+   "e": "Fitness work comes after the warm-up.",
+   "a": "شغل اللياقة بييجي بعد الإحماء."
+  },
+  "group": {
+   "e": "Split the players into two groups.",
+   "a": "قسّم اللاعيبة لمجموعتين."
+  },
+  "half": {
+   "e": "We play better in the second half.",
+   "a": "بنلعب أحسن في الشوط التاني."
+  },
+  "header": {
+   "e": "He scored with a header.",
+   "a": "سجل بضربة رأس."
+  },
+  "improve": {
+   "e": "He improves every week.",
+   "a": "بيتحسن كل أسبوع."
+  },
+  "injury": {
+   "e": "The injury is not serious.",
+   "a": "الإصابة مش خطيرة."
+  },
+  "instruction": {
+   "e": "Give one instruction at a time.",
+   "a": "إدي تعليمة واحدة كل مرة."
+  },
+  "level": {
+   "e": "This exercise is for his level.",
+   "a": "التمرين ده على مستواه."
+  },
+  "line": {
+   "e": "Keep the defensive line high.",
+   "a": "خلّي خط الدفاع عالي."
+  },
+  "list": {
+   "e": "Write the names on the list.",
+   "a": "اكتب الأسماء في القائمة."
+  },
+  "load": {
+   "e": "Reduce the load this week.",
+   "a": "قلّل الحمل الأسبوع ده."
+  },
+  "midfield": {
+   "e": "Our midfield wins the second ball.",
+   "a": "وسطنا بيكسب الكرة التانية."
+  },
+  "my": {
+   "e": "My team trains at six.",
+   "a": "فريقي بيتمرن الساعة ستة."
+  },
+  "note": {
+   "e": "I wrote a note after the match.",
+   "a": "كتبت ملاحظة بعد الماتش."
+  },
+  "old": {
+   "e": "The old balls lost their shape.",
+   "a": "الكور القديمة خرجت من شكلها."
+  },
+  "penalty spot": {
+   "e": "He put the ball on the penalty spot.",
+   "a": "حط الكورة على نقطة الجزاء."
+  },
+  "plan": {
+   "e": "The plan has three parts.",
+   "a": "الخطة فيها تلات أجزاء."
+  },
+  "pressure": {
+   "e": "We keep pressure on the ball.",
+   "a": "بنحافظ على الضغط على الكورة."
+  },
+  "progress": {
+   "e": "I see progress in his first touch.",
+   "a": "شايف تقدم في لمساته الأولى."
+  },
+  "project": {
+   "e": "This project is for the under-12 team.",
+   "a": "المشروع ده لفريق تحت ١٢."
+  },
+  "quality": {
+   "e": "The quality of the pitch is poor.",
+   "a": "جودة الملعب ضعيفة."
+  },
+  "question": {
+   "e": "Ask one question at the end.",
+   "a": "اسأل سؤال واحد في الآخر."
+  },
+  "remember": {
+   "e": "Remember the three coaching points.",
+   "a": "افتكر النقاط التدريبية التلاتة."
+  },
+  "routine": {
+   "e": "His warm-up routine is short.",
+   "a": "روتين الإحماء بتاعه قصير."
+  },
+  "save": {
+   "e": "The keeper made a great save.",
+   "a": "الحارس عمل تصدي جامد."
+  },
+  "schedule": {
+   "e": "The schedule changes every week.",
+   "a": "الجدول بيتغير كل أسبوع."
+  },
+  "set-up": {
+   "e": "The set-up takes ten minutes.",
+   "a": "التجهيز بياخد عشر دقايق."
+  },
+  "shot": {
+   "e": "His shot hit the post.",
+   "a": "تسديدته جابت القايم."
+  },
+  "sideline": {
+   "e": "Stay near the sideline.",
+   "a": "خليك قريب من الخط الجانبي."
+  },
+  "starting eleven": {
+   "e": "The starting eleven is on the board.",
+   "a": "التشكيل الأساسي على السبورة."
+  },
+  "stretching": {
+   "e": "Stretching comes after the cool-down.",
+   "a": "الإطالة بتيجي بعد التبريد."
+  },
+  "tackle": {
+   "e": "Time your tackle, don't rush.",
+   "a": "وقّت التحامك، متستعجلش."
+  },
+  "target": {
+   "e": "The target is ten passes.",
+   "a": "المستهدف عشر تمريرات."
+  },
+  "technique": {
+   "e": "Good technique beats speed.",
+   "a": "المهارة الكويسة بتغلب السرعة."
+  },
+  "this": {
+   "e": "This is my cone.",
+   "a": "ده مخروطي."
+  },
+  "this is": {
+   "e": "This is the penalty box.",
+   "a": "دي منطقة الجزاء."
+  },
+  "urgent": {
+   "e": "This message is urgent.",
+   "a": "الرسالة دي عاجلة."
+  },
+  "week": {
+   "e": "We train three times a week.",
+   "a": "بنتمرن تلات مرات في الأسبوع."
+  },
+  "weekly": {
+   "e": "We have a weekly meeting.",
+   "a": "عندنا اجتماع أسبوعي."
+  },
+  "wing": {
+   "e": "The winger stays wide on the wing.",
+   "a": "الجناح بيفضل واسع على الجناح."
+  },
+  "wrong": {
+   "e": "The answer is wrong.",
+   "a": "الإجابة غلط."
+  },
+  "bass": {
+   "e": "The bass in the music is too loud.",
+   "a": "صوت الـbass في الموسيقى عالي أوي."
+  },
+  "alphabet": {
+   "e": "The English alphabet has 26 letters.",
+   "a": "الأبجدية الإنجليزية فيها 26 حرف."
+  },
+  "next": {
+   "e": "Next, shoot.",
+   "a": "بعد كده، سدد."
+  },
+  "kick": {
+   "e": "Kick with your laces.",
+   "a": "ارفس بوش القدم (الرباط)."
+  }
+ },
+ "ukus_note": {
+  "schedule": "أمريكي: سكيجول · بريطاني: شيدجول",
+  "can't": "أمريكي: كانت (فتحة قصيرة) · بريطاني: كانْت (آ طويلة)",
+  "half": "أمريكي: هاف (فتحة) · بريطاني: هاف (آ طويلة)",
+  "after": "أمريكي: أفتر (فتحة) · بريطاني: أفتر (آ طويلة)",
+  "fast": "أمريكي: فاست (فتحة) · بريطاني: فاست (آ طويلة)",
+  "last": "أمريكي: لاست (فتحة) · بريطاني: لاست (آ طويلة)",
+  "ask": "أمريكي: أسك (فتحة) · بريطاني: أسك (آ طويلة)",
+  "grass": "أمريكي: جراس (فتحة) · بريطاني: جراس (آ طويلة)",
+  "pass": "أمريكي: پاس (فتحة) · بريطاني: پاس (آ طويلة)",
+  "water": "أمريكي: ووتر (t زي d) · بريطاني: ووتا (t واضحة)",
+  "route": "أمريكي: راوت · بريطاني: روت",
+  "either": "أمريكي: آيذر (الراء بتتسمع) · بريطاني: آيذَ (من غير راء)",
+  "z": "أمريكي: زي · بريطاني: زِد",
+  "tomato": "أمريكي: تُميتو · بريطاني: تُماتو",
+  "data": "أمريكي: داتا (فتحة) · بريطاني: داتا (آ طويلة)"
+ },
+ "mistake_note": {
+  "neck": {
+   "type": "vowel",
+   "wrong": "نيك",
+   "right": "نِك",
+   "why": "«neck» بتتنطق نِك (كسرة قصيرة). «نيك» كلمة وحشة في المصري، متقولهاش في الملعب."
+  },
+  "club": {
+   "type": "vowel",
+   "wrong": "كلب",
+   "right": "كلَب",
+   "why": "«club» فيها /ʌ/ مفتوحة: كلَب. «كلب» معناها dog."
+  },
+  "cup": {
+   "type": "p-b",
+   "wrong": "كب",
+   "right": "كَپ",
+   "why": "«cup» فيها پ: كَپ. «كب» مش كلمة أصلًا."
+  },
+  "possession": {
+   "type": "vowel",
+   "wrong": "پوزيشِن زي position",
+   "right": "پوزيشِن (الحركة زي «إيه»)",
+   "why": "«possession» الحركة الوسطى /ɛ/ زي «إيه»، و«position» /ɪ/ زي «إي». نفس الحروف بالعربي، الفرق في الحركة."
+  },
+  "position": {
+   "type": "vowel",
+   "wrong": "پوزيشِن زي possession",
+   "right": "پوزيشِن (الحركة زي «إي»)",
+   "why": "«position» الحركة الوسطى /ɪ/ زي «إي»، و«possession» /ɛ/. نفس الحروف بالعربي، الفرق في الحركة."
+  }
+ }
+}

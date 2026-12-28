@@ -1,29 +1,20 @@
 {
-  "total": 1859,
-  "fromOld": 559,
-  "fromLessons": 1300,
-  "merged": 1079,
-  "withIpa": 30,
-  "withUsage": 1859,
-  "withLife": 1859,
-  "withPitch": 1859,
-  "withConf": 559,
-  "withMist": 660,
-  "withRelated": 559,
+  "total": 1847,
+  "aliasesMerged": 11,
   "byLevel": {
     "Pre-A1": 250,
-    "A1": 658,
-    "B2": 293,
+    "A1": 657,
+    "B2": 287,
     "B1": 371,
-    "A2": 287
+    "A2": 282
   },
   "byDomain": {
     "D01": 86,
     "D02": 249,
-    "D06": 128,
+    "D06": 127,
     "D03": 209,
     "D10": 61,
-    "D11": 78,
+    "D11": 77,
     "D04": 277,
     "D14": 59,
     "D16": 65,
@@ -33,8 +24,29 @@
     "D07": 76,
     "D15": 52,
     "D18": 62,
-    "D08": 130,
+    "D08": 125,
     "D17": 23,
-    "D12": 34
-  }
+    "D12": 32
+  },
+  "bySection": {
+    "general": 725,
+    "football": 1122
+  },
+  "withIpa": 1838,
+  "ipaFromCmudict": 1812,
+  "ipaFromLetters": 26,
+  "ipaNoteOnly": 9,
+  "withUkUs": 12,
+  "withMistakeItems": 909,
+  "mistakeItemTypes": {
+    "endings": 232,
+    "th": 123,
+    "v-f": 136,
+    "p-b": 393,
+    "clusters": 282,
+    "vowel": 4
+  },
+  "grammarTypes": 8,
+  "withConfusable": 559,
+  "withRelated": 559
 }

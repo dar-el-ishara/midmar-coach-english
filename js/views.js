@@ -62,6 +62,7 @@
       '<a class="card tight" href="#/scenarios" style="text-decoration:none;color:inherit"><b>المواقف</b><div class="tiny">' + cs.scenarios + ' موقف حقيقي من الأكاديمية</div></a>' +
       '<a class="card tight" href="#/review" style="text-decoration:none;color:inherit"><b>المراجعة</b><div class="tiny">' + rv.due + ' مستحق النهاردة</div></a>' +
       '<a class="card tight" href="#/progress" style="text-decoration:none;color:inherit"><b>تقدمي</b><div class="tiny">إتقانك في كل بُعد</div></a>' +
+      '<a class="card tight" href="#/mistakes" style="text-decoration:none;color:inherit"><b>الأخطاء الشائعة</b><div class="tiny">٨ أنواع: ترتيب · أزمنة · حروف جر · أصوات</div></a>' +
       '<a class="card tight" href="#/pron" style="text-decoration:none;color:inherit"><b>النطق</b><div class="tiny">أخطاء العربي المتوقعة</div></a>' +
       '</div>';
     var AM0 = window.AUDIOMAP || { generated: 0 };
@@ -301,7 +302,8 @@
       if (s.domain !== "all" && (g.domains || []).indexOf(s.domain) < 0) return false;
       if (s.section && s.section !== "all" && g.section !== s.section) return false;
       if (!q) return true;
-      return (g.en || "").toLowerCase().indexOf(q) >= 0 || (g.ar || "").indexOf(q) >= 0 || (g.pron || "").indexOf(q) >= 0;
+      if ((g.en || "").toLowerCase().indexOf(q) >= 0 || (g.ar || "").indexOf(q) >= 0 || (g.pron || "").indexOf(q) >= 0) return true;
+      return (g.alts || []).some(function (a) { return String(a.from || "").toLowerCase().indexOf(q) >= 0 || String(a.e || "").toLowerCase().indexOf(q) >= 0; });
     });
     var h = '<h1>المعجم</h1><div class="card tight"><div class="tiny">' + G.length + ' مصطلح · بحث وتصفية · يشتغل أوفلاين</div>' +
       '<input class="search" id="dictQ" placeholder="اكتب كلمة إنجليزي أو معناها بالعربي" value="' + esc(s.q) + '" style="margin-top:8px" />' +
@@ -318,7 +320,7 @@
     if (!list.length) h += '<div class="empty">مفيش نتايج. جرّب كلمة تانية أو شيل الفلتر.</div>';
     h += '<div class="card" style="padding:4px 12px">' + list.slice(0, s.limit).map(function (g, i) {
       return '<div class="term" data-term="' + esc(g.id) + '"><div class="row between"><span><span class="t-en">' + esc(g.en) + '</span>' +
-        (g.pron ? ' <span class="tiny">' + esc(g.pron) + '</span>' : "") + '</div>' + pill(g.level || "", "gray") + '</div>' +
+        (g.pron ? ' <span class="tiny">' + esc(g.pron) + '</span>' : "") + (g.ipa ? ' <span class="tiny ltr">' + esc(g.ipa) + '</span>' : "") + '</div>' + pill(g.level || "", "gray") + '</div>' +
         '<div class="t-ar">' + esc(g.ar) + (g.pos ? " · " + esc(g.pos) : "") + '</div></div>';
     }).join("") + '</div>';
     if (list.length > s.limit) h += '<button type="button" class="btn ghost block" id="dictMore">اعرض أكتر (' + (list.length - s.limit) + ')</button>';
@@ -327,17 +329,38 @@
   function unique(a) { var o = {}, r = []; a.forEach(function (x) { if (x && !o[x]) { o[x] = 1; r.push(x); } }); return r; }
 
   V.term = function (id) {
-    var g = (window.GLOSSARY || []).filter(function (x) { return x.id === id; })[0];
+    var G = window.GLOSSARY || [], AL = window.GLOSSARY_ALIASES || {};
+    if (AL[id]) id = AL[id];
+    var g = G.filter(function (x) { return x.id === id; })[0];
     if (!g) return '<div class="empty">المصطلح مش موجود.</div>';
+    var ipaSrc = g.ipa_source === "cmudict-0.7b" ? "قاموس CMU (أمريكي عام)" : (g.ipa_source ? "بيانات الحروف" : "");
     var h = '<div class="card"><div class="row between"><div><div class="w-en" style="font-size:22px">' + esc(g.en) + '</div>' +
       '<div class="tiny ltr" style="text-align:left">' + esc(g.ipa || "") + '</div></div>' + speakBtn(g.en, "en") + '</div>' +
       '<div style="font-size:18px;font-weight:700;margin-top:6px">' + esc(g.ar) + '</div>' +
-      '<div class="tiny">' + esc(g.pron || "") + (g.pos ? " · " + esc(g.pos) : "") + (g.level ? " · " + esc(g.level) : "") + '</div></div>';
+      '<div class="tiny">' + esc(g.pron || "") + (g.pos ? " · " + esc(g.pos) : "") + (g.level ? " · " + esc(g.level) : "") + '</div>' +
+      (g.ipa_note ? '<div class="tiny">' + esc(g.ipa_note) + '</div>' : "") +
+      (ipaSrc ? '<div class="tiny">الرموز الصوتية: ' + esc(ipaSrc) + '</div>' : "") +
+      (g.ukus ? '<div class="tiny">بريطاني/أمريكي: ' + esc(g.ukus) + '</div>' : "") +
+      '</div>';
     if (g.usage) h += sec("الاستخدام", 1, esc(g.usage));
     if (g.ex_life) h += sec("مثال في الحياة", 2, exBlock(g.ex_life, g.ex_life_ar || ""));
     if (g.ex_pitch) h += sec("مثال في الملعب", 3, exBlock(g.ex_pitch, g.ex_pitch_ar || ""));
-    if (g.confusable) h += sec("الفرق بين المتشابهات", 4, esc(g.confusable));
-    if (g.mistakes) h += sec("أخطاء شائعة", 5, esc(g.mistakes));
+    if ((g.alts || []).length) h += sec("أمثلة من نفس الكلمة", 4, (g.alts || []).map(function (a) { return exBlock(a.e, a.a || ""); }).join(""));
+    if (g.confusable) h += sec("الفرق بين المتشابهات", 5, esc(g.confusable));
+    var mh = "";
+    (g.mistake_items || []).forEach(function (m) {
+      mh += '<div class="card tight" style="margin-bottom:8px"><div class="row between"><span style="color:#B4453A;font-weight:700">✗ ' + esc(m.wrong) + '</span>' +
+        '<span style="color:#0E4B33;font-weight:700">✓ ' + esc(m.right) + '</span></div>' +
+        '<div class="tiny" style="margin-top:6px">' + esc(m.why) + '</div>' +
+        '<div style="margin-top:6px">' + speakBtn(m.right, "en") + '</div></div>';
+    });
+    if ((g.mistake_refs || []).length) {
+      mh += '<div class="tiny" style="margin:6px 0">قواعد مرتبطة:</div><div class="chipline">' + (g.mistake_refs || []).map(function (r) {
+        var tt = (V.mistakeTitle ? V.mistakeTitle(r) : r);
+        return '<a class="chip" href="#/mistakes/' + esc(r) + '">' + esc(tt) + '</a>';
+      }).join("") + '</div>';
+    }
+    if (mh) h += sec("أخطاء شائعة", 6, mh);
     if ((g.related || []).length) {
       h += sec("مصطلحات مرتبطة", 6, g.related.map(function (r) {
         var t = (window.GLOSSARY || []).filter(function (x) { return x.en === r; })[0];
@@ -868,6 +891,63 @@
     t("كل مصدر عنده لينك وتاريخ وصول", function () {
       var bad = (window.SOURCES.items || []).filter(function (s) { return !/^https?:\/\//.test(s.url) || !s.accessed; });
       return bad.length ? bad.length + " مصدر ناقص" : true;
+    });
+    t("المعجم: مفيش نطق بحروف لاتينية أو فارسية", function () {
+      var bad = (window.GLOSSARY || []).filter(function (g) { return /[a-zA-Z]/.test(g.pron || "") || /[یک]/.test(g.pron || ""); });
+      return bad.length ? bad.length + " مثال: " + bad[0].en : true;
+    });
+    t("المعجم: كل IPA له مصدر موثّق أو مكتوب «نطق بالحروف بس»", function () {
+      var bad = (window.GLOSSARY || []).filter(function (g) {
+        if (g.ipa) return !g.ipa_source;
+        return !g.ipa_note;
+      });
+      return bad.length ? bad.length + " مثال: " + bad[0].en : true;
+    });
+    t("المعجم: مفيش مثال افتراضي «This is X» غير جملة سليمة", function () {
+      var bad = (window.GLOSSARY || []).filter(function (g) {
+        return /^This is\b/.test(g.ex_life || "") && !/^This is (my|the|a ball)/.test(g.ex_life || "");
+      });
+      return bad.length ? bad.length + " مثال: " + bad[0].en : true;
+    });
+    t("المعجم: مفيش id مكرر", function () {
+      var seen = {}, dup = [];
+      (window.GLOSSARY || []).forEach(function (g) { if (seen[g.id]) dup.push(g.id); seen[g.id] = 1; });
+      return dup.length ? dup.slice(0, 5).join(",") : true;
+    });
+    t("المعجم: كل خطأ خاص بالكلمة عنده غلط وتصحيح وسبب", function () {
+      var bad = [];
+      (window.GLOSSARY || []).forEach(function (g) {
+        (g.mistake_items || []).forEach(function (m) { if (!m.wrong || !m.right || !m.why || m.wrong === m.right) bad.push(g.en); });
+      });
+      return bad.length ? bad.length + " مثال: " + bad[0] : true;
+    });
+    t("المعجم: مفيش معنى أو ترجمة فاضية", function () {
+      var bad = (window.GLOSSARY || []).filter(function (g) { return !g.ar || !g.ex_life || !g.ex_life_ar; });
+      return bad.length ? bad.length + " مثال: " + bad[0].en : true;
+    });
+    t("المعجم: القسم general أو football بس", function () {
+      var bad = (window.GLOSSARY || []).filter(function (g) { return g.section !== "general" && g.section !== "football"; });
+      return bad.length ? bad.length + " مثال: " + bad[0].en : true;
+    });
+    t("الأخطاء الشائعة: ٨ أنواع كلهم موجودين", function () {
+      var want = ["word-order", "tenses", "prepositions", "p-b", "v-f", "th", "clusters", "endings"];
+      var have = (window.MISTAKES.types || []).map(function (t) { return t.id; });
+      var miss = want.filter(function (w) { return have.indexOf(w) < 0; });
+      return miss.length ? "ناقص: " + miss.join(",") : true;
+    });
+    t("الأخطاء الشائعة: كل بند عنده غلط وتصحيح وسبب وتدريب", function () {
+      var bad = [];
+      (window.MISTAKES.types || []).forEach(function (t) {
+        if (!t.items || t.items.length < 6) bad.push(t.id + ":" + (t.items || []).length);
+        (t.items || []).forEach(function (it) {
+          if (!it.wrong || !it.right || !it.why || !it.drill || it.wrong === it.right) bad.push(t.id);
+        });
+      });
+      return bad.length ? bad.slice(0, 5).join(",") : true;
+    });
+    t("الأخطاء الشائعة: صفحات النوع بتفتح", function () {
+      var bad = (window.MISTAKES.types || []).filter(function (t) { return V.mistakeType(t.id).indexOf("مش موجود") >= 0; });
+      return bad.length ? bad.length + " نوع مش بيفتح" : true;
     });
     return '<h1>اختبار ذاتي</h1><div class="card"><div class="row between"><b>النتيجة</b><span>' + pass + ' ناجح / ' + fail + ' فاشل</span></div>' +
       '<div class="tiny" style="margin-top:8px;white-space:pre-wrap;direction:ltr;text-align:left">' + esc(out.join("\n")) + '</div></div>';
