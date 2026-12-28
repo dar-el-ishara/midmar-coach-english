@@ -1,4 +1,4 @@
-/* دروس b1 — 35 درسًا مكتوبًا */
+/* دروس b1 — 40 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -10202,6 +10202,1371 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Keep the receipt.",
     "a": "احتفظ بالإيصال."
+   }
+  ]
+ },
+ "U4-4-L06": {
+  "id": "U4-4-L06",
+  "titleEn": "Listening: an oral medical report",
+  "goal": "تفهم تقرير طبي شفهي وتستخرج التفاصيل.",
+  "minutes": 28,
+  "explain": [
+   "هتسمع: He has a grade two hamstring strain. He will be out for three to four weeks. No running for ten days.",
+   "دوّن: نوع الإصابة · الدرجة · المدة · القيود.",
+   "التفاصيل دي بتحدد خطة التدريب."
+  ],
+  "words": [
+   {
+    "en": "grade two",
+    "ar": "الدرجة التانية",
+    "pron": "جريد تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A grade two strain.",
+     "a": "شد من الدرجة التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "out for",
+    "ar": "غياب لمدة",
+    "pron": "آوت فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Out for three weeks.",
+     "a": "غياب تلات أسابيع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "no running",
+    "ar": "ممنوع الجري",
+    "pron": "نو رَنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "No running for ten days.",
+     "a": "ممنوع الجري عشر أيام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "restriction",
+    "ar": "قيد",
+    "pron": "ريسپريكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One restriction: no sprinting.",
+     "a": "قيد واحد: ممنوع الجري السريع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "follow-up",
+    "ar": "متابعة",
+    "pron": "فولو أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A follow-up next week.",
+     "a": "متابعة الأسبوع الجاي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Review after ten days.",
+     "a": "مراجعة بعد عشر أيام"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a follow-up next week.",
+     "a": "عندي متابعة الأسبوع الجاي."
+    },
+    {
+     "e": "No running for a week.",
+     "a": "ممنوع الجري أسبوع."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He has a grade two hamstring strain and he is out for three to four weeks.",
+     "a": "عنده شد من الدرجة التانية في العضلة الخلفية وغايب من تلات لأربع أسابيع."
+    },
+    {
+     "e": "The restriction is no running for ten days.",
+     "a": "القيد هو ممنوع الجري عشر أيام."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 نقاط من التقرير الطبي",
+    "model": "Grade two hamstring strain. Out for three to four weeks. No running for ten days. Follow-up next week."
+   },
+   {
+    "type": "say",
+    "prompt": "بلّغ الفريق بالتقرير",
+    "model": "He has a grade two strain. He is out for three to four weeks and there is no running for ten days."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «grade two»؟",
+    "options": [
+     "الدرجة التانية",
+     "غياب لمدة",
+     "ممنوع الجري",
+     "قيد"
+    ],
+    "answer": 0,
+    "why": "grade two = الدرجة التانية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «غياب لمدة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "grade two",
+     "out for",
+     "no running",
+     "restriction"
+    ],
+    "answer": 1,
+    "why": "غياب لمدة = out for"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "he",
+     "is",
+     "to",
+     "has",
+     "two",
+     "and",
+     "out",
+     "for",
+     "four",
+     "grade",
+     "three",
+     "strain",
+     "weeks.",
+     "hamstring"
+    ],
+    "answer": "He has a grade two hamstring strain and he is out for three to four weeks.",
+    "ar": "عنده شد من الدرجة التانية في العضلة الخلفية وغايب من تلات لأربع أسابيع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He has a grade two hamstring strain and he is out for three to four weeks.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ممنوع الجري",
+     "قيد",
+     "عنده شد من الدرجة التانية في العضلة الخلفية وغايب من تلات لأربع أسابيع.",
+     "عندي متابعة الأسبوع الجاي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عنده شد من الدرجة التانية في العضلة الخلفية وغايب من تلات لأربع أسابيع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ممنوع الجري» — تقول إيه في الملعب؟",
+    "options": [
+     "grade two",
+     "out for",
+     "restriction",
+     "no running"
+    ],
+    "answer": 3,
+    "why": "ممنوع الجري = no running"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "restriction =؟",
+    "options": [
+     "قيد",
+     "علاج",
+     "أشعة"
+    ],
+    "answer": 0,
+    "why": "restriction."
+   },
+   {
+    "q": "follow-up =؟",
+    "options": [
+     "متابعة",
+     "عملية",
+     "تمرين"
+    ],
+    "answer": 0,
+    "why": "follow-up."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "grade two",
+     "back": "الدرجة التانية"
+    },
+    {
+     "front": "out for",
+     "back": "غياب لمدة"
+    },
+    {
+     "front": "no running",
+     "back": "ممنوع الجري"
+    },
+    {
+     "front": "restriction",
+     "back": "قيد"
+    },
+    {
+     "front": "follow-up",
+     "back": "متابعة"
+    },
+    {
+     "front": "review",
+     "back": "مراجعة"
+    }
+   ],
+   "prev": [
+    "U4-4-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: out for, no running, review.",
+   "bullets": [
+    "غياب · ممنوع جري · مراجعة"
+   ],
+   "examples": [
+    {
+     "e": "Out for three weeks.",
+     "a": "غياب تلات أسابيع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A follow-up next week.",
+    "a": "متابعة الأسبوع الجاي."
+   }
+  ]
+ },
+ "U4-4-L07": {
+  "id": "U4-4-L07",
+  "titleEn": "Writing a detailed injury report",
+  "goal": "تكتب تقرير إصابة مفصّل ومنظم.",
+  "minutes": 30,
+  "explain": [
+   "الأقسام: اللاعب · التاريخ · نوع الإصابة · الفحص · الخطة · تاريخ المراجعة.",
+   "استخدم المجهول: The player was assessed. A scan was requested.",
+   "التقرير بيحمي اللاعب والنادي."
+  ],
+  "words": [
+   {
+    "en": "injury report",
+    "ar": "تقرير إصابة",
+    "pron": "إنجَري رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A detailed injury report.",
+     "a": "تقرير إصابة مفصّل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessed",
+    "ar": "اتقيّم",
+    "pron": "أسِسد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The player was assessed.",
+     "a": "اللاعب اتقيّم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "requested",
+    "ar": "اتطلب",
+    "pron": "ريكوِستِد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A scan was requested.",
+     "a": "الأشعة اتطلبت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mechanism",
+    "ar": "طريقة حدوث الإصابة",
+    "pron": "ميكانيزم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The mechanism was a sprint.",
+     "a": "طريقة الإصابة كانت جري سريع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "expected return",
+    "ar": "العودة المتوقعة",
+    "pron": "إكسپكتِد ريتَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Expected return: three weeks.",
+     "a": "العودة المتوقعة: تلات أسابيع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "signature",
+    "ar": "توقيع",
+    "pron": "سيجنتشَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Signature of the physio.",
+     "a": "توقيع العلاج الطبيعي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The form was signed.",
+     "a": "النموذج اتوقّع."
+    },
+    {
+     "e": "The work was completed.",
+     "a": "الشغل اتخلص."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The player was assessed after the session and a scan was requested.",
+     "a": "اللاعب اتقيّم بعد الحصة والأشعة اتطلبت."
+    },
+    {
+     "e": "The mechanism was a sprint; expected return is three weeks.",
+     "a": "طريقة الإصابة جري سريع؛ العودة المتوقعة تلات أسابيع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير إصابة 6 أقسام",
+    "model": "Player: Omar Hassan. Date: 12 March. Injury: grade two hamstring strain. Assessment: the player was assessed by the physio and a scan was requested. Plan: no running for ten days, then light work. Expected return: three weeks. Review: 22 March."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقرير بصوت عالي",
+    "model": "The player was assessed after the session. He has a grade two hamstring strain. Expected return is three weeks."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «injury report»؟",
+    "options": [
+     "تقرير إصابة",
+     "اتقيّم",
+     "اتطلب",
+     "طريقة حدوث الإصابة"
+    ],
+    "answer": 0,
+    "why": "injury report = تقرير إصابة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اتقيّم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "injury report",
+     "assessed",
+     "requested",
+     "mechanism"
+    ],
+    "answer": 1,
+    "why": "اتقيّم = assessed"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "The",
+     "was",
+     "the",
+     "and",
+     "was",
+     "scan",
+     "after",
+     "player",
+     "session",
+     "assessed",
+     "requested."
+    ],
+    "answer": "The player was assessed after the session and a scan was requested.",
+    "ar": "اللاعب اتقيّم بعد الحصة والأشعة اتطلبت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The player was assessed after the session and a scan was requested.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اتطلب",
+     "طريقة حدوث الإصابة",
+     "اللاعب اتقيّم بعد الحصة والأشعة اتطلبت.",
+     "النموذج اتوقّع."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اللاعب اتقيّم بعد الحصة والأشعة اتطلبت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اتطلب» — تقول إيه في الملعب؟",
+    "options": [
+     "injury report",
+     "assessed",
+     "mechanism",
+     "requested"
+    ],
+    "answer": 3,
+    "why": "اتطلب = requested"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "expected return =؟",
+    "options": [
+     "العودة المتوقعة",
+     "العلاج",
+     "التاريخ"
+    ],
+    "answer": 0,
+    "why": "expected return."
+   },
+   {
+    "q": "mechanism =؟",
+    "options": [
+     "طريقة حدوث الإصابة",
+     "نوع العلاج",
+     "مدة الغياب"
+    ],
+    "answer": 0,
+    "why": "mechanism."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "injury report",
+     "back": "تقرير إصابة"
+    },
+    {
+     "front": "assessed",
+     "back": "اتقيّم"
+    },
+    {
+     "front": "requested",
+     "back": "اتطلب"
+    },
+    {
+     "front": "mechanism",
+     "back": "طريقة حدوث الإصابة"
+    },
+    {
+     "front": "expected return",
+     "back": "العودة المتوقعة"
+    },
+    {
+     "front": "signature",
+     "back": "توقيع"
+    }
+   ],
+   "prev": [
+    "U4-4-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: injury, plan, return.",
+   "bullets": [
+    "إصابة · خطة · عودة"
+   ],
+   "examples": [
+    {
+     "e": "Expected return: three weeks.",
+     "a": "العودة المتوقعة: تلات أسابيع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The player was assessed.",
+    "a": "اللاعب اتقيّم."
+   }
+  ]
+ },
+ "U4-4-L08": {
+  "id": "U4-4-L08",
+  "titleEn": "Speaking: explaining an injury to a parent",
+  "goal": "تشرح إصابة لاعب لولي أمر بهدوء ووضوح.",
+  "minutes": 28,
+  "explain": [
+   "الترتيب: التحية · ماذا حدث · ما تم · الخطة · الطمأنة · سؤال.",
+   "الجمل: He has a small strain. He was assessed by our physio. He will be back in two weeks.",
+   "الأهل محتاجين وضوح مش مبالغة."
+  ],
+  "words": [
+   {
+    "en": "what happened",
+    "ar": "إيه اللي حصل",
+    "pron": "ووت هاپَند",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Let me explain what happened.",
+     "a": "خليني أشرح إيه اللي حصل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "small strain",
+    "ar": "شد بسيط",
+    "pron": "سمول سترين",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He has a small strain.",
+     "a": "عنده شد بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessed by",
+    "ar": "اتقيّم بواسطة",
+    "pron": "أسِسد باي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He was assessed by our physio.",
+     "a": "اتقيّم بواسطة العلاج الطبيعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "back in",
+    "ar": "يرجع خلال",
+    "pron": "باك إن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He will be back in two weeks.",
+     "a": "هيرجع في أسبوعين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "don't worry",
+    "ar": "متقلقش",
+    "pron": "دونت ووري",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Don't worry, it is not serious.",
+     "a": "متقلقش، مش خطير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we will keep you updated",
+    "ar": "هنبقى نبلغك",
+    "pron": "وي ويل كيپ يو أپديتِد",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We will keep you updated.",
+     "a": "هنبقى نبلغك"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Let me explain what happened.",
+     "a": "خليني أشرح إيه اللي حصل."
+    },
+    {
+     "e": "Don't worry.",
+     "a": "متقلقش."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Omar has a small strain. He was assessed by our physio and he will be back in two weeks.",
+     "a": "عمر عنده شد بسيط. اتقيّم بواسطة العلاج الطبيعي وهيرجع في أسبوعين."
+    },
+    {
+     "e": "We will keep you updated every week.",
+     "a": "هنبقى نبلغك كل أسبوع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب شرح إصابة لولي أمر 5 جمل",
+    "model": "Good evening, Mr Ahmed. Let me explain what happened. Omar has a small strain in his hamstring. He was assessed by our physio and he will be back in two weeks. Don't worry, it is not serious. We will keep you updated."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الشرح بصوت عالي",
+    "model": "Omar has a small strain. He was assessed by our physio. He will be back in two weeks. Don't worry."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «what happened»؟",
+    "options": [
+     "إيه اللي حصل",
+     "شد بسيط",
+     "اتقيّم بواسطة",
+     "يرجع خلال"
+    ],
+    "answer": 0,
+    "why": "what happened = إيه اللي حصل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شد بسيط» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "what happened",
+     "small strain",
+     "assessed by",
+     "back in"
+    ],
+    "answer": 1,
+    "why": "شد بسيط = small strain"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "by",
+     "he",
+     "be",
+     "in",
+     "has",
+     "was",
+     "our",
+     "and",
+     "two",
+     "Omar",
+     "will",
+     "back",
+     "small",
+     "physio",
+     "weeks.",
+     "strain.",
+     "assessed"
+    ],
+    "answer": "Omar has a small strain. He was assessed by our physio and he will be back in two weeks.",
+    "ar": "عمر عنده شد بسيط. اتقيّم بواسطة العلاج الطبيعي وهيرجع في أسبوعين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Omar has a small strain. He was assessed by our physio and he will be back in two weeks.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اتقيّم بواسطة",
+     "يرجع خلال",
+     "عمر عنده شد بسيط. اتقيّم بواسطة العلاج الطبيعي وهيرجع في أسبوعين.",
+     "خليني أشرح إيه اللي حصل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عمر عنده شد بسيط. اتقيّم بواسطة العلاج الطبيعي وهيرجع في أسبوعين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اتقيّم بواسطة» — تقول إيه في الملعب؟",
+    "options": [
+     "what happened",
+     "small strain",
+     "back in",
+     "assessed by"
+    ],
+    "answer": 3,
+    "why": "اتقيّم بواسطة = assessed by"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«متقلقش» =؟",
+    "options": [
+     "Don't worry",
+     "Don't play",
+     "Don't run"
+    ],
+    "answer": 0,
+    "why": "Don't worry."
+   },
+   {
+    "q": "back in two weeks =؟",
+    "options": [
+     "هيرجع في أسبوعين",
+     "غايب أسبوعين",
+     "هيبدأ بكرة"
+    ],
+    "answer": 0,
+    "why": "back in two weeks."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "what happened",
+     "back": "إيه اللي حصل"
+    },
+    {
+     "front": "small strain",
+     "back": "شد بسيط"
+    },
+    {
+     "front": "assessed by",
+     "back": "اتقيّم بواسطة"
+    },
+    {
+     "front": "back in",
+     "back": "يرجع خلال"
+    },
+    {
+     "front": "don't worry",
+     "back": "متقلقش"
+    },
+    {
+     "front": "we will keep you updated",
+     "back": "هنبقى نبلغك"
+    }
+   ],
+   "prev": [
+    "U4-4-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: what happened, assessed, back in.",
+   "bullets": [
+    "حصل إيه · اتقيّم · هيرجع"
+   ],
+   "examples": [
+    {
+     "e": "He will be back in two weeks.",
+     "a": "هيرجع في أسبوعين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We will keep you updated.",
+    "a": "هنبقى نبلغك."
+   }
+  ]
+ },
+ "U4-4-L09": {
+  "id": "U4-4-L09",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة الإصابات وتختبر نفسك.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: anatomy, injury types, return to play, medical staff, insurance, reports, parent conversation.",
+   "اختبر نفسك: اشرح إصابة وبروتوكول عودة في 6 جمل.",
+   "الجاي اختبار منتصف B1."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for the mid-test.",
+     "a": "جاهز للاختبار النصفي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident with medical English.",
+     "a": "حاسس بثقة في الإنجليزي الطبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident with medical words.",
+     "a": "حاسس بثقة في الكلمات الطبية."
+    },
+    {
+     "e": "Ready for the mid-test.",
+     "a": "جاهز للاختبار النصفي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the injury protocol.",
+     "a": "خلينا نراجع بروتوكول الإصابة."
+    },
+    {
+     "e": "The return plan is clear.",
+     "a": "خطة العودة واضحة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل عن إصابة وعودة",
+    "model": "He has a grade two hamstring strain. He was assessed by the physio. He is out for three weeks. Phase one is rest. Phase two is light work. He needs medical clearance before the match."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الإصابة والخطة في دقيقة",
+    "model": "He has a grade two strain and he is out for three weeks. He will start with light work and needs medical clearance."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "injury",
+     "protocol."
+    ],
+    "answer": "Let's review the injury protocol.",
+    "ar": "خلينا نراجع بروتوكول الإصابة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the injury protocol.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع بروتوكول الإصابة.",
+     "حاسس بثقة في الكلمات الطبية."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع بروتوكول الإصابة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "strain =؟",
+    "options": [
+     "شد عضلي",
+     "كسر",
+     "التواء"
+    ],
+    "answer": 0,
+    "why": "strain."
+   },
+   {
+    "q": "clearance =؟",
+    "options": [
+     "تصريح طبي",
+     "تأمين",
+     "علاج"
+    ],
+    "answer": 0,
+    "why": "clearance."
+   },
+   {
+    "q": "assess =؟",
+    "options": [
+     "يقيّم",
+     "يعالج",
+     "يبلّغ"
+    ],
+    "answer": 0,
+    "why": "assess."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U4-4-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: strain, out for, return.",
+   "bullets": [
+    "شد · غياب · عودة"
+   ],
+   "examples": [
+    {
+     "e": "Out for three weeks.",
+     "a": "غياب تلات أسابيع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He needs medical clearance.",
+    "a": "محتاج تصريح طبي."
+   }
+  ]
+ },
+ "U4-4-L10": {
+  "id": "U4-4-L10",
+  "titleEn": "B1 mid-test",
+  "goal": "تختبر مستواك B1 في الأربع مهارات.",
+  "minutes": 30,
+  "explain": [
+   "القراءة: مقال تدريبي · الاستماع: تقرير طبي · الكتابة: تقرير أسبوعي · الكلام: شرح خطة.",
+   "المعيار: 70% يعني جاهز للتكميل.",
+   "الاختبار قياس مش حكم."
+  ],
+  "words": [
+   {
+    "en": "mid-test",
+    "ar": "اختبار نصفي",
+    "pron": "ميد تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A B1 mid-test.",
+     "a": "اختبار نصفي B1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reading",
+    "ar": "قراءة",
+    "pron": "ريدينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Reading section.",
+     "a": "قسم القراءة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "listening",
+    "ar": "استماع",
+    "pron": "ليسِنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Listening section.",
+     "a": "قسم الاستماع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "writing",
+    "ar": "كتابة",
+    "pron": "رايتينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Writing section.",
+     "a": "قسم الكتابة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "speaking",
+    "ar": "كلام",
+    "pron": "سپيكينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Speaking section.",
+     "a": "قسم الكلام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "score",
+    "ar": "درجة",
+    "pron": "سكور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Your score is seventy percent.",
+     "a": "درجتك سبعين في المية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My score is seventy percent.",
+     "a": "درجتي سبعين في المية."
+    },
+    {
+     "e": "I need more listening practice.",
+     "a": "محتاج ممارسة استماع أكتر."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The test covers reading, listening, writing and speaking.",
+     "a": "الاختبار بيشمل قراءة واستماع وكتابة وكلام."
+    },
+    {
+     "e": "My score shows I am ready for B1 work.",
+     "a": "درجتي بتوضح إني جاهز لشغل B1."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب فقرة 6 جمل: تقرير أسبوعي (اختبار الكتابة)",
+    "model": "This week the team worked on build-up and pressing. Two sessions were delivered and one match was played. We won two-one. The outcome was positive, but the volume was high. One player was injured and was assessed by the physio. Next week we will reduce the load."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطتك في 90 ثانية",
+    "model": "This week we worked on build-up and pressing. We won two-one. Next week we will reduce the load and work on finishing."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «mid-test»؟",
+    "options": [
+     "اختبار نصفي",
+     "قراءة",
+     "استماع",
+     "كتابة"
+    ],
+    "answer": 0,
+    "why": "mid-test = اختبار نصفي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قراءة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "mid-test",
+     "reading",
+     "listening",
+     "writing"
+    ],
+    "answer": 1,
+    "why": "قراءة = reading"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "and",
+     "test",
+     "covers",
+     "writing",
+     "reading,",
+     "speaking.",
+     "listening,"
+    ],
+    "answer": "The test covers reading, listening, writing and speaking.",
+    "ar": "الاختبار بيشمل قراءة واستماع وكتابة وكلام."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The test covers reading, listening, writing and speaking.» — إيه اللي بيطلبه؟",
+    "options": [
+     "استماع",
+     "كتابة",
+     "الاختبار بيشمل قراءة واستماع وكتابة وكلام.",
+     "درجتي سبعين في المية."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الاختبار بيشمل قراءة واستماع وكتابة وكلام."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «استماع» — تقول إيه في الملعب؟",
+    "options": [
+     "mid-test",
+     "reading",
+     "writing",
+     "listening"
+    ],
+    "answer": 3,
+    "why": "استماع = listening"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "mid-test =؟",
+    "options": [
+     "اختبار نصفي",
+     "اختبار نهائي",
+     "تدريب"
+    ],
+    "answer": 0,
+    "why": "mid-test."
+   },
+   {
+    "q": "score =؟",
+    "options": [
+     "درجة",
+     "قسم",
+     "مهارة"
+    ],
+    "answer": 0,
+    "why": "score."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "mid-test",
+     "back": "اختبار نصفي"
+    },
+    {
+     "front": "reading",
+     "back": "قراءة"
+    },
+    {
+     "front": "listening",
+     "back": "استماع"
+    },
+    {
+     "front": "writing",
+     "back": "كتابة"
+    },
+    {
+     "front": "speaking",
+     "back": "كلام"
+    },
+    {
+     "front": "score",
+     "back": "درجة"
+    }
+   ],
+   "prev": [
+    "U4-4-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "4 أقسام: reading, listening, writing, speaking.",
+   "bullets": [
+    "قراءة · استماع · كتابة · كلام"
+   ],
+   "examples": [
+    {
+     "e": "My score is seventy percent.",
+     "a": "درجتي سبعين في المية."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I need more practice.",
+    "a": "محتاج ممارسة أكتر."
    }
   ]
  }
