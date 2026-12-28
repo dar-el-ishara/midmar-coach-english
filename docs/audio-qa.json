@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:15:11.424Z",
+ "generatedAt": "2026-12-28T14:22:24.272Z",
  "scope": "batch:mce-batch-map.tsv",
  "silentThresholdDb": -45,
  "counts": {
@@ -16,657 +16,33 @@
  "failSample": [],
  "results": [
   {
-   "id": "e4cbaa6406ef",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-e4cbaa6406ef.mp3",
-   "text": "young players. Young players need patience."
-  },
-  {
-   "id": "467082e52073",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-467082e52073.mp3",
-   "text": "your turn. Your turn, Ali."
-  },
-  {
-   "id": "b283b78756ea",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-b283b78756ea.mp3",
-   "text": "your. Is this your bag?"
-  },
-  {
-   "id": "b3094d09e812",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-b3094d09e812.mp3",
-   "text": "you are. You are ready."
-  },
-  {
-   "id": "90153f053cab",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-90153f053cab.mp3",
-   "text": "your team. Your team is young."
-  },
-  {
-   "id": "a34923943636",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-a34923943636.mp3",
-   "text": "you are improving. You are improving every week."
-  },
-  {
-   "id": "2e979c855169",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-2e979c855169.mp3",
-   "text": "Youth Academy. He joined the youth academy at nine."
-  },
-  {
-   "id": "2d35bcf52261",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-2d35bcf52261.mp3",
-   "text": "young. They are young."
-  },
-  {
-   "id": "67eea1e1806e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-67eea1e1806e.mp3",
-   "text": "Yours faithfully. Yours faithfully, Mohamed Ali."
-  },
-  {
-   "id": "9b6d72b3c497",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-9b6d72b3c497.mp3",
-   "text": "Z. zone"
-  },
-  {
-   "id": "964a504051d1",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-964a504051d1.mp3",
-   "text": "zero. Number 0: zero."
-  },
-  {
-   "id": "f77875085ea1",
+   "id": "54fe526c41ae",
    "role": "coach",
-   "where": "U0-1-L01",
+   "where": "U0-1-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-f77875085ea1.mp3",
-   "text": "A for apple, B for ball."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-54fe526c41ae.mp3",
+   "text": "yellow"
   },
   {
-   "id": "f3ce0ae44b34",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-f3ce0ae44b34.mp3",
-   "text": "Zonal Marking. We defend corners with zonal marking."
-  },
-  {
-   "id": "9691f0a5c084",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-pron-9691f0a5c084.mp3",
-   "text": "Zone. Stay in your zone."
-  },
-  {
-   "id": "8d41d858d9c2",
+   "id": "6cdec66b58b8",
    "role": "coach",
-   "where": "U0-1-L01",
+   "where": "U0-1-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-8d41d858d9c2.mp3",
-   "text": "cone"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-6cdec66b58b8.mp3",
+   "text": "zone"
   },
   {
-   "id": "0e679e73d755",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-0e679e73d755.mp3",
-   "text": "apple"
-  },
-  {
-   "id": "3b444ba0525c",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-3b444ba0525c.mp3",
-   "text": "ball"
-  },
-  {
-   "id": "390c7f275800",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-390c7f275800.mp3",
-   "text": "drill"
-  },
-  {
-   "id": "1709befb7bfc",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-1709befb7bfc.mp3",
-   "text": "foot"
-  },
-  {
-   "id": "27011687e5f2",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-27011687e5f2.mp3",
-   "text": "egg"
-  },
-  {
-   "id": "1d9b32922ea1",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-1d9b32922ea1.mp3",
-   "text": "A, B, C, D, E, F"
-  },
-  {
-   "id": "d76cf15faa90",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-d76cf15faa90.mp3",
-   "text": "B — ball"
-  },
-  {
-   "id": "233485c3d866",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-233485c3d866.mp3",
-   "text": "goal"
-  },
-  {
-   "id": "91ada1c2b586",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-91ada1c2b586.mp3",
-   "text": "in"
-  },
-  {
-   "id": "18a9e1e7bfd3",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-18a9e1e7bfd3.mp3",
-   "text": "My name starts with B."
-  },
-  {
-   "id": "5f99c9851e28",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-5f99c9851e28.mp3",
-   "text": "F for football."
-  },
-  {
-   "id": "945286805e05",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-945286805e05.mp3",
-   "text": "D for defender."
-  },
-  {
-   "id": "7b912adeeb01",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-7b912adeeb01.mp3",
-   "text": "half"
-  },
-  {
-   "id": "2a30107b11aa",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-2a30107b11aa.mp3",
-   "text": "A — apple"
-  },
-  {
-   "id": "04b66cc56ac2",
-   "role": "coach",
-   "where": "U0-1-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-04b66cc56ac2.mp3",
-   "text": "ball, cone, drill"
-  },
-  {
-   "id": "e95b2c939d29",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-e95b2c939d29.mp3",
-   "text": "kick"
-  },
-  {
-   "id": "7909c9ef4de2",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-7909c9ef4de2.mp3",
-   "text": "K for kick."
-  },
-  {
-   "id": "458e9910e4e5",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-458e9910e4e5.mp3",
-   "text": "line, lip"
-  },
-  {
-   "id": "98eae42a3133",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-98eae42a3133.mp3",
-   "text": "jog"
-  },
-  {
-   "id": "31d4891c533e",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-31d4891c533e.mp3",
-   "text": "G, H, I, J, K, L"
-  },
-  {
-   "id": "a83bde52c24d",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-a83bde52c24d.mp3",
-   "text": "G — goal"
-  },
-  {
-   "id": "4c641a7eeb96",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-4c641a7eeb96.mp3",
-   "text": "I am in the car."
-  },
-  {
-   "id": "68ec9cef7b69",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-68ec9cef7b69.mp3",
-   "text": "Look at the goal."
-  },
-  {
-   "id": "a37a9d9183e0",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-a37a9d9183e0.mp3",
-   "text": "line"
-  },
-  {
-   "id": "6cbf1c965538",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-6cbf1c965538.mp3",
-   "text": "H for half."
-  },
-  {
-   "id": "f2c44a4809dd",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-f2c44a4809dd.mp3",
-   "text": "match"
-  },
-  {
-   "id": "f573f6f8405d",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-f573f6f8405d.mp3",
-   "text": "pass, bass, pin, bin"
-  },
-  {
-   "id": "88b0b8f23852",
-   "role": "coach",
-   "where": "U0-1-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-88b0b8f23852.mp3",
-   "text": "L — line"
-  },
-  {
-   "id": "ca2ea29656e2",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-ca2ea29656e2.mp3",
-   "text": "pass"
-  },
-  {
-   "id": "621fef271a6a",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-621fef271a6a.mp3",
-   "text": "quick"
-  },
-  {
-   "id": "a855785cf8c3",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-a855785cf8c3.mp3",
-   "text": "run"
-  },
-  {
-   "id": "4cb8940a578b",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-4cb8940a578b.mp3",
-   "text": "Pass me the water, please."
-  },
-  {
-   "id": "e55a292ee69b",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-e55a292ee69b.mp3",
-   "text": "My name is Mohamed."
-  },
-  {
-   "id": "26394b81216c",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-26394b81216c.mp3",
-   "text": "net"
-  },
-  {
-   "id": "c25011f1b1bf",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-c25011f1b1bf.mp3",
-   "text": "on"
-  },
-  {
-   "id": "2c52a3416515",
+   "id": "8eea4cca280a",
    "role": "coach",
    "where": "U0-1-L04",
    "checks": {
@@ -675,11 +51,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-2c52a3416515.mp3",
-   "text": "Two tickets, please."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-8eea4cca280a.mp3",
+   "text": "Very good!"
   },
   {
-   "id": "be203d24296d",
+   "id": "d40455b46f79",
    "role": "coach",
    "where": "U0-1-L04",
    "checks": {
@@ -688,11 +64,24 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-be203d24296d.mp3",
-   "text": "voice"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-d40455b46f79.mp3",
+   "text": "S, T, U, V, W, X"
   },
   {
-   "id": "4f569729e315",
+   "id": "4112ea4a755a",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-4112ea4a755a.mp3",
+   "text": "Thank you very much."
+  },
+  {
+   "id": "127bfa75dc51",
    "role": "coach",
    "where": "U0-1-L04",
    "checks": {
@@ -701,24 +90,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-4f569729e315.mp3",
-   "text": "warm-up"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-127bfa75dc51.mp3",
+   "text": "X in box."
   },
   {
-   "id": "1a8a975c5f5a",
-   "role": "coach",
-   "where": "U0-1-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-1a8a975c5f5a.mp3",
-   "text": "N for net."
-  },
-  {
-   "id": "675ea21b89b7",
+   "id": "cdf6272f88e6",
    "role": "coach",
    "where": "U0-1-L04",
    "checks": {
@@ -727,11 +103,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-675ea21b89b7.mp3",
-   "text": "team"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-cdf6272f88e6.mp3",
+   "text": "very, ferry, voice, face"
   },
   {
-   "id": "673c7e536611",
+   "id": "534f5315985d",
    "role": "coach",
    "where": "U0-1-L04",
    "checks": {
@@ -740,11 +116,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-673c7e536611.mp3",
-   "text": "sun"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-534f5315985d.mp3",
+   "text": "shoot"
   },
   {
-   "id": "9e8e47263ec2",
+   "id": "d6183719e942",
    "role": "coach",
    "where": "U0-1-L04",
    "checks": {
@@ -753,47 +129,671 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-9e8e47263ec2.mp3",
-   "text": "box"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-d6183719e942.mp3",
+   "text": "W for warm-up."
   },
   {
-   "id": "399b1c982c2a",
+   "id": "9c3d6b431e89",
    "role": "coach",
-   "where": "U0-1-L03",
+   "where": "U0-1-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-399b1c982c2a.mp3",
-   "text": "M, N, O, P, Q, R"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-9c3d6b431e89.mp3",
+   "text": "This is my phone."
   },
   {
-   "id": "8646269374f1",
+   "id": "2e908fd8d520",
    "role": "coach",
-   "where": "U0-1-L03",
+   "where": "U0-1-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-8646269374f1.mp3",
-   "text": "R for run."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-2e908fd8d520.mp3",
+   "text": "sh, ch, th, ph, ng"
   },
   {
-   "id": "1509b56bdf38",
+   "id": "bcc64804a6b8",
    "role": "coach",
-   "where": "U0-1-L04",
+   "where": "U0-1-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-1509b56bdf38.mp3",
-   "text": "up"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-bcc64804a6b8.mp3",
+   "text": "Ten minutes, please."
+  },
+  {
+   "id": "c1af7858dc33",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-c1af7858dc33.mp3",
+   "text": "three, think, this, that"
+  },
+  {
+   "id": "99b3f4452b35",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-99b3f4452b35.mp3",
+   "text": "Z for zone."
+  },
+  {
+   "id": "854aacbb1f8b",
+   "role": "coach",
+   "where": "U0-1-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-854aacbb1f8b.mp3",
+   "text": "This bag is full."
+  },
+  {
+   "id": "b1775df12223",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-b1775df12223.mp3",
+   "text": "three"
+  },
+  {
+   "id": "dea3dfcbe7ef",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-dea3dfcbe7ef.mp3",
+   "text": "ph"
+  },
+  {
+   "id": "4a64276f7d28",
+   "role": "coach",
+   "where": "U0-1-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-4a64276f7d28.mp3",
+   "text": "ten"
+  },
+  {
+   "id": "21e744c17e7f",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-21e744c17e7f.mp3",
+   "text": "think"
+  },
+  {
+   "id": "8d1be4d46e5f",
+   "role": "coach",
+   "where": "U0-1-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-8d1be4d46e5f.mp3",
+   "text": "sh in shoot."
+  },
+  {
+   "id": "e926516739d3",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-e926516739d3.mp3",
+   "text": "Pass the ball."
+  },
+  {
+   "id": "fe7a67102974",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-fe7a67102974.mp3",
+   "text": "Three laps."
+  },
+  {
+   "id": "efab4adbae5d",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-efab4adbae5d.mp3",
+   "text": "Use your voice."
+  },
+  {
+   "id": "5057188e478e",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-5057188e478e.mp3",
+   "text": "Running is good."
+  },
+  {
+   "id": "dd3baf915d4f",
+   "role": "coach",
+   "where": "U0-1-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-dd3baf915d4f.mp3",
+   "text": "pass, ten, kick, box, run"
+  },
+  {
+   "id": "75787cc49274",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-75787cc49274.mp3",
+   "text": "This is a cone."
+  },
+  {
+   "id": "174597ed4841",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-174597ed4841.mp3",
+   "text": "This is a ball."
+  },
+  {
+   "id": "b4170411e529",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-b4170411e529.mp3",
+   "text": "Very nice to meet you."
+  },
+  {
+   "id": "09735d841648",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-09735d841648.mp3",
+   "text": "playing"
+  },
+  {
+   "id": "72ea23c0ee2b",
+   "role": "coach",
+   "where": "U0-1-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-72ea23c0ee2b.mp3",
+   "text": "pass, bass, voice, face, three, tree"
+  },
+  {
+   "id": "093a758322a9",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-093a758322a9.mp3",
+   "text": "This is a line."
+  },
+  {
+   "id": "1299e5753e49",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-1299e5753e49.mp3",
+   "text": "This is a match."
+  },
+  {
+   "id": "1fba55c0436e",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-1fba55c0436e.mp3",
+   "text": "This is a player."
+  },
+  {
+   "id": "e01a7487865d",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-e01a7487865d.mp3",
+   "text": "Shoot first time!"
+  },
+  {
+   "id": "4d7f34d288ca",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-4d7f34d288ca.mp3",
+   "text": "This is a coach."
+  },
+  {
+   "id": "d43e39460d96",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-d43e39460d96.mp3",
+   "text": "My team is ready."
+  },
+  {
+   "id": "2331119aa70c",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-2331119aa70c.mp3",
+   "text": "Run to the cone."
+  },
+  {
+   "id": "ad42c8d36840",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-ad42c8d36840.mp3",
+   "text": "This is a goal."
+  },
+  {
+   "id": "b0c0d5d9617d",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-b0c0d5d9617d.mp3",
+   "text": "Stop and listen."
+  },
+  {
+   "id": "abcea8f0c05b",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-abcea8f0c05b.mp3",
+   "text": "This is a pitch."
+  },
+  {
+   "id": "47bdb4b7dab7",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-47bdb4b7dab7.mp3",
+   "text": "This is a net."
+  },
+  {
+   "id": "e01e889433fa",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-e01e889433fa.mp3",
+   "text": "Where is the line?"
+  },
+  {
+   "id": "3fd35661f6ed",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-3fd35661f6ed.mp3",
+   "text": "ball, cone, goal, pitch, team, coach, player, match, pass, shoot"
+  },
+  {
+   "id": "e1ed7040adeb",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-e1ed7040adeb.mp3",
+   "text": "We start with a warm-up."
+  },
+  {
+   "id": "31cd1eba4c25",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-31cd1eba4c25.mp3",
+   "text": "Training starts at six."
+  },
+  {
+   "id": "6e5cd0a22c1a",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-6e5cd0a22c1a.mp3",
+   "text": "coach"
+  },
+  {
+   "id": "c586fff84679",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-c586fff84679.mp3",
+   "text": "This is a whistle."
+  },
+  {
+   "id": "166933c3c698",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-166933c3c698.mp3",
+   "text": "This is a drill."
+  },
+  {
+   "id": "2229d0b2a8a2",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-2229d0b2a8a2.mp3",
+   "text": "This is a box."
+  },
+  {
+   "id": "3f05ef044cf4",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-3f05ef044cf4.mp3",
+   "text": "This is a bib."
+  },
+  {
+   "id": "ec6a72726a03",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-ec6a72726a03.mp3",
+   "text": "How do you spell your name?"
+  },
+  {
+   "id": "2a353ee60c48",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-2a353ee60c48.mp3",
+   "text": "My last name is Ali."
+  },
+  {
+   "id": "a35ee9af5432",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-a35ee9af5432.mp3",
+   "text": "Spell your name, please."
+  },
+  {
+   "id": "33e541464abc",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-33e541464abc.mp3",
+   "text": "The bib is blue."
+  },
+  {
+   "id": "36b4e5639ecf",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-36b4e5639ecf.mp3",
+   "text": "My first name is Mohamed."
+  },
+  {
+   "id": "a7beeb243825",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-a7beeb243825.mp3",
+   "text": "The first letter is M."
+  },
+  {
+   "id": "80d0a66c7c94",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-80d0a66c7c94.mp3",
+   "text": "M-O-H-A-M-E-D A-L-I"
+  },
+  {
+   "id": "b835648fac41",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-b835648fac41.mp3",
+   "text": "M-O-H-A-M-E-D."
+  },
+  {
+   "id": "7eaa982ac26a",
+   "role": "coach",
+   "where": "U0-1-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-7eaa982ac26a.mp3",
+   "text": "The net is old."
+  },
+  {
+   "id": "f42e3af29048",
+   "role": "coach",
+   "where": "U0-1-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v13/mce-coach-f42e3af29048.mp3",
+   "text": "Spell the word: c-o-n-e."
   }
  ]
 }
