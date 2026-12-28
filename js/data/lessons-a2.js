@@ -1,4 +1,4 @@
-/* دروس a2 — 40 درسًا مكتوبًا */
+/* دروس a2 — 45 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -11614,6 +11614,1471 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "You improved a lot.",
     "a": "اتحسنت كتير."
+   }
+  ]
+ },
+ "U3-5-L01": {
+  "id": "U3-5-L01",
+  "titleEn": "Greeting a parent politely",
+  "goal": "تحيي ولي الأمر بأدب وتفتح كلام.",
+  "minutes": 22,
+  "explain": [
+   "التحية: Good evening, Mr Ahmed. Nice to see you. How are you?",
+   "الفتح: Thanks for coming. I'd like to talk about Omar's progress.",
+   "الأدب بيبني ثقة الأهل."
+  ],
+  "words": [
+   {
+    "en": "Good evening",
+    "ar": "مساء الخير",
+    "pron": "جود إيڤنينج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Good evening, Mr Ahmed.",
+     "a": "مساء الخير يا أستاذ أحمد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Mr",
+    "ar": "أستاذ/سيد",
+    "pron": "مِستَر",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Mr Ahmed.",
+     "a": "أستاذ أحمد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "nice to see you",
+    "ar": "سعيد بشوفتك",
+    "pron": "نايس تو سي يو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Nice to see you.",
+     "a": "سعيد بشوفتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "thanks for coming",
+    "ar": "شكرًا لمجيئك",
+    "pron": "ثانكس فور كَمينج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Thanks for coming.",
+     "a": "شكرًا لمجيئك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Omar's progress is good.",
+     "a": "تقدم عمر كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "please",
+    "ar": "لو سمحت",
+    "pron": "پليز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Please, sit down.",
+     "a": "لو سمحت، اقعد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "welcome",
+    "ar": "أهلًا",
+    "pron": "ويلكَم",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Welcome to the academy.",
+     "a": "أهلًا في الأكاديمية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "talk about",
+    "ar": "يتكلم عن",
+    "pron": "توك أباونت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I'd like to talk about Omar.",
+     "a": "عايز أتكلم عن عمر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Nice to see you.",
+     "a": "سعيد بشوفتك."
+    },
+    {
+     "e": "Thanks for coming.",
+     "a": "شكرًا لمجيئك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Good evening, Mr Ahmed. Thanks for coming. I'd like to talk about Omar's progress.",
+     "a": "مساء الخير يا أستاذ أحمد. شكرًا لمجيئك. عايز أتكلم عن تقدم عمر."
+    },
+    {
+     "e": "Please, sit down. Welcome.",
+     "a": "لو سمحت اقعد. أهلًا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل تحية وفتح",
+    "model": "Good evening, Mr Ahmed. Nice to see you. Thanks for coming. I'd like to talk about Omar's progress."
+   },
+   {
+    "type": "say",
+    "prompt": "استقبل ولي أمر بصوت عالي",
+    "model": "Good evening. Thanks for coming. Please, sit down. How are you?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Good evening»؟",
+    "options": [
+     "مساء الخير",
+     "أستاذ/سيد",
+     "سعيد بشوفتك",
+     "شكرًا لمجيئك"
+    ],
+    "answer": 0,
+    "why": "Good evening = مساء الخير"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أستاذ/سيد» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Good evening",
+     "Mr",
+     "nice to see you",
+     "thanks for coming"
+    ],
+    "answer": 1,
+    "why": "أستاذ/سيد = Mr"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Mr",
+     "to",
+     "for",
+     "I'd",
+     "Good",
+     "like",
+     "talk",
+     "about",
+     "Ahmed.",
+     "Thanks",
+     "Omar's",
+     "coming.",
+     "evening,",
+     "progress."
+    ],
+    "answer": "Good evening, Mr Ahmed. Thanks for coming. I'd like to talk about Omar's progress.",
+    "ar": "مساء الخير يا أستاذ أحمد. شكرًا لمجيئك. عايز أتكلم عن تقدم عمر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Good evening, Mr Ahmed. Thanks for coming. I'd like to talk about Omar's progress.» — إيه اللي بيطلبه؟",
+    "options": [
+     "سعيد بشوفتك",
+     "شكرًا لمجيئك",
+     "مساء الخير يا أستاذ أحمد. شكرًا لمجيئك. عايز أتكلم عن تقدم عمر.",
+     "سعيد بشوفتك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مساء الخير يا أستاذ أحمد. شكرًا لمجيئك. عايز أتكلم عن تقدم عمر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «سعيد بشوفتك» — تقول إيه في الملعب؟",
+    "options": [
+     "Good evening",
+     "Mr",
+     "thanks for coming",
+     "nice to see you"
+    ],
+    "answer": 3,
+    "why": "سعيد بشوفتك = nice to see you"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«شكرًا لمجيئك» =؟",
+    "options": [
+     "Thanks for coming.",
+     "Nice to see you.",
+     "Welcome back."
+    ],
+    "answer": 0,
+    "why": "Thanks for coming."
+   },
+   {
+    "q": "progress معناها؟",
+    "options": [
+     "تقدم",
+     "مشكلة",
+     "مباراة"
+    ],
+    "answer": 0,
+    "why": "progress = تقدم."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Good evening",
+     "back": "مساء الخير"
+    },
+    {
+     "front": "Mr",
+     "back": "أستاذ/سيد"
+    },
+    {
+     "front": "nice to see you",
+     "back": "سعيد بشوفتك"
+    },
+    {
+     "front": "thanks for coming",
+     "back": "شكرًا لمجيئك"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "please",
+     "back": "لو سمحت"
+    },
+    {
+     "front": "welcome",
+     "back": "أهلًا"
+    },
+    {
+     "front": "talk about",
+     "back": "يتكلم عن"
+    }
+   ],
+   "prev": [
+    "U3-4-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: Good evening, thanks, please.",
+   "bullets": [
+    "مساء الخير · شكرًا · لو سمحت"
+   ],
+   "examples": [
+    {
+     "e": "Good evening, Mr Ahmed.",
+     "a": "مساء الخير يا أستاذ أحمد."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Welcome to the academy.",
+    "a": "أهلًا في الأكاديمية."
+   }
+  ]
+ },
+ "U3-5-L02": {
+  "id": "U3-5-L02",
+  "titleEn": "Describing progress positively",
+  "goal": "توصف تقدم اللاعب بكلام إيجابي ودقيق.",
+  "minutes": 24,
+  "explain": [
+   "الجمل: He has improved a lot. He is more confident now. He needs to work on his left foot.",
+   "الصيغة: نقطة قوة + نقطة تطوير.",
+   "دايمًا ابدأ بالحلو."
+  ],
+  "words": [
+   {
+    "en": "improved",
+    "ar": "اتحسن",
+    "pron": "إمپروڤد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He has improved a lot.",
+     "a": "اتحسن كتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He is more confident now.",
+     "a": "بقى واثق أكتر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "work on",
+    "ar": "يشتغل على",
+    "pron": "ويرك أون",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He needs to work on his left foot.",
+     "a": "محتاج يشتغل على رجله الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strong",
+    "ar": "قوي",
+    "pron": "سترونج",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He is strong in the air.",
+     "a": "قوي في الهوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يحسن",
+    "pron": "إمپروڤ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We want to improve his first touch.",
+     "a": "عايزين نحسن أول لمسة عنده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "a lot",
+    "ar": "كتير",
+    "pron": "أ لوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He improved a lot.",
+     "a": "اتحسن كتير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "صيغة التقدم",
+   "body": "has + improved (اتحسن) · is more + صفة (بقى أكتر…) · needs to + فعل (محتاج).",
+   "examples": [
+    {
+     "e": "He has improved a lot.",
+     "a": "اتحسن كتير."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "You have improved a lot.",
+     "a": "اتحسنت كتير."
+    },
+    {
+     "e": "You need to work on your English.",
+     "a": "محتاج تشتغل على إنجليزيك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Omar has improved a lot. He is more confident on the ball. He needs to work on his left foot.",
+     "a": "عمر اتحسن كتير. بقى واثق أكتر بالكورة. محتاج يشتغل على رجله الشمال."
+    },
+    {
+     "e": "He is strong in the air.",
+     "a": "قوي في الهوا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل تقدم للاعب",
+    "model": "He has improved a lot. He is more confident now. He needs to work on his left foot."
+   },
+   {
+    "type": "say",
+    "prompt": "قول التقدم لولي الأمر",
+    "model": "Omar has improved a lot. He is strong in the air. He needs to work on his first touch."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «improved»؟",
+    "options": [
+     "اتحسن",
+     "واثق",
+     "يشتغل على",
+     "قوي"
+    ],
+    "answer": 0,
+    "why": "improved = اتحسن"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «واثق» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "improved",
+     "confident",
+     "work on",
+     "strong"
+    ],
+    "answer": 1,
+    "why": "واثق = confident"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "is",
+     "on",
+     "He",
+     "to",
+     "on",
+     "has",
+     "the",
+     "his",
+     "Omar",
+     "lot.",
+     "more",
+     "work",
+     "left",
+     "ball.",
+     "needs",
+     "foot.",
+     "improved",
+     "confident"
+    ],
+    "answer": "Omar has improved a lot. He is more confident on the ball. He needs to work on his left foot.",
+    "ar": "عمر اتحسن كتير. بقى واثق أكتر بالكورة. محتاج يشتغل على رجله الشمال."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Omar has improved a lot. He is more confident on the ball. He needs to work on his left foot.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يشتغل على",
+     "قوي",
+     "عمر اتحسن كتير. بقى واثق أكتر بالكورة. محتاج يشتغل على رجله الشمال.",
+     "اتحسنت كتير."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عمر اتحسن كتير. بقى واثق أكتر بالكورة. محتاج يشتغل على رجله الشمال."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يشتغل على» — تقول إيه في الملعب؟",
+    "options": [
+     "improved",
+     "confident",
+     "strong",
+     "work on"
+    ],
+    "answer": 3,
+    "why": "يشتغل على = work on"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«محتاج يشتغل على» =؟",
+    "options": [
+     "He needs to work on",
+     "He has improved",
+     "He is strong in"
+    ],
+    "answer": 0,
+    "why": "needs to work on."
+   },
+   {
+    "q": "confident معناها؟",
+    "options": [
+     "واثق",
+     "متعب",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "confident = واثق."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "improved",
+     "back": "اتحسن"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "work on",
+     "back": "يشتغل على"
+    },
+    {
+     "front": "strong",
+     "back": "قوي"
+    },
+    {
+     "front": "improve",
+     "back": "يحسن"
+    },
+    {
+     "front": "a lot",
+     "back": "كتير"
+    }
+   ],
+   "prev": [
+    "U3-5-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: improved, confident, needs to.",
+   "bullets": [
+    "اتحسن · واثق · محتاج"
+   ],
+   "examples": [
+    {
+     "e": "He has improved a lot.",
+     "a": "اتحسن كتير."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He is strong in the air.",
+    "a": "قوي في الهوا."
+   }
+  ]
+ },
+ "U3-5-L03": {
+  "id": "U3-5-L03",
+  "titleEn": "Polite requests and apologies",
+  "goal": "تطلب بأدب وتعتذر بشكل محترم.",
+  "minutes": 22,
+  "explain": [
+   "الطلب: Could you…? Would you mind…? Can I… please?",
+   "الاعتذار: I'm sorry about… I apologise for… It won't happen again.",
+   "الأدب بيمنع سوء الفهم."
+  ],
+  "words": [
+   {
+    "en": "Could you",
+    "ar": "ممكن حضرتك",
+    "pron": "كود يو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Could you wait a moment?",
+     "a": "ممكن تستنى لحظة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Would you mind",
+    "ar": "ممكن لو مش مشكلة",
+    "pron": "وود يو مايند",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Would you mind waiting?",
+     "a": "ممكن تستنى؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I'm sorry about",
+    "ar": "آسف على",
+    "pron": "آيم سوري أباونت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I'm sorry about the delay.",
+     "a": "آسف على التأخير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "apologise",
+    "ar": "أعتذر",
+    "pron": "أپولوجايز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I apologise for the mistake.",
+     "a": "أعتذر عن الغلط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "won't happen again",
+    "ar": "مش هيتكرر",
+    "pron": "وونت هاپَن أجين",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "It won't happen again.",
+     "a": "مش هيتكرر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "excuse me",
+    "ar": "لو سمحت",
+    "pron": "إكسكيوز مي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Excuse me, could I ask?",
+     "a": "لو سمحت، ممكن أسأل؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "of course",
+    "ar": "طبعًا",
+    "pron": "أوف كورس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Of course, no problem.",
+     "a": "طبعًا، مفيش مشكلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "no problem",
+    "ar": "مفيش مشكلة",
+    "pron": "نو پروبلم",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "No problem at all.",
+     "a": "مفيش مشكلة خالص"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Could you repeat that, please?",
+     "a": "ممكن تعيدها لو سمحت؟"
+    },
+    {
+     "e": "I'm sorry about the delay.",
+     "a": "آسف على التأخير."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Could you bring the cones, please?",
+     "a": "ممكن تجيب الكونات لو سمحت؟"
+    },
+    {
+     "e": "I apologise for the late start. It won't happen again.",
+     "a": "أعتذر على البداية المتأخرة. مش هيتكرر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب طلبين واعتذار",
+    "model": "Could you wait a moment, please? Would you mind waiting? I'm sorry about the delay. It won't happen again."
+   },
+   {
+    "type": "say",
+    "prompt": "اعتذر لولي أمر بصوت عالي",
+    "model": "I'm sorry about the delay. It won't happen again. Of course, no problem."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Could you»؟",
+    "options": [
+     "ممكن حضرتك",
+     "ممكن لو مش مشكلة",
+     "آسف على",
+     "أعتذر"
+    ],
+    "answer": 0,
+    "why": "Could you = ممكن حضرتك"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ممكن لو مش مشكلة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Could you",
+     "Would you mind",
+     "I'm sorry about",
+     "apologise"
+    ],
+    "answer": 1,
+    "why": "ممكن لو مش مشكلة = Would you mind"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "you",
+     "the",
+     "Could",
+     "bring",
+     "cones,",
+     "please?"
+    ],
+    "answer": "Could you bring the cones, please?",
+    "ar": "ممكن تجيب الكونات لو سمحت؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Could you bring the cones, please?» — إيه اللي بيطلبه؟",
+    "options": [
+     "آسف على",
+     "أعتذر",
+     "ممكن تجيب الكونات لو سمحت؟",
+     "ممكن تعيدها لو سمحت؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ممكن تجيب الكونات لو سمحت؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «آسف على» — تقول إيه في الملعب؟",
+    "options": [
+     "Could you",
+     "Would you mind",
+     "apologise",
+     "I'm sorry about"
+    ],
+    "answer": 3,
+    "why": "آسف على = I'm sorry about"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مش هيتكرر» =؟",
+    "options": [
+     "It won't happen again.",
+     "I apologise.",
+     "Of course."
+    ],
+    "answer": 0,
+    "why": "won't happen again."
+   },
+   {
+    "q": "apologise =؟",
+    "options": [
+     "أعتذر",
+     "أشكر",
+     "أطلب"
+    ],
+    "answer": 0,
+    "why": "apologise = أعتذر."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Could you",
+     "back": "ممكن حضرتك"
+    },
+    {
+     "front": "Would you mind",
+     "back": "ممكن لو مش مشكلة"
+    },
+    {
+     "front": "I'm sorry about",
+     "back": "آسف على"
+    },
+    {
+     "front": "apologise",
+     "back": "أعتذر"
+    },
+    {
+     "front": "won't happen again",
+     "back": "مش هيتكرر"
+    },
+    {
+     "front": "excuse me",
+     "back": "لو سمحت"
+    },
+    {
+     "front": "of course",
+     "back": "طبعًا"
+    },
+    {
+     "front": "no problem",
+     "back": "مفيش مشكلة"
+    }
+   ],
+   "prev": [
+    "U3-5-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: Could you, sorry, no problem.",
+   "bullets": [
+    "ممكن · آسف · مفيش مشكلة"
+   ],
+   "examples": [
+    {
+     "e": "Could you wait, please?",
+     "a": "ممكن تستنى لو سمحت؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Of course, no problem.",
+    "a": "طبعًا، مفيش مشكلة."
+   }
+  ]
+ },
+ "U3-5-L04": {
+  "id": "U3-5-L04",
+  "titleEn": "A three-minute parent meeting",
+  "goal": "تدير اجتماع 3 دقايق مع ولي أمر.",
+  "minutes": 26,
+  "explain": [
+   "الهيكل: تحية (30ث) · نقطة قوة (45ث) · نقطة تطوير (45ث) · خطة (30ث) · سؤال (30ث).",
+   "الجمل: He is doing well. We are working on his first touch. Do you have any questions?",
+   "الاجتماع القصير الواضح أفضل من الطويل."
+  ],
+  "words": [
+   {
+    "en": "meeting",
+    "ar": "اجتماع",
+    "pron": "ميتينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short meeting.",
+     "a": "اجتماع قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "doing well",
+    "ar": "بيقدم كويس",
+    "pron": "دوينج ويل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He is doing well.",
+     "a": "بيقدم كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "working on",
+    "ar": "بنشتغل على",
+    "pron": "ويركينج أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We are working on his touch.",
+     "a": "بنشتغل على لمساته"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "any questions",
+    "ar": "أي أسئلة",
+    "pron": "إني كوِسچنز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Do you have any questions?",
+     "a": "عندك أي أسئلة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The plan for next month.",
+     "a": "خطة الشهر الجاي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "support",
+    "ar": "دعم",
+    "pron": "سوپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We need your support at home.",
+     "a": "محتاجين دعمك في البيت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "thank you",
+    "ar": "شكرًا",
+    "pron": "ثانك يو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Thank you for your time.",
+     "a": "شكرًا على وقتك"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He is doing well at school.",
+     "a": "بيقدم كويس في المدرسة."
+    },
+    {
+     "e": "Do you have any questions?",
+     "a": "عندك أي أسئلة؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Omar is doing well. We are working on his first touch. Do you have any questions?",
+     "a": "عمر بيقدم كويس. بنشتغل على أول لمسة. عندك أي أسئلة؟"
+    },
+    {
+     "e": "Thank you for your time.",
+     "a": "شكرًا على وقتك."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سكريبت اجتماع 5 سطور",
+    "model": "Good evening. Omar is doing well. He is strong in the air. We are working on his first touch. Do you have any questions?"
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل الاجتماع بصوت عالي",
+    "model": "Good evening. Thanks for coming. Omar is doing well. We are working on his left foot. Do you have any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «meeting»؟",
+    "options": [
+     "اجتماع",
+     "بيقدم كويس",
+     "بنشتغل على",
+     "أي أسئلة"
+    ],
+    "answer": 0,
+    "why": "meeting = اجتماع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بيقدم كويس» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "meeting",
+     "doing well",
+     "working on",
+     "any questions"
+    ],
+    "answer": 1,
+    "why": "بيقدم كويس = doing well"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "We",
+     "on",
+     "Do",
+     "are",
+     "his",
+     "you",
+     "any",
+     "Omar",
+     "have",
+     "doing",
+     "well.",
+     "first",
+     "touch.",
+     "working",
+     "questions?"
+    ],
+    "answer": "Omar is doing well. We are working on his first touch. Do you have any questions?",
+    "ar": "عمر بيقدم كويس. بنشتغل على أول لمسة. عندك أي أسئلة؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Omar is doing well. We are working on his first touch. Do you have any questions?» — إيه اللي بيطلبه؟",
+    "options": [
+     "بنشتغل على",
+     "أي أسئلة",
+     "عمر بيقدم كويس. بنشتغل على أول لمسة. عندك أي أسئلة؟",
+     "بيقدم كويس في المدرسة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عمر بيقدم كويس. بنشتغل على أول لمسة. عندك أي أسئلة؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بنشتغل على» — تقول إيه في الملعب؟",
+    "options": [
+     "meeting",
+     "doing well",
+     "any questions",
+     "working on"
+    ],
+    "answer": 3,
+    "why": "بنشتغل على = working on"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "doing well =؟",
+    "options": [
+     "بيقدم كويس",
+     "مريض",
+     "غايب"
+    ],
+    "answer": 0,
+    "why": "doing well."
+   },
+   {
+    "q": "«عندك أي أسئلة؟» =؟",
+    "options": [
+     "Do you have any questions?",
+     "Do you have time?",
+     "Do you play football?"
+    ],
+    "answer": 0,
+    "why": "any questions."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "meeting",
+     "back": "اجتماع"
+    },
+    {
+     "front": "doing well",
+     "back": "بيقدم كويس"
+    },
+    {
+     "front": "working on",
+     "back": "بنشتغل على"
+    },
+    {
+     "front": "any questions",
+     "back": "أي أسئلة"
+    },
+    {
+     "front": "plan",
+     "back": "خطة"
+    },
+    {
+     "front": "support",
+     "back": "دعم"
+    },
+    {
+     "front": "thank you",
+     "back": "شكرًا"
+    }
+   ],
+   "prev": [
+    "U3-5-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: doing well, working on, questions.",
+   "bullets": [
+    "كويس · بنشتغل · أسئلة"
+   ],
+   "examples": [
+    {
+     "e": "He is doing well.",
+     "a": "بيقدم كويس."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Thank you for your time.",
+    "a": "شكرًا على وقتك."
+   }
+  ]
+ },
+ "U3-5-L05": {
+  "id": "U3-5-L05",
+  "titleEn": "The questions parents ask",
+  "goal": "تفهم أسئلة الأهل وترد عليها بثقة.",
+  "minutes": 24,
+  "explain": [
+   "أسئلة شائعة: Is he improving? Will he play? How can I help at home?",
+   "الردود: Yes, he is improving. He will play on Friday. He can practise at home.",
+   "الرد الواضح بيطمن الأهل."
+  ],
+  "words": [
+   {
+    "en": "Is he improving?",
+    "ar": "بيتحسن؟",
+    "pron": "إز هي إمپروڤينج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Is he improving?",
+     "a": "بيتحسن؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Will he play?",
+    "ar": "هيلعب؟",
+    "pron": "ويل هي پلاي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Will he play on Friday?",
+     "a": "هيلعب الجمعة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "How can I help?",
+    "ar": "أساعد إزاي؟",
+    "pron": "هاو كان آي هيلپ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "How can I help at home?",
+     "a": "أساعد في البيت إزاي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practise",
+    "ar": "يتمرن",
+    "pron": "پراكتِس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He can practise at home.",
+     "a": "يقدر يتمرن في البيت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "of course",
+    "ar": "طبعًا",
+    "pron": "أوف كورس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Of course he will play.",
+     "a": "طبعًا هيلعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I think",
+    "ar": "أنا شايف",
+    "pron": "آي ثينك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I think he is ready.",
+     "a": "أنا شايف إنه جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "at home",
+    "ar": "في البيت",
+    "pron": "آت هوم",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Practice at home.",
+     "a": "تمرين في البيت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Is he improving at school?",
+     "a": "بيتحسن في المدرسة؟"
+    },
+    {
+     "e": "How can I help?",
+     "a": "أساعد إزاي؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Yes, he is improving. He will play on Friday.",
+     "a": "أيوه بيتحسن. هيلعب الجمعة."
+    },
+    {
+     "e": "He can practise his first touch at home.",
+     "a": "يقدر يتمرن على أول لمسة في البيت."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 أسئلة و3 ردود",
+    "model": "Is he improving? Yes, he is improving a lot. Will he play? He will play on Friday. How can I help? He can practise at home."
+   },
+   {
+    "type": "say",
+    "prompt": "رد على 3 أسئلة بصوت عالي",
+    "model": "Yes, he is improving. Of course he will play. He can practise at home."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Is he improving?»؟",
+    "options": [
+     "بيتحسن؟",
+     "هيلعب؟",
+     "أساعد إزاي؟",
+     "يتمرن"
+    ],
+    "answer": 0,
+    "why": "Is he improving? = بيتحسن؟"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هيلعب؟» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Is he improving?",
+     "Will he play?",
+     "How can I help?",
+     "practise"
+    ],
+    "answer": 1,
+    "why": "هيلعب؟ = Will he play?"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "he",
+     "is",
+     "He",
+     "on",
+     "Yes,",
+     "will",
+     "play",
+     "Friday.",
+     "improving."
+    ],
+    "answer": "Yes, he is improving. He will play on Friday.",
+    "ar": "أيوه بيتحسن. هيلعب الجمعة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Yes, he is improving. He will play on Friday.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أساعد إزاي؟",
+     "يتمرن",
+     "أيوه بيتحسن. هيلعب الجمعة.",
+     "بيتحسن في المدرسة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أيوه بيتحسن. هيلعب الجمعة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أساعد إزاي؟» — تقول إيه في الملعب؟",
+    "options": [
+     "Is he improving?",
+     "Will he play?",
+     "practise",
+     "How can I help?"
+    ],
+    "answer": 3,
+    "why": "أساعد إزاي؟ = How can I help?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "practise معناها؟",
+    "options": [
+     "يتمرن",
+     "يلعب مباراة",
+     "يستريح"
+    ],
+    "answer": 0,
+    "why": "practise = يتمرن."
+   },
+   {
+    "q": "«هيلعب؟» =؟",
+    "options": [
+     "Will he play?",
+     "Is he playing now?",
+     "Did he play?"
+    ],
+    "answer": 0,
+    "why": "Will he play?"
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Is he improving?",
+     "back": "بيتحسن؟"
+    },
+    {
+     "front": "Will he play?",
+     "back": "هيلعب؟"
+    },
+    {
+     "front": "How can I help?",
+     "back": "أساعد إزاي؟"
+    },
+    {
+     "front": "practise",
+     "back": "يتمرن"
+    },
+    {
+     "front": "of course",
+     "back": "طبعًا"
+    },
+    {
+     "front": "I think",
+     "back": "أنا شايف"
+    },
+    {
+     "front": "at home",
+     "back": "في البيت"
+    }
+   ],
+   "prev": [
+    "U3-5-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 ردود: yes, he will, at home.",
+   "bullets": [
+    "أيوه · هيلعب · في البيت"
+   ],
+   "examples": [
+    {
+     "e": "Yes, he is improving.",
+     "a": "أيوه بيتحسن."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I think he is ready.",
+    "a": "أنا شايف إنه جاهز."
    }
   ]
  }
