@@ -16472,7 +16472,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تحكم على قرار في مباراة خلصت بـ should have و could have و must have.",
   "minutes": 32,
   "explain": [
-   "الشكل: modal + have + التصريف التالت. المثال: We should have closed the far side.",
+   "الشكل: modal + have + past participle (التصريف التالت). المثال: We should have closed the far side.",
    "should have = كان لازم، وده اللي ماعملناهوش. could have = كان ممكن. might have = كان يمكن. must have = أكيد حصل.",
    "needn't have = عملناه وماكانش له لازمة. وده مختلف عن didn't need to اللي معناها مكانش محتاج أصلًا.",
    "الفرق عن الشرطية التالتة: الشرطية بتقول «لو»، وperfect modals بتحكم على الفعل نفسه من غير شرط.",
@@ -16767,7 +16767,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تبدأ جملة بنفي قوي وتقلب ترتيب الفعل والضمير، زي تحليل احترافي.",
   "minutes": 32,
   "explain": [
-   "الشكل: أداة نفي في الأول + فعل مساعد + الفاعل + الفعل الأساسي. المثال: Not once did we press together.",
+   "الشكل: Never have I seen a line so high. يعني: أداة نفي في أول الجملة، وبعدها الفعل المساعد، وبعدها الفاعل، وبعدها الفعل الأساسي. المثال: Not once did we press together.",
    "بعد Never · Rarely · Seldom · Not once · Little بنقلب الفعل المساعد: Never have I seen a line so high.",
    "Hardly had we scored when they equalised، وNo sooner had we scored than they equalised. الاتنين معناهم واحد تقريبًا.",
    "من غير القلب الجملة تفضل مفهومة بس عادية: We did not press together once. القلب بيحط التركيز على النفي.",
@@ -16987,14 +16987,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "بعد أداة النفي: فعل مساعد + فاعل + فعل أساسي في المصدر."
    },
    {
-    "q": "Hardly had we scored ... تكمّل بإيه؟",
+    "q": "Hardly had we scored... تكمّل بإيه؟",
     "options": [
      "than they equalised",
      "that they equalised",
      "when they equalised"
     ],
     "answer": 2,
-    "why": "Hardly ... when، وNo sooner ... than."
+    "why": "Hardly... when، وNo sooner... than."
    },
    {
     "q": "القلب بيفيد إيه؟",
@@ -17039,7 +17039,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 أدوات: Not once · Never · Hardly ... when.",
+   "intro": "3 أدوات: Not once · Never · Hardly... when.",
    "bullets": [
     "أداة نفي + فعل مساعد + فاعل"
    ],
@@ -17063,7 +17063,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تحدد بالظبط إيه اللي كان ناقص أو إيه اللي غيّر المباراة، في جملة واحدة.",
   "minutes": 32,
   "explain": [
-   "الشكل: What + الجملة + is/was + التركيز. المثال: What we lacked was a forward pass after recovery.",
+   "الشكل: What we lacked was a forward pass. يعني: What + الجملة + was + الحاجة اللي عايز تركز عليها. المثال: What we lacked was a forward pass after recovery.",
    "الشكل التاني: It was + التركيز + that + باقي الجملة. المثال: It was the press that changed the game.",
    "الفايدة: الجملة العادية بتقول المعلومة، والcleft بتقول إيه أهم حاجة فيها. مفيدة في العرض والاجتماع.",
    "الفرق: What we needed was… بتركز على الحاجة، وIt was X that… بتركز على الفاعل أو السبب.",
@@ -17283,7 +17283,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "What + جملة + was + التركيز، من غير it."
    },
    {
-    "q": "It was the press that ... بتركز على إيه؟",
+    "q": "It was the press that... بتركز على إيه؟",
     "options": [
      "زمن المباراة",
      "النتيجة",
@@ -17359,7 +17359,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تعترف بنقطة صح للخصم أو للفريق وفي نفس الجملة تقول عكسها.",
   "minutes": 32,
   "explain": [
-   "الشكل: Although / Even though + جملة كاملة، أو Despite / In spite of + اسم أو فعل + ing.",
+   "الشكل: Although we pressed well, we lost the second ball. يعني: although أو even though + جملة كاملة. والبديل: Despite the pressure, we lost the second ball. يعني: despite أو in spite of + اسم أو فعل + ing.",
    "المثال: Although we pressed well, we lost the second ball. وDespite the pressure, we lost the second ball.",
    "whereas وwhile بيقارنوا بين حاجتين: We pressed high, whereas they sat deep.",
    "الغلط الشائع: «Despite we pressed» غلط، لأن despite بياخد اسم أو ing ومش جملة كاملة.",

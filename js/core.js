@@ -10,6 +10,21 @@
     });
   };
   MCE.el = function (sel) { return document.querySelector(sel); };
+
+  /* ---------- عزل المقاطع الإنجليزية جوه نص عربي ----------
+     جملة إنجليزية جوه فقرة عربية بتترسم RTL، فالنقطة والأقواس بتقفز لأول السطر والجملة بتتقري بالعكس.
+     الحل: كل مقطع لاتيني بيتلف في bdi dir=ltr، والباقي عربي زي ما هو.
+     بيتطبّق على نص متعمَّل esc بالفعل، فمفيش خطر حقن HTML. */
+  MCE.isolateLatin = function (html) {
+    return String(html == null ? "" : html).replace(/[A-Za-z0-9][A-Za-z0-9'’\-\.\,\;\:\!\?\/\(\)\+&%\s]*/g, function (m) {
+      var sp = m.match(/\s+$/);
+      var core = sp ? m.slice(0, m.length - sp[0].length) : m;
+      var tail = sp ? sp[0] : "";
+      if (!/[A-Za-z]/.test(core) && !/[0-9]{2,}/.test(core)) return m;
+      return '<bdi dir="ltr">' + core + '</bdi>' + tail;
+    });
+  };
+  MCE.escT = function (s) { return MCE.isolateLatin(MCE.esc(s)); };
   MCE.todayKey = function (d) {
     d = d || new Date();
     var m = ("0" + (d.getMonth() + 1)).slice(-2), day = ("0" + d.getDate()).slice(-2);

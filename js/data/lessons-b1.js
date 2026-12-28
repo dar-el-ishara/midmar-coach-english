@@ -16922,7 +16922,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تستخدم الشرطية التالتة تشرح قرار غلط في مباراة خلصت.",
   "minutes": 32,
   "explain": [
-   "الشكل: If + had + التصريف التالت, would have + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
+   "الشكل: If + had + past participle, would have + past participle. يعني: لو + كان + التصريف التالت، كان + هيبقى + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
    "المعنى: مباراة خلصت وخلاص، فالجملة بتقول اللي كان يحصل لو القرار كان مختلف. مفيش تغيير للمستقبل هنا.",
    "الفرق عن الشرطية التانية: التانية خيال في الحاضر (If we pressed higher, we would win more balls)، والتالتة ماضي مستحيل يتغير.",
    "الغلط الشائع: «If we would have pressed» غلط. الجزء اللي بعد if بياخد had بس، وwould have بتيجي في الجزء التاني.",
@@ -17217,7 +17217,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تكتب تقرير مباراة بالمبني للمجهول بدل ما تكرر «هم عملوا».",
   "minutes": 32,
   "explain": [
-   "الشكل: was/were + التصريف التالت. المثال: The goal was scored from a cut-back.",
+   "الشكل: was/were + past participle (التصريف التالت). المثال: The goal was scored from a cut-back.",
    "ليه بنستخدمه: في التقرير الحدث أهم من اللي عمله. «اتسجل هدف» أهم من «الجناح سجل».",
    "لو الفاعل مهم، بنجيبه بـ by: The substitution was made by the assistant coach.",
    "التصريف التالت بييجي من الفعل: score → scored، rule out → ruled out، beat → beaten، hold → held.",
@@ -17512,7 +17512,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تنقل تعليمات المدرب للاعبين أو للإدارة من غير ما تغير معناها.",
   "minutes": 32,
   "explain": [
-   "الشكل: said + (that) + جملة، أو told + الشخص + to + فعل. المثال: He told us to hold the line.",
+   "الشكل: he said + that + clause ، أو he told + person + to + verb. المثال: He told us to hold the line.",
    "الزمن بيرجع خطوة: is → was، will → would، can → could، have → had. المثال: He said the line was too high.",
    "السؤال بيتحول لـ asked if: He asked if we were ready. مفيش علامة سؤال بعدها.",
    "الفرق المهم: say مش بياخد شخص (He said that…)، وtell لازم ياخد شخص (He told us to…).",
@@ -17808,7 +17808,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تضيف معلومة عن لاعب أو مباراة جوه تقرير من غير ما تقطع الكلام.",
   "minutes": 32,
   "explain": [
-   "الشكل: اسم + , + who/which/whose/where + معلومة + , + باقي الجملة. المثال: Ali, who joined in 2023, starts on the left.",
+   "الشكل: Ali, who joined in 2023, starts on the left. يعني: الاسم، وبعده فاصلة، وبعدها who أو which أو whose أو where، وبعدها معلومة إضافية، وبعدها فاصلة، وبعدها باقي الجملة.",
    "الفاصلة هي الفرق كله: المعلومة الإضافية مش محتاجة لتحديد الاسم، فلو شلتها الجملة تفضل مفهومة.",
    "who للناس · which للأشياء · whose للملكية · where للمكان · in which للطريقة.",
    "الغلط الشائع: ممنوع that بعد فاصلة. «Ali, that joined in 2023» غلط.",

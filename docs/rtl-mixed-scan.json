@@ -1,0 +1,36 @@
+{
+ "lessons": {
+  "total": 328,
+  "mixed": 328,
+  "fields": {
+   "goal": 65,
+   "explain": 552,
+   "drills.q": 663,
+   "simpler.intro": 266,
+   "rule.body": 55,
+   "quiz.q": 437,
+   "simpler.bullets": 58,
+   "rule.title": 12,
+   "produce.prompt": 38,
+   "words.ar": 33,
+   "quiz.options": 19,
+   "words.pitch": 35,
+   "sounds.tip": 18
+  }
+ },
+ "glossary": {
+  "mixed": 1025
+ },
+ "mistakes": {
+  "mixed": 61
+ },
+ "scenarios": {
+  "mixed": 11
+ },
+ "listening": {
+  "mixed": 0
+ },
+ "exittests": {
+  "mixed": 74
+ }
+}
