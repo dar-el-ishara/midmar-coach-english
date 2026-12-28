@@ -1,4 +1,4 @@
-/* دروس a2 — 15 درسًا مكتوبًا */
+/* دروس a2 — 20 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -4374,6 +4374,1463 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Stay compact.",
     "a": "خليكوا قريبين."
+   }
+  ]
+ },
+ "U3-2-L06": {
+  "id": "U3-2-L06",
+  "titleEn": "Transitions",
+  "goal": "تشرح التحول من الهجوم للدفاع والعكس.",
+  "minutes": 24,
+  "explain": [
+   "transition = لحظة تغيير الحالة: من هجوم لدفاع أو العكس.",
+   "الجمل: On transition, we press. We lose shape after transition.",
+   "الفريق الكبير بيكسب في التحولات."
+  ],
+  "words": [
+   {
+    "en": "transition",
+    "ar": "تحول",
+    "pron": "ترانزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "On transition, we press.",
+     "a": "في التحول بنضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "counter-attack",
+    "ar": "هجمة مرتدة",
+    "pron": "كاونتر أتاك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A quick counter-attack.",
+     "a": "هجمة مرتدة سريعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recover",
+    "ar": "يستعيد",
+    "pron": "ريكَوَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Recover the ball fast.",
+     "a": "استعيد الكورة بسرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recycle",
+    "ar": "يعيد التدوير",
+    "pron": "ريسايكل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Recycle the ball.",
+     "a": "دوّر الكورة تاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest defence",
+    "ar": "الدفاع الاحتياطي",
+    "pron": "ريست ديفنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep two players for rest defence.",
+     "a": "سيب لاعيبة للدفاع الاحتياطي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lose shape",
+    "ar": "يفقد الشكل",
+    "pron": "لوز شيپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We lose shape after transition.",
+     "a": "بنفقد الشكل بعد التحول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quick break",
+    "ar": "خروج سريع",
+    "pron": "كويك بريك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Go on a quick break.",
+     "a": "اطلع في هجمة سريعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "regain",
+    "ar": "يستعيد",
+    "pron": "ريجين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Regain possession high.",
+     "a": "استعيد الحيازة عالي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Recover fast.",
+     "a": "استعيد بسرعة."
+    },
+    {
+     "e": "Stay organised.",
+     "a": "خليك منظم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "On transition, press the ball.",
+     "a": "في التحول اضغطوا على الكورة."
+    },
+    {
+     "e": "Keep two players for rest defence.",
+     "a": "سيبوا لاعبين للدفاع الاحتياطي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن التحولات",
+    "model": "On transition, we press. We recover the ball fast. We go on a quick break."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة التحول",
+    "model": "When we lose the ball, we press together. If we win it, we go on a quick break."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «transition»؟",
+    "options": [
+     "تحول",
+     "هجمة مرتدة",
+     "يستعيد",
+     "يعيد التدوير"
+    ],
+    "answer": 0,
+    "why": "transition = تحول"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هجمة مرتدة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "transition",
+     "counter-attack",
+     "recover",
+     "recycle"
+    ],
+    "answer": 1,
+    "why": "هجمة مرتدة = counter-attack"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "On",
+     "the",
+     "press",
+     "ball.",
+     "transition,"
+    ],
+    "answer": "On transition, press the ball.",
+    "ar": "في التحول اضغطوا على الكورة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «On transition, press the ball.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يستعيد",
+     "يعيد التدوير",
+     "في التحول اضغطوا على الكورة.",
+     "استعيد بسرعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في التحول اضغطوا على الكورة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يستعيد» — تقول إيه في الملعب؟",
+    "options": [
+     "transition",
+     "counter-attack",
+     "recycle",
+     "recover"
+    ],
+    "answer": 3,
+    "why": "يستعيد = recover"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "transition معناها؟",
+    "options": [
+     "تحول",
+     "تمريرة",
+     "تسلل",
+     "تسديدة"
+    ],
+    "answer": 0,
+    "why": "transition = تحول."
+   },
+   {
+    "q": "«هجمة مرتدة» =؟",
+    "options": [
+     "counter-attack",
+     "rest defence",
+     "recycle"
+    ],
+    "answer": 0,
+    "why": "counter-attack."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "transition",
+     "back": "تحول"
+    },
+    {
+     "front": "counter-attack",
+     "back": "هجمة مرتدة"
+    },
+    {
+     "front": "recover",
+     "back": "يستعيد"
+    },
+    {
+     "front": "recycle",
+     "back": "يعيد التدوير"
+    },
+    {
+     "front": "rest defence",
+     "back": "الدفاع الاحتياطي"
+    },
+    {
+     "front": "lose shape",
+     "back": "يفقد الشكل"
+    },
+    {
+     "front": "quick break",
+     "back": "خروج سريع"
+    },
+    {
+     "front": "regain",
+     "back": "يستعيد"
+    }
+   ],
+   "prev": [
+    "U3-2-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمة واحدة: transition.",
+   "bullets": [
+    "لحظة التحول"
+   ],
+   "examples": [
+    {
+     "e": "On transition, we press.",
+     "a": "في التحول بنضغط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Regain possession high.",
+    "a": "استعيد الحيازة عالي."
+   }
+  ]
+ },
+ "U3-2-L07": {
+  "id": "U3-2-L07",
+  "titleEn": "Daily life: asking the way",
+  "goal": "تسأل عن طريق وتوصف مكان بالإنجليزي.",
+  "minutes": 22,
+  "explain": [
+   "السؤال: Excuse me, how do I get to the stadium? Where is the nearest metro?",
+   "الوصف: Go straight. Turn left. It's opposite the mosque. It's next to the bank.",
+   "دي أول لغة تحتاجها في أي مدينة بره مصر."
+  ],
+  "words": [
+   {
+    "en": "excuse me",
+    "ar": "لو سمحت",
+    "pron": "إكسكيوز مي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Excuse me, where is the station?",
+     "a": "لو سمحت، المحطة فين؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "go straight",
+    "ar": "امشي على طول",
+    "pron": "جو سترايت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Go straight for 200 metres.",
+     "a": "امشي على طول 200 متر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "turn left",
+    "ar": "خد شمال",
+    "pron": "تَرن ليفت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Turn left at the lights.",
+     "a": "خد شمال عند الإشارة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "opposite",
+    "ar": "قصاد",
+    "pron": "أوپوزيت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "It's opposite the stadium.",
+     "a": "قصاد الاستاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next to",
+    "ar": "جنب",
+    "pron": "نيكست تو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "It's next to the bank.",
+     "a": "جنب البنك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "nearby",
+    "ar": "قريب",
+    "pron": "نيرباي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Is there a café nearby?",
+     "a": "في كافيه قريب؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "corner",
+    "ar": "ناصية",
+    "pron": "كورنَر",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "At the corner.",
+     "a": "عند الناصية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "far",
+    "ar": "بعيد",
+    "pron": "فار",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "It's not far.",
+     "a": "مش بعيد"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "How do I get to the stadium?",
+     "a": "أوصل للاستاد إزاي؟"
+    },
+    {
+     "e": "Is it far from here?",
+     "a": "بعيد من هنا؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The changing room is next to the pitch.",
+     "a": "غرفة الملابس جنب الملعب."
+    },
+    {
+     "e": "Turn left to the training ground.",
+     "a": "خد شمال للملعب التدريبي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سؤالين عن الطريق وجوابين",
+    "model": "Excuse me, how do I get to the stadium? Go straight and turn left. It's opposite the mosque."
+   },
+   {
+    "type": "say",
+    "prompt": "وصف الطريق للملعب في 3 جمل",
+    "model": "Go straight for 200 metres. Turn right at the lights. The stadium is next to the bank."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «excuse me»؟",
+    "options": [
+     "لو سمحت",
+     "امشي على طول",
+     "خد شمال",
+     "قصاد"
+    ],
+    "answer": 0,
+    "why": "excuse me = لو سمحت"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «امشي على طول» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "excuse me",
+     "go straight",
+     "turn left",
+     "opposite"
+    ],
+    "answer": 1,
+    "why": "امشي على طول = go straight"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "to",
+     "The",
+     "the",
+     "room",
+     "next",
+     "pitch.",
+     "changing"
+    ],
+    "answer": "The changing room is next to the pitch.",
+    "ar": "غرفة الملابس جنب الملعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The changing room is next to the pitch.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خد شمال",
+     "قصاد",
+     "غرفة الملابس جنب الملعب.",
+     "أوصل للاستاد إزاي؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: غرفة الملابس جنب الملعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خد شمال» — تقول إيه في الملعب؟",
+    "options": [
+     "excuse me",
+     "go straight",
+     "opposite",
+     "turn left"
+    ],
+    "answer": 3,
+    "why": "خد شمال = turn left"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«قصاد» =؟",
+    "options": [
+     "opposite",
+     "next to",
+     "behind"
+    ],
+    "answer": 0,
+    "why": "opposite = قصاد."
+   },
+   {
+    "q": "Turn left معناها؟",
+    "options": [
+     "خد شمال",
+     "خد يمين",
+     "امشي على طول"
+    ],
+    "answer": 0,
+    "why": "left = شمال."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "excuse me",
+     "back": "لو سمحت"
+    },
+    {
+     "front": "go straight",
+     "back": "امشي على طول"
+    },
+    {
+     "front": "turn left",
+     "back": "خد شمال"
+    },
+    {
+     "front": "opposite",
+     "back": "قصاد"
+    },
+    {
+     "front": "next to",
+     "back": "جنب"
+    },
+    {
+     "front": "nearby",
+     "back": "قريب"
+    },
+    {
+     "front": "corner",
+     "back": "ناصية"
+    },
+    {
+     "front": "far",
+     "back": "بعيد"
+    }
+   ],
+   "prev": [
+    "U3-2-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: go straight, turn left, turn right.",
+   "bullets": [
+    "على طول · شمال · يمين"
+   ],
+   "examples": [
+    {
+     "e": "Go straight.",
+     "a": "امشي على طول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It's not far.",
+    "a": "مش بعيد."
+   }
+  ]
+ },
+ "U3-2-L08": {
+  "id": "U3-2-L08",
+  "titleEn": "Listening: a coach explains a game plan",
+  "goal": "تفهم مدرب بيشرح خطة بلغة إنجليزي طبيعية.",
+  "minutes": 26,
+  "explain": [
+   "هتسمع جمل زي: We play a high line. We press their left side. Keep it simple.",
+   "ركّز على: الأفعال (press, drop, switch) والأسماء (line, side, block).",
+   "اسمع الجملة، كررها، بعدين اكتب معناها."
+  ],
+  "words": [
+   {
+    "en": "game plan",
+    "ar": "خطة المباراة",
+    "pron": "جيم پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Here is the game plan.",
+     "a": "دي خطة المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "high line",
+    "ar": "خط دفاع عالي",
+    "pron": "هاي لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We play a high line.",
+     "a": "بنلعب بخط عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drop",
+    "ar": "ينزل لورا",
+    "pron": "دروپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The block drops.",
+     "a": "الكتلة بتنزل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "side",
+    "ar": "ناحية",
+    "pron": "سايد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Press their left side.",
+     "a": "اضغطوا على ناحيتهم الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "simple",
+    "ar": "بسيط",
+    "pron": "سيمپل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep it simple.",
+     "a": "خليها بسيطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first touch",
+    "ar": "أول لمسة",
+    "pron": "فيرست تاتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good first touch.",
+     "a": "أول لمسة كويسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "second ball",
+    "ar": "الكورة التانية",
+    "pron": "سيكند بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Win the second ball.",
+     "a": "اكسب الكورة التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set piece",
+    "ar": "كرة ثابتة",
+    "pron": "سِت پيس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We work on set pieces.",
+     "a": "بنشتغل على الكرات الثابتة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Keep it simple.",
+     "a": "خليها بسيطة."
+    },
+    {
+     "e": "What's the plan?",
+     "a": "إيه الخطة؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We press their left side and win the second ball.",
+     "a": "بنضغط على ناحيتهم الشمال ونكسب الكورة التانية."
+    },
+    {
+     "e": "Good first touch, keep it simple.",
+     "a": "أول لمسة كويسة، خليها بسيطة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة 4 جمل",
+    "model": "We play a high line. We press their left side. We win the second ball. Keep it simple."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة بصوت عالي",
+    "model": "We play a high line and press their left side. When we win the ball, keep it simple."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «game plan»؟",
+    "options": [
+     "خطة المباراة",
+     "خط دفاع عالي",
+     "ينزل لورا",
+     "ناحية"
+    ],
+    "answer": 0,
+    "why": "game plan = خطة المباراة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «خط دفاع عالي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "game plan",
+     "high line",
+     "drop",
+     "side"
+    ],
+    "answer": 1,
+    "why": "خط دفاع عالي = high line"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "and",
+     "win",
+     "the",
+     "left",
+     "side",
+     "press",
+     "their",
+     "ball.",
+     "second"
+    ],
+    "answer": "We press their left side and win the second ball.",
+    "ar": "بنضغط على ناحيتهم الشمال ونكسب الكورة التانية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We press their left side and win the second ball.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ينزل لورا",
+     "ناحية",
+     "بنضغط على ناحيتهم الشمال ونكسب الكورة التانية.",
+     "خليها بسيطة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنضغط على ناحيتهم الشمال ونكسب الكورة التانية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ينزل لورا» — تقول إيه في الملعب؟",
+    "options": [
+     "game plan",
+     "high line",
+     "side",
+     "drop"
+    ],
+    "answer": 3,
+    "why": "ينزل لورا = drop"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "high line معناها؟",
+    "options": [
+     "خط دفاع عالي",
+     "خط هجوم",
+     "خط وسط"
+    ],
+    "answer": 0,
+    "why": "high line = خط عالي."
+   },
+   {
+    "q": "«الكورة التانية» =؟",
+    "options": [
+     "second ball",
+     "set piece",
+     "first touch"
+    ],
+    "answer": 0,
+    "why": "second ball."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "game plan",
+     "back": "خطة المباراة"
+    },
+    {
+     "front": "high line",
+     "back": "خط دفاع عالي"
+    },
+    {
+     "front": "drop",
+     "back": "ينزل لورا"
+    },
+    {
+     "front": "side",
+     "back": "ناحية"
+    },
+    {
+     "front": "simple",
+     "back": "بسيط"
+    },
+    {
+     "front": "first touch",
+     "back": "أول لمسة"
+    },
+    {
+     "front": "second ball",
+     "back": "الكورة التانية"
+    },
+    {
+     "front": "set piece",
+     "back": "كرة ثابتة"
+    }
+   ],
+   "prev": [
+    "U3-2-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: plan, press, simple.",
+   "bullets": [
+    "خطة · اضغط · بسيط"
+   ],
+   "examples": [
+    {
+     "e": "Keep it simple.",
+     "a": "خليها بسيطة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We work on set pieces.",
+    "a": "بنشتغل على الكرات الثابتة."
+   }
+  ]
+ },
+ "U3-2-L09": {
+  "id": "U3-2-L09",
+  "titleEn": "Writing: explaining a formation",
+  "goal": "تكتب 6 جمل تشرح تشكيل بترتيب واضح.",
+  "minutes": 26,
+  "explain": [
+   "الترتيب: 1) التشكيل. 2) خط الدفاع. 3) الوسط. 4) الهجوم. 5) الضغط. 6) نقطة قوة.",
+   "استخدم: We play…, The back four…, The front three…, We press…",
+   "دي مهارة الكتابة التكتيكية الأولى."
+  ],
+  "words": [
+   {
+    "en": "explain",
+    "ar": "يشرح",
+    "pron": "إكسپلين",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Let me explain the shape.",
+     "a": "خليني أشرح الشكل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first",
+    "ar": "أولًا",
+    "pron": "فيرست",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "First, we play 4-3-3.",
+     "a": "أولًا بنلعب 4-3-3"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "then",
+    "ar": "بعد كده",
+    "pron": "ثِن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Then, the front three press.",
+     "a": "بعد كده التلاتة الهجوم بيضغطوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finally",
+    "ar": "أخيرًا",
+    "pron": "فاينالي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Finally, we stay compact.",
+     "a": "أخيرًا بنفضل قريبين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "because",
+    "ar": "لأن",
+    "pron": "بيكوز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We press because they pass back.",
+     "a": "بنضغط لأنهم بيمرروا لورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strong point",
+    "ar": "نقطة قوة",
+    "pron": "سترونج پوينت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Our strong point is width.",
+     "a": "نقطة قوتنا العرض"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "ترتيب الشرح",
+   "body": "First… Then… Finally… + because للسبب.",
+   "examples": [
+    {
+     "e": "First, we play 4-3-3. Finally, we stay compact.",
+     "a": "أولًا بنلعب 4-3-3. أخيرًا بنفضل قريبين."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "First, I check the time.",
+     "a": "أولًا بأشوف الوقت."
+    },
+    {
+     "e": "Finally, I go home.",
+     "a": "أخيرًا بروح البيت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "First, we play 4-3-3. The back four stays compact. The front three press because they pass back. Finally, we keep our shape.",
+     "a": "أولًا 4-3-3. الرباعي الدفاعي قريب. التلاتة الهجوم بيضغطوا لأنهم بيمرروا لورا. أخيرًا بنحافظ على الشكل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل تشرح تشكيل",
+    "model": "First, we play 4-3-3. The back four stays compact. The midfield three covers the centre. The front three press high. We press because they pass back. Finally, our strong point is width."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ الشرح بصوت عالي",
+    "model": "First, we play 4-3-3. Finally, our strong point is width."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «explain»؟",
+    "options": [
+     "يشرح",
+     "أولًا",
+     "بعد كده",
+     "أخيرًا"
+    ],
+    "answer": 0,
+    "why": "explain = يشرح"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أولًا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "explain",
+     "first",
+     "then",
+     "finally"
+    ],
+    "answer": 1,
+    "why": "أولًا = first"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "we",
+     "The",
+     "The",
+     "our",
+     "play",
+     "back",
+     "four",
+     "they",
+     "pass",
+     "keep",
+     "stays",
+     "front",
+     "three",
+     "press",
+     "back.",
+     "First,",
+     "4-3-3.",
+     "shape.",
+     "because",
+     "compact.",
+     "Finally,"
+    ],
+    "answer": "First, we play 4-3-3. The back four stays compact. The front three press because they pass back. Finally, we keep our shape.",
+    "ar": "أولًا 4-3-3. الرباعي الدفاعي قريب. التلاتة الهجوم بيضغطوا لأنهم بيمرروا لورا. أخيرًا بنحافظ على الشكل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «First, we play 4-3-3. The back four stays compact. The front three press because they pass back. Finally, we keep our shape.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بعد كده",
+     "أخيرًا",
+     "أولًا 4-3-3. الرباعي الدفاعي قريب. التلاتة الهجوم بيضغطوا لأنهم بيمرروا لورا. أخيرًا بنحافظ على الشكل.",
+     "أولًا بأشوف الوقت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أولًا 4-3-3. الرباعي الدفاعي قريب. التلاتة الهجوم بيضغطوا لأنهم بيمرروا لورا. أخيرًا بنحافظ على الشكل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بعد كده» — تقول إيه في الملعب؟",
+    "options": [
+     "explain",
+     "first",
+     "finally",
+     "then"
+    ],
+    "answer": 3,
+    "why": "بعد كده = then"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«نقطة قوة» =؟",
+    "options": [
+     "strong point",
+     "set piece",
+     "high line"
+    ],
+    "answer": 0,
+    "why": "strong point."
+   },
+   {
+    "q": "because معناها؟",
+    "options": [
+     "لأن",
+     "لكن",
+     "بعد كده"
+    ],
+    "answer": 0,
+    "why": "because = لأن."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "explain",
+     "back": "يشرح"
+    },
+    {
+     "front": "first",
+     "back": "أولًا"
+    },
+    {
+     "front": "then",
+     "back": "بعد كده"
+    },
+    {
+     "front": "finally",
+     "back": "أخيرًا"
+    },
+    {
+     "front": "because",
+     "back": "لأن"
+    },
+    {
+     "front": "strong point",
+     "back": "نقطة قوة"
+    }
+   ],
+   "prev": [
+    "U3-2-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات ربط: first, then, finally.",
+   "bullets": [
+    "أولًا · بعد كده · أخيرًا"
+   ],
+   "examples": [
+    {
+     "e": "First, we play 4-3-3.",
+     "a": "أولًا بنلعب 4-3-3."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Our strong point is width.",
+    "a": "نقطة قوتنا العرض."
+   }
+  ]
+ },
+ "U3-2-L10": {
+  "id": "U3-2-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع كل حاجة في الوحدة وتختبر نفسك.",
+  "minutes": 20,
+  "explain": [
+   "مراجعة: المراكز، التشكيلات، can/must/should، المبادئ، الضغط، التحولات، الطريق، الاستماع، الكتابة.",
+   "اختبر نفسك: اشرح تشكيل في 6 جمل من غير ما تبص.",
+   "لو عرفت، انت جاهز للوحدة الجاية."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I'm ready.",
+     "a": "أنا جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يتحسن",
+    "pron": "إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "You improved a lot.",
+     "a": "اتحسنت كتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mistake",
+    "ar": "غلطة",
+    "pron": "ميستيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Learn from mistakes.",
+     "a": "اتعلم من الغلطات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident.",
+     "a": "حاسس بثقة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I'm ready.",
+     "a": "أنا جاهز."
+    },
+    {
+     "e": "I feel confident.",
+     "a": "حاسس بثقة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the game plan.",
+     "a": "خلينا نراجع خطة المباراة."
+    },
+    {
+     "e": "Learn from mistakes.",
+     "a": "اتعلم من الغلطات."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 مصطلحات من الوحدة",
+    "model": "formation, pressing, transition, width, striker"
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تشكيل في 6 جمل",
+    "model": "First, we play 4-4-2. The back four stays compact. The midfield four covers the centre. The front two press high. We press because they pass back. Finally, our strong point is width."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "يتحسن"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "improve"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "game",
+     "Let's",
+     "plan.",
+     "review"
+    ],
+    "answer": "Let's review the game plan.",
+    "ar": "خلينا نراجع خطة المباراة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the game plan.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "يتحسن",
+     "خلينا نراجع خطة المباراة.",
+     "أنا جاهز."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع خطة المباراة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "improve",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "transition =؟",
+    "options": [
+     "تحول",
+     "تشكيل",
+     "عرض"
+    ],
+    "answer": 0,
+    "why": "تحول."
+   },
+   {
+    "q": "«لازم» =؟",
+    "options": [
+     "must",
+     "should",
+     "can"
+    ],
+    "answer": 0,
+    "why": "must."
+   },
+   {
+    "q": "opposite =؟",
+    "options": [
+     "قصاد",
+     "جنب",
+     "بعيد"
+    ],
+    "answer": 0,
+    "why": "قصاد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "improve",
+     "back": "يتحسن"
+    },
+    {
+     "front": "mistake",
+     "back": "غلطة"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    }
+   ],
+   "prev": [
+    "U3-2-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 3 كلمات: formation, press, transition.",
+   "bullets": [
+    "تشكيل · ضغط · تحول"
+   ],
+   "examples": [
+    {
+     "e": "We press together.",
+     "a": "بنضغط مع بعض."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "You improved a lot.",
+    "a": "اتحسنت كتير."
    }
   ]
  }
