@@ -1,4 +1,4 @@
-/* دروس b1 — 50 درسًا مكتوبًا */
+/* دروس b1 — 55 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -14410,6 +14410,1413 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I look forward to your reply.",
     "a": "متطلع لردك."
+   }
+  ]
+ },
+ "U4-6-L01": {
+  "id": "U4-6-L01",
+  "titleEn": "Vocabulary review 800–1500",
+  "goal": "تراجع أهم كلمات B1 اللي هتحتاجها في الشغل.",
+  "minutes": 26,
+  "explain": [
+   "المراجعة على 6 مجموعات: تكتيك، بدني، طبي، إداري، عمل، حياة.",
+   "لكل كلمة: معنى + مثال من شغلك.",
+   "المراجعة المرتبطة بالسياق بتثبت أسرع."
+  ],
+  "words": [
+   {
+    "en": "build-up",
+    "ar": "بناء الهجمة",
+    "pron": "بيلد أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We work on build-up.",
+     "a": "بنشتغل على البناء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "intensity",
+    "ar": "شدة",
+    "pron": "إنتنسيتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The intensity is high.",
+     "a": "الشدة عالية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strain",
+    "ar": "شد عضلي",
+    "pron": "سترين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A grade two strain.",
+     "a": "شد من الدرجة التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "agenda",
+    "ar": "جدول الأعمال",
+    "pron": "أجيندا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Follow the agenda.",
+     "a": "امشي على الأجندة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "responsible for",
+    "ar": "مسؤول عن",
+    "pron": "ريسپونسبل فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Responsible for under-14s.",
+     "a": "مسؤول عن تحت 14"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "negotiate",
+    "ar": "يتفاوض",
+    "pron": "نيجوشييت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We negotiated the contract.",
+     "a": "تفاوضنا على العقد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "feedback",
+    "ar": "ملاحظات/تقييم",
+    "pron": "فيدباك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Give clear feedback.",
+     "a": "ادي ملاحظات واضحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "priority",
+    "ar": "أولوية",
+    "pron": "برايوريتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Safety is a priority.",
+     "a": "السلامة أولوية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Give me some feedback.",
+     "a": "اديني ملاحظات."
+    },
+    {
+     "e": "This is my priority.",
+     "a": "دي أولويتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "My priority this week is build-up, and I will give feedback after each session.",
+     "a": "أولويتي الأسبوع ده بناء الهجمة، وهأدي ملاحظات بعد كل حصة."
+    },
+    {
+     "e": "I am responsible for the under-14 team.",
+     "a": "أنا مسؤول عن فريق تحت 14."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 8 كلمات بجمل قصيرة",
+    "model": "We work on build-up. The intensity is high. He has a grade two strain. Follow the agenda. I am responsible for under-14s. We negotiated the contract. Give clear feedback. Safety is a priority."
+   },
+   {
+    "type": "say",
+    "prompt": "قول 5 كلمات بجمل",
+    "model": "My priority is build-up. The intensity is high. I give feedback after every session."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «build-up»؟",
+    "options": [
+     "بناء الهجمة",
+     "شدة",
+     "شد عضلي",
+     "جدول الأعمال"
+    ],
+    "answer": 0,
+    "why": "build-up = بناء الهجمة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شدة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "build-up",
+     "intensity",
+     "strain",
+     "agenda"
+    ],
+    "answer": 1,
+    "why": "شدة = intensity"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "My",
+     "is",
+     "and",
+     "this",
+     "week",
+     "will",
+     "give",
+     "each",
+     "after",
+     "priority",
+     "feedback",
+     "session.",
+     "build-up,"
+    ],
+    "answer": "My priority this week is build-up, and I will give feedback after each session.",
+    "ar": "أولويتي الأسبوع ده بناء الهجمة، وهأدي ملاحظات بعد كل حصة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «My priority this week is build-up, and I will give feedback after each session.» — إيه اللي بيطلبه؟",
+    "options": [
+     "شد عضلي",
+     "جدول الأعمال",
+     "أولويتي الأسبوع ده بناء الهجمة، وهأدي ملاحظات بعد كل حصة.",
+     "اديني ملاحظات."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أولويتي الأسبوع ده بناء الهجمة، وهأدي ملاحظات بعد كل حصة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «شد عضلي» — تقول إيه في الملعب؟",
+    "options": [
+     "build-up",
+     "intensity",
+     "agenda",
+     "strain"
+    ],
+    "answer": 3,
+    "why": "شد عضلي = strain"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "feedback =؟",
+    "options": [
+     "ملاحظات/تقييم",
+     "عقد",
+     "أولوية"
+    ],
+    "answer": 0,
+    "why": "feedback."
+   },
+   {
+    "q": "negotiate =؟",
+    "options": [
+     "يتفاوض",
+     "يوقع",
+     "يلغي"
+    ],
+    "answer": 0,
+    "why": "negotiate."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "build-up",
+     "back": "بناء الهجمة"
+    },
+    {
+     "front": "intensity",
+     "back": "شدة"
+    },
+    {
+     "front": "strain",
+     "back": "شد عضلي"
+    },
+    {
+     "front": "agenda",
+     "back": "جدول الأعمال"
+    },
+    {
+     "front": "responsible for",
+     "back": "مسؤول عن"
+    },
+    {
+     "front": "negotiate",
+     "back": "يتفاوض"
+    },
+    {
+     "front": "feedback",
+     "back": "ملاحظات/تقييم"
+    },
+    {
+     "front": "priority",
+     "back": "أولوية"
+    }
+   ],
+   "prev": [
+    "U4-5-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "4 كلمات: priority, feedback, strain, agenda.",
+   "bullets": [
+    "أولوية · ملاحظات · شد · أجندة"
+   ],
+   "examples": [
+    {
+     "e": "Safety is a priority.",
+     "a": "السلامة أولوية."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We negotiated the contract.",
+    "a": "تفاوضنا على العقد."
+   }
+  ]
+ },
+ "U4-6-L02": {
+  "id": "U4-6-L02",
+  "titleEn": "Grammar review",
+  "goal": "تراجع الأزمنة والشرط والمجهول في جمل واحدة.",
+  "minutes": 28,
+  "explain": [
+   "التراكيب: present perfect · past simple · first conditional · passive · modals.",
+   "التمرين: حوّل نفس الفكرة لأربع تراكيب.",
+   "المراجعة دي بتثبت القواعد للأبد."
+  ],
+  "words": [
+   {
+    "en": "have worked",
+    "ar": "اشتغلت (خبرة)",
+    "pron": "هاڤ ويركت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I have worked here for two years.",
+     "a": "اشتغلت هنا سنتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "worked",
+    "ar": "اشتغلت (ماضي)",
+    "pron": "ويركت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I worked there last year.",
+     "a": "اشتغلت هناك السنة اللي فاتت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "will work",
+    "ar": "هشتغل",
+    "pron": "ويل ويرك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I will work on Friday.",
+     "a": "هشتغل الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "was cancelled",
+    "ar": "اتلغى",
+    "pron": "واز كانسِلد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The session was cancelled.",
+     "a": "الحصة اتلغت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "must",
+    "ar": "لازم",
+    "pron": "مَست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We must stay compact.",
+     "a": "لازم نفضل قريبين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "if",
+    "ar": "لو",
+    "pron": "إف",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "If we press, we win the ball.",
+     "a": "لو ضغطنا نكسب الكورة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "خريطة الأزمنة",
+   "body": "present perfect (خبرة) · past simple (وقت محدد) · future (will/going to) · passive (be+V3) · modal + مجرد.",
+   "examples": [
+    {
+     "e": "I have worked here for two years and I worked there last year.",
+     "a": "اشتغلت هنا سنتين واشتغلت هناك السنة اللي فاتت."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have worked here for two years.",
+     "a": "اشتغلت هنا سنتين."
+    },
+    {
+     "e": "I will work on Friday.",
+     "a": "هشتغل الجمعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session was cancelled, so we will train tomorrow.",
+     "a": "الحصة اتلغت، فهنتدرب بكرة."
+    },
+    {
+     "e": "If we press together, we win the ball.",
+     "a": "لو ضغطنا مع بعض بنكسب الكورة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل بستة تراكيب",
+    "model": "I have worked here for two years. I worked there last year. I will work on Friday. The session was cancelled. We must stay compact. If we press, we win the ball."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الجمل بصوت عالي",
+    "model": "I have worked here for two years. The session was cancelled. If we press, we win the ball."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «have worked»؟",
+    "options": [
+     "اشتغلت (خبرة)",
+     "اشتغلت (ماضي)",
+     "هشتغل",
+     "اتلغى"
+    ],
+    "answer": 0,
+    "why": "have worked = اشتغلت (خبرة)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اشتغلت (ماضي)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "have worked",
+     "worked",
+     "will work",
+     "was cancelled"
+    ],
+    "answer": 1,
+    "why": "اشتغلت (ماضي) = worked"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "so",
+     "we",
+     "The",
+     "was",
+     "will",
+     "train",
+     "session",
+     "tomorrow.",
+     "cancelled,"
+    ],
+    "answer": "The session was cancelled, so we will train tomorrow.",
+    "ar": "الحصة اتلغت، فهنتدرب بكرة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session was cancelled, so we will train tomorrow.» — إيه اللي بيطلبه؟",
+    "options": [
+     "هشتغل",
+     "اتلغى",
+     "الحصة اتلغت، فهنتدرب بكرة.",
+     "اشتغلت هنا سنتين."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الحصة اتلغت، فهنتدرب بكرة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «هشتغل» — تقول إيه في الملعب؟",
+    "options": [
+     "have worked",
+     "worked",
+     "was cancelled",
+     "will work"
+    ],
+    "answer": 3,
+    "why": "هشتغل = will work"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«اتلغت» =؟",
+    "options": [
+     "was cancelled",
+     "is cancel",
+     "cancelled"
+    ],
+    "answer": 0,
+    "why": "passive."
+   },
+   {
+    "q": "الصح: I ___ here for two years.",
+    "options": [
+     "have worked",
+     "worked",
+     "work"
+    ],
+    "answer": 0,
+    "why": "for + present perfect."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "have worked",
+     "back": "اشتغلت (خبرة)"
+    },
+    {
+     "front": "worked",
+     "back": "اشتغلت (ماضي)"
+    },
+    {
+     "front": "will work",
+     "back": "هشتغل"
+    },
+    {
+     "front": "was cancelled",
+     "back": "اتلغى"
+    },
+    {
+     "front": "must",
+     "back": "لازم"
+    },
+    {
+     "front": "if",
+     "back": "لو"
+    }
+   ],
+   "prev": [
+    "U4-6-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 تراكيب: have worked, will work, was cancelled.",
+   "bullets": [
+    "خبرة · مستقبل · مجهول"
+   ],
+   "examples": [
+    {
+     "e": "I have worked here.",
+     "a": "اشتغلت هنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We must stay compact.",
+    "a": "لازم نفضل قريبين."
+   }
+  ]
+ },
+ "U4-6-L03": {
+  "id": "U4-6-L03",
+  "titleEn": "Reading: a federation regulation",
+  "goal": "تقرأ لائحة اتحاد أو أكاديمية وتفهم الشروط.",
+  "minutes": 28,
+  "explain": [
+   "النص: Players must be registered before the first match. A team may use up to five substitutes. Failure to register results in a fine.",
+   "اقرأ وحدد: الإلزام، السماح، العقوبة.",
+   "لغة اللوائح فيها must, may, shall, fine."
+  ],
+  "words": [
+   {
+    "en": "regulation",
+    "ar": "لائحة",
+    "pron": "ريجوليشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The federation regulation.",
+     "a": "لائحة الاتحاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "registered",
+    "ar": "مسجل",
+    "pron": "ريجستَرد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Players must be registered.",
+     "a": "اللاعيبة لازم يكونوا مسجلين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "substitute",
+    "ar": "بديل",
+    "pron": "سَبستيتيوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Up to five substitutes.",
+     "a": "لحد خمس بدلاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fine",
+    "ar": "غرامة",
+    "pron": "فاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A fine of two hundred.",
+     "a": "غرامة 200"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "failure to",
+    "ar": "عدم القيام بـ",
+    "pron": "فيلْيَر تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Failure to register results in a fine.",
+     "a": "عدم التسجيل يؤدي لغرامة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "may",
+    "ar": "يجوز/مسموح",
+    "pron": "مي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A team may use five substitutes.",
+     "a": "يجوز للفريق استخدام خمس بدلاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shall",
+    "ar": "يجب (قانوني)",
+    "pron": "شال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The club shall pay the fine.",
+     "a": "النادي يجب أن يدفع الغرامة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Failure to pay results in a fine.",
+     "a": "عدم الدفع بيؤدي لغرامة."
+    },
+    {
+     "e": "You may park here.",
+     "a": "مسموح تركن هنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Players must be registered before the first match.",
+     "a": "اللاعيبة لازم يكونوا مسجلين قبل أول ماتش."
+    },
+    {
+     "e": "A team may use up to five substitutes; failure to register results in a fine.",
+     "a": "يجوز للفريق يستخدم لحد خمس بدلاء؛ وعدم التسجيل بيؤدي لغرامة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل من اللائحة",
+    "model": "Players must be registered before the first match. A team may use up to five substitutes. Failure to register results in a fine. The club shall pay the fine."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص اللائحة في 30 ثانية",
+    "model": "Players must be registered before the first match. A team may use five substitutes, and failure to register results in a fine."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «regulation»؟",
+    "options": [
+     "لائحة",
+     "مسجل",
+     "بديل",
+     "غرامة"
+    ],
+    "answer": 0,
+    "why": "regulation = لائحة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مسجل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "regulation",
+     "registered",
+     "substitute",
+     "fine"
+    ],
+    "answer": 1,
+    "why": "مسجل = registered"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "be",
+     "the",
+     "must",
+     "first",
+     "before",
+     "match.",
+     "Players",
+     "registered"
+    ],
+    "answer": "Players must be registered before the first match.",
+    "ar": "اللاعيبة لازم يكونوا مسجلين قبل أول ماتش."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Players must be registered before the first match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بديل",
+     "غرامة",
+     "اللاعيبة لازم يكونوا مسجلين قبل أول ماتش.",
+     "عدم الدفع بيؤدي لغرامة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اللاعيبة لازم يكونوا مسجلين قبل أول ماتش."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بديل» — تقول إيه في الملعب؟",
+    "options": [
+     "regulation",
+     "registered",
+     "fine",
+     "substitute"
+    ],
+    "answer": 3,
+    "why": "بديل = substitute"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "fine =؟",
+    "options": [
+     "غرامة",
+     "جيد",
+     "بديل"
+    ],
+    "answer": 0,
+    "why": "fine = غرامة."
+   },
+   {
+    "q": "may =؟",
+    "options": [
+     "مسموح",
+     "ممنوع",
+     "لازم"
+    ],
+    "answer": 0,
+    "why": "may = مسموح."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "regulation",
+     "back": "لائحة"
+    },
+    {
+     "front": "registered",
+     "back": "مسجل"
+    },
+    {
+     "front": "substitute",
+     "back": "بديل"
+    },
+    {
+     "front": "fine",
+     "back": "غرامة"
+    },
+    {
+     "front": "failure to",
+     "back": "عدم القيام بـ"
+    },
+    {
+     "front": "may",
+     "back": "يجوز/مسموح"
+    },
+    {
+     "front": "shall",
+     "back": "يجب (قانوني)"
+    }
+   ],
+   "prev": [
+    "U4-6-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: must, may, fine.",
+   "bullets": [
+    "لازم · مسموح · غرامة"
+   ],
+   "examples": [
+    {
+     "e": "Players must be registered.",
+     "a": "اللاعيبة لازم يكونوا مسجلين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The club shall pay the fine.",
+    "a": "النادي يجب أن يدفع الغرامة."
+   }
+  ]
+ },
+ "U4-6-L04": {
+  "id": "U4-6-L04",
+  "titleEn": "Listening: a full staff meeting",
+  "goal": "تسمع اجتماع جهاز فني كامل وتستخرج القرارات.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: First item: last match. Second: injuries. Third: next week's plan.",
+   "دوّن: 3 قرارات، 2 مهام، 1 موعد.",
+   "الاجتماعات فيها لغة متكررة سهلة المتابعة."
+  ],
+  "words": [
+   {
+    "en": "first item",
+    "ar": "البند الأول",
+    "pron": "فيرست آيتَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "First item: the last match.",
+     "a": "البند الأول: آخر ماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decision",
+    "ar": "قرار",
+    "pron": "ديسيجن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three decisions were made.",
+     "a": "اتاخدت تلات قرارات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assign",
+    "ar": "يوزّع/يكلف",
+    "pron": "أساين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two tasks were assigned.",
+     "a": "اتكلفنا بمهمتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "deadline",
+    "ar": "موعد نهائي",
+    "pron": "ديدلاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The deadline is Monday.",
+     "a": "الموعد النهائي الاتنين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next week",
+    "ar": "الأسبوع الجاي",
+    "pron": "نيكست ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Next week's plan.",
+     "a": "خطة الأسبوع الجاي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "any other business",
+    "ar": "أي موضوع آخر",
+    "pron": "إني أذَر بيزنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Any other business?",
+     "a": "أي موضوع آخر؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The deadline is Monday.",
+     "a": "الموعد النهائي الاتنين."
+    },
+    {
+     "e": "Any other business?",
+     "a": "أي موضوع آخر؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The first item was the last match and three decisions were made.",
+     "a": "البند الأول كان آخر ماتش واتاخدت تلات قرارات."
+    },
+    {
+     "e": "Two tasks were assigned with a deadline of Monday.",
+     "a": "اتكلفنا بمهمتين بموعد نهائي الاتنين."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب محضر مختصر 5 سطور",
+    "model": "First item: the last match. Second item: injuries. Third item: next week's plan. Three decisions were made. Two tasks were assigned with a deadline of Monday."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص الاجتماع في 40 ثانية",
+    "model": "We discussed the last match, injuries and next week's plan. Three decisions were made and two tasks were assigned."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «first item»؟",
+    "options": [
+     "البند الأول",
+     "قرار",
+     "يوزّع/يكلف",
+     "موعد نهائي"
+    ],
+    "answer": 0,
+    "why": "first item = البند الأول"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قرار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "first item",
+     "decision",
+     "assign",
+     "deadline"
+    ],
+    "answer": 1,
+    "why": "قرار = decision"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "was",
+     "the",
+     "and",
+     "item",
+     "last",
+     "were",
+     "first",
+     "match",
+     "three",
+     "made.",
+     "decisions"
+    ],
+    "answer": "The first item was the last match and three decisions were made.",
+    "ar": "البند الأول كان آخر ماتش واتاخدت تلات قرارات."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The first item was the last match and three decisions were made.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يوزّع/يكلف",
+     "موعد نهائي",
+     "البند الأول كان آخر ماتش واتاخدت تلات قرارات.",
+     "الموعد النهائي الاتنين."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: البند الأول كان آخر ماتش واتاخدت تلات قرارات."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يوزّع/يكلف» — تقول إيه في الملعب؟",
+    "options": [
+     "first item",
+     "decision",
+     "deadline",
+     "assign"
+    ],
+    "answer": 3,
+    "why": "يوزّع/يكلف = assign"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "assign =؟",
+    "options": [
+     "يكلف/يوزع",
+     "يلغي",
+     "يؤجل"
+    ],
+    "answer": 0,
+    "why": "assign."
+   },
+   {
+    "q": "«أي موضوع آخر» =؟",
+    "options": [
+     "Any other business",
+     "Any other time",
+     "Any other team"
+    ],
+    "answer": 0,
+    "why": "any other business."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "first item",
+     "back": "البند الأول"
+    },
+    {
+     "front": "decision",
+     "back": "قرار"
+    },
+    {
+     "front": "assign",
+     "back": "يوزّع/يكلف"
+    },
+    {
+     "front": "deadline",
+     "back": "موعد نهائي"
+    },
+    {
+     "front": "next week",
+     "back": "الأسبوع الجاي"
+    },
+    {
+     "front": "any other business",
+     "back": "أي موضوع آخر"
+    }
+   ],
+   "prev": [
+    "U4-6-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: item, decision, deadline.",
+   "bullets": [
+    "بند · قرار · موعد"
+   ],
+   "examples": [
+    {
+     "e": "Three decisions were made.",
+     "a": "اتاخدت تلات قرارات."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Next week's plan.",
+    "a": "خطة الأسبوع الجاي."
+   }
+  ]
+ },
+ "U4-6-L05": {
+  "id": "U4-6-L05",
+  "titleEn": "Speaking: chairing a five-minute meeting",
+  "goal": "تترأس اجتماع 5 دقايق بالإنجليزي.",
+  "minutes": 30,
+  "explain": [
+   "الترتيب: افتتاح (30ث) · بنود (3د) · قرارات (1د) · مهام (30ث).",
+   "عبارات: Let's start. Next item. To sum up. Who takes this action?",
+   "الترؤس مهارة قيادة."
+  ],
+  "words": [
+   {
+    "en": "let's start",
+    "ar": "خلينا نبدأ",
+    "pron": "ليتس ستارت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Let's start with the match.",
+     "a": "خلينا نبدأ بالماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next item",
+    "ar": "البند الجاي",
+    "pron": "نيكست آيتَم",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Next item: injuries.",
+     "a": "البند الجاي: الإصابات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "who takes this action?",
+    "ar": "مين هيعمل المهمة دي؟",
+    "pron": "هو تيكس ذيس أكشن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Who takes this action?",
+     "a": "مين هيعمل المهمة دي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "to sum up",
+    "ar": "خلاصة القول",
+    "pron": "تو سَم أپ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "To sum up, we press higher.",
+     "a": "خلاصة القول، بنضغط أعلى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "thank you all",
+    "ar": "شكرًا للجميع",
+    "pron": "ثانك يو أول",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Thank you all for coming.",
+     "a": "شكرًا للجميع على الحضور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we are done",
+    "ar": "خلصنا",
+    "pron": "وي آر دَن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I think we are done.",
+     "a": "أعتقد خلصنا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Let's start.",
+     "a": "خلينا نبدأ."
+    },
+    {
+     "e": "I think we are done.",
+     "a": "أعتقد خلصنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's start with the match. Next item: injuries. Who takes this action?",
+     "a": "خلينا نبدأ بالماتش. البند الجاي: الإصابات. مين هيعمل المهمة دي؟"
+    },
+    {
+     "e": "To sum up, we press higher on Friday. Thank you all.",
+     "a": "خلاصة القول، بنضغط أعلى الجمعة. شكرًا للجميع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سكريبت ترؤس اجتماع 5 دقايق",
+    "model": "Good morning. Let's start with the last match. Next item: injuries. The physio will update us. Next item: next week's plan. To sum up, we press higher on Friday. Who takes this action? Thank you all. I think we are done."
+   },
+   {
+    "type": "say",
+    "prompt": "اترأس الاجتماع بصوت عالي",
+    "model": "Good morning. Let's start with the last match. Next item: injuries. To sum up, we press higher. Who takes this action?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «let's start»؟",
+    "options": [
+     "خلينا نبدأ",
+     "البند الجاي",
+     "مين هيعمل المهمة دي؟",
+     "خلاصة القول"
+    ],
+    "answer": 0,
+    "why": "let's start = خلينا نبدأ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «البند الجاي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "let's start",
+     "next item",
+     "who takes this action?",
+     "to sum up"
+    ],
+    "answer": 1,
+    "why": "البند الجاي = next item"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Who",
+     "with",
+     "Next",
+     "this",
+     "Let's",
+     "start",
+     "item:",
+     "takes",
+     "match.",
+     "action?",
+     "injuries."
+    ],
+    "answer": "Let's start with the match. Next item: injuries. Who takes this action?",
+    "ar": "خلينا نبدأ بالماتش. البند الجاي: الإصابات. مين هيعمل المهمة دي؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's start with the match. Next item: injuries. Who takes this action?» — إيه اللي بيطلبه؟",
+    "options": [
+     "مين هيعمل المهمة دي؟",
+     "خلاصة القول",
+     "خلينا نبدأ بالماتش. البند الجاي: الإصابات. مين هيعمل المهمة دي؟",
+     "خلينا نبدأ."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نبدأ بالماتش. البند الجاي: الإصابات. مين هيعمل المهمة دي؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مين هيعمل المهمة دي؟» — تقول إيه في الملعب؟",
+    "options": [
+     "let's start",
+     "next item",
+     "to sum up",
+     "who takes this action?"
+    ],
+    "answer": 3,
+    "why": "مين هيعمل المهمة دي؟ = who takes this action?"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«البند الجاي» =؟",
+    "options": [
+     "Next item",
+     "First item",
+     "Last item"
+    ],
+    "answer": 0,
+    "why": "Next item."
+   },
+   {
+    "q": "«خلصنا» =؟",
+    "options": [
+     "We are done",
+     "We are late",
+     "We are here"
+    ],
+    "answer": 0,
+    "why": "We are done."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "let's start",
+     "back": "خلينا نبدأ"
+    },
+    {
+     "front": "next item",
+     "back": "البند الجاي"
+    },
+    {
+     "front": "who takes this action?",
+     "back": "مين هيعمل المهمة دي؟"
+    },
+    {
+     "front": "to sum up",
+     "back": "خلاصة القول"
+    },
+    {
+     "front": "thank you all",
+     "back": "شكرًا للجميع"
+    },
+    {
+     "front": "we are done",
+     "back": "خلصنا"
+    }
+   ],
+   "prev": [
+    "U4-6-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: let's start, next item, we are done.",
+   "bullets": [
+    "نبدأ · بند جاي · خلصنا"
+   ],
+   "examples": [
+    {
+     "e": "Let's start.",
+     "a": "خلينا نبدأ."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Thank you all for coming.",
+    "a": "شكرًا للجميع على الحضور."
    }
   ]
  }
