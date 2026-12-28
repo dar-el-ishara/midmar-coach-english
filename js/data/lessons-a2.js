@@ -1,4 +1,4 @@
-/* دروس a2 — 45 درسًا مكتوبًا */
+/* دروس a2 — 50 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -13079,6 +13079,1413 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I think he is ready.",
     "a": "أنا شايف إنه جاهز."
+   }
+  ]
+ },
+ "U3-5-L06": {
+  "id": "U3-5-L06",
+  "titleEn": "Daily life: complaining and solving",
+  "goal": "تشتكي من مشكلة وتحلها بلغة محترمة.",
+  "minutes": 24,
+  "explain": [
+   "الشكوى: There is a problem with… The session started late. The pitch was closed.",
+   "الحل: Can we change the time? I suggest we move the session.",
+   "الشكوى الهادية بتوصل أسرع."
+  ],
+  "words": [
+   {
+    "en": "problem",
+    "ar": "مشكلة",
+    "pron": "پروبلم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is a problem with the pitch.",
+     "a": "في مشكلة في الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "complaint",
+    "ar": "شكوى",
+    "pron": "كومپلينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have a complaint.",
+     "a": "عندي شكوى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "suggest",
+    "ar": "أقترح",
+    "pron": "سَگجِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I suggest we change the time.",
+     "a": "أقترح نغير الوقت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "change the time",
+    "ar": "نغير الوقت",
+    "pron": "تشينج ذا تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can we change the time?",
+     "a": "نقدر نغير الوقت؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sorry for",
+    "ar": "آسف على",
+    "pron": "سوري فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sorry for the problem.",
+     "a": "آسف على المشكلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "solve",
+    "ar": "يحل",
+    "pron": "سولڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We can solve this.",
+     "a": "نقدر نحل ده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "as soon as possible",
+    "ar": "في أقرب وقت",
+    "pron": "آز سون آز پوسبل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Please reply as soon as possible.",
+     "a": "رد في أقرب وقت لو سمحت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "There is a problem with my order.",
+     "a": "في مشكلة في طلبي."
+    },
+    {
+     "e": "I suggest we meet tomorrow.",
+     "a": "أقترح نتقابل بكرة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "There is a problem with the pitch. I suggest we move the session to Friday.",
+     "a": "في مشكلة في الملعب. أقترح ننقل الحصة للجمعة."
+    },
+    {
+     "e": "Sorry for the change. We can solve this.",
+     "a": "آسف على التغيير. نقدر نحل ده."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب شكوى وحل",
+    "model": "There is a problem with the pitch. The session started late. I suggest we change the time."
+   },
+   {
+    "type": "say",
+    "prompt": "اشتكي واقترح حل",
+    "model": "There is a problem with the training area. I suggest we use the small pitch. Sorry for the change."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «problem»؟",
+    "options": [
+     "مشكلة",
+     "شكوى",
+     "أقترح",
+     "نغير الوقت"
+    ],
+    "answer": 0,
+    "why": "problem = مشكلة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شكوى» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "problem",
+     "complaint",
+     "suggest",
+     "change the time"
+    ],
+    "answer": 1,
+    "why": "شكوى = complaint"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "I",
+     "is",
+     "we",
+     "to",
+     "the",
+     "the",
+     "with",
+     "move",
+     "There",
+     "pitch.",
+     "problem",
+     "suggest",
+     "session",
+     "Friday."
+    ],
+    "answer": "There is a problem with the pitch. I suggest we move the session to Friday.",
+    "ar": "في مشكلة في الملعب. أقترح ننقل الحصة للجمعة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «There is a problem with the pitch. I suggest we move the session to Friday.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أقترح",
+     "نغير الوقت",
+     "في مشكلة في الملعب. أقترح ننقل الحصة للجمعة.",
+     "في مشكلة في طلبي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في مشكلة في الملعب. أقترح ننقل الحصة للجمعة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أقترح» — تقول إيه في الملعب؟",
+    "options": [
+     "problem",
+     "complaint",
+     "change the time",
+     "suggest"
+    ],
+    "answer": 3,
+    "why": "أقترح = suggest"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "suggest =؟",
+    "options": [
+     "أقترح",
+     "أشكو",
+     "أحل"
+    ],
+    "answer": 0,
+    "why": "suggest = أقترح."
+   },
+   {
+    "q": "«في أقرب وقت» =؟",
+    "options": [
+     "as soon as possible",
+     "as well as",
+     "at the same time"
+    ],
+    "answer": 0,
+    "why": "as soon as possible."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "problem",
+     "back": "مشكلة"
+    },
+    {
+     "front": "complaint",
+     "back": "شكوى"
+    },
+    {
+     "front": "suggest",
+     "back": "أقترح"
+    },
+    {
+     "front": "change the time",
+     "back": "نغير الوقت"
+    },
+    {
+     "front": "sorry for",
+     "back": "آسف على"
+    },
+    {
+     "front": "solve",
+     "back": "يحل"
+    },
+    {
+     "front": "as soon as possible",
+     "back": "في أقرب وقت"
+    }
+   ],
+   "prev": [
+    "U3-5-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: problem, suggest, solve.",
+   "bullets": [
+    "مشكلة · أقترح · حل"
+   ],
+   "examples": [
+    {
+     "e": "There is a problem.",
+     "a": "في مشكلة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We can solve this.",
+    "a": "نقدر نحل ده."
+   }
+  ]
+ },
+ "U3-5-L07": {
+  "id": "U3-5-L07",
+  "titleEn": "Listening: a real parent meeting",
+  "goal": "تفهم اجتماع ولي أمر كامل بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "هتسمع: Thanks for coming… He is doing well… We are working on… Any questions?",
+   "ركّز على الترتيب: تحية، تقدم، خطة، سؤال.",
+   "بعد السماع، اكتب 4 جمل من الاجتماع."
+  ],
+  "words": [
+   {
+    "en": "parent",
+    "ar": "ولي أمر",
+    "pron": "پيرنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A parent meeting.",
+     "a": "اجتماع ولي أمر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hear",
+    "ar": "يسمع",
+    "pron": "هير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I hear you.",
+     "a": "أنا سامعك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "understand",
+    "ar": "يفهم",
+    "pron": "أندَرستاند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I understand your point.",
+     "a": "فاهم وجهة نظرك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "point",
+    "ar": "نقطة/رأي",
+    "pron": "پوينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good point.",
+     "a": "نقطة كويسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "agree",
+    "ar": "يوافق",
+    "pron": "أجري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I agree with you.",
+     "a": "أنا موافقك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next month",
+    "ar": "الشهر الجاي",
+    "pron": "نيكست مَنث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Next month we work on finishing.",
+     "a": "الشهر الجاي بنشتغل على الإنهاء"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I understand your point.",
+     "a": "فاهم وجهة نظرك."
+    },
+    {
+     "e": "I agree with you.",
+     "a": "أنا موافقك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I understand your point. Next month we work on finishing.",
+     "a": "فاهم وجهة نظرك. الشهر الجاي بنشتغل على الإنهاء."
+    },
+    {
+     "e": "Good point. We will add more shooting practice.",
+     "a": "نقطة كويسة. هنضيف تمرين تسديد أكتر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل من الاجتماع",
+    "model": "Thanks for coming. Omar is doing well. We are working on his first touch. Next month we work on finishing."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص الاجتماع في 30 ثانية",
+    "model": "Omar is doing well. He is strong in the air. We are working on his left foot. Any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «parent»؟",
+    "options": [
+     "ولي أمر",
+     "يسمع",
+     "يفهم",
+     "نقطة/رأي"
+    ],
+    "answer": 0,
+    "why": "parent = ولي أمر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يسمع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "parent",
+     "hear",
+     "understand",
+     "point"
+    ],
+    "answer": 1,
+    "why": "يسمع = hear"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "we",
+     "on",
+     "your",
+     "Next",
+     "work",
+     "month",
+     "point.",
+     "understand",
+     "finishing."
+    ],
+    "answer": "I understand your point. Next month we work on finishing.",
+    "ar": "فاهم وجهة نظرك. الشهر الجاي بنشتغل على الإنهاء."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I understand your point. Next month we work on finishing.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يفهم",
+     "نقطة/رأي",
+     "فاهم وجهة نظرك. الشهر الجاي بنشتغل على الإنهاء.",
+     "فاهم وجهة نظرك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: فاهم وجهة نظرك. الشهر الجاي بنشتغل على الإنهاء."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يفهم» — تقول إيه في الملعب؟",
+    "options": [
+     "parent",
+     "hear",
+     "point",
+     "understand"
+    ],
+    "answer": 3,
+    "why": "يفهم = understand"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«أنا موافقك» =؟",
+    "options": [
+     "I agree with you.",
+     "I hear you.",
+     "I understand."
+    ],
+    "answer": 0,
+    "why": "I agree with you."
+   },
+   {
+    "q": "point معناها هنا؟",
+    "options": [
+     "نقطة/رأي",
+     "ملعب",
+     "كورة"
+    ],
+    "answer": 0,
+    "why": "point = نقطة/رأي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "parent",
+     "back": "ولي أمر"
+    },
+    {
+     "front": "hear",
+     "back": "يسمع"
+    },
+    {
+     "front": "understand",
+     "back": "يفهم"
+    },
+    {
+     "front": "point",
+     "back": "نقطة/رأي"
+    },
+    {
+     "front": "agree",
+     "back": "يوافق"
+    },
+    {
+     "front": "next month",
+     "back": "الشهر الجاي"
+    }
+   ],
+   "prev": [
+    "U3-5-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: I hear you, I understand, I agree.",
+   "bullets": [
+    "سامعك · فاهم · موافق"
+   ],
+   "examples": [
+    {
+     "e": "I agree with you.",
+     "a": "أنا موافقك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Good point.",
+    "a": "نقطة كويسة."
+   }
+  ]
+ },
+ "U3-5-L08": {
+  "id": "U3-5-L08",
+  "titleEn": "Writing a monthly progress note",
+  "goal": "تكتب رسالة تقدم شهرية لولي الأمر.",
+  "minutes": 28,
+  "explain": [
+   "الرسالة: تحية · ما اتحسن · ما بنشتغل عليه · خطة الشهر الجاي · شكر.",
+   "الجمل: This month Omar improved his first touch. Next month we will work on shooting.",
+   "5 سطور كفاية."
+  ],
+  "words": [
+   {
+    "en": "this month",
+    "ar": "الشهر ده",
+    "pron": "ذيس مَنث",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "This month he improved.",
+     "a": "الشهر ده اتحسن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next month",
+    "ar": "الشهر الجاي",
+    "pron": "نيكست مَنث",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Next month we work on shooting.",
+     "a": "الشهر الجاي بنشتغل على التسديد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improved",
+    "ar": "اتحسن",
+    "pron": "إمپروڤد",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He improved his first touch.",
+     "a": "اتحسن في أول لمسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "work on",
+    "ar": "نشتغل على",
+    "pron": "ويرك أون",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We will work on shooting.",
+     "a": "هنشتغل على التسديد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "keep going",
+    "ar": "كمّل",
+    "pron": "كيپ جوينج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Keep going!",
+     "a": "كمّل!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "regards",
+    "ar": "تحياتي",
+    "pron": "ريجاردز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Best regards, Mohamed.",
+     "a": "تحياتي، محمد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "رِپورت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "A monthly report.",
+     "a": "تقرير شهري"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "This month was good.",
+     "a": "الشهر ده كان كويس."
+    },
+    {
+     "e": "Keep going!",
+     "a": "كمّل!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "This month Omar improved his first touch and his pressing. Next month we will work on shooting.",
+     "a": "الشهر ده عمر اتحسن في أول لمسة والضغط. الشهر الجاي هنشتغل على التسديد."
+    },
+    {
+     "e": "Best regards, Coach Mohamed.",
+     "a": "تحياتي، كوتش محمد."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب رسالة تقدم 5 سطور",
+    "model": "Dear Mr Ahmed, this month Omar improved his first touch. He is more confident on the ball. Next month we will work on shooting. Best regards, Coach Mohamed."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ الرسالة بصوت عالي",
+    "model": "Dear Mr Ahmed, Omar improved a lot this month. Next month we will work on shooting. Best regards."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «this month»؟",
+    "options": [
+     "الشهر ده",
+     "الشهر الجاي",
+     "اتحسن",
+     "نشتغل على"
+    ],
+    "answer": 0,
+    "why": "this month = الشهر ده"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الشهر الجاي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "this month",
+     "next month",
+     "improved",
+     "work on"
+    ],
+    "answer": 1,
+    "why": "الشهر الجاي = next month"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "on",
+     "his",
+     "and",
+     "his",
+     "This",
+     "Omar",
+     "Next",
+     "will",
+     "work",
+     "month",
+     "first",
+     "touch",
+     "month",
+     "improved",
+     "pressing.",
+     "shooting."
+    ],
+    "answer": "This month Omar improved his first touch and his pressing. Next month we will work on shooting.",
+    "ar": "الشهر ده عمر اتحسن في أول لمسة والضغط. الشهر الجاي هنشتغل على التسديد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «This month Omar improved his first touch and his pressing. Next month we will work on shooting.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اتحسن",
+     "نشتغل على",
+     "الشهر ده عمر اتحسن في أول لمسة والضغط. الشهر الجاي هنشتغل على التسديد.",
+     "الشهر ده كان كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الشهر ده عمر اتحسن في أول لمسة والضغط. الشهر الجاي هنشتغل على التسديد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اتحسن» — تقول إيه في الملعب؟",
+    "options": [
+     "this month",
+     "next month",
+     "work on",
+     "improved"
+    ],
+    "answer": 3,
+    "why": "اتحسن = improved"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«تحياتي» =؟",
+    "options": [
+     "Best regards",
+     "Good evening",
+     "Thank you"
+    ],
+    "answer": 0,
+    "why": "Best regards."
+   },
+   {
+    "q": "this month =؟",
+    "options": [
+     "الشهر ده",
+     "الشهر الجاي",
+     "الأسبوع ده"
+    ],
+    "answer": 0,
+    "why": "this month."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "this month",
+     "back": "الشهر ده"
+    },
+    {
+     "front": "next month",
+     "back": "الشهر الجاي"
+    },
+    {
+     "front": "improved",
+     "back": "اتحسن"
+    },
+    {
+     "front": "work on",
+     "back": "نشتغل على"
+    },
+    {
+     "front": "keep going",
+     "back": "كمّل"
+    },
+    {
+     "front": "regards",
+     "back": "تحياتي"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    }
+   ],
+   "prev": [
+    "U3-5-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عناصر: improved, next month, regards.",
+   "bullets": [
+    "اتحسن · الشهر الجاي · تحياتي"
+   ],
+   "examples": [
+    {
+     "e": "He improved a lot.",
+     "a": "اتحسن كتير."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Keep going!",
+    "a": "كمّل!"
+   }
+  ]
+ },
+ "U3-5-L09": {
+  "id": "U3-5-L09",
+  "titleEn": "Speaking: 90 seconds with a parent",
+  "goal": "تتكلم 90 ثانية متواصلة مع ولي أمر.",
+  "minutes": 28,
+  "explain": [
+   "الخطة: 20ث تحية · 30ث تقدم · 25ث خطة · 15ث سؤال.",
+   "ممنوع تسكت: استخدم first, also, and, finally.",
+   "التمرين ده بيبني الثقة في الكلام."
+  ],
+  "words": [
+   {
+    "en": "first",
+    "ar": "أولًا",
+    "pron": "فيرست",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "First, he improved his touch.",
+     "a": "أولًا اتحسن في لمساته"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "also",
+    "ar": "كمان",
+    "pron": "أولسو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Also, he is stronger.",
+     "a": "كمان بقى أقوى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finally",
+    "ar": "أخيرًا",
+    "pron": "فاينالي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Finally, any questions?",
+     "a": "أخيرًا، أي أسئلة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in my opinion",
+    "ar": "في رأيي",
+    "pron": "إن ماي أوبينيون",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "In my opinion he is ready.",
+     "a": "في رأيي هو جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "because",
+    "ar": "لأن",
+    "pron": "بيكوز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Because he works hard.",
+     "a": "لأنه بيشتغل بجد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "for example",
+    "ar": "مثلًا",
+    "pron": "فور إيجزآمپل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "For example, his passing.",
+     "a": "مثلًا تمريره"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "In my opinion, it's good.",
+     "a": "في رأيي ده كويس."
+    },
+    {
+     "e": "For example, yesterday.",
+     "a": "مثلًا، إمبارح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "First, Omar improved his first touch. Also, he is stronger in the air. In my opinion he is ready for the next level.",
+     "a": "أولًا عمر اتحسن في أول لمسة. كمان بقى أقوى في الهوا. في رأيي هو جاهز للمستوى الجاي."
+    },
+    {
+     "e": "For example, his passing is better.",
+     "a": "مثلًا تمريره بقى أحسن."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سكريبت 90 ثانية في 6 جمل",
+    "model": "Good evening. First, Omar improved his first touch. Also, he is more confident. For example, his passing is better. In my opinion he is ready for the next level. Do you have any questions?"
+   },
+   {
+    "type": "say",
+    "prompt": "اتكلم 90 ثانية بصوت عالي",
+    "model": "Good evening. First, Omar improved his first touch. Also, he is stronger in the air. Because he works hard, he is more confident. Finally, do you have any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «first»؟",
+    "options": [
+     "أولًا",
+     "كمان",
+     "أخيرًا",
+     "في رأيي"
+    ],
+    "answer": 0,
+    "why": "first = أولًا"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كمان» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "first",
+     "also",
+     "finally",
+     "in my opinion"
+    ],
+    "answer": 1,
+    "why": "كمان = also"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "he",
+     "is",
+     "in",
+     "In",
+     "my",
+     "he",
+     "is",
+     "his",
+     "the",
+     "for",
+     "the",
+     "Omar",
+     "air.",
+     "next",
+     "first",
+     "Also,",
+     "ready",
+     "First,",
+     "touch.",
+     "level.",
+     "opinion",
+     "improved",
+     "stronger"
+    ],
+    "answer": "First, Omar improved his first touch. Also, he is stronger in the air. In my opinion he is ready for the next level.",
+    "ar": "أولًا عمر اتحسن في أول لمسة. كمان بقى أقوى في الهوا. في رأيي هو جاهز للمستوى الجاي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «First, Omar improved his first touch. Also, he is stronger in the air. In my opinion he is ready for the next level.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أخيرًا",
+     "في رأيي",
+     "أولًا عمر اتحسن في أول لمسة. كمان بقى أقوى في الهوا. في رأيي هو جاهز للمستوى الجاي.",
+     "في رأيي ده كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أولًا عمر اتحسن في أول لمسة. كمان بقى أقوى في الهوا. في رأيي هو جاهز للمستوى الجاي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أخيرًا» — تقول إيه في الملعب؟",
+    "options": [
+     "first",
+     "also",
+     "in my opinion",
+     "finally"
+    ],
+    "answer": 3,
+    "why": "أخيرًا = finally"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«في رأيي» =؟",
+    "options": [
+     "In my opinion",
+     "For example",
+     "Because"
+    ],
+    "answer": 0,
+    "why": "In my opinion."
+   },
+   {
+    "q": "also معناها؟",
+    "options": [
+     "كمان",
+     "لكن",
+     "أخيرًا"
+    ],
+    "answer": 0,
+    "why": "also = كمان."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "first",
+     "back": "أولًا"
+    },
+    {
+     "front": "also",
+     "back": "كمان"
+    },
+    {
+     "front": "finally",
+     "back": "أخيرًا"
+    },
+    {
+     "front": "in my opinion",
+     "back": "في رأيي"
+    },
+    {
+     "front": "because",
+     "back": "لأن"
+    },
+    {
+     "front": "for example",
+     "back": "مثلًا"
+    }
+   ],
+   "prev": [
+    "U3-5-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات ربط: first, also, finally.",
+   "bullets": [
+    "أولًا · كمان · أخيرًا"
+   ],
+   "examples": [
+    {
+     "e": "First, he improved.",
+     "a": "أولًا اتحسن."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "For example, his passing.",
+    "a": "مثلًا تمريره."
+   }
+  ]
+ },
+ "U3-5-L10": {
+  "id": "U3-5-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع الوحدة وتختبر نفسك في الكلام مع الأهل.",
+  "minutes": 20,
+  "explain": [
+   "مراجعة: greetings, progress, polite requests, meetings, parent questions, complaints, listening, writing, speaking.",
+   "اختبر نفسك: اعمل اجتماع 3 دقايق من غير ما تبص.",
+   "لو عرفت، انت جاهز لمراجعة A2 الكبيرة."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I'm ready.",
+     "a": "أنا جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good progress.",
+     "a": "تقدم كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident.",
+     "a": "حاسس بثقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I'm ready for the next step.",
+     "a": "جاهز للخطوة الجاية."
+    },
+    {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the parent meeting.",
+     "a": "خلينا نراجع اجتماع ولي الأمر."
+    },
+    {
+     "e": "You are more confident now.",
+     "a": "بقيت واثق أكتر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب اجتماع 3 دقايق في 6 سطور",
+    "model": "Good evening, Mr Ahmed. Thanks for coming. Omar is doing well. He improved his first touch. We are working on his left foot. Do you have any questions?"
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل الاجتماع بصوت عالي",
+    "model": "Good evening. Omar is doing well. He is strong in the air. Next month we will work on shooting. Thank you for your time."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "parent",
+     "meeting."
+    ],
+    "answer": "Let's review the parent meeting.",
+    "ar": "خلينا نراجع اجتماع ولي الأمر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the parent meeting.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع اجتماع ولي الأمر.",
+     "جاهز للخطوة الجاية."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع اجتماع ولي الأمر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«شكرًا لمجيئك» =؟",
+    "options": [
+     "Thanks for coming.",
+     "Nice to see you.",
+     "Best regards."
+    ],
+    "answer": 0,
+    "why": "Thanks for coming."
+   },
+   {
+    "q": "improved =؟",
+    "options": [
+     "اتحسن",
+     "اتعب",
+     "غاب"
+    ],
+    "answer": 0,
+    "why": "improved."
+   },
+   {
+    "q": "suggest =؟",
+    "options": [
+     "أقترح",
+     "أشكو",
+     "أسأل"
+    ],
+    "answer": 0,
+    "why": "أقترح."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U3-5-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: greeting, progress, questions.",
+   "bullets": [
+    "تحية · تقدم · أسئلة"
+   ],
+   "examples": [
+    {
+     "e": "Omar is doing well.",
+     "a": "عمر بيقدم كويس."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Thank you for your time.",
+    "a": "شكرًا على وقتك."
    }
   ]
  }
