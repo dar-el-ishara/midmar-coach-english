@@ -1,0 +1,212 @@
+{
+ "domainsUnchanged": true,
+ "entries": [
+  {
+   "err": "FACT-02",
+   "file": "content/lessons/s4f.js",
+   "from": "The average sprint distance is eight hundred meters.",
+   "to": "Sprint distance is about two hundred meters.",
+   "why": "آخر تكرار للرقم الغلط في نموذج تاني.",
+   "count": 1,
+   "line": 51,
+   "status": "applied"
+  },
+  {
+   "err": "FACT-03",
+   "file": "content/lessons/s5g.js",
+   "from": "Players may not play for two clubs.",
+   "to": "A player may be registered with three clubs and play for two.",
+   "why": "آخر تكرار لقاعدة الناديين الغلط.",
+   "count": 0,
+   "status": "notfound"
+  },
+  {
+   "err": "FACT-04",
+   "file": "content/lessons/s4i.js",
+   "from": "CAF level one",
+   "to": "CAF C licence",
+   "why": "رخصة CAF الصحيحة.",
+   "count": 1,
+   "line": 51,
+   "status": "applied"
+  },
+  {
+   "err": "FACT-04",
+   "file": "content/lessons/s4j.js",
+   "from": "CAF level one",
+   "to": "CAF C licence",
+   "why": "نفس الرخصة.",
+   "count": 1,
+   "line": 66,
+   "status": "applied"
+  },
+  {
+   "err": "FACT-08",
+   "file": "content/lessons/s5g.js",
+   "from": "The license must be renewed.",
+   "to": "The license must be renewed every three years with fifteen hours of further education.",
+   "why": "شرط التجديد الناقص.",
+   "count": 0,
+   "status": "notfound"
+  },
+  {
+   "err": "FACT-10",
+   "file": "content/lessons/s5e.js",
+   "from": "نصف المساحة",
+   "to": "القناة النصفية",
+   "why": "half-space = القناة النصفية.",
+   "count": 2,
+   "line": 48,
+   "status": "applied"
+  },
+  {
+   "err": "AR-03",
+   "file": "content/lessons/s4j.js",
+   "from": "نادي هو الممول",
+   "to": "النادي هو الممول",
+   "why": "ناقص «ال».",
+   "count": 2,
+   "line": 29,
+   "status": "applied"
+  },
+  {
+   "err": "AR-03",
+   "file": "content/lessons/s5h.js",
+   "from": "نادي هو الممول",
+   "to": "النادي هو الممول",
+   "why": "نفس النقص.",
+   "count": 3,
+   "line": 12,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-02",
+   "file": "content/lessons/s4k.js",
+   "from": "If we press, we win the ball.",
+   "to": "If we press, we will win the ball.",
+   "why": "first conditional في درس التراكيب.",
+   "count": 2,
+   "line": 34,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-04",
+   "file": "content/lessons/s5h.js",
+   "from": "Kind regards, Mohamed Ali.",
+   "to": "Yours faithfully, Mohamed Ali.",
+   "why": "بعد Dear Sir or Madam الصيغة Yours faithfully.",
+   "count": 3,
+   "line": 49,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-04",
+   "file": "content/lessons/s5l.js",
+   "from": "Kind regards, Mohamed Ali.",
+   "to": "Yours faithfully, Mohamed Ali.",
+   "why": "نفس الصيغة في خطاب التقديم.",
+   "count": 1,
+   "line": 16,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-06",
+   "file": "content/lessons/s4b.js",
+   "from": "التقارب",
+   "to": "التراص",
+   "why": "توحيد compactness.",
+   "count": 3,
+   "line": 12,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-06",
+   "file": "content/lessons/s4c.js",
+   "from": "التقارب",
+   "to": "التراص",
+   "why": "توحيد compactness.",
+   "count": 0,
+   "status": "already"
+  },
+  {
+   "err": "CONS-06",
+   "file": "content/lessons/s5k.js",
+   "from": "التقارب",
+   "to": "التراص",
+   "why": "توحيد compactness.",
+   "count": 3,
+   "line": 11,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-08",
+   "file": "js/data/glossary.js",
+   "from": "Our expected goals was two",
+   "to": "Our expected goals were two",
+   "why": "expected goals جمع.",
+   "count": 1,
+   "line": 2,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-03",
+   "file": "js/data/glossary.js",
+   "from": "His save percentage is 75.",
+   "to": "His save percentage is 67.",
+   "why": "٤ إنقاذات من ٦ = ٦٧٪.",
+   "count": 3,
+   "line": 2,
+   "status": "applied"
+  },
+  {
+   "err": "FACT-03",
+   "file": "js/data/glossary.js",
+   "from": "may not play for two clubs",
+   "to": "may be registered with three clubs and play for two",
+   "why": "قاعدة الناديين في المعجم.",
+   "count": 3,
+   "line": 2,
+   "status": "applied"
+  },
+  {
+   "err": "FACT-08",
+   "file": "js/data/glossary.js",
+   "from": "The license must be renewed.",
+   "to": "The license must be renewed every three years with fifteen hours of further education.",
+   "why": "شرط التجديد في المعجم.",
+   "count": 3,
+   "line": 2,
+   "status": "applied"
+  },
+  {
+   "err": "FACT-10",
+   "file": "js/data/glossary.js",
+   "from": "نصف المساحة",
+   "to": "القناة النصفية",
+   "why": "half-space في المعجم.",
+   "count": 2,
+   "line": 2,
+   "status": "applied"
+  },
+  {
+   "err": "AR-03",
+   "file": "js/data/glossary.js",
+   "from": "نادي هو الممول",
+   "to": "النادي هو الممول",
+   "why": "ناقص «ال».",
+   "count": 2,
+   "line": 2,
+   "status": "applied"
+  },
+  {
+   "err": "CONS-04",
+   "file": "js/data/glossary.js",
+   "from": "Kind regards, Mohamed Ali.",
+   "to": "Yours faithfully, Mohamed Ali.",
+   "why": "صيغة الخطاب الرسمي.",
+   "count": 3,
+   "line": 2,
+   "status": "applied"
+  }
+ ]
+}

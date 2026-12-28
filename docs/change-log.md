@@ -437,3 +437,13 @@
 | المصطلح | قبل | بعد | السبب |
 |---|---|---|---|
 | Expected Goals (`ex_life`) | «Expected goals **shows** chance quality, not only the score.» | «Expected goals **show** chance quality, not only the score.» | الفاعل جمع (expected goals) فالفعل يبقى show. سكربت `apply-glossary-audit-fixes.js` كان بيستهدف جملة تانية (`was` → `were`) فسجّل `value-differs`؛ الجملة الحالية كانت فيها نفس نوع الخطأ. |
+
+## ١٥) دمج جولة الإصلاح الثانية + تصحيحين بريطانيين باقيين (٢٨ ديسمبر)
+
+| البند | قبل | بعد | المصدر |
+|---|---|---|---|
+| `say.text` في مدخل `organisation` | «organisation. Organisation: two lines.» | «organization. Organization: two lines.» | مفتش American English: الـ`en` كان اتصلح بس نص الصوت لسه بريطاني |
+| `ex_life` في Expected Goals | «Expected goals **shows** …» | «Expected goals **show** …» | اتفاق الفاعل والجمع (رجع تاني بعد الدمج، اتعاد تطبيقه) |
+
+**الدمج:** `audit-fix2` (commit `bbc45bd`) فوق `e8a1de5`. تعارضات: `index.html` (قايمة scripts — أخدت HEAD) · `docs/STATUS.json` (مولّد — أخدت HEAD وأعدت التوليد) · `js/data/glossary.js` (أخدت نسخة الوكيل لأنها فيها تصحيحات المراجعة، وأعدت تطبيق تصحيحي فوقها).
+**اتأكد:** المعجم ١٨٤٧ مدخل · **٠ domain اتغير** · المعرّفات فريدة · مفيش `organisation` في أي نص ظاهر للمستخدم (الـid الداخلي سايبه زي ما هو عشان الروابط ماتتكسرش).

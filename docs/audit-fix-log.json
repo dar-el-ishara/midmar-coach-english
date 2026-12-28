@@ -1,13 +1,17 @@
 {
- "appliedAt": "2026-12-28T08:57:34.682Z",
- "total": 177,
+ "appliedAt": "2026-12-28T09:02:38.964Z",
+ "total": 186,
  "summary": {
-  "already": 173,
-  "notfound": 1,
+  "already": 177,
+  "notfound": 2,
   "applied-all(2)": 2,
-  "applied-all(1)": 1
+  "applied-all(1)": 3,
+  "applied-all(3)": 1,
+  "applied": 1
  },
- "files": [],
+ "files": [
+  "content/lessons/s4h.js"
+ ],
  "entries": [
   {
    "err": "S01-038",
@@ -1404,10 +1408,100 @@
    "lesson": "U4-2-L03",
    "file": "content/lessons/s4c.js",
    "why": "المعجم بقى «التراص» — وحّدنا الدرس معاه.",
-   "status": "applied-all(1)",
-   "line": 46,
+   "status": "already",
+   "line": 0,
    "find": "\"compactness\", \"التقارب\"",
    "replace": "\"compactness\", \"التراص\""
+  },
+  {
+   "err": "CONS-06b",
+   "lesson": "U4-2-L03",
+   "file": "content/lessons/s4c.js",
+   "why": "باقي نص الدرس (شرح وقاعدة) كان لسه «التقارب» — وحّدناه على «التراص» زي المعجم.",
+   "status": "already",
+   "line": 0,
+   "find": "التقارب",
+   "replace": "التراص"
+  },
+  {
+   "err": "FACT-02d",
+   "lesson": "U4-3-L08",
+   "file": "content/lessons/s4f.js",
+   "why": "الرقم الغلط كان لسه في نموذج الإنتاج بعد تصحيح الشرح.",
+   "status": "applied-all(1)",
+   "line": 51,
+   "find": "The average sprint distance is eight hundred meters.",
+   "replace": "Sprint distance is about two hundred meters."
+  },
+  {
+   "err": "FACT-03c",
+   "lesson": "U5-4-L05",
+   "file": "content/lessons/s5g.js",
+   "why": "قاعدة الناديين الغلط كانت لسه في نموذج الإنتاج.",
+   "status": "notfound",
+   "line": 0,
+   "find": "Players may not play for two clubs.",
+   "replace": "A player may be registered with three clubs and play for two."
+  },
+  {
+   "err": "FACT-04",
+   "lesson": "U4-5-L03",
+   "file": "content/lessons/s4i.js",
+   "why": "«CAF level one» رخصة مش موجودة في مسار CAF؛ الصح CAF C licence.",
+   "status": "applied-all(1)",
+   "line": 51,
+   "find": "CAF level one",
+   "replace": "CAF C licence"
+  },
+  {
+   "err": "FACT-04b",
+   "lesson": "U4-5-L09",
+   "file": "content/lessons/s4j.js",
+   "why": "نفس الرخصة في درس تاني.",
+   "status": "applied-all(1)",
+   "line": 66,
+   "find": "CAF level one",
+   "replace": "CAF C licence"
+  },
+  {
+   "err": "FACT-07c",
+   "lesson": "U4-2-L04",
+   "file": "content/lessons/s4c.js",
+   "why": "الادعاء كان لسه في التطبيق الكروي (التكرار التالت).",
+   "status": "already",
+   "line": 0,
+   "find": "The aim is to win the ball in six seconds.",
+   "replace": "Many coaches aim to win the ball back within five to six seconds."
+  },
+  {
+   "err": "CONS-02b",
+   "lesson": "U4-6-L02",
+   "file": "content/lessons/s4k.js",
+   "why": "zero conditional كان لسه في نموذج الإنتاج.",
+   "status": "already",
+   "line": 0,
+   "find": "If we press, we win the ball.",
+   "replace": "If we press, we will win the ball."
+  },
+  {
+   "err": "CONS-06c",
+   "lesson": "U4-2-L03",
+   "file": "content/lessons/s4b.js",
+   "why": "compactness في الدروس = التراص زي المعجم.",
+   "status": "applied-all(3)",
+   "line": 12,
+   "find": "التقارب",
+   "replace": "التراص"
+  },
+  {
+   "err": "CONS-07b",
+   "lesson": "U4-4-L10",
+   "file": "content/lessons/s4h.js",
+   "why": "العنوان بقى Unit 4 test — المدخل لازم يتبعه.",
+   "status": "applied",
+   "line": 76,
+   "find": "[\"mid-test\", \"اختبار نصفي\", \"ميد تيست\", \"A B1 mid-test.\", \"اختبار نصفي B1\"]",
+   "replace": "[\"unit test\", \"اختبار وحدة\", \"يونِت تيست\", \"A unit test.\", \"اختبار وحدة\"]"
   },
   {
    "err": "S01-001",
