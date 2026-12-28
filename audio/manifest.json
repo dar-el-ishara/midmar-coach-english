@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T08:58:09.359Z",
+ "generated_at": "2026-12-28T09:00:36.816Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -67,27 +67,27 @@
   "6": "دروس الاستماع الـ٣٠ (حوار) — بتتجمّع ملف واحد لكل درس"
  },
  "counts": {
-  "entries": 10031,
+  "entries": 10060,
   "byRole": {
-   "coach": 4090,
-   "pitch": 874,
-   "arabic": 1709,
-   "pron": 3327,
+   "coach": 4103,
+   "pitch": 879,
+   "arabic": 1714,
+   "pron": 3333,
    "player": 31
   },
   "byTier": {
-   "1": 1517,
-   "2": 6137,
+   "1": 1519,
+   "2": 6164,
    "3": 1814,
    "4": 96,
    "6": 467
   },
-  "chars": 342612,
-  "estimatedBytes": 205567200,
+  "chars": 343957,
+  "estimatedBytes": 206374200,
   "byHold": {
-   "ready": 10031
+   "ready": 10060
   },
-  "ready": 10031
+  "ready": 10060
  },
  "entries": [
   {
@@ -199,29 +199,29 @@
    "where": "U0-1-L01"
   },
   {
-   "id": "a35100886149",
+   "id": "27011687e5f2",
    "role": "coach",
    "tier": 2,
-   "text": "eleven",
-   "file": "audio/coach/a35100886149.mp3",
+   "text": "egg",
+   "file": "audio/coach/27011687e5f2.mp3",
    "n": 1,
    "where": "U0-1-L01"
   },
   {
-   "id": "d1d8a9243b49",
+   "id": "209935b04ec2",
    "role": "pitch",
    "tier": 2,
-   "text": "eleven",
-   "file": "audio/pitch/d1d8a9243b49.mp3",
+   "text": "egg",
+   "file": "audio/pitch/209935b04ec2.mp3",
    "n": 1,
    "where": "U0-1-L01"
   },
   {
-   "id": "e0cef97ef71e",
+   "id": "22cc8a42b1d7",
    "role": "arabic",
    "tier": 2,
-   "text": "أحد عشر",
-   "file": "audio/arabic/e0cef97ef71e.mp3",
+   "text": "بيضة",
+   "file": "audio/arabic/22cc8a42b1d7.mp3",
    "n": 1,
    "where": "U0-1-L01"
   },
@@ -289,12 +289,12 @@
    "where": "U0-1-L01"
   },
   {
-   "id": "cc33513cbfbc",
+   "id": "89b0c0747a26",
    "role": "pron",
    "tier": 1,
-   "text": "eleven",
-   "file": "audio/pron/cc33513cbfbc.mp3",
-   "n": 2,
+   "text": "egg",
+   "file": "audio/pron/89b0c0747a26.mp3",
+   "n": 1,
    "where": "U0-1-L01"
   },
   {
@@ -658,11 +658,11 @@
    "where": "U0-1-L02"
   },
   {
-   "id": "67314049222f",
+   "id": "458e9910e4e5",
    "role": "coach",
    "tier": 2,
-   "text": "line, ladder",
-   "file": "audio/coach/67314049222f.mp3",
+   "text": "line, lip",
+   "file": "audio/coach/458e9910e4e5.mp3",
    "n": 1,
    "where": "U0-1-L02"
   },
@@ -1545,7 +1545,7 @@
    "tier": 2,
    "text": "Pass the ball.",
    "file": "audio/coach/e926516739d3.mp3",
-   "n": 10,
+   "n": 9,
    "where": "U0-1-L07"
   },
   {
@@ -1608,7 +1608,7 @@
    "tier": 1,
    "text": "running",
    "file": "audio/pron/01343c0b6f32.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U0-1-L07"
   },
   {
@@ -1630,38 +1630,29 @@
    "where": "U0-1-L07"
   },
   {
-   "id": "937717803df4",
-   "role": "arabic",
+   "id": "0aa1bcb39839",
+   "role": "pron",
    "tier": 1,
-   "text": "«باس» بدل pass، و«ستوب» بدل stop",
-   "file": "audio/arabic/937717803df4.mp3",
+   "text": "pass / bass",
+   "file": "audio/pron/0aa1bcb39839.mp3",
    "n": 1,
    "where": "U0-1-L07"
   },
   {
-   "id": "e7e7d12cd08e",
-   "role": "arabic",
+   "id": "2306132833ce",
+   "role": "pron",
    "tier": 1,
-   "text": "pass تبقى bass، وpitch تبقى bitch",
-   "file": "audio/arabic/e7e7d12cd08e.mp3",
+   "text": "voice / face",
+   "file": "audio/pron/2306132833ce.mp3",
    "n": 1,
    "where": "U0-1-L07"
   },
   {
-   "id": "8c44a863e97d",
-   "role": "arabic",
+   "id": "7f91cc2d7a15",
+   "role": "pron",
    "tier": 1,
-   "text": "voice تبقى «فويس»، very تبقى «فيري»",
-   "file": "audio/arabic/8c44a863e97d.mp3",
-   "n": 1,
-   "where": "U0-1-L07"
-  },
-  {
-   "id": "34ba149ead33",
-   "role": "arabic",
-   "tier": 1,
-   "text": "three تبقى «تري» أو «سري»",
-   "file": "audio/arabic/34ba149ead33.mp3",
+   "text": "three / this",
+   "file": "audio/pron/7f91cc2d7a15.mp3",
    "n": 1,
    "where": "U0-1-L07"
   },
@@ -1716,7 +1707,7 @@
    "tier": 2,
    "text": "This is a ball.",
    "file": "audio/coach/174597ed4841.mp3",
-   "n": 4,
+   "n": 3,
    "where": "U0-1-L08"
   },
   {
@@ -1743,7 +1734,7 @@
    "tier": 2,
    "text": "This is a goal.",
    "file": "audio/coach/ad42c8d36840.mp3",
-   "n": 4,
+   "n": 3,
    "where": "U0-1-L08"
   },
   {
@@ -1770,7 +1761,7 @@
    "tier": 2,
    "text": "This is a pitch.",
    "file": "audio/coach/abcea8f0c05b.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-1-L08"
   },
   {
@@ -1788,7 +1779,7 @@
    "tier": 2,
    "text": "My team is ready.",
    "file": "audio/coach/d43e39460d96.mp3",
-   "n": 5,
+   "n": 4,
    "where": "U0-1-L08"
   },
   {
@@ -1860,7 +1851,7 @@
    "tier": 2,
    "text": "This is a match.",
    "file": "audio/coach/1299e5753e49.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-1-L08"
   },
   {
@@ -1914,7 +1905,7 @@
    "tier": 2,
    "text": "Run to the cone.",
    "file": "audio/coach/2331119aa70c.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U0-1-L08"
   },
   {
@@ -1977,7 +1968,7 @@
    "tier": 2,
    "text": "This is a box.",
    "file": "audio/coach/2229d0b2a8a2.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-1-L08"
   },
   {
@@ -2373,7 +2364,7 @@
    "tier": 1,
    "text": "sound",
    "file": "audio/pron/908e2ed8603a.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-1-L10"
   },
   {
@@ -2391,7 +2382,7 @@
    "tier": 2,
    "text": "Listen to the sound.",
    "file": "audio/pitch/98550de675c5.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-1-L10"
   },
   {
@@ -2616,7 +2607,7 @@
    "tier": 2,
    "text": "Today is Sunday.",
    "file": "audio/coach/595db5828306.mp3",
-   "n": 1,
+   "n": 3,
    "where": "U0-2-L01"
   },
   {
@@ -2868,7 +2859,7 @@
    "tier": 2,
    "text": "The session is 60 minutes.",
    "file": "audio/coach/b3f63a8df461.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-2-L03"
   },
   {
@@ -3022,6 +3013,15 @@
    "text": "Repeat the command.",
    "file": "audio/pitch/0feb82cd69f8.mp3",
    "n": 2,
+   "where": "U0-2-L04"
+  },
+  {
+   "id": "36a7312e6c6e",
+   "role": "coach",
+   "tier": 2,
+   "text": "Say the sound.",
+   "file": "audio/coach/36a7312e6c6e.mp3",
+   "n": 1,
    "where": "U0-2-L04"
   },
   {
@@ -3493,6 +3493,15 @@
    "where": "U0-2-L06"
   },
   {
+   "id": "cc33513cbfbc",
+   "role": "pron",
+   "tier": 1,
+   "text": "eleven",
+   "file": "audio/pron/cc33513cbfbc.mp3",
+   "n": 1,
+   "where": "U0-2-L06"
+  },
+  {
    "id": "388addeb55b9",
    "role": "coach",
    "tier": 2,
@@ -3790,11 +3799,11 @@
    "where": "U0-2-L06"
   },
   {
-   "id": "a4d8f7457dd7",
+   "id": "04410da3b566",
    "role": "coach",
    "tier": 2,
-   "text": "zero one two three four five six seven eight nine ten eleven twelve",
-   "file": "audio/coach/a4d8f7457dd7.mp3",
+   "text": "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty",
+   "file": "audio/coach/04410da3b566.mp3",
    "n": 1,
    "where": "U0-2-L06"
   },
@@ -4060,6 +4069,33 @@
    "where": "U0-2-L07"
   },
   {
+   "id": "aa195901d395",
+   "role": "pron",
+   "tier": 1,
+   "text": "triangle",
+   "file": "audio/pron/aa195901d395.mp3",
+   "n": 2,
+   "where": "U0-2-L07"
+  },
+  {
+   "id": "b27bfab1e1a1",
+   "role": "coach",
+   "tier": 2,
+   "text": "Make a triangle.",
+   "file": "audio/coach/b27bfab1e1a1.mp3",
+   "n": 2,
+   "where": "U0-2-L07"
+  },
+  {
+   "id": "51c2fca0266c",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Set the cones in a triangle.",
+   "file": "audio/pitch/51c2fca0266c.mp3",
+   "n": 2,
+   "where": "U0-2-L07"
+  },
+  {
    "id": "09e281709157",
    "role": "pron",
    "tier": 1,
@@ -4123,11 +4159,11 @@
    "where": "U0-2-L07"
   },
   {
-   "id": "ffdee0d02603",
+   "id": "ef3e810b8941",
    "role": "coach",
    "tier": 2,
-   "text": "red, blue, green, yellow, circle, square, line, cone",
-   "file": "audio/coach/ffdee0d02603.mp3",
+   "text": "red, blue, green, yellow, circle, square, line, triangle",
+   "file": "audio/coach/ef3e810b8941.mp3",
    "n": 1,
    "where": "U0-2-L07"
   },
@@ -4236,7 +4272,7 @@
    "tier": 2,
    "text": "Look at the ball.",
    "file": "audio/coach/13550b0cc567.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-2-L08"
   },
   {
@@ -4470,7 +4506,7 @@
    "tier": 2,
    "text": "Let's do a review.",
    "file": "audio/coach/702d82fe8224.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-2-L10"
   },
   {
@@ -5505,7 +5541,7 @@
    "tier": 2,
    "text": "We have seventy-five minutes.",
    "file": "audio/coach/566072a67c95.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-3-L03"
   },
   {
@@ -6216,7 +6252,7 @@
    "tier": 2,
    "text": "Finish the move.",
    "file": "audio/coach/884d22dab11a.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U0-3-L05"
   },
   {
@@ -6436,11 +6472,11 @@
    "where": "U0-3-L05"
   },
   {
-   "id": "4b067f69ecc7",
+   "id": "aa773d1c8638",
    "role": "coach",
    "tier": 2,
-   "text": "Pass! Shoot! Run! Stop! Turn! Change! Go! Come! Wait! Finish!",
-   "file": "audio/coach/4b067f69ecc7.mp3",
+   "text": "Pass! Shoot! Run! Jog! Turn! Change! Go! Come! Wait! Finish!",
+   "file": "audio/coach/aa773d1c8638.mp3",
    "n": 1,
    "where": "U0-3-L05"
   },
@@ -7170,7 +7206,7 @@
    "tier": 2,
    "text": "This is a session.",
    "file": "audio/coach/ffd9a4e41527.mp3",
-   "n": 3,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7242,7 +7278,7 @@
    "tier": 2,
    "text": "This is fitness.",
    "file": "audio/coach/4b6b06a2cba8.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7260,7 +7296,7 @@
    "tier": 2,
    "text": "This is strength.",
    "file": "audio/coach/dec05497c722.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7273,12 +7309,21 @@
    "where": "U0-4-L01"
   },
   {
-   "id": "cc72152c12fc",
+   "id": "6460bc3a6cfd",
    "role": "coach",
    "tier": 2,
-   "text": "This is speed.",
-   "file": "audio/coach/cc72152c12fc.mp3",
+   "text": "Speed wins duels.",
+   "file": "audio/coach/6460bc3a6cfd.mp3",
    "n": 2,
+   "where": "U0-4-L01"
+  },
+  {
+   "id": "af23439817a5",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Speed wins duels.",
+   "file": "audio/pitch/af23439817a5.mp3",
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7291,11 +7336,20 @@
    "where": "U0-4-L01"
   },
   {
-   "id": "1565308dfc51",
+   "id": "bbb3684deab7",
    "role": "coach",
    "tier": 2,
-   "text": "This is an agility.",
-   "file": "audio/coach/1565308dfc51.mp3",
+   "text": "Agility training is twice a week.",
+   "file": "audio/coach/bbb3684deab7.mp3",
+   "n": 1,
+   "where": "U0-4-L01"
+  },
+  {
+   "id": "ae8886038acb",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Agility training is twice a week.",
+   "file": "audio/pitch/ae8886038acb.mp3",
    "n": 1,
    "where": "U0-4-L01"
   },
@@ -7309,12 +7363,21 @@
    "where": "U0-4-L01"
   },
   {
-   "id": "745927288813",
+   "id": "845bf0257069",
    "role": "coach",
    "tier": 2,
-   "text": "This is technique.",
-   "file": "audio/coach/745927288813.mp3",
-   "n": 2,
+   "text": "Technique comes before speed.",
+   "file": "audio/coach/845bf0257069.mp3",
+   "n": 1,
+   "where": "U0-4-L01"
+  },
+  {
+   "id": "ac45dcf9c5f4",
+   "role": "pitch",
+   "tier": 2,
+   "text": "Technique comes before speed.",
+   "file": "audio/pitch/ac45dcf9c5f4.mp3",
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7332,6 +7395,15 @@
    "tier": 2,
    "text": "We work on tactics every week.",
    "file": "audio/coach/06a37727a75d.mp3",
+   "n": 1,
+   "where": "U0-4-L01"
+  },
+  {
+   "id": "5da5ac72f27e",
+   "role": "pitch",
+   "tier": 2,
+   "text": "We work on tactics every week.",
+   "file": "audio/pitch/5da5ac72f27e.mp3",
    "n": 1,
    "where": "U0-4-L01"
   },
@@ -7404,7 +7476,7 @@
    "tier": 2,
    "text": "This is recovery.",
    "file": "audio/coach/c427f69218a2.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7422,7 +7494,7 @@
    "tier": 2,
    "text": "This is injury.",
    "file": "audio/coach/4b6889dab440.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7431,7 +7503,7 @@
    "tier": 2,
    "text": "This is rest.",
    "file": "audio/coach/0167f667f60b.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7449,7 +7521,7 @@
    "tier": 2,
    "text": "This is intensity.",
    "file": "audio/coach/b7de0566d1bd.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7485,7 +7557,7 @@
    "tier": 2,
    "text": "This is a plan.",
    "file": "audio/coach/916dd634930a.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-4-L01"
   },
   {
@@ -7539,7 +7611,7 @@
    "tier": 2,
    "text": "This is a level.",
    "file": "audio/coach/5c491198722a.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7575,7 +7647,7 @@
    "tier": 2,
    "text": "The staff meeting is at five.",
    "file": "audio/coach/43b259307b3f.mp3",
-   "n": 4,
+   "n": 5,
    "where": "U0-4-L01"
   },
   {
@@ -8016,7 +8088,7 @@
    "tier": 2,
    "text": "This is pressure.",
    "file": "audio/coach/92084544fe0c.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L02"
   },
   {
@@ -8142,7 +8214,7 @@
    "tier": 2,
    "text": "This is a finish.",
    "file": "audio/coach/600b0cf71de9.mp3",
-   "n": 3,
+   "n": 1,
    "where": "U0-4-L02"
   },
   {
@@ -8556,7 +8628,7 @@
    "tier": 2,
    "text": "Hello, coach.",
    "file": "audio/coach/4f1998537dff.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L04"
   },
   {
@@ -9141,7 +9213,7 @@
    "tier": 2,
    "text": "Breakfast at seven.",
    "file": "audio/coach/c607cfa5f215.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-4-L05"
   },
   {
@@ -9915,7 +9987,7 @@
    "tier": 1,
    "text": "tired",
    "file": "audio/pron/d32d001a7448.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-4-L09"
   },
   {
@@ -9991,20 +10063,29 @@
    "where": "U0-4-L09"
   },
   {
-   "id": "8fb519197a5e",
+   "id": "1fcede8d164d",
+   "role": "pron",
+   "tier": 1,
+   "text": "drink",
+   "file": "audio/pron/1fcede8d164d.mp3",
+   "n": 2,
+   "where": "U0-4-L09"
+  },
+  {
+   "id": "0b0c278c8c0e",
    "role": "coach",
    "tier": 2,
-   "text": "I am not tired.",
-   "file": "audio/coach/8fb519197a5e.mp3",
+   "text": "Drink some water.",
+   "file": "audio/coach/0b0c278c8c0e.mp3",
    "n": 1,
    "where": "U0-4-L09"
   },
   {
-   "id": "e364df05f646",
+   "id": "fe7b38dddecc",
    "role": "pitch",
    "tier": 2,
-   "text": "If you are tired, tell me.",
-   "file": "audio/pitch/e364df05f646.mp3",
+   "text": "Drink water after the drill.",
+   "file": "audio/pitch/fe7b38dddecc.mp3",
    "n": 1,
    "where": "U0-4-L09"
   },
@@ -12219,7 +12300,7 @@
    "tier": 2,
    "text": "This is practice.",
    "file": "audio/coach/8aef1d20b939.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U1-1-L10"
   },
   {
@@ -13218,7 +13299,7 @@
    "tier": 1,
    "text": "follow",
    "file": "audio/pron/decef622221c.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U1-2-L04"
   },
   {
@@ -14941,15 +15022,6 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "875fa0b39e4e",
-   "role": "coach",
-   "tier": 2,
-   "text": "Sunday is a rest day.",
-   "file": "audio/coach/875fa0b39e4e.mp3",
-   "n": 6,
-   "where": "U1-3-L04"
-  },
-  {
    "id": "968662b76ef9",
    "role": "pron",
    "tier": 1,
@@ -14959,12 +15031,12 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "030c16281029",
+   "id": "62886f7dd3fb",
    "role": "coach",
    "tier": 2,
-   "text": "Monday is a training day.",
-   "file": "audio/coach/030c16281029.mp3",
-   "n": 2,
+   "text": "Training is on Monday.",
+   "file": "audio/coach/62886f7dd3fb.mp3",
+   "n": 1,
    "where": "U1-3-L04"
   },
   {
@@ -14977,11 +15049,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "04d56a83b389",
+   "id": "16c73d03950a",
    "role": "coach",
    "tier": 2,
-   "text": "Tuesday is a training day.",
-   "file": "audio/coach/04d56a83b389.mp3",
+   "text": "We play on Tuesday.",
+   "file": "audio/coach/16c73d03950a.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -14995,11 +15067,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "6fc2a69f2921",
+   "id": "82e8a097b852",
    "role": "coach",
    "tier": 2,
-   "text": "Wednesday is a training day.",
-   "file": "audio/coach/6fc2a69f2921.mp3",
+   "text": "Wednesday is a rest day.",
+   "file": "audio/coach/82e8a097b852.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15013,11 +15085,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "8ac08ba7c6d7",
+   "id": "a55a091ded54",
    "role": "coach",
    "tier": 2,
-   "text": "Thursday is a training day.",
-   "file": "audio/coach/8ac08ba7c6d7.mp3",
+   "text": "We train on Thursday.",
+   "file": "audio/coach/a55a091ded54.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15031,11 +15103,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "89eecf804565",
+   "id": "f7c28fb49f9b",
    "role": "coach",
    "tier": 2,
-   "text": "Friday is match day.",
-   "file": "audio/coach/89eecf804565.mp3",
+   "text": "The match is on Friday.",
+   "file": "audio/coach/f7c28fb49f9b.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15049,12 +15121,12 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "559e0a5c55a7",
+   "id": "d17dc7beac36",
    "role": "coach",
    "tier": 2,
-   "text": "Saturday is match day.",
-   "file": "audio/coach/559e0a5c55a7.mp3",
-   "n": 4,
+   "text": "Saturday is busy.",
+   "file": "audio/coach/d17dc7beac36.mp3",
+   "n": 1,
    "where": "U1-3-L04"
   },
   {
@@ -15067,11 +15139,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "9a744c919b66",
+   "id": "fbe521031604",
    "role": "coach",
    "tier": 2,
-   "text": "This is a week.",
-   "file": "audio/coach/9a744c919b66.mp3",
+   "text": "This week is busy.",
+   "file": "audio/coach/fbe521031604.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15085,11 +15157,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "3052609a21bd",
+   "id": "898b2ee2f214",
    "role": "coach",
    "tier": 2,
-   "text": "Today we work on passing.",
-   "file": "audio/coach/3052609a21bd.mp3",
+   "text": "Today is Monday.",
+   "file": "audio/coach/898b2ee2f214.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15103,11 +15175,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "3e3dea8a759f",
+   "id": "5371ed7519d6",
    "role": "coach",
    "tier": 2,
-   "text": "Tomorrow we play a match.",
-   "file": "audio/coach/3e3dea8a759f.mp3",
+   "text": "Tomorrow is a rest day.",
+   "file": "audio/coach/5371ed7519d6.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15121,12 +15193,12 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "d7455b161048",
+   "id": "56779d5818ea",
    "role": "coach",
    "tier": 2,
-   "text": "We train every day.",
-   "file": "audio/coach/d7455b161048.mp3",
-   "n": 1,
+   "text": "I train every day.",
+   "file": "audio/coach/56779d5818ea.mp3",
+   "n": 3,
    "where": "U1-3-L04"
   },
   {
@@ -15139,11 +15211,11 @@
    "where": "U1-3-L04"
   },
   {
-   "id": "556893c0f036",
+   "id": "a830899e42e3",
    "role": "coach",
    "tier": 2,
-   "text": "This is schedule.",
-   "file": "audio/coach/556893c0f036.mp3",
+   "text": "The schedule is on the wall.",
+   "file": "audio/coach/a830899e42e3.mp3",
    "n": 1,
    "where": "U1-3-L04"
   },
@@ -15157,12 +15229,30 @@
    "where": "U1-3-L04"
   },
   {
+   "id": "04d56a83b389",
+   "role": "coach",
+   "tier": 2,
+   "text": "Tuesday is a training day.",
+   "file": "audio/coach/04d56a83b389.mp3",
+   "n": 1,
+   "where": "U1-3-L04"
+  },
+  {
    "id": "51d9ccbc1a86",
    "role": "pron",
    "tier": 1,
    "text": "rest day",
    "file": "audio/pron/51d9ccbc1a86.mp3",
    "n": 2,
+   "where": "U1-3-L04"
+  },
+  {
+   "id": "875fa0b39e4e",
+   "role": "coach",
+   "tier": 2,
+   "text": "Sunday is a rest day.",
+   "file": "audio/coach/875fa0b39e4e.mp3",
+   "n": 4,
    "where": "U1-3-L04"
   },
   {
@@ -15270,7 +15360,7 @@
    "tier": 1,
    "text": "play",
    "file": "audio/pron/b3e44c8286b7.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U1-3-L05"
   },
   {
@@ -16129,11 +16219,11 @@
    "where": "U1-3-L10"
   },
   {
-   "id": "a74e42babebd",
+   "id": "fbd3e67d1db5",
    "role": "coach",
    "tier": 2,
-   "text": "I wrote the session plan.",
-   "file": "audio/coach/a74e42babebd.mp3",
+   "text": "The session plan is ready.",
+   "file": "audio/coach/fbd3e67d1db5.mp3",
    "n": 2,
    "where": "U1-3-L10"
   },
@@ -16147,11 +16237,11 @@
    "where": "U1-3-L10"
   },
   {
-   "id": "f9693cced4ce",
+   "id": "5234387d589a",
    "role": "coach",
    "tier": 2,
-   "text": "This is duration.",
-   "file": "audio/coach/f9693cced4ce.mp3",
+   "text": "The duration is sixty minutes.",
+   "file": "audio/coach/5234387d589a.mp3",
    "n": 1,
    "where": "U1-3-L10"
   },
@@ -16165,11 +16255,11 @@
    "where": "U1-3-L10"
   },
   {
-   "id": "cc6d10a5398e",
+   "id": "58ef5459fcad",
    "role": "coach",
    "tier": 2,
-   "text": "This is a weekly plan.",
-   "file": "audio/coach/cc6d10a5398e.mp3",
+   "text": "My weekly routine is simple.",
+   "file": "audio/coach/58ef5459fcad.mp3",
    "n": 1,
    "where": "U1-3-L10"
   },
@@ -16188,7 +16278,7 @@
    "tier": 2,
    "text": "This is routine.",
    "file": "audio/coach/013e98e328c4.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U1-3-L10"
   },
   {
@@ -16201,11 +16291,11 @@
    "where": "U1-3-L10"
   },
   {
-   "id": "4363650f09a5",
+   "id": "070b49a7f5ba",
    "role": "coach",
    "tier": 2,
-   "text": "This is an organize.",
-   "file": "audio/coach/4363650f09a5.mp3",
+   "text": "Organize the session.",
+   "file": "audio/coach/070b49a7f5ba.mp3",
    "n": 1,
    "where": "U1-3-L10"
   },
@@ -16219,11 +16309,11 @@
    "where": "U1-3-L10"
   },
   {
-   "id": "a7ba23ef2ce2",
+   "id": "9fae959a6328",
    "role": "coach",
    "tier": 2,
-   "text": "This is a check.",
-   "file": "audio/coach/a7ba23ef2ce2.mp3",
+   "text": "Check the time.",
+   "file": "audio/coach/9fae959a6328.mp3",
    "n": 2,
    "where": "U1-3-L10"
   },
@@ -16233,15 +16323,6 @@
    "tier": 2,
    "text": "My weekly routine.",
    "file": "audio/coach/5f1db0682ea1.mp3",
-   "n": 1,
-   "where": "U1-3-L10"
-  },
-  {
-   "id": "9fae959a6328",
-   "role": "coach",
-   "tier": 2,
-   "text": "Check the time.",
-   "file": "audio/coach/9fae959a6328.mp3",
    "n": 1,
    "where": "U1-3-L10"
   },
@@ -16296,7 +16377,7 @@
    "tier": 2,
    "text": "The head coach is here.",
    "file": "audio/coach/da3c28940db7.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U1-4-L01"
   },
   {
@@ -16323,7 +16404,7 @@
    "tier": 2,
    "text": "The physio checks injuries.",
    "file": "audio/coach/0ec8d92004b2.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U1-4-L01"
   },
   {
@@ -16341,7 +16422,7 @@
    "tier": 2,
    "text": "The director wants a report.",
    "file": "audio/coach/2b4d38e227c5.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U1-4-L01"
   },
   {
@@ -17848,11 +17929,11 @@
    "where": "U1-4-L09"
   },
   {
-   "id": "d612d68c3870",
+   "id": "213f0cc5dda7",
    "role": "coach",
    "tier": 2,
-   "text": "He works with the under-12.",
-   "file": "audio/coach/d612d68c3870.mp3",
+   "text": "He works with the under-12 team.",
+   "file": "audio/coach/213f0cc5dda7.mp3",
    "n": 1,
    "where": "U1-4-L09"
   },
@@ -17884,11 +17965,11 @@
    "where": "U1-4-L09"
   },
   {
-   "id": "9ccd0b19d391",
+   "id": "7edb8cf2401f",
    "role": "pitch",
    "tier": 2,
-   "text": "He works with the under-12.",
-   "file": "audio/pitch/9ccd0b19d391.mp3",
+   "text": "He works with the under-12 team.",
+   "file": "audio/pitch/7edb8cf2401f.mp3",
    "n": 1,
    "where": "U1-4-L09"
   },
@@ -17929,15 +18010,6 @@
    "where": "U1-4-L10"
   },
   {
-   "id": "47f52cca8ef0",
-   "role": "coach",
-   "tier": 2,
-   "text": "The staff meeting starts at five.",
-   "file": "audio/coach/47f52cca8ef0.mp3",
-   "n": 1,
-   "where": "U1-4-L10"
-  },
-  {
    "id": "ec79094c5d03",
    "role": "pron",
    "tier": 1,
@@ -17947,12 +18019,12 @@
    "where": "U1-4-L10"
   },
   {
-   "id": "566cd1079e15",
+   "id": "60d579c1737c",
    "role": "coach",
    "tier": 2,
-   "text": "This is a report.",
-   "file": "audio/coach/566cd1079e15.mp3",
-   "n": 3,
+   "text": "Write a short report.",
+   "file": "audio/coach/60d579c1737c.mp3",
+   "n": 1,
    "where": "U1-4-L10"
   },
   {
@@ -17965,11 +18037,11 @@
    "where": "U1-4-L10"
   },
   {
-   "id": "e5dd9efaa955",
+   "id": "42d4eb1f6373",
    "role": "coach",
    "tier": 2,
-   "text": "This is a note.",
-   "file": "audio/coach/e5dd9efaa955.mp3",
+   "text": "Write a note.",
+   "file": "audio/coach/42d4eb1f6373.mp3",
    "n": 1,
    "where": "U1-4-L10"
   },
@@ -17992,12 +18064,12 @@
    "where": "U1-4-L10"
   },
   {
-   "id": "468cb29787d9",
+   "id": "a7dec4eb5d97",
    "role": "coach",
    "tier": 2,
-   "text": "The team is ready.",
-   "file": "audio/coach/468cb29787d9.mp3",
-   "n": 3,
+   "text": "I am ready.",
+   "file": "audio/coach/a7dec4eb5d97.mp3",
+   "n": 4,
    "where": "U1-4-L10"
   },
   {
@@ -18010,12 +18082,12 @@
    "where": "U1-4-L10"
   },
   {
-   "id": "cdab97db162f",
+   "id": "b4a88ab83a36",
    "role": "coach",
    "tier": 2,
-   "text": "Next week we play away.",
-   "file": "audio/coach/cdab97db162f.mp3",
-   "n": 4,
+   "text": "See you next week.",
+   "file": "audio/coach/b4a88ab83a36.mp3",
+   "n": 2,
    "where": "U1-4-L10"
   },
   {
@@ -18024,15 +18096,6 @@
    "tier": 2,
    "text": "I have a list.",
    "file": "audio/coach/e8225937cce0.mp3",
-   "n": 1,
-   "where": "U1-4-L10"
-  },
-  {
-   "id": "b4a88ab83a36",
-   "role": "coach",
-   "tier": 2,
-   "text": "See you next week.",
-   "file": "audio/coach/b4a88ab83a36.mp3",
    "n": 1,
    "where": "U1-4-L10"
   },
@@ -18055,11 +18118,11 @@
    "where": "U1-4-L10"
   },
   {
-   "id": "f44143165b1a",
+   "id": "9e8e98da057b",
    "role": "coach",
    "tier": 2,
-   "text": "Our academy has two pitches. The head coach is Ali. The physio works with the under-12. The staff meeting is at five.",
-   "file": "audio/coach/f44143165b1a.mp3",
+   "text": "Our academy has two pitches. The head coach is Ali. The physio works with the under-12 team. The staff meeting is at five.",
+   "file": "audio/coach/9e8e98da057b.mp3",
    "n": 1,
    "where": "U1-4-L10"
   },
@@ -18082,6 +18145,33 @@
    "where": "U1-4-L10"
   },
   {
+   "id": "468cb29787d9",
+   "role": "coach",
+   "tier": 2,
+   "text": "The team is ready.",
+   "file": "audio/coach/468cb29787d9.mp3",
+   "n": 1,
+   "where": "U1-5-L01"
+  },
+  {
+   "id": "be9a76f4318d",
+   "role": "coach",
+   "tier": 2,
+   "text": "The pitch is dry.",
+   "file": "audio/coach/be9a76f4318d.mp3",
+   "n": 1,
+   "where": "U1-5-L01"
+  },
+  {
+   "id": "286803302734",
+   "role": "coach",
+   "tier": 2,
+   "text": "He scored a goal.",
+   "file": "audio/coach/286803302734.mp3",
+   "n": 2,
+   "where": "U1-5-L01"
+  },
+  {
    "id": "4e861b3e2a84",
    "role": "pron",
    "tier": 1,
@@ -18096,6 +18186,42 @@
    "tier": 2,
    "text": "His position is central midfield.",
    "file": "audio/coach/a132881fad36.mp3",
+   "n": 1,
+   "where": "U1-5-L01"
+  },
+  {
+   "id": "9df628b2ab96",
+   "role": "coach",
+   "tier": 2,
+   "text": "Fitness is important.",
+   "file": "audio/coach/9df628b2ab96.mp3",
+   "n": 1,
+   "where": "U1-5-L01"
+  },
+  {
+   "id": "b7fe0cc2db75",
+   "role": "coach",
+   "tier": 2,
+   "text": "Strength training is on Monday.",
+   "file": "audio/coach/b7fe0cc2db75.mp3",
+   "n": 1,
+   "where": "U1-5-L01"
+  },
+  {
+   "id": "c1908e0671dc",
+   "role": "coach",
+   "tier": 2,
+   "text": "Recovery takes two days.",
+   "file": "audio/coach/c1908e0671dc.mp3",
+   "n": 2,
+   "where": "U1-5-L01"
+  },
+  {
+   "id": "c256b3818177",
+   "role": "coach",
+   "tier": 2,
+   "text": "He has a small injury.",
+   "file": "audio/coach/c256b3818177.mp3",
    "n": 1,
    "where": "U1-5-L01"
   },
@@ -19176,7 +19302,7 @@
    "tier": 2,
    "text": "The result is good.",
    "file": "audio/coach/94f5b585d64c.mp3",
-   "n": 4,
+   "n": 5,
    "where": "U1-5-L09"
   },
   {
@@ -19347,7 +19473,7 @@
    "tier": 1,
    "text": "plays",
    "file": "audio/pron/1269877f7e22.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U2-1-L01"
   },
   {
@@ -19405,11 +19531,11 @@
    "where": "U2-1-L01"
   },
   {
-   "id": "fef650bed011",
+   "id": "c3a14b4e83a8",
    "role": "coach",
    "tier": 2,
-   "text": "He watches video.",
-   "file": "audio/coach/fef650bed011.mp3",
+   "text": "He watches a video.",
+   "file": "audio/coach/c3a14b4e83a8.mp3",
    "n": 1,
    "where": "U2-1-L01"
   },
@@ -19432,20 +19558,11 @@
    "where": "U2-1-L01"
   },
   {
-   "id": "7ac849d768da",
-   "role": "pron",
-   "tier": 1,
-   "text": "do",
-   "file": "audio/pron/7ac849d768da.mp3",
-   "n": 1,
-   "where": "U2-1-L01"
-  },
-  {
-   "id": "cfe66b787f57",
+   "id": "e0770eb2ec6e",
    "role": "coach",
    "tier": 2,
-   "text": "I do my plan.",
-   "file": "audio/coach/cfe66b787f57.mp3",
+   "text": "I follow my plan.",
+   "file": "audio/coach/e0770eb2ec6e.mp3",
    "n": 1,
    "where": "U2-1-L01"
   },
@@ -20008,15 +20125,6 @@
    "where": "U2-1-L05"
   },
   {
-   "id": "56779d5818ea",
-   "role": "coach",
-   "tier": 2,
-   "text": "I train every day.",
-   "file": "audio/coach/56779d5818ea.mp3",
-   "n": 2,
-   "where": "U2-1-L05"
-  },
-  {
    "id": "b04ed7203c5d",
    "role": "pron",
    "tier": 1,
@@ -20035,11 +20143,11 @@
    "where": "U2-1-L05"
   },
   {
-   "id": "894225c6786f",
+   "id": "c15efcbc5af3",
    "role": "coach",
    "tier": 2,
-   "text": "One match a month.",
-   "file": "audio/coach/894225c6786f.mp3",
+   "text": "We play one match a month.",
+   "file": "audio/coach/c15efcbc5af3.mp3",
    "n": 1,
    "where": "U2-1-L05"
   },
@@ -20242,24 +20350,6 @@
    "where": "U2-1-L06"
   },
   {
-   "id": "a7dec4eb5d97",
-   "role": "coach",
-   "tier": 2,
-   "text": "I am ready.",
-   "file": "audio/coach/a7dec4eb5d97.mp3",
-   "n": 3,
-   "where": "U2-1-L06"
-  },
-  {
-   "id": "1fcede8d164d",
-   "role": "pron",
-   "tier": 1,
-   "text": "drink",
-   "file": "audio/pron/1fcede8d164d.mp3",
-   "n": 1,
-   "where": "U2-1-L06"
-  },
-  {
    "id": "8546e139aca4",
    "role": "coach",
    "tier": 2,
@@ -20292,7 +20382,7 @@
    "tier": 1,
    "text": "enough",
    "file": "audio/pron/a4c4015f7cba.mp3",
-   "n": 5,
+   "n": 4,
    "where": "U2-1-L06"
   },
   {
@@ -20872,11 +20962,29 @@
    "where": "U2-1-L09"
   },
   {
+   "id": "f923b0e37edb",
+   "role": "coach",
+   "tier": 2,
+   "text": "My daily routine is simple.",
+   "file": "audio/coach/f923b0e37edb.mp3",
+   "n": 1,
+   "where": "U2-1-L10"
+  },
+  {
    "id": "ccdd732b00ac",
    "role": "coach",
    "tier": 2,
    "text": "This is a daily routine.",
    "file": "audio/coach/ccdd732b00ac.mp3",
+   "n": 1,
+   "where": "U2-1-L10"
+  },
+  {
+   "id": "f01a5bfca023",
+   "role": "coach",
+   "tier": 2,
+   "text": "The plan is ready.",
+   "file": "audio/coach/f01a5bfca023.mp3",
    "n": 1,
    "where": "U2-1-L10"
   },
@@ -20890,29 +20998,29 @@
    "where": "U2-1-L10"
   },
   {
-   "id": "592ec168f58a",
-   "role": "coach",
-   "tier": 2,
-   "text": "This is a task.",
-   "file": "audio/coach/592ec168f58a.mp3",
-   "n": 1,
-   "where": "U2-1-L10"
-  },
-  {
-   "id": "a2f88c955c7d",
-   "role": "coach",
-   "tier": 2,
-   "text": "This is a start.",
-   "file": "audio/coach/a2f88c955c7d.mp3",
-   "n": 1,
-   "where": "U2-1-L10"
-  },
-  {
    "id": "62edb2a9f78c",
    "role": "coach",
    "tier": 2,
    "text": "One task at a time.",
    "file": "audio/coach/62edb2a9f78c.mp3",
+   "n": 2,
+   "where": "U2-1-L10"
+  },
+  {
+   "id": "2f71ab1949a1",
+   "role": "coach",
+   "tier": 2,
+   "text": "We finish at six.",
+   "file": "audio/coach/2f71ab1949a1.mp3",
+   "n": 1,
+   "where": "U2-1-L10"
+  },
+  {
+   "id": "db421c396c55",
+   "role": "coach",
+   "tier": 2,
+   "text": "The session starts at five.",
+   "file": "audio/coach/db421c396c55.mp3",
    "n": 1,
    "where": "U2-1-L10"
   },
@@ -20949,7 +21057,7 @@
    "tier": 2,
    "text": "We have enough balls.",
    "file": "audio/coach/abb9a556fe2e.mp3",
-   "n": 4,
+   "n": 2,
    "where": "U2-2-L01"
   },
   {
@@ -21309,7 +21417,7 @@
    "tier": 2,
    "text": "Set up the pitch.",
    "file": "audio/coach/915da95f5aab.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U2-2-L03"
   },
   {
@@ -21426,7 +21534,7 @@
    "tier": 2,
    "text": "Everything is ready.",
    "file": "audio/coach/285e2b039e52.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U2-2-L03"
   },
   {
@@ -21619,11 +21727,11 @@
    "where": "U2-2-L04"
   },
   {
-   "id": "94955666a9fb",
+   "id": "18978a9c3d87",
    "role": "pitch",
    "tier": 2,
-   "text": "Size three for the under-10.",
-   "file": "audio/pitch/94955666a9fb.mp3",
+   "text": "Size three for the under-10 team.",
+   "file": "audio/pitch/18978a9c3d87.mp3",
    "n": 1,
    "where": "U2-2-L04"
   },
@@ -21660,7 +21768,7 @@
    "tier": 2,
    "text": "The pitch is safe.",
    "file": "audio/coach/384eee2cf3e8.mp3",
-   "n": 1,
+   "n": 3,
    "where": "U2-2-L05"
   },
   {
@@ -21727,11 +21835,11 @@
    "where": "U2-2-L05"
   },
   {
-   "id": "23321eb16795",
+   "id": "030884d5e596",
    "role": "coach",
    "tier": 2,
-   "text": "Sharp edges, be careful.",
-   "file": "audio/coach/23321eb16795.mp3",
+   "text": "Sharp edges — be careful.",
+   "file": "audio/coach/030884d5e596.mp3",
    "n": 1,
    "where": "U2-2-L05"
   },
@@ -21934,11 +22042,11 @@
    "where": "U2-2-L06"
   },
   {
-   "id": "816b938d8e09",
+   "id": "417a461e58a8",
    "role": "coach",
    "tier": 2,
-   "text": "My salary is monthly.",
-   "file": "audio/coach/816b938d8e09.mp3",
+   "text": "I get my salary every month.",
+   "file": "audio/coach/417a461e58a8.mp3",
    "n": 1,
    "where": "U2-2-L06"
   },
@@ -21957,7 +22065,7 @@
    "tier": 2,
    "text": "Keep the receipt.",
    "file": "audio/coach/f05af5aa2899.mp3",
-   "n": 7,
+   "n": 8,
    "where": "U2-2-L06"
   },
   {
@@ -22402,6 +22510,24 @@
    "where": "U2-2-L09"
   },
   {
+   "id": "faa83a59a6a6",
+   "role": "pron",
+   "tier": 1,
+   "text": "quantity",
+   "file": "audio/pron/faa83a59a6a6.mp3",
+   "n": 1,
+   "where": "U2-2-L09"
+  },
+  {
+   "id": "e0598aa86301",
+   "role": "coach",
+   "tier": 2,
+   "text": "Write the quantity.",
+   "file": "audio/coach/e0598aa86301.mp3",
+   "n": 1,
+   "where": "U2-2-L09"
+  },
+  {
    "id": "226e75f38152",
    "role": "coach",
    "tier": 2,
@@ -22492,21 +22618,21 @@
    "where": "U2-2-L10"
   },
   {
-   "id": "8127727d52eb",
+   "id": "3469e8e17fed",
    "role": "coach",
    "tier": 2,
-   "text": "This is a set-up.",
-   "file": "audio/coach/8127727d52eb.mp3",
+   "text": "The set-up takes ten minutes.",
+   "file": "audio/coach/3469e8e17fed.mp3",
    "n": 1,
    "where": "U2-2-L10"
   },
   {
-   "id": "013ea3e9fd40",
+   "id": "90d66c888e0c",
    "role": "coach",
    "tier": 2,
-   "text": "The area is safe.",
-   "file": "audio/coach/013ea3e9fd40.mp3",
-   "n": 2,
+   "text": "Check the list again.",
+   "file": "audio/coach/90d66c888e0c.mp3",
+   "n": 1,
    "where": "U2-2-L10"
   },
   {
@@ -22686,7 +22812,7 @@
    "tier": 2,
    "text": "Use your inside foot.",
    "file": "audio/coach/2bcece1c9d9f.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-3-L01"
   },
   {
@@ -23257,11 +23383,11 @@
    "where": "U2-3-L04"
   },
   {
-   "id": "2d579cbc9aeb",
+   "id": "008a53220dea",
    "role": "coach",
    "tier": 2,
-   "text": "A defensive header away.",
-   "file": "audio/coach/2d579cbc9aeb.mp3",
+   "text": "A defensive header to clear the ball.",
+   "file": "audio/coach/008a53220dea.mp3",
    "n": 1,
    "where": "U2-3-L04"
   },
@@ -23365,11 +23491,20 @@
    "where": "U2-3-L04"
   },
   {
-   "id": "7c4076a46783",
+   "id": "b9bf0e92a79e",
    "role": "pron",
    "tier": 1,
-   "text": "the ball",
-   "file": "audio/pron/7c4076a46783.mp3",
+   "text": "ball control",
+   "file": "audio/pron/b9bf0e92a79e.mp3",
+   "n": 1,
+   "where": "U2-3-L05"
+  },
+  {
+   "id": "ca101716e0cf",
+   "role": "coach",
+   "tier": 2,
+   "text": "Ball control first.",
+   "file": "audio/coach/ca101716e0cf.mp3",
    "n": 1,
    "where": "U2-3-L05"
   },
@@ -23694,7 +23829,7 @@
    "tier": 2,
    "text": "I have a booking.",
    "file": "audio/coach/c526f0431beb.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U2-3-L07"
   },
   {
@@ -24135,6 +24270,24 @@
    "tier": 2,
    "text": "This is skill.",
    "file": "audio/coach/a538d0bf7b8a.mp3",
+   "n": 1,
+   "where": "U2-3-L10"
+  },
+  {
+   "id": "904b8f3ea161",
+   "role": "coach",
+   "tier": 2,
+   "text": "Good technique wins duels.",
+   "file": "audio/coach/904b8f3ea161.mp3",
+   "n": 1,
+   "where": "U2-3-L10"
+  },
+  {
+   "id": "ed74efd96681",
+   "role": "coach",
+   "tier": 2,
+   "text": "Practice makes perfect.",
+   "file": "audio/coach/ed74efd96681.mp3",
    "n": 2,
    "where": "U2-3-L10"
   },
@@ -24148,11 +24301,11 @@
    "where": "U2-3-L10"
   },
   {
-   "id": "45ed04a0b556",
+   "id": "969b6a34caea",
    "role": "coach",
    "tier": 2,
-   "text": "This is an improve.",
-   "file": "audio/coach/45ed04a0b556.mp3",
+   "text": "Improve your first touch.",
+   "file": "audio/coach/969b6a34caea.mp3",
    "n": 1,
    "where": "U2-3-L10"
   },
@@ -24184,21 +24337,12 @@
    "where": "U2-3-L10"
   },
   {
-   "id": "6bf153dc20e8",
+   "id": "addfa5ad8305",
    "role": "coach",
    "tier": 2,
-   "text": "This is quality.",
-   "file": "audio/coach/6bf153dc20e8.mp3",
-   "n": 1,
-   "where": "U2-3-L10"
-  },
-  {
-   "id": "c5ff098b2a42",
-   "role": "coach",
-   "tier": 2,
-   "text": "Practice makes better.",
-   "file": "audio/coach/c5ff098b2a42.mp3",
-   "n": 1,
+   "text": "Quality before speed.",
+   "file": "audio/coach/addfa5ad8305.mp3",
+   "n": 2,
    "where": "U2-3-L10"
   },
   {
@@ -24243,15 +24387,6 @@
    "tier": 2,
    "text": "The aim is passing. Pairs, ten meters. Pass with your inside foot. Ten minutes.",
    "file": "audio/coach/d600871cf53c.mp3",
-   "n": 1,
-   "where": "U2-3-L10"
-  },
-  {
-   "id": "addfa5ad8305",
-   "role": "coach",
-   "tier": 2,
-   "text": "Quality before speed.",
-   "file": "audio/coach/addfa5ad8305.mp3",
    "n": 1,
    "where": "U2-3-L10"
   },
@@ -24657,7 +24792,7 @@
    "tier": 1,
    "text": "ice",
    "file": "audio/pron/cc1fc86412d7.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-4-L03"
   },
   {
@@ -24976,21 +25111,12 @@
    "where": "U2-4-L05"
   },
   {
-   "id": "859a1a8af73f",
-   "role": "pron",
-   "tier": 1,
-   "text": "days",
-   "file": "audio/pron/859a1a8af73f.mp3",
-   "n": 1,
-   "where": "U2-4-L05"
-  },
-  {
-   "id": "de1986a3d0d0",
+   "id": "2471c20cfe03",
    "role": "coach",
    "tier": 2,
-   "text": "Rest for three days.",
-   "file": "audio/coach/de1986a3d0d0.mp3",
-   "n": 2,
+   "text": "Ice on the ankle.",
+   "file": "audio/coach/2471c20cfe03.mp3",
+   "n": 1,
    "where": "U2-4-L05"
   },
   {
@@ -25071,6 +25197,15 @@
    "tier": 2,
    "text": "It hurts when I run. I can't move my ankle. I need an x-ray.",
    "file": "audio/coach/43da0e311542.mp3",
+   "n": 1,
+   "where": "U2-4-L05"
+  },
+  {
+   "id": "de1986a3d0d0",
+   "role": "coach",
+   "tier": 2,
+   "text": "Rest for three days.",
+   "file": "audio/coach/de1986a3d0d0.mp3",
    "n": 1,
    "where": "U2-4-L05"
   },
@@ -25318,11 +25453,11 @@
    "where": "U2-4-L07"
   },
   {
-   "id": "b2593041e8f5",
+   "id": "1efbaf0be5a0",
    "role": "coach",
    "tier": 2,
-   "text": "He feels pain in his ankle since yesterday. He can't run. He needs the physio.",
-   "file": "audio/coach/b2593041e8f5.mp3",
+   "text": "He has had pain in his ankle since yesterday. He can't run. He needs the physio.",
+   "file": "audio/coach/1efbaf0be5a0.mp3",
    "n": 1,
    "where": "U2-4-L07"
   },
@@ -25651,29 +25786,38 @@
    "where": "U2-4-L10"
   },
   {
-   "id": "e4ecf74536ea",
+   "id": "b2b79183f9c1",
    "role": "coach",
    "tier": 2,
-   "text": "This is a physio.",
-   "file": "audio/coach/e4ecf74536ea.mp3",
-   "n": 2,
-   "where": "U2-4-L10"
-  },
-  {
-   "id": "80baba448bf2",
-   "role": "coach",
-   "tier": 2,
-   "text": "This is a return.",
-   "file": "audio/coach/80baba448bf2.mp3",
+   "text": "The physio checks the ankle.",
+   "file": "audio/coach/b2b79183f9c1.mp3",
    "n": 1,
    "where": "U2-4-L10"
   },
   {
-   "id": "3970ad7d20ac",
+   "id": "080c477e14c3",
    "role": "coach",
    "tier": 2,
-   "text": "This is assessment.",
-   "file": "audio/coach/3970ad7d20ac.mp3",
+   "text": "He needs two days of rest.",
+   "file": "audio/coach/080c477e14c3.mp3",
+   "n": 1,
+   "where": "U2-4-L10"
+  },
+  {
+   "id": "87e57a2494f8",
+   "role": "coach",
+   "tier": 2,
+   "text": "Return to training on Monday.",
+   "file": "audio/coach/87e57a2494f8.mp3",
+   "n": 1,
+   "where": "U2-4-L10"
+  },
+  {
+   "id": "e6e8efdb176e",
+   "role": "coach",
+   "tier": 2,
+   "text": "Assessment before return.",
+   "file": "audio/coach/e6e8efdb176e.mp3",
    "n": 1,
    "where": "U2-4-L10"
   },
@@ -25732,92 +25876,47 @@
    "where": "U2-4-L10"
   },
   {
-   "id": "022db4519b83",
+   "id": "2314a5fa020d",
    "role": "coach",
    "tier": 2,
-   "text": "Pass with the inside foot.",
-   "file": "audio/coach/022db4519b83.mp3",
+   "text": "The intensity is high today.",
+   "file": "audio/coach/2314a5fa020d.mp3",
    "n": 1,
    "where": "U2-5-L01"
   },
   {
-   "id": "2b9a0bc57480",
+   "id": "c99b2e90fd19",
    "role": "coach",
    "tier": 2,
-   "text": "He played a through ball.",
-   "file": "audio/coach/2b9a0bc57480.mp3",
+   "text": "Play a through ball.",
+   "file": "audio/coach/c99b2e90fd19.mp3",
    "n": 1,
    "where": "U2-5-L01"
   },
   {
-   "id": "3a6bc704d8d7",
+   "id": "79e341eda0b6",
    "role": "coach",
    "tier": 2,
-   "text": "This is a sprain.",
-   "file": "audio/coach/3a6bc704d8d7.mp3",
+   "text": "He has an ankle sprain.",
+   "file": "audio/coach/79e341eda0b6.mp3",
    "n": 1,
    "where": "U2-5-L01"
   },
   {
-   "id": "cbd7532902d3",
+   "id": "dcec68fa332d",
    "role": "coach",
    "tier": 2,
-   "text": "This is a strain.",
-   "file": "audio/coach/cbd7532902d3.mp3",
+   "text": "It is a muscle strain.",
+   "file": "audio/coach/dcec68fa332d.mp3",
    "n": 1,
    "where": "U2-5-L01"
   },
   {
-   "id": "9a8b56957fda",
+   "id": "59561c5c7983",
    "role": "coach",
    "tier": 2,
-   "text": "This is a hamstring.",
-   "file": "audio/coach/9a8b56957fda.mp3",
-   "n": 1,
-   "where": "U2-5-L01"
-  },
-  {
-   "id": "09aab49c0ab3",
-   "role": "coach",
-   "tier": 2,
-   "text": "The head coach leads the session.",
-   "file": "audio/coach/09aab49c0ab3.mp3",
-   "n": 1,
-   "where": "U2-5-L01"
-  },
-  {
-   "id": "0511415355ea",
-   "role": "coach",
-   "tier": 2,
-   "text": "This is a director.",
-   "file": "audio/coach/0511415355ea.mp3",
-   "n": 1,
-   "where": "U2-5-L01"
-  },
-  {
-   "id": "793f5886a23f",
-   "role": "coach",
-   "tier": 2,
-   "text": "This is a booking.",
-   "file": "audio/coach/793f5886a23f.mp3",
-   "n": 1,
-   "where": "U2-5-L01"
-  },
-  {
-   "id": "86997570a6fc",
-   "role": "coach",
-   "tier": 2,
-   "text": "This is a receipt.",
-   "file": "audio/coach/86997570a6fc.mp3",
-   "n": 1,
-   "where": "U2-5-L01"
-  },
-  {
-   "id": "d4f570ba5e1a",
-   "role": "coach",
-   "tier": 2,
-   "text": "We set up the area before training.",
-   "file": "audio/coach/d4f570ba5e1a.mp3",
+   "text": "He has a hamstring strain.",
+   "file": "audio/coach/59561c5c7983.mp3",
    "n": 1,
    "where": "U2-5-L01"
   },
@@ -25827,6 +25926,15 @@
    "tier": 2,
    "text": "We have enough time.",
    "file": "audio/coach/d9d667e0fca6.mp3",
+   "n": 2,
+   "where": "U2-5-L01"
+  },
+  {
+   "id": "86742c530c3b",
+   "role": "coach",
+   "tier": 2,
+   "text": "Write the report tonight.",
+   "file": "audio/coach/86742c530c3b.mp3",
    "n": 1,
    "where": "U2-5-L01"
   },
@@ -25863,7 +25971,7 @@
    "tier": 2,
    "text": "We are looking for a coach.",
    "file": "audio/coach/f5b4edb77dda.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-5-L02"
   },
   {
@@ -25881,7 +25989,7 @@
    "tier": 2,
    "text": "Experience is required.",
    "file": "audio/coach/e4ddc0c4ccf1.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-5-L02"
   },
   {
@@ -26394,7 +26502,7 @@
    "tier": 1,
    "text": "scored",
    "file": "audio/pron/d85c7bcae2ed.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U2-5-L05"
   },
   {
@@ -26403,7 +26511,7 @@
    "tier": 2,
    "text": "He scored twice.",
    "file": "audio/coach/049598ef0bdd.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U2-5-L05"
   },
   {
@@ -26902,12 +27010,39 @@
    "where": "U2-5-L09"
   },
   {
-   "id": "c8580145980a",
+   "id": "3f6952af8ecd",
    "role": "coach",
    "tier": 2,
-   "text": "This is a result.",
-   "file": "audio/coach/c8580145980a.mp3",
-   "n": 2,
+   "text": "I passed the exam.",
+   "file": "audio/coach/3f6952af8ecd.mp3",
+   "n": 1,
+   "where": "U2-5-L09"
+  },
+  {
+   "id": "d9ea89cbe420",
+   "role": "coach",
+   "tier": 2,
+   "text": "Passing is a core skill.",
+   "file": "audio/coach/d9ea89cbe420.mp3",
+   "n": 1,
+   "where": "U2-5-L09"
+  },
+  {
+   "id": "abb96f474df6",
+   "role": "coach",
+   "tier": 2,
+   "text": "Your level is A1.2.",
+   "file": "audio/coach/abb96f474df6.mp3",
+   "n": 1,
+   "where": "U2-5-L09"
+  },
+  {
+   "id": "6876eb3beeaf",
+   "role": "coach",
+   "tier": 2,
+   "text": "I am ready for A2.",
+   "file": "audio/coach/6876eb3beeaf.mp3",
+   "n": 1,
    "where": "U2-5-L09"
   },
   {
@@ -27361,6 +27496,24 @@
    "where": "U3-1-L02"
   },
   {
+   "id": "bdd8c03e0ee4",
+   "role": "pron",
+   "tier": 1,
+   "text": "kept",
+   "file": "audio/pron/bdd8c03e0ee4.mp3",
+   "n": 1,
+   "where": "U3-1-L02"
+  },
+  {
+   "id": "3969a062be78",
+   "role": "coach",
+   "tier": 2,
+   "text": "He kept the ball.",
+   "file": "audio/coach/3969a062be78.mp3",
+   "n": 1,
+   "where": "U3-1-L02"
+  },
+  {
    "id": "7b2fe4272ff6",
    "role": "pron",
    "tier": 1,
@@ -27555,7 +27708,7 @@
    "tier": 2,
    "text": "The session was hard.",
    "file": "audio/coach/be088174cfd2.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-1-L03"
   },
   {
@@ -28446,15 +28599,15 @@
    "tier": 2,
    "text": "One problem: first touch.",
    "file": "audio/coach/9486bb4b88e2.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U3-1-L09"
   },
   {
-   "id": "7ffb46d38708",
+   "id": "4d45b580c258",
    "role": "coach",
    "tier": 2,
-   "text": "The solution: more reps.",
-   "file": "audio/coach/7ffb46d38708.mp3",
+   "text": "The solution: more repetitions.",
+   "file": "audio/coach/4d45b580c258.mp3",
    "n": 1,
    "where": "U3-1-L09"
   },
@@ -28531,30 +28684,12 @@
    "where": "U3-1-L09"
   },
   {
-   "id": "fc6a6753bb75",
-   "role": "coach",
-   "tier": 2,
-   "text": "Yesterday we trained at six.",
-   "file": "audio/coach/fc6a6753bb75.mp3",
-   "n": 1,
-   "where": "U3-1-L10"
-  },
-  {
-   "id": "d8d06cdded49",
-   "role": "coach",
-   "tier": 2,
-   "text": "Last week we won two-one.",
-   "file": "audio/coach/d8d06cdded49.mp3",
-   "n": 1,
-   "where": "U3-1-L10"
-  },
-  {
    "id": "94ddc5dd5d49",
    "role": "coach",
    "tier": 2,
    "text": "Yesterday was long.",
    "file": "audio/coach/94ddc5dd5d49.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-1-L10"
   },
   {
@@ -28563,6 +28698,33 @@
    "tier": 2,
    "text": "Last week was busy.",
    "file": "audio/coach/fd188b698a85.mp3",
+   "n": 2,
+   "where": "U3-1-L10"
+  },
+  {
+   "id": "271b213a6c6f",
+   "role": "coach",
+   "tier": 2,
+   "text": "Write the report.",
+   "file": "audio/coach/271b213a6c6f.mp3",
+   "n": 1,
+   "where": "U3-1-L10"
+  },
+  {
+   "id": "18bde91d45dc",
+   "role": "coach",
+   "tier": 2,
+   "text": "The result was good.",
+   "file": "audio/coach/18bde91d45dc.mp3",
+   "n": 1,
+   "where": "U3-1-L10"
+  },
+  {
+   "id": "a3435de99d46",
+   "role": "coach",
+   "tier": 2,
+   "text": "We have a match on Friday.",
+   "file": "audio/coach/a3435de99d46.mp3",
    "n": 1,
    "where": "U3-1-L10"
   },
@@ -28711,21 +28873,39 @@
    "where": "U3-2-L01"
   },
   {
-   "id": "aa725b07b7dc",
+   "id": "704d1652ba11",
    "role": "pron",
    "tier": 1,
-   "text": "winger",
-   "file": "audio/pron/aa725b07b7dc.mp3",
+   "text": "right winger",
+   "file": "audio/pron/704d1652ba11.mp3",
    "n": 1,
    "where": "U3-2-L01"
   },
   {
-   "id": "d2780b4a28f9",
+   "id": "bb598ebad88d",
    "role": "coach",
    "tier": 2,
-   "text": "The winger goes wide.",
-   "file": "audio/coach/d2780b4a28f9.mp3",
-   "n": 2,
+   "text": "The right winger goes wide.",
+   "file": "audio/coach/bb598ebad88d.mp3",
+   "n": 1,
+   "where": "U3-2-L01"
+  },
+  {
+   "id": "1ef55a02830a",
+   "role": "pron",
+   "tier": 1,
+   "text": "left winger",
+   "file": "audio/pron/1ef55a02830a.mp3",
+   "n": 1,
+   "where": "U3-2-L01"
+  },
+  {
+   "id": "44f2f5425b96",
+   "role": "coach",
+   "tier": 2,
+   "text": "The left winger cuts inside.",
+   "file": "audio/coach/44f2f5425b96.mp3",
+   "n": 1,
    "where": "U3-2-L01"
   },
   {
@@ -28815,6 +28995,15 @@
    "tier": 2,
    "text": "The defensive midfielder covers the center. The striker finishes the attacks.",
    "file": "audio/coach/924dda65050e.mp3",
+   "n": 1,
+   "where": "U3-2-L01"
+  },
+  {
+   "id": "d2780b4a28f9",
+   "role": "coach",
+   "tier": 2,
+   "text": "The winger goes wide.",
+   "file": "audio/coach/d2780b4a28f9.mp3",
    "n": 1,
    "where": "U3-2-L01"
   },
@@ -31011,7 +31200,7 @@
    "tier": 2,
    "text": "Repeat the drill.",
    "file": "audio/coach/1514d3080dd1.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U3-3-L06"
   },
   {
@@ -31641,7 +31830,7 @@
    "tier": 2,
    "text": "We play extra time.",
    "file": "audio/coach/39cf13052db0.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-4-L01"
   },
   {
@@ -31911,15 +32100,6 @@
    "tier": 2,
    "text": "There was a foul near the box. The referee gave a free kick. Then we scored from a corner.",
    "file": "audio/coach/ec0ef0c6c0c5.mp3",
-   "n": 1,
-   "where": "U3-4-L02"
-  },
-  {
-   "id": "286803302734",
-   "role": "coach",
-   "tier": 2,
-   "text": "He scored a goal.",
-   "file": "audio/coach/286803302734.mp3",
    "n": 1,
    "where": "U3-4-L02"
   },
@@ -32464,6 +32644,15 @@
    "where": "U3-4-L06"
   },
   {
+   "id": "cdab97db162f",
+   "role": "coach",
+   "tier": 2,
+   "text": "Next week we play away.",
+   "file": "audio/coach/cdab97db162f.mp3",
+   "n": 3,
+   "where": "U3-4-L06"
+  },
+  {
    "id": "16214ee9135c",
    "role": "pron",
    "tier": 1,
@@ -32950,29 +33139,29 @@
    "where": "U3-4-L09"
   },
   {
-   "id": "c07bfc4e751e",
+   "id": "ed2399ee5d22",
    "role": "pron",
    "tier": 1,
-   "text": "coach said",
-   "file": "audio/pron/c07bfc4e751e.mp3",
+   "text": "clean sheet",
+   "file": "audio/pron/ed2399ee5d22.mp3",
    "n": 1,
    "where": "U3-4-L09"
   },
   {
-   "id": "d37750566da5",
+   "id": "3983d95bc4f2",
    "role": "coach",
    "tier": 2,
-   "text": "The coach said we were compact.",
-   "file": "audio/coach/d37750566da5.mp3",
+   "text": "We kept a clean sheet. The coach said we were compact.",
+   "file": "audio/coach/3983d95bc4f2.mp3",
    "n": 1,
    "where": "U3-4-L09"
   },
   {
-   "id": "7090a7bf3c94",
+   "id": "457d17b4d21c",
    "role": "coach",
    "tier": 2,
-   "text": "We won the project.",
-   "file": "audio/coach/7090a7bf3c94.mp3",
+   "text": "We won the contract.",
+   "file": "audio/coach/457d17b4d21c.mp3",
    "n": 1,
    "where": "U3-4-L09"
   },
@@ -33153,7 +33342,7 @@
    "tier": 2,
    "text": "Omar's progress is good.",
    "file": "audio/coach/5f781c7bcd51.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-5-L01"
   },
   {
@@ -34800,7 +34989,7 @@
    "tier": 2,
    "text": "Stop.",
    "file": "audio/coach/7a8564487788.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U3-6-L04"
   },
   {
@@ -34998,7 +35187,7 @@
    "tier": 2,
    "text": "Everyone in, please.",
    "file": "audio/coach/20f260ac152d.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U3-6-L06"
   },
   {
@@ -38701,11 +38890,11 @@
    "where": "U4-3-L01"
   },
   {
-   "id": "dcce2cbdf52c",
+   "id": "219f01b31e6f",
    "role": "coach",
    "tier": 2,
-   "text": "Session load is measured.",
-   "file": "audio/coach/dcce2cbdf52c.mp3",
+   "text": "Session load = RPE × minutes.",
+   "file": "audio/coach/219f01b31e6f.mp3",
    "n": 1,
    "where": "U4-3-L01"
   },
@@ -38868,15 +39057,6 @@
    "tier": 2,
    "text": "Rate the session from one to ten.",
    "file": "audio/coach/0f7358445acd.mp3",
-   "n": 1,
-   "where": "U4-3-L02"
-  },
-  {
-   "id": "c1908e0671dc",
-   "role": "coach",
-   "tier": 2,
-   "text": "Recovery takes two days.",
-   "file": "audio/coach/c1908e0671dc.mp3",
    "n": 1,
    "where": "U4-3-L02"
   },
@@ -39475,6 +39655,15 @@
    "where": "U4-3-L05"
   },
   {
+   "id": "559e0a5c55a7",
+   "role": "coach",
+   "tier": 2,
+   "text": "Saturday is match day.",
+   "file": "audio/coach/559e0a5c55a7.mp3",
+   "n": 3,
+   "where": "U4-3-L05"
+  },
+  {
    "id": "18278f03f479",
    "role": "coach",
    "tier": 2,
@@ -39997,11 +40186,11 @@
    "where": "U4-3-L08"
   },
   {
-   "id": "08a4b7b855a6",
+   "id": "6b1cfa238677",
    "role": "pitch",
    "tier": 2,
-   "text": "We test speed twice a month and the average sprint distance is eight hundred meters.",
-   "file": "audio/pitch/08a4b7b855a6.mp3",
+   "text": "We test speed twice a month: high-speed running is about seven hundred and fifty meters and sprint distance about two hundred meters.",
+   "file": "audio/pitch/6b1cfa238677.mp3",
    "n": 1,
    "where": "U4-3-L08"
   },
@@ -40015,11 +40204,11 @@
    "where": "U4-3-L08"
   },
   {
-   "id": "0c4e0c01ebdd",
+   "id": "a4f6c2a7fee9",
    "role": "coach",
    "tier": 2,
-   "text": "We test speed twice a month. The average sprint distance is eight hundred meters. The lecturer recommended more recovery. He warned about overload. We collect data every week.",
-   "file": "audio/coach/0c4e0c01ebdd.mp3",
+   "text": "We test speed twice a month. High-speed running is about seven hundred and fifty meters and sprint distance about two hundred meters. The lecturer recommended more recovery. He warned about overload. We collect data every week.",
+   "file": "audio/coach/a4f6c2a7fee9.mp3",
    "n": 1,
    "where": "U4-3-L08"
   },
@@ -40717,11 +40906,11 @@
    "where": "U4-4-L03"
   },
   {
-   "id": "ae0b78b65d9d",
+   "id": "9aa46e6e9f78",
    "role": "coach",
    "tier": 2,
-   "text": "Phase one is rest. Phase two is light work. Phase three is running and change of direction. Phase four is full training. Phase five is the match. Any setback means we stop.",
-   "file": "audio/coach/ae0b78b65d9d.mp3",
+   "text": "Phase one is rest. Phase two is light work. Phase three is running. Phase four is change of direction. Phase five is full training. Phase six is the match. Any setback means we stop.",
+   "file": "audio/coach/9aa46e6e9f78.mp3",
    "n": 1,
    "where": "U4-4-L03"
   },
@@ -43291,11 +43480,11 @@
    "where": "U4-6-L02"
   },
   {
-   "id": "60e2435780ec",
+   "id": "347e52d2fa44",
    "role": "coach",
    "tier": 2,
-   "text": "If we press, we win the ball.",
-   "file": "audio/coach/60e2435780ec.mp3",
+   "text": "If we press, we will win the ball.",
+   "file": "audio/coach/347e52d2fa44.mp3",
    "n": 1,
    "where": "U4-6-L02"
   },
@@ -48520,11 +48709,11 @@
    "where": "U5-3-L09"
   },
   {
-   "id": "a208e45c7f6d",
+   "id": "30b95287c9a7",
    "role": "coach",
    "tier": 2,
-   "text": "Our xG was 1.2 from nine shots. Our PPDA was 9.4, which means the press was late. We had 58 percent possession. We conceded from a corner. Therefore we will add set-piece sessions. We will measure the effect in four weeks.",
-   "file": "audio/coach/a208e45c7f6d.mp3",
+   "text": "Our xG was 1.2 from nine shots. Our PPDA was 9.4, which is close to the league average. We had 58 percent possession. We conceded from a corner. Therefore we will add set-piece sessions. We will measure the effect in four weeks.",
+   "file": "audio/coach/30b95287c9a7.mp3",
    "n": 1,
    "where": "U5-3-L09"
   },
@@ -48772,11 +48961,11 @@
    "where": "U5-4-L01"
   },
   {
-   "id": "ca93a0bf9e61",
+   "id": "b8a8ca81aa6a",
    "role": "coach",
    "tier": 2,
-   "text": "The license must be renewed.",
-   "file": "audio/coach/ca93a0bf9e61.mp3",
+   "text": "The license must be renewed every three years, with at least fifteen hours of further education.",
+   "file": "audio/coach/b8a8ca81aa6a.mp3",
    "n": 1,
    "where": "U5-4-L01"
   },
@@ -49236,7 +49425,7 @@
    "tier": 2,
    "text": "Yours faithfully, Mohamed Ali.",
    "file": "audio/coach/843d0c0a9111.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-4-L04"
   },
   {
@@ -49339,11 +49528,11 @@
    "where": "U5-4-L05"
   },
   {
-   "id": "c478f1b0b23e",
+   "id": "5a9f06775e4e",
    "role": "coach",
    "tier": 2,
-   "text": "Players may not play for two clubs.",
-   "file": "audio/coach/c478f1b0b23e.mp3",
+   "text": "A player may play official matches for two clubs.",
+   "file": "audio/coach/5a9f06775e4e.mp3",
    "n": 1,
    "where": "U5-4-L05"
   },
@@ -49807,20 +49996,11 @@
    "where": "U5-4-L08"
   },
   {
-   "id": "d891b792f00f",
+   "id": "a69b3f2fa95f",
    "role": "pron",
    "tier": 1,
-   "text": "kind regards",
-   "file": "audio/pron/d891b792f00f.mp3",
-   "n": 1,
-   "where": "U5-4-L08"
-  },
-  {
-   "id": "122414617d49",
-   "role": "coach",
-   "tier": 2,
-   "text": "Kind regards, Mohamed Ali.",
-   "file": "audio/coach/122414617d49.mp3",
+   "text": "yours faithfully",
+   "file": "audio/pron/a69b3f2fa95f.mp3",
    "n": 1,
    "where": "U5-4-L08"
   },
@@ -49933,11 +50113,11 @@
    "where": "U5-4-L09"
   },
   {
-   "id": "44c35951a8d4",
+   "id": "84d2e68e6ed8",
    "role": "coach",
    "tier": 2,
-   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may not play for two clubs. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali.",
-   "file": "audio/coach/44c35951a8d4.mp3",
+   "text": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. A player may be registered with three clubs but may play official matches for two. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali.",
+   "file": "audio/coach/84d2e68e6ed8.mp3",
    "n": 1,
    "where": "U5-4-L09"
   },
@@ -50491,11 +50671,11 @@
    "where": "U5-5-L04"
   },
   {
-   "id": "f442edc7d78c",
+   "id": "1bc1d4346f60",
    "role": "coach",
    "tier": 2,
-   "text": "His save percentage is 75.",
-   "file": "audio/coach/f442edc7d78c.mp3",
+   "text": "His save percentage is 67.",
+   "file": "audio/coach/1bc1d4346f60.mp3",
    "n": 1,
    "where": "U5-5-L04"
   },
@@ -51535,11 +51715,11 @@
    "where": "U5-6-L03"
   },
   {
-   "id": "fd17921f7f62",
+   "id": "088af8b0f9ac",
    "role": "coach",
    "tier": 2,
-   "text": "The chapter argues that coaching is about designing practices. Players learn by solving problems. The author gives two examples from youth football. The implication is fewer speeches and more game-related practice. I will apply this in two sessions this week.",
-   "file": "audio/coach/fd17921f7f62.mp3",
+   "text": "A typical coaching text argues that coaching is about designing practices. Players learn by solving problems. The author gives two examples from youth football. The implication is fewer speeches and more game-related practice. I will apply this in two sessions this week.",
+   "file": "audio/coach/088af8b0f9ac.mp3",
    "n": 1,
    "where": "U5-6-L03"
   },
@@ -52525,11 +52705,20 @@
    "where": "U0-1-L02"
   },
   {
-   "id": "3473f62eda09",
+   "id": "34082dbe5ebf",
    "role": "arabic",
    "tier": 2,
-   "text": "«ج» قبل e/i (زي giant)، و«ج مصرية» قبل a/o/u (زي goal). في الملعب هتسمع goal أكتر.",
-   "file": "audio/arabic/3473f62eda09.mp3",
+   "text": "/dʒ/ قبل e/i (زي giant)، و/g/ قبل a/o/u (زي goal). «الجيم المصرية»",
+   "file": "audio/arabic/34082dbe5ebf.mp3",
+   "n": 1,
+   "where": "U0-1-L02"
+  },
+  {
+   "id": "41526c534c37",
+   "role": "arabic",
+   "tier": 2,
+   "text": "/g/، فمتسمهاش «ج». في الملعب هتسمع goal أكتر.",
+   "file": "audio/arabic/41526c534c37.mp3",
    "n": 1,
    "where": "U0-1-L02"
   },
@@ -52804,11 +52993,11 @@
    "where": "U0-1-L06"
   },
   {
-   "id": "97fc6de8f5bc",
+   "id": "a10fb71d60ab",
    "role": "arabic",
    "tier": 2,
-   "text": "الحروف المتحركة (a e i o u) هي روح الكلمة. من غيرها الحروف سواكن ومش بتتقرأ.",
-   "file": "audio/arabic/97fc6de8f5bc.mp3",
+   "text": "الحروف المتحركة (a e i o u) هي روح الكلمة. من غيرها الكلمة مش بتتكوّن — كل مقطع لازم فيه حركة.",
+   "file": "audio/arabic/a10fb71d60ab.mp3",
    "n": 1,
    "where": "U0-1-L06"
   },
@@ -53173,11 +53362,11 @@
    "where": "U0-2-L03"
   },
   {
-   "id": "89dafd1d3801",
+   "id": "69d5bf825ad1",
    "role": "arabic",
    "tier": 2,
-   "text": "الكلمة الطويلة بتتقسّم مقاطع: coach (مقطع واحد)، train-ing (اتنين)، ses-si-on (تلاتة).",
-   "file": "audio/arabic/89dafd1d3801.mp3",
+   "text": "الكلمة الطويلة بتتقسّم مقاطع: coach (مقطع واحد)، train-ing (اتنين)، session (اتنين: ses-sion).",
+   "file": "audio/arabic/69d5bf825ad1.mp3",
    "n": 1,
    "where": "U0-2-L03"
   },
@@ -53371,11 +53560,20 @@
    "where": "U0-2-L06"
   },
   {
-   "id": "b52f58aeb428",
+   "id": "0023d51bf74d",
    "role": "arabic",
    "tier": 2,
-   "text": "خد بالك من thirteen (13) وthirty (30): الفرق في النبرة والنهاية.",
-   "file": "audio/arabic/b52f58aeb428.mp3",
+   "text": "خد بالك من thirteen (13)",
+   "file": "audio/arabic/0023d51bf74d.mp3",
+   "n": 1,
+   "where": "U0-2-L06"
+  },
+  {
+   "id": "26721c4056a6",
+   "role": "arabic",
+   "tier": 2,
+   "text": "النبرة على الآخر (thir-TEEN). والـ30 (thirty) نبرتها على الأول (THIR-ty)، وهتيجي في درس الأرقام 20–100.",
+   "file": "audio/arabic/26721c4056a6.mp3",
    "n": 1,
    "where": "U0-2-L06"
   },
@@ -56377,11 +56575,29 @@
    "where": "U1-4-L03"
   },
   {
-   "id": "91a507be5703",
+   "id": "ac2a65a61fcd",
    "role": "arabic",
    "tier": 2,
-   "text": "الفرق عن الماضي: my team (بتاعي) ≠ our team (بتاعنا).",
-   "file": "audio/arabic/91a507be5703.mp3",
+   "text": "الفرق بين my وour: my team",
+   "file": "audio/arabic/ac2a65a61fcd.mp3",
+   "n": 1,
+   "where": "U1-4-L03"
+  },
+  {
+   "id": "667704a981c4",
+   "role": "arabic",
+   "tier": 2,
+   "text": "فريقي، our team",
+   "file": "audio/arabic/667704a981c4.mp3",
+   "n": 1,
+   "where": "U1-4-L03"
+  },
+  {
+   "id": "a9cfa6a453d3",
+   "role": "arabic",
+   "tier": 2,
+   "text": "فريقنا (أنا + غيري).",
+   "file": "audio/arabic/a9cfa6a453d3.mp3",
    "n": 1,
    "where": "U1-4-L03"
   },
@@ -57349,11 +57565,11 @@
    "where": "U2-1-L01"
   },
   {
-   "id": "76f67fed7825",
+   "id": "825567d29b06",
    "role": "arabic",
    "tier": 2,
-   "text": "دي القاعدة اللي هتستخدمها في 70% من كلامك اليومي.",
-   "file": "audio/arabic/76f67fed7825.mp3",
+   "text": "دي القاعدة اللي هتستخدمها في أغلب كلامك اليومي.",
+   "file": "audio/arabic/825567d29b06.mp3",
    "n": 1,
    "where": "U2-1-L01"
   },
@@ -58015,11 +58231,11 @@
    "where": "U2-2-L03"
   },
   {
-   "id": "b6c05e7bb202",
+   "id": "5acf2efa6ac0",
    "role": "arabic",
    "tier": 2,
-   "text": "التجهيز المنظم بيوفر 10 دقايق من كل حصة.",
-   "file": "audio/arabic/b6c05e7bb202.mp3",
+   "text": "التجهيز المنظم بيوفر وقت في كل حصة.",
+   "file": "audio/arabic/5acf2efa6ac0.mp3",
    "n": 1,
    "where": "U2-2-L03"
   },
@@ -58501,11 +58717,11 @@
    "where": "U2-3-L03"
   },
   {
-   "id": "4ebd994c409f",
+   "id": "7d9e46532d6b",
    "role": "arabic",
    "tier": 2,
-   "text": "يعمل حركة تمثيلية",
-   "file": "audio/arabic/4ebd994c409f.mp3",
+   "text": "حركة تمثيلية (اسم)",
+   "file": "audio/arabic/7d9e46532d6b.mp3",
    "n": 1,
    "where": "U2-3-L03"
   },
@@ -59563,11 +59779,20 @@
    "where": "U2-5-L05"
   },
   {
-   "id": "da6e0e4384af",
+   "id": "abe02212a9cf",
    "role": "arabic",
    "tier": 2,
-   "text": "كلمات: won, lost, drew, scored, injured.",
-   "file": "audio/arabic/da6e0e4384af.mp3",
+   "text": "كلمات: won, lost, drew, scored, injured",
+   "file": "audio/arabic/abe02212a9cf.mp3",
+   "n": 1,
+   "where": "U2-5-L05"
+  },
+  {
+   "id": "1c8c6cda26dc",
+   "role": "arabic",
+   "tier": 2,
+   "text": "دي صيغة الماضي البسيط، وهتتشرح كاملة في أول وحدة A2 (U3-1). هنا بتتعلمها ككلمة تقراها في نشرة أخبار.",
+   "file": "audio/arabic/1c8c6cda26dc.mp3",
    "n": 1,
    "where": "U2-5-L05"
   },
@@ -59842,11 +60067,11 @@
    "where": "U3-1-L01"
   },
   {
-   "id": "b435bae61e0a",
+   "id": "2cf61f412a7a",
    "role": "arabic",
    "tier": 2,
-   "text": "دي أهم قاعدة نطق في الماضي — لو غلطت فيها، اللاعب مش هيفهم الزمن.",
-   "file": "audio/arabic/b435bae61e0a.mp3",
+   "text": "دي قاعدة نطق مهمة في الماضي — لو غلطت فيها، الكلمة تبقى غريبة على ودنه.",
+   "file": "audio/arabic/2cf61f412a7a.mp3",
    "n": 1,
    "where": "U3-1-L01"
   },
@@ -59860,11 +60085,11 @@
    "where": "U3-1-L01"
   },
   {
-   "id": "0aaefed3421d",
+   "id": "9f958718189d",
    "role": "arabic",
    "tier": 2,
-   "text": "تحفظ 30 فعل شاذ في الماضي وتستخدمهم في الحكي.",
-   "file": "audio/arabic/0aaefed3421d.mp3",
+   "text": "تحفظ 12 فعل شاذ أساسي في الماضي وتستخدمهم في الحكي.",
+   "file": "audio/arabic/9f958718189d.mp3",
    "n": 1,
    "where": "U3-1-L02"
   },
@@ -62731,11 +62956,11 @@
    "where": "U3-6-L09"
   },
   {
-   "id": "99a34d7420a8",
+   "id": "071dd7582163",
    "role": "arabic",
    "tier": 2,
-   "text": "لو عرفت 70%، انت جاهز لـB1.",
-   "file": "audio/arabic/99a34d7420a8.mp3",
+   "text": "لو عدّيت الاختبار، تبقى جاهز لـB1.",
+   "file": "audio/arabic/071dd7582163.mp3",
    "n": 1,
    "where": "U3-6-L09"
   },
@@ -63073,11 +63298,11 @@
    "where": "U4-1-L06"
   },
   {
-   "id": "1a4509b4e523",
+   "id": "38605cb65f4c",
    "role": "arabic",
    "tier": 2,
-   "text": "النص: Modern pressing is not about running more. It is about running together. A compact block of eight players can win the ball in six seconds if the first press is correct.",
-   "file": "audio/arabic/1a4509b4e523.mp3",
+   "text": "النص: Modern pressing is not about running more. It is about running together. Many coaches aim to win the ball back within five to six seconds if the first press is correct.",
+   "file": "audio/arabic/38605cb65f4c.mp3",
    "n": 1,
    "where": "U4-1-L06"
   },
@@ -63181,11 +63406,11 @@
    "where": "U4-1-L08"
   },
   {
-   "id": "f29d7027f9fc",
+   "id": "6f400862b864",
    "role": "arabic",
    "tier": 2,
-   "text": "محتاجة نبرة محترمة وواضحة.",
-   "file": "audio/arabic/f29d7027f9fc.mp3",
+   "text": "محتاج نبرة محترمة وواضحة.",
+   "file": "audio/arabic/6f400862b864.mp3",
    "n": 1,
    "where": "U4-1-L08"
   },
@@ -63928,11 +64153,47 @@
    "where": "U4-3-L02"
   },
   {
-   "id": "1daf149415b9",
+   "id": "b6cda0be2f95",
    "role": "arabic",
    "tier": 2,
-   "text": "معدل الجهد المتصور من 1 لـ10. اللاعب بيقيّم صعوبة الحصة.",
-   "file": "audio/arabic/1daf149415b9.mp3",
+   "text": "معدل الجهد المتصور من 0 لـ10 (0",
+   "file": "audio/arabic/b6cda0be2f95.mp3",
+   "n": 1,
+   "where": "U4-3-L02"
+  },
+  {
+   "id": "19115827188d",
+   "role": "arabic",
+   "tier": 2,
+   "text": "مفيش مجهود، 5",
+   "file": "audio/arabic/19115827188d.mp3",
+   "n": 1,
+   "where": "U4-3-L02"
+  },
+  {
+   "id": "6cb38a4d6102",
+   "role": "arabic",
+   "tier": 2,
+   "text": "قوي، 10",
+   "file": "audio/arabic/6cb38a4d6102.mp3",
+   "n": 1,
+   "where": "U4-3-L02"
+  },
+  {
+   "id": "541839cb07b1",
+   "role": "arabic",
+   "tier": 2,
+   "text": "أقصى مجهود). حمل الحصة (sRPE)",
+   "file": "audio/arabic/541839cb07b1.mp3",
+   "n": 1,
+   "where": "U4-3-L02"
+  },
+  {
+   "id": "c719a22dffdb",
+   "role": "arabic",
+   "tier": 2,
+   "text": "RPE × عدد دقايق الحصة.",
+   "file": "audio/arabic/c719a22dffdb.mp3",
    "n": 1,
    "where": "U4-3-L02"
   },
@@ -64351,11 +64612,11 @@
    "where": "U4-3-L08"
   },
   {
-   "id": "b08dce028e6e",
+   "id": "d7754125cf22",
    "role": "arabic",
    "tier": 2,
-   "text": "هتسمع: We test speed twice a month. The average sprint distance is eight hundred meters.",
-   "file": "audio/arabic/b08dce028e6e.mp3",
+   "text": "هتسمع: We test speed twice a month. The average high-speed running distance is about seven hundred and fifty meters, and the sprint distance is about two hundred meters.",
+   "file": "audio/arabic/d7754125cf22.mp3",
    "n": 1,
    "where": "U4-3-L08"
   },
@@ -64603,11 +64864,11 @@
    "where": "U4-4-L03"
   },
   {
-   "id": "f9f2b19d3584",
+   "id": "f419c4042995",
    "role": "arabic",
    "tier": 2,
-   "text": "المراحل: rest → light work → running → change of direction → full training → match.",
-   "file": "audio/arabic/f9f2b19d3584.mp3",
+   "text": "المراحل ستة: rest → light work → running → change of direction → full training → match (كل مرحلة بتبدأ لما اللي قبلها يخلص من غير ألم).",
+   "file": "audio/arabic/f419c4042995.mp3",
    "n": 1,
    "where": "U4-4-L03"
   },
@@ -66970,11 +67231,11 @@
    "where": "U5-3-L01"
   },
   {
-   "id": "1c2d41ad271a",
+   "id": "064f08ef6e23",
    "role": "arabic",
    "tier": 2,
-   "text": "تمريرات الخصم قبل التدخل",
-   "file": "audio/arabic/1c2d41ad271a.mp3",
+   "text": "تمريرات الخصم ÷ الأفعال الدفاعية في منطقة الضغط (كل ما يقل، الضغط أعلى)",
+   "file": "audio/arabic/064f08ef6e23.mp3",
    "n": 1,
    "where": "U5-3-L01"
   },
@@ -68734,11 +68995,11 @@
    "where": "U5-6-L06"
   },
   {
-   "id": "a16d43907af4",
+   "id": "2c99c5c328cf",
    "role": "arabic",
    "tier": 2,
-   "text": "الحزمة: CV صفحة + cover letter 200 كلمة.",
-   "file": "audio/arabic/a16d43907af4.mp3",
+   "text": "الحزمة: CV صفحة + cover letter قصير (6 سطور).",
+   "file": "audio/arabic/2c99c5c328cf.mp3",
    "n": 1,
    "where": "U5-6-L06"
   },
@@ -90370,5 +90631,5 @@
    "where": "listen:U5-6-L04"
   }
  ],
- "generated": 430
+ "generated": 459
 }

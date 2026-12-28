@@ -1,20 +1,20 @@
 {
- "checked_at": "2026-12-28T08:55:36.119Z",
+ "checked_at": "2026-12-28T09:00:54.092Z",
  "site": "https://dar-el-ishara.github.io/midmar-coach-english",
  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v1",
- "checked": 383,
- "ok": 383,
- "failed": 0,
+ "checked": 475,
+ "ok": 474,
+ "failed": 1,
  "by_role": {
-  "pron": {
-   "ok": 1,
-   "bad": 0
-  },
   "coach": {
-   "ok": 360,
+   "ok": 449,
    "bad": 0
   },
   "arabic": {
+   "ok": 1,
+   "bad": 0
+  },
+  "pron": {
    "ok": 1,
    "bad": 0
   },
@@ -23,9 +23,19 @@
    "bad": 0
   },
   "listening": {
-   "ok": 13,
-   "bad": 0
+   "ok": 15,
+   "bad": 1
   }
  },
- "failures": []
+ "failures": [
+  {
+   "key": "listen|U5-1-L07",
+   "remote": "U5-1-L07.mp3",
+   "status": 404,
+   "type": "text/html; charset=utf-8",
+   "bytes": 9379,
+   "html": true,
+   "error": null
+  }
+ ]
 }
