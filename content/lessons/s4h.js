@@ -73,7 +73,7 @@ module.exports = [
     explain: ["القراءة: مقال تدريبي · الاستماع: تقرير طبي · الكتابة: تقرير أسبوعي · الكلام: شرح خطة.",
       "المعيار: 70% يعني جاهز للتكميل.",
       "الاختبار قياس مش حكم."],
-    words: mk([["mid-test", "اختبار نصفي", "ميد تيست", "A B1 mid-test.", "اختبار نصفي B1"], ["reading", "قراءة", "ريدينج", "Reading section.", "قسم القراءة"],
+    words: mk([["unit test", "اختبار وحدة", "يونِت تيست", "A unit test.", "اختبار وحدة"], ["reading", "قراءة", "ريدينج", "Reading section.", "قسم القراءة"],
       ["listening", "استماع", "ليسِنينج", "Listening section.", "قسم الاستماع"], ["writing", "كتابة", "رايتينج", "Writing section.", "قسم الكتابة"],
       ["speaking", "كلام", "سپيكينج", "Speaking section.", "قسم الكلام"], ["score", "درجة", "سكور", "Your score is seventy percent.", "درجتك سبعين في المية"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "My score is seventy percent.", a: "درجتي سبعين في المية." }, { e: "I need more listening practice.", a: "محتاج ممارسة استماع أكتر." }] },

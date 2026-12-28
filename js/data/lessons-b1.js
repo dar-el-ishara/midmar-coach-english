@@ -866,7 +866,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تستخدم المبني للمجهول في التقارير.",
   "minutes": 26,
   "explain": [
-   "الصيغة: be + التصريف التالت. مثال: The session was cancelled.",
+   "الصيغة: be + التصريف التالت. مثال: The session was cancelled. وفي B1 كمان: present perfect passive = has/have been + التصريف التالت (The report has been sent.)، وmodal passive = must/can + be + التصريف التالت (The session must be cancelled.)، والمستقبل will be + التصريف التالت (The match will be played on Friday.)",
    "بنستخدمه لما الفاعل مش مهم أو مش معروف.",
    "شائع جدًا في التقارير الرسمية."
   ],
@@ -1454,7 +1454,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "The key point is compactness.",
-     "a": "النقطة المفتاحية التقارب"
+     "a": "النقطة المفتاحية التراص"
     },
     "pitch": ""
    },
@@ -2310,7 +2310,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "The main idea is compactness.",
-     "a": "الفكرة الرئيسية التقارب"
+     "a": "الفكرة الرئيسية التراص"
     },
     "pitch": ""
    },
@@ -2505,7 +2505,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "altExamples": [
    {
     "e": "The main idea is compactness.",
-    "a": "الفكرة الرئيسية التقارب."
+    "a": "الفكرة الرئيسية التراص."
    }
   ]
  },
@@ -7884,7 +7884,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "say",
     "prompt": "لخص المحاضرة في 40 ثانية",
-    "model": "We test speed twice a month. The average sprint distance is eight hundred meters. The main recommendation is more recovery."
+    "model": "We test speed twice a month. Sprint distance is about two hundred meters. The main recommendation is more recovery."
    }
   ],
   "drills": [
@@ -11143,14 +11143,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "words": [
    {
-    "en": "mid-test",
-    "ar": "اختبار نصفي",
-    "pron": "ميد تيست",
+    "en": "unit test",
+    "ar": "اختبار وحدة",
+    "pron": "يونِت تيست",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "A B1 mid-test.",
-     "a": "اختبار نصفي B1"
+     "e": "A unit test.",
+     "a": "اختبار وحدة"
     },
     "pitch": ""
    },
@@ -11259,22 +11259,22 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «mid-test»؟",
+    "q": "إيه معنى «unit test»؟",
     "options": [
      "قراءة",
-     "اختبار نصفي",
+     "اختبار وحدة",
      "استماع",
      "كتابة"
     ],
     "answer": 1,
-    "why": "mid-test = اختبار نصفي"
+    "why": "unit test = اختبار وحدة"
    },
    {
     "dim": "word",
     "type": "mcq",
     "q": "عايز تقول «قراءة» — أنهي كلمة إنجليزية؟",
     "options": [
-     "mid-test",
+     "unit test",
      "listening",
      "reading",
      "writing"
@@ -11318,7 +11318,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "إنت في التمرين وعايز تستخدم «استماع» — أنهي جملة تقولها؟",
     "options": [
      "Listening section.",
-     "A B1 mid-test.",
+     "A unit test.",
      "Reading section.",
      "Writing section."
     ],
@@ -11351,8 +11351,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "review": {
    "cards": [
     {
-     "front": "mid-test",
-     "back": "اختبار نصفي"
+     "front": "unit test",
+     "back": "اختبار وحدة"
     },
     {
      "front": "reading",
@@ -12096,7 +12096,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب سي في مختصر 6 سطور",
-    "model": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organized weekly sessions. Qualifications: CAF level one. Skills: session planning, analysis, English. Languages: Arabic, English. References available."
+    "model": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organized weekly sessions. Qualifications: CAF C license. Skills: session planning, analysis, English. Languages: Arabic, English. References available."
    },
    {
     "type": "say",
@@ -13122,7 +13122,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "My club is my sponsor.",
-     "a": "النادي هو الممول"
+     "a": "الالنادي هو الممول"
     },
     "pitch": ""
    },
@@ -13207,7 +13207,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "items": [
     {
      "e": "I am going to a coaching course for three weeks; my club is my sponsor.",
-     "a": "بروح دورة تدريبية تلات أسابيع؛ النادي هو الممول."
+     "a": "بروح دورة تدريبية تلات أسابيع؛ الالنادي هو الممول."
     },
     {
      "e": "I have a return ticket and my appointment letter.",
@@ -13277,7 +13277,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "المدرب قال: «Here are my documents.» — إيه معناها؟",
     "options": [
-     "بروح دورة تدريبية تلات أسابيع؛ النادي هو الممول.",
+     "بروح دورة تدريبية تلات أسابيع؛ الالنادي هو الممول.",
      "سبب الزيارة إيه؟",
      "هقعد تلات أسابيع.",
      "دي مستنداتي."
@@ -13763,7 +13763,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب سي في صفحة واحدة (6 سطور)",
-    "model": "Mohamed Ali, football coach, Cairo. Profile: youth coach with four years of experience and strong session planning. Experience: responsible for two under-14 teams; coached 120 sessions per year. Qualifications: CAF level one, first aid. Skills: analysis, English, Excel. Languages: Arabic, English. Available from July."
+    "model": "Mohamed Ali, football coach, Cairo. Profile: youth coach with four years of experience and strong session planning. Experience: responsible for two under-14 teams; coached 120 sessions per year. Qualifications: CAF C license, first aid. Skills: analysis, English, Excel. Languages: Arabic, English. Available from July."
    },
    {
     "type": "say",
@@ -14611,12 +14611,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 6 جمل بستة تراكيب",
-    "model": "I have worked here for two years. I worked there last year. I will work on Friday. The session was cancelled. We must stay compact. If we press, we win the ball."
+    "model": "I have worked here for two years. I worked there last year. I will work on Friday. The session was cancelled. We must stay compact. If we press, we will win the ball."
    },
    {
     "type": "say",
     "prompt": "قول الجمل بصوت عالي",
-    "model": "I have worked here for two years. The session was cancelled. If we press, we win the ball."
+    "model": "I have worked here for two years. The session was cancelled. If we press, we will win the ball."
    }
   ],
   "drills": [

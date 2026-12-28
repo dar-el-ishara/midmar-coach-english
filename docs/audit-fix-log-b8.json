@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "e": "FACT-03",
+   "f": "content/lessons/s5g.js",
+   "count": 2,
+   "status": "applied"
+  },
+  {
+   "e": "PRON-01",
+   "f": "content/lessons/s5e.js",
+   "count": 1,
+   "status": "applied"
+  },
+  {
+   "e": "DEPTH-03",
+   "f": "content/lessons/s4a.js",
+   "status": "applied"
+  },
+  {
+   "e": "SRC-01b",
+   "f": "content/lessons/s5k.js",
+   "count": 1,
+   "status": "applied"
+  }
+ ]
+}

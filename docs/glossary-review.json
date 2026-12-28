@@ -1,0 +1,127 @@
+{
+ "summary": {
+  "total": 1847,
+  "withIpa": 1838,
+  "withoutIpa": 9,
+  "withPos": 1847,
+  "withExample": 1847,
+  "confusablePairs": 0,
+  "fixesApplied": 3,
+  "domainsUnchanged": true
+ },
+ "issues": {
+  "latinInAr": [
+   "A",
+   "a coach",
+   "B",
+   "began",
+   "C",
+   "D",
+   "drew",
+   "E",
+   "F",
+   "G",
+   "gone",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "occasionally",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "started",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "latinInPron": [],
+  "emptyPron": [],
+  "emptyPos": [],
+  "noIpa": [
+   {
+    "en": "ACL Injury",
+    "ar": "إصابة الرباط الصليبي",
+    "pron": "إيه سي إل إنجيري"
+   },
+   {
+    "en": "Adductors",
+    "ar": "العضلات الضامة",
+    "pron": "أداكترز"
+   },
+   {
+    "en": "futsal ball",
+    "ar": "كورة صالة",
+    "pron": "فوتسال بول"
+   },
+   {
+    "en": "Glutes",
+    "ar": "عضلات المؤخرة",
+    "pron": "جلوتس"
+   },
+   {
+    "en": "Periodization",
+    "ar": "التخطيط الدوري",
+    "pron": "بيريودايزيشن"
+   },
+   {
+    "en": "Plyometrics",
+    "ar": "التمارين البليومترية",
+    "pron": "بلايومتريكس"
+   },
+   {
+    "en": "PPDA",
+    "ar": "تمريرات قبل التدخل",
+    "pron": "پي پي دي إي"
+   },
+   {
+    "en": "RPE",
+    "ar": "مقياس الجهد",
+    "pron": "آر پي إي"
+   },
+   {
+    "en": "Zonal Marking",
+    "ar": "الدفاع المنطقة",
+    "pron": "زونال ماركينج"
+   }
+  ],
+  "noExample": [],
+  "noLife": []
+ },
+ "confusions": [],
+ "log": [
+  {
+   "id": "organisation",
+   "en": "organisation",
+   "field": "en",
+   "before": "organisation",
+   "after": "organization",
+   "why": "British → American (القرار ١: الأساس أمريكي)"
+  },
+  {
+   "id": "organisation",
+   "en": "organization",
+   "field": "ex_life",
+   "before": "Organisation: two lines.",
+   "after": "organization: two lines.",
+   "why": "British → American (القرار ١: الأساس أمريكي)"
+  },
+  {
+   "id": "organisation",
+   "en": "organization",
+   "field": "ex_pitch",
+   "before": "Organisation: two lines.",
+   "after": "organization: two lines.",
+   "why": "British → American (القرار ١: الأساس أمريكي)"
+  }
+ ]
+}

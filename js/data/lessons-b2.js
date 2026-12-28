@@ -5646,8 +5646,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "possession",
-    "ar": "حيازة",
-    "pron": "پوزيشن",
+    "ar": "الحيازة",
+    "pron": "پوزِشِن",
     "pos": "اسم",
     "ipa": "",
     "ex": {
@@ -5742,7 +5742,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "تمريرات الخصم لكل فعل دفاعي (مقياس الضغط)",
      "الأهداف المتوقعة",
      "تمريرات متقدمة",
-     "حيازة"
+     "الحيازة"
     ],
     "answer": 1,
     "why": "expected goals (xG) = الأهداف المتوقعة"
@@ -5838,7 +5838,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "possession",
-     "back": "حيازة"
+     "back": "الحيازة"
     },
     {
      "front": "metric",
@@ -6247,7 +6247,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "items": [
     {
      "e": "At the start of the clip he is in the left half-space.",
-     "a": "في بداية المقطع هو في نصف المساحة الشمال."
+     "a": "في بداية المقطع هو في القناة النصفية الشمال."
     },
     {
      "e": "When the ball travels, he steps up too early; the outcome was a chance for them.",
@@ -6314,7 +6314,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "المدرب قال: «At the start of the clip…» — إيه معناها؟",
     "options": [
-     "في بداية المقطع هو في نصف المساحة الشمال.",
+     "في بداية المقطع هو في القناة النصفية الشمال.",
      "لما الكورة بتتحرك بيطلع بدري أوي؛ والنتيجة كانت فرصة ليهم.",
      "النتيجة كانت كويسة.",
      "في بداية المقطع…"
@@ -6340,7 +6340,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "half-space =؟",
     "options": [
-     "نصف المساحة",
+     "القناة النصفية",
      "خط التماس",
      "المنطقة"
     ],
@@ -9554,12 +9554,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "استخرج 4 التزامات من اللائحة",
-    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may not play for two clubs in the same season. Each club is required to register its academy. The penalty is a fine."
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may play official matches for two clubs in the same season. Each club is required to register its academy. The penalty is a fine."
    },
    {
     "type": "say",
     "prompt": "لخص الالتزامات",
-    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a license and players may not play for two clubs."
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a license and players may play official matches for two clubs."
    }
   ],
   "drills": [
@@ -9760,7 +9760,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "The club is my sponsor.",
-     "a": "النادي هو الممول"
+     "a": "الالنادي هو الممول"
     },
     "pitch": ""
    },
@@ -9821,7 +9821,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "items": [
     {
      "e": "I applied for a work permit and the club is my sponsor.",
-     "a": "قدمت على تصريح عمل والنادي هو الممول."
+     "a": "قدمت على تصريح عمل والالنادي هو الممول."
     },
     {
      "e": "The application is being processed; I have a biometrics appointment next week.",
@@ -9884,15 +9884,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «The club is my sponsor.» — إيه معناها؟",
+    "q": "المدرب قال: «I have an appointment on Monday.» — إيه معناها؟",
     "options": [
-     "قدمت على تصريح عمل والنادي هو الممول.",
+     "قدمت على تصريح عمل والالنادي هو الممول.",
      "الطلب قيد المعالجة؛ عندي موعد بصمات الأسبوع الجاي.",
-     "عندي موعد الاتنين.",
-     "النادي هو الممول."
+     "الالنادي هو الممول.",
+     "عندي موعد الاتنين."
     ],
     "answer": 3,
-    "why": "الجملة معناها: النادي هو الممول."
+    "why": "الجملة معناها: عندي موعد الاتنين."
    },
    {
     "dim": "pitch",
@@ -9980,7 +9980,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "altExamples": [
    {
     "e": "The club is my sponsor.",
-    "a": "النادي هو الممول."
+    "a": "الالنادي هو الممول."
    }
   ]
  },
@@ -10363,7 +10363,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب طلب رسمي 6 سطور",
-    "model": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club license. We would appreciate a reply before 15 March. Kind regards, Mohamed Ali."
+    "model": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club license. We would appreciate a reply before 15 March. Yours faithfully, Mohamed Ali."
    },
    {
     "type": "say",
@@ -10631,7 +10631,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 4 التزامات + طلب رسمي",
-    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. A player may be registered with three clubs but may play official matches for two. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali."
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. A player may be registered with three clubs but may play official matches for two. Each club is required to register its academy. We kindly request permission to register two players. Yours faithfully, Mohamed Ali."
    },
    {
     "type": "say",
@@ -10905,7 +10905,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب طلب رسمي (اختبار الكتابة)",
-    "model": "To: The Licensing Department. Subject: request for a coaching license renewal. Dear Sir or Madam, I kindly request the renewal of my coaching license. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Kind regards, Mohamed Ali."
+    "model": "To: The Licensing Department. Subject: request for a coaching license renewal. Dear Sir or Madam, I kindly request the renewal of my coaching license. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Yours faithfully, Mohamed Ali."
    },
    {
     "type": "say",
@@ -13779,13 +13779,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "words": [
    {
     "en": "compactness",
-    "ar": "التقارب",
+    "ar": "التراص",
     "pron": "كومپاكتمس",
     "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Compactness wins second balls.",
-     "a": "التقارب بيكسب الكور التانية"
+     "a": "التراص بيكسب الكور التانية"
     },
     "pitch": ""
    },
@@ -13894,7 +13894,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "items": [
     {
      "e": "Compactness and progressive passes decide the game.",
-     "a": "التقارب والتمريرات المتقدمة بيحددوا الماتش."
+     "a": "التراص والتمريرات المتقدمة بيحددوا الماتش."
     },
     {
      "e": "Our xG was 1.8 and our pressing was consistent.",
@@ -13921,12 +13921,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "إيه معنى «compactness»؟",
     "options": [
      "حماية",
-     "التقارب",
+     "التراص",
      "الأهداف المتوقعة",
      "تقييم أداء"
     ],
     "answer": 1,
-    "why": "compactness = التقارب"
+    "why": "compactness = التراص"
    },
    {
     "dim": "word",
@@ -13955,7 +13955,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "and"
     ],
     "answer": "Compactness and progressive passes decide the game.",
-    "ar": "التقارب والتمريرات المتقدمة بيحددوا الماتش."
+    "ar": "التراص والتمريرات المتقدمة بيحددوا الماتش."
    },
    {
     "dim": "conversation",
@@ -14010,7 +14010,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "cards": [
     {
      "front": "compactness",
-     "back": "التقارب"
+     "back": "التراص"
     },
     {
      "front": "safeguarding",
@@ -14462,7 +14462,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "say",
     "prompt": "لخص الفصل في 40 ثانية",
-    "model": "The chapter argues that players learn by solving problems. The implication is to design practices, not speeches."
+    "model": "A typical coaching text argues that players learn by solving problems. The implication is to design practices, not speeches."
    }
   ],
   "drills": [
@@ -15254,7 +15254,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب cover letter 6 سطور",
-    "model": "Dear Sir or Madam, I am applying for the youth coach role at your academy. I have five years of relevant experience with under-14 and under-16 teams. My strength is session planning and analysis. I highlight two results: promotion in 2025 and a new session library. I attach my CV and I would welcome an interview. Kind regards, Mohamed Ali."
+    "model": "Dear Sir or Madam, I am applying for the youth coach role at your academy. I have five years of relevant experience with under-14 and under-16 teams. My strength is session planning and analysis. I highlight two results: promotion in 2025 and a new session library. I attach my CV and I would welcome an interview. Yours faithfully, Mohamed Ali."
    },
    {
     "type": "say",

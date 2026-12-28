@@ -57,7 +57,7 @@ module.exports = [
 
   V({ id: "U4-1-L04", titleEn: "Passive voice", minutes: 26, prev: ["U4-1-L03"],
     goal: "تستخدم المبني للمجهول في التقارير.",
-    explain: ["الصيغة: be + التصريف التالت. مثال: The session was cancelled.",
+    explain: ["الصيغة: be + التصريف التالت. مثال: The session was cancelled. وفي B1 كمان: present perfect passive = has/have been + التصريف التالت (The report has been sent.)، وmodal passive = must/can + be + التصريف التالت (The session must be cancelled.)، والمستقبل will be + التصريف التالت (The match will be played on Friday.)",
       "بنستخدمه لما الفاعل مش مهم أو مش معروف.",
       "شائع جدًا في التقارير الرسمية."],
     words: mk([["was cancelled", "اتلغى", "واز كانسِلد", "The session was cancelled.", "الحصة اتلغت"], ["was postponed", "اتأجل", "واز پوستپوند", "The match was postponed.", "الماتش اتأجل"],
