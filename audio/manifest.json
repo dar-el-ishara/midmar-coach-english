@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T08:05:23.097Z",
+ "generated_at": "2026-12-28T08:05:42.338Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -53,9 +53,9 @@
    "ar": "الشرح بالعربي",
    "voice": "Sadachbia",
    "lang": "ar-EG",
-   "rate": 0.95,
-   "note": "الشرح المصري",
-   "instructions": "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, everyday words, at about 110 words per minute with a short pause between sentences."
+   "rate": 1,
+   "note": "الشرح المصري — بسرعة عادية",
+   "instructions": "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, everyday words at a normal everyday speaking pace. Do not slow down."
   }
  },
  "tiers": {

@@ -40,9 +40,10 @@ const ROLES = {
     instructions: "American English. Precise pronunciation model for a beginner: clear and slow, about 110 words per minute. Do not add a vowel at the end of the word and do not swallow the last sound."
   },
   arabic: {
-    ar: "الشرح بالعربي", voice: "Sadachbia", lang: "ar-EG", rate: 0.95,
-    note: "الشرح المصري",
-    instructions: "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, everyday words, at about 110 words per minute with a short pause between sentences."
+    /* ٢٨/١٢: العربي بسرعة عادية — مش بطيء (قرار محمد) */
+    ar: "الشرح بالعربي", voice: "Sadachbia", lang: "ar-EG", rate: 1.0,
+    note: "الشرح المصري — بسرعة عادية",
+    instructions: "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, everyday words at a normal everyday speaking pace. Do not slow down."
   }
 };
 
