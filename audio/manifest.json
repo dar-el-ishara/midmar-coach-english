@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T10:14:04.215Z",
+ "generated_at": "2026-12-28T10:16:34.538Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -1662,7 +1662,7 @@
    "tier": 2,
    "text": "Run to the cone.",
    "file": "audio/coach/2331119aa70c.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U0-1-L08"
   },
   {
@@ -2364,7 +2364,7 @@
    "tier": 2,
    "text": "Today is Sunday.",
    "file": "audio/coach/595db5828306.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U0-2-L01"
   },
   {
@@ -2616,7 +2616,7 @@
    "tier": 2,
    "text": "The session is 60 minutes.",
    "file": "audio/coach/b3f63a8df461.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-2-L03"
   },
   {
@@ -3660,7 +3660,7 @@
    "tier": 2,
    "text": "The bib is yellow.",
    "file": "audio/coach/1ebaed0c56c6.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-2-L07"
   },
   {
@@ -4029,7 +4029,7 @@
    "tier": 2,
    "text": "Look at the ball.",
    "file": "audio/coach/13550b0cc567.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-2-L08"
   },
   {
@@ -4263,7 +4263,7 @@
    "tier": 2,
    "text": "Let's do a review.",
    "file": "audio/coach/702d82fe8224.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-2-L10"
   },
   {
@@ -4344,7 +4344,7 @@
    "tier": 2,
    "text": "It is a small mistake.",
    "file": "audio/coach/c74fa786c335.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-2-L10"
   },
   {
@@ -7098,7 +7098,7 @@
    "tier": 2,
    "text": "Agility training is twice a week.",
    "file": "audio/coach/bbb3684deab7.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U0-4-L01"
   },
   {
@@ -7413,7 +7413,7 @@
    "tier": 2,
    "text": "Good progress today.",
    "file": "audio/coach/4df470837d71.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U0-4-L01"
   },
   {
@@ -8916,7 +8916,7 @@
    "tier": 2,
    "text": "Breakfast at seven.",
    "file": "audio/coach/c607cfa5f215.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U0-4-L05"
   },
   {
@@ -11751,7 +11751,7 @@
    "tier": 2,
    "text": "His left foot needs work.",
    "file": "audio/coach/ad9956216485.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U1-1-L09"
   },
   {
@@ -12111,7 +12111,7 @@
    "tier": 2,
    "text": "Mark the number 9.",
    "file": "audio/coach/37a4d0b70349.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U1-2-L01"
   },
   {
@@ -12219,7 +12219,7 @@
    "tier": 2,
    "text": "Two touches max.",
    "file": "audio/coach/968eadf45d4f.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U1-2-L01"
   },
   {
@@ -14955,7 +14955,7 @@
    "tier": 2,
    "text": "We train twice a week.",
    "file": "audio/coach/f200e7ff0c5f.mp3",
-   "n": 8,
+   "n": 7,
    "where": "U1-3-L05"
   },
   {
@@ -16197,7 +16197,7 @@
    "tier": 2,
    "text": "What is his age?",
    "file": "audio/coach/8dbd2114aeab.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U1-4-L02"
   },
   {
@@ -17691,7 +17691,7 @@
    "tier": 2,
    "text": "The team is ready.",
    "file": "audio/coach/468cb29787d9.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U1-5-L01"
   },
   {
@@ -19563,7 +19563,7 @@
    "tier": 2,
    "text": "I like swimming.",
    "file": "audio/coach/1be2de949b7f.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-1-L04"
   },
   {
@@ -20103,7 +20103,7 @@
    "tier": 2,
    "text": "Large is good.",
    "file": "audio/coach/db89ef094a90.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-1-L07"
   },
   {
@@ -21111,7 +21111,7 @@
    "tier": 2,
    "text": "Training balls are old.",
    "file": "audio/coach/5247e8a368d7.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U2-2-L04"
   },
   {
@@ -22857,7 +22857,7 @@
    "tier": 2,
    "text": "A flick-on at the near post.",
    "file": "audio/coach/23f34c3e19e9.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U2-3-L04"
   },
   {
@@ -23910,7 +23910,7 @@
    "tier": 2,
    "text": "Calf cramp.",
    "file": "audio/coach/27f91a45af69.mp3",
-   "n": 3,
+   "n": 4,
    "where": "U2-4-L01"
   },
   {
@@ -24558,7 +24558,7 @@
    "tier": 2,
    "text": "It hurts when I run.",
    "file": "audio/coach/497a9de9aaa3.mp3",
-   "n": 5,
+   "n": 4,
    "where": "U2-4-L05"
   },
   {
@@ -25251,7 +25251,7 @@
    "tier": 2,
    "text": "He needs first aid.",
    "file": "audio/coach/a2fb04738fdb.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U2-4-L10"
   },
   {
@@ -25269,7 +25269,7 @@
    "tier": 2,
    "text": "He needs two days of rest.",
    "file": "audio/coach/080c477e14c3.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U2-4-L10"
   },
   {
@@ -26214,7 +26214,7 @@
    "tier": 2,
    "text": "I am working now.",
    "file": "audio/coach/924237dbcc7d.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U2-5-L07"
   },
   {
@@ -29211,7 +29211,7 @@
    "tier": 2,
    "text": "Go on a quick break.",
    "file": "audio/coach/baafd52d303e.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U3-2-L06"
   },
   {
@@ -30102,7 +30102,7 @@
    "tier": 2,
    "text": "A simple drill.",
    "file": "audio/coach/c0ec5d9cdb25.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-3-L03"
   },
   {
@@ -31227,7 +31227,7 @@
    "tier": 2,
    "text": "We play extra time.",
    "file": "audio/coach/39cf13052db0.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-4-L01"
   },
   {
@@ -32028,7 +32028,7 @@
    "tier": 2,
    "text": "We are going to train tomorrow.",
    "file": "audio/coach/2e21ee8921ec.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U3-4-L06"
   },
   {
@@ -32190,7 +32190,7 @@
    "tier": 2,
    "text": "Is it available on Friday?",
    "file": "audio/coach/ec7b8d1d0585.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U3-4-L07"
   },
   {
@@ -32739,7 +32739,7 @@
    "tier": 2,
    "text": "Omar's progress is good.",
    "file": "audio/coach/5f781c7bcd51.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U3-5-L01"
   },
   {
@@ -34008,7 +34008,7 @@
    "tier": 2,
    "text": "The turning point was the goal.",
    "file": "audio/coach/6f40c74fe8d1.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U3-6-L01"
   },
   {
@@ -34566,7 +34566,7 @@
    "tier": 2,
    "text": "Everyone in, please.",
    "file": "audio/coach/20f260ac152d.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U3-6-L06"
   },
   {
@@ -35385,7 +35385,7 @@
    "tier": 2,
    "text": "He has been tired all week.",
    "file": "audio/coach/ca1e73351e8c.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-1-L02"
   },
   {
@@ -36555,7 +36555,7 @@
    "tier": 2,
    "text": "The host asked about pressing.",
    "file": "audio/coach/fb82145a73bb.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-1-L09"
   },
   {
@@ -37437,7 +37437,7 @@
    "tier": 2,
    "text": "Step up!",
    "file": "audio/coach/3eadf7c6960b.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-2-L05"
   },
   {
@@ -41172,7 +41172,7 @@
    "tier": 2,
    "text": "Your score is seventy percent.",
    "file": "audio/coach/56a52b3989ff.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U4-4-L10"
   },
   {
@@ -41253,7 +41253,7 @@
    "tier": 2,
    "text": "I will take the minutes.",
    "file": "audio/coach/120e993533dc.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U4-5-L01"
   },
   {
@@ -41496,7 +41496,7 @@
    "tier": 2,
    "text": "To sum up, we change the shape.",
    "file": "audio/coach/a4f07d246722.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U4-5-L02"
   },
   {
@@ -42855,7 +42855,7 @@
    "tier": 2,
    "text": "We must stay compact.",
    "file": "audio/coach/e38a58138099.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U4-6-L02"
   },
   {
@@ -45141,7 +45141,7 @@
    "tier": 2,
    "text": "Leadership is about trust.",
    "file": "audio/coach/76c664998adb.mp3",
-   "n": 4,
+   "n": 3,
    "where": "U5-1-L03"
   },
   {
@@ -46797,7 +46797,7 @@
    "tier": 2,
    "text": "He is slightly better at passing.",
    "file": "audio/coach/2c2f84c7fbde.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-2-L04"
   },
   {
@@ -48543,7 +48543,7 @@
    "tier": 2,
    "text": "An annual subscription.",
    "file": "audio/coach/65b0e3282ab8.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-3-L06"
   },
   {
@@ -49785,7 +49785,7 @@
    "tier": 2,
    "text": "No later than seven days before.",
    "file": "audio/coach/2614738ada52.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-4-L05"
   },
   {
@@ -51540,7 +51540,7 @@
    "tier": 2,
    "text": "Give a score for each area.",
    "file": "audio/coach/43fd1e18936d.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-5-L10"
   },
   {
@@ -52161,7 +52161,7 @@
    "tier": 2,
    "text": "My goal is to work abroad.",
    "file": "audio/coach/62d70e6d5516.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U5-6-L05"
   },
   {
@@ -52386,7 +52386,7 @@
    "tier": 2,
    "text": "I plan three sessions.",
    "file": "audio/coach/010a9382316f.mp3",
-   "n": 2,
+   "n": 3,
    "where": "U5-6-L07"
   },
   {
@@ -53142,7 +53142,7 @@
    "tier": 2,
    "text": "Little did we know the line was broken.",
    "file": "audio/coach/5f122dab8721.mp3",
-   "n": 1,
+   "n": 2,
    "where": "U5-7-L02"
   },
   {
@@ -92395,5 +92395,5 @@
    "where": "listen:U5-6-L04"
   }
  ],
- "generated": 1223
+ "generated": 1253
 }
