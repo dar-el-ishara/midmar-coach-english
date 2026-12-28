@@ -1,4 +1,4 @@
-/* دروس a1 — 95 درسًا مكتوبًا */
+/* دروس a1 — 100 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -28239,6 +28239,1424 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "He scored twice.",
     "a": "سجل مرتين."
+   }
+  ]
+ },
+ "U2-5-L06": {
+  "id": "U2-5-L06",
+  "titleEn": "Numbers, prices and time in daily life",
+  "goal": "تستخدم الأرقام والأسعار والوقت في مواقف الحياة اليومية.",
+  "minutes": 22,
+  "explain": [
+   "الأسعار: It costs 50 pounds. / That is 12 dollars.",
+   "الوقت: at half past six, in ten minutes, for two hours.",
+   "الأرقام الكبيرة: 150 = one hundred and fifty."
+  ],
+  "words": [
+   {
+    "en": "cost",
+    "ar": "تكلفة",
+    "pron": "كوست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It costs 50 pounds.",
+     "a": "تكلفتها 50 جنيه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "price",
+    "ar": "سعر",
+    "pron": "برايس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The price is high.",
+     "a": "السعر عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pounds",
+    "ar": "جنيهات",
+    "pron": "پاوندز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twenty pounds.",
+     "a": "عشرين جنيه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dollars",
+    "ar": "دولارات",
+    "pron": "دولارز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten dollars.",
+     "a": "عشر دولارات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hundred",
+    "ar": "مية",
+    "pron": "هاندرد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One hundred and fifty.",
+     "a": "مية وخمسين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half",
+    "ar": "نص",
+    "pron": "هاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Half an hour.",
+     "a": "نص ساعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quarter",
+    "ar": "ربع",
+    "pron": "كوارتر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A quarter of an hour.",
+     "a": "ربع ساعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in",
+    "ar": "بعد (وقت)",
+    "pron": "إن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In ten minutes.",
+     "a": "بعد عشر دقايق"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "السعر والوقت",
+   "body": "It costs + رقم + عملة. والوقت: at six / in ten minutes / for two hours.",
+   "examples": [
+    {
+     "e": "It costs twenty pounds.",
+     "a": "تكلفتها عشرين جنيه."
+    },
+    {
+     "e": "In ten minutes.",
+     "a": "بعد عشر دقايق."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It costs twenty pounds.",
+     "a": "تكلفتها عشرين جنيه."
+    },
+    {
+     "e": "The bus is in ten minutes.",
+     "a": "الأتوبيس بعد عشر دقايق."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session is one hour and a half.",
+     "a": "الحصة ساعة ونص."
+    },
+    {
+     "e": "We start in ten minutes.",
+     "a": "بنبدأ بعد عشر دقايق."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سعر ووقت",
+    "model": "It costs fifty pounds. The session starts in ten minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "قول سعر ووقت ومدة",
+    "model": "It costs one hundred and fifty pounds. We start at half past six for two hours."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «cost»؟",
+    "options": [
+     "تكلفة",
+     "سعر",
+     "جنيهات",
+     "دولارات"
+    ],
+    "answer": 0,
+    "why": "cost = تكلفة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «سعر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "cost",
+     "price",
+     "pounds",
+     "dollars"
+    ],
+    "answer": 1,
+    "why": "سعر = price"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "is",
+     "The",
+     "one",
+     "and",
+     "hour",
+     "half.",
+     "session"
+    ],
+    "answer": "The session is one hour and a half.",
+    "ar": "الحصة ساعة ونص."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session is one hour and a half.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جنيهات",
+     "دولارات",
+     "الحصة ساعة ونص.",
+     "تكلفتها عشرين جنيه."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الحصة ساعة ونص."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جنيهات» — تقول إيه في الملعب؟",
+    "options": [
+     "cost",
+     "price",
+     "dollars",
+     "pounds"
+    ],
+    "answer": 3,
+    "why": "جنيهات = pounds"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«تكلفتها عشرين جنيه» =؟",
+    "options": [
+     "It costs twenty pounds.",
+     "It cost twenty pound.",
+     "It is cost twenty pounds."
+    ],
+    "answer": 0,
+    "why": "costs + s."
+   },
+   {
+    "q": "«بعد عشر دقايق» =؟",
+    "options": [
+     "In ten minutes.",
+     "For ten minutes.",
+     "At ten minutes."
+    ],
+    "answer": 0,
+    "why": "in = بعد (مستقبل)."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "cost",
+     "back": "تكلفة"
+    },
+    {
+     "front": "price",
+     "back": "سعر"
+    },
+    {
+     "front": "pounds",
+     "back": "جنيهات"
+    },
+    {
+     "front": "dollars",
+     "back": "دولارات"
+    },
+    {
+     "front": "hundred",
+     "back": "مية"
+    },
+    {
+     "front": "half",
+     "back": "نص"
+    },
+    {
+     "front": "quarter",
+     "back": "ربع"
+    },
+    {
+     "front": "in",
+     "back": "بعد (وقت)"
+    }
+   ],
+   "prev": [
+    "U2-5-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين.",
+   "bullets": [
+    "It costs 20 pounds. · In ten minutes."
+   ],
+   "examples": [
+    {
+     "e": "It costs 20 pounds.",
+     "a": "تكلفتها 20 جنيه."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Half an hour.",
+    "a": "نص ساعة."
+   }
+  ]
+ },
+ "U2-5-L07": {
+  "id": "U2-5-L07",
+  "titleEn": "Present simple vs continuous errors",
+  "goal": "تفرّق بين المضارع البسيط والمستمر وتتجنب أشهر غلطة.",
+  "minutes": 22,
+  "explain": [
+   "البسيط للروتين: I coach every day. والمستمر للحظة الحالية: I am coaching now.",
+   "الغلطة الشائعة: «I am coach every day» — غلط. الروتين بالبسيط.",
+   "المستمر: am/is/are + فعل + ing."
+  ],
+  "words": [
+   {
+    "en": "now",
+    "ar": "دلوقتي",
+    "pron": "ناو",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I am working now.",
+     "a": "أنا بشتغل دلوقتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "every day",
+    "ar": "كل يوم",
+    "pron": "إڤري دي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I coach every day.",
+     "a": "بدرّب كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "at the moment",
+    "ar": "في اللحظة دي",
+    "pron": "آت ذَ موومِنت",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "He is training at the moment.",
+     "a": "هو بيتدرب في اللحظة دي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "usually",
+    "ar": "عادة",
+    "pron": "يوجوالي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I usually arrive early.",
+     "a": "عادة بوصل بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "today",
+    "ar": "النهاردة",
+    "pron": "تودي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "Today I am resting.",
+     "a": "النهاردة برتاح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "always",
+    "ar": "دايمًا",
+    "pron": "ألويز",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "I always plan.",
+     "a": "دايمًا بخطّط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "بسيط ولا مستمر؟",
+   "body": "روتين/حقيقة → مضارع بسيط (I coach). لحظة حالية → مستمر (I am coaching).",
+   "examples": [
+    {
+     "e": "I coach every day.",
+     "a": "بدرّب كل يوم."
+    },
+    {
+     "e": "I am coaching now.",
+     "a": "بدرّب دلوقتي."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I am eating now.",
+     "a": "باكل دلوقتي."
+    },
+    {
+     "e": "I eat at eight every day.",
+     "a": "باكل الساعة تمانية كل يوم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He is training at the moment.",
+     "a": "هو بيتدرب في اللحظة دي."
+    },
+    {
+     "e": "We train twice a week.",
+     "a": "بنتدرب مرتين في الأسبوع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "صلّح: I am coach every day. / I coaching now.",
+    "model": "I coach every day. I am coaching now."
+   },
+   {
+    "type": "say",
+    "prompt": "قول جملة بسيطة وجملة مستمرة",
+    "model": "I coach every day. I am coaching now."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «now»؟",
+    "options": [
+     "دلوقتي",
+     "كل يوم",
+     "في اللحظة دي",
+     "عادة"
+    ],
+    "answer": 0,
+    "why": "now = دلوقتي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كل يوم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "now",
+     "every day",
+     "at the moment",
+     "usually"
+    ],
+    "answer": 1,
+    "why": "كل يوم = every day"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "is",
+     "at",
+     "the",
+     "moment.",
+     "training"
+    ],
+    "answer": "He is training at the moment.",
+    "ar": "هو بيتدرب في اللحظة دي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He is training at the moment.» — إيه اللي بيطلبه؟",
+    "options": [
+     "في اللحظة دي",
+     "عادة",
+     "هو بيتدرب في اللحظة دي.",
+     "باكل دلوقتي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو بيتدرب في اللحظة دي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «في اللحظة دي» — تقول إيه في الملعب؟",
+    "options": [
+     "now",
+     "every day",
+     "usually",
+     "at the moment"
+    ],
+    "answer": 3,
+    "why": "في اللحظة دي = at the moment"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بدرّب كل يوم» =؟",
+    "options": [
+     "I coach every day.",
+     "I am coaching every day.",
+     "I coaching every day."
+    ],
+    "answer": 0,
+    "why": "الروتين بالبسيط."
+   },
+   {
+    "q": "«بشتغل دلوقتي» =؟",
+    "options": [
+     "I am working now.",
+     "I work now.",
+     "I am work now."
+    ],
+    "answer": 0,
+    "why": "المستمر: am + ing."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "now",
+     "back": "دلوقتي"
+    },
+    {
+     "front": "every day",
+     "back": "كل يوم"
+    },
+    {
+     "front": "at the moment",
+     "back": "في اللحظة دي"
+    },
+    {
+     "front": "usually",
+     "back": "عادة"
+    },
+    {
+     "front": "today",
+     "back": "النهاردة"
+    },
+    {
+     "front": "always",
+     "back": "دايمًا"
+    }
+   ],
+   "prev": [
+    "U2-5-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "قاعدة واحدة.",
+   "bullets": [
+    "كل يوم → بسيط · دلوقتي → مستمر"
+   ],
+   "examples": [
+    {
+     "e": "I am coaching now.",
+     "a": "بدرّب دلوقتي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We train twice a week.",
+    "a": "بنتدرب مرتين في الأسبوع."
+   }
+  ]
+ },
+ "U2-5-L08": {
+  "id": "U2-5-L08",
+  "titleEn": "Project: welcoming a new player",
+  "goal": "تستقبل لاعب جديد بالإنجليزي من أول دقيقة لحد ما يبدأ التمرين.",
+  "minutes": 25,
+  "explain": [
+   "الترحيب: Welcome! My name is… I am the coach here.",
+   "التعريف بالفريق: This is your group. We train on Tuesday and Thursday.",
+   "القواعد: Be on time. Bring water. Ask me anything.",
+   "ده مشروع الوحدة — اتدرب عليه بصوت عالي."
+  ],
+  "words": [
+   {
+    "en": "welcome",
+    "ar": "أهلاً",
+    "pron": "ويلكَم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Welcome to the team.",
+     "a": "أهلاً بيك في الفريق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "group",
+    "ar": "مجموعة",
+    "pron": "جروب",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "This is your group.",
+     "a": "دي مجموعتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "on time",
+    "ar": "في الميعاد",
+    "pron": "أون تايم",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Be on time.",
+     "a": "خليك في الميعاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bring",
+    "ar": "يجيب",
+    "pron": "برينج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Bring water.",
+     "a": "هات مية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ask",
+    "ar": "يسأل",
+    "pron": "أسك",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Ask me anything.",
+     "a": "اسألني أي حاجة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "anything",
+    "ar": "أي حاجة",
+    "pron": "إنيثينج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Anything you need.",
+     "a": "أي حاجة تحتاجها"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rule",
+    "ar": "قاعدة",
+    "pron": "رول",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Three rules.",
+     "a": "تلات قواعد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "team-mate",
+    "ar": "زميل في الفريق",
+    "pron": "تيم ميت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Meet your team-mates.",
+     "a": "اتعرف على زمايلك"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Welcome to our home.",
+     "a": "أهلاً بيك في بيتنا."
+    },
+    {
+     "e": "Ask me anything.",
+     "a": "اسألني أي حاجة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Welcome to the team. This is your group.",
+     "a": "أهلاً بيك في الفريق. دي مجموعتك."
+    },
+    {
+     "e": "Be on time and bring water.",
+     "a": "خليك في الميعاد وهات مية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ترحيب بلاعب جديد في 5 جمل",
+    "model": "Welcome to the team. My name is Mohamed. This is your group. We train on Tuesday and Thursday. Be on time and bring water."
+   },
+   {
+    "type": "say",
+    "prompt": "استقبل لاعب جديد بصوت عالي",
+    "model": "Welcome! My name is Mohamed. I am the coach here. This is your group. Be on time, bring water, and ask me anything."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «welcome»؟",
+    "options": [
+     "أهلاً",
+     "مجموعة",
+     "في الميعاد",
+     "يجيب"
+    ],
+    "answer": 0,
+    "why": "welcome = أهلاً"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مجموعة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "welcome",
+     "group",
+     "on time",
+     "bring"
+    ],
+    "answer": 1,
+    "why": "مجموعة = group"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "to",
+     "is",
+     "the",
+     "This",
+     "your",
+     "team.",
+     "group.",
+     "Welcome"
+    ],
+    "answer": "Welcome to the team. This is your group.",
+    "ar": "أهلاً بيك في الفريق. دي مجموعتك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Welcome to the team. This is your group.» — إيه اللي بيطلبه؟",
+    "options": [
+     "في الميعاد",
+     "يجيب",
+     "أهلاً بيك في الفريق. دي مجموعتك.",
+     "أهلاً بيك في بيتنا."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أهلاً بيك في الفريق. دي مجموعتك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «في الميعاد» — تقول إيه في الملعب؟",
+    "options": [
+     "welcome",
+     "group",
+     "bring",
+     "on time"
+    ],
+    "answer": 3,
+    "why": "في الميعاد = on time"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أول جملة لاستقبال لاعب؟",
+    "options": [
+     "Welcome to the team.",
+     "Where is the ball?",
+     "Run!"
+    ],
+    "answer": 0,
+    "why": "الترحيب الأول."
+   },
+   {
+    "q": "on time معناها؟",
+    "options": [
+     "في الميعاد",
+     "متأخر",
+     "بدري"
+    ],
+    "answer": 0,
+    "why": "on time = في الميعاد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "welcome",
+     "back": "أهلاً"
+    },
+    {
+     "front": "group",
+     "back": "مجموعة"
+    },
+    {
+     "front": "on time",
+     "back": "في الميعاد"
+    },
+    {
+     "front": "bring",
+     "back": "يجيب"
+    },
+    {
+     "front": "ask",
+     "back": "يسأل"
+    },
+    {
+     "front": "anything",
+     "back": "أي حاجة"
+    },
+    {
+     "front": "rule",
+     "back": "قاعدة"
+    },
+    {
+     "front": "team-mate",
+     "back": "زميل في الفريق"
+    }
+   ],
+   "prev": [
+    "U2-5-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل ترحيب.",
+   "bullets": [
+    "Welcome. · My name is… · This is your group."
+   ],
+   "examples": [
+    {
+     "e": "Welcome to the team.",
+     "a": "أهلاً بيك في الفريق."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Ask me anything.",
+    "a": "اسألني أي حاجة."
+   }
+  ]
+ },
+ "U2-5-L09": {
+  "id": "U2-5-L09",
+  "titleEn": "A1.2 mid-test",
+  "goal": "اختبار نصفي A1.2 على الروتين والمهارات والتجهيز والصحة.",
+  "minutes": 25,
+  "explain": [
+   "الاختبار بيجمع كل حاجة من A1.2: الحاضر البسيط، الأسئلة، المهارات، الإصابات، الحياة اليومية.",
+   "لو عدّيت، إنت جاهز لمرحلة A2 (ماضي الحصة والمراكز والتخطيط)."
+  ],
+  "words": [
+   {
+    "en": "exam",
+    "ar": "امتحان",
+    "pron": "إجزام",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is exam.",
+     "a": "امتحان"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pass",
+    "ar": "ينجح",
+    "pron": "پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is pass.",
+     "a": "ينجح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "result",
+    "ar": "نتيجة",
+    "pron": "ريزَلت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is result.",
+     "a": "نتيجة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "skill",
+    "ar": "مهارة",
+    "pron": "سكيل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is skill.",
+     "a": "مهارة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "level",
+    "ar": "مستوى",
+    "pron": "ليفل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is level.",
+     "a": "مستوى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is ready.",
+     "a": "جاهز"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The result is good.",
+     "a": "النتيجة كويسة."
+    },
+    {
+     "e": "I am ready.",
+     "a": "أنا جاهز."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We train twice a week.",
+     "a": "بنتدرب مرتين في الأسبوع."
+    },
+    {
+     "e": "He has an ankle sprain.",
+     "a": "عنده التواء في الكاحل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل: روتين + مهارة + إصابة",
+    "model": "I coach every day. We train twice a week. Pass with your inside foot. He has an ankle sprain. He needs rest."
+   },
+   {
+    "type": "say",
+    "prompt": "اتكلم 60 ثانية عن شغلك",
+    "model": "I am a coach. I work with young players. We train twice a week. Today we work on passing."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «exam»؟",
+    "options": [
+     "امتحان",
+     "ينجح",
+     "نتيجة",
+     "مهارة"
+    ],
+    "answer": 0,
+    "why": "exam = امتحان"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ينجح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "exam",
+     "pass",
+     "result",
+     "skill"
+    ],
+    "answer": 1,
+    "why": "ينجح = pass"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "We",
+     "train",
+     "twice",
+     "week."
+    ],
+    "answer": "We train twice a week.",
+    "ar": "بنتدرب مرتين في الأسبوع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We train twice a week.» — إيه اللي بيطلبه؟",
+    "options": [
+     "نتيجة",
+     "مهارة",
+     "بنتدرب مرتين في الأسبوع.",
+     "النتيجة كويسة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنتدرب مرتين في الأسبوع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «نتيجة» — تقول إيه في الملعب؟",
+    "options": [
+     "exam",
+     "pass",
+     "skill",
+     "result"
+    ],
+    "answer": 3,
+    "why": "نتيجة = result"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«بنتدرب مرتين في الأسبوع» =؟",
+    "options": [
+     "We train twice a week.",
+     "We training twice a week.",
+     "We trains twice a week."
+    ],
+    "answer": 0,
+    "why": "we + فعل مجرد."
+   },
+   {
+    "q": "«سدد من أول لمسة» =؟",
+    "options": [
+     "Shoot first time.",
+     "Shoot one time.",
+     "Shoot first touch."
+    ],
+    "answer": 0,
+    "why": "first time."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "exam",
+     "back": "امتحان"
+    },
+    {
+     "front": "pass",
+     "back": "ينجح"
+    },
+    {
+     "front": "result",
+     "back": "نتيجة"
+    },
+    {
+     "front": "skill",
+     "back": "مهارة"
+    },
+    {
+     "front": "level",
+     "back": "مستوى"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    }
+   ],
+   "prev": [
+    "U2-5-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 جمل.",
+   "bullets": [
+    "I coach every day. · Pass inside. · He is injured. · We train twice a week."
+   ],
+   "examples": [
+    {
+     "e": "I coach every day.",
+     "a": "بدرّب كل يوم."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I am ready.",
+    "a": "أنا جاهز."
+   }
+  ]
+ },
+ "U2-5-L10": {
+  "id": "U2-5-L10",
+  "titleEn": "Next week plan",
+  "goal": "تخطط أسبوعك الجاي وتحدد هدفك القادم.",
+  "minutes": 20,
+  "explain": [
+   "الخطة: 3 دروس من A2 + مراجعة يومية + استخدام حقيقي في الملعب.",
+   "الهدف القادم: مرحلة A2 — ماضي الحصة والمراكز والتخطيط.",
+   "اكتب الخطة في ملاحظات التليفون وارجعلها كل يوم."
+  ],
+  "words": [
+   {
+    "en": "next week",
+    "ar": "الأسبوع الجاي",
+    "pron": "نيكست ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Next week, three lessons.",
+     "a": "الأسبوع الجاي، تلات دروس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "pron": "جول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My goal is A2.",
+     "a": "هدفي A2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "daily",
+    "ar": "يومي",
+    "pron": "ديلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Daily review.",
+     "a": "مراجعة يومية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Review the mistakes.",
+     "a": "راجع الأخطاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "use",
+    "ar": "يستخدم",
+    "pron": "يوز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use it in training.",
+     "a": "استخدمها في التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good progress.",
+     "a": "تقدم كويس"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Next week I start A2.",
+     "a": "الأسبوع الجاي أبدأ A2."
+    },
+    {
+     "e": "Daily review.",
+     "a": "مراجعة يومية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Use English in training every day.",
+     "a": "استخدم الإنجليزي في التدريب كل يوم."
+    },
+    {
+     "e": "Review the session after training.",
+     "a": "راجع الحصة بعد التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة أسبوعك الجاي",
+    "model": "Next week I do three lessons from A2. I review every day for ten minutes. I use English in training. My goal is to finish A2."
+   },
+   {
+    "type": "say",
+    "prompt": "قول خطتك بصوت عالي",
+    "model": "Next week, three lessons and daily review. I use English in training. My goal is A2."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «next week»؟",
+    "options": [
+     "الأسبوع الجاي",
+     "هدف",
+     "يومي",
+     "مراجعة"
+    ],
+    "answer": 0,
+    "why": "next week = الأسبوع الجاي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هدف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "next week",
+     "goal",
+     "daily",
+     "review"
+    ],
+    "answer": 1,
+    "why": "هدف = goal"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "in",
+     "Use",
+     "day.",
+     "every",
+     "English",
+     "training"
+    ],
+    "answer": "Use English in training every day.",
+    "ar": "استخدم الإنجليزي في التدريب كل يوم."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Use English in training every day.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يومي",
+     "مراجعة",
+     "استخدم الإنجليزي في التدريب كل يوم.",
+     "الأسبوع الجاي أبدأ A2."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: استخدم الإنجليزي في التدريب كل يوم."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يومي» — تقول إيه في الملعب؟",
+    "options": [
+     "next week",
+     "goal",
+     "review",
+     "daily"
+    ],
+    "answer": 3,
+    "why": "يومي = daily"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أفضل طريقة لتثبيت الإنجليزي؟",
+    "options": [
+     "استخدامه في الملعب كل يوم",
+     "المراجعة قبل الاختبار بس",
+     "قراءة القاموس"
+    ],
+    "answer": 0,
+    "why": "الاستخدام الحقيقي هو اللي بيثبّت."
+   },
+   {
+    "q": "goal معناها؟",
+    "options": [
+     "هدف",
+     "خطة",
+     "مراجعة"
+    ],
+    "answer": 0,
+    "why": "goal = هدف."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "next week",
+     "back": "الأسبوع الجاي"
+    },
+    {
+     "front": "goal",
+     "back": "هدف"
+    },
+    {
+     "front": "daily",
+     "back": "يومي"
+    },
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "use",
+     "back": "يستخدم"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    }
+   ],
+   "prev": [
+    "U2-5-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "خطة في جملة.",
+   "bullets": [
+    "3 دروس + مراجعة يومية + استخدام في الملعب"
+   ],
+   "examples": [
+    {
+     "e": "My goal is A2.",
+     "a": "هدفي A2."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Use it in training.",
+    "a": "استخدمها في التدريب."
    }
   ]
  }
