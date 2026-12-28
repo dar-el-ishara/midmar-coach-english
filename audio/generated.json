@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:51:42.749Z",
+ "updated_at": "2026-12-28T23:02:09.534Z",
  "provider": {
   "name": "Gemini TTS",
   "model": "gemini-tts",
@@ -9,8 +9,8 @@
   "note": "الصوت مولّد بالذكاء الاصطناعي — مش تسجيل بشري."
  },
  "note": "الصوت مولّد بالذكاء الاصطناعي (Gemini TTS) — مش تسجيل بشري.",
- "count": 9133,
- "bytes": 190888139,
+ "count": 9193,
+ "bytes": 191925815,
  "listening": {
   "U0-2-L09": {
    "file": "audio/listening/U0-2-L09.mp3",
@@ -64093,6 +64093,426 @@
    "remote": "mce-arabic-b51e57fec02d.mp3",
    "dur": 2.16,
    "bytes": 9069,
+   "voice": "Sadachbia"
+  },
+  "dcfea11efca6": {
+   "file": "audio/arabic/dcfea11efca6.mp3",
+   "remote": "mce-arabic-dcfea11efca6.mp3",
+   "dur": 3.08,
+   "bytes": 12813,
+   "voice": "Sadachbia"
+  },
+  "f3261156d362": {
+   "file": "audio/arabic/f3261156d362.mp3",
+   "remote": "mce-arabic-f3261156d362.mp3",
+   "dur": 5.6,
+   "bytes": 22893,
+   "voice": "Sadachbia"
+  },
+  "5463b91d9e71": {
+   "file": "audio/arabic/5463b91d9e71.mp3",
+   "remote": "mce-arabic-5463b91d9e71.mp3",
+   "dur": 7.48,
+   "bytes": 30381,
+   "voice": "Sadachbia"
+  },
+  "540ddea7878b": {
+   "file": "audio/arabic/540ddea7878b.mp3",
+   "remote": "mce-arabic-540ddea7878b.mp3",
+   "dur": 3.32,
+   "bytes": 13773,
+   "voice": "Sadachbia"
+  },
+  "a1e52c0b822c": {
+   "file": "audio/arabic/a1e52c0b822c.mp3",
+   "remote": "mce-arabic-a1e52c0b822c.mp3",
+   "dur": 5.24,
+   "bytes": 21453,
+   "voice": "Sadachbia"
+  },
+  "2d72c4d5bc84": {
+   "file": "audio/arabic/2d72c4d5bc84.mp3",
+   "remote": "mce-arabic-2d72c4d5bc84.mp3",
+   "dur": 4.04,
+   "bytes": 16653,
+   "voice": "Sadachbia"
+  },
+  "6a9b55be403d": {
+   "file": "audio/arabic/6a9b55be403d.mp3",
+   "remote": "mce-arabic-6a9b55be403d.mp3",
+   "dur": 5.8,
+   "bytes": 23661,
+   "voice": "Sadachbia"
+  },
+  "80500f9dd06c": {
+   "file": "audio/arabic/80500f9dd06c.mp3",
+   "remote": "mce-arabic-80500f9dd06c.mp3",
+   "dur": 7.24,
+   "bytes": 29421,
+   "voice": "Sadachbia"
+  },
+  "6b78d074edb3": {
+   "file": "audio/arabic/6b78d074edb3.mp3",
+   "remote": "mce-arabic-6b78d074edb3.mp3",
+   "dur": 3.48,
+   "bytes": 14349,
+   "voice": "Sadachbia"
+  },
+  "27aea410ccd7": {
+   "file": "audio/arabic/27aea410ccd7.mp3",
+   "remote": "mce-arabic-27aea410ccd7.mp3",
+   "dur": 4.12,
+   "bytes": 16941,
+   "voice": "Sadachbia"
+  },
+  "f3b43642b0b5": {
+   "file": "audio/arabic/f3b43642b0b5.mp3",
+   "remote": "mce-arabic-f3b43642b0b5.mp3",
+   "dur": 3.76,
+   "bytes": 15501,
+   "voice": "Sadachbia"
+  },
+  "2a24fe4afbb6": {
+   "file": "audio/arabic/2a24fe4afbb6.mp3",
+   "remote": "mce-arabic-2a24fe4afbb6.mp3",
+   "dur": 12.04,
+   "bytes": 48621,
+   "voice": "Sadachbia"
+  },
+  "1be1cf91018c": {
+   "file": "audio/arabic/1be1cf91018c.mp3",
+   "remote": "mce-arabic-1be1cf91018c.mp3",
+   "dur": 6.2,
+   "bytes": 25293,
+   "voice": "Sadachbia"
+  },
+  "6a6dfbb7b15d": {
+   "file": "audio/arabic/6a6dfbb7b15d.mp3",
+   "remote": "mce-arabic-6a6dfbb7b15d.mp3",
+   "dur": 2.36,
+   "bytes": 9933,
+   "voice": "Sadachbia"
+  },
+  "eff0e70b2a8d": {
+   "file": "audio/arabic/eff0e70b2a8d.mp3",
+   "remote": "mce-arabic-eff0e70b2a8d.mp3",
+   "dur": 4.16,
+   "bytes": 17133,
+   "voice": "Sadachbia"
+  },
+  "620bf7e6533f": {
+   "file": "audio/arabic/620bf7e6533f.mp3",
+   "remote": "mce-arabic-620bf7e6533f.mp3",
+   "dur": 3.12,
+   "bytes": 12909,
+   "voice": "Sadachbia"
+  },
+  "48d95b00abef": {
+   "file": "audio/arabic/48d95b00abef.mp3",
+   "remote": "mce-arabic-48d95b00abef.mp3",
+   "dur": 11.36,
+   "bytes": 45933,
+   "voice": "Sadachbia"
+  },
+  "4c246a791566": {
+   "file": "audio/arabic/4c246a791566.mp3",
+   "remote": "mce-arabic-4c246a791566.mp3",
+   "dur": 4.28,
+   "bytes": 17613,
+   "voice": "Sadachbia"
+  },
+  "7de9037ec5e7": {
+   "file": "audio/arabic/7de9037ec5e7.mp3",
+   "remote": "mce-arabic-7de9037ec5e7.mp3",
+   "dur": 2.8,
+   "bytes": 11661,
+   "voice": "Sadachbia"
+  },
+  "27ad462951e9": {
+   "file": "audio/arabic/27ad462951e9.mp3",
+   "remote": "mce-arabic-27ad462951e9.mp3",
+   "dur": 4.88,
+   "bytes": 20013,
+   "voice": "Sadachbia"
+  },
+  "32dd7af6cc38": {
+   "file": "audio/arabic/32dd7af6cc38.mp3",
+   "remote": "mce-arabic-32dd7af6cc38.mp3",
+   "dur": 2.96,
+   "bytes": 12333,
+   "voice": "Sadachbia"
+  },
+  "fb4313f4b487": {
+   "file": "audio/arabic/fb4313f4b487.mp3",
+   "remote": "mce-arabic-fb4313f4b487.mp3",
+   "dur": 4.12,
+   "bytes": 16941,
+   "voice": "Sadachbia"
+  },
+  "c2c29ae2a179": {
+   "file": "audio/arabic/c2c29ae2a179.mp3",
+   "remote": "mce-arabic-c2c29ae2a179.mp3",
+   "dur": 5.44,
+   "bytes": 22221,
+   "voice": "Sadachbia"
+  },
+  "5c78cfd048eb": {
+   "file": "audio/arabic/5c78cfd048eb.mp3",
+   "remote": "mce-arabic-5c78cfd048eb.mp3",
+   "dur": 2.52,
+   "bytes": 10509,
+   "voice": "Sadachbia"
+  },
+  "e77f02a239ca": {
+   "file": "audio/arabic/e77f02a239ca.mp3",
+   "remote": "mce-arabic-e77f02a239ca.mp3",
+   "dur": 2.08,
+   "bytes": 8781,
+   "voice": "Sadachbia"
+  },
+  "9d4bee273c15": {
+   "file": "audio/arabic/9d4bee273c15.mp3",
+   "remote": "mce-arabic-9d4bee273c15.mp3",
+   "dur": 3.32,
+   "bytes": 13773,
+   "voice": "Sadachbia"
+  },
+  "228392a0761f": {
+   "file": "audio/arabic/228392a0761f.mp3",
+   "remote": "mce-arabic-228392a0761f.mp3",
+   "dur": 2.44,
+   "bytes": 10221,
+   "voice": "Sadachbia"
+  },
+  "68486aa6aba3": {
+   "file": "audio/arabic/68486aa6aba3.mp3",
+   "remote": "mce-arabic-68486aa6aba3.mp3",
+   "dur": 4.2,
+   "bytes": 17229,
+   "voice": "Sadachbia"
+  },
+  "2961a0ebe3ab": {
+   "file": "audio/arabic/2961a0ebe3ab.mp3",
+   "remote": "mce-arabic-2961a0ebe3ab.mp3",
+   "dur": 2.12,
+   "bytes": 8973,
+   "voice": "Sadachbia"
+  },
+  "fe07bf7db586": {
+   "file": "audio/arabic/fe07bf7db586.mp3",
+   "remote": "mce-arabic-fe07bf7db586.mp3",
+   "dur": 3.6,
+   "bytes": 14829,
+   "voice": "Sadachbia"
+  },
+  "11818631045e": {
+   "file": "audio/arabic/11818631045e.mp3",
+   "remote": "mce-arabic-11818631045e.mp3",
+   "dur": 3.52,
+   "bytes": 14541,
+   "voice": "Sadachbia"
+  },
+  "f44c9e3a3661": {
+   "file": "audio/arabic/f44c9e3a3661.mp3",
+   "remote": "mce-arabic-f44c9e3a3661.mp3",
+   "dur": 5.6,
+   "bytes": 22893,
+   "voice": "Sadachbia"
+  },
+  "d0ce7e88e556": {
+   "file": "audio/arabic/d0ce7e88e556.mp3",
+   "remote": "mce-arabic-d0ce7e88e556.mp3",
+   "dur": 5.12,
+   "bytes": 20973,
+   "voice": "Sadachbia"
+  },
+  "f29baf8dd189": {
+   "file": "audio/arabic/f29baf8dd189.mp3",
+   "remote": "mce-arabic-f29baf8dd189.mp3",
+   "dur": 3.76,
+   "bytes": 15501,
+   "voice": "Sadachbia"
+  },
+  "f9ef0c4915a8": {
+   "file": "audio/arabic/f9ef0c4915a8.mp3",
+   "remote": "mce-arabic-f9ef0c4915a8.mp3",
+   "dur": 3.92,
+   "bytes": 16173,
+   "voice": "Sadachbia"
+  },
+  "8315ea907a77": {
+   "file": "audio/arabic/8315ea907a77.mp3",
+   "remote": "mce-arabic-8315ea907a77.mp3",
+   "dur": 2.92,
+   "bytes": 12141,
+   "voice": "Sadachbia"
+  },
+  "ea846941a9e6": {
+   "file": "audio/arabic/ea846941a9e6.mp3",
+   "remote": "mce-arabic-ea846941a9e6.mp3",
+   "dur": 2.92,
+   "bytes": 12141,
+   "voice": "Sadachbia"
+  },
+  "2517999141a8": {
+   "file": "audio/arabic/2517999141a8.mp3",
+   "remote": "mce-arabic-2517999141a8.mp3",
+   "dur": 4.2,
+   "bytes": 17229,
+   "voice": "Sadachbia"
+  },
+  "a102b02ccc53": {
+   "file": "audio/arabic/a102b02ccc53.mp3",
+   "remote": "mce-arabic-a102b02ccc53.mp3",
+   "dur": 2.88,
+   "bytes": 11949,
+   "voice": "Sadachbia"
+  },
+  "82964429fdf0": {
+   "file": "audio/arabic/82964429fdf0.mp3",
+   "remote": "mce-arabic-82964429fdf0.mp3",
+   "dur": 3.52,
+   "bytes": 14541,
+   "voice": "Sadachbia"
+  },
+  "b331ea889680": {
+   "file": "audio/arabic/b331ea889680.mp3",
+   "remote": "mce-arabic-b331ea889680.mp3",
+   "dur": 3.56,
+   "bytes": 14733,
+   "voice": "Sadachbia"
+  },
+  "967fd20663a9": {
+   "file": "audio/arabic/967fd20663a9.mp3",
+   "remote": "mce-arabic-967fd20663a9.mp3",
+   "dur": 2.52,
+   "bytes": 10509,
+   "voice": "Sadachbia"
+  },
+  "d88e68dea628": {
+   "file": "audio/arabic/d88e68dea628.mp3",
+   "remote": "mce-arabic-d88e68dea628.mp3",
+   "dur": 3,
+   "bytes": 12429,
+   "voice": "Sadachbia"
+  },
+  "5ceb27068968": {
+   "file": "audio/arabic/5ceb27068968.mp3",
+   "remote": "mce-arabic-5ceb27068968.mp3",
+   "dur": 2.88,
+   "bytes": 11949,
+   "voice": "Sadachbia"
+  },
+  "42ab8e46bc3e": {
+   "file": "audio/arabic/42ab8e46bc3e.mp3",
+   "remote": "mce-arabic-42ab8e46bc3e.mp3",
+   "dur": 0.84,
+   "bytes": 3789,
+   "voice": "Sadachbia"
+  },
+  "18a267280166": {
+   "file": "audio/arabic/18a267280166.mp3",
+   "remote": "mce-arabic-18a267280166.mp3",
+   "dur": 2.96,
+   "bytes": 12333,
+   "voice": "Sadachbia"
+  },
+  "99e2b797c736": {
+   "file": "audio/arabic/99e2b797c736.mp3",
+   "remote": "mce-arabic-99e2b797c736.mp3",
+   "dur": 5.48,
+   "bytes": 22413,
+   "voice": "Sadachbia"
+  },
+  "e8560c6eaaa1": {
+   "file": "audio/arabic/e8560c6eaaa1.mp3",
+   "remote": "mce-arabic-e8560c6eaaa1.mp3",
+   "dur": 2.8,
+   "bytes": 11661,
+   "voice": "Sadachbia"
+  },
+  "091a28a9b1d6": {
+   "file": "audio/arabic/091a28a9b1d6.mp3",
+   "remote": "mce-arabic-091a28a9b1d6.mp3",
+   "dur": 5.44,
+   "bytes": 22221,
+   "voice": "Sadachbia"
+  },
+  "2790323ee6e6": {
+   "file": "audio/arabic/2790323ee6e6.mp3",
+   "remote": "mce-arabic-2790323ee6e6.mp3",
+   "dur": 4.92,
+   "bytes": 20109,
+   "voice": "Sadachbia"
+  },
+  "dbd6658cd43c": {
+   "file": "audio/arabic/dbd6658cd43c.mp3",
+   "remote": "mce-arabic-dbd6658cd43c.mp3",
+   "dur": 2.6,
+   "bytes": 10893,
+   "voice": "Sadachbia"
+  },
+  "53b7325d364b": {
+   "file": "audio/arabic/53b7325d364b.mp3",
+   "remote": "mce-arabic-53b7325d364b.mp3",
+   "dur": 6.96,
+   "bytes": 28269,
+   "voice": "Sadachbia"
+  },
+  "1afc91071fcd": {
+   "file": "audio/arabic/1afc91071fcd.mp3",
+   "remote": "mce-arabic-1afc91071fcd.mp3",
+   "dur": 7.12,
+   "bytes": 28941,
+   "voice": "Sadachbia"
+  },
+  "a2a4f08445e4": {
+   "file": "audio/arabic/a2a4f08445e4.mp3",
+   "remote": "mce-arabic-a2a4f08445e4.mp3",
+   "dur": 3.32,
+   "bytes": 13773,
+   "voice": "Sadachbia"
+  },
+  "2494c5d6f25f": {
+   "file": "audio/arabic/2494c5d6f25f.mp3",
+   "remote": "mce-arabic-2494c5d6f25f.mp3",
+   "dur": 3.96,
+   "bytes": 16269,
+   "voice": "Sadachbia"
+  },
+  "6f6732fe770a": {
+   "file": "audio/arabic/6f6732fe770a.mp3",
+   "remote": "mce-arabic-6f6732fe770a.mp3",
+   "dur": 3.32,
+   "bytes": 13773,
+   "voice": "Sadachbia"
+  },
+  "305b517d969a": {
+   "file": "audio/arabic/305b517d969a.mp3",
+   "remote": "mce-arabic-305b517d969a.mp3",
+   "dur": 5.92,
+   "bytes": 24141,
+   "voice": "Sadachbia"
+  },
+  "2bb1731ee4f7": {
+   "file": "audio/arabic/2bb1731ee4f7.mp3",
+   "remote": "mce-arabic-2bb1731ee4f7.mp3",
+   "dur": 2.32,
+   "bytes": 9741,
+   "voice": "Sadachbia"
+  },
+  "0c77a3a4ad59": {
+   "file": "audio/arabic/0c77a3a4ad59.mp3",
+   "remote": "mce-arabic-0c77a3a4ad59.mp3",
+   "dur": 2.56,
+   "bytes": 10701,
+   "voice": "Sadachbia"
+  },
+  "c5c0892aa0e0": {
+   "file": "audio/arabic/c5c0892aa0e0.mp3",
+   "remote": "mce-arabic-c5c0892aa0e0.mp3",
+   "dur": 4.44,
+   "bytes": 18189,
    "voice": "Sadachbia"
   }
  }
