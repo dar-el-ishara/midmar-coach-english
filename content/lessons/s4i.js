@@ -33,7 +33,7 @@ module.exports = [
     pitchUse: { title: "في الملعب", items: [{ e: "From my point of view, we press too late and the second line is too deep.", a: "من وجهة نظري بنضغط متأخر والخط التاني نازل أوي." }, { e: "I see your point, but the load is already high.", a: "فاهم وجهة نظرك، بس الحمل عالي بالفعل." }] },
     produce: [{ type: "write", prompt: "اكتب 5 مشاركات في اجتماع", model: "Can I add something? From my point of view, we press too late. I agree with that. I see your point, but the load is high. To sum up, we change the shape." }, { type: "say", prompt: "شارك في اجتماع بصوت عالي", model: "Can I add something? From my point of view, the second line is too deep. I see your point, but we need more compactness." }],
     quiz: [{ q: "«من وجهة نظري» =؟", options: ["From my point of view", "In my experience", "To sum up"], answer: 0, why: "From my point of view." },
-      { q: "to sum up =؟", options: ["خلاصة القول", "باختصار شديد", "في النهاية"], answer: 0, why: "to sum up = خلاصة القول." }],
+      { q: "to sum up =؟", options: ["خلاصة القول", "من فضلك ابدأ", "بعد الاجتماع"], answer: 0, why: "to sum up = خلاصة القول." }],
     simpler: { intro: "3 عبارات: can I add, I agree, to sum up.", bullets: ["أضيف · موافق · خلاصة"], examples: [{ e: "I agree with that.", a: "أنا موافق على ده." }] },
     altExamples: [{ e: "In my experience, this works.", a: "من خبرتي ده بيشتغل." }] }),
 

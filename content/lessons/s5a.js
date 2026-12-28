@@ -47,7 +47,7 @@ module.exports = [
       ["standards", "معايير", "ستاندردز", "High standards every day.", "معايير عالية كل يوم"], ["trust", "ثقة", "ترَست", "We build trust.", "بنبني ثقة"],
       ["lead by example", "يقود بالقدوة", "ليد باي إيجزآمپل", "Lead by example.", "قود بالقدوة"], ["respect", "احترام", "ريسپكت", "Respect the group.", "احترم المجموعة"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "Take responsibility.", a: "خد مسؤولية." }, { e: "Respect the group.", a: "احترم المجموعة." }] },
-    pitchUse: { title: "في الملعب", items: [{ e: "The captain sets the standard and leads by example.", a: "الكابتن بيحدد المستوى وبيقود بالقدوة." }, { e: "Leadership is about trust, not shouting.", a: "القيادة عن الثقة مش الصويت العالي." }] },
+    pitchUse: { title: "في الملعب", items: [{ e: "The captain sets the standard and leads by example.", a: "الكابتن بيحدد المستوى وبيقود بالقدوة." }, { e: "Leadership is about trust, not shouting.", a: "القيادة عن الثقة مش الصوت العالي." }] },
     produce: [{ type: "write", prompt: "اكتب 4 جمل عن القيادة", model: "The captain sets the standard every day. Leadership is about trust. He leads by example and takes responsibility. Respect is the base of the group." }, { type: "say", prompt: "اتكلم عن القيادة 40 ثانية", model: "Leadership is about trust. The captain sets the standard and leads by example. He takes responsibility for the group." }],
     quiz: [{ q: "«قدوة» =؟", options: ["set an example", "set a plan", "set a time"], answer: 0, why: "set an example." },
       { q: "standards =؟", options: ["معايير", "مباريات", "تدريبات"], answer: 0, why: "standards." }],

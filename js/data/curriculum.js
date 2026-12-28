@@ -654,7 +654,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الحروف A–F: الاسم والصوت وكلمة لكل حرف",
    "focus_en": "Letter names and sounds A–F",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [],
    "unlocks": [
     "U0-1-L02"
@@ -669,7 +669,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الحروف G–L بنفس الطريقة",
    "focus_en": "Letter names and sounds G–L",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [
     "U0-1-L01"
    ],
@@ -686,7 +686,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الحروف M–R",
    "focus_en": "Letter names and sounds M–R",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [
     "U0-1-L02"
    ],
@@ -703,7 +703,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الحروف S–X",
    "focus_en": "Letter names and sounds S–X",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [
     "U0-1-L03"
    ],
@@ -720,7 +720,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الحروف Y–Z والحروف المركبة sh / ch / th",
    "focus_en": "Y–Z and digraphs sh, ch, th",
-   "new_words": 10,
+   "new_words": 6,
    "requires": [
     "U0-1-L04"
    ],
@@ -737,7 +737,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الحركات القصيرة a e i o u والفرق بينها",
    "focus_en": "Short vowels a e i o u",
-   "new_words": 0,
+   "new_words": 5,
    "requires": [
     "U0-1-L05"
    ],
@@ -754,7 +754,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "أصوات مش موجودة في العربي: P / V / TH / NG",
    "focus_en": "Sounds absent from Arabic: P, V, TH, NG",
-   "new_words": 8,
+   "new_words": 4,
    "requires": [
     "U0-1-L06"
    ],
@@ -805,7 +805,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "مراجعة الوحدة واختبار الأصوات",
    "focus_en": "Unit review and sound test",
-   "new_words": 0,
+   "new_words": 5,
    "requires": [
     "U0-1-L09"
    ],
@@ -822,7 +822,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "كبير وصغير: A/a وتهجئة الاسم كامل",
    "focus_en": "Upper and lower case; spelling a name",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-1-L10"
    ],
@@ -839,7 +839,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "أصوات نهاية الكلمة (s t d k) ومشكلة الوصل",
    "focus_en": "Final sounds and linking",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-2-L01"
    ],
@@ -856,7 +856,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "المقاطع: كلمة من مقطع ومقطعين وتلاتة",
    "focus_en": "Syllables and word stress",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-2-L02"
    ],
@@ -873,7 +873,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "قواعد كتابة النطق بالعربي جوه التطبيق",
    "focus_en": "How the app writes Arabic-letter pronunciation",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-2-L03"
    ],
@@ -890,7 +890,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "أول 10 جمل قصيرة: I am a coach",
    "focus_en": "First 10 short sentences",
-   "new_words": 10,
+   "new_words": 5,
    "requires": [
     "U0-2-L04"
    ],
@@ -924,7 +924,7 @@ window.CURRICULUM = {
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "الألوان والأشكال: cone, circle, line, square",
    "focus_en": "Colors and shapes on the pitch",
-   "new_words": 12,
+   "new_words": 13,
    "requires": [
     "U0-2-L06"
    ],
@@ -941,7 +941,7 @@ window.CURRICULUM = {
    "domain_ar": "أوامر وتعليمات المدرب",
    "title_ar": "أوامر أولى: stand, run, stop, look, listen",
    "focus_en": "First five commands",
-   "new_words": 10,
+   "new_words": 5,
    "requires": [
     "U0-2-L07"
    ],
@@ -958,7 +958,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: أوامر قصيرة بسرعة طبيعية",
    "focus_en": "Listening to short commands at natural speed",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-2-L08"
    ],
@@ -975,7 +975,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار قراءة ونطق",
    "focus_en": "Review; reading and pronunciation test",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-2-L09"
    ],
@@ -1009,7 +1009,7 @@ window.CURRICULUM = {
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "الأدوات: cone, bib, whistle, ball, ladder, marker",
    "focus_en": "Equipment words",
-   "new_words": 14,
+   "new_words": 12,
    "requires": [
     "U0-3-L01"
    ],
@@ -1026,7 +1026,7 @@ window.CURRICULUM = {
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "الأرقام 20–100 والعد التنازلي",
    "focus_en": "Numbers 20–100; counting down",
-   "new_words": 20,
+   "new_words": 17,
    "requires": [
     "U0-3-L02"
    ],
@@ -1043,7 +1043,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "الأعداد في الحصة: two laps, three sets, ten reps",
    "focus_en": "Numbers inside a session",
-   "new_words": 8,
+   "new_words": 5,
    "requires": [
     "U0-3-L03"
    ],
@@ -1094,7 +1094,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: تعليمات مدرب حقيقية",
    "focus_en": "Listening to real coach instructions",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-3-L06"
    ],
@@ -1111,7 +1111,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "النطق: -s في الجمع والأفعال",
    "focus_en": "The -s ending: plurals and verbs",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-3-L07"
    ],
@@ -1128,7 +1128,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "الكلام الأول: أعرّف نفسي في 3 جمل",
    "focus_en": "Introducing myself in three sentences",
-   "new_words": 8,
+   "new_words": 4,
    "requires": [
     "U0-3-L08"
    ],
@@ -1145,7 +1145,7 @@ window.CURRICULUM = {
    "domain_ar": "أوامر وتعليمات المدرب",
    "title_ar": "مراجعة واختبار أوامر",
    "focus_en": "Review; commands test",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-3-L09"
    ],
@@ -1298,7 +1298,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: محادثة 30 ثانية بين مدرب ولاعب",
    "focus_en": "Listening: a 30-second coach-player exchange",
-   "new_words": 0,
+   "new_words": 5,
    "requires": [
     "U0-4-L08"
    ],
@@ -1315,7 +1315,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة كبرى Pre-A1 واختبار مستوى",
    "focus_en": "Pre-A1 review and level test",
-   "new_words": 0,
+   "new_words": 4,
    "requires": [
     "U0-4-L09"
    ],
@@ -1332,7 +1332,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "I am / you are / he is: أعرّف نفسي وشغلي",
    "focus_en": "Verb be: identity and job",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U0-4-L10"
    ],
@@ -1349,7 +1349,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "This is / These are مع أشياء الملعب",
    "focus_en": "This is / these are with pitch objects",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U1-1-L01"
    ],
@@ -1383,7 +1383,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "الصفة قبل الاسم: a fast player",
    "focus_en": "Adjective before noun",
-   "new_words": 10,
+   "new_words": 6,
    "requires": [
     "U1-1-L03"
    ],
@@ -1417,7 +1417,7 @@ window.CURRICULUM = {
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "أجزاء الجسم الأساسية",
    "focus_en": "Basic body parts",
-   "new_words": 16,
+   "new_words": 8,
    "requires": [
     "U1-1-L05"
    ],
@@ -1468,7 +1468,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: وصف لاعب في 5 جمل",
    "focus_en": "Listening: describing a player",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-1-L08"
    ],
@@ -1485,7 +1485,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار A1.1 (1)",
    "focus_en": "Review and test 1",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-1-L09"
    ],
@@ -1606,7 +1606,7 @@ window.CURRICULUM = {
    "domain_ar": "حراس المرمى",
    "title_ar": "أوامر الحراسة الأولى",
    "focus_en": "First goalkeeper commands",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U1-2-L06"
    ],
@@ -1641,7 +1641,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "تسجيل: أقول 10 أوامر وأسمع نفسي",
    "focus_en": "Recording myself giving commands",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-2-L08"
    ],
@@ -1658,7 +1658,7 @@ window.CURRICULUM = {
    "domain_ar": "أوامر وتعليمات المدرب",
    "title_ar": "مراجعة واختبار أوامر الحصة",
    "focus_en": "Review; commands test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-2-L09"
    ],
@@ -1812,7 +1812,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: جدول حصة مسجّل",
    "focus_en": "Listening: a recorded session plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-3-L08"
    ],
@@ -1829,7 +1829,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-3-L09"
    ],
@@ -1864,7 +1864,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "العمر: how old is he",
    "focus_en": "Age and numbers",
-   "new_words": 6,
+   "new_words": 8,
    "requires": [
     "U1-4-L01"
    ],
@@ -1881,7 +1881,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "الملكية: his team, our academy",
    "focus_en": "Possessives in context",
-   "new_words": 6,
+   "new_words": 8,
    "requires": [
     "U1-4-L02"
    ],
@@ -1898,7 +1898,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "الجمع المنتظم وغير المنتظم",
    "focus_en": "Regular and irregular plurals",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U1-4-L03"
    ],
@@ -1949,7 +1949,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: الصيدلية والدكتور",
    "focus_en": "Daily life: pharmacy and doctor",
-   "new_words": 14,
+   "new_words": 12,
    "requires": [
     "U1-4-L06"
    ],
@@ -1983,7 +1983,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: تعريف بجهاز فني",
    "focus_en": "Listening: meeting the staff",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-4-L08"
    ],
@@ -2000,7 +2000,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار A1.1 (2)",
    "focus_en": "Review and test 2",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-4-L09"
    ],
@@ -2017,7 +2017,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الكلمات 1–150",
    "focus_en": "Vocabulary review 1–150",
-   "new_words": 0,
+   "new_words": 20,
    "requires": [
     "U1-4-L10"
    ],
@@ -2034,7 +2034,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "مراجعة الأصوات الصعبة P/V/TH",
    "focus_en": "Review of hard sounds",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U1-5-L01"
    ],
@@ -2051,7 +2051,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "القراءة: بطاقة لاعب قصيرة",
    "focus_en": "Reading: a short player card",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L02"
    ],
@@ -2068,7 +2068,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الكتابة: 5 جمل عن نفسي",
    "focus_en": "Writing: five sentences about me",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L03"
    ],
@@ -2085,7 +2085,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "المحادثة: أول 60 ثانية عن شغلي",
    "focus_en": "Speaking: 60 seconds about my job",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L04"
    ],
@@ -2102,7 +2102,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: ثلاث محادثات قصيرة",
    "focus_en": "Listening: three short exchanges",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L05"
    ],
@@ -2119,7 +2119,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "أخطاء المصريين الشائعة في A1",
    "focus_en": "Common Egyptian-learner errors at A1",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L06"
    ],
@@ -2136,7 +2136,7 @@ window.CURRICULUM = {
    "domain_ar": "المهارات الفنية",
    "title_ar": "مشروع: أشرح تمرين بسيط بالإنجليزي",
    "focus_en": "Project: explaining a simple drill",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L07"
    ],
@@ -2153,7 +2153,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاختبار النصفي A1.1 (4 مهارات)",
    "focus_en": "A1.1 mid-test, four skills",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L08"
    ],
@@ -2170,7 +2170,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "خطة الأسبوع الجاي ومراجعة الأخطاء",
    "focus_en": "Next week plan and error review",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U1-5-L09"
    ],
@@ -2187,7 +2187,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "المضارع البسيط: he plays / they train",
    "focus_en": "Present simple forms",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U1-5-L10"
    ],
@@ -2221,7 +2221,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "روتين المدرب اليومي",
    "focus_en": "The coach's daily routine",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U2-1-L02"
    ],
@@ -2238,7 +2238,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "وقت الفراغ والهوايات",
    "focus_en": "Free time and hobbies",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U2-1-L03"
    ],
@@ -2272,7 +2272,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أطلب أكل في مطعم",
    "focus_en": "Daily life: ordering food",
-   "new_words": 14,
+   "new_words": 12,
    "requires": [
     "U2-1-L05"
    ],
@@ -2289,7 +2289,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: ملابس وتسوق",
    "focus_en": "Daily life: clothes and shopping",
-   "new_words": 14,
+   "new_words": 12,
    "requires": [
     "U2-1-L06"
    ],
@@ -2306,7 +2306,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: يوم في حياة مدرب",
    "focus_en": "Listening: a day in a coach's life",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-1-L07"
    ],
@@ -2323,7 +2323,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الكتابة: 6 جمل عن يومي",
    "focus_en": "Writing: six sentences about my day",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-1-L08"
    ],
@@ -2340,7 +2340,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-1-L09"
    ],
@@ -2374,7 +2374,7 @@ window.CURRICULUM = {
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "المكان: in, on, under, between, behind",
    "focus_en": "Prepositions of place",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U2-2-L01"
    ],
@@ -2409,7 +2409,7 @@ window.CURRICULUM = {
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "أنواع الكرات واستخدامها",
    "focus_en": "Ball types and uses",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U2-2-L03"
    ],
@@ -2460,7 +2460,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: مكالمة تليفون قصيرة",
    "focus_en": "Daily life: a short phone call",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U2-2-L06"
    ],
@@ -2477,7 +2477,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: تعليمات تجهيز ملعب",
    "focus_en": "Listening: pitch set-up instructions",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-2-L07"
    ],
@@ -2494,7 +2494,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "الكتابة: قائمة معدات لحصة",
    "focus_en": "Writing: equipment list for a session",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-2-L08"
    ],
@@ -2511,7 +2511,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-2-L09"
    ],
@@ -2528,7 +2528,7 @@ window.CURRICULUM = {
    "domain_ar": "المهارات الفنية",
    "title_ar": "التمرير: pass, receive, control",
    "focus_en": "Passing and receiving",
-   "new_words": 12,
+   "new_words": 10,
    "requires": [
     "U2-2-L10",
     "U1-2-L01"
@@ -2546,7 +2546,7 @@ window.CURRICULUM = {
    "domain_ar": "المهارات الفنية",
    "title_ar": "التسديد: shoot, strike, finish",
    "focus_en": "Shooting and finishing",
-   "new_words": 12,
+   "new_words": 10,
    "requires": [
     "U2-3-L01"
    ],
@@ -2563,7 +2563,7 @@ window.CURRICULUM = {
    "domain_ar": "المهارات الفنية",
    "title_ar": "المراوغة: dribble, feint, turn",
    "focus_en": "Dribbling and turning",
-   "new_words": 12,
+   "new_words": 10,
    "requires": [
     "U2-3-L02"
    ],
@@ -2580,7 +2580,7 @@ window.CURRICULUM = {
    "domain_ar": "المهارات الفنية",
    "title_ar": "الرأس: head, header, jump",
    "focus_en": "Heading",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U2-3-L03"
    ],
@@ -2648,7 +2648,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدرب يشرح تمرير",
    "focus_en": "Listening: a coach teaching passing",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-3-L07"
    ],
@@ -2665,7 +2665,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الكتابة: 5 جمل عن تمرين تمرير",
    "focus_en": "Writing: five sentences on a passing drill",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-3-L08"
    ],
@@ -2682,7 +2682,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار مهارات",
    "focus_en": "Review; skills test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-3-L09"
    ],
@@ -2699,7 +2699,7 @@ window.CURRICULUM = {
    "domain_ar": "الإصابات والوقاية والتأهيل",
    "title_ar": "أجزاء الجسم بالتفصيل",
    "focus_en": "Body parts in detail",
-   "new_words": 20,
+   "new_words": 12,
    "requires": [
     "U2-3-L10"
    ],
@@ -2717,7 +2717,7 @@ window.CURRICULUM = {
    "domain_ar": "الإصابات والوقاية والتأهيل",
    "title_ar": "الإصابات الشائعة: sprain, strain, knock, cramp",
    "focus_en": "Common injuries",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U2-4-L01"
    ],
@@ -2768,7 +2768,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: عند الدكتور",
    "focus_en": "Daily life: at the doctor",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U2-4-L04"
    ],
@@ -2785,7 +2785,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "الألم والمدة: it hurts when I run",
    "focus_en": "Describing pain and timing",
-   "new_words": 6,
+   "new_words": 8,
    "requires": [
     "U2-4-L05"
    ],
@@ -2802,7 +2802,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: لاعب يشتكي من إصابة",
    "focus_en": "Listening: a player reports an injury",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-4-L06"
    ],
@@ -2819,7 +2819,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "الكتابة: تقرير إصابة من 3 جمل",
    "focus_en": "Writing: three-line injury note",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-4-L07"
    ],
@@ -2836,7 +2836,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "النطق: الكلمات الطبية الطويلة",
    "focus_en": "Pronouncing long medical words",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-4-L08"
    ],
@@ -2853,7 +2853,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-4-L09"
    ],
@@ -2870,7 +2870,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الكلمات 150–400",
    "focus_en": "Vocabulary review 150–400",
-   "new_words": 0,
+   "new_words": 20,
    "requires": [
     "U2-4-L10"
    ],
@@ -2887,7 +2887,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "القراءة: إعلان أكاديمية",
    "focus_en": "Reading: an academy advert",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U2-5-L01"
    ],
@@ -2904,7 +2904,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "الكتابة: رسالة واتساب قصيرة لولي أمر",
    "focus_en": "Writing: a short parent message",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U2-5-L02"
    ],
@@ -2939,7 +2939,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: نشرة رياضية قصيرة",
    "focus_en": "Listening: a short sports bulletin",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-5-L04"
    ],
@@ -2956,7 +2956,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "الأرقام والأسعار والوقت في الحياة اليومية",
    "focus_en": "Numbers, prices and time in daily life",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U2-5-L05"
    ],
@@ -2973,7 +2973,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "أخطاء شائعة: المضارع البسيط مقابل المستمر",
    "focus_en": "Present simple vs continuous errors",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-5-L06"
    ],
@@ -2990,7 +2990,7 @@ window.CURRICULUM = {
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "مشروع: أستقبل لاعب جديد بالإنجليزي",
    "focus_en": "Project: welcoming a new player",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U2-5-L07"
    ],
@@ -3007,7 +3007,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاختبار النصفي A1.2",
    "focus_en": "A1.2 mid-test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-5-L08"
    ],
@@ -3024,7 +3024,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "خطة الأسبوع الجاي",
    "focus_en": "Next week plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U2-5-L09"
    ],
@@ -3041,7 +3041,7 @@ window.CURRICULUM = {
    "domain_ar": "الحروف والأصوات والنطق",
    "title_ar": "الماضي المنتظم: -ed ونطقه",
    "focus_en": "Regular past and its three sounds",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U2-5-L10"
    ],
@@ -3059,7 +3059,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "الماضي غير المنتظم: 30 فعل أساسي",
    "focus_en": "Thirty irregular verbs",
-   "new_words": 30,
+   "new_words": 12,
    "requires": [
     "U3-1-L01"
    ],
@@ -3111,7 +3111,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "حكي الحصة: 5 جمل متسلسلة",
    "focus_en": "Narrating a session in five sentences",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-1-L04"
    ],
@@ -3128,7 +3128,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "الماضي في تقرير المباراة",
    "focus_en": "Past tense in a match report",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-1-L05",
     "U3-1-L02"
@@ -3146,7 +3146,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أحكي عن يومي أمس",
    "focus_en": "Daily life: talking about yesterday",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U3-1-L06"
    ],
@@ -3163,7 +3163,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدرب يحكي حصة",
    "focus_en": "Listening: a coach recounts a session",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-1-L07"
    ],
@@ -3180,7 +3180,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "الكتابة: تقرير حصة من 6 جمل",
    "focus_en": "Writing: six-line session report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-1-L08"
    ],
@@ -3198,7 +3198,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-1-L09"
    ],
@@ -3215,7 +3215,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "المراكز الأحد عشر بالتفصيل",
    "focus_en": "The eleven positions",
-   "new_words": 22,
+   "new_words": 11,
    "requires": [
     "U3-1-L10"
    ],
@@ -3233,7 +3233,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "التشكيلات: 4-4-2 / 4-3-3 / 4-2-3-1",
    "focus_en": "Formations",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U3-2-L01"
    ],
@@ -3250,7 +3250,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "can / must / should في التعليمات",
    "focus_en": "Modals for instructions",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U3-2-L02"
    ],
@@ -3267,7 +3267,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "مبادئ اللعب: width, depth, penetration",
    "focus_en": "Principles of play",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U3-2-L03"
    ],
@@ -3284,7 +3284,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "الضغط والدفاع الجماعي",
    "focus_en": "Pressing and defending as a unit",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U3-2-L04"
    ],
@@ -3301,7 +3301,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "التحولات: attack to defense",
    "focus_en": "Transitions",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-2-L05"
    ],
@@ -3318,7 +3318,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أسأل عن طريق وأوصف مكان",
    "focus_en": "Daily life: asking the way",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-2-L06"
    ],
@@ -3335,7 +3335,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدرب يشرح خطة",
    "focus_en": "Listening: a coach explains a game plan",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U3-2-L07"
    ],
@@ -3352,7 +3352,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "الكتابة: أشرح تشكيل في 6 جمل",
    "focus_en": "Writing: explaining a formation",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-2-L08"
    ],
@@ -3369,7 +3369,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-2-L09"
    ],
@@ -3386,7 +3386,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "هدف الحصة: by the end of the session …",
    "focus_en": "Writing session objectives",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U3-2-L10"
    ],
@@ -3403,7 +3403,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "بناء الحصة: 60 دقيقة",
    "focus_en": "Structuring a 60-minute session",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-3-L01"
    ],
@@ -3421,7 +3421,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "التمرين المتدرج: simple → game",
    "focus_en": "Progression from drill to game",
-   "new_words": 8,
+   "new_words": 7,
    "requires": [
     "U3-3-L02"
    ],
@@ -3438,7 +3438,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "الأرقام والمساحات في التخطيط",
    "focus_en": "Numbers and areas in planning",
-   "new_words": 6,
+   "new_words": 8,
    "requires": [
     "U3-3-L03"
    ],
@@ -3455,7 +3455,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "أكتب خطة حصة كاملة (نموذج)",
    "focus_en": "A full session plan model",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-3-L04",
     "U3-3-L02",
@@ -3491,7 +3491,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: في المطار والسفر",
    "focus_en": "Daily life: airport and travel",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U3-3-L06"
    ],
@@ -3508,7 +3508,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدرب يشرح خطته",
    "focus_en": "Listening: a coach presents his plan",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U3-3-L07"
    ],
@@ -3525,7 +3525,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "الكتابة: خطة حصة 60 دقيقة",
    "focus_en": "Writing a 60-minute session plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-3-L08"
    ],
@@ -3542,7 +3542,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-3-L09"
    ],
@@ -3559,7 +3559,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "مصطلحات المباراة: score, half, extra time",
    "focus_en": "Match vocabulary",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U3-3-L10",
     "U3-1-L01"
@@ -3577,7 +3577,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أحداث المباراة: goal, assist, foul, card",
    "focus_en": "Match events",
-   "new_words": 16,
+   "new_words": 8,
    "requires": [
     "U3-4-L01"
    ],
@@ -3611,7 +3611,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "الإحصاءات البسيطة: possession, shots",
    "focus_en": "Basic match statistics",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-4-L03"
    ],
@@ -3629,7 +3629,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أحلل شوط أول في 5 جمل",
    "focus_en": "Analyzing a half in five sentences",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-4-L04"
    ],
@@ -3647,7 +3647,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "المستقبل: will / going to للخطة",
    "focus_en": "Future forms for plans",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U3-4-L05"
    ],
@@ -3664,7 +3664,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: مكالمة مع أكاديمية",
    "focus_en": "Daily life: calling an academy",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-4-L06"
    ],
@@ -3681,7 +3681,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: تعليق مباراة قصير",
    "focus_en": "Listening: short match commentary",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U3-4-L07"
    ],
@@ -3698,7 +3698,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "الكتابة: تقرير مباراة قصير",
    "focus_en": "Writing a short match report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-4-L08"
    ],
@@ -3715,7 +3715,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-4-L09"
    ],
@@ -3732,7 +3732,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "التحية واللباقة مع ولي الأمر",
    "focus_en": "Greeting a parent politely",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-4-L10"
    ],
@@ -3749,7 +3749,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "أوصف تقدم اللاعب بكلمات إيجابية",
    "focus_en": "Describing progress positively",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [
     "U3-5-L01",
     "U2-5-L03"
@@ -3785,7 +3785,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "اجتماع قصير: 3 دقائق",
    "focus_en": "A three-minute parent meeting",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U3-5-L03"
    ],
@@ -3802,7 +3802,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "الأسئلة اللي بيسألها الأهل",
    "focus_en": "The questions parents ask",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U3-5-L04"
    ],
@@ -3819,7 +3819,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أشتكي وأحل مشكلة",
    "focus_en": "Daily life: complaining and solving",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U3-5-L05"
    ],
@@ -3836,7 +3836,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: اجتماع ولي أمر حقيقي",
    "focus_en": "Listening: a real parent meeting",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-5-L06"
    ],
@@ -3853,7 +3853,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "الكتابة: رسالة تقدم شهرية",
    "focus_en": "Writing a monthly progress note",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U3-5-L07"
    ],
@@ -3870,7 +3870,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "المحادثة: 90 ثانية مع ولي أمر",
    "focus_en": "Speaking: 90 seconds with a parent",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-5-L08"
    ],
@@ -3887,7 +3887,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-5-L09"
    ],
@@ -3904,7 +3904,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الكلمات 400–800",
    "focus_en": "Vocabulary review 400–800",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U3-5-L10"
    ],
@@ -3921,7 +3921,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الأزمنة: حاضر وماضي ومستقبل",
    "focus_en": "Tense review",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L01"
    ],
@@ -3938,7 +3938,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "القراءة: تقرير مباراة أجنبي",
    "focus_en": "Reading: a foreign match report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L02"
    ],
@@ -3955,7 +3955,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: حصة كاملة مسجلة",
    "focus_en": "Listening: a whole recorded session",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U3-6-L03"
    ],
@@ -3972,7 +3972,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الكتابة: 10 جمل عن أسبوعي",
    "focus_en": "Writing: ten sentences on my week",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L04"
    ],
@@ -3989,7 +3989,7 @@ window.CURRICULUM = {
    "domain_ar": "أوامر وتعليمات المدرب",
    "title_ar": "المحادثة: أدير 10 دقائق من حصة",
    "focus_en": "Speaking: running ten minutes of a session",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U3-6-L05"
    ],
@@ -4006,7 +4006,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "أخطاء A2 الشائعة",
    "focus_en": "Common A2 errors",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L06"
    ],
@@ -4023,7 +4023,7 @@ window.CURRICULUM = {
    "domain_ar": "تخطيط الحصص",
    "title_ar": "مشروع: إدارة حصة كاملة بالإنجليزي",
    "focus_en": "Project: running a full session in English",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L07"
    ],
@@ -4040,7 +4040,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاختبار النصفي A2 (4 مهارات)",
    "focus_en": "A2 mid-test, four skills",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L08"
    ],
@@ -4057,7 +4057,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "خطة B1",
    "focus_en": "Plan for B1",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U3-6-L09"
    ],
@@ -4074,7 +4074,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "المضارع التام: I have coached for …",
    "focus_en": "Present perfect",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U3-6-L10"
    ],
@@ -4091,7 +4091,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "المضارع التام المستمر وحالة اللاعب",
    "focus_en": "Present perfect continuous",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U4-1-L01"
    ],
@@ -4108,7 +4108,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "الشرط الأول: if he trains, he will …",
    "focus_en": "First conditional",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U4-1-L02"
    ],
@@ -4125,7 +4125,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "المبني للمجهول: the session was cancelled",
    "focus_en": "Passive voice",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U4-1-L03"
    ],
@@ -4142,7 +4142,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الربط: because, although, however",
    "focus_en": "Linking ideas",
-   "new_words": 8,
+   "new_words": 6,
    "requires": [
     "U4-1-L04"
    ],
@@ -4159,7 +4159,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "القراءة: مقال تدريبي من موقع أجنبي",
    "focus_en": "Reading: a foreign coaching article",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-1-L05"
    ],
@@ -4176,7 +4176,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "الكتابة: تقرير أسبوعي 150 كلمة",
    "focus_en": "Writing a 150-word weekly report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-1-L06",
     "U3-1-L09"
@@ -4195,7 +4195,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: مشكلة في السكن مع المالك",
    "focus_en": "Daily life: a housing problem",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-1-L07"
    ],
@@ -4212,7 +4212,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: بودكاست تدريبي 5 دقائق",
    "focus_en": "Listening: a five-minute coaching podcast",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-1-L08"
    ],
@@ -4229,7 +4229,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-1-L09"
    ],
@@ -4246,7 +4246,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "بناء الهجمة من الخلف: build-up",
    "focus_en": "Build-up play",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U4-1-L10"
    ],
@@ -4264,7 +4264,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "الضغط العالي ومناطقه",
    "focus_en": "High pressing zones",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U4-2-L01"
    ],
@@ -4281,7 +4281,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "الأسماء المجردة: pressing, coverage, compactness",
    "focus_en": "Abstract tactical nouns",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-2-L02",
     "U4-2-L01"
@@ -4299,7 +4299,7 @@ window.CURRICULUM = {
    "domain_ar": "المراكز والمبادئ التكتيكية",
    "title_ar": "أشرح مبدأ تكتيكي في 8 جمل",
    "focus_en": "Explaining a principle in eight sentences",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U4-2-L03"
    ],
@@ -4316,7 +4316,7 @@ window.CURRICULUM = {
    "domain_ar": "أوامر وتعليمات المدرب",
    "title_ar": "أوامر تكتيكية وقت المباراة",
    "focus_en": "In-match tactical instructions",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-2-L04",
     "U1-2-L01"
@@ -4334,7 +4334,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أحلل خطة الخصم",
    "focus_en": "Analyzing the opponent",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-2-L05"
    ],
@@ -4351,7 +4351,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: في البنك وفتح حساب",
    "focus_en": "Daily life: opening a bank account",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-2-L06"
    ],
@@ -4368,7 +4368,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدرب يشرح مبدأ في مؤتمر",
    "focus_en": "Listening: a coach explains a principle",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-2-L07"
    ],
@@ -4385,7 +4385,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "الكتابة: تحليل خصم صفحة واحدة",
    "focus_en": "Writing a one-page opponent analysis",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-2-L08"
    ],
@@ -4402,7 +4402,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-2-L09"
    ],
@@ -4419,7 +4419,7 @@ window.CURRICULUM = {
    "domain_ar": "الإعداد البدني",
    "title_ar": "الحمل التدريبي: load, volume, intensity",
    "focus_en": "Training load",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U4-2-L10",
     "U1-3-L07"
@@ -4437,7 +4437,7 @@ window.CURRICULUM = {
    "domain_ar": "الإعداد البدني",
    "title_ar": "RPE والاستشفاء",
    "focus_en": "RPE and recovery",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U4-3-L01"
    ],
@@ -4454,7 +4454,7 @@ window.CURRICULUM = {
    "domain_ar": "الإعداد البدني",
    "title_ar": "التغذية: macros, hydration",
    "focus_en": "Nutrition basics",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-3-L02"
    ],
@@ -4471,7 +4471,7 @@ window.CURRICULUM = {
    "domain_ar": "الإصابات والوقاية والتأهيل",
    "title_ar": "الوقاية من الإصابات: screening, warm-up",
    "focus_en": "Injury prevention",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-3-L03"
    ],
@@ -4488,7 +4488,7 @@ window.CURRICULUM = {
    "domain_ar": "الإعداد البدني",
    "title_ar": "أشرح برنامج أسبوع بدني",
    "focus_en": "Explaining a weekly physical plan",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U4-3-L04"
    ],
@@ -4522,7 +4522,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أشرح مشكلة صحية للدكتور",
    "focus_en": "Daily life: explaining a health problem",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U4-3-L06"
    ],
@@ -4539,7 +4539,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: محاضرة إعداد بدني",
    "focus_en": "Listening: a fitness lecture",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-3-L07"
    ],
@@ -4556,7 +4556,7 @@ window.CURRICULUM = {
    "domain_ar": "الإعداد البدني",
    "title_ar": "الكتابة: خطة أسبوع بدني",
    "focus_en": "Writing a weekly physical plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-3-L08"
    ],
@@ -4573,7 +4573,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-3-L09"
    ],
@@ -4590,7 +4590,7 @@ window.CURRICULUM = {
    "domain_ar": "الإصابات والوقاية والتأهيل",
    "title_ar": "تشريح بسيط للعضلات والمفاصل",
    "focus_en": "Basic anatomy: muscles and joints",
-   "new_words": 20,
+   "new_words": 8,
    "requires": [
     "U4-3-L10",
     "U2-4-L01"
@@ -4608,7 +4608,7 @@ window.CURRICULUM = {
    "domain_ar": "الإصابات والوقاية والتأهيل",
    "title_ar": "أنواع الإصابات ومدة الغياب",
    "focus_en": "Injury types and time out",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U4-4-L01"
    ],
@@ -4625,7 +4625,7 @@ window.CURRICULUM = {
    "domain_ar": "الإصابات والوقاية والتأهيل",
    "title_ar": "العودة للعب: return to play",
    "focus_en": "Return to play",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-4-L02"
    ],
@@ -4642,7 +4642,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "التواصل مع الجهاز الطبي",
    "focus_en": "Talking to the medical staff",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U4-4-L03"
    ],
@@ -4659,7 +4659,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: تأمين ووثائق",
    "focus_en": "Daily life: insurance and paperwork",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U4-4-L04"
    ],
@@ -4676,7 +4676,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: تقرير طبي شفهي",
    "focus_en": "Listening: an oral medical report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-4-L05"
    ],
@@ -4693,7 +4693,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "الكتابة: تقرير إصابة مفصّل",
    "focus_en": "Writing a detailed injury report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-4-L06"
    ],
@@ -4710,7 +4710,7 @@ window.CURRICULUM = {
    "domain_ar": "أولياء الأمور",
    "title_ar": "المحادثة: أشرح إصابة لاعب لولي الأمر",
    "focus_en": "Speaking: explaining an injury to a parent",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-4-L07"
    ],
@@ -4727,7 +4727,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-4-L08"
    ],
@@ -4744,7 +4744,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "اختبار منتصف B1",
    "focus_en": "B1 mid-test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-4-L09"
    ],
@@ -4761,7 +4761,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "لغة الاجتماع: agenda, minutes, action points",
    "focus_en": "Meeting language",
-   "new_words": 14,
+   "new_words": 8,
    "requires": [
     "U4-4-L10"
    ],
@@ -4779,7 +4779,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "أشارك في اجتماع جهاز فني",
    "focus_en": "Joining a staff meeting",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-5-L01"
    ],
@@ -4796,7 +4796,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "السيرة الذاتية بالإنجليزي",
    "focus_en": "Writing a CV",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-5-L02",
     "U4-5-L01"
@@ -4814,7 +4814,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "مقابلة عمل: الأسئلة الشائعة",
    "focus_en": "Job interview questions",
-   "new_words": 14,
+   "new_words": 6,
    "requires": [
     "U4-5-L03"
    ],
@@ -4832,7 +4832,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "أجاوب على سؤال صعب",
    "focus_en": "Answering a hard question",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-5-L04"
    ],
@@ -4849,7 +4849,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الإيميل المهني: طلب وتأكيد",
    "focus_en": "Professional email",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U4-5-L05"
    ],
@@ -4866,7 +4866,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: مقابلة التأشيرة",
    "focus_en": "Daily life: visa interview",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U4-5-L06"
    ],
@@ -4883,7 +4883,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مقابلة عمل حقيقية",
    "focus_en": "Listening: a real job interview",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-5-L07"
    ],
@@ -4900,7 +4900,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "الكتابة: CV صفحة واحدة",
    "focus_en": "Writing a one-page CV",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-5-L08"
    ],
@@ -4917,7 +4917,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-5-L09"
    ],
@@ -4934,7 +4934,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الكلمات 800–1500",
    "focus_en": "Vocabulary review 800–1500",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U4-5-L10"
    ],
@@ -4951,7 +4951,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الأزمنة والشرط والمجهول",
    "focus_en": "Grammar review",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L01"
    ],
@@ -4968,7 +4968,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "القراءة: لائحة اتحاد أو أكاديمية",
    "focus_en": "Reading: a federation or academy regulation",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U4-6-L02"
    ],
@@ -4985,7 +4985,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: اجتماع جهاز فني كامل",
    "focus_en": "Listening: a full staff meeting",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L03"
    ],
@@ -5002,7 +5002,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "المحادثة: أدير اجتماع 5 دقائق",
    "focus_en": "Speaking: chairing a five-minute meeting",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L04"
    ],
@@ -5019,7 +5019,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "أخطاء B1 الشائعة",
    "focus_en": "Common B1 errors",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L05"
    ],
@@ -5036,7 +5036,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "مشروع: اجتماع جهاز فني بالإنجليزي",
    "focus_en": "Project: a staff meeting in English",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L06"
    ],
@@ -5053,7 +5053,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاختبار النصفي B1 (4 مهارات)",
    "focus_en": "B1 mid-test, four skills",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L07"
    ],
@@ -5070,7 +5070,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "خطة B2",
    "focus_en": "Plan for B2",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L08"
    ],
@@ -5087,7 +5087,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة الأخطاء الشخصية",
    "focus_en": "Personal error review",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U4-6-L09"
    ],
@@ -5104,7 +5104,7 @@ window.CURRICULUM = {
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "لغة التحفيز والتشجيع",
    "focus_en": "Motivating language",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U4-6-L10"
    ],
@@ -5121,7 +5121,7 @@ window.CURRICULUM = {
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "إعطاء تغذية راجعة صعبة",
    "focus_en": "Delivering hard feedback",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U5-1-L01",
     "U3-5-L03"
@@ -5139,7 +5139,7 @@ window.CURRICULUM = {
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "قيادة الفريق: captain, leadership",
    "focus_en": "Leadership language",
-   "new_words": 12,
+   "new_words": 8,
    "requires": [
     "U5-1-L02"
    ],
@@ -5156,7 +5156,7 @@ window.CURRICULUM = {
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "إدارة السلوك والانضباط",
    "focus_en": "Managing behavior and discipline",
-   "new_words": 10,
+   "new_words": 8,
    "requires": [
     "U5-1-L03"
    ],
@@ -5173,7 +5173,7 @@ window.CURRICULUM = {
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "محادثة فردية مع لاعب",
    "focus_en": "A one-to-one with a player",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-1-L04"
    ],
@@ -5190,7 +5190,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: خلاف مع زميل وحله",
    "focus_en": "Daily life: resolving a conflict",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U5-1-L05"
    ],
@@ -5207,7 +5207,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: محاضرة سيكولوجي رياضية",
    "focus_en": "Listening: a sport psychology lecture",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U5-1-L06"
    ],
@@ -5224,7 +5224,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "الكتابة: خطة تطوير لاعب",
    "focus_en": "Writing an individual development plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-1-L07"
    ],
@@ -5241,7 +5241,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "المحادثة: 3 دقائق إقناع لاعب",
    "focus_en": "Speaking: persuading a player",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-1-L08"
    ],
@@ -5258,7 +5258,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-1-L09"
    ],
@@ -5275,7 +5275,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "معايير التقييم: technical / tactical / physical / mental",
    "focus_en": "Assessment criteria",
-   "new_words": 16,
+   "new_words": 8,
    "requires": [
     "U5-1-L10",
     "U3-2-L01"
@@ -5293,7 +5293,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "سلالم التقييم والوصف الدقيق",
    "focus_en": "Rating scales and precise wording",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U5-2-L01"
    ],
@@ -5310,7 +5310,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "تقرير لاعب: هيكل ومنهجية",
    "focus_en": "Player report structure",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U5-2-L02",
     "U4-1-L07"
@@ -5328,7 +5328,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "مقارنة لاعبين بلغة محايدة",
    "focus_en": "Comparing players neutrally",
-   "new_words": 10,
+   "new_words": 6,
    "requires": [
     "U5-2-L03"
    ],
@@ -5345,7 +5345,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "تحديد أولويات التطوير",
    "focus_en": "Setting development priorities",
-   "new_words": 8,
+   "new_words": 7,
    "requires": [
     "U5-2-L04"
    ],
@@ -5362,7 +5362,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أشرح مشكلة إدارية",
    "focus_en": "Daily life: explaining an admin problem",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U5-2-L05"
    ],
@@ -5379,7 +5379,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدير فني يناقش تقييم",
    "focus_en": "Listening: a director discusses an appraisal",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-2-L06"
    ],
@@ -5396,7 +5396,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "الكتابة: تقرير لاعب 300 كلمة",
    "focus_en": "Writing a 300-word player report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-2-L07"
    ],
@@ -5413,7 +5413,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-2-L08"
    ],
@@ -5430,7 +5430,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "اختبار تقييم عملي",
    "focus_en": "Practical assessment task",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-2-L09"
    ],
@@ -5447,7 +5447,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "مصطلحات الإحصاء: xG, PPDA, progressive passes",
    "focus_en": "Performance metrics",
-   "new_words": 18,
+   "new_words": 7,
    "requires": [
     "U5-2-L10",
     "U3-4-L04"
@@ -5465,7 +5465,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أقرأ تقرير أداء احترافي",
    "focus_en": "Reading a professional performance report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L01"
    ],
@@ -5482,7 +5482,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "تحليل بالفيديو: أوصف لقطة",
    "focus_en": "Describing a video clip",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [
     "U5-3-L02",
     "U3-4-L05"
@@ -5500,7 +5500,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أربط الأرقام بالقرار التدريبي",
    "focus_en": "From numbers to coaching decisions",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L03"
    ],
@@ -5517,7 +5517,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أقدم تحليل مباراة 5 دقائق",
    "focus_en": "Presenting a five-minute analysis",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L04"
    ],
@@ -5534,7 +5534,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أشتري وأتعامل مع خدمة",
    "focus_en": "Daily life: buying a service",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U5-3-L05"
    ],
@@ -5551,7 +5551,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: تحليل مباراة في برنامج",
    "focus_en": "Listening: TV match analysis",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L06"
    ],
@@ -5568,7 +5568,7 @@ window.CURRICULUM = {
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "الكتابة: تحليل مباراة 400 كلمة",
    "focus_en": "Writing a 400-word match analysis",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L07"
    ],
@@ -5585,7 +5585,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L08"
    ],
@@ -5602,7 +5602,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "عرض تقديمي: 10 دقائق",
    "focus_en": "A ten-minute presentation",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-3-L09"
    ],
@@ -5619,7 +5619,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "تراخيص المدربين: UEFA C/B/A/Pro",
    "focus_en": "Coach licensing",
-   "new_words": 14,
+   "new_words": 7,
    "requires": [
     "U5-3-L10",
     "U1-4-L01"
@@ -5637,7 +5637,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "لوائح وحماية الأطفال: safeguarding",
    "focus_en": "Safeguarding",
-   "new_words": 14,
+   "new_words": 7,
    "requires": [
     "U5-4-L01"
    ],
@@ -5654,7 +5654,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "التأمين والوثائق والتسجيل",
    "focus_en": "Insurance, documents, registration",
-   "new_words": 12,
+   "new_words": 7,
    "requires": [
     "U5-4-L02"
    ],
@@ -5671,7 +5671,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "مخاطبة الاتحاد رسميًا",
    "focus_en": "Writing to a federation",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U5-4-L03"
    ],
@@ -5688,7 +5688,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "أقرأ لائحة وأستخرج الالتزامات",
    "focus_en": "Reading regulations for obligations",
-   "new_words": 0,
+   "new_words": 7,
    "requires": [
     "U5-4-L04"
    ],
@@ -5705,7 +5705,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: أوراق رسمية وتأشيرة عمل",
    "focus_en": "Daily life: work permit paperwork",
-   "new_words": 12,
+   "new_words": 7,
    "requires": [
     "U5-4-L05"
    ],
@@ -5722,7 +5722,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: اجتماع إداري",
    "focus_en": "Listening: an admin meeting",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-4-L06"
    ],
@@ -5739,7 +5739,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "الكتابة: طلب رسمي للاتحاد",
    "focus_en": "Writing a formal federation request",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-4-L07"
    ],
@@ -5756,7 +5756,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-4-L08"
    ],
@@ -5773,7 +5773,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "اختبار منتصف B2",
    "focus_en": "B2 mid-test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-4-L09"
    ],
@@ -5790,7 +5790,7 @@ window.CURRICULUM = {
    "domain_ar": "حراس المرمى",
    "title_ar": "مصطلحات الحراسة الكاملة",
    "focus_en": "Goalkeeping vocabulary",
-   "new_words": 22,
+   "new_words": 7,
    "requires": [
     "U5-4-L10",
     "U1-2-L07"
@@ -5808,7 +5808,7 @@ window.CURRICULUM = {
    "domain_ar": "حراس المرمى",
    "title_ar": "تدريب الحراس: نوعي ومتخصص",
    "focus_en": "Specialist goalkeeper coaching",
-   "new_words": 14,
+   "new_words": 6,
    "requires": [
     "U5-5-L01"
    ],
@@ -5825,7 +5825,7 @@ window.CURRICULUM = {
    "domain_ar": "حراس المرمى",
    "title_ar": "بناء خطة أسبوعية لحارس",
    "focus_en": "A goalkeeper's weekly plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-5-L02"
    ],
@@ -5842,7 +5842,7 @@ window.CURRICULUM = {
    "domain_ar": "حراس المرمى",
    "title_ar": "تحليل أداء حارس",
    "focus_en": "Analyzing a goalkeeper's performance",
-   "new_words": 12,
+   "new_words": 6,
    "requires": [
     "U5-5-L03"
    ],
@@ -5859,7 +5859,7 @@ window.CURRICULUM = {
    "domain_ar": "المحادثات اليومية",
    "title_ar": "حياة يومية: الإيجار والفواتير",
    "focus_en": "Daily life: rent and bills",
-   "new_words": 10,
+   "new_words": 7,
    "requires": [
     "U5-5-L04"
    ],
@@ -5876,7 +5876,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مدرب حراس يشرح تمرين",
    "focus_en": "Listening: a GK coach explains a drill",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-5-L05"
    ],
@@ -5893,7 +5893,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "الكتابة: تقرير حارس",
    "focus_en": "Writing a goalkeeper report",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-5-L06"
    ],
@@ -5910,7 +5910,7 @@ window.CURRICULUM = {
    "domain_ar": "حراس المرمى",
    "title_ar": "المحادثة: أشرح خطة تخصصية",
    "focus_en": "Speaking: explaining a specialist plan",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-5-L07"
    ],
@@ -5927,7 +5927,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "مراجعة واختبار",
    "focus_en": "Review and test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-5-L08"
    ],
@@ -5944,7 +5944,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "اختبار عملي",
    "focus_en": "Practical test",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-5-L09"
    ],
@@ -5961,7 +5961,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة الكلمات 1500–2500",
    "focus_en": "Vocabulary review 1500–2500",
-   "new_words": 0,
+   "new_words": 8,
    "requires": [
     "U5-5-L10"
    ],
@@ -5978,7 +5978,7 @@ window.CURRICULUM = {
    "domain_ar": "المفردات والقواعد",
    "title_ar": "مراجعة القواعد الكبرى",
    "focus_en": "Major grammar review",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L01"
    ],
@@ -5995,7 +5995,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "القراءة: فصل من كتاب تدريبي إنجليزي",
    "focus_en": "Reading: a chapter of a coaching book",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L02"
    ],
@@ -6012,7 +6012,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاستماع: مؤتمر تدريبي كامل",
    "focus_en": "Listening: a full coaching conference talk",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L03"
    ],
@@ -6029,7 +6029,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "المحادثة: مقابلة توظيف كاملة",
    "focus_en": "Speaking: a full job interview",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L04",
     "U4-5-L04"
@@ -6047,7 +6047,7 @@ window.CURRICULUM = {
    "domain_ar": "الاجتماعات ومقابلات العمل",
    "title_ar": "الكتابة: حزمة توظيف (CV + cover letter)",
    "focus_en": "Writing a job application pack",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L05"
    ],
@@ -6064,7 +6064,7 @@ window.CURRICULUM = {
    "domain_ar": "مصطلحات الأكاديميات والاتحادات",
    "title_ar": "أسبوع عمل كامل في أكاديمية أجنبية",
    "focus_en": "A full working week in a foreign academy",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L06"
    ],
@@ -6081,7 +6081,7 @@ window.CURRICULUM = {
    "domain_ar": "تقييم اللاعبين والتقارير",
    "title_ar": "مشروع التخرج: 5 ملفات عمل بالإنجليزي",
    "focus_en": "Graduation project: five work documents",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L07"
    ],
@@ -6098,7 +6098,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "الاختبار النهائي B2 (4 مهارات)",
    "focus_en": "Final B2 test, four skills",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L08"
    ],
@@ -6115,7 +6115,7 @@ window.CURRICULUM = {
    "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
    "title_ar": "خطة C1 والاستمرار",
    "focus_en": "Plan for C1 and beyond",
-   "new_words": 0,
+   "new_words": 6,
    "requires": [
     "U5-6-L09"
    ],

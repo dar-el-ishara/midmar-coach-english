@@ -1,0 +1,68 @@
+{
+ "total": 7,
+ "entries": [
+  {
+   "err": "CONS-06",
+   "en": "compactness",
+   "field": "ar",
+   "before": "التماسك",
+   "after": "التراص",
+   "why": "المعجم كان «التماسك» والدروس «التقارب» — وحّدنا على «التراص».",
+   "status": "applied"
+  },
+  {
+   "err": "CONS-06",
+   "en": "compactness",
+   "field": "ex_life_ar",
+   "before": "التماسك أساسنا الدفاعي.",
+   "after": "التراص أساسنا الدفاعي.",
+   "why": "نفس المصطلح في المثال.",
+   "status": "applied"
+  },
+  {
+   "err": "FACT-10",
+   "en": "half-space",
+   "field": "ar",
+   "before": "نصف المساحة",
+   "after": "القناة النصفية (بين الوسط والجناح)",
+   "why": "«نصف المساحة» ترجمة حرفية مش مصطلح تكتيكي.",
+   "status": "applied"
+  },
+  {
+   "err": "FACT-10",
+   "en": "half-space",
+   "field": "ex_life_ar",
+   "before": "استلم في نصف المساحة.",
+   "after": "استلم في القناة النصفية.",
+   "why": "نفس المصطلح في المثال.",
+   "status": "applied"
+  },
+  {
+   "err": "CONS-08",
+   "en": "expected goals (xg)",
+   "field": "ex_life",
+   "before": "Our expected goals was two but we scored none.",
+   "after": "Our expected goals were two but we scored none.",
+   "why": "expected goals جمع — were مش was.",
+   "status": "no-term"
+  },
+  {
+   "err": "CONS-08",
+   "en": "expected goals",
+   "field": "ex_life",
+   "before": "Expected goals shows chance quality, not only the score.",
+   "after": "Our expected goals were two but we scored none.",
+   "why": "نفس الخطأ لو المفتاح مكتوب من غير (xG).",
+   "status": "value-differs"
+  },
+  {
+   "err": "CONS-08",
+   "en": "xg",
+   "field": "ex_life",
+   "before": "Our expected goals was two but we scored none.",
+   "after": "Our expected goals were two but we scored none.",
+   "why": "نفس الخطأ لو المفتاح xG.",
+   "status": "no-term"
+  }
+ ]
+}

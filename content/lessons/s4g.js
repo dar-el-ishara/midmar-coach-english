@@ -39,7 +39,7 @@ module.exports = [
 
   V({ id: "U4-4-L03", titleEn: "Return to play", minutes: 26, prev: ["U4-4-L02"],
     goal: "تشرح بروتوكول العودة للعب خطوة بخطوة.",
-    explain: ["المراحل: rest → light work → running → change of direction → full training → match.",
+    explain: ["المراحل ستة: rest → light work → running → change of direction → full training → match (كل مرحلة بتبدأ لما اللي قبلها يخلص من غير ألم).",
       "الجمل: He is in phase three. He is not ready for contact.",
       "كل مرحلة لها معيار واضح."],
     words: mk([["return to play", "العودة للعب", "ريتَن تو پلاي", "Return to play protocol.", "بروتوكول العودة للعب"], ["phase", "مرحلة", "فيز", "He is in phase three.", "هو في المرحلة التالتة"],
@@ -48,7 +48,7 @@ module.exports = [
       ["clearance", "تصريح طبي", "كليَرنس", "Medical clearance is needed.", "محتاج تصريح طبي"], ["setback", "انتكاسة", "سِتباك", "Any setback means we stop.", "أي انتكاسة معناها نوقف"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "Take it step by step.", a: "خدها خطوة بخطوة." }, { e: "I'm not ready yet.", a: "لسه مش جاهز." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "He is in phase three: running and change of direction, but not ready for contact.", a: "هو في المرحلة التالتة: جري وتغيير اتجاه، بس مش جاهز للاحتكاك." }, { e: "Without medical clearance, he does not play.", a: "من غير تصريح طبي، ما يلعبش." }] },
-    produce: [{ type: "write", prompt: "اكتب مراحل العودة في 6 جمل", model: "Phase one is rest. Phase two is light work. Phase three is running and change of direction. Phase four is full training. Phase five is the match. Any setback means we stop." }, { type: "say", prompt: "اشرح بروتوكول العودة", model: "He starts with light work, then running, then full training. He needs medical clearance before the match." }],
+    produce: [{ type: "write", prompt: "اكتب مراحل العودة في 6 جمل", model: "Phase one is rest. Phase two is light work. Phase three is running. Phase four is change of direction. Phase five is full training. Phase six is the match. Any setback means we stop." }, { type: "say", prompt: "اشرح بروتوكول العودة", model: "He starts with light work, then running, then full training. He needs medical clearance before the match." }],
     quiz: [{ q: "clearance =؟", options: ["تصريح طبي", "علاج", "تمرين"], answer: 0, why: "clearance." },
       { q: "«مرحلة» =؟", options: ["phase", "face", "place"], answer: 0, why: "phase." }],
     simpler: { intro: "3 مراحل: light, running, full.", bullets: ["خفيف · جري · كامل"], examples: [{ e: "Start with light work.", a: "ابدأ بشغل خفيف." }] },

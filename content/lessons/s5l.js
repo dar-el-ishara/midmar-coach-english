@@ -5,7 +5,7 @@ const mk = (rows, pos) => rows.map(([en, ar, pron, ex, exAr]) => E({ en, ar, pro
 module.exports = [
   V({ id: "U5-6-L06", titleEn: "Writing a job application pack", minutes: 32, prev: ["U5-6-L05"],
     goal: "تكتب حزمة توظيف: CV + cover letter.",
-    explain: ["الحزمة: CV صفحة + cover letter 200 كلمة.",
+    explain: ["الحزمة: CV صفحة + cover letter قصير (6 سطور).",
       "الخطاب: ليه أنا · ماذا أقدم · مثال · طلب مقابلة.",
       "الحزمة الجاهزة بتزود فرصك."],
     words: mk([["cover letter", "خطاب تقديم", "كَڤَر ليتَر", "A cover letter.", "خطاب تقديم"], ["apply for", "يقدم على", "أپلاي فور", "I am applying for the coaching role.", "بقدم على وظيفة التدريب"],

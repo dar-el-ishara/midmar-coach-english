@@ -17,7 +17,7 @@ module.exports = [
     pitchUse: { title: "في الملعب", items: [{ e: "I have coached under-14 teams for four years and I have worked with two academies.", a: "درّبت فرق تحت 14 لأربع سنين واشتغلت مع أكاديميتين." }, { e: "Have you ever run a session in English?", a: "أدرت حصة بالإنجليزي في يوم؟" }] },
     produce: [{ type: "write", prompt: "اكتب 4 جمل عن خبرتك بالمضارع التام", model: "I have coached for four years. I have worked with two academies. I have never coached abroad. I have already planned next week's sessions." }, { type: "say", prompt: "اتكلم 45 ثانية عن خبرتك", model: "I have coached for four years. I have worked with under-14 and under-16 teams. I have never worked abroad, but I have studied English every day." }],
     quiz: [{ q: "الصح: I ___ coached for five years.", options: ["have", "has", "am"], answer: 0, why: "I + have." },
-      { q: "«لسه مخلصتش» =؟", options: ["I haven't finished yet.", "I didn't finish yet.", "I don't finish yet."], answer: 0, why: "present perfect + yet." }],
+      { q: "«لسه مخلصتش» =؟", options: ["I haven't finished yet.", "I don't finished yet.", "I don't finish yet."], answer: 0, why: "present perfect + yet." }],
     simpler: { intro: "have + التصريف التالت: I have coached.", bullets: ["درّبت · اشتغلت · كسبت"], examples: [{ e: "I have coached for two years.", a: "درّبت سنتين." }] },
     altExamples: [{ e: "Have you ever coached abroad?", a: "درّبت بره في يوم؟" }] }),
 

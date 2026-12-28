@@ -30,6 +30,14 @@ entries.forEach((e) => {
   try { text = read(e.file); } catch (err) { row.status = "missing-file"; results.push(row); return; }
   if (text.indexOf(e.replace) >= 0) { row.status = "already"; results.push(row); return; }
   const n = text.split(e.find).length - 1;
+  if (e.all && n >= 1) {
+    const idx = text.indexOf(e.find);
+    row.line = lineOf(text, idx);
+    cache.set(e.file, text.split(e.find).join(e.replace));
+    row.status = "applied-all(" + n + ")";
+    results.push(row);
+    return;
+  }
   if (n === 1) {
     const idx = text.indexOf(e.find);
     row.line = lineOf(text, idx);

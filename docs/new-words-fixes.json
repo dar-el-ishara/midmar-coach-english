@@ -1,0 +1,1330 @@
+{
+ "total": 265,
+ "entries": [
+  {
+   "lesson": "U0-1-L01",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U0-1-L02",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U0-1-L03",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U0-1-L04",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U0-1-L05",
+   "before": 10,
+   "after": 6
+  },
+  {
+   "lesson": "U0-1-L06",
+   "before": 0,
+   "after": 5
+  },
+  {
+   "lesson": "U0-1-L07",
+   "before": 8,
+   "after": 4
+  },
+  {
+   "lesson": "U0-1-L10",
+   "before": 0,
+   "after": 5
+  },
+  {
+   "lesson": "U0-2-L01",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-2-L02",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-2-L03",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-2-L04",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-2-L05",
+   "before": 10,
+   "after": 5
+  },
+  {
+   "lesson": "U0-2-L07",
+   "before": 12,
+   "after": 13
+  },
+  {
+   "lesson": "U0-2-L08",
+   "before": 10,
+   "after": 5
+  },
+  {
+   "lesson": "U0-2-L09",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-2-L10",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-3-L02",
+   "before": 14,
+   "after": 12
+  },
+  {
+   "lesson": "U0-3-L03",
+   "before": 20,
+   "after": 17
+  },
+  {
+   "lesson": "U0-3-L04",
+   "before": 8,
+   "after": 5
+  },
+  {
+   "lesson": "U0-3-L07",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-3-L08",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-3-L09",
+   "before": 8,
+   "after": 4
+  },
+  {
+   "lesson": "U0-3-L10",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U0-4-L09",
+   "before": 0,
+   "after": 5
+  },
+  {
+   "lesson": "U0-4-L10",
+   "before": 0,
+   "after": 4
+  },
+  {
+   "lesson": "U1-1-L01",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U1-1-L02",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U1-1-L04",
+   "before": 10,
+   "after": 6
+  },
+  {
+   "lesson": "U1-1-L06",
+   "before": 16,
+   "after": 8
+  },
+  {
+   "lesson": "U1-1-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-1-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-2-L07",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U1-2-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-2-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-3-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-3-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-4-L02",
+   "before": 6,
+   "after": 8
+  },
+  {
+   "lesson": "U1-4-L03",
+   "before": 6,
+   "after": 8
+  },
+  {
+   "lesson": "U1-4-L04",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U1-4-L07",
+   "before": 14,
+   "after": 12
+  },
+  {
+   "lesson": "U1-4-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-4-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L01",
+   "before": 0,
+   "after": 20
+  },
+  {
+   "lesson": "U1-5-L02",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U1-5-L03",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L04",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L06",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U1-5-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-1-L01",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U2-1-L03",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U2-1-L04",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U2-1-L06",
+   "before": 14,
+   "after": 12
+  },
+  {
+   "lesson": "U2-1-L07",
+   "before": 14,
+   "after": 12
+  },
+  {
+   "lesson": "U2-1-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-1-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-1-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-2-L02",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U2-2-L04",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U2-2-L07",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U2-2-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-2-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-2-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-3-L01",
+   "before": 12,
+   "after": 10
+  },
+  {
+   "lesson": "U2-3-L02",
+   "before": 12,
+   "after": 10
+  },
+  {
+   "lesson": "U2-3-L03",
+   "before": 12,
+   "after": 10
+  },
+  {
+   "lesson": "U2-3-L04",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U2-3-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-3-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-3-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-4-L01",
+   "before": 20,
+   "after": 12
+  },
+  {
+   "lesson": "U2-4-L02",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U2-4-L05",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U2-4-L06",
+   "before": 6,
+   "after": 8
+  },
+  {
+   "lesson": "U2-4-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-4-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-4-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-4-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-5-L01",
+   "before": 0,
+   "after": 20
+  },
+  {
+   "lesson": "U2-5-L02",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U2-5-L03",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U2-5-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-5-L06",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U2-5-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-5-L08",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U2-5-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U2-5-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-1-L01",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U3-1-L02",
+   "before": 30,
+   "after": 12
+  },
+  {
+   "lesson": "U3-1-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-1-L06",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-1-L07",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U3-1-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-1-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-1-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-2-L01",
+   "before": 22,
+   "after": 11
+  },
+  {
+   "lesson": "U3-2-L02",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U3-2-L03",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U3-2-L04",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U3-2-L05",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U3-2-L06",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-2-L07",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-2-L08",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U3-2-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-2-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-3-L01",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U3-3-L02",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-3-L03",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lesson": "U3-3-L04",
+   "before": 6,
+   "after": 8
+  },
+  {
+   "lesson": "U3-3-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-3-L07",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U3-3-L08",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U3-3-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-3-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-4-L01",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U3-4-L02",
+   "before": 16,
+   "after": 8
+  },
+  {
+   "lesson": "U3-4-L04",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-4-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-4-L06",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U3-4-L07",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-4-L08",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U3-4-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-4-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-5-L01",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U3-5-L02",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U3-5-L04",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U3-5-L05",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U3-5-L06",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U3-5-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-5-L08",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U3-5-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-5-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L01",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U3-6-L02",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L03",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L04",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U3-6-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L06",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U3-6-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U3-6-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L01",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-1-L02",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L03",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L04",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L05",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L06",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L08",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-1-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-1-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-2-L01",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U4-2-L02",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U4-2-L03",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-2-L04",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U4-2-L05",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-2-L06",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-2-L07",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-2-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-2-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-2-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-3-L01",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U4-3-L02",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-3-L03",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-3-L04",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-3-L05",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U4-3-L07",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-3-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-3-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-3-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-4-L01",
+   "before": 20,
+   "after": 8
+  },
+  {
+   "lesson": "U4-4-L02",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U4-4-L03",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-4-L04",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-4-L05",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-4-L06",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-4-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-4-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-4-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-4-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-5-L01",
+   "before": 14,
+   "after": 8
+  },
+  {
+   "lesson": "U4-5-L02",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-5-L03",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U4-5-L04",
+   "before": 14,
+   "after": 6
+  },
+  {
+   "lesson": "U4-5-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-5-L06",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-5-L07",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U4-5-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-5-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-5-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L01",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U4-6-L02",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L03",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U4-6-L04",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L06",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U4-6-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-1-L01",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U5-1-L02",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U5-1-L03",
+   "before": 12,
+   "after": 8
+  },
+  {
+   "lesson": "U5-1-L04",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lesson": "U5-1-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-1-L06",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U5-1-L07",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U5-1-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-1-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-1-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-2-L01",
+   "before": 16,
+   "after": 8
+  },
+  {
+   "lesson": "U5-2-L02",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U5-2-L03",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U5-2-L04",
+   "before": 10,
+   "after": 6
+  },
+  {
+   "lesson": "U5-2-L05",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lesson": "U5-2-L06",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U5-2-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-2-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-2-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-2-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L01",
+   "before": 18,
+   "after": 7
+  },
+  {
+   "lesson": "U5-3-L02",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L03",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L04",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L06",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U5-3-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-3-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-4-L01",
+   "before": 14,
+   "after": 7
+  },
+  {
+   "lesson": "U5-4-L02",
+   "before": 14,
+   "after": 7
+  },
+  {
+   "lesson": "U5-4-L03",
+   "before": 12,
+   "after": 7
+  },
+  {
+   "lesson": "U5-4-L04",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U5-4-L05",
+   "before": 0,
+   "after": 7
+  },
+  {
+   "lesson": "U5-4-L06",
+   "before": 12,
+   "after": 7
+  },
+  {
+   "lesson": "U5-4-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-4-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-4-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-4-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L01",
+   "before": 22,
+   "after": 7
+  },
+  {
+   "lesson": "U5-5-L02",
+   "before": 14,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L03",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L04",
+   "before": 12,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L05",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lesson": "U5-5-L06",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-5-L10",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L01",
+   "before": 0,
+   "after": 8
+  },
+  {
+   "lesson": "U5-6-L02",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L03",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L04",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L05",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L06",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L07",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L08",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L09",
+   "before": 0,
+   "after": 6
+  },
+  {
+   "lesson": "U5-6-L10",
+   "before": 0,
+   "after": 6
+  }
+ ]
+}

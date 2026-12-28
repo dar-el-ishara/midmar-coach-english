@@ -1,0 +1,1566 @@
+{
+ "total": 223,
+ "entries": [
+  {
+   "lesson": "U2-1-L02",
+   "wordIndex": 4,
+   "en": "always",
+   "before": "تعبير",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-1-L02",
+   "wordIndex": 5,
+   "en": "usually",
+   "before": "تعبير",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-1-L03",
+   "wordIndex": 7,
+   "en": "early",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-1-L05",
+   "wordIndex": 5,
+   "en": "before",
+   "before": "ظرف",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U2-1-L06",
+   "wordIndex": 0,
+   "en": "order",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L06",
+   "wordIndex": 1,
+   "en": "would like",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L06",
+   "wordIndex": 8,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-1-L06",
+   "wordIndex": 9,
+   "en": "drink",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L06",
+   "wordIndex": 10,
+   "en": "spicy",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-1-L07",
+   "wordIndex": 7,
+   "en": "medium",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-1-L07",
+   "wordIndex": 9,
+   "en": "try on",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L07",
+   "wordIndex": 11,
+   "en": "wear",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L08",
+   "wordIndex": 4,
+   "en": "busy",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-1-L08",
+   "wordIndex": 5,
+   "en": "rest",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L09",
+   "wordIndex": 0,
+   "en": "start",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L09",
+   "wordIndex": 1,
+   "en": "end",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-1-L10",
+   "wordIndex": 5,
+   "en": "start",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L03",
+   "wordIndex": 1,
+   "en": "area",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-2-L03",
+   "wordIndex": 4,
+   "en": "corner",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-2-L03",
+   "wordIndex": 6,
+   "en": "equipment",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-2-L03",
+   "wordIndex": 7,
+   "en": "ready",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-2-L05",
+   "wordIndex": 6,
+   "en": "check",
+   "before": "صفة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L05",
+   "wordIndex": 7,
+   "en": "fix",
+   "before": "صفة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L06",
+   "wordIndex": 5,
+   "en": "withdraw",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L06",
+   "wordIndex": 6,
+   "en": "pay",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L06",
+   "wordIndex": 10,
+   "en": "cheap",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-2-L06",
+   "wordIndex": 11,
+   "en": "expensive",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-2-L07",
+   "wordIndex": 1,
+   "en": "speak to",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L07",
+   "wordIndex": 3,
+   "en": "call back",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L07",
+   "wordIndex": 4,
+   "en": "hold on",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L07",
+   "wordIndex": 6,
+   "en": "available",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-2-L08",
+   "wordIndex": 4,
+   "en": "where",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-2-L08",
+   "wordIndex": 5,
+   "en": "here",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-2-L09",
+   "wordIndex": 2,
+   "en": "for",
+   "before": "اسم",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U2-2-L10",
+   "wordIndex": 2,
+   "en": "check",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-2-L10",
+   "wordIndex": 5,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-3-L01",
+   "wordIndex": 0,
+   "en": "pass",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-3-L01",
+   "wordIndex": 1,
+   "en": "receive",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-3-L01",
+   "wordIndex": 2,
+   "en": "control",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-3-L03",
+   "wordIndex": 1,
+   "en": "feint",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-3-L03",
+   "wordIndex": 6,
+   "en": "close control",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-3-L03",
+   "wordIndex": 7,
+   "en": "change of pace",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-3-L04",
+   "wordIndex": 0,
+   "en": "head",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-3-L04",
+   "wordIndex": 2,
+   "en": "jump",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-3-L05",
+   "wordIndex": 1,
+   "en": "quickly",
+   "before": "تعبير",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-3-L06",
+   "wordIndex": 6,
+   "en": "good",
+   "before": "تعبير",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-3-L07",
+   "wordIndex": 8,
+   "en": "included",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-3-L08",
+   "wordIndex": 3,
+   "en": "correct",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-4-L03",
+   "wordIndex": 1,
+   "en": "rest",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-4-L05",
+   "wordIndex": 1,
+   "en": "hurt",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-4-L05",
+   "wordIndex": 2,
+   "en": "move",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-4-L05",
+   "wordIndex": 5,
+   "en": "come back",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-4-L06",
+   "wordIndex": 1,
+   "en": "after",
+   "before": "تعبير",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U2-4-L06",
+   "wordIndex": 2,
+   "en": "before",
+   "before": "تعبير",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U2-4-L06",
+   "wordIndex": 5,
+   "en": "a lot",
+   "before": "تعبير",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-4-L07",
+   "wordIndex": 3,
+   "en": "since",
+   "before": "فعل",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U2-4-L10",
+   "wordIndex": 3,
+   "en": "rest",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-5-L03",
+   "wordIndex": 1,
+   "en": "tomorrow",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U2-5-L04",
+   "wordIndex": 2,
+   "en": "corner",
+   "before": "تعبير",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-5-L04",
+   "wordIndex": 6,
+   "en": "so",
+   "before": "تعبير",
+   "after": "أداة ربط"
+  },
+  {
+   "lesson": "U2-5-L05",
+   "wordIndex": 4,
+   "en": "match report",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-5-L05",
+   "wordIndex": 5,
+   "en": "next match",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U2-5-L06",
+   "wordIndex": 7,
+   "en": "in",
+   "before": "اسم",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U2-5-L09",
+   "wordIndex": 1,
+   "en": "pass",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U2-5-L09",
+   "wordIndex": 5,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U2-5-L10",
+   "wordIndex": 0,
+   "en": "next week",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-1-L03",
+   "wordIndex": 2,
+   "en": "tired",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-1-L03",
+   "wordIndex": 3,
+   "en": "hot",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-1-L03",
+   "wordIndex": 4,
+   "en": "cold",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-1-L03",
+   "wordIndex": 5,
+   "en": "good",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-1-L03",
+   "wordIndex": 6,
+   "en": "bad",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-1-L03",
+   "wordIndex": 7,
+   "en": "hard",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-1-L04",
+   "wordIndex": 2,
+   "en": "yesterday",
+   "before": "تعبير",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-1-L04",
+   "wordIndex": 3,
+   "en": "last week",
+   "before": "تعبير",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-1-L08",
+   "wordIndex": 0,
+   "en": "recount",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-1-L08",
+   "wordIndex": 3,
+   "en": "improved",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-1-L08",
+   "wordIndex": 4,
+   "en": "because",
+   "before": "اسم",
+   "after": "أداة ربط"
+  },
+  {
+   "lesson": "U3-1-L08",
+   "wordIndex": 5,
+   "en": "so",
+   "before": "اسم",
+   "after": "أداة ربط"
+  },
+  {
+   "lesson": "U3-1-L10",
+   "wordIndex": 0,
+   "en": "yesterday",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-1-L10",
+   "wordIndex": 1,
+   "en": "last week",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-2-L02",
+   "wordIndex": 6,
+   "en": "switch",
+   "before": "اسم",
+   "after": "أمر"
+  },
+  {
+   "lesson": "U3-2-L03",
+   "wordIndex": 5,
+   "en": "allowed",
+   "before": "فعل مساعد",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-2-L05",
+   "wordIndex": 3,
+   "en": "press trigger",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-2-L05",
+   "wordIndex": 4,
+   "en": "cover shadow",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-2-L05",
+   "wordIndex": 5,
+   "en": "compact block",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-2-L05",
+   "wordIndex": 6,
+   "en": "counter-press",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-2-L07",
+   "wordIndex": 6,
+   "en": "corner",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-2-L08",
+   "wordIndex": 2,
+   "en": "drop",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-2-L09",
+   "wordIndex": 0,
+   "en": "explain",
+   "before": "عبارة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-2-L09",
+   "wordIndex": 1,
+   "en": "first",
+   "before": "عبارة",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-2-L09",
+   "wordIndex": 4,
+   "en": "because",
+   "before": "عبارة",
+   "after": "أداة ربط"
+  },
+  {
+   "lesson": "U3-2-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-2-L10",
+   "wordIndex": 5,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-3-L01",
+   "wordIndex": 4,
+   "en": "focus on",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-3-L06",
+   "wordIndex": 5,
+   "en": "water break",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-3-L06",
+   "wordIndex": 6,
+   "en": "too easy",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-3-L08",
+   "wordIndex": 1,
+   "en": "today",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-3-L08",
+   "wordIndex": 2,
+   "en": "first",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-3-L08",
+   "wordIndex": 3,
+   "en": "after that",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-3-L08",
+   "wordIndex": 5,
+   "en": "questions",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-3-L09",
+   "wordIndex": 5,
+   "en": "clear",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-3-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-3-L10",
+   "wordIndex": 5,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-4-L05",
+   "wordIndex": 4,
+   "en": "weakness",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-4-L06",
+   "wordIndex": 2,
+   "en": "tomorrow",
+   "before": "فعل مساعد",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-4-L06",
+   "wordIndex": 3,
+   "en": "next week",
+   "before": "فعل مساعد",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-4-L06",
+   "wordIndex": 5,
+   "en": "probably",
+   "before": "فعل مساعد",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-4-L07",
+   "wordIndex": 4,
+   "en": "available",
+   "before": "عبارة",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-4-L07",
+   "wordIndex": 6,
+   "en": "call back",
+   "before": "عبارة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-4-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-4-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-5-L01",
+   "wordIndex": 4,
+   "en": "progress",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-5-L02",
+   "wordIndex": 1,
+   "en": "confident",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-5-L02",
+   "wordIndex": 5,
+   "en": "a lot",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-5-L05",
+   "wordIndex": 3,
+   "en": "practice",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U3-5-L08",
+   "wordIndex": 2,
+   "en": "improved",
+   "before": "عبارة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-5-L09",
+   "wordIndex": 0,
+   "en": "first",
+   "before": "عبارة",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-5-L09",
+   "wordIndex": 4,
+   "en": "because",
+   "before": "عبارة",
+   "after": "أداة ربط"
+  },
+  {
+   "lesson": "U3-5-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-5-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-6-L01",
+   "wordIndex": 4,
+   "en": "improved",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U3-6-L01",
+   "wordIndex": 5,
+   "en": "available",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-6-L03",
+   "wordIndex": 2,
+   "en": "after",
+   "before": "اسم",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U3-6-L04",
+   "wordIndex": 5,
+   "en": "good",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-6-L05",
+   "wordIndex": 4,
+   "en": "next week",
+   "before": "عبارة",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U3-6-L06",
+   "wordIndex": 4,
+   "en": "correct",
+   "before": "فعل",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U3-6-L08",
+   "wordIndex": 4,
+   "en": "clear",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 1,
+   "en": "since",
+   "before": "فعل",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 2,
+   "en": "for",
+   "before": "فعل",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 3,
+   "en": "already",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 4,
+   "en": "yet",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 5,
+   "en": "ever",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 6,
+   "en": "never",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L01",
+   "wordIndex": 7,
+   "en": "experience",
+   "before": "فعل",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-1-L02",
+   "wordIndex": 3,
+   "en": "all week",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L02",
+   "wordIndex": 4,
+   "en": "lately",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L02",
+   "wordIndex": 5,
+   "en": "recently",
+   "before": "فعل",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L03",
+   "wordIndex": 1,
+   "en": "will improve",
+   "before": "أداة ربط",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-1-L03",
+   "wordIndex": 3,
+   "en": "if not",
+   "before": "أداة ربط",
+   "after": "عبارة"
+  },
+  {
+   "lesson": "U4-1-L03",
+   "wordIndex": 4,
+   "en": "as long as",
+   "before": "أداة ربط",
+   "after": "عبارة"
+  },
+  {
+   "lesson": "U4-1-L03",
+   "wordIndex": 5,
+   "en": "result",
+   "before": "أداة ربط",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-1-L04",
+   "wordIndex": 5,
+   "en": "by",
+   "before": "فعل",
+   "after": "حرف جر"
+  },
+  {
+   "lesson": "U4-1-L05",
+   "wordIndex": 2,
+   "en": "however",
+   "before": "أداة ربط",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L05",
+   "wordIndex": 3,
+   "en": "therefore",
+   "before": "أداة ربط",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L05",
+   "wordIndex": 4,
+   "en": "in addition",
+   "before": "أداة ربط",
+   "after": "عبارة"
+  },
+  {
+   "lesson": "U4-1-L06",
+   "wordIndex": 1,
+   "en": "according to the article",
+   "before": "اسم",
+   "after": "عبارة"
+  },
+  {
+   "lesson": "U4-1-L06",
+   "wordIndex": 4,
+   "en": "claim",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-1-L07",
+   "wordIndex": 1,
+   "en": "this week",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-1-L07",
+   "wordIndex": 5,
+   "en": "attach",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-1-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-1-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-2-L01",
+   "wordIndex": 5,
+   "en": "progress the ball",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L01",
+   "wordIndex": 7,
+   "en": "press-resistant",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-2-L02",
+   "wordIndex": 5,
+   "en": "jump",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L02",
+   "wordIndex": 7,
+   "en": "screen",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L04",
+   "wordIndex": 0,
+   "en": "principle",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-2-L04",
+   "wordIndex": 1,
+   "en": "aim",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-2-L04",
+   "wordIndex": 3,
+   "en": "common mistake",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-2-L04",
+   "wordIndex": 4,
+   "en": "correction",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-2-L04",
+   "wordIndex": 5,
+   "en": "measure",
+   "before": "عبارة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L05",
+   "wordIndex": 1,
+   "en": "drop",
+   "before": "أمر",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L05",
+   "wordIndex": 5,
+   "en": "tight",
+   "before": "أمر",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-2-L05",
+   "wordIndex": 7,
+   "en": "tempo",
+   "before": "أمر",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-2-L06",
+   "wordIndex": 4,
+   "en": "exploit",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L06",
+   "wordIndex": 7,
+   "en": "report on",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L07",
+   "wordIndex": 5,
+   "en": "withdraw",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L08",
+   "wordIndex": 1,
+   "en": "believe in",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L08",
+   "wordIndex": 5,
+   "en": "explain",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L09",
+   "wordIndex": 4,
+   "en": "avoid",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L09",
+   "wordIndex": 5,
+   "en": "focus on",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-2-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-2-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-3-L01",
+   "wordIndex": 7,
+   "en": "monitor",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L02",
+   "wordIndex": 1,
+   "en": "rate",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L04",
+   "wordIndex": 7,
+   "en": "prevent",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L05",
+   "wordIndex": 2,
+   "en": "medium",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-3-L05",
+   "wordIndex": 7,
+   "en": "plan for",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L06",
+   "wordIndex": 1,
+   "en": "twice",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-3-L06",
+   "wordIndex": 2,
+   "en": "three times",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-3-L06",
+   "wordIndex": 3,
+   "en": "slightly",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-3-L06",
+   "wordIndex": 5,
+   "en": "average",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-3-L06",
+   "wordIndex": 6,
+   "en": "increase",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L06",
+   "wordIndex": 7,
+   "en": "decrease",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L07",
+   "wordIndex": 1,
+   "en": "it hurts",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-3-L07",
+   "wordIndex": 3,
+   "en": "sharp",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-3-L07",
+   "wordIndex": 4,
+   "en": "dull",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-3-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-3-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-4-L05",
+   "wordIndex": 1,
+   "en": "claim",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-4-L09",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-4-L09",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-5-L04",
+   "wordIndex": 3,
+   "en": "weakness",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-5-L09",
+   "wordIndex": 5,
+   "en": "available",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-5-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-5-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U4-6-L02",
+   "wordIndex": 5,
+   "en": "if",
+   "before": "فعل",
+   "after": "أداة ربط"
+  },
+  {
+   "lesson": "U4-6-L04",
+   "wordIndex": 4,
+   "en": "next week",
+   "before": "اسم",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U4-6-L06",
+   "wordIndex": 5,
+   "en": "equipment",
+   "before": "تصحيح",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U4-6-L08",
+   "wordIndex": 3,
+   "en": "pass",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U4-6-L10",
+   "wordIndex": 1,
+   "en": "fix",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U5-1-L07",
+   "wordIndex": 4,
+   "en": "focus",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U5-1-L10",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-1-L10",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-2-L07",
+   "wordIndex": 4,
+   "en": "average",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-2-L09",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-2-L09",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-3-L03",
+   "wordIndex": 4,
+   "en": "outcome",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U5-3-L05",
+   "wordIndex": 2,
+   "en": "therefore",
+   "before": "عبارة",
+   "after": "ظرف"
+  },
+  {
+   "lesson": "U5-3-L05",
+   "wordIndex": 4,
+   "en": "summary",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U5-3-L05",
+   "wordIndex": 5,
+   "en": "recommendation",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U5-3-L06",
+   "wordIndex": 4,
+   "en": "included",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-3-L09",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-3-L09",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-4-L04",
+   "wordIndex": 6,
+   "en": "attach",
+   "before": "عبارة",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U5-4-L09",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-4-L09",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-5-L04",
+   "wordIndex": 4,
+   "en": "claim",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U5-5-L08",
+   "wordIndex": 3,
+   "en": "measure",
+   "before": "اسم",
+   "after": "فعل"
+  },
+  {
+   "lesson": "U5-5-L09",
+   "wordIndex": 2,
+   "en": "ready",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-5-L09",
+   "wordIndex": 4,
+   "en": "confident",
+   "before": "اسم",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-6-L05",
+   "wordIndex": 4,
+   "en": "strength",
+   "before": "عبارة",
+   "after": "اسم"
+  },
+  {
+   "lesson": "U5-6-L05",
+   "wordIndex": 5,
+   "en": "available",
+   "before": "عبارة",
+   "after": "صفة"
+  },
+  {
+   "lesson": "U5-6-L06",
+   "wordIndex": 4,
+   "en": "attach",
+   "before": "اسم",
+   "after": "فعل"
+  }
+ ]
+}

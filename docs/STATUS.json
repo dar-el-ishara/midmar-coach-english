@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-28T08:48:21.815Z",
+  "built": "2026-12-28T08:57:06.652Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
@@ -41,7 +41,7 @@
     }
   },
   "content": {
-    "words": 2379,
+    "words": 2383,
     "drills": 1600,
     "quizzes": 694,
     "produces": 645,

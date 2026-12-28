@@ -57,7 +57,7 @@ module.exports = [
     explain: ["المعايير: saves, saves from crosses, distribution accuracy, errors leading to shots.",
       "الجمل: He made four saves and one error leading to a shot.",
       "التحليل العادل بيمنع الظلم."],
-    words: mk([["saves", "إنقاذات", "سيڤز", "He made four saves.", "عمل أربع إنقاذات"], ["save percentage", "نسبة الإنقاذ", "سيڤ پِرسِنتيج", "His save percentage is 75.", "نسبة إنقاذه 75"],
+    words: mk([["saves", "إنقاذات", "سيڤز", "He made four saves.", "عمل أربع إنقاذات"], ["save percentage", "نسبة الإنقاذ", "سيڤ پِرسِنتيج", "His save percentage is 67.", "نسبة إنقاذه 67"],
       ["error leading to a shot", "خطأ يؤدي لتسديدة", "إرَر ليدينج تو أ شوت", "One error leading to a shot.", "خطأ واحد أدى لتسديدة"], ["distribution accuracy", "دقة التوزيع", "ديستريبيوشِن أكيورَسي", "Distribution accuracy is 68 percent.", "دقة التوزيع 68%"],
       ["claim", "ياخد الكرة", "كليم", "He claimed six crosses.", "أخد ست عرضيات"], ["fair", "عادل", "فير", "A fair analysis.", "تحليل عادل"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "That's a fair point.", a: "دي نقطة عادلة." }, { e: "The numbers are clear.", a: "الأرقام واضحة." }] },

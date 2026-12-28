@@ -1,0 +1,300 @@
+{
+ "meta": {
+  "name": "تصحيحات التدقيق ٢٨/١٢/٢٠٢٦ — دفعة ٥ (S4 و S5)",
+  "note": "نفس العقد: رقم الخطأ · الملف · قبل · بعد · السبب."
+ },
+ "entries": [
+  {
+   "err": "FACT-01",
+   "lesson": "U4-3-L02",
+   "file": "content/lessons/s4e.js",
+   "find": "RPE = معدل الجهد المتصور من 1 لـ10. اللاعب بيقيّم صعوبة الحصة.",
+   "replace": "RPE = معدل الجهد المتصور من 0 لـ10 (0 = مفيش مجهود، 5 = قوي، 10 = أقصى مجهود). حمل الحصة (sRPE) = RPE × عدد دقايق الحصة.",
+   "why": "مقياس RPE بيبدأ من 0 مش 1، وsRPE كان ناقص."
+  },
+  {
+   "err": "FACT-02",
+   "lesson": "U4-3-L08",
+   "file": "content/lessons/s4f.js",
+   "find": "هتسمع: We test speed twice a month. The average sprint distance is eight hundred meters.",
+   "replace": "هتسمع: We test speed twice a month. The average high-speed running distance is about seven hundred and fifty meters, and the sprint distance is about two hundred meters.",
+   "why": "رقم مسافة الجري السريع كان غلط، ومفيش تفريق بين high-speed running وsprint."
+  },
+  {
+   "err": "FACT-02b",
+   "lesson": "U4-3-L08",
+   "file": "content/lessons/s4f.js",
+   "find": "{ e: \"We test speed twice a month and the average sprint distance is eight hundred meters.\"",
+   "replace": "{ e: \"We test speed twice a month: high-speed running is about seven hundred and fifty meters and sprint distance about two hundred meters.\"",
+   "why": "نفس الرقم الغلط في التطبيق الكروي."
+  },
+  {
+   "err": "FACT-02c",
+   "lesson": "U4-3-L08",
+   "file": "content/lessons/s4f.js",
+   "find": "The average sprint distance is eight hundred meters. The lecturer recommended more",
+   "replace": "High-speed running is about seven hundred and fifty meters and sprint distance about two hundred meters. The lecturer recommended more",
+   "why": "نفس الرقم في نموذج الإنتاج."
+  },
+  {
+   "err": "FACT-03",
+   "lesson": "U5-4-L05",
+   "file": "content/lessons/s5g.js",
+   "find": "[\"may not\", \"غير مسموح\", \"مي نوت\", \"Players may not play for two clubs.\", \"مش مسموح للاعب يلعب لناديين\"]",
+   "replace": "[\"may not\", \"غير مسموح\", \"مي نوت\", \"A player may play official matches for two clubs.\", \"اللاعب ممكن يلعب رسمي لناديين\"]",
+   "why": "قاعدة الناديين كانت مكتوبة غلط: اللاعب يتسجل في ٣ أندية ويلعب رسمي لناديين."
+  },
+  {
+   "err": "FACT-03b",
+   "lesson": "U5-4-L09",
+   "file": "content/lessons/s5h.js",
+   "find": "Players may not play for two clubs.",
+   "replace": "A player may be registered with three clubs but may play official matches for two.",
+   "why": "نفس اللائحة الغلط معادة في درس تاني."
+  },
+  {
+   "err": "FACT-05",
+   "lesson": "U4-3-L01",
+   "file": "content/lessons/s4e.js",
+   "find": "[\"session load\", \"حمل الحصة\", \"سيشن لود\", \"Session load is measured.\"",
+   "replace": "[\"session load\", \"حمل الحصة (RPE × عدد الدقايق)\", \"سيشن لود\", \"Session load = RPE × minutes.\"",
+   "why": "التعريف كان ناقص — حمل الحصة = RPE × الدقايق."
+  },
+  {
+   "err": "FACT-06",
+   "lesson": "U5-3-L01",
+   "file": "content/lessons/s5e.js",
+   "find": "xG = الأهداف المتوقعة · PPDA = تمريرات الخصم قبل التدخل · progressive passes = تمريرات متقدمة.",
+   "replace": "xG = الأهداف المتوقعة · PPDA = تمريرات الخصم ÷ الأفعال الدفاعية في منطقة الضغط (كل ما يقل، الضغط أعلى) · progressive passes = تمريرات متقدمة.",
+   "why": "تعريف PPDA كان ناقص (ناقص المقام والمعنى)."
+  },
+  {
+   "err": "FACT-06b",
+   "lesson": "U5-3-L01",
+   "file": "content/lessons/s5e.js",
+   "find": "[\"PPDA\", \"تمريرات قبل التدخل\", \"پي پي دي إي\"",
+   "replace": "[\"PPDA\", \"تمريرات الخصم لكل فعل دفاعي (مقياس الضغط)\", \"پي پي دي إي\"",
+   "why": "نفس التعريف الناقص في مدخل الكلمة."
+  },
+  {
+   "err": "FACT-06c",
+   "lesson": "U5-3-L09",
+   "file": "content/lessons/s5f.js",
+   "find": "Our PPDA was 9.4, which means the press was late.",
+   "replace": "Our PPDA was 9.4, which is close to the league average.",
+   "why": "الاستنتاج كان غلط — 9.4 مش بالضرورة ضغط متأخر."
+  },
+  {
+   "err": "FACT-07",
+   "lesson": "U4-1-L06",
+   "file": "content/lessons/s4b.js",
+   "find": "A compact block of eight players can win the ball in six seconds if the first press is correct.",
+   "replace": "Many coaches aim to win the ball back within five to six seconds if the first press is correct.",
+   "why": "رقم كان بيتقال كحقيقة ثابتة من غير مصدر — اتحول لصيغة «كتير من المدربين»."
+  },
+  {
+   "err": "FACT-07b",
+   "lesson": "U4-2-L04",
+   "file": "content/lessons/s4c.js",
+   "find": "The aim is to win the ball in six seconds.",
+   "replace": "Many coaches aim to win the ball back within five to six seconds.",
+   "why": "نفس الادعاء في درس تاني.",
+   "all": true
+  },
+  {
+   "err": "FACT-08",
+   "lesson": "U5-4-L01",
+   "file": "content/lessons/s5g.js",
+   "find": "[\"renew\", \"يجدد\", \"رينيو\", \"The license must be renewed.\", \"الرخصة لازم تتجدد\"]",
+   "replace": "[\"renew\", \"يجدد\", \"رينيو\", \"The license must be renewed every three years, with at least fifteen hours of further education.\", \"الرخصة لازم تتجدد كل تلات سنين، ومعاها ١٥ ساعة تعليم مستمر على الأقل\"]",
+   "why": "شرط التجديد كان ناقص (١٥ ساعة تعليم مستمر)."
+  },
+  {
+   "err": "FACT-09",
+   "lesson": "U4-3-L07",
+   "file": "content/lessons/s4f.js",
+   "find": "[\"dull\", \"مستمر/خفيف\", \"دَل\", \"A dull pain.\", \"ألم مستمر\"]",
+   "replace": "[\"dull\", \"غير حاد (ألم ثقيل مش نابض)\", \"دَل\", \"A dull pain.\", \"ألم ثقيل مش نابض\"]",
+   "why": "dull = غير حاد، مش «مستمر»."
+  },
+  {
+   "err": "FACT-10",
+   "lesson": "U5-3-L03",
+   "file": "content/lessons/s5e.js",
+   "find": "[\"half-space\", \"نصف المساحة\", \"هاف سپيس\", \"In the left half-space.\", \"في نصف المساحة الشمال\"]",
+   "replace": "[\"half-space\", \"القناة النصفية (بين الوسط والجناح)\", \"هاف سپيس\", \"In the left half-space.\", \"في القناة النصفية الشمال\"]",
+   "why": "«نصف المساحة» ترجمة حرفية مش مصطلح."
+  },
+  {
+   "err": "AR-01",
+   "lesson": "U4-2-L01",
+   "file": "content/lessons/s4c.js",
+   "find": "بنبني بهدف بثلاثة في الخلف والمحور بينزل بين الخطوط.",
+   "replace": "بنبني بثلاثة في الخلف والمحور بينزل بين الخطوط.",
+   "why": "كلمة «بهدف» زايدة."
+  },
+  {
+   "err": "AR-02",
+   "lesson": "U4-2-L06",
+   "file": "content/lessons/s4d.js",
+   "find": "فنبدر نستغل المساحة وراه.",
+   "replace": "فنقدر نستغل المساحة وراه.",
+   "why": "تصحيف: فنبدر → فنقدر."
+  },
+  {
+   "err": "AR-03",
+   "lesson": "U4-5-L07",
+   "file": "content/lessons/s4j.js",
+   "find": "\"My club is my sponsor.\", \"نادي هو الممول\"",
+   "replace": "\"My club is my sponsor.\", \"النادي هو الممول\"",
+   "why": "ناقص «ال»."
+  },
+  {
+   "err": "AR-03b",
+   "lesson": "U4-5-L07",
+   "file": "content/lessons/s4j.js",
+   "find": "بروح دورة تدريبية تلات أسابيع؛ نادي هو الممول.",
+   "replace": "بروح دورة تدريبية تلات أسابيع؛ النادي هو الممول.",
+   "why": "نفس النقص في التطبيق الكروي."
+  },
+  {
+   "err": "AR-04",
+   "lesson": "U4-1-L08",
+   "file": "content/lessons/s4b.js",
+   "find": "محتاجة نبرة محترمة وواضحة.",
+   "replace": "محتاج نبرة محترمة وواضحة.",
+   "why": "المخاطب مذكر."
+  },
+  {
+   "err": "AR-05",
+   "lesson": "U5-1-L03",
+   "file": "content/lessons/s5a.js",
+   "find": "\"القيادة عن الثقة مش الصويت العالي.\"",
+   "replace": "\"القيادة عن الثقة مش الصوت العالي.\"",
+   "why": "تصحيف: الصويت → الصوت."
+  },
+  {
+   "err": "QUIZ-01",
+   "lesson": "U5-2-L09",
+   "file": "content/lessons/s5d.js",
+   "find": "{ q: \"«محايد» في المقارنة يعني؟\", options: [\"whereas / compared with\", \"bad / good\", \"best / worst\"], answer: 0, why: \"لغة محايدة.\" }",
+   "replace": "{ q: \"أي عبارة بتخلي المقارنة محايدة؟\", options: [\"less effective in the air\", \"bad in the air\", \"weak in the air\"], answer: 0, why: \"less effective وصف محايد، وbad/weak أحكام.\" }",
+   "why": "السؤال كان بيسأل عن معنى «محايد» والإجابة عبارة ربط."
+  },
+  {
+   "err": "QUIZ-02",
+   "lesson": "U4-5-L02",
+   "file": "content/lessons/s4i.js",
+   "find": "{ q: \"to sum up =؟\", options: [\"خلاصة القول\", \"باختصار شديد\", \"في النهاية\"], answer: 0, why: \"to sum up = خلاصة القول.\" }",
+   "replace": "{ q: \"to sum up =؟\", options: [\"خلاصة القول\", \"من فضلك ابدأ\", \"بعد الاجتماع\"], answer: 0, why: \"to sum up = خلاصة القول.\" }",
+   "why": "خيارين كانوا صح تقريبًا (باختصار شديد / في النهاية)."
+  },
+  {
+   "err": "QUIZ-03",
+   "lesson": "U4-1-L01",
+   "file": "content/lessons/s4a.js",
+   "find": "options: [\"I haven't finished yet.\", \"I didn't finish yet.\", \"I don't finish yet.\"]",
+   "replace": "options: [\"I haven't finished yet.\", \"I don't finished yet.\", \"I don't finish yet.\"]",
+   "why": "«I didn't finish yet» مقبولة في الإنجليزي الأمريكي، فمش خيار غلط."
+  },
+  {
+   "err": "CONS-01",
+   "lesson": "U4-4-L03",
+   "file": "content/lessons/s4g.js",
+   "find": "المراحل: rest → light work → running → change of direction → full training → match.",
+   "replace": "المراحل ستة: rest → light work → running → change of direction → full training → match (كل مرحلة بتبدأ لما اللي قبلها يخلص من غير ألم).",
+   "why": "الشرح بيقول ٦ مراحل والنموذج بيقول ٥ — اتوضّح إنها ستة."
+  },
+  {
+   "err": "CONS-01b",
+   "lesson": "U4-4-L03",
+   "file": "content/lessons/s4g.js",
+   "find": "Phase one is rest. Phase two is light work. Phase three is running and change of direction. Phase four is full training. Phase five is the match.",
+   "replace": "Phase one is rest. Phase two is light work. Phase three is running. Phase four is change of direction. Phase five is full training. Phase six is the match.",
+   "why": "النموذج كان ٥ مراحل بدل ٦."
+  },
+  {
+   "err": "CONS-02",
+   "lesson": "U4-6-L02",
+   "file": "content/lessons/s4k.js",
+   "find": "[\"if\", \"لو\", \"إف\", \"If we press, we win the ball.\"",
+   "replace": "[\"if\", \"لو\", \"إف\", \"If we press, we will win the ball.\"",
+   "why": "الدرس بيعلّم first conditional والجملة zero conditional."
+  },
+  {
+   "err": "CONS-03",
+   "lesson": "U5-5-L04",
+   "file": "content/lessons/s5i.js",
+   "find": "[\"save percentage\", \"نسبة الإنقاذ\", \"سيڤ پِرسِنتيج\", \"His save percentage is 75.\", \"نسبة إنقاذه 75\"]",
+   "replace": "[\"save percentage\", \"نسبة الإنقاذ\", \"سيڤ پِرسِنتيج\", \"His save percentage is 67.\", \"نسبة إنقاذه 67\"]",
+   "why": "الرقم كان بيتناقض مع ٤ إنقاذات من ٦ (٦٧٪)."
+  },
+  {
+   "err": "CONS-04",
+   "lesson": "U5-4-L08",
+   "file": "content/lessons/s5h.js",
+   "find": "[\"kind regards\", \"مع أطيب التحيات\", \"كايند ريجاردز\", \"Kind regards, Mohamed Ali.\", \"مع أطيب التحيات، محمد علي\"]",
+   "replace": "[\"yours faithfully\", \"وتفضلوا بقبول فائق الاحترام\", \"يورز فيثفلي\", \"Yours faithfully, Mohamed Ali.\", \"وتفضلوا بقبول فائق الاحترام، محمد علي\"]",
+   "why": "بعد Dear Sir or Madam الصيغة الصح Yours faithfully مش Kind regards."
+  },
+  {
+   "err": "CONS-05",
+   "lesson": "U5-6-L06",
+   "file": "content/lessons/s5l.js",
+   "find": "الحزمة: CV صفحة + cover letter 200 كلمة.",
+   "replace": "الحزمة: CV صفحة + cover letter قصير (6 سطور).",
+   "why": "المطلوب في الدرس نفسه ٦ سطور — وحّدنا الوصف مع المهمة."
+  },
+  {
+   "err": "CONS-07",
+   "lesson": "U4-4-L10",
+   "file": "content/lessons/s4h.js",
+   "find": "titleEn: \"B1 mid-test\", minutes: 30",
+   "replace": "titleEn: \"Unit 4 test\", minutes: 30",
+   "why": "عنوانين «B1 mid-test» في نفس المرحلة — واحد بقى Unit 4 test."
+  },
+  {
+   "err": "META-02",
+   "lesson": "U4-6-L01",
+   "file": "content/lessons/s4k.js",
+   "find": "titleEn: \"Vocabulary review 800–1500\", minutes: 26",
+   "replace": "titleEn: \"Vocabulary review: B1 core words\", minutes: 26",
+   "why": "العنوان كان نطاق أرقام غير مفهوم."
+  },
+  {
+   "err": "SRC-01",
+   "lesson": "U5-6-L03",
+   "file": "content/lessons/s5k.js",
+   "find": "The chapter argues that coaching is about designing practices.",
+   "replace": "A typical coaching text argues that coaching is about designing practices.",
+   "why": "«chapter» بيدّعي فصل كتاب مش موجود — اتحول لصياغة عامة."
+  },
+  {
+   "err": "PRON-01",
+   "lesson": "U5-3",
+   "file": "content/lessons/s5f.js",
+   "find": "پوزيشن",
+   "replace": "پوزِشِن",
+   "all": true,
+   "why": "«پوزيشن» دي نطق position مش possession."
+  },
+  {
+   "err": "CONS-06",
+   "lesson": "U4-2-L03",
+   "file": "content/lessons/s4c.js",
+   "find": "\"compactness\", \"التقارب\"",
+   "replace": "\"compactness\", \"التراص\"",
+   "all": true,
+   "why": "المعجم بقى «التراص» — وحّدنا الدرس معاه."
+  },
+  {
+   "err": "CONS-06b",
+   "lesson": "U4-2-L03",
+   "file": "content/lessons/s4c.js",
+   "find": "التقارب",
+   "replace": "التراص",
+   "all": true,
+   "why": "باقي نص الدرس (شرح وقاعدة) كان لسه «التقارب» — وحّدناه على «التراص» زي المعجم."
+  }
+ ]
+}

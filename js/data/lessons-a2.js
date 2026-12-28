@@ -8,7 +8,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "explain": [
    "الماضي المنتظم: + ed: pass → passed، train → trained.",
    "النطق 3 أنواع: /t/ بعد الأصوات المهموسة (passed)، /d/ بعد الصوتية (trained)، /ɪd/ بعد t/d (wanted).",
-   "دي أهم قاعدة نطق في الماضي — لو غلطت فيها، اللاعب مش هيفهم الزمن."
+   "دي قاعدة نطق مهمة في الماضي — لو غلطت فيها، الكلمة تبقى غريبة على ودنه."
   ],
   "words": [
    {
@@ -55,7 +55,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "He wanted more.",
-     "a": "هو عايز أكتر"
+     "a": "كان عايز أكتر"
     },
     "pitch": ""
    },
@@ -189,10 +189,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "He",
+     "moved.",
      "and",
      "passed",
-     "moved."
+     "He"
     ],
     "answer": "He passed and moved.",
     "ar": "مرّر واتحرك."
@@ -200,28 +200,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I worked all day.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «We trained.» — إيه معناها؟",
     "options": [
-     "مرّر واتحرك.",
      "الحصة بدأت الساعة ستة.",
+     "اشتغلت طول اليوم.",
      "مشينا للمحل.",
-     "اشتغلت طول اليوم."
+     "اتدربنا."
     ],
     "answer": 3,
-    "why": "الجملة معناها: اشتغلت طول اليوم."
+    "why": "الجملة معناها: اتدربنا."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «لعب (ماضي)» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «لعب (ماضي)» — أنهي جملة تقولها؟",
     "options": [
-     "played",
-     "passed",
-     "trained",
-     "wanted"
+     "They played well.",
+     "He passed the ball.",
+     "We trained on Tuesday.",
+     "He wanted more."
     ],
     "answer": 0,
-    "why": "لعب (ماضي) = played"
+    "why": "لعب (ماضي) = played · They played well."
    }
   ],
   "quiz": [
@@ -306,8 +306,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  },
  "U3-1-L02": {
   "id": "U3-1-L02",
-  "titleEn": "Thirty irregular verbs",
-  "goal": "تحفظ 30 فعل شاذ في الماضي وتستخدمهم في الحكي.",
+  "titleEn": "Twelve core irregular verbs",
+  "goal": "تحفظ 12 فعل شاذ أساسي في الماضي وتستخدمهم في الحكي.",
   "minutes": 26,
   "explain": [
    "أفعال الماضي الشاذة مش بتاخد ed: go → went، see → saw، take → took.",
@@ -419,19 +419,19 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "We lost the ball.",
-     "a": "فقدنا الكورة"
+     "a": "ضيّعنا الكورة"
     },
     "pitch": ""
    },
    {
-    "en": "scored",
-    "ar": "سجل",
-    "pron": "سكورد",
+    "en": "kept",
+    "ar": "حافظ على",
+    "pron": "كيپت",
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "He scored twice.",
-     "a": "سجل مرتين"
+     "e": "He kept the ball.",
+     "a": "حافظ على الكورة"
     },
     "pitch": ""
    },
@@ -541,13 +541,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "he",
-     "won",
      "2-1",
      "and",
+     "he",
      "scored",
-     "twice."
+     "twice.",
+     "We",
+     "won"
     ],
     "answer": "We won 2-1 and he scored twice.",
     "ar": "كسبنا 2-1 وهو سجل مرتين."
@@ -555,28 +555,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I went to the market.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «We won.» — إيه معناها؟",
     "options": [
-     "كسبنا 2-1 وهو سجل مرتين.",
      "خد الكورة وجرى.",
+     "رحت السوق.",
      "شفت عيلتي.",
-     "رحت السوق."
+     "كسبنا."
     ],
     "answer": 3,
-    "why": "الجملة معناها: رحت السوق."
+    "why": "الجملة معناها: كسبنا."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «خد» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «خد» — أنهي جملة تقولها؟",
     "options": [
-     "took",
-     "went",
-     "saw",
-     "made"
+     "He took the ball.",
+     "He went home.",
+     "I saw the match.",
+     "We made a plan."
     ],
     "answer": 0,
-    "why": "خد = took"
+    "why": "خد = took · He took the ball."
    }
   ],
   "quiz": [
@@ -698,7 +698,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "tired",
     "ar": "تعبان",
     "pron": "تايرد",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "They were tired.",
@@ -710,7 +710,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "hot",
     "ar": "حر",
     "pron": "هوت",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "It was hot.",
@@ -722,7 +722,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "cold",
     "ar": "برد",
     "pron": "كولد",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "It was cold.",
@@ -734,7 +734,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "good",
     "ar": "كويس",
     "pron": "جود",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "The drill was good.",
@@ -746,7 +746,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "bad",
     "ar": "وحش",
     "pron": "باد",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "The pitch was bad.",
@@ -758,7 +758,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "hard",
     "ar": "صعب",
     "pron": "هارد",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "The session was hard.",
@@ -852,12 +852,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "The",
-     "was",
-     "but",
-     "good",
+     "session",
      "hard.",
-     "session"
+     "was",
+     "good",
+     "The",
+     "but"
     ],
     "answer": "The session was good but hard.",
     "ar": "الحصة كانت كويسة بس صعبة."
@@ -865,28 +865,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «It was a long day.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «It was good.» — إيه معناها؟",
     "options": [
-     "الحصة كانت كويسة بس صعبة.",
      "اللاعيبة كانوا تعبانين.",
+     "كان يوم طويل.",
      "كانوا في البيت.",
-     "كان يوم طويل."
+     "كان كويس."
     ],
     "answer": 3,
-    "why": "الجملة معناها: كان يوم طويل."
+    "why": "الجملة معناها: كان كويس."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «تعبان» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «تعبان» — أنهي جملة تقولها؟",
     "options": [
-     "tired",
-     "was",
-     "were",
-     "hot"
+     "They were tired.",
+     "The session was good.",
+     "The players were tired.",
+     "It was hot."
     ],
     "answer": 0,
-    "why": "تعبان = tired"
+    "why": "تعبان = tired · They were tired."
    }
   ],
   "quiz": [
@@ -994,7 +994,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "didn't",
-    "ar": "لم (نفي)",
+    "ar": "ما…ش (نفي)",
     "pron": "ديدنت",
     "pos": "تعبير",
     "ipa": "",
@@ -1008,7 +1008,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "yesterday",
     "ar": "إمبارح",
     "pron": "يستردي",
-    "pos": "تعبير",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "We trained yesterday.",
@@ -1020,7 +1020,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "last week",
     "ar": "الأسبوع اللي فات",
     "pron": "لاست ويك",
-    "pos": "تعبير",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "Last week we won.",
@@ -1112,7 +1112,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إيه معنى «did»؟",
     "options": [
-     "لم (نفي)",
+     "ما…ش (نفي)",
      "هل (ماضي)",
      "إمبارح",
      "الأسبوع اللي فات"
@@ -1123,7 +1123,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "word",
     "type": "mcq",
-    "q": "عايز تقول «لم (نفي)» — أنهي كلمة إنجليزية؟",
+    "q": "عايز تقول «ما…ش (نفي)» — أنهي كلمة إنجليزية؟",
     "options": [
      "did",
      "yesterday",
@@ -1131,19 +1131,19 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "last week"
     ],
     "answer": 2,
-    "why": "لم (نفي) = didn't"
+    "why": "ما…ش (نفي) = didn't"
    },
    {
     "dim": "sentence",
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "players",
+     "arrive",
      "on",
      "Did",
-     "the",
      "time?",
-     "arrive",
-     "players"
+     "the"
     ],
     "answer": "Did the players arrive on time?",
     "ar": "اللاعيبة وصلوا في الميعاد؟"
@@ -1151,11 +1151,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Did you eat?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Did you eat?» — إيه معناها؟",
     "options": [
-     "اللاعيبة وصلوا في الميعاد؟",
      "ما سجلناش في الشوط التاني.",
      "منمتش كويس.",
+     "من يومين.",
      "أكلت؟"
     ],
     "answer": 3,
@@ -1164,15 +1164,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «إمبارح» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «إمبارح» — أنهي جملة تقولها؟",
     "options": [
-     "yesterday",
-     "did",
-     "didn't",
-     "last week"
+     "We trained yesterday.",
+     "Did you train?",
+     "We didn't win.",
+     "Last week we won."
     ],
     "answer": 0,
-    "why": "إمبارح = yesterday"
+    "why": "إمبارح = yesterday · We trained yesterday."
    }
   ],
   "quiz": [
@@ -1205,7 +1205,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "didn't",
-     "back": "لم (نفي)"
+     "back": "ما…ش (نفي)"
     },
     {
      "front": "yesterday",
@@ -1403,12 +1403,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "on",
-     "it",
-     "and",
      "worked",
      "passing",
+     "it",
+     "We",
+     "on",
+     "and",
      "improved."
     ],
     "answer": "We worked on passing and it improved.",
@@ -1417,28 +1417,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I worked late.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «It ended early.» — إيه معناها؟",
     "options": [
-     "اشتغلنا على التمرير واتحسن.",
      "لاحظت إن الفريق كان تعبان.",
-     "خلص بدري.",
-     "اشتغلت متأخر."
+     "اشتغلت متأخر.",
+     "التمرير اتحسن.",
+     "خلص بدري."
     ],
     "answer": 3,
-    "why": "الجملة معناها: اشتغلت متأخر."
+    "why": "الجملة معناها: خلص بدري."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «اشتغل» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «اشتغل» — أنهي جملة تقولها؟",
     "options": [
-     "worked",
-     "began",
-     "arrived",
-     "noticed"
+     "We worked on passing.",
+     "The session began at six.",
+     "The players arrived early.",
+     "I noticed a problem."
     ],
     "answer": 0,
-    "why": "اشتغل = worked"
+    "why": "اشتغل = worked · We worked on passing."
    }
   ],
   "quiz": [
@@ -1502,7 +1502,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "examples": [
     {
      "e": "The session began at six.",
-     "a": "الحصة بدأت ستة."
+     "a": "الحصة بدأت الساعة ستة."
     }
    ]
   },
@@ -1562,7 +1562,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "equalised",
-    "ar": "تعادل",
+    "ar": "عدّل النتيجة",
     "pron": "إيكوالايزد",
     "pos": "فعل",
     "ipa": "",
@@ -1670,7 +1670,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "سجل",
      "بدأ",
      "استقبل هدف",
-     "تعادل"
+     "عدّل النتيجة"
     ],
     "answer": 1,
     "why": "started = بدأ"
@@ -1693,12 +1693,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
      "and",
-     "early",
+     "equalised",
+     "We",
      "late.",
      "conceded",
-     "equalised"
+     "early"
     ],
     "answer": "We conceded early and equalised late.",
     "ar": "استقبلنا بدري وتعادلنا متأخر."
@@ -1706,28 +1706,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I missed the bus.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «He missed a chance.» — إيه معناها؟",
     "options": [
-     "استقبلنا بدري وتعادلنا متأخر.",
      "سيطرنا لكن أهدرنا فرص.",
+     "فاتني الأتوبيس.",
      "غيّرنا الخطة.",
-     "فاتني الأتوبيس."
+     "أهدر فرصة."
     ],
     "answer": 3,
-    "why": "الجملة معناها: فاتني الأتوبيس."
+    "why": "الجملة معناها: أهدر فرصة."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «استقبل هدف» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «استقبل هدف» — أنهي جملة تقولها؟",
     "options": [
-     "conceded",
-     "started",
-     "scored",
-     "equalised"
+     "We conceded early.",
+     "We started well.",
+     "They scored first.",
+     "We equalised in the second half."
     ],
     "answer": 0,
-    "why": "استقبل هدف = conceded"
+    "why": "استقبل هدف = conceded · We conceded early."
    }
   ],
   "quiz": [
@@ -1768,7 +1768,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "equalised",
-     "back": "تعادل"
+     "back": "عدّل النتيجة"
     },
     {
      "front": "dominated",
@@ -1889,7 +1889,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "I slept at eleven.",
-     "a": "نمt الساعة حداشر"
+     "a": "نمت الساعة حداشر"
     },
     "pitch": ""
    }
@@ -1966,12 +1966,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "player",
      "I",
+     "yesterday.",
      "met",
      "the",
-     "new",
-     "player",
-     "yesterday."
+     "new"
     ],
     "answer": "I met the new player yesterday.",
     "ar": "قابلت اللاعب الجديد إمبارح."
@@ -1979,28 +1979,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I woke up late.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I woke up at six.» — إيه معناها؟",
     "options": [
-     "قابلت اللاعب الجديد إمبارح.",
      "شربت مية بعد التدريب.",
+     "صحيت متأخر.",
      "اشتريت عيش.",
-     "صحيت متأخر."
+     "صحيت ستة."
     ],
     "answer": 3,
-    "why": "الجملة معناها: صحيت متأخر."
+    "why": "الجملة معناها: صحيت ستة."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «أكلت» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «أكلت» — أنهي جملة تقولها؟",
     "options": [
-     "ate",
-     "woke up",
-     "met",
-     "drank"
+     "I ate at eight.",
+     "I woke up at six.",
+     "I met the players.",
+     "I drank water."
     ],
     "answer": 0,
-    "why": "أكلت = ate"
+    "why": "أكلت = ate · I ate at eight."
    }
   ],
   "quiz": [
@@ -2071,7 +2071,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "altExamples": [
    {
     "e": "I slept at eleven.",
-    "a": "نمt حداشر."
+    "a": "نمت الساعة حداشر."
    }
   ]
  },
@@ -2088,9 +2088,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "words": [
    {
     "en": "recount",
-    "ar": "يحكي",
+    "ar": "يحكي / يوصف",
     "pron": "ريكَونت",
-    "pos": "اسم",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "Recount the session.",
@@ -2126,7 +2126,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "improved",
     "ar": "اتحسن",
     "pron": "إمپروڤد",
-    "pos": "اسم",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "It improved after that.",
@@ -2138,7 +2138,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "because",
     "ar": "لأن",
     "pron": "بيكوز",
-    "pos": "اسم",
+    "pos": "أداة ربط",
     "ipa": "",
     "ex": {
      "e": "Because they were tired.",
@@ -2150,7 +2150,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "so",
     "ar": "عشان كده",
     "pron": "سو",
-    "pos": "اسم",
+    "pos": "أداة ربط",
     "ipa": "",
     "ex": {
      "e": "So I changed the drill.",
@@ -2206,12 +2206,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "إيه معنى «recount»؟",
     "options": [
      "مشكلة",
-     "يحكي",
+     "يحكي / يوصف",
      "حل",
      "اتحسن"
     ],
     "answer": 1,
-    "why": "recount = يحكي"
+    "why": "recount = يحكي / يوصف"
    },
    {
     "dim": "word",
@@ -2231,15 +2231,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "I",
-     "so",
-     "The",
-     "the",
+     "players",
      "were",
      "tired,",
+     "so",
+     "I",
+     "changed",
+     "the",
      "drill.",
-     "players",
-     "changed"
+     "The"
     ],
     "answer": "The players were tired, so I changed the drill.",
     "ar": "اللاعيبة كانوا تعبانين، عشان كده غيّرت التمرين."
@@ -2247,28 +2247,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «One problem, one solution.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «It improved.» — إيه معناها؟",
     "options": [
-     "اللاعيبة كانوا تعبانين، عشان كده غيّرت التمرين.",
      "اتحسن بعد كده.",
+     "مشكلة واحدة، حل واحد.",
      "الحل كان بسيط.",
-     "مشكلة واحدة، حل واحد."
+     "اتحسن."
     ],
     "answer": 3,
-    "why": "الجملة معناها: مشكلة واحدة، حل واحد."
+    "why": "الجملة معناها: اتحسن."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «حل» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «حل» — أنهي جملة تقولها؟",
     "options": [
-     "solution",
-     "recount",
-     "problem",
-     "improved"
+     "The solution was simple.",
+     "Recount the session.",
+     "One problem today.",
+     "It improved after that."
     ],
     "answer": 0,
-    "why": "حل = solution"
+    "why": "حل = solution · The solution was simple."
    }
   ],
   "quiz": [
@@ -2297,7 +2297,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "cards": [
     {
      "front": "recount",
-     "back": "يحكي"
+     "back": "يحكي / يوصف"
     },
     {
      "front": "problem",
@@ -2397,7 +2397,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "The solution: more reps.",
+     "e": "The solution: more repetitions.",
      "a": "الحل: تكرارات أكتر"
     },
     "pitch": ""
@@ -2499,12 +2499,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "The",
-     "aim",
      "was",
-     "under",
+     "pressure.",
+     "The",
      "passing",
-     "pressure."
+     "aim",
+     "under"
     ],
     "answer": "The aim was passing under pressure.",
     "ar": "الهدف كان التمرير تحت الضغط."
@@ -2512,11 +2512,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Attendance was good.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Attendance was good.» — إيه معناها؟",
     "options": [
-     "الهدف كان التمرير تحت الضغط.",
      "الحصة الجاية هنشتغل على التسديد.",
      "الأسبوع الجاي، نفس الوقت.",
+     "الهدف كان التمرير.",
      "الحضور كان كويس."
     ],
     "answer": 3,
@@ -2525,15 +2525,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «مشكلة» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «مشكلة» — أنهي جملة تقولها؟",
     "options": [
-     "problem",
-     "attendance",
-     "aim",
-     "solution"
+     "One problem: first touch.",
+     "Attendance was good.",
+     "The aim was passing.",
+     "The solution: more repetitions."
     ],
     "answer": 0,
-    "why": "مشكلة = problem"
+    "why": "مشكلة = problem · One problem: first touch."
    }
   ],
   "quiz": [
@@ -2604,7 +2604,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "altExamples": [
    {
     "e": "Next session we work on shooting.",
-    "a": "الحصة الجاية التسديد."
+    "a": "الحصة الجاية هنشتغل على التسديد."
    }
   ]
  },
@@ -2622,11 +2622,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "yesterday",
     "ar": "إمبارح",
     "pron": "يستردي",
-    "pos": "اسم",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
-     "e": "Yesterday we trained at six.",
-     "a": "إمبارح اتدربنا الساعة ستة."
+     "e": "Yesterday was long.",
+     "a": "إمبارح كان طويل"
     },
     "pitch": ""
    },
@@ -2634,11 +2634,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "last week",
     "ar": "الأسبوع اللي فات",
     "pron": "لاست ويك",
-    "pos": "اسم",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
-     "e": "Last week we won two-one.",
-     "a": "الأسبوع اللي فات كسبنا 2-1."
+     "e": "Last week was busy.",
+     "a": "الأسبوع اللي فات كان مشغول"
     },
     "pitch": ""
    },
@@ -2649,8 +2649,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is a report.",
-     "a": "ده تقرير."
+     "e": "Write the report.",
+     "a": "اكتب التقرير"
     },
     "pitch": ""
    },
@@ -2661,8 +2661,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is a result.",
-     "a": "دي نتيجة."
+     "e": "The result was good.",
+     "a": "النتيجة كانت كويسة"
     },
     "pitch": ""
    },
@@ -2673,8 +2673,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is a match.",
-     "a": "دي مباراة."
+     "e": "We have a match on Friday.",
+     "a": "عندنا مباراة يوم الجمعة"
     },
     "pitch": ""
    },
@@ -2685,8 +2685,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is a session.",
-     "a": "دي حصة."
+     "e": "The session was hard.",
+     "a": "الحصة كانت صعبة"
     },
     "pitch": ""
    }
@@ -2763,12 +2763,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "and",
+     "improved.",
      "the",
      "trained",
      "passing",
-     "improved."
+     "and",
+     "We"
     ],
     "answer": "We trained and the passing improved.",
     "ar": "اتدربنا والتمرير اتحسن."
@@ -2776,28 +2776,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Yesterday was long.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «We won.» — إيه معناها؟",
     "options": [
-     "اتدربنا والتمرير اتحسن.",
      "استقبلنا بدري وخسرنا.",
+     "إمبارح كان طويل.",
      "الأسبوع اللي فات كان مشغول.",
-     "إمبارح كان طويل."
+     "كسبنا."
     ],
     "answer": 3,
-    "why": "الجملة معناها: إمبارح كان طويل."
+    "why": "الجملة معناها: كسبنا."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «تقرير» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «تقرير» — أنهي جملة تقولها؟",
     "options": [
-     "report",
-     "yesterday",
-     "last week",
-     "result"
+     "Write the report.",
+     "Yesterday was long.",
+     "Last week was busy.",
+     "The result was good."
     ],
     "answer": 0,
-    "why": "تقرير = report"
+    "why": "تقرير = report · Write the report."
    }
   ],
   "quiz": [
@@ -2976,14 +2976,26 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "winger",
-    "ar": "جناح",
-    "pron": "وينجر",
+    "en": "right winger",
+    "ar": "جناح أيمن",
+    "pron": "رايت وينجر",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "The winger goes wide.",
-     "a": "الجناح بيخرج للجنب"
+     "e": "The right winger goes wide.",
+     "a": "الجناح الأيمن بيخرج للجنب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "left winger",
+    "ar": "جناح أيسر",
+    "pron": "ليفت وينجر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The left winger cuts inside.",
+     "a": "الجناح الأيسر بيدخل للوسط"
     },
     "pitch": ""
    },
@@ -3084,11 +3096,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "The",
-     "the",
+     "right-back",
      "winger.",
      "overlaps",
-     "right-back"
+     "The",
+     "the"
     ],
     "answer": "The right-back overlaps the winger.",
     "ar": "الظهير الأيمن بيطلع ورا الجناح."
@@ -3096,28 +3108,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «He plays as a striker.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «He is a striker.» — إيه معناها؟",
     "options": [
-     "الظهير الأيمن بيطلع ورا الجناح.",
      "المهاجم بيفضل في النص.",
+     "بيلعب مهاجم.",
      "مركزي الوسط.",
-     "بيلعب مهاجم."
+     "هو مهاجم."
     ],
     "answer": 3,
-    "why": "الجملة معناها: بيلعب مهاجم."
+    "why": "الجملة معناها: هو مهاجم."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «قلب دفاع» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «قلب دفاع» — أنهي جملة تقولها؟",
     "options": [
-     "center-back",
-     "goalkeeper",
-     "right-back",
-     "left-back"
+     "Two center-backs.",
+     "The goalkeeper is ready.",
+     "The right-back overlaps.",
+     "The left-back is fast."
     ],
     "answer": 0,
-    "why": "قلب دفاع = center-back"
+    "why": "قلب دفاع = center-back · Two center-backs."
    }
   ],
   "quiz": [
@@ -3173,8 +3185,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "وسط مهاجم"
     },
     {
-     "front": "winger",
-     "back": "جناح"
+     "front": "right winger",
+     "back": "جناح أيمن"
     }
    ],
    "prev": [
@@ -3287,7 +3299,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "switch",
     "ar": "يغيّر",
     "pron": "سويتش",
-    "pos": "اسم",
+    "pos": "أمر",
     "ipa": "",
     "ex": {
      "e": "Switch to 4-3-3.",
@@ -3341,7 +3353,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "e": "The front three press high.",
-     "a": "التلاتة الهجوم بيضغطوا عالي."
+     "a": "التلاتة الهجومية بيضغطوا عالي."
     }
    ]
   },
@@ -3389,11 +3401,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "four-four-two",
      "and",
-     "Play",
      "stay",
      "compact.",
-     "four-four-two"
+     "Play"
     ],
     "answer": "Play four-four-two and stay compact.",
     "ar": "العبوا 4-4-2 وخليكوا قريبين."
@@ -3401,11 +3413,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Switch to plan B.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Switch to plan B.» — إيه معناها؟",
     "options": [
-     "العبوا 4-4-2 وخليكوا قريبين.",
-     "التلاتة الهجوم بيضغطوا عالي.",
+     "التلاتة الهجومية بيضغطوا عالي.",
      "حافظ على شكلك.",
+     "غيّر لـ4-3-3.",
      "غيّر لخطة ب."
     ],
     "answer": 3,
@@ -3414,15 +3426,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «خط» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «خط» — أنهي جملة تقولها؟",
     "options": [
-     "line",
-     "formation",
-     "shape",
-     "back four"
+     "The back line is high.",
+     "We play 4-4-2.",
+     "Keep your shape.",
+     "The back four is compact."
     ],
     "answer": 0,
-    "why": "خط = line"
+    "why": "خط = line · The back line is high."
    }
   ],
   "quiz": [
@@ -3580,7 +3592,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "allowed",
     "ar": "مسموح",
     "pron": "ألاود",
-    "pos": "فعل مساعد",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "You are not allowed to dive in.",
@@ -3626,7 +3638,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "e": "You can play out from the back.",
-     "a": "تقرروا تطلعوا بالكورة من ورا."
+     "a": "تقدروا تطلعوا بالكورة من الخلف."
     }
    ]
   },
@@ -3674,11 +3686,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "You",
+     "line.",
      "the",
-     "must",
      "hold",
-     "line."
+     "must",
+     "You"
     ],
     "answer": "You must hold the line.",
     "ar": "لازم تحافظوا على الخط."
@@ -3686,11 +3698,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «You should rest.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «You should rest.» — إيه معناها؟",
     "options": [
-     "لازم تحافظوا على الخط.",
-     "تقرروا تطلعوا بالكورة من ورا.",
+     "تقدروا تطلعوا بالكورة من الخلف.",
      "لازم تكون في الميعاد.",
+     "تقدر تمرر من أول لمسة.",
      "يفضل ترتاح."
     ],
     "answer": 3,
@@ -3699,15 +3711,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يفضل» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يفضل» — أنهي جملة تقولها؟",
     "options": [
-     "should",
-     "can",
-     "must",
-     "have to"
+     "You should scan early.",
+     "You can pass first time.",
+     "You must stay compact.",
+     "We have to win."
     ],
     "answer": 0,
-    "why": "يفضل = should"
+    "why": "يفضل = should · You should scan early."
    }
   ],
   "quiz": [
@@ -3963,11 +3975,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "رتّب الجملة",
     "words": [
      "and",
-     "play",
-     "with",
      "width",
      "Create",
-     "depth."
+     "depth.",
+     "with",
+     "play"
     ],
     "answer": "Create width and play with depth.",
     "ar": "اعملوا عرض والعبوا بعمق."
@@ -3975,28 +3987,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Use the space.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Create width.» — إيه معناها؟",
     "options": [
-     "اعملوا عرض والعبوا بعمق.",
      "ساندوا اللي معاه الكورة.",
+     "استخدم المساحة.",
      "ساندوا بعض.",
-     "استخدم المساحة."
+     "اعمل عرض."
     ],
     "answer": 3,
-    "why": "الجملة معناها: استخدم المساحة."
+    "why": "الجملة معناها: اعمل عرض."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «اختراق» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «اختراق» — أنهي جملة تقولها؟",
     "options": [
-     "penetration",
-     "width",
-     "depth",
-     "mobility"
+     "Penetration through the middle.",
+     "Create width on the right.",
+     "Play with depth.",
+     "Mobility off the ball."
     ],
     "answer": 0,
-    "why": "اختراق = penetration"
+    "why": "اختراق = penetration · Penetration through the middle."
    }
   ],
   "quiz": [
@@ -4130,7 +4142,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "press trigger",
     "ar": "مُحفّز الضغط",
     "pron": "پريس تريجَر",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "The press trigger is a bad touch.",
@@ -4142,7 +4154,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "cover shadow",
     "ar": "ظل التغطية",
     "pron": "كَوَر شادو",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Stand in the cover shadow.",
@@ -4154,7 +4166,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "compact block",
     "ar": "كتلة قريبة",
     "pron": "كومپاكت بلوك",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "A compact block of eight.",
@@ -4166,7 +4178,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "counter-press",
     "ar": "ضغط بعد الفقد",
     "pron": "كاونتر پريس",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Counter-press immediately.",
@@ -4176,13 +4188,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "delay",
-    "ar": "يأخر",
+    "ar": "يؤخّر",
     "pron": "ديلاي",
     "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "Delay the attack.",
-     "a": "أخر الهجمة"
+     "a": "أخّر الهجمة"
     },
     "pitch": ""
    }
@@ -4259,12 +4271,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "and",
-     "the",
-     "Press",
-     "cover",
+     "together",
      "center.",
-     "together"
+     "Press",
+     "the",
+     "cover",
+     "and"
     ],
     "answer": "Press together and cover the center.",
     "ar": "اضغطوا مع بعض وغطوا الوسط."
@@ -4272,28 +4284,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Work together.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Stay compact.» — إيه معناها؟",
     "options": [
-     "اضغطوا مع بعض وغطوا الوسط.",
      "اضغطوا فورًا بعد فقد الكورة.",
+     "اشتغلوا مع بعض.",
      "حافظ على توازنك.",
-     "اشتغلوا مع بعض."
+     "خليكوا قريبين."
     ],
     "answer": 3,
-    "why": "الجملة معناها: اشتغلوا مع بعض."
+    "why": "الجملة معناها: خليكوا قريبين."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «توازن» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «توازن» — أنهي جملة تقولها؟",
     "options": [
-     "balance",
-     "press",
-     "cover",
-     "press trigger"
+     "Keep the balance.",
+     "Press together!",
+     "Cover the center.",
+     "The press trigger is a bad touch."
     ],
     "answer": 0,
-    "why": "توازن = balance"
+    "why": "توازن = balance · Keep the balance."
    }
   ],
   "quiz": [
@@ -4351,7 +4363,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "delay",
-     "back": "يأخر"
+     "back": "يؤخّر"
     }
    ],
    "prev": [
@@ -4474,13 +4486,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "regain",
-    "ar": "يستعيد",
+    "ar": "يسترجع الحيازة",
     "pron": "ريجين",
     "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Regain possession high.",
-     "a": "استعيد الحيازة عالي"
+     "a": "استرجع الحيازة في ملعبهم"
     },
     "pitch": ""
    }
@@ -4557,9 +4569,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "On",
-     "the",
      "press",
+     "the",
+     "On",
      "ball.",
      "transition,"
     ],
@@ -4569,28 +4581,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Recover fast.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Stay organized.» — إيه معناها؟",
     "options": [
-     "في التحول اضغطوا على الكورة.",
      "سيبوا لاعبين للدفاع الاحتياطي.",
-     "خليك منظم.",
-     "استعيد بسرعة."
+     "استعيد بسرعة.",
+     "استرجع الحيازة في ملعبهم.",
+     "خليك منظم."
     ],
     "answer": 3,
-    "why": "الجملة معناها: استعيد بسرعة."
+    "why": "الجملة معناها: خليك منظم."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يستعيد» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يستعيد» — أنهي جملة تقولها؟",
     "options": [
-     "recover",
-     "transition",
-     "counter-attack",
-     "recycle"
+     "Recover the ball fast.",
+     "On transition, we press.",
+     "A quick counter-attack.",
+     "Recycle the ball."
     ],
     "answer": 0,
-    "why": "يستعيد = recover"
+    "why": "يستعيد = recover · Recover the ball fast."
    }
   ],
   "quiz": [
@@ -4648,7 +4660,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "regain",
-     "back": "يستعيد"
+     "back": "يسترجع الحيازة"
     }
    ],
    "prev": [
@@ -4670,7 +4682,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "altExamples": [
    {
     "e": "Regain possession high.",
-    "a": "استعيد الحيازة عالي."
+    "a": "استرجع الحيازة في ملعبهم."
    }
   ]
  },
@@ -4759,13 +4771,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "corner",
-    "ar": "ناصية",
+    "ar": "ركن / ركنية",
     "pron": "كورنَر",
-    "pos": "عبارة",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "At the corner.",
-     "a": "عند الناصية"
+     "a": "عند الركن"
     },
     "pitch": ""
    },
@@ -4855,13 +4867,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "رتّب الجملة",
     "words": [
      "is",
-     "to",
+     "next",
      "The",
+     "to",
+     "changing",
      "the",
      "room",
-     "next",
-     "pitch.",
-     "changing"
+     "pitch."
     ],
     "answer": "The changing room is next to the pitch.",
     "ar": "غرفة الملابس جنب الملعب."
@@ -4869,28 +4881,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «How do I get to the stadium?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «It's not far.» — إيه معناها؟",
     "options": [
-     "غرفة الملابس جنب الملعب.",
      "خد شمال للملعب التدريبي.",
+     "أوصل للاستاد إزاي؟",
      "بعيد من هنا؟",
-     "أوصل للاستاد إزاي؟"
+     "مش بعيد."
     ],
     "answer": 3,
-    "why": "الجملة معناها: أوصل للاستاد إزاي؟"
+    "why": "الجملة معناها: مش بعيد."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «خد شمال» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «خد شمال» — أنهي جملة تقولها؟",
     "options": [
-     "turn left",
-     "excuse me",
-     "go straight",
-     "opposite"
+     "Turn left at the lights.",
+     "Excuse me, where is the station?",
+     "Go straight for 200 meters.",
+     "It's opposite the stadium."
     ],
     "answer": 0,
-    "why": "خد شمال = turn left"
+    "why": "خد شمال = turn left · Turn left at the lights."
    }
   ],
   "quiz": [
@@ -4943,7 +4955,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "corner",
-     "back": "ناصية"
+     "back": "ركن / ركنية"
     },
     {
      "front": "far",
@@ -5012,7 +5024,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "drop",
     "ar": "ينزل لورا",
     "pron": "دروپ",
-    "pos": "اسم",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "The block drops.",
@@ -5153,45 +5165,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "and",
-     "win",
-     "the",
-     "left",
-     "side",
-     "press",
-     "their",
-     "ball.",
-     "second"
+     "simple.",
+     "Good",
+     "touch,",
+     "it",
+     "first",
+     "keep"
     ],
-    "answer": "We press their left side and win the second ball.",
-    "ar": "بنضغط على ناحيتهم الشمال ونكسب الكورة التانية."
+    "answer": "Good first touch, keep it simple.",
+    "ar": "أول لمسة كويسة، خليها بسيطة."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Keep it simple.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «What's the plan?» — إيه معناها؟",
     "options": [
      "بنضغط على ناحيتهم الشمال ونكسب الكورة التانية.",
-     "أول لمسة كويسة، خليها بسيطة.",
-     "إيه الخطة؟",
-     "خليها بسيطة."
+     "خليها بسيطة.",
+     "بنشتغل على الكرات الثابتة.",
+     "إيه الخطة؟"
     ],
     "answer": 3,
-    "why": "الجملة معناها: خليها بسيطة."
+    "why": "الجملة معناها: إيه الخطة؟"
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «ينزل لورا» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «ينزل لورا» — أنهي جملة تقولها؟",
     "options": [
-     "drop",
-     "game plan",
-     "high line",
-     "side"
+     "The block drops.",
+     "Here is the game plan.",
+     "We play a high line.",
+     "Press their left side."
     ],
     "answer": 0,
-    "why": "ينزل لورا = drop"
+    "why": "ينزل لورا = drop · The block drops."
    }
   ],
   "quiz": [
@@ -5289,7 +5297,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "explain",
     "ar": "يشرح",
     "pron": "إكسپلين",
-    "pos": "عبارة",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "Let me explain the shape.",
@@ -5301,7 +5309,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "first",
     "ar": "أولًا",
     "pron": "فيرست",
-    "pos": "عبارة",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "First, we play 4-3-3.",
@@ -5317,7 +5325,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "Then, the front three press.",
-     "a": "بعد كده التلاتة الهجوم بيضغطوا"
+     "a": "بعد كده التلاتة الهجومية بيضغطوا"
     },
     "pitch": ""
    },
@@ -5337,7 +5345,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "because",
     "ar": "لأن",
     "pron": "بيكوز",
-    "pos": "عبارة",
+    "pos": "أداة ربط",
     "ipa": "",
     "ex": {
      "e": "We press because they pass back.",
@@ -5435,57 +5443,40 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "we",
-     "we",
-     "The",
-     "The",
-     "our",
-     "play",
-     "back",
-     "four",
-     "they",
-     "pass",
-     "keep",
-     "stays",
-     "front",
-     "three",
-     "press",
-     "back.",
+     "check",
+     "I",
      "First,",
-     "4-3-3.",
-     "shape.",
-     "because",
-     "compact.",
-     "Finally,"
+     "time.",
+     "the"
     ],
-    "answer": "First, we play 4-3-3. The back four stays compact. The front three press because they pass back. Finally, we keep our shape.",
-    "ar": "أولًا 4-3-3. الرباعي الدفاعي قريب. التلاتة الهجوم بيضغطوا لأنهم بيمرروا لورا. أخيرًا بنحافظ على الشكل."
+    "answer": "First, I check the time.",
+    "ar": "أولًا بأشوف الوقت."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «First, I check the time.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Our strong point is width.» — إيه معناها؟",
     "options": [
      "أولًا 4-3-3. الرباعي الدفاعي قريب. التلاتة الهجوم بيضغطوا لأنهم بيمرروا لورا. أخيرًا بنحافظ على الشكل.",
      "أخيرًا بروح البيت.",
-     "نقطة قوتنا العرض.",
-     "أولًا بأشوف الوقت."
+     "أولًا بنلعب 4-3-3.",
+     "نقطة قوتنا العرض."
     ],
     "answer": 3,
-    "why": "الجملة معناها: أولًا بأشوف الوقت."
+    "why": "الجملة معناها: نقطة قوتنا العرض."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بعد كده» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «بعد كده» — أنهي جملة تقولها؟",
     "options": [
-     "then",
-     "explain",
-     "first",
-     "finally"
+     "Then, the front three press.",
+     "Let me explain the shape.",
+     "First, we play 4-3-3.",
+     "Finally, we stay compact."
     ],
     "answer": 0,
-    "why": "بعد كده = then"
+    "why": "بعد كده = then · Then, the front three press."
    }
   ],
   "quiz": [
@@ -5599,7 +5590,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "ready",
     "ar": "جاهز",
     "pron": "ريدي",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I'm ready.",
@@ -5635,7 +5626,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "confident",
     "ar": "واثق",
     "pron": "كونفيدنت",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I feel confident.",
@@ -5716,11 +5707,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "review",
      "the",
      "game",
-     "Let's",
      "plan.",
-     "review"
+     "Let's"
     ],
     "answer": "Let's review the game plan.",
     "ar": "خلينا نراجع خطة المباراة."
@@ -5728,11 +5719,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I'm ready.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I'm ready.» — إيه معناها؟",
     "options": [
-     "خلينا نراجع خطة المباراة.",
      "اتعلم من الغلطات.",
      "حاسس بثقة.",
+     "اتحسنت كتير.",
      "أنا جاهز."
     ],
     "answer": 3,
@@ -5741,15 +5732,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «جاهز» — أنهي جملة تقولها؟",
     "options": [
-     "ready",
-     "review",
-     "test",
-     "improve"
+     "I'm ready.",
+     "Let's review the unit.",
+     "A short test.",
+     "You improved a lot."
     ],
     "answer": 0,
-    "why": "جاهز = ready"
+    "why": "جاهز = ready · I'm ready."
    }
   ],
   "quiz": [
@@ -5897,7 +5888,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "focus on",
     "ar": "يركز على",
     "pron": "فوكَس أون",
-    "pos": "اسم",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "We focus on pressing.",
@@ -6000,12 +5991,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "رتّب الجملة",
     "words": [
      "is",
-     "to",
+     "objective",
      "The",
+     "ball.",
      "the",
      "keep",
-     "ball.",
-     "objective"
+     "to"
     ],
     "answer": "The objective is to keep the ball.",
     "ar": "الهدف هو الاحتفاظ بالكورة."
@@ -6013,28 +6004,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «By the end of the day, I finish the report.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «One clear objective.» — إيه معناها؟",
     "options": [
-     "الهدف هو الاحتفاظ بالكورة.",
      "بنركز على أول لمسة.",
+     "بنهاية اليوم بخلص التقرير.",
      "بركز على حاجة واحدة.",
-     "بنهاية اليوم بخلص التقرير."
+     "هدف واحد واضح."
     ],
     "answer": 3,
-    "why": "الجملة معناها: بنهاية اليوم بخلص التقرير."
+    "why": "الجملة معناها: هدف واحد واضح."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يقدر» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يقدر» — أنهي جملة تقولها؟",
     "options": [
-     "be able to",
-     "objective",
-     "by the end of",
-     "session"
+     "Players will be able to pass.",
+     "One clear objective.",
+     "By the end of the session…",
+     "A 60-minute session."
     ],
     "answer": 0,
-    "why": "يقدر = be able to"
+    "why": "يقدر = be able to · Players will be able to pass."
    }
   ],
   "quiz": [
@@ -6122,13 +6113,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "words": [
    {
     "en": "warm-up",
-    "ar": "تسخين",
+    "ar": "إحماء",
     "pron": "وورم أپ",
     "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Ten-minute warm-up.",
-     "a": "تسخين عشر دقايق"
+     "a": "إحماء عشر دقايق"
     },
     "pitch": ""
    },
@@ -6264,12 +6255,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "إيه معنى «warm-up»؟",
     "options": [
      "فني",
-     "تسخين",
+     "إحماء",
      "تكتيكي",
      "تبريد"
     ],
     "answer": 1,
-    "why": "warm-up = تسخين"
+    "why": "warm-up = إحماء"
    },
    {
     "dim": "word",
@@ -6289,12 +6280,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "tactical.",
+     "minutes,",
      "for",
      "then",
      "fifteen",
-     "minutes,",
-     "Technical",
-     "tactical."
+     "Technical"
     ],
     "answer": "Technical for fifteen minutes, then tactical.",
     "ar": "فني خمستاشر دقيقة، بعدين تكتيكي."
@@ -6302,11 +6293,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Start with a warm-up.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Start with a warm-up.» — إيه معناها؟",
     "options": [
-     "فني خمستاشر دقيقة، بعدين تكتيكي.",
      "آخر جزء لعبة.",
      "اختم بتبريد.",
+     "تسخين عشر دقايق.",
      "ابدأ بتسخين."
     ],
     "answer": 3,
@@ -6315,15 +6306,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «تكتيكي» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «تكتيكي» — أنهي جملة تقولها؟",
     "options": [
-     "tactical",
-     "warm-up",
-     "technical",
-     "cool-down"
+     "Tactical part: pressing.",
+     "Ten-minute warm-up.",
+     "Technical part: passing.",
+     "Finish with a cool-down."
     ],
     "answer": 0,
-    "why": "تكتيكي = tactical"
+    "why": "تكتيكي = tactical · Tactical part: pressing."
    }
   ],
   "quiz": [
@@ -6352,7 +6343,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "cards": [
     {
      "front": "warm-up",
-     "back": "تسخين"
+     "back": "إحماء"
     },
     {
      "front": "technical",
@@ -6574,12 +6565,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "Start",
+     "then",
+     "unopposed,",
      "a",
      "then",
-     "then",
-     "Start",
      "game.",
-     "unopposed,",
      "semi-opposed,"
     ],
     "answer": "Start unopposed, then semi-opposed, then a game.",
@@ -6588,28 +6579,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Start easy, then harder.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Step by step.» — إيه معناها؟",
     "options": [
-     "ابدأ بدون مقاومة، بعدين نصف مقاومة، بعدين لعبة.",
      "ضيف مدافع بعد 5 دقايق.",
-     "خطوة بخطوة.",
-     "ابدأ سهل، بعدين أصعب."
+     "ابدأ سهل، بعدين أصعب.",
+     "اختم بلعبة.",
+     "خطوة بخطوة."
     ],
     "answer": 3,
-    "why": "الجملة معناها: ابدأ سهل، بعدين أصعب."
+    "why": "الجملة معناها: خطوة بخطوة."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بدون مقاومة» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «بدون مقاومة» — أنهي جملة تقولها؟",
     "options": [
-     "unopposed",
-     "drill",
-     "progression",
-     "passive"
+     "Start unopposed.",
+     "A simple drill.",
+     "The progression is clear.",
+     "Then passive defending."
     ],
     "answer": 0,
-    "why": "بدون مقاومة = unopposed"
+    "why": "بدون مقاومة = unopposed · Start unopposed."
    }
   ],
   "quiz": [
@@ -6749,13 +6740,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "cone",
-    "ar": "شلن/كون",
+    "ar": "مخروط",
     "pron": "كون",
     "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Four cones.",
-     "a": "أربع كونات"
+     "a": "أربع مخاريط"
     },
     "pitch": ""
    },
@@ -6878,44 +6869,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "رتّب الجملة",
     "words": [
      "a",
-     "up",
-     "by",
-     "Set",
-     "area",
-     "with",
-     "four",
-     "twenty",
-     "thirty",
-     "cones."
+     "pitch",
+     "for",
+     "the",
+     "game.",
+     "Use",
+     "half"
     ],
-    "answer": "Set up a twenty by thirty area with four cones.",
-    "ar": "جهز مساحة 20×30 بأربع كونات."
+    "answer": "Use half a pitch for the game.",
+    "ar": "استخدم نص الملعب للعبة."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «The room is four by five meters.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Set up an area.» — إيه معناها؟",
     "options": [
      "جهز مساحة 20×30 بأربع كونات.",
-     "استخدم نص الملعب للعبة.",
+     "الأوضة أربعة في خمسة متر.",
      "عرضها عشرة متر.",
-     "الأوضة أربعة في خمسة متر."
+     "جهز مساحة."
     ],
     "answer": 3,
-    "why": "الجملة معناها: الأوضة أربعة في خمسة متر."
+    "why": "الجملة معناها: جهز مساحة."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «نص الملعب» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «نص الملعب» — أنهي جملة تقولها؟",
     "options": [
-     "half a pitch",
-     "area",
-     "meters",
-     "set up"
+     "Use half a pitch.",
+     "Set up a 20x20 area.",
+     "Twenty meters wide.",
+     "Set up two areas."
     ],
     "answer": 0,
-    "why": "نص الملعب = half a pitch"
+    "why": "نص الملعب = half a pitch · Use half a pitch."
    }
   ],
   "quiz": [
@@ -6934,10 +6922,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "كورة",
      "شبكة",
-     "كون/شلن"
+     "مخروط"
     ],
     "answer": 2,
-    "why": "cone = كون."
+    "why": "cone = مخروط."
    }
   ],
   "review": {
@@ -6960,7 +6948,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "cone",
-     "back": "شلن/كون"
+     "back": "مخروط"
     },
     {
      "front": "wide",
@@ -7035,13 +7023,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "en": "bibs",
-    "ar": "بِيبات",
+    "ar": "فيستات (قمصان تدريب)",
     "pron": "بيبز",
     "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Twelve bibs.",
-     "a": "اتناشر بيبة"
+     "a": "اتناشر فيست"
     },
     "pitch": ""
    },
@@ -7130,7 +7118,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "أدوات",
      "خطة",
-     "بِيبات",
+     "فيستات (قمصان تدريب)",
      "شبكة/مساحة"
     ],
     "answer": 1,
@@ -7154,12 +7142,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "game,",
-     "warm-up,",
      "tactical,",
+     "cool-down.",
      "Objective,",
      "technical,",
-     "cool-down."
+     "game,",
+     "warm-up,"
     ],
     "answer": "Objective, warm-up, technical, tactical, game, cool-down.",
     "ar": "هدف، تسخين، فني، تكتيكي، لعبة، تبريد."
@@ -7167,11 +7155,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «What's the plan?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «What's the plan?» — إيه معناها؟",
     "options": [
-     "هدف، تسخين، فني، تكتيكي، لعبة، تبريد.",
      "الأدوات: 12 كورة، 20 كون، 12 بيبة.",
      "اكتب ملاحظات.",
+     "ضيف ملاحظات بعد الحصة.",
      "إيه الخطة؟"
     ],
     "answer": 3,
@@ -7180,15 +7168,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بِيبات» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «فيستات (قمصان تدريب)» — أنهي جملة تقولها؟",
     "options": [
-     "bibs",
-     "plan",
-     "equipment",
-     "grid"
+     "Twelve bibs.",
+     "A full session plan.",
+     "Equipment: balls, cones, bibs.",
+     "Four grids."
     ],
     "answer": 0,
-    "why": "بِيبات = bibs"
+    "why": "فيستات (قمصان تدريب) = bibs · Twelve bibs."
    }
   ],
   "quiz": [
@@ -7205,12 +7193,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "bibs =؟",
     "options": [
-     "كونات",
-     "بِيبات",
+     "مخاريط",
+     "فيستات",
      "كور"
     ],
     "answer": 1,
-    "why": "bibs = بِيبات."
+    "why": "bibs = فيستات (قمصان تدريب)."
    }
   ],
   "review": {
@@ -7225,7 +7213,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "bibs",
-     "back": "بِيبات"
+     "back": "فيستات (قمصان تدريب)"
     },
     {
      "front": "grid",
@@ -7338,7 +7326,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "water break",
     "ar": "استراحة مياه",
     "pron": "ووتَر بريك",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Two-minute water break.",
@@ -7350,7 +7338,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "too easy",
     "ar": "سهل زيادة",
     "pron": "تو إيزي",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "It's too easy.",
@@ -7443,12 +7431,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "area",
      "a",
      "the",
-     "and",
      "add",
      "Make",
-     "area",
+     "and",
      "bigger",
      "defender."
     ],
@@ -7458,28 +7446,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Let's change the plan.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Make it easier.» — إيه معناها؟",
     "options": [
-     "كبّر المساحة وضيف مدافع.",
      "سهل زيادة، صعّبها.",
+     "خلينا نغير الخطة.",
      "خد استراحة.",
-     "خلينا نغير الخطة."
+     "سهّلها."
     ],
     "answer": 3,
-    "why": "الجملة معناها: خلينا نغير الخطة."
+    "why": "الجملة معناها: سهّلها."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «صعّبها» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «صعّبها» — أنهي جملة تقولها؟",
     "options": [
-     "make it harder",
-     "change",
-     "make it easier",
-     "stop"
+     "Make it harder.",
+     "Let's change the exercise.",
+     "Make it easier.",
+     "Stop and listen."
     ],
     "answer": 0,
-    "why": "صعّبها = make it harder"
+    "why": "صعّبها = make it harder · Make it harder."
    }
   ],
   "quiz": [
@@ -7742,9 +7730,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "The",
-     "team",
      "travels",
+     "team",
+     "The",
      "tomorrow."
     ],
     "answer": "The team travels tomorrow.",
@@ -7753,28 +7741,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Where is gate twelve?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «One piece of luggage.» — إيه معناها؟",
     "options": [
-     "الفريق بيسافر بكرة.",
      "رحلتنا الساعة 7.",
+     "بوابة 12 فين؟",
      "معايا شنطة واحدة.",
-     "بوابة 12 فين؟"
+     "شنطة واحدة."
     ],
     "answer": 3,
-    "why": "الجملة معناها: بوابة 12 فين؟"
+    "why": "الجملة معناها: شنطة واحدة."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بطاقة صعود» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «بطاقة صعود» — أنهي جملة تقولها؟",
     "options": [
-     "boarding pass",
-     "airport",
-     "flight",
-     "gate"
+     "Show your boarding pass.",
+     "The airport is far.",
+     "My flight is delayed.",
+     "Gate twelve."
     ],
     "answer": 0,
-    "why": "بطاقة صعود = boarding pass"
+    "why": "بطاقة صعود = boarding pass · Show your boarding pass."
    }
   ],
   "quiz": [
@@ -7884,7 +7872,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "today",
     "ar": "النهاردة",
     "pron": "توداي",
-    "pos": "فعل",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "Today we work on pressing.",
@@ -7896,7 +7884,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "first",
     "ar": "أولًا",
     "pron": "فيرست",
-    "pos": "فعل",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "First, a warm-up.",
@@ -7908,7 +7896,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "after that",
     "ar": "بعد كده",
     "pron": "آفتَر ذات",
-    "pos": "فعل",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "After that, a game.",
@@ -7932,7 +7920,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "questions",
     "ar": "أسئلة",
     "pron": "كوِسچنز",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Any questions?",
@@ -8037,31 +8025,23 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "a",
-     "a",
-     "we",
-     "on",
-     "work",
-     "Today",
-     "After",
-     "that,",
-     "part.",
-     "First,",
-     "warm-up.",
-     "tactical",
-     "pressing."
+     "understand?",
+     "you",
+     "Do",
+     "questions?",
+     "Any"
     ],
-    "answer": "Today we work on pressing. First, a warm-up. After that, a tactical part.",
-    "ar": "النهاردة بنشتغل على الضغط. أولًا تسخين. بعد كده جزء تكتيكي."
+    "answer": "Any questions? Do you understand?",
+    "ar": "في أسئلة؟ فاهمين؟"
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Any questions?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Any questions?» — إيه معناها؟",
     "options": [
      "النهاردة بنشتغل على الضغط. أولًا تسخين. بعد كده جزء تكتيكي.",
-     "في أسئلة؟ فاهمين؟",
      "أنا فاهم.",
+     "اسمع كويس.",
      "في أسئلة؟"
     ],
     "answer": 3,
@@ -8070,15 +8050,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «أولًا» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «أولًا» — أنهي جملة تقولها؟",
     "options": [
-     "first",
-     "present",
-     "today",
-     "after that"
+     "First, a warm-up.",
+     "I present the plan.",
+     "Today we work on pressing.",
+     "After that, a game."
     ],
     "answer": 0,
-    "why": "أولًا = first"
+    "why": "أولًا = first · First, a warm-up."
    }
   ],
   "quiz": [
@@ -8236,7 +8216,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "clear",
     "ar": "واضح",
     "pron": "كليَر",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "Keep it clear.",
@@ -8317,12 +8297,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "the",
+     "each",
      "for",
      "time",
-     "each",
-     "part.",
-     "Include"
+     "the",
+     "Include",
+     "part."
     ],
     "answer": "Include the time for each part.",
     "ar": "اشمل وقت كل جزء."
@@ -8330,11 +8310,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Write it down.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Write it down.» — إيه معناها؟",
     "options": [
-     "اشمل وقت كل جزء.",
      "خطة كاملة لستين دقيقة.",
      "خليها واضحة.",
+     "وقت لكل جزء.",
      "اكتبها."
     ],
     "answer": 3,
@@ -8343,15 +8323,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «وقت» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «وقت» — أنهي جملة تقولها؟",
     "options": [
-     "time",
-     "write",
-     "include",
-     "part"
+     "Time for each part.",
+     "Write the plan.",
+     "Include the equipment.",
+     "The first part is a warm-up."
     ],
     "answer": 0,
-    "why": "وقت = time"
+    "why": "وقت = time · Time for each part."
    }
   ],
   "quiz": [
@@ -8465,7 +8445,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "ready",
     "ar": "جاهز",
     "pron": "ريدي",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I'm ready.",
@@ -8501,7 +8481,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "confident",
     "ar": "واثق",
     "pron": "كونفيدنت",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I feel confident.",
@@ -8582,10 +8562,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "the",
-     "Let's",
      "plan.",
-     "review"
+     "Let's",
+     "review",
+     "the"
     ],
     "answer": "Let's review the plan.",
     "ar": "خلينا نراجع الخطة."
@@ -8593,28 +8573,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Practice every day.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Good progress.» — إيه معناها؟",
     "options": [
-     "خلينا نراجع الخطة.",
      "عملت تقدم كويس.",
-     "تقدم كويس.",
-     "اتمرن كل يوم."
+     "اتمرن كل يوم.",
+     "خطة حصة كاملة.",
+     "تقدم كويس."
     ],
     "answer": 3,
-    "why": "الجملة معناها: اتمرن كل يوم."
+    "why": "الجملة معناها: تقدم كويس."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «جاهز» — أنهي جملة تقولها؟",
     "options": [
-     "ready",
-     "review",
-     "test",
-     "progress"
+     "I'm ready.",
+     "Let's review the unit.",
+     "A short test.",
+     "Good progress."
     ],
     "answer": 0,
-    "why": "جاهز = ready"
+    "why": "جاهز = ready · I'm ready."
    }
   ],
   "quiz": [
@@ -8879,30 +8859,23 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "in",
-     "in",
-     "the",
-     "and",
-     "the",
-     "half",
-     "first",
-     "half.",
-     "scored",
-     "second",
-     "pressed"
+     "minutes",
+     "of",
+     "injury",
+     "time.",
+     "Four"
     ],
-    "answer": "We pressed in the first half and scored in the second half.",
-    "ar": "ضغطنا في الشوط الأول وسجلنا في التاني."
+    "answer": "Four minutes of injury time.",
+    "ar": "أربع دقايق وقت بدل ضايع."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «What's the score?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «What's the score?» — إيه معناها؟",
     "options": [
      "ضغطنا في الشوط الأول وسجلنا في التاني.",
-     "أربع دقايق وقت بدل ضايع.",
      "الماتش الساعة 8.",
+     "بداية المباراة الساعة 8.",
      "النتيجة كام؟"
     ],
     "answer": 3,
@@ -8911,15 +8884,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «الشوط التاني» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «الشوط التاني» — أنهي جملة تقولها؟",
     "options": [
-     "second half",
-     "score",
-     "first half",
-     "extra time"
+     "The second half starts now.",
+     "The score is two-one.",
+     "We pressed in the first half.",
+     "We play extra time."
     ],
     "answer": 0,
-    "why": "الشوط التاني = second half"
+    "why": "الشوط التاني = second half · The second half starts now."
    }
   ],
   "quiz": [
@@ -9182,15 +9155,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "got",
+     "scored",
+     "assist.",
      "a",
+     "and",
      "He",
      "an",
-     "and",
-     "got",
      "from",
-     "scored",
-     "corner",
-     "assist."
+     "corner"
     ],
     "answer": "He scored from a corner and got an assist.",
     "ar": "سجل من ركنية وعمل أسيست."
@@ -9198,28 +9171,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «That was a mistake.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «He scored a goal.» — إيه معناها؟",
     "options": [
-     "سجل من ركنية وعمل أسيست.",
      "الحكم أدى ضربة جزاء.",
+     "ده كان غلط.",
      "خد إنذار.",
-     "ده كان غلط."
+     "سجل هدف."
     ],
     "answer": 3,
-    "why": "الجملة معناها: ده كان غلط."
+    "why": "الجملة معناها: سجل هدف."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «خطأ» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «خطأ» — أنهي جملة تقولها؟",
     "options": [
-     "foul",
-     "goal",
-     "assist",
-     "yellow card"
+     "That was a foul.",
+     "A great goal.",
+     "He got an assist.",
+     "The referee gave a yellow card."
     ],
     "answer": 0,
-    "why": "خطأ = foul"
+    "why": "خطأ = foul · That was a foul."
    }
   ],
   "quiz": [
@@ -9491,31 +9464,24 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "on",
-     "we",
-     "in",
-     "are",
-     "the",
-     "but",
-     "are",
-     "the",
-     "They",
-     "ball",
-     "air.",
-     "better",
-     "stronger"
+     "them.",
+     "We",
+     "possession",
+     "had",
+     "than",
+     "more"
     ],
-    "answer": "They are better on the ball but we are stronger in the air.",
-    "ar": "هم أحسن بالكورة بس إحنا أقوى في الهوا."
+    "answer": "We had more possession than them.",
+    "ar": "كان عندنا حيازة أكتر منهم."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «This is better.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «This is better.» — إيه معناها؟",
     "options": [
      "هم أحسن بالكورة بس إحنا أقوى في الهوا.",
-     "كان عندنا حيازة أكتر منهم.",
      "ده أرخص من ده.",
+     "أقل من 40%.",
      "ده أحسن."
     ],
     "answer": 3,
@@ -9524,15 +9490,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «أسرع» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «أسرع» — أنهي جملة تقولها؟",
     "options": [
-     "faster",
-     "better",
-     "worse",
-     "stronger"
+     "He is faster.",
+     "They are better on the ball.",
+     "We were worse in the second half.",
+     "We are stronger in the air."
     ],
     "answer": 0,
-    "why": "أسرع = faster"
+    "why": "أسرع = faster · He is faster."
    }
   ],
   "quiz": [
@@ -9629,7 +9595,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "en": "possession",
     "ar": "حيازة",
-    "pron": "پوزيشن",
+    "pron": "پوزِشِن",
     "pos": "اسم",
     "ipa": "",
     "ex": {
@@ -9795,28 +9761,24 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "55",
-     "80",
+     "They",
+     "on",
      "had",
-     "and",
-     "pass",
-     "percent",
-     "percent",
-     "accuracy.",
-     "possession"
+     "target.",
+     "three",
+     "shots"
     ],
-    "answer": "We had 55 percent possession and 80 percent pass accuracy.",
-    "ar": "كان عندنا حيازة 55% ودقة تمرير 80%."
+    "answer": "They had three shots on target.",
+    "ar": "كان عندهم 3 تسديدات على المرمى."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Twenty percent off.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Twenty percent off.» — إيه معناها؟",
     "options": [
      "كان عندنا حيازة 55% ودقة تمرير 80%.",
-     "كان عندهم 3 تسديدات على المرمى.",
      "الأرقام واضحة.",
+     "بص على الإحصاءات.",
      "خصم 20%."
     ],
     "answer": 3,
@@ -9825,15 +9787,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «تسديدات على المرمى» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «تسديدات على المرمى» — أنهي جملة تقولها؟",
     "options": [
-     "shots on target",
-     "possession",
-     "shots",
-     "passes"
+     "Three shots on target.",
+     "55 percent possession.",
+     "Ten shots.",
+     "Four hundred passes."
     ],
     "answer": 0,
-    "why": "تسديدات على المرمى = shots on target"
+    "why": "تسديدات على المرمى = shots on target · Three shots on target."
    }
   ],
   "quiz": [
@@ -9979,7 +9941,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "weakness",
     "ar": "نقطة ضعف",
     "pron": "ويكنس",
-    "pos": "فعل",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Their weakness is the right side.",
@@ -10007,7 +9969,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "items": [
     {
      "e": "Our problem was time.",
-     "a": "مشكلتنا كانت الوقت."
+     "a": "مشكلتنا كانت في الوقت."
     },
     {
      "e": "We need to start earlier.",
@@ -10072,45 +10034,44 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "In",
-     "we",
-     "no",
+     "second",
+     "earlier",
+     "need",
      "the",
-     "had",
-     "but",
-     "half",
-     "first",
-     "chances.",
-     "possession"
+     "press",
+     "half.",
+     "We",
+     "in",
+     "to"
     ],
-    "answer": "In the first half we had possession but no chances.",
-    "ar": "في الشوط الأول كان عندنا حيازة بس من غير فرص."
+    "answer": "We need to press earlier in the second half.",
+    "ar": "محتاجين نضغط بدري في الشوط التاني."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Our problem was time.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «We need to start earlier.» — إيه معناها؟",
     "options": [
      "في الشوط الأول كان عندنا حيازة بس من غير فرص.",
-     "محتاجين نضغط بدري في الشوط التاني.",
-     "محتاجين نبدأ بدري.",
-     "مشكلتنا كانت الوقت."
+     "مشكلتنا كانت في الوقت.",
+     "هم بيتحكموا في الوسط.",
+     "محتاجين نبدأ بدري."
     ],
     "answer": 3,
-    "why": "الجملة معناها: مشكلتنا كانت الوقت."
+    "why": "الجملة معناها: محتاجين نبدأ بدري."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «محتاج» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «محتاج» — أنهي جملة تقولها؟",
     "options": [
-     "need to",
-     "analyze",
-     "problem",
-     "chance"
+     "We need to press earlier.",
+     "Let's analyze the half.",
+     "Our problem was the left side.",
+     "We had three chances."
     ],
     "answer": 0,
-    "why": "محتاج = need to"
+    "why": "محتاج = need to · We need to press earlier."
    }
   ],
   "quiz": [
@@ -10224,7 +10185,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "tomorrow",
     "ar": "بكرة",
     "pron": "تومورو",
-    "pos": "فعل مساعد",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "The match is tomorrow.",
@@ -10236,7 +10197,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "next week",
     "ar": "الأسبوع الجاي",
     "pron": "نيكست ويك",
-    "pos": "فعل مساعد",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "Next week we play away.",
@@ -10260,7 +10221,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "probably",
     "ar": "غالبًا",
     "pron": "پروبابلي",
-    "pos": "فعل مساعد",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "They will probably press.",
@@ -10350,14 +10311,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "side.",
+     "going",
+     "their",
      "We",
      "to",
-     "are",
      "left",
-     "going",
-     "press",
-     "their",
-     "side."
+     "are",
+     "press"
     ],
     "answer": "We are going to press their left side.",
     "ar": "هنضغط على ناحيتهم الشمال."
@@ -10365,28 +10326,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I'm going to rest tomorrow.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I will call you.» — إيه معناها؟",
     "options": [
-     "هنضغط على ناحيتهم الشمال.",
      "غالبًا هيلعبوا كور طويلة.",
+     "هرتاح بكرة.",
      "الأسبوع الجاي بنلعب بره.",
-     "هرتاح بكرة."
+     "هكلمك."
     ],
     "answer": 3,
-    "why": "الجملة معناها: هرتاح بكرة."
+    "why": "الجملة معناها: هكلمك."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بكرة» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «بكرة» — أنهي جملة تقولها؟",
     "options": [
-     "tomorrow",
-     "will",
-     "going to",
-     "next week"
+     "The match is tomorrow.",
+     "We will press high.",
+     "We are going to train tomorrow.",
+     "Next week we play away."
     ],
     "answer": 0,
-    "why": "بكرة = tomorrow"
+    "why": "بكرة = tomorrow · The match is tomorrow."
    }
   ],
   "quiz": [
@@ -10524,7 +10485,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "available",
     "ar": "متاح",
     "pron": "أڤيلبل",
-    "pos": "عبارة",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "Is it available on Friday?",
@@ -10548,7 +10509,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "call back",
     "ar": "يعاود الاتصال",
     "pron": "كول باك",
-    "pos": "عبارة",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "I'll call back later.",
@@ -10641,49 +10602,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "is",
-     "to",
-     "I'd",
-     "ask",
+     "Is",
+     "available",
      "the",
-     "this",
-     "from",
-     "like",
-     "about",
-     "Hello,",
-     "Cairo.",
-     "Mohamed",
-     "under-14",
-     "sessions."
+     "on",
+     "session",
+     "Friday?"
     ],
-    "answer": "Hello, this is Mohamed from Cairo. I'd like to ask about the under-14 sessions.",
-    "ar": "ألو، أنا محمد من القاهرة. عايز أسأل عن حصص تحت 14."
+    "answer": "Is the session available on Friday?",
+    "ar": "الحصة متاحة يوم الجمعة؟"
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I'd like to ask about the price.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Hello, this is Mohamed.» — إيه معناها؟",
     "options": [
      "ألو، أنا محمد من القاهرة. عايز أسأل عن حصص تحت 14.",
-     "الحصة متاحة يوم الجمعة؟",
+     "عايز أسأل عن السعر.",
      "أقدر أزور يوم الجمعة؟",
-     "عايز أسأل عن السعر."
+     "ألو، أنا محمد."
     ],
     "answer": 3,
-    "why": "الجملة معناها: عايز أسأل عن السعر."
+    "why": "الجملة معناها: ألو، أنا محمد."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يسأل عن» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يسأل عن» — أنهي جملة تقولها؟",
     "options": [
-     "ask about",
-     "this is",
-     "I'd like to",
-     "price"
+     "I'm asking about prices.",
+     "Hello, this is Mohamed.",
+     "I'd like to ask about the sessions.",
+     "What's the price?"
     ],
     "answer": 0,
-    "why": "يسأل عن = ask about"
+    "why": "يسأل عن = ask about · I'm asking about prices."
    }
   ],
   "quiz": [
@@ -10946,46 +10899,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "He",
-     "it",
-     "the",
-     "and",
-     "the",
-     "plays",
-     "wide,",
-     "winger",
-     "striker",
-     "scores.",
-     "crosses,"
+     "header.",
+     "a",
+     "with",
+     "saves",
+     "keeper",
+     "The"
     ],
-    "answer": "He plays it wide, the winger crosses, and the striker scores.",
-    "ar": "بيلعبها للجنب، الجناح بيعمل عرضية، والمهاجم بيسجل."
+    "answer": "The keeper saves with a header.",
+    "ar": "الحارس بينقذ رأسية."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «He plays it safe.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Great save!» — إيه معناها؟",
     "options": [
      "بيلعبها للجنب، الجناح بيعمل عرضية، والمهاجم بيسجل.",
-     "الحارس بينقذ رأسية.",
-     "إنقاذ رائع!",
-     "بيلعبها بأمان."
+     "بيلعبها بأمان.",
+     "رأسية من الركنية.",
+     "إنقاذ رائع!"
     ],
     "answer": 3,
-    "why": "الجملة معناها: بيلعبها بأمان."
+    "why": "الجملة معناها: إنقاذ رائع!"
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «عرضية» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «عرضية» — أنهي جملة تقولها؟",
     "options": [
-     "cross",
-     "commentary",
-     "plays it wide",
-     "shoots"
+     "A cross into the box.",
+     "Short commentary.",
+     "He plays it wide.",
+     "He shoots!"
     ],
     "answer": 0,
-    "why": "عرضية = cross"
+    "why": "عرضية = cross · A cross into the box."
    }
   ],
   "quiz": [
@@ -11140,13 +11088,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "coach said",
-    "ar": "المدرب قال",
-    "pron": "كوتش سيد",
+    "en": "clean sheet",
+    "ar": "شبكة نظيفة",
+    "pron": "كلين شيت",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "The coach said we were compact.",
+     "e": "We kept a clean sheet. The coach said we were compact.",
      "a": "المدرب قال إننا كنا قريبين"
     },
     "pitch": ""
@@ -11158,8 +11106,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الحياة اليومية",
    "items": [
     {
-     "e": "We won the project.",
-     "a": "كسبنا المشروع."
+     "e": "We won the contract.",
+     "a": "كسبنا العقد."
     },
     {
      "e": "That was the turning point.",
@@ -11224,51 +11172,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "We",
-     "of",
-     "won",
+     "coach",
      "The",
-     "was",
-     "the",
-     "Our",
-     "was",
-     "man",
-     "the",
-     "point",
-     "match.",
-     "turning",
-     "striker",
-     "two-one.",
-     "penalty."
+     "compact.",
+     "were",
+     "we",
+     "said"
     ],
-    "answer": "We won two-one. The turning point was the penalty. Our striker was man of the match.",
-    "ar": "كسبنا 2-1. نقطة التحول كانت ضربة الجزاء. مهاجمنا كان أفضل لاعب."
+    "answer": "The coach said we were compact.",
+    "ar": "المدرب قال إننا كنا قريبين."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «We won the project.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «We lost one-nil.» — إيه معناها؟",
     "options": [
      "كسبنا 2-1. نقطة التحول كانت ضربة الجزاء. مهاجمنا كان أفضل لاعب.",
-     "المدرب قال إننا كنا قريبين.",
+     "كسبنا العقد.",
      "دي كانت نقطة التحول.",
-     "كسبنا المشروع."
+     "خسرنا 1-0."
     ],
     "answer": 3,
-    "why": "الجملة معناها: كسبنا المشروع."
+    "why": "الجملة معناها: خسرنا 1-0."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «خسر» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «خسر» — أنهي جملة تقولها؟",
     "options": [
-     "lost",
-     "match report",
-     "won",
-     "turning point"
+     "We lost one-nil.",
+     "A short match report.",
+     "We won two-one.",
+     "The turning point was the penalty."
     ],
     "answer": 0,
-    "why": "خسر = lost"
+    "why": "خسر = lost · We lost one-nil."
    }
   ],
   "quiz": [
@@ -11316,8 +11254,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "أفضل لاعب"
     },
     {
-     "front": "coach said",
-     "back": "المدرب قال"
+     "front": "clean sheet",
+     "back": "شبكة نظيفة"
     }
    ],
    "prev": [
@@ -11382,7 +11320,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "ready",
     "ar": "جاهز",
     "pron": "ريدي",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I'm ready.",
@@ -11406,7 +11344,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "confident",
     "ar": "واثق",
     "pron": "كونفيدنت",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I feel confident.",
@@ -11499,11 +11437,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "the",
-     "Let's",
      "match",
+     "report.",
+     "Let's",
      "review",
-     "report."
+     "the"
     ],
     "answer": "Let's review the match report.",
     "ar": "خلينا نراجع تقرير المباراة."
@@ -11511,28 +11449,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I'm ready for the next unit.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «You improved a lot.» — إيه معناها؟",
     "options": [
-     "خلينا نراجع تقرير المباراة.",
      "اتحسنت كتير الشهر ده.",
+     "جاهز للوحدة الجاية.",
      "اتمرن كل يوم.",
-     "جاهز للوحدة الجاية."
+     "اتحسنت كتير."
     ],
     "answer": 3,
-    "why": "الجملة معناها: جاهز للوحدة الجاية."
+    "why": "الجملة معناها: اتحسنت كتير."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «جاهز» — أنهي جملة تقولها؟",
     "options": [
-     "ready",
-     "review",
-     "test",
-     "improve"
+     "I'm ready.",
+     "Let's review the unit.",
+     "A short test.",
+     "You improved a lot."
     ],
     "answer": 0,
-    "why": "جاهز = ready"
+    "why": "جاهز = ready · I'm ready."
    }
   ],
   "quiz": [
@@ -11680,7 +11618,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "progress",
     "ar": "تقدم",
     "pron": "پروجريس",
-    "pos": "عبارة",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "Omar's progress is good.",
@@ -11797,32 +11735,22 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "Mr",
-     "to",
-     "for",
-     "I'd",
-     "Good",
-     "like",
-     "talk",
-     "about",
-     "Ahmed.",
-     "Thanks",
-     "Omar's",
-     "coming.",
-     "evening,",
-     "progress."
+     "Welcome.",
+     "down.",
+     "sit",
+     "Please,"
     ],
-    "answer": "Good evening, Mr Ahmed. Thanks for coming. I'd like to talk about Omar's progress.",
-    "ar": "مساء الخير يا أستاذ أحمد. شكرًا لمجيئك. عايز أتكلم عن تقدم عمر."
+    "answer": "Please, sit down. Welcome.",
+    "ar": "لو سمحت اقعد. أهلًا."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Nice to see you.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Nice to see you.» — إيه معناها؟",
     "options": [
      "مساء الخير يا أستاذ أحمد. شكرًا لمجيئك. عايز أتكلم عن تقدم عمر.",
-     "لو سمحت اقعد. أهلًا.",
      "شكرًا لمجيئك.",
+     "أهلًا في الأكاديمية.",
      "سعيد بشوفتك."
     ],
     "answer": 3,
@@ -11831,15 +11759,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «سعيد بشوفتك» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «سعيد بشوفتك» — أنهي جملة تقولها؟",
     "options": [
-     "nice to see you",
-     "Good evening",
-     "Mr",
-     "thanks for coming"
+     "Nice to see you.",
+     "Good evening, Mr Ahmed.",
+     "Mr Ahmed.",
+     "Thanks for coming."
     ],
     "answer": 0,
-    "why": "سعيد بشوفتك = nice to see you"
+    "why": "سعيد بشوفتك = nice to see you · Nice to see you."
    }
   ],
   "quiz": [
@@ -11949,7 +11877,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "confident",
     "ar": "واثق",
     "pron": "كونفيدنت",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "He is more confident now.",
@@ -11997,7 +11925,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "a lot",
     "ar": "كتير",
     "pron": "أ لوت",
-    "pos": "فعل",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "He improved a lot.",
@@ -12087,55 +12015,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "a",
-     "He",
+     "strong",
      "is",
-     "on",
+     "air.",
      "He",
-     "to",
-     "on",
-     "has",
      "the",
-     "his",
-     "Omar",
-     "lot.",
-     "more",
-     "work",
-     "left",
-     "ball.",
-     "needs",
-     "foot.",
-     "improved",
-     "confident"
+     "in"
     ],
-    "answer": "Omar has improved a lot. He is more confident on the ball. He needs to work on his left foot.",
-    "ar": "عمر اتحسن كتير. بقى واثق أكتر بالكورة. محتاج يشتغل على رجله الشمال."
+    "answer": "He is strong in the air.",
+    "ar": "قوي في الهوا."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «You have improved a lot.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «He has improved a lot.» — إيه معناها؟",
     "options": [
      "عمر اتحسن كتير. بقى واثق أكتر بالكورة. محتاج يشتغل على رجله الشمال.",
-     "قوي في الهوا.",
+     "اتحسنت كتير.",
      "محتاج تشتغل على إنجليزيك.",
-     "اتحسنت كتير."
+     "اتحسن كتير."
     ],
     "answer": 3,
-    "why": "الجملة معناها: اتحسنت كتير."
+    "why": "الجملة معناها: اتحسن كتير."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يشتغل على» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يشتغل على» — أنهي جملة تقولها؟",
     "options": [
-     "work on",
-     "improved",
-     "confident",
-     "strong"
+     "He needs to work on his left foot.",
+     "He has improved a lot.",
+     "He is more confident now.",
+     "He is strong in the air."
     ],
     "answer": 0,
-    "why": "يشتغل على = work on"
+    "why": "يشتغل على = work on · He needs to work on his left foot."
    }
   ],
   "quiz": [
@@ -12390,12 +12304,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "you",
-     "the",
      "Could",
-     "bring",
+     "please?",
      "cones,",
-     "please?"
+     "the",
+     "bring",
+     "you"
     ],
     "answer": "Could you bring the cones, please?",
     "ar": "ممكن تجيب الكونات لو سمحت؟"
@@ -12403,28 +12317,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Could you repeat that, please?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I'm sorry about the delay.» — إيه معناها؟",
     "options": [
-     "ممكن تجيب الكونات لو سمحت؟",
      "أعتذر على البداية المتأخرة. مش هيتكرر.",
-     "آسف على التأخير.",
-     "ممكن تعيدها لو سمحت؟"
+     "ممكن تعيدها لو سمحت؟",
+     "طبعًا، مفيش مشكلة.",
+     "آسف على التأخير."
     ],
     "answer": 3,
-    "why": "الجملة معناها: ممكن تعيدها لو سمحت؟"
+    "why": "الجملة معناها: آسف على التأخير."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «آسف على» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «آسف على» — أنهي جملة تقولها؟",
     "options": [
-     "I'm sorry about",
-     "Could you",
-     "Would you mind",
-     "apologize"
+     "I'm sorry about the delay.",
+     "Could you wait a moment?",
+     "Would you mind waiting?",
+     "I apologize for the mistake."
     ],
     "answer": 0,
-    "why": "آسف على = I'm sorry about"
+    "why": "آسف على = I'm sorry about · I'm sorry about the delay."
    }
   ],
   "quiz": [
@@ -12675,51 +12589,40 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "is",
-     "We",
-     "on",
-     "Do",
-     "are",
-     "his",
-     "you",
-     "any",
-     "Omar",
-     "have",
-     "doing",
-     "well.",
-     "first",
-     "touch.",
-     "working",
-     "questions?"
+     "Thank",
+     "time.",
+     "your",
+     "for",
+     "you"
     ],
-    "answer": "Omar is doing well. We are working on his first touch. Do you have any questions?",
-    "ar": "عمر بيقدم كويس. بنشتغل على أول لمسة. عندك أي أسئلة؟"
+    "answer": "Thank you for your time.",
+    "ar": "شكرًا على وقتك."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «He is doing well at school.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «He is doing well.» — إيه معناها؟",
     "options": [
      "عمر بيقدم كويس. بنشتغل على أول لمسة. عندك أي أسئلة؟",
-     "شكرًا على وقتك.",
+     "بيقدم كويس في المدرسة.",
      "عندك أي أسئلة؟",
-     "بيقدم كويس في المدرسة."
+     "بيقدم كويس."
     ],
     "answer": 3,
-    "why": "الجملة معناها: بيقدم كويس في المدرسة."
+    "why": "الجملة معناها: بيقدم كويس."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بنشتغل على» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «بنشتغل على» — أنهي جملة تقولها؟",
     "options": [
-     "working on",
-     "meeting",
-     "doing well",
-     "any questions"
+     "We are working on his touch.",
+     "A short meeting.",
+     "He is doing well.",
+     "Do you have any questions?"
     ],
     "answer": 0,
-    "why": "بنشتغل على = working on"
+    "why": "بنشتغل على = working on · We are working on his touch."
    }
   ],
   "quiz": [
@@ -12849,7 +12752,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "practice",
     "ar": "يتمرن",
     "pron": "پراكتِس",
-    "pos": "عبارة",
+    "pos": "اسم",
     "ipa": "",
     "ex": {
      "e": "He can practice at home.",
@@ -12966,15 +12869,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "he",
-     "is",
+     "improving.",
      "He",
-     "on",
-     "Yes,",
      "will",
      "play",
+     "on",
      "Friday.",
-     "improving."
+     "Yes,",
+     "he",
+     "is"
     ],
     "answer": "Yes, he is improving. He will play on Friday.",
     "ar": "أيوه بيتحسن. هيلعب الجمعة."
@@ -12982,28 +12885,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Is he improving at school?» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «How can I help?» — إيه معناها؟",
     "options": [
-     "أيوه بيتحسن. هيلعب الجمعة.",
      "يقدر يتمرن على أول لمسة في البيت.",
-     "أساعد إزاي؟",
-     "بيتحسن في المدرسة؟"
+     "بيتحسن في المدرسة؟",
+     "أنا شايف إنه جاهز.",
+     "أساعد إزاي؟"
     ],
     "answer": 3,
-    "why": "الجملة معناها: بيتحسن في المدرسة؟"
+    "why": "الجملة معناها: أساعد إزاي؟"
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «أساعد إزاي؟» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «أساعد إزاي؟» — أنهي جملة تقولها؟",
     "options": [
-     "How can I help?",
+     "How can I help at home?",
      "Is he improving?",
-     "Will he play?",
-     "practice"
+     "Will he play on Friday?",
+     "He can practice at home."
     ],
     "answer": 0,
-    "why": "أساعد إزاي؟ = How can I help?"
+    "why": "أساعد إزاي؟ = How can I help? · How can I help at home?"
    }
   ],
   "quiz": [
@@ -13120,7 +13023,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "en": "suggest",
     "ar": "أقترح",
-    "pron": "سَگجِست",
+    "pron": "سَجِست",
     "pos": "اسم",
     "ipa": "",
     "ex": {
@@ -13250,50 +13153,43 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "a",
-     "I",
-     "is",
-     "we",
-     "to",
+     "Sorry",
+     "change.",
+     "solve",
+     "for",
+     "We",
+     "this.",
      "the",
-     "the",
-     "with",
-     "move",
-     "There",
-     "pitch.",
-     "problem",
-     "suggest",
-     "session",
-     "Friday."
+     "can"
     ],
-    "answer": "There is a problem with the pitch. I suggest we move the session to Friday.",
-    "ar": "في مشكلة في الملعب. أقترح ننقل الحصة للجمعة."
+    "answer": "Sorry for the change. We can solve this.",
+    "ar": "آسف على التغيير. نقدر نحل ده."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «There is a problem with my order.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «There is a problem.» — إيه معناها؟",
     "options": [
      "في مشكلة في الملعب. أقترح ننقل الحصة للجمعة.",
-     "آسف على التغيير. نقدر نحل ده.",
+     "في مشكلة في طلبي.",
      "أقترح نتقابل بكرة.",
-     "في مشكلة في طلبي."
+     "في مشكلة."
     ],
     "answer": 3,
-    "why": "الجملة معناها: في مشكلة في طلبي."
+    "why": "الجملة معناها: في مشكلة."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «أقترح» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «أقترح» — أنهي جملة تقولها؟",
     "options": [
-     "suggest",
-     "problem",
-     "complaint",
-     "change the time"
+     "I suggest we change the time.",
+     "There is a problem with the pitch.",
+     "I have a complaint.",
+     "Can we change the time?"
     ],
     "answer": 0,
-    "why": "أقترح = suggest"
+    "why": "أقترح = suggest · I suggest we change the time."
    }
   ],
   "quiz": [
@@ -13528,45 +13424,43 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "I",
-     "we",
-     "on",
-     "your",
-     "Next",
-     "work",
-     "month",
      "point.",
-     "understand",
-     "finishing."
+     "We",
+     "will",
+     "add",
+     "more",
+     "shooting",
+     "practice.",
+     "Good"
     ],
-    "answer": "I understand your point. Next month we work on finishing.",
-    "ar": "فاهم وجهة نظرك. الشهر الجاي بنشتغل على الإنهاء."
+    "answer": "Good point. We will add more shooting practice.",
+    "ar": "نقطة كويسة. هنضيف تمرين تسديد أكتر."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I understand your point.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I agree with you.» — إيه معناها؟",
     "options": [
      "فاهم وجهة نظرك. الشهر الجاي بنشتغل على الإنهاء.",
-     "نقطة كويسة. هنضيف تمرين تسديد أكتر.",
-     "أنا موافقك.",
-     "فاهم وجهة نظرك."
+     "فاهم وجهة نظرك.",
+     "نقطة كويسة.",
+     "أنا موافقك."
     ],
     "answer": 3,
-    "why": "الجملة معناها: فاهم وجهة نظرك."
+    "why": "الجملة معناها: أنا موافقك."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يفهم» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يفهم» — أنهي جملة تقولها؟",
     "options": [
-     "understand",
-     "parent",
-     "hear",
-     "point"
+     "I understand your point.",
+     "A parent meeting.",
+     "I hear you.",
+     "Good point."
     ],
     "answer": 0,
-    "why": "يفهم = understand"
+    "why": "يفهم = understand · I understand your point."
    }
   ],
   "quiz": [
@@ -13680,7 +13574,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "improved",
     "ar": "اتحسن",
     "pron": "إمپروڤد",
-    "pos": "عبارة",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "He improved his first touch.",
@@ -13809,52 +13703,39 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "we",
-     "on",
-     "his",
-     "and",
-     "his",
-     "This",
-     "Omar",
-     "Next",
-     "will",
-     "work",
-     "month",
-     "first",
-     "touch",
-     "month",
-     "improved",
-     "pressing.",
-     "shooting."
+     "Coach",
+     "Mohamed.",
+     "Best",
+     "regards,"
     ],
-    "answer": "This month Omar improved his first touch and his pressing. Next month we will work on shooting.",
-    "ar": "الشهر ده عمر اتحسن في أول لمسة والضغط. الشهر الجاي هنشتغل على التسديد."
+    "answer": "Best regards, Coach Mohamed.",
+    "ar": "تحياتي، كوتش محمد."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «This month was good.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Keep going!» — إيه معناها؟",
     "options": [
      "الشهر ده عمر اتحسن في أول لمسة والضغط. الشهر الجاي هنشتغل على التسديد.",
-     "تحياتي، كوتش محمد.",
+     "الشهر ده كان كويس.",
      "اتحسن كتير.",
-     "الشهر ده كان كويس."
+     "كمّل!"
     ],
     "answer": 3,
-    "why": "الجملة معناها: الشهر ده كان كويس."
+    "why": "الجملة معناها: كمّل!"
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «اتحسن» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «اتحسن» — أنهي جملة تقولها؟",
     "options": [
-     "improved",
-     "this month",
-     "next month",
-     "work on"
+     "He improved his first touch.",
+     "This month he improved.",
+     "Next month we work on shooting.",
+     "We will work on shooting."
     ],
     "answer": 0,
-    "why": "اتحسن = improved"
+    "why": "اتحسن = improved · He improved his first touch."
    }
   ],
   "quiz": [
@@ -13948,7 +13829,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "first",
     "ar": "أولًا",
     "pron": "فيرست",
-    "pos": "عبارة",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "First, he improved his touch.",
@@ -13996,7 +13877,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "because",
     "ar": "لأن",
     "pron": "بيكوز",
-    "pos": "عبارة",
+    "pos": "أداة ربط",
     "ipa": "",
     "ex": {
      "e": "Because he works hard.",
@@ -14089,58 +13970,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "he",
-     "is",
-     "in",
-     "In",
-     "my",
-     "he",
-     "is",
      "his",
-     "the",
-     "for",
-     "the",
-     "Omar",
-     "air.",
-     "next",
-     "first",
-     "Also,",
-     "ready",
-     "First,",
-     "touch.",
-     "level.",
-     "opinion",
-     "improved",
-     "stronger"
+     "example,",
+     "For",
+     "better.",
+     "is",
+     "passing"
     ],
-    "answer": "First, Omar improved his first touch. Also, he is stronger in the air. In my opinion he is ready for the next level.",
-    "ar": "أولًا عمر اتحسن في أول لمسة. كمان بقى أقوى في الهوا. في رأيي هو جاهز للمستوى الجاي."
+    "answer": "For example, his passing is better.",
+    "ar": "مثلًا تمريره بقى أحسن."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «In my opinion, it's good.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «First, he improved.» — إيه معناها؟",
     "options": [
      "أولًا عمر اتحسن في أول لمسة. كمان بقى أقوى في الهوا. في رأيي هو جاهز للمستوى الجاي.",
-     "مثلًا تمريره بقى أحسن.",
+     "في رأيي ده كويس.",
      "مثلًا، إمبارح.",
-     "في رأيي ده كويس."
+     "أولًا اتحسن."
     ],
     "answer": 3,
-    "why": "الجملة معناها: في رأيي ده كويس."
+    "why": "الجملة معناها: أولًا اتحسن."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «أخيرًا» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «أخيرًا» — أنهي جملة تقولها؟",
     "options": [
-     "finally",
-     "first",
-     "also",
-     "in my opinion"
+     "Finally, any questions?",
+     "First, he improved his touch.",
+     "Also, he is stronger.",
+     "In my opinion he is ready."
     ],
     "answer": 0,
-    "why": "أخيرًا = finally"
+    "why": "أخيرًا = finally · Finally, any questions?"
    }
   ],
   "quiz": [
@@ -14254,7 +14118,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "ready",
     "ar": "جاهز",
     "pron": "ريدي",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I'm ready.",
@@ -14278,7 +14142,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "confident",
     "ar": "واثق",
     "pron": "كونفيدنت",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "I feel confident.",
@@ -14372,10 +14236,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "رتّب الجملة",
     "words": [
      "the",
-     "Let's",
-     "review",
      "parent",
-     "meeting."
+     "meeting.",
+     "Let's",
+     "review"
     ],
     "answer": "Let's review the parent meeting.",
     "ar": "خلينا نراجع اجتماع ولي الأمر."
@@ -14383,28 +14247,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I'm ready for the next step.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Practice every day.» — إيه معناها؟",
     "options": [
-     "خلينا نراجع اجتماع ولي الأمر.",
      "بقيت واثق أكتر.",
-     "اتمرن كل يوم.",
-     "جاهز للخطوة الجاية."
+     "جاهز للخطوة الجاية.",
+     "شكرًا على وقتك.",
+     "اتمرن كل يوم."
     ],
     "answer": 3,
-    "why": "الجملة معناها: جاهز للخطوة الجاية."
+    "why": "الجملة معناها: اتمرن كل يوم."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «جاهز» — أنهي جملة تقولها؟",
     "options": [
-     "ready",
-     "review",
-     "test",
-     "progress"
+     "I'm ready.",
+     "Let's review the unit.",
+     "A short test.",
+     "Good progress."
     ],
     "answer": 0,
-    "why": "جاهز = ready"
+    "why": "جاهز = ready · I'm ready."
    }
   ],
   "quiz": [
@@ -14527,7 +14391,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "en": "possession",
     "ar": "حيازة",
-    "pron": "پوزيشن",
+    "pron": "پوزِشِن",
     "pos": "اسم",
     "ipa": "",
     "ex": {
@@ -14544,7 +14408,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "The turning point was the goal.",
-     "a": "نقطة التحول كانت الهدف"
+     "a": "نقطة التحول كان الهدف"
     },
     "pitch": ""
    },
@@ -14552,7 +14416,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "improved",
     "ar": "اتحسن",
     "pron": "إمپروڤد",
-    "pos": "اسم",
+    "pos": "فعل",
     "ipa": "",
     "ex": {
      "e": "He improved a lot.",
@@ -14564,18 +14428,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "available",
     "ar": "متاح",
     "pron": "أڤيلبل",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "Is Friday available?",
-     "a": "الجمعة متاح؟"
+     "a": "هل الجمعة مناسبة؟"
     },
     "pitch": ""
    },
    {
     "en": "suggest",
     "ar": "أقترح",
-    "pron": "سَگجِست",
+    "pron": "سَجِست",
     "pos": "اسم",
     "ipa": "",
     "ex": {
@@ -14669,11 +14533,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "point.",
-     "turning",
-     "warm-up,",
      "Formation,",
-     "possession,"
+     "point.",
+     "warm-up,",
+     "possession,",
+     "turning"
     ],
     "answer": "Formation, warm-up, possession, turning point.",
     "ar": "تشكيل، تسخين، حيازة، نقطة تحول."
@@ -14681,28 +14545,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Review five words a day.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I suggest we press.» — إيه معناها؟",
     "options": [
-     "تشكيل، تسخين، حيازة، نقطة تحول.",
      "حسّنا ضغطنا الشهر ده.",
+     "راجع 5 كلمات كل يوم.",
      "قولهم بصوت عالي.",
-     "راجع 5 كلمات كل يوم."
+     "أقترح نضغط."
     ],
     "answer": 3,
-    "why": "الجملة معناها: راجع 5 كلمات كل يوم."
+    "why": "الجملة معناها: أقترح نضغط."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «حيازة» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «حيازة» — أنهي جملة تقولها؟",
     "options": [
-     "possession",
-     "formation",
-     "warm-up",
-     "turning point"
+     "55 percent possession.",
+     "We play 4-3-3.",
+     "Start with a warm-up.",
+     "The turning point was the goal."
     ],
     "answer": 0,
-    "why": "حيازة = possession"
+    "why": "حيازة = possession · 55 percent possession."
    }
   ],
   "quiz": [
@@ -14950,29 +14814,22 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
+     "are",
+     "now.",
      "We",
-     "We",
-     "We",
-     "will",
-     "press",
-     "every",
-     "game.",
-     "press",
-     "pressed",
-     "tomorrow.",
-     "yesterday."
+     "pressing"
     ],
-    "answer": "We press every game. We pressed yesterday. We will press tomorrow.",
-    "ar": "بنضغط كل مباراة. ضغطنا إمبارح. هنضغط بكرة."
+    "answer": "We are pressing now.",
+    "ar": "بنضغط دلوقتي."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I work every day.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I work every day.» — إيه معناها؟",
     "options": [
      "بنضغط كل مباراة. ضغطنا إمبارح. هنضغط بكرة.",
-     "بنضغط دلوقتي.",
      "اتدربت إمبارح.",
+     "هو بالفعل اتحسن.",
      "بشتغل كل يوم."
     ],
     "answer": 3,
@@ -14981,15 +14838,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «إمبارح» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «إمبارح» — أنهي جملة تقولها؟",
     "options": [
-     "yesterday",
-     "every game",
-     "now",
-     "tomorrow"
+     "We trained yesterday.",
+     "We press every game.",
+     "We are pressing now.",
+     "We play tomorrow."
     ],
     "answer": 0,
-    "why": "إمبارح = yesterday"
+    "why": "إمبارح = yesterday · We trained yesterday."
    }
   ],
   "quiz": [
@@ -15103,7 +14960,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "after",
     "ar": "بعد",
     "pron": "آفتَر",
-    "pos": "اسم",
+    "pos": "حرف جر",
     "ipa": "",
     "ex": {
      "e": "After sixty minutes.",
@@ -15220,14 +15077,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "The",
+     "patient.",
      "and",
-     "says",
-     "they",
-     "were",
-     "report",
      "compact",
-     "patient."
+     "were",
+     "they",
+     "says",
+     "report",
+     "The"
     ],
     "answer": "The report says they were compact and patient.",
     "ar": "التقرير بيقول إنهم كانوا قريبين وصابرين."
@@ -15235,28 +15092,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «According to the news…» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Be patient.» — إيه معناها؟",
     "options": [
-     "التقرير بيقول إنهم كانوا قريبين وصابرين.",
      "نقطة التحول كانت كارت أحمر بعد ستين دقيقة.",
-     "خليك صبور.",
-     "حسب الأخبار…"
+     "حسب الأخبار…",
+     "كانوا صابرين.",
+     "خليك صبور."
     ],
     "answer": 3,
-    "why": "الجملة معناها: حسب الأخبار…"
+    "why": "الجملة معناها: خليك صبور."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «بعد» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «بعد» — أنهي جملة تقولها؟",
     "options": [
-     "after",
-     "at home",
-     "patient",
-     "report"
+     "After sixty minutes.",
+     "They won at home.",
+     "They were patient.",
+     "A match report."
     ],
     "answer": 0,
-    "why": "بعد = after"
+    "why": "بعد = after · After sixty minutes."
    }
   ],
   "quiz": [
@@ -15406,7 +15263,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "good",
     "ar": "كويس",
     "pron": "جود",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "Good, well done.",
@@ -15511,13 +15368,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "Two",
      "and",
-     "Pass",
+     "lines.",
      "Well",
      "move.",
+     "Pass",
+     "Two",
      "done.",
-     "lines.",
      "Again."
     ],
     "answer": "Two lines. Pass and move. Again. Well done.",
@@ -15526,28 +15383,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Listen, please.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Again!» — إيه معناها؟",
     "options": [
-     "خطين. مرر وتحرك. تاني. عمل جيد.",
      "قف. استراحة مياه. بعد كده لعبة.",
+     "اسمع لو سمحت.",
      "عمل جيد!",
-     "اسمع لو سمحت."
+     "تاني!"
     ],
     "answer": 3,
-    "why": "الجملة معناها: اسمع لو سمحت."
+    "why": "الجملة معناها: تاني!"
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «مرر وتحرك» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «مرر وتحرك» — أنهي جملة تقولها؟",
     "options": [
-     "pass and move",
-     "listen",
-     "two lines",
-     "again"
+     "Pass and move.",
+     "Right, listen.",
+     "Make two lines.",
+     "Again!"
     ],
     "answer": 0,
-    "why": "مرر وتحرك = pass and move"
+    "why": "مرر وتحرك = pass and move · Pass and move."
    }
   ],
   "quiz": [
@@ -15693,7 +15550,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "next week",
     "ar": "الأسبوع الجاي",
     "pron": "نيكست ويك",
-    "pos": "عبارة",
+    "pos": "ظرف",
     "ipa": "",
     "ex": {
      "e": "Next week we play away.",
@@ -15786,50 +15643,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "a",
-     "On",
-     "we",
-     "we",
-     "We",
-     "had",
-     "Then",
-     "small",
-     "game.",
-     "Monday",
-     "played",
-     "twelve",
-     "trained",
-     "players.",
-     "pressing."
+     "think",
+     "I",
+     "shape.",
+     "our",
+     "improved",
+     "we"
     ],
-    "answer": "On Monday we trained pressing. Then we played a small game. We had twelve players.",
-    "ar": "يوم الاتنين اتدربنا ضغط. بعد كده لعبنا ماتش صغير. كان عندنا 12 لاعب."
+    "answer": "I think we improved our shape.",
+    "ar": "أنا شايف إننا حسّنا شكلنا."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «On Monday I work late.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «A busy week.» — إيه معناها؟",
     "options": [
      "يوم الاتنين اتدربنا ضغط. بعد كده لعبنا ماتش صغير. كان عندنا 12 لاعب.",
-     "أنا شايف إننا حسّنا شكلنا.",
-     "أسبوع مشغول.",
-     "يوم الاتنين بشتغل لوقت متأخر."
+     "يوم الاتنين بشتغل لوقت متأخر.",
+     "يوم الاتنين اتدربنا.",
+     "أسبوع مشغول."
     ],
     "answer": 3,
-    "why": "الجملة معناها: يوم الاتنين بشتغل لوقت متأخر."
+    "why": "الجملة معناها: أسبوع مشغول."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «كان عندنا» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «كان عندنا» — أنهي جملة تقولها؟",
     "options": [
-     "we had",
-     "On Monday",
-     "then",
-     "I think"
+     "We had twelve players.",
+     "On Monday we trained.",
+     "Then we played a game.",
+     "I think we improved."
     ],
     "answer": 0,
-    "why": "كان عندنا = we had"
+    "why": "كان عندنا = we had · We had twelve players."
    }
   ],
   "quiz": [
@@ -15967,7 +15815,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "correct",
     "ar": "يصحح",
     "pron": "كورِكت",
-    "pos": "فعل",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "Correct his position.",
@@ -16072,14 +15920,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "in.",
-     "two",
      "Go!",
-     "Make",
+     "Ready?",
      "out.",
      "Spread",
-     "Ready?",
      "groups.",
+     "two",
+     "Make",
+     "in.",
      "Everyone"
     ],
     "answer": "Everyone in. Make two groups. Spread out. Ready? Go!",
@@ -16088,28 +15936,28 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Everyone in, please.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Do it again.» — إيه معناها؟",
     "options": [
-     "كلكم هنا. اعملوا مجموعتين. اتفرقوا. جاهزين؟ ابدأوا!",
      "عمل جيد. اعملوها تاني، بس أسرع.",
+     "كلكم هنا لو سمحت.",
      "جاهزين؟ ابدأوا!",
-     "كلكم هنا لو سمحت."
+     "اعملها تاني."
     ],
     "answer": 3,
-    "why": "الجملة معناها: كلكم هنا لو سمحت."
+    "why": "الجملة معناها: اعملها تاني."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «ابدأ» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «ابدأ» — أنهي جملة تقولها؟",
     "options": [
-     "go",
-     "everyone in",
-     "two groups",
-     "well done"
+     "Ready? Go!",
+     "Everyone in, please.",
+     "Make two groups.",
+     "Well done, Ali."
     ],
     "answer": 0,
-    "why": "ابدأ = go"
+    "why": "ابدأ = go · Ready? Go!"
    }
   ],
   "quiz": [
@@ -16353,46 +16201,41 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "a",
-     "He",
-     "as",
-     "he",
-     "and",
+     "players.",
      "the",
-     "with",
-     "plays",
-     "plan.",
-     "agrees",
-     "striker"
+     "to",
+     "drill",
+     "the",
+     "Explain"
     ],
-    "answer": "He plays as a striker and he agrees with the plan.",
-    "ar": "بيلعب مهاجم وهو موافق على الخطة."
+    "answer": "Explain the drill to the players.",
+    "ar": "اشرح التمرين للاعيبة."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I agree with you.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «He plays.» — إيه معناها؟",
     "options": [
      "بيلعب مهاجم وهو موافق على الخطة.",
-     "اشرح التمرين للاعيبة.",
+     "أنا موافقك.",
      "ماروحتش إمبارح.",
-     "أنا موافقك."
+     "بيلعب."
     ],
     "answer": 3,
-    "why": "الجملة معناها: أنا موافقك."
+    "why": "الجملة معناها: بيلعب."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «لاعيبة» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «لاعيبة» — أنهي جملة تقولها؟",
     "options": [
-     "players",
-     "plays",
-     "agree",
-     "explain to"
+     "Three players.",
+     "He plays every week.",
+     "I agree.",
+     "Explain it to me."
     ],
     "answer": 0,
-    "why": "لاعيبة = players"
+    "why": "لاعيبة = players · Three players."
    }
   ],
   "quiz": [
@@ -16530,7 +16373,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "en": "clear",
     "ar": "واضح",
     "pron": "كليَر",
-    "pos": "اسم",
+    "pos": "صفة",
     "ipa": "",
     "ex": {
      "e": "Clear instructions.",
@@ -16571,7 +16414,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "items": [
     {
      "e": "I prepare the plan, run the session and evaluate myself.",
-     "a": "بجهز الخطة، بيدير الحصة، وبقيّم نفسي."
+     "a": "بجهز الخطة، بدير الحصة، وبقيّم نفسي."
     },
     {
      "e": "Clear instructions save time.",
@@ -16623,45 +16466,39 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "I",
-     "the",
-     "run",
-     "the",
-     "and",
-     "plan,",
-     "prepare",
-     "session",
-     "myself.",
-     "evaluate"
+     "save",
+     "instructions",
+     "Clear",
+     "time."
     ],
-    "answer": "I prepare the plan, run the session and evaluate myself.",
-    "ar": "بجهز الخطة، بيدير الحصة، وبقيّم نفسي."
+    "answer": "Clear instructions save time.",
+    "ar": "التعليمات الواضحة بتوفر وقت."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Prepare before you start.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «Evaluate your work.» — إيه معناها؟",
     "options": [
-     "بجهز الخطة، بيدير الحصة، وبقيّم نفسي.",
-     "التعليمات الواضحة بتوفر وقت.",
-     "قيّم شغلك.",
-     "جهز قبل ما تبدأ."
+     "بجهز الخطة، بدير الحصة، وبقيّم نفسي.",
+     "جهز قبل ما تبدأ.",
+     "تعليمات واضحة.",
+     "قيّم شغلك."
     ],
     "answer": 3,
-    "why": "الجملة معناها: جهز قبل ما تبدأ."
+    "why": "الجملة معناها: قيّم شغلك."
    },
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «يدير حصة» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «يدير حصة» — أنهي جملة تقولها؟",
     "options": [
-     "run a session",
-     "project",
-     "prepare",
-     "evaluate"
+     "I can run a session.",
+     "A final project.",
+     "Prepare the plan.",
+     "Evaluate yourself."
     ],
     "answer": 0,
-    "why": "يدير حصة = run a session"
+    "why": "يدير حصة = run a session · I can run a session."
    }
   ],
   "quiz": [
@@ -16744,7 +16581,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "explain": [
    "القراءة: تقرير قصير. · الاستماع: تعليمات مدرب. · الكتابة: خطة حصة. · الكلام: 60 ثانية عن فريقك.",
    "الاختبار مش نهائي، هو قياس.",
-   "لو عرفت 70%، انت جاهز لـB1."
+   "لو عدّيت الاختبار، تبقى جاهز لـB1."
   ],
   "words": [
    {
@@ -16892,15 +16729,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "and",
-     "are",
-     "the",
-     "four",
-     "writing",
      "skills.",
-     "Reading,",
+     "four",
+     "the",
+     "are",
      "speaking",
-     "listening,"
+     "and",
+     "writing",
+     "listening,",
+     "Reading,"
     ],
     "answer": "Reading, listening, writing and speaking are the four skills.",
     "ar": "القراءة والاستماع والكتابة والكلام هم الأربع مهارات."
@@ -16908,11 +16745,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «My result is good.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «My result is good.» — إيه معناها؟",
     "options": [
-     "القراءة والاستماع والكتابة والكلام هم الأربع مهارات.",
      "نتيجتي كويسة، بس محتاج ممارسة أكتر في الاستماع.",
      "محتاج ممارسة أكتر.",
+     "اختبار — مش ده اللي اتقال",
      "نتيجتي كويسة."
     ],
     "answer": 3,
@@ -16921,15 +16758,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «استماع» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «استماع» — أنهي جملة تقولها؟",
     "options": [
-     "listening",
-     "test",
-     "reading",
-     "writing"
+     "Listening second.",
+     "A four-skill test.",
+     "Reading first.",
+     "Writing third."
     ],
     "answer": 0,
-    "why": "استماع = listening"
+    "why": "استماع = listening · Listening second."
    }
   ],
   "quiz": [
@@ -17160,11 +16997,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "I",
-     "In",
      "the",
-     "will",
      "coach",
+     "In",
+     "will",
+     "I",
      "future",
      "abroad."
     ],
@@ -17174,11 +17011,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «My goal is B1.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «My goal is B1.» — إيه معناها؟",
     "options": [
-     "في المستقبل هدرب بره.",
      "هدفي الجاي إنجليزي B1.",
      "كمّل كل يوم.",
+     "مستوى — مش ده اللي اتقال",
      "هدفي B1."
     ],
     "answer": 3,
@@ -17187,15 +17024,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "pitch",
     "type": "mcq",
-    "q": "اللاعب محتاج «هدف» — تقول إيه في الملعب؟",
+    "q": "إنت في التمرين وعايز تستخدم «هدف» — أنهي جملة تقولها؟",
     "options": [
-     "goal",
-     "level",
-     "next",
-     "improve"
+     "My goal is B1.",
+     "The next level.",
+     "Next stage: B1.",
+     "I want to improve my speaking."
     ],
     "answer": 0,
-    "why": "هدف = goal"
+    "why": "هدف = goal · My goal is B1."
    }
   ],
   "quiz": [

@@ -101,9 +101,31 @@ function buildCurriculum() {
       ]
     }
   };
+  writeCurriculum(C);
+  return C;
+}
+
+function writeCurriculum(C) {
   fs.writeFileSync(D("js/data/curriculum.js"),
     "/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */\nwindow.CURRICULUM = " + toAmerican(JSON.stringify(C, null, 1)) + ";\n");
-  return C;
+}
+
+/* ---- توحيد عدد الكلمات في الخريطة مع المحتوى ----
+   التدقيق (META-01 وبنود E-005…E-069): new_words في الخريطة كان بيقول ١٠ والدروس فيها ٨، في ١١٩ من ١٢٠ درس.
+   الرقم بقى = عدد كلمات الدرس الفعلي. السجل في docs/new-words-fixes.json. */
+function syncNewWords(C, specs) {
+  const log = [];
+  Object.keys(specs).sort().forEach((id) => {
+    const m = C.lessonsMeta[id];
+    if (!m) return;
+    const n = (specs[id].words || []).length;
+    if (m.new_words === n) return;
+    log.push({ lesson: id, before: m.new_words, after: n });
+    m.new_words = n;
+  });
+  if (log.length) writeCurriculum(C);
+  fs.writeFileSync(D("docs/new-words-fixes.json"), JSON.stringify({ total: log.length, entries: log }, null, 1));
+  return log;
 }
 
 function loadSpecs() {
@@ -191,8 +213,30 @@ function normaliseQuizKeys(specs) {
   return log;
 }
 
+/* ---- نوع الكلمة لكل كلمة (POS) ----
+   التدقيق (POS-01 وبنود E-011…E-131): pos كان قالب واحد لكل الدرس — «اسم» لكل كلمات ١٢٠ درس،
+   و«فعل» لـ since/for/experience. الجدول في content/fixes/pos-fixes.json بيتطبق على كل الدروس. */
+function normalisePos(specs) {
+  const fix = JSON.parse(fs.readFileSync(D("content/fixes/pos-fixes.json"), "utf8")).map;
+  const key = (s) => String(s || "").trim().toLowerCase();
+  const log = [];
+  Object.keys(specs).sort().forEach((id) => {
+    /* بنطبّق على S2–S5 بس: بنود POS في التدقيق كلها من هناك، ومش بنلمس «فعل أمر» المضبوط في دروس الأوامر. */
+    if (!/^U[2-5]-/.test(id)) return;
+    (specs[id].words || []).forEach((w, wi) => {
+      const want = fix[key(w.en)];
+      if (!want || w.pos === want || w.pos === "فعل أمر") return;
+      log.push({ lesson: id, wordIndex: wi, en: w.en, before: w.pos, after: want });
+      w.pos = want;
+    });
+  });
+  fs.writeFileSync(D("docs/pos-fixes.json"), JSON.stringify({ total: log.length, entries: log }, null, 1));
+  return log;
+}
+
 function buildLessons(C, specs) {
   const exampleLog = normaliseExamples(specs);
+  const posLog = normalisePos(specs);
   const quizLog = normaliseQuizKeys(specs);
   try { fs.writeFileSync(D("docs/quiz-key-map.json"), JSON.stringify({ total: quizLog.length, moved: quizLog.filter((x) => x.moved).length, entries: quizLog }, null, 0)); } catch (e) {}
   const byFile = {};
@@ -212,11 +256,12 @@ function buildLessons(C, specs) {
   return { count: Object.keys(specs).length - unknown.length, unknown };
 }
 
-module.exports = { parseCSV, buildCurriculum, buildLessons, loadSpecs, D, STAGE_INFO };
+module.exports = { parseCSV, buildCurriculum, buildLessons, loadSpecs, D, STAGE_INFO, syncNewWords };
 
 if (require.main === module) {
   const C = buildCurriculum();
   const specs = loadSpecs();
+  const nw = syncNewWords(C, specs);
   const r = buildLessons(C, specs);
   /* بصمة نسخة جديدة على ملفات JS/CSS عشان الكاش ما يمنعش التحديث */
   const stamp = new Date().toISOString().replace(/[-:TZ.]/g, "").slice(0, 12);
