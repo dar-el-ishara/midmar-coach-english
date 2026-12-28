@@ -1,2 +1,1516 @@
-/* دروس a2 — 0 درسًا مكتوبًا */
-window.LESSONS = Object.assign(window.LESSONS || {}, {});
+/* دروس a2 — 5 درسًا مكتوبًا */
+window.LESSONS = Object.assign(window.LESSONS || {}, {
+ "U3-1-L01": {
+  "id": "U3-1-L01",
+  "titleEn": "Regular past and its three sounds",
+  "goal": "تحكي عن حصة فاتت بالماضي المنتظم وتنطق -ed صح.",
+  "minutes": 24,
+  "explain": [
+   "الماضي المنتظم: + ed: pass → passed، train → trained.",
+   "النطق 3 أنواع: /t/ بعد الأصوات المهموسة (passed)، /d/ بعد الصوتية (trained)، /ɪd/ بعد t/d (wanted).",
+   "دي أهم قاعدة نطق في الماضي — لو غلطت فيها، اللاعب مش هيفهم الزمن."
+  ],
+  "words": [
+   {
+    "en": "passed",
+    "ar": "مرّر (ماضي)",
+    "pron": "پاست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He passed the ball.",
+     "a": "مرّر الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trained",
+    "ar": "اتدرب (ماضي)",
+    "pron": "تريند",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We trained on Tuesday.",
+     "a": "اتدربنا يوم التلات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "played",
+    "ar": "لعب (ماضي)",
+    "pron": "پلايد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They played well.",
+     "a": "لعبوا كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wanted",
+    "ar": "أراد (ماضي)",
+    "pron": "وونتِد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He wanted more.",
+     "a": "هو عايز أكتر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "started",
+    "ar": "بدأ (ماضي)",
+    "pron": "ستارتِد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The session started late.",
+     "a": "الحصة بدأت متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finished",
+    "ar": "خلص (ماضي)",
+    "pron": "فينشت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We finished at seven.",
+     "a": "خلصنا الساعة سبعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "watched",
+    "ar": "اتفرج (ماضي)",
+    "pron": "واتشت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I watched the match.",
+     "a": "اتفرجت على المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stopped",
+    "ar": "وقف (ماضي)",
+    "pron": "ستوپت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The drill stopped early.",
+     "a": "التمرين وقف بدري"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "نطق -ed",
+   "body": "بعد /t/ أو /d/ → /ɪd/ (wanted). بعد الأصوات المهموسة → /t/ (passed). غير كده → /d/ (trained).",
+   "examples": [
+    {
+     "e": "We trained yesterday.",
+     "a": "اتدربنا إمبارح."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I worked all day.",
+     "a": "اشتغلت طول اليوم."
+    },
+    {
+     "e": "We walked to the shop.",
+     "a": "مشينا للمحل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He passed and moved.",
+     "a": "مرّر واتحرك."
+    },
+    {
+     "e": "The session started at six.",
+     "a": "الحصة بدأت الساعة ستة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل ماضي منتظم",
+    "model": "We trained on Tuesday. The session started at six. He passed the ball. We finished at seven."
+   },
+   {
+    "type": "say",
+    "prompt": "قول 5 أفعال ماضي وسمّع -ed",
+    "model": "passed, trained, played, wanted, started"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «passed»؟",
+    "options": [
+     "مرّر (ماضي)",
+     "اتدرب (ماضي)",
+     "لعب (ماضي)",
+     "أراد (ماضي)"
+    ],
+    "answer": 0,
+    "why": "passed = مرّر (ماضي)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اتدرب (ماضي)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "passed",
+     "trained",
+     "played",
+     "wanted"
+    ],
+    "answer": 1,
+    "why": "اتدرب (ماضي) = trained"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "and",
+     "passed",
+     "moved."
+    ],
+    "answer": "He passed and moved.",
+    "ar": "مرّر واتحرك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He passed and moved.» — إيه اللي بيطلبه؟",
+    "options": [
+     "لعب (ماضي)",
+     "أراد (ماضي)",
+     "مرّر واتحرك.",
+     "اشتغلت طول اليوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مرّر واتحرك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لعب (ماضي)» — تقول إيه في الملعب؟",
+    "options": [
+     "passed",
+     "trained",
+     "wanted",
+     "played"
+    ],
+    "answer": 3,
+    "why": "لعب (ماضي) = played"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "نطق passed؟",
+    "options": [
+     "/t/",
+     "/d/",
+     "/ɪd/"
+    ],
+    "answer": 0,
+    "why": "بعد s مهموسة → /t/."
+   },
+   {
+    "q": "«اتدربنا يوم التلات» =؟",
+    "options": [
+     "We trained on Tuesday.",
+     "We train on Tuesday.",
+     "We training Tuesday."
+    ],
+    "answer": 0,
+    "why": "الماضي trained."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "passed",
+     "back": "مرّر (ماضي)"
+    },
+    {
+     "front": "trained",
+     "back": "اتدرب (ماضي)"
+    },
+    {
+     "front": "played",
+     "back": "لعب (ماضي)"
+    },
+    {
+     "front": "wanted",
+     "back": "أراد (ماضي)"
+    },
+    {
+     "front": "started",
+     "back": "بدأ (ماضي)"
+    },
+    {
+     "front": "finished",
+     "back": "خلص (ماضي)"
+    },
+    {
+     "front": "watched",
+     "back": "اتفرج (ماضي)"
+    },
+    {
+     "front": "stopped",
+     "back": "وقف (ماضي)"
+    }
+   ],
+   "prev": [
+    "U2-5-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أفعال بس.",
+   "bullets": [
+    "train → trained · pass → passed · start → started"
+   ],
+   "examples": [
+    {
+     "e": "We trained.",
+     "a": "اتدربنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The drill stopped early.",
+    "a": "التمرين وقف بدري."
+   }
+  ]
+ },
+ "U3-1-L02": {
+  "id": "U3-1-L02",
+  "titleEn": "Thirty irregular verbs",
+  "goal": "تحفظ 30 فعل شاذ في الماضي وتستخدمهم في الحكي.",
+  "minutes": 26,
+  "explain": [
+   "أفعال الماضي الشاذة مش بتاخد ed: go → went، see → saw، take → took.",
+   "دي الأكتر استخدامًا في الكورة: ran, won, lost, scored, made, gave.",
+   "اتعلمها كأزواج: go/went · see/saw · take/took."
+  ],
+  "words": [
+   {
+    "en": "went",
+    "ar": "راح",
+    "pron": "وِنت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He went home.",
+     "a": "راح البيت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "saw",
+    "ar": "شاف",
+    "pron": "سو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I saw the match.",
+     "a": "شفت المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "took",
+    "ar": "خد",
+    "pron": "توك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He took the ball.",
+     "a": "خد الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "made",
+    "ar": "عمل",
+    "pron": "ميد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We made a plan.",
+     "a": "عملنا خطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "gave",
+    "ar": "إدّى",
+    "pron": "جيڤ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He gave a pass.",
+     "a": "إدّى تمريرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "came",
+    "ar": "جه",
+    "pron": "كيم",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He came late.",
+     "a": "جه متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ran",
+    "ar": "جرى",
+    "pron": "ران",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He ran ten metres.",
+     "a": "جرى عشر متر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "won",
+    "ar": "كسب",
+    "pron": "وَن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We won 2-1.",
+     "a": "كسبنا 2-1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lost",
+    "ar": "خسر",
+    "pron": "لوست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We lost the ball.",
+     "a": "فقدنا الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scored",
+    "ar": "سجل",
+    "pron": "سكورد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He scored twice.",
+     "a": "سجل مرتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "got",
+    "ar": "حصل على",
+    "pron": "جوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He got the ball.",
+     "a": "حصل على الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "said",
+    "ar": "قال",
+    "pron": "سيد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He said nothing.",
+     "a": "قال ولا حاجة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "ماضي شاذ",
+   "body": "go→went · see→saw · take→took · give→gave · come→came · run→ran · win→won · lose→lost · score→scored (منتظم).",
+   "examples": [
+    {
+     "e": "He went home after training.",
+     "a": "راح البيت بعد التدريب."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I went to the market.",
+     "a": "رحت السوق."
+    },
+    {
+     "e": "I saw my family.",
+     "a": "شفت عيلتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We won 2-1 and he scored twice.",
+     "a": "كسبنا 2-1 وهو سجل مرتين."
+    },
+    {
+     "e": "He took the ball and ran.",
+     "a": "خد الكورة وجرى."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل بأفعال شاذة",
+    "model": "We won the match. He scored twice. I saw the video. They went home."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي مباراة في 3 جمل ماضي",
+    "model": "We won 2-1. He scored twice. The team played well."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «went»؟",
+    "options": [
+     "راح",
+     "شاف",
+     "خد",
+     "عمل"
+    ],
+    "answer": 0,
+    "why": "went = راح"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شاف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "went",
+     "saw",
+     "took",
+     "made"
+    ],
+    "answer": 1,
+    "why": "شاف = saw"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "he",
+     "won",
+     "2-1",
+     "and",
+     "scored",
+     "twice."
+    ],
+    "answer": "We won 2-1 and he scored twice.",
+    "ar": "كسبنا 2-1 وهو سجل مرتين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We won 2-1 and he scored twice.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خد",
+     "عمل",
+     "كسبنا 2-1 وهو سجل مرتين.",
+     "رحت السوق."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كسبنا 2-1 وهو سجل مرتين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خد» — تقول إيه في الملعب؟",
+    "options": [
+     "went",
+     "saw",
+     "made",
+     "took"
+    ],
+    "answer": 3,
+    "why": "خد = took"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "ماضي go؟",
+    "options": [
+     "went",
+     "goed",
+     "gone"
+    ],
+    "answer": 0,
+    "why": "go → went."
+   },
+   {
+    "q": "ماضي see؟",
+    "options": [
+     "saw",
+     "seed",
+     "seen"
+    ],
+    "answer": 0,
+    "why": "see → saw."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "went",
+     "back": "راح"
+    },
+    {
+     "front": "saw",
+     "back": "شاف"
+    },
+    {
+     "front": "took",
+     "back": "خد"
+    },
+    {
+     "front": "made",
+     "back": "عمل"
+    },
+    {
+     "front": "gave",
+     "back": "إدّى"
+    },
+    {
+     "front": "came",
+     "back": "جه"
+    },
+    {
+     "front": "ran",
+     "back": "جرى"
+    },
+    {
+     "front": "won",
+     "back": "كسب"
+    }
+   ],
+   "prev": [
+    "U3-1-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "5 أفعال: went, saw, took, ran, won.",
+   "bullets": [
+    "راح · شاف · خد · جرى · كسب"
+   ],
+   "examples": [
+    {
+     "e": "We won.",
+     "a": "كسبنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He gave a pass.",
+    "a": "إدّى تمريرة."
+   }
+  ]
+ },
+ "U3-1-L03": {
+  "id": "U3-1-L03",
+  "titleEn": "was/were and describing last session",
+  "goal": "توصف حصة فاتت بـ was/were.",
+  "minutes": 22,
+  "explain": [
+   "was للواحد (I/he/she/it) و were للجمع (we/you/they).",
+   "The session was good. The players were tired. It was hot.",
+   "دي أسهل طريقة تحكي عن حصة فاتت."
+  ],
+  "words": [
+   {
+    "en": "was",
+    "ar": "كان (واحد)",
+    "pron": "ووز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The session was good.",
+     "a": "الحصة كانت كويسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "were",
+    "ar": "كانوا",
+    "pron": "وير",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The players were tired.",
+     "a": "اللاعيبة كانوا تعبانين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tired",
+    "ar": "تعبان",
+    "pron": "تايرد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They were tired.",
+     "a": "كانوا تعبانين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hot",
+    "ar": "حر",
+    "pron": "هوت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "It was hot.",
+     "a": "كان الجو حر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cold",
+    "ar": "برد",
+    "pron": "كولد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "It was cold.",
+     "a": "كان الجو برد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "good",
+    "ar": "كويس",
+    "pron": "جود",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The drill was good.",
+     "a": "التمرين كان كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bad",
+    "ar": "وحش",
+    "pron": "باد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The pitch was bad.",
+     "a": "الملعب كان وحش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hard",
+    "ar": "صعب",
+    "pron": "هارد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The session was hard.",
+     "a": "الحصة كانت صعبة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "was / were",
+   "body": "I/he/she/it was · we/you/they were. النفي: wasn't / weren't.",
+   "examples": [
+    {
+     "e": "The players were tired.",
+     "a": "اللاعيبة كانوا تعبانين."
+    },
+    {
+     "e": "It was hot.",
+     "a": "كان الجو حر."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It was a long day.",
+     "a": "كان يوم طويل."
+    },
+    {
+     "e": "They were at home.",
+     "a": "كانوا في البيت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session was good but hard.",
+     "a": "الحصة كانت كويسة بس صعبة."
+    },
+    {
+     "e": "The players were tired.",
+     "a": "اللاعيبة كانوا تعبانين."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن حصة فاتت",
+    "model": "The session was good. The players were tired. It was hot."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي عن حصة إمبارح",
+    "model": "Yesterday the session was hard. The players were tired but happy."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «was»؟",
+    "options": [
+     "كان (واحد)",
+     "كانوا",
+     "تعبان",
+     "حر"
+    ],
+    "answer": 0,
+    "why": "was = كان (واحد)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كانوا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "was",
+     "were",
+     "tired",
+     "hot"
+    ],
+    "answer": 1,
+    "why": "كانوا = were"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "was",
+     "but",
+     "good",
+     "hard.",
+     "session"
+    ],
+    "answer": "The session was good but hard.",
+    "ar": "الحصة كانت كويسة بس صعبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session was good but hard.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تعبان",
+     "حر",
+     "الحصة كانت كويسة بس صعبة.",
+     "كان يوم طويل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الحصة كانت كويسة بس صعبة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تعبان» — تقول إيه في الملعب؟",
+    "options": [
+     "was",
+     "were",
+     "hot",
+     "tired"
+    ],
+    "answer": 3,
+    "why": "تعبان = tired"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«اللاعيبة كانوا تعبانين» =؟",
+    "options": [
+     "The players were tired.",
+     "The players was tired.",
+     "The players are tired."
+    ],
+    "answer": 0,
+    "why": "جمع → were."
+   },
+   {
+    "q": "«الحصة كانت كويسة» =؟",
+    "options": [
+     "The session was good.",
+     "The session were good.",
+     "The session is good."
+    ],
+    "answer": 0,
+    "why": "واحد → was."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "was",
+     "back": "كان (واحد)"
+    },
+    {
+     "front": "were",
+     "back": "كانوا"
+    },
+    {
+     "front": "tired",
+     "back": "تعبان"
+    },
+    {
+     "front": "hot",
+     "back": "حر"
+    },
+    {
+     "front": "cold",
+     "back": "برد"
+    },
+    {
+     "front": "good",
+     "back": "كويس"
+    },
+    {
+     "front": "bad",
+     "back": "وحش"
+    },
+    {
+     "front": "hard",
+     "back": "صعب"
+    }
+   ],
+   "prev": [
+    "U3-1-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "جملتين.",
+   "bullets": [
+    "It was good. · They were tired."
+   ],
+   "examples": [
+    {
+     "e": "It was good.",
+     "a": "كان كويس."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It was cold.",
+    "a": "كان الجو برد."
+   }
+  ]
+ },
+ "U3-1-L04": {
+  "id": "U3-1-L04",
+  "titleEn": "did questions and negatives",
+  "goal": "تسأل وتنفي في الماضي بـ did.",
+  "minutes": 22,
+  "explain": [
+   "السؤال: Did you train yesterday? والفعل بيرجع مجرد.",
+   "النفي: We didn't win. / He didn't score.",
+   "غلطة شائعة: «Did you trained?» — غلط."
+  ],
+  "words": [
+   {
+    "en": "did",
+    "ar": "هل (ماضي)",
+    "pron": "ديد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Did you train?",
+     "a": "اتدربت؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "didn't",
+    "ar": "لم (نفي)",
+    "pron": "ديدنت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We didn't win.",
+     "a": "ما كسبناش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "yesterday",
+    "ar": "إمبارح",
+    "pron": "يستردي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We trained yesterday.",
+     "a": "اتدربنا إمبارح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "last week",
+    "ar": "الأسبوع اللي فات",
+    "pron": "لاست ويك",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Last week we won.",
+     "a": "الأسبوع اللي فات كسبنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "last night",
+    "ar": "إمبارح بالليل",
+    "pron": "لاست نايت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "I watched it last night.",
+     "a": "اتفرجت عليه إمبارح بالليل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ago",
+    "ar": "قبل (مدة)",
+    "pron": "أجو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Two days ago.",
+     "a": "من يومين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "did + فعل مجرد",
+   "body": "Did + فاعل + فعل مجرد؟ · didn't + فعل مجرد. الفعل مش بياخد ed بعد did.",
+   "examples": [
+    {
+     "e": "Did you train yesterday?",
+     "a": "اتدربت إمبارح؟"
+    },
+    {
+     "e": "We didn't win.",
+     "a": "ما كسبناش."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Did you eat?",
+     "a": "أكلت؟"
+    },
+    {
+     "e": "I didn't sleep well.",
+     "a": "منمتش كويس."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Did the players arrive on time?",
+     "a": "اللاعيبة وصلوا في الميعاد؟"
+    },
+    {
+     "e": "We didn't score in the second half.",
+     "a": "ما سجلناش في الشوط التاني."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اسأل وانفي في الماضي",
+    "model": "Did you train yesterday? We didn't win."
+   },
+   {
+    "type": "say",
+    "prompt": "اسأل 3 أسئلة عن مباراة فاتت",
+    "model": "Did we win? Did he score? Did the players play well?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «did»؟",
+    "options": [
+     "هل (ماضي)",
+     "لم (نفي)",
+     "إمبارح",
+     "الأسبوع اللي فات"
+    ],
+    "answer": 0,
+    "why": "did = هل (ماضي)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «لم (نفي)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "did",
+     "didn't",
+     "yesterday",
+     "last week"
+    ],
+    "answer": 1,
+    "why": "لم (نفي) = didn't"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "Did",
+     "the",
+     "time?",
+     "arrive",
+     "players"
+    ],
+    "answer": "Did the players arrive on time?",
+    "ar": "اللاعيبة وصلوا في الميعاد؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Did the players arrive on time?» — إيه اللي بيطلبه؟",
+    "options": [
+     "إمبارح",
+     "الأسبوع اللي فات",
+     "اللاعيبة وصلوا في الميعاد؟",
+     "أكلت؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اللاعيبة وصلوا في الميعاد؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «إمبارح» — تقول إيه في الملعب؟",
+    "options": [
+     "did",
+     "didn't",
+     "last week",
+     "yesterday"
+    ],
+    "answer": 3,
+    "why": "إمبارح = yesterday"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الصح:",
+    "options": [
+     "Did you train?",
+     "Did you trained?",
+     "Did you training?"
+    ],
+    "answer": 0,
+    "why": "بعد did الفعل مجرد."
+   },
+   {
+    "q": "«ما كسبناش» =؟",
+    "options": [
+     "We didn't win.",
+     "We not won.",
+     "We don't won."
+    ],
+    "answer": 0,
+    "why": "didn't + فعل مجرد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "did",
+     "back": "هل (ماضي)"
+    },
+    {
+     "front": "didn't",
+     "back": "لم (نفي)"
+    },
+    {
+     "front": "yesterday",
+     "back": "إمبارح"
+    },
+    {
+     "front": "last week",
+     "back": "الأسبوع اللي فات"
+    },
+    {
+     "front": "last night",
+     "back": "إمبارح بالليل"
+    },
+    {
+     "front": "ago",
+     "back": "قبل (مدة)"
+    }
+   ],
+   "prev": [
+    "U3-1-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "صيغتين.",
+   "bullets": [
+    "Did you…? · I didn't…"
+   ],
+   "examples": [
+    {
+     "e": "Did you train?",
+     "a": "اتدربت؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Two days ago.",
+    "a": "من يومين."
+   }
+  ]
+ },
+ "U3-1-L05": {
+  "id": "U3-1-L05",
+  "titleEn": "Narrating a session in five sentences",
+  "goal": "تحكي حصة كاملة في 5 جمل متسلسلة بالماضي.",
+  "minutes": 24,
+  "explain": [
+   "الترتيب: بداية → الإحماء → التمرين → الملاحظة → النهاية.",
+   "استخدم: first, then, after that, finally + الماضي.",
+   "دي مهارة هتحتاجها في تقرير الحصة والاجتماع."
+  ],
+  "words": [
+   {
+    "en": "began",
+    "ar": "بدأ",
+    "pron": "بجان",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The session began at six.",
+     "a": "الحصة بدأت الساعة ستة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "arrived",
+    "ar": "وصل",
+    "pron": "أرايڤد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The players arrived early.",
+     "a": "اللاعيبة وصلوا بدري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "worked",
+    "ar": "اشتغل",
+    "pron": "ووركت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We worked on passing.",
+     "a": "اشتغلنا على التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "noticed",
+    "ar": "لاحظ",
+    "pron": "نوتِست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I noticed a problem.",
+     "a": "لاحظت مشكلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ended",
+    "ar": "انتهى",
+    "pron": "إندِد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The session ended at seven.",
+     "a": "الحصة انتهت الساعة سبعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improved",
+    "ar": "اتحسن",
+    "pron": "إمپروڤد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The passing improved.",
+     "a": "التمرير اتحسن"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I worked late.",
+     "a": "اشتغلت متأخر."
+    },
+    {
+     "e": "It ended early.",
+     "a": "خلص بدري."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We worked on passing and it improved.",
+     "a": "اشتغلنا على التمرير واتحسن."
+    },
+    {
+     "e": "I noticed the team was tired.",
+     "a": "لاحظت إن الفريق كان تعبان."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن حصة فاتت",
+    "model": "The session began at six. The players arrived early. We worked on passing. I noticed the team was tired. The session ended at seven."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي الحصة في 5 جمل",
+    "model": "The session began at six. We started with a warm-up. Then we worked on passing. After that we played a game. Finally we cooled down."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «began»؟",
+    "options": [
+     "بدأ",
+     "وصل",
+     "اشتغل",
+     "لاحظ"
+    ],
+    "answer": 0,
+    "why": "began = بدأ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «وصل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "began",
+     "arrived",
+     "worked",
+     "noticed"
+    ],
+    "answer": 1,
+    "why": "وصل = arrived"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "on",
+     "it",
+     "and",
+     "worked",
+     "passing",
+     "improved."
+    ],
+    "answer": "We worked on passing and it improved.",
+    "ar": "اشتغلنا على التمرير واتحسن."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We worked on passing and it improved.» — إيه اللي بيطلبه؟",
+    "options": [
+     "اشتغل",
+     "لاحظ",
+     "اشتغلنا على التمرير واتحسن.",
+     "اشتغلت متأخر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اشتغلنا على التمرير واتحسن."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «اشتغل» — تقول إيه في الملعب؟",
+    "options": [
+     "began",
+     "arrived",
+     "noticed",
+     "worked"
+    ],
+    "answer": 3,
+    "why": "اشتغل = worked"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أول جملة في الحكي؟",
+    "options": [
+     "بداية الحصة",
+     "النهاية",
+     "الملاحظة"
+    ],
+    "answer": 0,
+    "why": "ابدأ بالبداية."
+   },
+   {
+    "q": "«الحصة بدأت الساعة ستة» =؟",
+    "options": [
+     "The session began at six.",
+     "The session begin at six.",
+     "The session begins at six."
+    ],
+    "answer": 0,
+    "why": "الماضي began."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "began",
+     "back": "بدأ"
+    },
+    {
+     "front": "arrived",
+     "back": "وصل"
+    },
+    {
+     "front": "worked",
+     "back": "اشتغل"
+    },
+    {
+     "front": "noticed",
+     "back": "لاحظ"
+    },
+    {
+     "front": "ended",
+     "back": "انتهى"
+    },
+    {
+     "front": "improved",
+     "back": "اتحسن"
+    }
+   ],
+   "prev": [
+    "U3-1-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس.",
+   "bullets": [
+    "بدأت · اشتغلنا · خلصت"
+   ],
+   "examples": [
+    {
+     "e": "The session began at six.",
+     "a": "الحصة بدأت ستة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The passing improved.",
+    "a": "التمرير اتحسن."
+   }
+  ]
+ }
+});
