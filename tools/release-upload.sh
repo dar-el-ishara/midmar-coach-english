@@ -49,8 +49,23 @@ for f in "$DIR"/*.mp3; do
   code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
     "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
     -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
-  if [ "$code" = "201" ]; then up=$((up+1)); printf '%s\t%s\n' "$name" "$TAG" >> audio/hosting.tsv;
-  else fail=$((fail+1)); echo "FAIL $name ($code): $(head -c 200 /tmp/up.json)" >&2; fi
+  if [ "$code" = "201" ]; then
+    up=$((up+1)); printf '%s\t%s\n' "$name" "$TAG" >> audio/hosting.tsv
+  elif grep -q "file_count" /tmp/up.json 2>/dev/null; then
+    # الـrelease اتملى (١٠٠٠ أصل) — نعمل tag جديد ونكمّل عليه
+    n=$(printf '%s' "$TAG" | sed 's/.*-v//'); n=$((n+1)); TAG="audio-v$n"
+    echo "الـrelease اتملى — بكمل على $TAG" >&2
+    curl -s -o /dev/null -X POST "$API/releases" -H "Authorization: token $TOKEN" -H "Accept: application/vnd.github+json"       -d "{\"tag_name\":\"$TAG\",\"name\":\"$TAG\",\"body\":\"MIDMAR COACH ENGLISH — audio assets (AI-generated, not human recordings).\"}"
+    curl -s -H "Authorization: token $TOKEN" "$API/releases/tags/$TAG" > /tmp/rel-tag2.json
+    rel_id=$(jq -r '.id // empty' /tmp/rel-tag2.json)
+    code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
+      "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
+      -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
+    if [ "$code" = "201" ]; then up=$((up+1)); printf '%s\t%s\n' "$name" "$TAG" >> audio/hosting.tsv;
+    else fail=$((fail+1)); echo "FAIL $name ($code) بعد التبديل لـ$TAG" >&2; fi
+  else
+    fail=$((fail+1)); echo "FAIL $name ($code): $(head -c 200 /tmp/up.json)" >&2
+  fi
 done
 
 # سجّل الموجود قبل كده برضه (عشان السجل يبقى كامل)
