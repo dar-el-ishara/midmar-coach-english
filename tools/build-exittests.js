@@ -1,7 +1,14 @@
 #!/usr/bin/env node
 /* يبني اختبارات الخروج الستة من المحتوى الحقيقي (مش أسئلة مخترعة).
    كل اختبار: استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي.
-   المخرج: js/data/exittests.js  (بيتقرأ من التطبيق في #/exittest/S0 … S5) */
+   المخرج: js/data/exittests.js  (بيتقرأ من التطبيق في #/exittest/S0 … S5)
+
+   قواعد البناء (اتظبطت ٢٨/١٢ بعد التدقيق):
+   - كل بند من مستوى الاختبار أو أقل: مفيش مصطلح B2 في اختبار Pre-A1.
+   - مفيش مصطلح متكرر بين اختبارين.
+   - الاستماع والقراءة من جمل حقيقية كاملة (٤ كلمات + فعل)، مش تسميات أقسام أو قطع ناقصة.
+   - فقرة القراءة من درس واحد (موضوع واحد)، وخيارات الغلط من معاني جمل الفقرة نفسها.
+   - كلمات مهمة الكتابة بتتاخد من نموذج المهمة نفسها، مش من درس عشوائي. */
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const { toAmerican } = require("./americanize-lib");
 const ROOT = path.resolve(__dirname, "..");
@@ -14,6 +21,10 @@ const W = ctx.window, C = W.CURRICULUM, G = W.GLOSSARY || [], L = W.LESSONS || {
 const order = C.order;
 const GENERAL = ["D02", "D03", "D04"];
 const isGeneral = (g) => (g.domains || []).length && (g.domains || []).every((d) => GENERAL.indexOf(d) >= 0);
+
+/* ترتيب المستويات: بنقارن مستوى المصطلح بمستوى الاختبار */
+const LEVEL = { "Pre-A1": 0, "A1": 1, "A2": 2, "B1": 3, "B2": 4 };
+const STAGE_LEVEL = { S0: 0, S1: 1, S2: 1, S3: 2, S4: 3, S5: 4 };
 
 function stageIds(stage) { return order.filter((id) => C.lessonsMeta[id].stage === stage && L[id]); }
 function pick(arr, n, seed) { // اختيار حتمي
@@ -33,39 +44,70 @@ function shuffleOptions(correct, wrongs, seed) {
   return { options: opts, answer: pos };
 }
 
+/* جملة صالحة للاستماع/القراءة: ٤ كلمات على الأقل + فيها فعل + مش تسمية قسم */
+const VERB = /\b(is|are|was|were|am|be|have|has|had|will|would|can|could|must|should|do|does|did|go|goes|went|come|comes|came|stop|stops|repeat|repeats|mark|marks|pass|passes|passed|press|presses|pressed|play|plays|played|run|runs|ran|cover|covers|covered|follow|follows|followed|like|likes|draw|draws|drew|taper|tapers|tapered|change|changes|changed|end|ends|ended|put|puts|take|takes|took|give|gives|gave|get|gets|got|make|makes|made|see|sees|saw|say|says|said|tell|tells|told|know|knows|think|thinks|work|works|worked|train|trains|trained|injure|injures|injured|use|uses|used|need|needs|want|wants|keep|keeps|kept|start|starts|started|finish|finishes|finished|improve|improves|improved|move|moves|moved|score|scores|scored|win|wins|won|lose|loses|lost|call|calls|called|check|checks|checked|add|adds|added|ask|asks|asked|answer|answers|answered|speak|speaks|spoke|talk|talks|talked|meet|meets|met|bring|brings|brought|send|sends|sent|write|writes|wrote|read|reads|learn|learns|learnt|teach|teaches|taught|build|builds|built|create|creates|created|avoid|avoids|avoided|prevent|prevents|prevented|protect|protects|protected)\b/i;
+const META = /\b(section|part|unit|lesson|step|test|review|exercise|chapter)\b/i;
+function usableSentence(s) {
+  const e = String((s && s.e) || "").trim();
+  if (!e) return false;
+  const w = e.split(/\s+/).filter(Boolean);
+  if (w.length < 4) return false;
+  if (!VERB.test(e)) return false;
+  if (META.test(e)) return false;
+  return true;
+}
+
+/* كلمات مهمة الكتابة: من نموذج المهمة نفسها (كلمات محتوى، مش أدوات ربط) */
+const STOP = new Set(("the and for with that this from they have will was were are you your our his her their not but all can out who what when where which how into over under about after before then than them there here also more most some any very too its it's we i he she a an to of in on at as so if do does did be been has had by or no yes").split(" "));
+function targetsFromModel(model) {
+  const words = String(model || "").toLowerCase().match(/[a-z][a-z'-]{2,}/g) || [];
+  const seen = new Set(), out = [];
+  words.forEach((w) => { if (STOP.has(w) || seen.has(w)) return; seen.add(w); out.push(w); });
+  const inGloss = new Set(G.map((g) => String(g.en).toLowerCase()));
+  const pref = out.filter((w) => inGloss.has(w));
+  const chosen = (pref.length >= 2 ? pref : out).slice(0, 8);
+  return chosen.length >= 2 ? chosen : out.slice(0, 2);
+}
+
 const TESTS = [];
+const usedHeadwords = new Set();   // منع تكرار المصطلح بين الاختبارات
+
 ["S0", "S1", "S2", "S3", "S4", "S5"].forEach((stage, si) => {
+  const stageLevel = STAGE_LEVEL[stage];
   const ids = stageIds(stage);
   const lessons = ids.map((id) => L[id]);
   const allSentences = [];
   lessons.forEach((l) => (l.words || []).forEach((w) => { if (w.ex && w.ex.e && w.ex.a) allSentences.push({ e: w.ex.e, a: w.ex.a, en: w.en }); }));
+  const sentences = allSentences.filter(usableSentence);
 
-  /* ١ الاستماع: تسمع جملة (صوت المتصفح) وتختار معناها */
-  const listenPicks = pick(allSentences, 4, 17 + si * 31);
-  /* خيارات كل بند استماع من معاني الجمل الأربع الصوتية نفسها (نفس المجموعة)، مش خليط من المرحلة كلها */
+  /* ١ الاستماع: تسمع جملة وتختار معناها — الخيارات من نفس مجموعة الجمل الصوتية */
+  const listenPicks = pick(sentences.length >= 6 ? sentences : allSentences, 4, 17 + si * 31);
   const listening = listenPicks.map((s, i) => {
     const wrongs = listenPicks.filter((x) => x.a !== s.a).map((x) => x.a).slice(0, 3);
     const o = shuffleOptions(s.a, wrongs, 3 + i + si);
     return { type: "listen", audio: s.e, q: "اسمع الجملة واختار معناها", options: o.options, answer: o.answer, why: s.e + " = " + s.a };
   });
 
-  /* ٢ القراءة: فقرة من جمل حقيقية من نفس المرحلة + ٣ أسئلة */
-  const passagePicks = pick(allSentences, 4, 53 + si * 11);
+  /* ٢ القراءة: فقرة من درس واحد (موضوع واحد) + ٣ أسئلة، والغلط من معاني جمل الفقرة */
+  const lessonWithText = pick(lessons.filter((l) => (l.words || []).filter((w) => w.ex && usableSentence({ e: w.ex.e })).length >= 3), 1, 53 + si * 11)[0];
+  const pool = (lessonWithText ? (lessonWithText.words || []).filter((w) => w.ex && w.ex.e && w.ex.a && usableSentence({ e: w.ex.e })).map((w) => ({ e: w.ex.e, a: w.ex.a })) : sentences);
+  const passagePicks = pool.slice(0, 4);
   const passage = passagePicks.map((x) => x.e).join(" ");
   const reading = passagePicks.slice(0, 3).map((s, i) => {
-    const wrongs = pick(allSentences.filter((x) => x.a !== s.a), 3, 211 + i * 13 + si).map((x) => x.a);
+    const wrongs = passagePicks.filter((x) => x.a !== s.a).map((x) => x.a);
+    while (wrongs.length < 3) wrongs.push(sentences[(i * 7 + si * 3) % Math.max(1, sentences.length)].a);
     const o = shuffleOptions(s.a, wrongs, 1 + i + si);
     return { q: "في الفقرة: «" + s.e + "» — معناها إيه؟", options: o.options, answer: o.answer, why: s.e + " = " + s.a };
   });
 
-  /* ٣ الكتابة: مهمة إنتاج حقيقية من نفس المرحلة + نموذجها */
-  const writeTask = (pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "write" && p.model)), 1, 7 + si)[0] || {}).produce || [];
-  const wTask = writeTask.filter((p) => p.type === "write" && p.model)[0] || { prompt: "Write five sentences about your week.", model: "This week I worked on passing. We trained twice. The team improved. Next week we play a match. I will work on finishing." };
-  const writing = [{ prompt: wTask.prompt, model: wTask.model, words: (pick(lessons, 1, 5 + si)[0].words || []).map((x) => x.en) }];
+  /* ٣ الكتابة: مهمة إنتاج حقيقية + نموذجها + كلمات المهمة من النموذج */
+  const writeLesson = pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "write" && p.model)), 1, 7 + si)[0] || {};
+  const wTask = ((writeLesson.produce || []).filter((p) => p.type === "write" && p.model)[0]) || { prompt: "Write five sentences about your week.", model: "This week I worked on passing. We trained twice. The team improved. Next week we play a match. I will work on finishing." };
+  const writing = [{ prompt: wTask.prompt, model: wTask.model, words: targetsFromModel(wTask.model) }];
 
   /* ٤ الكلام: مهمة كلام حقيقية + قائمة تحقق */
-  const sayTask = (pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "say")), 1, 23 + si)[0] || {}).produce || [];
-  const sTask = sayTask.filter((p) => p.type === "say")[0] || { prompt: "Say five sentences about your team." };
+  const sayLesson = pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "say")), 1, 23 + si)[0] || {};
+  const sTask = ((sayLesson.produce || []).filter((p) => p.type === "say")[0]) || { prompt: "Say five sentences about your team." };
   const speaking = [{ prompt: sTask.prompt, model: sTask.model || "", checklist: [
     "قدرت أبدأ الجملة من غير وقفة طويلة",
     "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
@@ -73,12 +115,16 @@ const TESTS = [];
     "استخدمت مصطلح كروي واحد على الأقل"
   ] }];
 
-  /* ٥ و٦ إنجليزي عام / كروي: من المعجم الحقيقي */
-  const genPool = G.filter((g) => isGeneral(g) && g.ar && g.en);
-  const footPool = G.filter((g) => !isGeneral(g) && g.ar && g.en);
+  /* ٥ و٦ إنجليزي عام / كروي: من المعجم، بمستوى الاختبار أو أقل، ومن غير تكرار بين الاختبارات */
+  const genPool = G.filter((g) => isGeneral(g) && g.ar && g.en && (LEVEL[g.level] === undefined || LEVEL[g.level] <= stageLevel));
+  const footPool = G.filter((g) => !isGeneral(g) && g.ar && g.en && (LEVEL[g.level] === undefined || LEVEL[g.level] <= stageLevel));
   function mcqFrom(pool, seed, n) {
-    return pick(pool, n, seed).map((g, i) => {
-      const wrongs = pick(pool.filter((x) => x.ar !== g.ar), 3, seed + i * 29).map((x) => x.ar);
+    const avail = pool.filter((g) => !usedHeadwords.has(String(g.en).toLowerCase()));
+    const chosen = pick(avail.length >= n ? avail : pool, n, seed);
+    return chosen.map((g, i) => {
+      usedHeadwords.add(String(g.en).toLowerCase());
+      const others = pool.filter((x) => x.ar !== g.ar && !chosen.some((c) => c.ar === x.ar));
+      const wrongs = pick(others.length >= 3 ? others : pool.filter((x) => x.ar !== g.ar), 3, seed + i * 29).map((x) => x.ar);
       const o = shuffleOptions(g.ar, wrongs, 2 + i + seed);
       return { q: "«" + g.en + "» معناها إيه؟", options: o.options, answer: o.answer, why: g.en + " = " + g.ar };
     });

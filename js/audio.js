@@ -1,10 +1,11 @@
 /* محرك الصوت: بيشغّل ملف الصوت المتولّد لو موجود، وإلا يرجع لصوت المتصفح.
+   - الملفات موجودة في الريبو (audio/<role>/<id>.mp3) وبتتشحن مع GitHub Pages،
+     ونفس الملفات على release assets كخطة بديلة. الترتيب: محلي → release → صوت المتصفح.
    - التحميل تدريجي: ملف الدرس اللي بيتفتح بس (prefetch محدود)، والباقي عند الطلب.
    - أوفلاين: الملفات بتتخزن في كاش الـService Worker أول ما تتشغّل.
-   - مفيش أي تسجيل بشري — إما ملفات مولّدة (بعد الاعتماد) أو صوت المتصفح. */
+   - مفيش أي تسجيل بشري — إما ملفات مولّدة بالذكاء الاصطناعي أو صوت المتصفح. */
 (function () {
   var MAP = window.AUDIOMAP || { files: {}, roles: {} };
-  var cache = {};
   var current = null;
 
   var MCEAudio = {
@@ -12,20 +13,24 @@
     count: function () { return Object.keys(MAP.files || {}).length; },
     roles: function () { return MAP.roles || {}; },
     /* رابط الملف: محلي (جوه الريبو) أو من release assets */
-    urlFor: function (f) {
+    urlFor: function (f, preferRemote) {
       if (!f) return null;
       if (typeof f === "string") return f;
+      if (!preferRemote && f.local) return f.local;
       var remote = f.remote || null;
-      if (!remote) return null;
+      if (!remote) return f.local || null;
       if (/^https?:/i.test(remote)) return remote;
       var base = MAP.base || "";
-      if (!base) return null;
+      if (!base) return f.local || null;
       return base.replace(/\/+$/, "") + "/" + remote;
     },
     /* نص → ملف. الخريطة مبنية على النص نفسه (text) لكل دور. */
     fileFor: function (text, role) {
       var f = (MAP.files || {})[(role || "coach") + "|" + String(text || "").trim()];
-      return MCEAudio.urlFor(f);
+      return MCEAudio.urlFor(f, false);
+    },
+    hasFile: function (text, role) {
+      return !!(MAP.files || {})[(role || "coach") + "|" + String(text || "").trim()];
     },
     /* التوليد الناقص: التطبيق بيشتغل عادي لو بعض الملفات بس موجودة */
     status: function () {
@@ -36,22 +41,30 @@
     play: function (text, role) {
       var t = String(text || "").trim();
       if (!t) return false;
-      var file = MCEAudio.fileFor(t, role);
-      if (file) {
+      var f = (MAP.files || {})[(role || "coach") + "|" + t];
+      if (!f) { MCEAudio.fallback(t, role); return false; }
+      var tried = {};
+      function attempt(url, next) {
+        if (!url || tried[url]) { if (next) next(); return false; }
+        tried[url] = 1;
+        var done = false;
+        function fail() { if (done) return; done = true; if (next) next(); }
         try {
-          if (current) { current.pause(); current = null; }
-          var a = new Audio(file);
+          if (current) { try { current.pause(); } catch (e) {} current = null; }
+          var a = new Audio(url);
           a.preload = "auto";
           current = a;
+          a.addEventListener("error", fail);
           var p = a.play();
-          if (p && p.catch) p.catch(function () { MCEAudio.fallback(t, role); });
+          if (p && p.catch) p.catch(fail);
           return true;
-        } catch (e) { /* fallthrough */ }
+        } catch (e) { fail(); return false; }
       }
-      MCEAudio.fallback(t, role);
-      return false;
+      return attempt(MCEAudio.urlFor(f, false), function () {
+        attempt(MCEAudio.urlFor(f, true), function () { MCEAudio.fallback(t, role); });
+      });
     },
-    /* صوت المتصفح — خطة بديلة، مش تسجيل بشري */
+    /* صوت المتصفح — خطة أخيرة، مش تسجيل بشري */
     fallback: function (text, role) {
       try {
         var r = (MAP.roles || {})[role || "coach"] || {};

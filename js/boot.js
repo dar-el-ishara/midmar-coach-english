@@ -47,7 +47,15 @@
           var btn = document.querySelector('[data-lxreveal="' + cur.lesson + '"]');
           if (btn) btn.disabled = false;
           var st = document.querySelector('[data-lxstatus="' + cur.lesson + '"]');
-          if (st) st.textContent = "الصوت مش متاح على الجهاز ده — استخدم «وضع من غير صوت» تحت.";
+          if (st) st.textContent = "ملف الصوت مش متاح للدرس ده (ممكن لسه ما اتولّدش أو مش محمّل) — استخدم «وضع من غير صوت» تحت، والنص بيتفتح بعد ما تجاوب.";
+        });
+        au.addEventListener("loadedmetadata", function () {
+          if (!isFinite(au.duration) || au.duration <= 0) return;
+          var lbl = document.querySelector('[data-lxdur="' + cur.lesson + '"]');
+          if (!lbl) return;
+          var m = Math.floor(au.duration / 60), sec = Math.round(au.duration % 60);
+          if (sec === 60) { m += 1; sec = 0; }
+          lbl.textContent = m + ":" + (sec < 10 ? "0" + sec : sec);
         });
         au.addEventListener("play", function () {
           var r = MCE.listeningRec(cur.lesson); r.plays = (r.plays || 0) + 1; MCE.save();
@@ -173,6 +181,12 @@
     node.className = "feedback " + (ok ? "ok" : "no");
     node.innerHTML = text;
   }
+  /* فهرس الخيار الأصلي من زر معروض بترتيب مخلوط (العرض مش بالضرورة ترتيب التأليف) */
+  function optIndex(b, attr) {
+    var v = (b && b.dataset) ? (b.dataset[attr] || "") : "";
+    var parts = String(v).split(":");
+    return parseInt(parts[parts.length - 1], 10);
+  }
   function answerDrill(pair) {
     var p = pair.split(":"), i = +p[0], k = +p[1];
     var les = lesson(); if (!les) return;
@@ -182,8 +196,9 @@
     cur.drills[i] = true;
     MCE.recordDrill(cur.lesson, d.dim, ok);
     var opts = document.querySelectorAll('[data-opt^="' + i + ':"]');
-    Array.prototype.forEach.call(opts, function (b, idx) {
-      mark(b, idx === d.answer ? "correct" : (idx === k && !ok ? "wrong" : ""));
+    Array.prototype.forEach.call(opts, function (b) {
+      var oi = optIndex(b, "opt");
+      mark(b, oi === d.answer ? "correct" : (oi === k && !ok ? "wrong" : ""));
       b.disabled = true;
     });
     var node = fb(i);
@@ -263,8 +278,9 @@
     if (cur.quiz[i]) return;
     cur.quiz[i] = (k === q.answer);
     var opts = document.querySelectorAll('[data-qopt^="' + i + ':"]');
-    Array.prototype.forEach.call(opts, function (b, idx) {
-      mark(b, idx === q.answer ? "correct" : (idx === k ? "wrong" : ""));
+    Array.prototype.forEach.call(opts, function (b) {
+      var oi = optIndex(b, "qopt");
+      mark(b, oi === q.answer ? "correct" : (oi === k ? "wrong" : ""));
       b.disabled = true;
     });
     var node = document.querySelector('[data-qfb="' + i + '"]');
@@ -335,9 +351,10 @@
     var ok = (k === e.answer);
     r.answers[i] = ok; MCE.save();
     var opts = document.querySelectorAll('[data-lxopt^="' + i + ':"]');
-    Array.prototype.forEach.call(opts, function (b, idx) {
-      if (idx === e.answer) b.classList.add("correct");
-      else if (idx === k && !ok) b.classList.add("wrong");
+    Array.prototype.forEach.call(opts, function (b) {
+      var oi = optIndex(b, "lxopt");
+      if (oi === e.answer) b.classList.add("correct");
+      else if (oi === k && !ok) b.classList.add("wrong");
       b.disabled = true;
     });
     showFb(lxEl('[data-lxfb="' + i + '"]'), ok, (ok ? "صح ✓ " : "مش صح. الصح: <b>" + esc(e.options[e.answer]) + "</b>. ") + esc(e.why || ""));
@@ -407,8 +424,9 @@
     if (!s || !s.practice[i]) return;
     var pr = s.practice[i];
     var opts = document.querySelectorAll('[data-spopt^="' + i + ':"]');
-    Array.prototype.forEach.call(opts, function (b, idx) {
-      mark(b, idx === pr.answer ? "correct" : (idx === k ? "wrong" : ""));
+    Array.prototype.forEach.call(opts, function (b) {
+      var oi = optIndex(b, "spopt");
+      mark(b, oi === pr.answer ? "correct" : (oi === k ? "wrong" : ""));
       b.disabled = true;
     });
     var node = document.querySelector('[data-spfb="' + i + '"]');
@@ -455,11 +473,12 @@
   }
   function sayDid(i) {
     var les = lesson(); var p = (les.produce || [])[i];
-    MCE.recordProduction(cur.lesson, 1, { say: true });
+    /* تسجيل ذاتي: بيتسجل إنه حصل، ومش بيرفع درجة الإنتاج (مفيش تسجيل صوتي ولا تصحيح نطق) */
+    MCE.recordProduction(cur.lesson, 0, { say: true });
     enableReveal(i);
     var node = document.querySelector('[data-prodfb="' + i + '"]');
     node.hidden = false; node.className = "feedback ok";
-    node.innerHTML = "اتسجل إنك قلتها ✓ (مفيش تسجيل صوتي في النسخة دي — الصوت صوت المتصفح، والتقييم النهائي للنطق محتاج مدرس).";
+    node.innerHTML = "اتسجل إنك قلتها ✓ — ده <b>تسجيل ذاتي</b>، مش قياس: مفيش تسجيل صوتي ولا تصحيح نطق في النسخة دي. درجة الإنتاج بتيجي من الكتابة المُقيَّمة، والنطق النهائي محتاج مدرس.";
     refreshDims();
   }
   /* ---------- اختبارات الخروج ---------- */
@@ -473,9 +492,10 @@
     var it = sec.items[ii];
     exState.answers[secId + ":" + ii] = k;
     var btns = document.querySelectorAll('[data-exopt^="' + secId + ":" + ii + ':"]');
-    Array.prototype.forEach.call(btns, function (b, idx) {
+    Array.prototype.forEach.call(btns, function (b) {
+      var oi = optIndex(b, "exopt");
       b.classList.remove("correct", "wrong");
-      mark(b, idx === it.answer ? "correct" : (idx === k ? "wrong" : ""));
+      mark(b, oi === it.answer ? "correct" : (oi === k ? "wrong" : ""));
     });
     var fb = document.querySelector('[data-exfb="' + secId + ":" + ii + '"]');
     if (fb) { fb.hidden = false; fb.className = "feedback " + (k === it.answer ? "ok" : "no"); fb.innerHTML = (k === it.answer ? "صح ✓ " : "الغلط. ") + esc(it.why || ""); }
@@ -483,18 +503,18 @@
   function exFinish(stage) {
     var T = (window.EXITTESTS || []).filter(function (t) { return t.id === stage; })[0];
     if (!T) return;
-    var writingScore = 0, writingHtml = "";
+    var writingScore = 0, writingHtml = "", wr = null;
     var ta = document.querySelector('[data-exwrite="0"]');
     var wIt = (T.sections.filter(function (x) { return x.id === "writing"; })[0] || {}).items[0] || {};
     if (ta && String(ta.value).trim()) {
-      var wr = MCE.assessWriting({ answer: ta.value, model: wIt.model || "", prompt: wIt.prompt || "", words: wIt.words || [] });
+      wr = MCE.assessWriting({ answer: ta.value, model: wIt.model || "", prompt: wIt.prompt || "", words: wIt.words || [] });
       writingScore = wr.score;
       writingHtml = '<b>' + Math.round(wr.score * 100) + '%</b> · ' + wr.criteria.map(function (c) { return esc(c.ar) + ": " + Math.round(c.score * 100) + "%"; }).join(" · ") +
         (wr.needsHuman ? '<div class="tiny">الحالة محتاجة تقييم بشري (مدرس).</div>' : '');
       var wfb = document.querySelector('[data-exwfb="0"]');
       if (wfb) { wfb.hidden = false; wfb.className = "feedback " + (wr.score >= 0.6 ? "ok" : "no"); wfb.innerHTML = writingHtml; }
     }
-    var r = MCE.scoreExitTest(T, exState.answers, exState.checks, writingScore);
+    var r = MCE.scoreExitTest(T, exState.answers, exState.checks, writingScore, (wr ? wr.flags : null), (wr ? wr.needsHuman : false));
     MCE.state.exams = MCE.state.exams || {};
     MCE.state.exams[stage] = { sections: r.sections, total: r.total, passed: r.passed, at: new Date().toISOString() };
     MCE.save();
@@ -509,7 +529,8 @@
         '<span class="pill ' + (r.passed ? 'ok' : 'warn') + '">' + (r.passed ? "نجحت" : "لسه") + '</span></div>' + rows +
         '<div class="tiny">المعيار: كل قسم ٦٠٪ + الإجمالي ٦٥٪.</div>' +
         (r.missing.length ? '<div class="tiny">أقسام فيها بنود من غير إجابة: ' + esc(r.missing.join(" · ")) + '</div>' : '') +
-        '<div class="tiny">الكلام تقييم ذاتي (تشيك ليست) — النطق النهائي محتاج مدرس. الكتابة تقييم بخمسة معايير.</div></div>';
+        '<div class="tiny">الكلام تقييم ذاتي (تشيك ليست) — النطق النهائي محتاج مدرس. الكتابة تقييم بخمسة معايير.</div>' +
+        ((r.needsHuman && r.needsHuman.length) ? '<div class="tiny" style="color:#8a5a00">محتاج تأكيد مدرس بشري في: ' + esc(r.needsHuman.join(" · ")) + ' — النتيجة الآلية مش اعتماد نهائي.</div>' : '') + '</div>';
       box.scrollIntoView({ block: "center" });
     }
   }

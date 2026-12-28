@@ -212,7 +212,8 @@
     var r = MCE.state.lessons[id];
     return !!(r && r.done);
   };
-  /* أوزان الإتقان: التدريبات ٦٠٪ · الاختبار ١٥٪ · الإنتاج (كلام وكتابة) ٢٥٪ */
+  /* أوزان الإتقان: التدريبات ٦٠٪ · الاختبار ١٥٪ · الكتابة المُقيَّمة ٢٥٪
+     الكلام (قول بصوت عالي) بيتسجل كتدريب ذاتي — مش بيدخل في الدرجة، لأن مفيش تسجيل صوتي ولا تصحيح نطق. */
   MCE.WEIGHTS = { drills: 0.6, quiz: 0.15, produce: 0.25 };
   MCE.PASS = { dim: 0.8, quiz: 0.66, produce: 0.6 };
   MCE.isMastered = function (id) {
@@ -220,7 +221,7 @@
     if (!r) return false;
     var dims = r.dims || {};
     var all = MCE.DIMS.every(function (d) { return (dims[d] || 0) >= MCE.PASS.dim; });
-    var prod = r.produce && typeof r.produce.score === "number" ? r.produce.score : 0;
+    var prod = MCE.produceScore(id);
     return all && (r.quiz == null ? false : r.quiz >= MCE.PASS.quiz) && prod >= MCE.PASS.produce;
   };
   MCE.masteryScore = function (id) {
@@ -230,27 +231,93 @@
     MCE.DIMS.forEach(function (d) { sum += Math.min(1, (r.dims || {})[d] || 0); });
     var drills = sum / n;
     var quiz = typeof r.quiz === "number" ? Math.min(1, r.quiz) : 0;
-    var prod = r.produce && typeof r.produce.score === "number" ? Math.min(1, r.produce.score) : 0;
+    var prod = MCE.produceScore(id);
     return drills * MCE.WEIGHTS.drills + quiz * MCE.WEIGHTS.quiz + prod * MCE.WEIGHTS.produce;
   };
+  /* درجة الإنتاج = الكتابة المُقيَّمة بس. الكلام بيتسجل كـ«اتعمل» مش كدرجة. */
   MCE.produceScore = function (id) {
     var r = MCE.state.lessons[id];
-    return r && r.produce && typeof r.produce.score === "number" ? r.produce.score : 0;
+    var p = r && r.produce;
+    if (!p) return 0;
+    if (typeof p.written === "number") return Math.min(1, p.written);
+    /* توافق مع نسخ قديمة: p.score القديم كان بيتسجل من الكلام كمان، فمش بنثق فيه */
+    return 0;
   };
+  MCE.produceInfo = function (id) {
+    var r = MCE.state.lessons[id];
+    var p = (r && r.produce) || {};
+    return {
+      written: MCE.produceScore(id),
+      writtenDone: typeof p.written === "number",
+      spokenDone: !!p.say,
+      attempts: p.attempts || 0,
+      needsHuman: !!(p.last && p.last.needsHuman)
+    };
+  };
+  MCE.masteryBreakdown = function (id) {
+    var r = MCE.state.lessons[id] || { dims: {} };
+    var sum = 0, n = MCE.DIMS.length;
+    MCE.DIMS.forEach(function (d) { sum += Math.min(1, (r.dims || {})[d] || 0); });
+    var info = MCE.produceInfo(id);
+    return {
+      drills: sum / n,
+      quiz: typeof r.quiz === "number" ? Math.min(1, r.quiz) : 0,
+      written: info.written,
+      spokenDone: info.spokenDone,
+      writtenDone: info.writtenDone,
+      needsHuman: info.needsHuman,
+      score: MCE.masteryScore(id),
+      mastered: MCE.isMastered(id)
+    };
+  };
+  /* detail.say = تسجيل ذاتي للكلام: بيتسجل إنه حصل، ومش بيرفع درجة الإنتاج */
   MCE.recordProduction = function (id, score, detail) {
     var r = MCE.lessonRec(id);
-    r.produce = r.produce || { score: 0, attempts: 0 };
+    r.produce = r.produce || { written: 0, attempts: 0 };
+    if (detail && detail.say) {
+      r.produce.say = true;
+      r.produce.sayAt = new Date().toISOString();
+      MCE.save();
+      return MCE.produceScore(id);
+    }
     r.produce.attempts = (r.produce.attempts || 0) + 1;
-    r.produce.score = Math.max(r.produce.score || 0, Math.min(1, score));
+    var s = Math.min(1, Math.max(0, score || 0));
+    r.produce.written = Math.max(typeof r.produce.written === "number" ? r.produce.written : 0, s);
     r.produce.last = detail || null;
     r.produce.at = new Date().toISOString();
     MCE.save();
-    return r.produce.score;
+    return r.produce.written;
+  };
+  /* ترتيب حتمي للخيارات: بيخلط ترتيب التأليف (عشان الإجابة متبقاش أول زر دايمًا)
+     ونفس البند بيرجع بنفس الترتيب في كل مرة — الاختيار مبني على محتوى البند مش على الصدفة. */
+  MCE.hash = function (s) {
+    var h = 2166136261, str = String(s == null ? "" : s);
+    for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = (h * 16777619) >>> 0; }
+    return h >>> 0;
+  };
+  MCE.order = function (n, seed) {
+    var a = [], i, t;
+    for (i = 0; i < n; i++) a.push(i);
+    /* مولّد أرقام بسيط (mulberry32) من هاش المفتاح: ترتيب حتمي لكل بند، ومن غير تحيّز للمكان */
+    var x = MCE.hash(seed) >>> 0;
+    function rnd() {
+      x = (x + 0x6D2B79F5) >>> 0;
+      var z = x;
+      z = Math.imul(z ^ (z >>> 15), z | 1) >>> 0;
+      z = (z + Math.imul(z ^ (z >>> 7), z | 61)) >>> 0;
+      return ((z ^ (z >>> 14)) >>> 0) / 4294967296;
+    }
+    for (i = n - 1; i > 0; i--) {
+      var j = Math.floor(rnd() * (i + 1));
+      if (j > i) j = i;
+      t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
   };
 
   /* ---------- حساب نتيجة اختبار الخروج (دالة نقية عشان تتختبر) ---------- */
-  MCE.scoreExitTest = function (test, answers, checks, writingScore) {
-    var sections = {}, total = 0, n = 0, missing = [];
+  MCE.scoreExitTest = function (test, answers, checks, writingScore, writingFlags, writingNeedsHuman) {
+    var sections = {}, total = 0, n = 0, missing = [], needsHuman = [];
     (test.sections || []).forEach(function (sec) {
       var ratio = 0;
       if (sec.id === "writing") {
@@ -277,11 +344,19 @@
     });
     var overall = n ? total / n : 0;
     var allPass = Object.keys(sections).every(function (k) { return sections[k] >= test.pass.section; });
-    return { sections: sections, total: Math.round(overall * 1000) / 1000, passed: allPass && overall >= test.pass.total, missing: missing };
+    /* الكلام تقييم ذاتي دايمًا؛ والكتابة بتروح لبشري لو التصحيح الآلي مش قادر يحكم */
+    needsHuman.push("الكلام (تقييم ذاتي)");
+    var wf = writingFlags || [];
+    if (writingNeedsHuman || wf.indexOf("paraphrase") >= 0 || wf.indexOf("off-task") >= 0 || wf.indexOf("arabic") >= 0 || wf.indexOf("repetition") >= 0 || wf.indexOf("salad") >= 0) needsHuman.push("الكتابة (مراجعة نص)");
+    return { sections: sections, total: Math.round(overall * 1000) / 1000, passed: allPass && overall >= test.pass.total, missing: missing, needsHuman: needsHuman };
   };
 
-  /* ---------- تصحيح الكتابة بالمعايير (مش مطابقة حرفية) ---------- */
+  /* ---------- تصحيح الكتابة بالمعايير الخمسة (مش مطابقة حرفية) ----------
+     المعايير: صحة اللغة · وضوح المعنى · طبيعية التعبير · ملاءمة المصطلح · القدرة على التواصل.
+     التصحيح آلي بالمعايير — مش حكم مدرس، وبيعلّم الحالة «محتاجة بشري» لما ميقدرش يحكم. */
   var FOOTBALL_TERMS = ["ball", "pass", "press", "session", "drill", "team", "player", "coach", "match", "pitch", "formation", "warm-up", "training", "keeper", "striker", "midfield", "defense", "attack", "load", "injury", "report", "plan", "goal", "cone", "winger", "shape", "block", "transition", "possession"];
+  var VERBISH = /\b(is|are|was|were|am|be|been|have|has|had|will|would|can|could|must|should|may|might|do|does|did|want|wants|need|needs|play|plays|played|playing|train|trains|trained|training|pass|passes|passed|passing|press|presses|pressed|pressing|go|goes|went|going|come|comes|came|make|makes|made|use|uses|used|say|says|said|think|thinks|know|knows|like|likes|give|gives|gave|take|takes|took|keep|keeps|kept|get|gets|got|put|puts|run|runs|ran|work|works|worked|start|starts|started|finish|finishes|finished|improve|improves|improved|follow|follows|followed|move|moves|moved|mark|marks|marked|cover|covers|covered|score|scores|scored|win|wins|won|lose|loses|lost|draw|draws|drew|taper|tapers|tapered|change|changes|changed|end|ends|ended|need|feel|feels|felt|see|sees|saw|look|looks|looked|listen|listens|listened|help|helps|helped|show|shows|showed|explain|explains|explained|add|adds|added|check|checks|checked|call|calls|called|ask|asks|asked|answer|answers|answered|speak|speaks|spoke|talk|talks|talked|meet|meets|met|bring|brings|brought|send|sends|sent|write|writes|wrote|read|reads|reads|read|learn|learns|learnt|teach|teaches|taught|build|builds|built|create|creates|created|avoid|avoids|avoided|prevent|prevents|prevented|protect|protects|protected|improve|improves|improved)\b/i;
+  var FUNCTION_WORDS = /\b(the|a|an|to|of|in|on|at|for|with|and|but|or|we|i|he|she|they|it|you|my|our|his|her|their|your|this|that|these|those|is|are|was|were|be|been|has|have|had|will|would|can|could|must|should|do|does|did|not|no|yes|there|here|from|by|as|so|if|then|than|about|after|before|between|into|over|under|up|down|out|all|some|any|more|most|very|too|also)\b/i;
   MCE.assessWriting = function (opts) {
     var answer = String((opts && opts.answer) || "").trim();
     var model = String((opts && opts.model) || "").trim();
@@ -291,51 +366,104 @@
     var modelWords = model.split(/\s+/).filter(Boolean);
     var lower = answer.toLowerCase();
     var criteria = [];
-    var needsHuman = false;
+    var flags = [];
+    var arabicInside = /[\u0600-\u06FF]/.test(answer);
+    var sentences = answer.split(/[.!?]+/).map(function (s) { return s.trim(); }).filter(function (s) { return s.length > 0; });
+    var hasVerbish = VERBISH.test(answer);
+    var hasFunction = FUNCTION_WORDS.test(answer);
+    var uniq = {};
+    words.forEach(function (w) { uniq[w.toLowerCase().replace(/[^a-z'-]/g, "")] = 1; });
+    var uniqueRatio = words.length ? Object.keys(uniq).length / words.length : 0;
+    var sentenceVerbs = sentences.filter(function (s) { return VERBISH.test(s); }).length;
+    var normTxt = function (x) { return String(x).toLowerCase().replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim(); };
 
-    /* ١ صحة اللغة الأساسية: حرف كبير في البداية، نقطة أو علامة في الآخر، مفيش تكرار كلمة ورا بعضها */
+    if (!answer) {
+      ["accuracy", "clarity", "natural", "terms", "communication"].forEach(function (id) {
+        criteria.push({ id: id, ar: ({ accuracy: "صحة اللغة الأساسية", clarity: "وضوح المعنى", natural: "طبيعية التعبير", terms: "ملاءمة المصطلح الكروي", communication: "القدرة على التواصل" })[id], score: 0, note: "مفيش إجابة" });
+      });
+      return { score: 0, criteria: criteria, needsHuman: false, flags: ["empty"], words: 0, prompt: prompt };
+    }
+
+    /* إجابة مطابقة للنموذج: درجة كاملة — النموذج نفسه هو المعيار */
+    if (model && normTxt(answer) === normTxt(model)) {
+      criteria.push({ id: "accuracy", ar: "صحة اللغة الأساسية", score: 1, note: "مطابق للنموذج" });
+      criteria.push({ id: "clarity", ar: "وضوح المعنى", score: 1, note: "مطابق للنموذج" });
+      criteria.push({ id: "natural", ar: "طبيعية التعبير", score: 1, note: "مطابق للنموذج" });
+      criteria.push({ id: "terms", ar: "ملاءمة المصطلح الكروي", score: 1, note: "مطابق للنموذج" });
+      criteria.push({ id: "communication", ar: "القدرة على التواصل", score: 1, note: "مطابق للنموذج" });
+      return { score: 1, criteria: criteria, needsHuman: false, flags: ["model-match"], words: words.length, prompt: prompt };
+    }
+
+    /* ١ صحة اللغة الأساسية: حرف كبير + علامة نهاية + مفيش كلمة مكررة ورا بعضها + كل جملة فيها فعل + مفيش عربي */
     var caps = /^[A-Z]/.test(answer);
     var endPunct = /[.!?]$/.test(answer);
     var doubled = /\b(\w+)\s+\1\b/i.test(answer);
-    var acc = (caps ? 0.4 : 0) + (endPunct ? 0.4 : 0) + (doubled ? 0 : 0.2);
-    if (!answer) acc = 0;
-    criteria.push({ id: "accuracy", ar: "صحة اللغة الأساسية", score: acc, note: !answer ? "مفيش إجابة" : (!caps ? "ابدأ بحرف كبير" : (!endPunct ? "اقفل الجملة بنقطة" : (doubled ? "فيه كلمة مكررة" : "شكل الجملة سليم"))) });
+    var sentenceSeen = {}, sentenceRepeat = false;
+    sentences.forEach(function (s) { var k = normTxt(s); if (k && sentenceSeen[k]) sentenceRepeat = true; sentenceSeen[k] = 1; });
+    var allHaveVerbs = sentences.length > 0 && sentenceVerbs === sentences.length;
+    var acc = (caps ? 0.2 : 0) + (endPunct ? 0.2 : 0) + (doubled ? 0 : 0.2) + (allHaveVerbs ? 0.2 : 0) + (arabicInside ? 0 : 0.2);
+    if (arabicInside) flags.push("arabic");
+    if (!allHaveVerbs) flags.push("missing-verb");
+    criteria.push({
+      id: "accuracy", ar: "صحة اللغة الأساسية", score: acc,
+      note: !caps ? "ابدأ بحرف كبير" : (!endPunct ? "اقفل الجملة بنقطة" : (doubled ? "فيه كلمة مكررة ورا بعضها" : (arabicInside ? "شيل العربي من الجملة الإنجليزية" : (!allHaveVerbs ? "جملة من غير فعل" : "شكل الجملة سليم"))))
+    });
 
-    /* ٢ وضوح المعنى: كلمات من النموذج أو من كلمات الدرس ظهرت */
+    /* ٢ وضوح المعنى: تغطية كلمات النموذج المفتاحية — لو الصياغة مختلفة تمامًا، الحالة بتروح لبشري */
     var key = modelWords.map(function (w) { return w.toLowerCase().replace(/[^a-z'-]/g, ""); }).filter(function (w) { return w.length > 2; });
     var hits = 0;
-    key.forEach(function (w) { if (lower.indexOf(w) >= 0) hits++; });
+    key.forEach(function (w) { if (w && lower.indexOf(w) >= 0) hits++; });
+    var coverage = key.length ? hits / key.length : 0;
     var clarity = key.length ? Math.min(1, (hits / Math.max(4, Math.round(key.length * 0.4)))) : (words.length >= 3 ? 0.6 : 0.2);
+    var paraphrase = key.length > 0 && coverage < 0.25 && words.length >= 5 && hasVerbish;
+    if (paraphrase) { clarity = Math.min(clarity, 0.5); flags.push("paraphrase"); }
     criteria.push({ id: "clarity", ar: "وضوح المعنى", score: clarity, note: key.length ? ("غطيت " + hits + " من الكلمات المفتاحية") : "مفيش نموذج للمقارنة" });
 
-    /* ٣ طبيعية التعبير: طول معقول + مش كلمة واحدة + مفيش عربي جوه الإنجليزي */
-    var arabicInside = /[\u0600-\u06FF]/.test(answer);
+    /* ٣ طبيعية التعبير: طول معقول + مفيش تكرار ميكانيكي + فيها أدوات ربط + مفيش عربي */
     var lengthRatio = modelWords.length ? Math.min(1, words.length / Math.max(3, modelWords.length * 0.6)) : Math.min(1, words.length / 6);
     var natural = lengthRatio * (arabicInside ? 0.5 : 1) * (words.length < 2 ? 0.4 : 1);
-    criteria.push({ id: "natural", ar: "طبيعية التعبير", score: natural, note: arabicInside ? "شيل العربي من الجملة الإنجليزية" : (words.length < 2 ? "الجملة قصيرة جدًا" : "طول الجملة معقول") });
+    if (words.length >= 4 && uniqueRatio < 0.6) { natural *= 0.4; flags.push("repetition"); }
+    if (sentenceRepeat) { natural *= 0.4; flags.push("repetition"); }
+    if (words.length >= 3 && !hasFunction) { natural *= 0.5; flags.push("salad"); }
+    criteria.push({
+      id: "natural", ar: "طبيعية التعبير", score: Math.min(1, natural),
+      note: arabicInside ? "شيل العربي من الجملة الإنجليزية" : (words.length < 2 ? "الجملة قصيرة جدًا" : (flags.indexOf("repetition") >= 0 ? "فيه تكرار ميكانيكي لنفس الكلمة" : (flags.indexOf("salad") >= 0 ? "كلمات متلزقة من غير أدوات ربط" : "طول الجملة معقول")))
+    });
 
-    /* ٤ ملاءمة المصطلح الكروي */
-    var wanted = targetWords.concat(FOOTBALL_TERMS).map(function (w) { return String(w).toLowerCase(); });
+    /* ٤ ملاءمة المصطلح: كلمات المهمة نفسها لو موجودة، وإلا مصطلحات الكورة العامة */
+    var targets = targetWords.map(function (w) { return String(w || "").toLowerCase().trim(); }).filter(function (w) { return w.length > 1; });
+    var wanted = targets.length ? targets : FOOTBALL_TERMS;
     var found = wanted.filter(function (w) { return w && lower.indexOf(w) >= 0; });
-    var terms = found.length ? Math.min(1, found.length / 2) : 0;
-    criteria.push({ id: "terms", ar: "ملاءمة المصطلح الكروي", score: terms, note: found.length ? ("استخدمت: " + found.slice(0, 4).join(", ")) : "مفيش مصطلح كروي واضح" });
+    var need = Math.min(2, Math.max(1, Math.round(wanted.length * 0.3)));
+    var terms = found.length ? Math.min(1, found.length / need) : 0;
+    criteria.push({
+      id: "terms", ar: "ملاءمة المصطلح الكروي", score: terms,
+      note: found.length ? ("استخدمت: " + found.slice(0, 4).join(", ")) : (targets.length ? "مفيش ولا كلمة من كلمات المهمة" : "مفيش مصطلح كروي واضح")
+    });
 
-    /* ٥ القدرة على التواصل في موقف عملي: فيه فعل + فاعل تقديري (جملة كاملة) */
-    var hasVerbish = /\b(is|are|was|were|am|have|has|had|will|can|must|should|want|need|play|plays|played|train|trains|trained|pass|passes|passed|press|presses|pressed|go|goes|went|make|makes|made|use|uses|used|do|does|did|say|says|said|think|know|like|need|give|gives|take|takes|keep|keeps)\b/i.test(answer);
-    var comm = (hasVerbish ? 0.6 : 0) + (words.length >= 4 ? 0.4 : 0);
-    criteria.push({ id: "communication", ar: "القدرة على التواصل", score: comm, note: hasVerbish ? "فيه جملة كاملة" : "الجملة ناقصة فعل" });
+    /* ٥ القدرة على التواصل: فعل في الجملة + طول كافٍ + جمل بعدد قريب من النموذج */
+    var comm = 0;
+    if (hasVerbish) comm += 0.4;
+    if (words.length >= 4) comm += 0.2;
+    if (sentences.length >= 2 || modelWords.length < 8) comm += 0.2;
+    if (modelWords.length ? words.length >= modelWords.length * 0.5 : words.length >= 6) comm += 0.2;
+    criteria.push({ id: "communication", ar: "القدرة على التواصل", score: Math.min(1, comm), note: hasVerbish ? "فيه جملة كاملة" : "الجملة ناقصة فعل" });
 
     var total = 0;
     criteria.forEach(function (c) { total += c.score; });
     var score = Math.round((total / criteria.length) * 100) / 100;
 
-    /* إمتى محتاج تقييم بشري: إجابة طويلة/معقدة، أو الدرجة في النص، أو مفيش إجابة نقارن بيها */
-    if (!answer) needsHuman = false;
-    else if (score >= 0.45 && score <= 0.7) needsHuman = true;
-    else if (words.length > 45) needsHuman = true;
-    else if (!model) needsHuman = true;
+    /* كلام مبعثر أو تكرار ميكانيكي: مينفعش يعدي كإنتاج حتى لو الكلمات «صح» */
+    if (flags.indexOf("salad") >= 0 || flags.indexOf("repetition") >= 0) score = Math.min(score, 0.45);
+    /* برا الموضوع: مفيش كلمات من المهمة ولا مصطلح كروي — مينفعش ياخد درجة إنتاج */
+    if (key.length && coverage < 0.15 && terms === 0) { score = Math.min(score, 0.4); flags.push("off-task"); }
 
-    return { score: score, criteria: criteria, needsHuman: needsHuman, words: words.length, prompt: prompt };
+    /* إمتى محتاج تقييم بشري: صياغة مختلفة، عربي، إجابة طويلة، مفيش نموذج، أو الدرجة في النص */
+    var needsHuman = false;
+    if (flags.indexOf("paraphrase") >= 0 || flags.indexOf("off-task") >= 0 || arabicInside || words.length > 45 || !model) needsHuman = true;
+    else if (score >= 0.45 && score <= 0.7) needsHuman = true;
+
+    return { score: score, criteria: criteria, needsHuman: needsHuman, flags: flags, words: words.length, prompt: prompt };
   };
   MCE.recordDrill = function (id, dim, correct) {
     var r = MCE.lessonRec(id);

@@ -115,6 +115,11 @@ function main() {
       }
     }
     if (!g.ex_pitch) { g.ex_pitch = g.ex_life; g.ex_pitch_ar = g.ex_life_ar; g.pitch_from_life = true; }
+    /* لو المثال الكروي هو نفسه مثال الحياة ومفيش ترجمة عربية للكروي، ناخد نفس الترجمة (مش ترجمة مخترعة).
+       اتضاف ٢٨/١٢ بعد التدقيق: ٤٣ مصطلح عندهم ex_pitch == ex_life و ex_pitch_ar فاضي. */
+    if (g.ex_pitch && !g.ex_pitch_ar && g.ex_life && g.ex_pitch === g.ex_life && g.ex_life_ar) {
+      g.ex_pitch_ar = g.ex_life_ar; g.pitch_from_life = true;
+    }
     if (!g.confusable) g.confusable = "";
   });
 

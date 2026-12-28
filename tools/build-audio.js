@@ -245,7 +245,13 @@ if (fs.existsSync(D("audio/generated.json"))) {
       const v = gen.files[k];
       const path = typeof v === "string" ? v : (v && v.file) || null;
       const remote = typeof v === "string" ? null : (v && v.remote) || null;
-      map.files[k] = remote ? { remote: remote } : path;
+      /* local = ملف جوّه الريبو (بيتشحن مع GitHub Pages) · remote = أصل الـrelease
+         التطبيق بيجرب المحلي الأول، ولو مش موجود يروح للـrelease، ولو الاتنين لأ يرجع لصوت المتصفح. */
+      const entry = { };
+      if (path) entry.local = path;
+      if (remote) entry.remote = remote;
+      if (v && v.dur) entry.dur = v.dur;
+      map.files[k] = (entry.local || entry.remote) ? entry : path;
     });
     map.generated = Object.keys(map.files).length;
   } catch (e) {}

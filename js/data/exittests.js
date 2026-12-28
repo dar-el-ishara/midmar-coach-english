@@ -17,55 +17,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Breakfast at seven.",
+      "audio": "The session is 60 minutes.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اجري للمخروط.",
-       "بص على الكورة.",
-       "خلينا نعمل مراجعة.",
-       "الفطار الساعة سبعة."
+       "الفيست أصفر.",
+       "ده غلط صغير.",
+       "دي رشاقة.",
+       "الحصة 60 دقيقة."
       ],
       "answer": 3,
-      "why": "Breakfast at seven. = الفطار الساعة سبعة."
+      "why": "The session is 60 minutes. = الحصة 60 دقيقة."
      },
      {
       "type": "listen",
-      "audio": "Run to the cone.",
+      "audio": "The bib is yellow.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اجري للمخروط.",
-       "الفطار الساعة سبعة.",
-       "بص على الكورة.",
-       "خلينا نعمل مراجعة."
+       "الفيست أصفر.",
+       "الحصة 60 دقيقة.",
+       "ده غلط صغير.",
+       "دي رشاقة."
       ],
       "answer": 0,
-      "why": "Run to the cone. = اجري للمخروط."
+      "why": "The bib is yellow. = الفيست أصفر."
      },
      {
       "type": "listen",
-      "audio": "Look at the ball.",
+      "audio": "It is a small mistake.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الفطار الساعة سبعة.",
-       "بص على الكورة.",
-       "اجري للمخروط.",
-       "خلينا نعمل مراجعة."
+       "الحصة 60 دقيقة.",
+       "ده غلط صغير.",
+       "الفيست أصفر.",
+       "دي رشاقة."
       ],
       "answer": 1,
-      "why": "Look at the ball. = بص على الكورة."
+      "why": "It is a small mistake. = ده غلط صغير."
      },
      {
       "type": "listen",
-      "audio": "Let's do a review.",
+      "audio": "This is an agility.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الفطار الساعة سبعة.",
-       "اجري للمخروط.",
-       "خلينا نعمل مراجعة.",
-       "بص على الكورة."
+       "الحصة 60 دقيقة.",
+       "الفيست أصفر.",
+       "دي رشاقة.",
+       "ده غلط صغير."
       ],
       "answer": 2,
-      "why": "Let's do a review. = خلينا نعمل مراجعة."
+      "why": "This is an agility. = دي رشاقة."
      }
     ]
    },
@@ -90,40 +90,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "Three laps. half This is a score. voice",
+    "passage": "The bib is red. The bib is blue. The bib is green. The bib is yellow.",
     "items": [
      {
-      "q": "في الفقرة: «Three laps.» — معناها إيه؟",
+      "q": "في الفقرة: «The bib is red.» — معناها إيه؟",
       "options": [
-       "الفيست أبيض.",
-       "تلات لفات.",
-       "دي شبكة.",
-       "بحب السمك."
+       "الفيست أزرق.",
+       "الفيست أحمر.",
+       "الفيست أخضر.",
+       "الفيست أصفر."
       ],
       "answer": 1,
-      "why": "Three laps. = تلات لفات."
+      "why": "The bib is red. = الفيست أحمر."
      },
      {
-      "q": "في الفقرة: «half» — معناها إيه؟",
+      "q": "في الفقرة: «The bib is blue.» — معناها إيه؟",
       "options": [
-       "ده لاعب.",
-       "وضع كويس.",
-       "شوط",
-       "ده إيقاع."
+       "الفيست أحمر.",
+       "الفيست أخضر.",
+       "الفيست أزرق.",
+       "الفيست أصفر."
       ],
       "answer": 2,
-      "why": "half = شوط"
+      "why": "The bib is blue. = الفيست أزرق."
      },
      {
-      "q": "في الفقرة: «This is a score.» — معناها إيه؟",
+      "q": "في الفقرة: «The bib is green.» — معناها إيه؟",
       "options": [
-       "إجابة كويسة!",
-       "ابدأ على صفارتي.",
-       "لاعب متأخر.",
-       "ده نتيجة المباراة / يسجّل."
+       "الفيست أحمر.",
+       "الفيست أزرق.",
+       "الفيست أصفر.",
+       "الفيست أخضر."
       ],
       "answer": 3,
-      "why": "This is a score. = ده نتيجة المباراة / يسجّل."
+      "why": "The bib is green. = الفيست أخضر."
      }
     ]
    },
@@ -136,12 +136,11 @@ window.EXITTESTS = [
       "prompt": "اكتب 5 كلمات كورة",
       "model": "ball, cone, goal, pass, team",
       "words": [
-       "what",
-       "where",
-       "who",
-       "this",
-       "there",
-       "answer"
+       "ball",
+       "cone",
+       "goal",
+       "pass",
+       "team"
       ]
      }
     ]
@@ -152,48 +151,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«conditional» معناها إيه؟",
+      "q": "«isn't» معناها إيه؟",
       "options": [
-       "يتفاوض",
-       "شرطية",
-       "سؤال",
-       "صحفي"
+       "صباح الخير",
+       "مش",
+       "جاهز",
+       "أم"
       ],
       "answer": 1,
-      "why": "conditional = شرطية"
+      "why": "isn't = مش"
      },
      {
-      "q": "«twice a week» معناها إيه؟",
+      "q": "«attack» معناها إيه؟",
       "options": [
-       "كل يوم",
-       "أتوبيس",
-       "مرتين في الأسبوع",
-       "فاضي"
+       "جديد",
+       "تعليمات (جمع)",
+       "هجوم",
+       "حمل"
       ],
       "answer": 2,
-      "why": "twice a week = مرتين في الأسبوع"
+      "why": "attack = هجوم"
      },
      {
-      "q": "«fluency» معناها إيه؟",
+      "q": "«sorry» معناها إيه؟",
       "options": [
-       "فين",
-       "دولارات",
-       "ارجع تاني",
-       "طلاقة"
+       "خطين",
+       "فرصة سعيدة",
+       "هل هو",
+       "آسف / معلش"
       ],
       "answer": 3,
-      "why": "fluency = طلاقة"
+      "why": "sorry = آسف / معلش"
      },
      {
-      "q": "«steps out» معناها إيه؟",
+      "q": "«coffee» معناها إيه؟",
       "options": [
-       "يطلع (بره)",
-       "بسرعة",
-       "هدف (الكورة في الشبكة)",
-       "الفريق الضيف"
+       "قهوة",
+       "أب",
+       "يتهجى",
+       "جاهز لـ"
       ],
       "answer": 0,
-      "why": "steps out = يطلع (بره)"
+      "why": "coffee = قهوة"
      }
     ]
    },
@@ -203,48 +202,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«hurt» معناها إيه؟",
+      "q": "«twenty-five» معناها إيه؟",
       "options": [
-       "نهاية المباراة",
-       "يوجع",
-       "علاج طبيعي",
-       "ابقَ في مكانك"
+       "تعالى",
+       "خمسة وعشرين",
+       "يرى",
+       "جري"
       ],
       "answer": 1,
-      "why": "hurt = يوجع"
+      "why": "twenty-five = خمسة وعشرين"
      },
      {
-      "q": "«Pulling Wide» معناها إيه؟",
+      "q": "«W» معناها إيه؟",
       "options": [
-       "فرق (الاختلاف)",
-       "يحلل",
-       "الفتح للطرف",
-       "حارس متقدم"
+       "جري",
+       "استنى",
+       "حرف W",
+       "أكثر"
       ],
       "answer": 2,
-      "why": "Pulling Wide = الفتح للطرف"
+      "why": "W = حرف W"
      },
      {
-      "q": "«Overload» معناها إيه؟",
+      "q": "«M» معناها إيه؟",
       "options": [
-       "قطط",
-       "النطق",
-       "بين",
-       "تكثيف عددي"
+       "يفعل",
+       "نص الملعب / شوط",
+       "يملك / لديه",
+       "حرف M"
       ],
       "answer": 3,
-      "why": "Overload = تكثيف عددي"
+      "why": "M = حرف M"
      },
      {
-      "q": "«Color» معناها إيه؟",
+      "q": "«forty-five» معناها إيه؟",
       "options": [
-       "لون",
-       "حرف A",
-       "بعد ده",
-       "مبادئ الهجوم"
+       "خمسة وأربعين",
+       "سبعة",
+       "دايرة",
+       "انط"
       ],
       "answer": 0,
-      "why": "Color = لون"
+      "why": "forty-five = خمسة وأربعين"
      }
     ]
    }
@@ -267,55 +266,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Good progress today.",
+      "audio": "He has a fever.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
+       "عنده سخونية",
+       "المدرب عمل كلام للفريق.",
+       "المترو سريع",
+       "المدير مشغول"
       ],
       "answer": 0,
-      "why": "Good progress today. = تقدم كويس النهاردة"
+      "why": "He has a fever. = عنده سخونية"
      },
      {
       "type": "listen",
-      "audio": "Mark the number 9.",
+      "audio": "The coach gave a team talk.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
+       "عنده سخونية",
+       "المدرب عمل كلام للفريق.",
+       "المترو سريع",
+       "المدير مشغول"
       ],
       "answer": 1,
-      "why": "Mark the number 9. = راقب رقم 9"
+      "why": "The coach gave a team talk. = المدرب عمل كلام للفريق."
      },
      {
       "type": "listen",
-      "audio": "Two touches max.",
+      "audio": "The metro is fast.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
+       "عنده سخونية",
+       "المدرب عمل كلام للفريق.",
+       "المترو سريع",
+       "المدير مشغول"
       ],
       "answer": 2,
-      "why": "Two touches max. = لمستين بالكتير"
+      "why": "The metro is fast. = المترو سريع"
      },
      {
       "type": "listen",
-      "audio": "Today is Sunday.",
+      "audio": "The manager is busy.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تقدم كويس النهاردة",
-       "راقب رقم 9",
-       "لمستين بالكتير",
-       "النهاردة الأحد"
+       "عنده سخونية",
+       "المدرب عمل كلام للفريق.",
+       "المترو سريع",
+       "المدير مشغول"
       ],
       "answer": 3,
-      "why": "Today is Sunday. = النهاردة الأحد"
+      "why": "The manager is busy. = المدير مشغول"
      }
     ]
    },
@@ -340,40 +339,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "Ten minutes. Face the ball. Four skills. The pitch is far.",
+    "passage": "Where is the pharmacy? I need a doctor. I have a headache. He has a fever.",
     "items": [
      {
-      "q": "في الفقرة: «Ten minutes.» — معناها إيه؟",
+      "q": "في الفقرة: «Where is the pharmacy?» — معناها إيه؟",
       "options": [
-       "الأدوات: كور ومخاريط",
-       "بنتدرب يوم الخميس",
-       "عشر دقايق",
-       "درجة كويسة"
+       "محتاج دكتور",
+       "عندي صداع",
+       "فين الصيدلية؟",
+       "عنده سخونية"
       ],
       "answer": 2,
-      "why": "Ten minutes. = عشر دقايق"
+      "why": "Where is the pharmacy? = فين الصيدلية؟"
      },
      {
-      "q": "في الفقرة: «Face the ball.» — معناها إيه؟",
+      "q": "في الفقرة: «I need a doctor.» — معناها إيه؟",
       "options": [
-       "المدير مشغول",
-       "التمرين ده للتمرير",
-       "اللياقة مهمة",
-       "اتجه للكورة"
+       "فين الصيدلية؟",
+       "عندي صداع",
+       "عنده سخونية",
+       "محتاج دكتور"
       ],
       "answer": 3,
-      "why": "Face the ball. = اتجه للكورة"
+      "why": "I need a doctor. = محتاج دكتور"
      },
      {
-      "q": "في الفقرة: «Four skills.» — معناها إيه؟",
+      "q": "في الفقرة: «I have a headache.» — معناها إيه؟",
       "options": [
-       "أربع مهارات",
-       "السبت مشغول",
-       "ده يتذكر.",
-       "أشوفك الأسبوع الجاي"
+       "عندي صداع",
+       "فين الصيدلية؟",
+       "محتاج دكتور",
+       "عنده سخونية"
       ],
       "answer": 0,
-      "why": "Four skills. = أربع مهارات"
+      "why": "I have a headache. = عندي صداع"
      }
     ]
    },
@@ -386,14 +385,8 @@ window.EXITTESTS = [
       "prompt": "اكتب: أوصل للأكاديمية إزاي؟",
       "model": "How do I get to the academy?",
       "words": [
-       "coach",
-       "train",
-       "play",
-       "work",
-       "teach",
-       "watch",
-       "usually",
-       "twice"
+       "get",
+       "academy"
       ]
      }
     ]
@@ -404,48 +397,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«meat» معناها إيه؟",
+      "q": "«straight» معناها إيه؟",
       "options": [
-       "ماروحتش",
-       "نمت",
-       "لحمة",
-       "أكاديمية"
+       "محطة",
+       "النهاردة",
+       "على طول",
+       "بتاعنا"
       ],
       "answer": 2,
-      "why": "meat = لحمة"
+      "why": "straight = على طول"
      },
      {
-      "q": "«was postponed» معناها إيه؟",
+      "q": "«together» معناها إيه؟",
       "options": [
-       "عادةً (ظرف)",
-       "دايمًا",
-       "نقاط",
-       "اتأجل"
+       "قريب (مسافة)",
+       "ورا",
+       "حمل",
+       "مع بعض"
       ],
       "answer": 3,
-      "why": "was postponed = اتأجل"
+      "why": "together = مع بعض"
      },
      {
-      "q": "«headache» معناها إيه؟",
+      "q": "«over» معناها إيه؟",
       "options": [
-       "صداع",
-       "يلعب",
-       "هات/تحصل على",
-       "مرتين"
+       "فوق",
+       "دور",
+       "تعادل",
+       "جناح (المنطقة)"
       ],
       "answer": 0,
-      "why": "headache = صداع"
+      "why": "over = فوق"
      },
      {
-      "q": "«insurance» معناها إيه؟",
+      "q": "«Result» معناها إيه؟",
       "options": [
-       "امشي على طول",
-       "تأمين (بوليصة)",
-       "وسط",
-       "أخت"
+       "ميعاد",
+       "نتيجة (الماتش)",
+       "من (من وقت كذا)",
+       "ساندويتش"
       ],
       "answer": 1,
-      "why": "insurance = تأمين (بوليصة)"
+      "why": "Result = نتيجة (الماتش)"
      }
     ]
    },
@@ -455,48 +448,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«Overload» معناها إيه؟",
+      "q": "«Rest» معناها إيه؟",
       "options": [
-       "الحصة الجاية",
-       "يجري",
-       "تكثيف عددي",
-       "وقف (ماضي)"
+       "ظهير أيمن",
+       "المدة",
+       "يريح",
+       "اسمعني"
       ],
       "answer": 2,
-      "why": "Overload = تكثيف عددي"
+      "why": "Rest = يريح"
      },
      {
-      "q": "«shape» معناها إيه؟",
+      "q": "«Dribbling» معناها إيه؟",
       "options": [
-       "مفصل",
-       "التنشيط",
-       "حافظ على الاستحواذ",
-       "شكل"
+       "تسعة",
+       "ارفع رأسك",
+       "مشروع",
+       "التنطيط"
       ],
       "answer": 3,
-      "why": "shape = شكل"
+      "why": "Dribbling = التنطيط"
      },
      {
-      "q": "«Session Plan» معناها إيه؟",
+      "q": "«listen» معناها إيه؟",
       "options": [
-       "خطة الوحدة التدريبية",
-       "أربعة",
-       "حرف O",
-       "نبذة"
+       "يسمع (بانتباه)",
+       "حافظ على الخط",
+       "سلم رشاقة",
+       "تسعة"
       ],
       "answer": 0,
-      "why": "Session Plan = خطة الوحدة التدريبية"
+      "why": "listen = يسمع (بانتباه)"
      },
      {
-      "q": "«Ligament» معناها إيه؟",
+      "q": "«come out» معناها إيه؟",
       "options": [
-       "الثلث الدفاعي",
-       "رباط (في الجسم)",
-       "مكمل",
-       "خبرة"
+       "تمنين",
+       "اطلع",
+       "فخذ",
+       "أي"
       ],
       "answer": 1,
-      "why": "Ligament = رباط (في الجسم)"
+      "why": "come out = اطلع"
      }
     ]
    }
@@ -519,55 +512,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Large is good.",
+      "audio": "Sharp edges, be careful.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تشنج في السمانة",
-       "الكبير كويس",
-       "بحب العوم",
-       "لمسة رأس موجهة عند القائم القريب"
+       "هتصل بيك",
+       "حواف حادة، خد بالك",
+       "ده روتين يومي.",
+       "التكلفة كام؟"
       ],
       "answer": 1,
-      "why": "Large is good. = الكبير كويس"
+      "why": "Sharp edges, be careful. = حواف حادة، خد بالك"
      },
      {
       "type": "listen",
-      "audio": "Calf cramp.",
+      "audio": "I will call you.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الكبير كويس",
-       "بحب العوم",
-       "تشنج في السمانة",
-       "لمسة رأس موجهة عند القائم القريب"
+       "حواف حادة، خد بالك",
+       "ده روتين يومي.",
+       "هتصل بيك",
+       "التكلفة كام؟"
       ],
       "answer": 2,
-      "why": "Calf cramp. = تشنج في السمانة"
+      "why": "I will call you. = هتصل بيك"
      },
      {
       "type": "listen",
-      "audio": "I like swimming.",
+      "audio": "This is a daily routine.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الكبير كويس",
-       "تشنج في السمانة",
-       "لمسة رأس موجهة عند القائم القريب",
-       "بحب العوم"
+       "حواف حادة، خد بالك",
+       "هتصل بيك",
+       "التكلفة كام؟",
+       "ده روتين يومي."
       ],
       "answer": 3,
-      "why": "I like swimming. = بحب العوم"
+      "why": "This is a daily routine. = ده روتين يومي."
      },
      {
       "type": "listen",
-      "audio": "A flick-on at the near post.",
+      "audio": "What is the cost?",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "لمسة رأس موجهة عند القائم القريب",
-       "الكبير كويس",
-       "تشنج في السمانة",
-       "بحب العوم"
+       "التكلفة كام؟",
+       "حواف حادة، خد بالك",
+       "هتصل بيك",
+       "ده روتين يومي."
       ],
       "answer": 0,
-      "why": "A flick-on at the near post. = لمسة رأس موجهة عند القائم القريب"
+      "why": "What is the cost? = التكلفة كام؟"
      }
     ]
    },
@@ -592,40 +585,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "Earlier! Short passes, quick. They drew 0-0. I can't move it.",
+    "passage": "The hotel is near. I have a booking. Check in at two. Check out at eleven.",
     "items": [
      {
-      "q": "في الفقرة: «Earlier!» — معناها إيه؟",
+      "q": "في الفقرة: «The hotel is near.» — معناها إيه؟",
       "options": [
-       "التوقيت هو كل حاجة",
-       "نص ساعة",
-       "بلّغ عن الإصابة",
-       "بدري!"
+       "عندي حجز",
+       "الدخول الساعة اتنين",
+       "الخروج الساعة حداشر",
+       "الفندق قريب"
       ],
       "answer": 3,
-      "why": "Earlier! = بدري!"
+      "why": "The hotel is near. = الفندق قريب"
      },
      {
-      "q": "في الفقرة: «Short passes, quick.» — معناها إيه؟",
+      "q": "في الفقرة: «I have a booking.» — معناها إيه؟",
       "options": [
-       "تمريرات قصيرة، بسرعة",
-       "أعلى!",
-       "كاب أزرق",
-       "في الآخر بنروح البيت"
+       "عندي حجز",
+       "الفندق قريب",
+       "الدخول الساعة اتنين",
+       "الخروج الساعة حداشر"
       ],
       "answer": 0,
-      "why": "Short passes, quick. = تمريرات قصيرة، بسرعة"
+      "why": "I have a booking. = عندي حجز"
      },
      {
-      "q": "في الفقرة: «They drew 0-0.» — معناها إيه؟",
+      "q": "في الفقرة: «Check in at two.» — معناها إيه؟",
       "options": [
-       "هي بتتدرب مرتين في الأسبوع",
-       "تعادلوا 0-0",
-       "بوش القدم!",
-       "هو بيلعب؟"
+       "الفندق قريب",
+       "الدخول الساعة اتنين",
+       "عندي حجز",
+       "الخروج الساعة حداشر"
       ],
       "answer": 1,
-      "why": "They drew 0-0. = تعادلوا 0-0"
+      "why": "Check in at two. = الدخول الساعة اتنين"
      }
     ]
    },
@@ -638,12 +631,14 @@ window.EXITTESTS = [
       "prompt": "اكتب خطوات تجهيز ملعب",
       "model": "First, mark out a 20x20 area. Then, place a cone in each corner. After that, line up the balls. Finally, put the bibs near the bench.",
       "words": [
-       "equipment list",
-       "set-up",
-       "check",
-       "safe",
-       "enough",
-       "ready"
+       "first",
+       "mark",
+       "area",
+       "place",
+       "cone",
+       "corner",
+       "line",
+       "balls"
       ]
      }
     ]
@@ -654,48 +649,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«good morning» معناها إيه؟",
+      "q": "«size» معناها إيه؟",
       "options": [
-       "يوم راحة",
-       "كتير",
-       "إيجار",
-       "صباح الخير"
+       "حط",
+       "رخيص",
+       "من (ابتداء من)",
+       "مقاس"
       ],
       "answer": 3,
-      "why": "good morning = صباح الخير"
+      "why": "size = مقاس"
      },
      {
-      "q": "«breakfast» معناها إيه؟",
+      "q": "«now» معناها إيه؟",
       "options": [
-       "فطار",
-       "أنا سامعك",
-       "أتوبيس",
-       "دليل"
+       "دلوقتي",
+       "أوصل إزاي لـ",
+       "مترو",
+       "إحماء"
       ],
       "answer": 0,
-      "why": "breakfast = فطار"
+      "why": "now = دلوقتي"
      },
      {
-      "q": "«free time» معناها إيه؟",
+      "q": "«big» معناها إيه؟",
       "options": [
-       "منطقة الجزاء",
-       "وقت فاضي",
-       "مش (هو)",
-       "يقيس"
+       "قهوة",
+       "كبير (عام)",
+       "قطر / يتدرب",
+       "إحماء"
       ],
       "answer": 1,
-      "why": "free time = وقت فاضي"
+      "why": "big = كبير (عام)"
      },
      {
-      "q": "«side» معناها إيه؟",
+      "q": "«her team» معناها إيه؟",
       "options": [
-       "اشتراك",
-       "مدرب",
-       "ناحية",
-       "التلات"
+       "لُف شمال",
+       "وقت العيلة",
+       "فريقها",
+       "بهدوء"
       ],
       "answer": 2,
-      "why": "side = ناحية"
+      "why": "her team = فريقها"
      }
     ]
    },
@@ -705,48 +700,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«organisation» معناها إيه؟",
+      "q": "«bruise» معناها إيه؟",
       "options": [
-       "البند الجاي",
-       "أخصائي علاج طبيعي",
-       "مبدأ",
-       "تنظيم"
+       "راس",
+       "يمرر (هو)",
+       "قوائم المرمى",
+       "كدمة زرقاء"
       ],
       "answer": 3,
-      "why": "organisation = تنظيم"
+      "why": "bruise = كدمة زرقاء"
      },
      {
-      "q": "«prevent» معناها إيه؟",
+      "q": "«Penalty Kick» معناها إيه؟",
       "options": [
-       "يمنع",
-       "اجري جري خفيف",
-       "التحول",
-       "في البيت"
+       "ضربة جزاء",
+       "التنطيط",
+       "شارة القائد",
+       "تعليمة واحدة"
       ],
       "answer": 0,
-      "why": "prevent = يمنع"
+      "why": "Penalty Kick = ضربة جزاء"
      },
      {
-      "q": "«Responsibility» معناها إيه؟",
+      "q": "«finally» معناها إيه؟",
       "options": [
-       "خطأ / عرقلة",
-       "المسؤولية",
-       "مرتبط باللعبة",
-       "طويل المدى"
+       "صوت غليظ (موسيقى)",
+       "في الآخر",
+       "جري",
+       "ألم"
       ],
       "answer": 1,
-      "why": "Responsibility = المسؤولية"
+      "why": "finally = في الآخر"
      },
      {
-      "q": "«Close Him Down» معناها إيه؟",
+      "q": "«Follow» معناها إيه؟",
       "options": [
-       "الثلث الدفاعي",
-       "الخط التاني",
-       "اقترب منه",
-       "رد الفعل"
+       "التوقيت",
+       "باطن القدم",
+       "اتبع",
+       "ساعده"
       ],
       "answer": 2,
-      "why": "Close Him Down = اقترب منه"
+      "why": "Follow = اتبع"
      }
     ]
    }
@@ -769,55 +764,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "A simple drill.",
+      "audio": "Players will be able to pass.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تقدم عمر كويس",
-       "بنلعب وقت إضافي",
-       "تمرين بسيط",
-       "كلكم هنا لو سمحت"
+       "خلصنا الساعة سبعة",
+       "نقطة ضعفهم الناحية اليمين",
+       "اللاعيبة هيقدروا يمرروا",
+       "الأسبوع الجاي بنلعب بره"
       ],
       "answer": 2,
-      "why": "A simple drill. = تمرين بسيط"
+      "why": "Players will be able to pass. = اللاعيبة هيقدروا يمرروا"
      },
      {
       "type": "listen",
-      "audio": "Omar's progress is good.",
+      "audio": "We finished at seven.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تمرين بسيط",
-       "بنلعب وقت إضافي",
-       "كلكم هنا لو سمحت",
-       "تقدم عمر كويس"
+       "اللاعيبة هيقدروا يمرروا",
+       "نقطة ضعفهم الناحية اليمين",
+       "الأسبوع الجاي بنلعب بره",
+       "خلصنا الساعة سبعة"
       ],
       "answer": 3,
-      "why": "Omar's progress is good. = تقدم عمر كويس"
+      "why": "We finished at seven. = خلصنا الساعة سبعة"
      },
      {
       "type": "listen",
-      "audio": "We play extra time.",
+      "audio": "Their weakness is the right side.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنلعب وقت إضافي",
-       "تمرين بسيط",
-       "تقدم عمر كويس",
-       "كلكم هنا لو سمحت"
+       "نقطة ضعفهم الناحية اليمين",
+       "اللاعيبة هيقدروا يمرروا",
+       "خلصنا الساعة سبعة",
+       "الأسبوع الجاي بنلعب بره"
       ],
       "answer": 0,
-      "why": "We play extra time. = بنلعب وقت إضافي"
+      "why": "Their weakness is the right side. = نقطة ضعفهم الناحية اليمين"
      },
      {
       "type": "listen",
-      "audio": "Everyone in, please.",
+      "audio": "Next week we play away.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "تمرين بسيط",
-       "كلكم هنا لو سمحت",
-       "تقدم عمر كويس",
-       "بنلعب وقت إضافي"
+       "اللاعيبة هيقدروا يمرروا",
+       "الأسبوع الجاي بنلعب بره",
+       "خلصنا الساعة سبعة",
+       "نقطة ضعفهم الناحية اليمين"
       ],
       "answer": 1,
-      "why": "Everyone in, please. = كلكم هنا لو سمحت"
+      "why": "Next week we play away. = الأسبوع الجاي بنلعب بره"
      }
     ]
    },
@@ -842,40 +837,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "Will he play on Friday? Your passport, please. We will press high. I'm ready.",
+    "passage": "The session was good. The players were tired. The drill was good. The pitch was bad.",
     "items": [
      {
-      "q": "في الفقرة: «Will he play on Friday?» — معناها إيه؟",
+      "q": "في الفقرة: «The session was good.» — معناها إيه؟",
       "options": [
-       "هيلعب الجمعة؟",
-       "مساء الخير يا أستاذ أحمد",
        "الحصة كانت كويسة",
-       "بشرح التمرين"
+       "اللاعيبة كانوا تعبانين",
+       "التمرين كان كويس",
+       "الملعب كان وحش"
       ],
       "answer": 0,
-      "why": "Will he play on Friday? = هيلعب الجمعة؟"
+      "why": "The session was good. = الحصة كانت كويسة"
      },
      {
-      "q": "في الفقرة: «Your passport, please.» — معناها إيه؟",
+      "q": "في الفقرة: «The players were tired.» — معناها إيه؟",
       "options": [
-       "اتدربت إمبارح؟",
-       "جواز سفرك، لو سمحت",
-       "كسبنا 2-1",
-       "اختبار قصير"
+       "الحصة كانت كويسة",
+       "اللاعيبة كانوا تعبانين",
+       "التمرين كان كويس",
+       "الملعب كان وحش"
       ],
       "answer": 1,
-      "why": "Your passport, please. = جواز سفرك، لو سمحت"
+      "why": "The players were tired. = اللاعيبة كانوا تعبانين"
      },
      {
-      "q": "في الفقرة: «We will press high.» — معناها إيه؟",
+      "q": "في الفقرة: «The drill was good.» — معناها إيه؟",
       "options": [
-       "كرر التمرين",
-       "المدرب قال إننا كنا قريبين",
-       "هنضغط عالي",
-       "هنتدرب بكرة"
+       "الحصة كانت كويسة",
+       "اللاعيبة كانوا تعبانين",
+       "التمرين كان كويس",
+       "الملعب كان وحش"
       ],
       "answer": 2,
-      "why": "We will press high. = هنضغط عالي"
+      "why": "The drill was good. = التمرين كان كويس"
      }
     ]
    },
@@ -888,14 +883,13 @@ window.EXITTESTS = [
       "prompt": "اكتب 4 جمل تحية وفتح",
       "model": "Good evening, Mr Ahmed. Nice to see you. Thanks for coming. I'd like to talk about Omar's progress.",
       "words": [
-       "game plan",
-       "high line",
-       "drop",
-       "side",
-       "simple",
-       "first touch",
-       "second ball",
-       "set piece"
+       "good",
+       "evening",
+       "see",
+       "thanks",
+       "like",
+       "talk",
+       "progress"
       ]
      }
     ]
@@ -906,48 +900,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«record» معناها إيه؟",
+      "q": "«children» معناها إيه؟",
       "options": [
-       "يسجّل",
-       "مضطر",
-       "يتفرج (هو)",
-       "الشهر الجاي"
+       "أطفال",
+       "لم (نفي)",
+       "الطبق الرئيسي",
+       "عدة زيادة"
       ],
       "answer": 0,
-      "why": "record = يسجّل"
+      "why": "children = أطفال"
      },
      {
-      "q": "«will» معناها إيه؟",
+      "q": "«large» معناها إيه؟",
       "options": [
-       "بشرط",
-       "هـ (مستقبل)",
-       "مع إن",
-       "قائمة (أكل)"
+       "مرة في الشهر",
+       "كبير (حجم)",
+       "حجز",
+       "ربع"
       ],
       "answer": 1,
-      "why": "will = هـ (مستقبل)"
+      "why": "large = كبير (حجم)"
      },
      {
-      "q": "«Good Question, Let Us Look» معناها إيه؟",
+      "q": "«how much» معناها إيه؟",
       "options": [
-       "كرة القدم (أمريكي)",
-       "أطفال",
-       "سؤال جيد، لننظر",
-       "مشوار"
+       "الأربع",
+       "لُف يمين",
+       "بكام",
+       "بارد"
       ],
       "answer": 2,
-      "why": "Good Question, Let Us Look = سؤال جيد، لننظر"
+      "why": "how much = بكام"
      },
      {
-      "q": "«proof of address» معناها إيه؟",
+      "q": "«fast» معناها إيه؟",
       "options": [
-       "مؤخرًا",
-       "شامل",
-       "منافسة / مسابقة",
-       "إثبات سكن"
+       "هات/تحصل على",
+       "كرة القدم (أمريكي)",
+       "الصبح",
+       "سريع"
       ],
       "answer": 3,
-      "why": "proof of address = إثبات سكن"
+      "why": "fast = سريع"
      }
     ]
    },
@@ -957,48 +951,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«one touch» معناها إيه؟",
+      "q": "«quiet» معناها إيه؟",
       "options": [
-       "لمسة واحدة",
-       "بعد كده",
-       "عضلة",
-       "الأبجدية"
+       "هادي",
+       "تابع تسديدتك",
+       "يتقدم",
+       "حاجز"
       ],
       "answer": 0,
-      "why": "one touch = لمسة واحدة"
+      "why": "quiet = هادي"
      },
      {
-      "q": "«one-to-one» معناها إيه؟",
+      "q": "«Man On» معناها إيه؟",
       "options": [
-       "اللعب الموضعي",
-       "محادثة فردية",
-       "التحول للدفاع",
-       "يحضّر"
+       "خمسة وتلاتين",
+       "فيه ضغط وراك",
+       "إسعاف",
+       "لا تتحرك"
       ],
       "answer": 1,
-      "why": "one-to-one = محادثة فردية"
+      "why": "Man On = فيه ضغط وراك"
      },
      {
-      "q": "«skills» معناها إيه؟",
+      "q": "«Jog» معناها إيه؟",
       "options": [
-       "شد عضلي",
-       "اللعب المباشر",
-       "مهارات",
-       "مساحة (منطقة)"
+       "خطير",
+       "انتبه",
+       "اجري جري خفيف",
+       "بيتحسن؟"
       ],
       "answer": 2,
-      "why": "skills = مهارات"
+      "why": "Jog = اجري جري خفيف"
      },
      {
-      "q": "«your turn» معناها إيه؟",
+      "q": "«Role» معناها إيه؟",
       "options": [
-       "قطع التمريرة",
-       "جري",
-       "المركز",
-       "دورك"
+       "الجزء الرئيسي",
+       "مبلول",
+       "تدخل منزلق",
+       "الدور"
       ],
       "answer": 3,
-      "why": "your turn = دورك"
+      "why": "Role = الدور"
      }
     ]
    }
@@ -1021,55 +1015,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "We cover behind the press.",
+      "audio": "We work on build-up.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اتصاب في التدريب",
-       "هتابع مع العلاج الطبيعي",
-       "قسم الكلام",
-       "بنغطي ورا الضغط"
+       "ممكن تأكد التاريخ؟",
+       "أنا متحمس جدًا",
+       "التدفئة مش شغالة",
+       "بنشتغل على البناء"
       ],
       "answer": 3,
-      "why": "We cover behind the press. = بنغطي ورا الضغط"
+      "why": "We work on build-up. = بنشتغل على البناء"
      },
      {
       "type": "listen",
-      "audio": "He was injured in training.",
+      "audio": "Could you confirm the date?",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اتصاب في التدريب",
-       "بنغطي ورا الضغط",
-       "هتابع مع العلاج الطبيعي",
-       "قسم الكلام"
+       "ممكن تأكد التاريخ؟",
+       "بنشتغل على البناء",
+       "أنا متحمس جدًا",
+       "التدفئة مش شغالة"
       ],
       "answer": 0,
-      "why": "He was injured in training. = اتصاب في التدريب"
+      "why": "Could you confirm the date? = ممكن تأكد التاريخ؟"
      },
      {
       "type": "listen",
-      "audio": "I will follow up with the physio.",
+      "audio": "I am highly motivated.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنغطي ورا الضغط",
-       "هتابع مع العلاج الطبيعي",
-       "اتصاب في التدريب",
-       "قسم الكلام"
+       "بنشتغل على البناء",
+       "أنا متحمس جدًا",
+       "ممكن تأكد التاريخ؟",
+       "التدفئة مش شغالة"
       ],
       "answer": 1,
-      "why": "I will follow up with the physio. = هتابع مع العلاج الطبيعي"
+      "why": "I am highly motivated. = أنا متحمس جدًا"
      },
      {
       "type": "listen",
-      "audio": "Speaking section.",
+      "audio": "The heating is not working.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنغطي ورا الضغط",
-       "اتصاب في التدريب",
-       "قسم الكلام",
-       "هتابع مع العلاج الطبيعي"
+       "بنشتغل على البناء",
+       "ممكن تأكد التاريخ؟",
+       "التدفئة مش شغالة",
+       "أنا متحمس جدًا"
       ],
       "answer": 2,
-      "why": "Speaking section. = قسم الكلام"
+      "why": "The heating is not working. = التدفئة مش شغالة"
      }
     ]
    },
@@ -1094,40 +1088,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "We taper before the match. The federation regulation. Therefore, we changed the shape. A third man run breaks the line.",
+    "passage": "According to the article, pressing is collective. The key point is compactness. There is no evidence for that. The author claims pressing wins games.",
     "items": [
      {
-      "q": "في الفقرة: «We taper before the match.» — معناها إيه؟",
+      "q": "في الفقرة: «According to the article, pressing is collective.» — معناها إيه؟",
       "options": [
-       "طريقة الإصابة كانت جري سريع",
-       "بنخفف قبل الماتش",
-       "الجناح بيطلع يضغط",
-       "تحياتي، محمد"
+       "النقطة المفتاحية التقارب",
+       "حسب المقال الضغط جماعي",
+       "مفيش دليل على ده",
+       "المؤلف بيدّعي إن الضغط بيكسب الماتشات"
       ],
       "answer": 1,
-      "why": "We taper before the match. = بنخفف قبل الماتش"
+      "why": "According to the article, pressing is collective. = حسب المقال الضغط جماعي"
      },
      {
-      "q": "في الفقرة: «The federation regulation.» — معناها إيه؟",
+      "q": "في الفقرة: «The key point is compactness.» — معناها إيه؟",
       "options": [
-       "جاهز للإصابات",
-       "أكبر تحدي كان اللغة",
-       "لائحة الاتحاد",
-       "حسب المقال الضغط جماعي"
+       "حسب المقال الضغط جماعي",
+       "مفيش دليل على ده",
+       "النقطة المفتاحية التقارب",
+       "المؤلف بيدّعي إن الضغط بيكسب الماتشات"
       ],
       "answer": 2,
-      "why": "The federation regulation. = لائحة الاتحاد"
+      "why": "The key point is compactness. = النقطة المفتاحية التقارب"
      },
      {
-      "q": "في الفقرة: «Therefore, we changed the shape.» — معناها إيه؟",
+      "q": "في الفقرة: «There is no evidence for that.» — معناها إيه؟",
       "options": [
-       "الجمعة شدة قليلة",
-       "محتاج أحسن الاستماع",
-       "الجاهزية قليلة النهاردة",
-       "لذلك غيرنا الشكل"
+       "حسب المقال الضغط جماعي",
+       "النقطة المفتاحية التقارب",
+       "المؤلف بيدّعي إن الضغط بيكسب الماتشات",
+       "مفيش دليل على ده"
       ],
       "answer": 3,
-      "why": "Therefore, we changed the shape. = لذلك غيرنا الشكل"
+      "why": "There is no evidence for that. = مفيش دليل على ده"
      }
     ]
    },
@@ -1140,12 +1134,14 @@ window.EXITTESTS = [
       "prompt": "اكتب 4 جمل بأرقام ونسب",
       "model": "The load increased by ten percent. The average RPE is seven. They run twice as much as us. Our sprint distance is slightly higher.",
       "words": [
-       "if",
-       "will improve",
-       "unless",
-       "if not",
-       "as long as",
-       "result"
+       "load",
+       "ten",
+       "percent",
+       "average",
+       "rpe",
+       "seven",
+       "run",
+       "twice"
       ]
      }
     ]
@@ -1156,48 +1152,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«make» معناها إيه؟",
+      "q": "«there is» معناها إيه؟",
       "options": [
-       "هذا ليس ما تدربنا عليه",
-       "اعمل",
-       "شوية",
-       "غلطة"
+       "دورة",
+       "فيه (واحد)",
+       "إدّى",
+       "جاهز"
       ],
       "answer": 1,
-      "why": "make = اعمل"
+      "why": "there is = فيه (واحد)"
      },
      {
-      "q": "«Win» معناها إيه؟",
+      "q": "«once a month» معناها إيه؟",
       "options": [
-       "قريب من هنا",
-       "نحتاج أن نكون أكثر جرأة",
-       "يفوز / فوز",
-       "هجوم"
+       "خد بالك",
+       "شاف",
+       "مرة في الشهر",
+       "مقاس"
       ],
       "answer": 2,
-      "why": "Win = يفوز / فوز"
+      "why": "once a month = مرة في الشهر"
      },
      {
-      "q": "«We Go Again» معناها إيه؟",
+      "q": "«ended» معناها إيه؟",
       "options": [
-       "في يوم",
-       "تشرب حاجة؟",
-       "سنة",
-       "نعود للمحاولة"
+       "لأن",
+       "يشتري",
+       "في أقرب وقت",
+       "انتهى"
       ],
       "answer": 3,
-      "why": "We Go Again = نعود للمحاولة"
+      "why": "ended = انتهى"
      },
      {
-      "q": "«expiry date» معناها إيه؟",
+      "q": "«bread» معناها إيه؟",
       "options": [
-       "تاريخ الانتهاء",
-       "ما رأيته اليوم",
-       "مباراة",
-       "كاش"
+       "عيش",
+       "مسموح",
+       "خطين",
+       "بالليل"
       ],
       "answer": 0,
-      "why": "expiry date = تاريخ الانتهاء"
+      "why": "bread = عيش"
      }
     ]
    },
@@ -1207,48 +1203,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«Scouting» معناها إيه؟",
+      "q": "«Run With It» معناها إيه؟",
       "options": [
-       "إيدين أمينة",
-       "الاستكشاف / الكشافة",
-       "أنهِ الهجمة",
-       "مسؤول عن"
+       "تجاوز خارجي",
+       "اجرِ بها",
+       "كارت أصفر",
+       "أدوات"
       ],
       "answer": 1,
-      "why": "Scouting = الاستكشاف / الكشافة"
+      "why": "Run With It = اجرِ بها"
      },
      {
-      "q": "«from my point of view» معناها إيه؟",
+      "q": "«what time» معناها إيه؟",
       "options": [
-       "تبديل المراكز",
-       "تقرير عن",
-       "من وجهة نظري",
-       "إبعاد الكرة (دفاع) · تصريح طبي (عودة للعب)"
+       "في الخلاصة",
+       "الأخير",
+       "الساعة كام",
+       "الركن / ضربة ركنية"
       ],
       "answer": 2,
-      "why": "from my point of view = من وجهة نظري"
+      "why": "what time = الساعة كام"
      },
      {
-      "q": "«Foul» معناها إيه؟",
+      "q": "«who takes this action?» معناها إيه؟",
       "options": [
-       "شد عضلي",
-       "صدر",
-       "مرحلة",
-       "خطأ / عرقلة"
+       "لا / متـ",
+       "تلات مرات",
+       "يتحكم",
+       "مين هيعمل المهمة دي؟"
       ],
       "answer": 3,
-      "why": "Foul = خطأ / عرقلة"
+      "why": "who takes this action? = مين هيعمل المهمة دي؟"
      },
      {
-      "q": "«finding» معناها إيه؟",
+      "q": "«Scouting» معناها إيه؟",
       "options": [
-       "نتيجة/استنتاج",
-       "قطع التمريرة",
-       "القدرة الانفجارية",
-       "محدد"
+       "الاستكشاف / الكشافة",
+       "يرفق",
+       "عشرة",
+       "جري"
       ],
       "answer": 0,
-      "why": "finding = نتيجة/استنتاج"
+      "why": "Scouting = الاستكشاف / الكشافة"
      }
     ]
    }
@@ -1271,55 +1267,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Children must be under supervision.",
+      "audio": "The impact is that the group waits.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "الأثر إن المجموعة بتستنى",
+       "السبت يوم الماتش",
+       "البيانات غيرت تخطيطنا",
+       "محتاجين إعادة ضبط"
       ],
       "answer": 0,
-      "why": "Children must be under supervision. = الأطفال لازم يكونوا تحت إشراف"
+      "why": "The impact is that the group waits. = الأثر إن المجموعة بتستنى"
      },
      {
       "type": "listen",
-      "audio": "A cover letter.",
+      "audio": "Saturday is match day.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "الأثر إن المجموعة بتستنى",
+       "السبت يوم الماتش",
+       "البيانات غيرت تخطيطنا",
+       "محتاجين إعادة ضبط"
       ],
       "answer": 1,
-      "why": "A cover letter. = خطاب تقديم"
+      "why": "Saturday is match day. = السبت يوم الماتش"
      },
      {
       "type": "listen",
-      "audio": "A short test.",
+      "audio": "Data changed our planning.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "الأثر إن المجموعة بتستنى",
+       "السبت يوم الماتش",
+       "البيانات غيرت تخطيطنا",
+       "محتاجين إعادة ضبط"
       ],
       "answer": 2,
-      "why": "A short test. = اختبار قصير"
+      "why": "Data changed our planning. = البيانات غيرت تخطيطنا"
      },
      {
       "type": "listen",
-      "audio": "We concede from corners.",
+      "audio": "We need a reset.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "الأثر إن المجموعة بتستنى",
+       "السبت يوم الماتش",
+       "البيانات غيرت تخطيطنا",
+       "محتاجين إعادة ضبط"
       ],
       "answer": 3,
-      "why": "We concede from corners. = بنسجل علينا من الركنيات"
+      "why": "We need a reset. = محتاجين إعادة ضبط"
      }
     ]
    },
@@ -1344,40 +1340,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "Key metrics are highlighted. I enclose the documents. The context was a cup match. I have a biometrics appointment.",
+    "passage": "Confidence is built through evidence. Self-talk must be specific. Under pressure, keep it simple.",
     "items": [
      {
-      "q": "في الفقرة: «Key metrics are highlighted.» — معناها إيه؟",
+      "q": "في الفقرة: «Confidence is built through evidence.» — معناها إيه؟",
       "options": [
-       "اختبار عملي",
-       "اوصف موقف صعب",
-       "المقاييس الأساسية بارزة",
-       "دقة التوزيع 68%"
+       "الحوار الداخلي لازم يكون محدد",
+       "تحت الضغط، خليها بسيطة",
+       "الثقة بتتبني بالأدلة",
+       "محتاجين إعادة ضبط"
       ],
       "answer": 2,
-      "why": "Key metrics are highlighted. = المقاييس الأساسية بارزة"
+      "why": "Confidence is built through evidence. = الثقة بتتبني بالأدلة"
      },
      {
-      "q": "في الفقرة: «I enclose the documents.» — معناها إيه؟",
+      "q": "في الفقرة: «Self-talk must be specific.» — معناها إيه؟",
       "options": [
-       "خطاب تقديم",
-       "حاسس بثقة في المقاييس",
-       "تقدم واضح",
-       "أرفق المستندات"
+       "الثقة بتتبني بالأدلة",
+       "تحت الضغط، خليها بسيطة",
+       "مش محتاجين نصعّد الموضوع",
+       "الحوار الداخلي لازم يكون محدد"
       ],
       "answer": 3,
-      "why": "I enclose the documents. = أرفق المستندات"
+      "why": "Self-talk must be specific. = الحوار الداخلي لازم يكون محدد"
      },
      {
-      "q": "في الفقرة: «The context was a cup match.» — معناها إيه؟",
+      "q": "في الفقرة: «Under pressure, keep it simple.» — معناها إيه؟",
       "options": [
-       "السياق كان ماتش كأس",
-       "التغذية الصعبة محتاجة اهتمام",
-       "بتفسر الرقم ده إزاي؟",
-       "حاسس بثقة في الكتابة الرسمية"
+       "تحت الضغط، خليها بسيطة",
+       "الثقة بتتبني بالأدلة",
+       "الحوار الداخلي لازم يكون محدد",
+       "السبب بسيط"
       ],
       "answer": 0,
-      "why": "The context was a cup match. = السياق كان ماتش كأس"
+      "why": "Under pressure, keep it simple. = تحت الضغط، خليها بسيطة"
      }
     ]
    },
@@ -1390,13 +1386,12 @@ window.EXITTESTS = [
       "prompt": "اكتب 4 جمل انضباط",
       "model": "This is your warning. If it continues, you will sit out. Every action has a consequence. I will talk to you after the session.",
       "words": [
-       "shot-stopping",
-       "distribution",
-       "commanding the box",
-       "one-v-one",
-       "sweeper-keeper",
-       "set position",
-       "crosses"
+       "warning",
+       "every",
+       "action",
+       "consequence",
+       "talk",
+       "session"
       ]
      }
     ]
@@ -1407,48 +1402,48 @@ window.EXITTESTS = [
     "hint": "مفردات الحياة اليومية.",
     "items": [
      {
-      "q": "«That Is Not What We Trained» معناها إيه؟",
+      "q": "«Referee» معناها إيه؟",
       "options": [
-       "اعمل",
-       "إحنا",
-       "هذا ليس ما تدربنا عليه",
-       "في اللحظة دي"
+       "المدرب المسؤول",
+       "يفضل",
+       "حكم المباراة",
+       "مسؤول"
       ],
       "answer": 2,
-      "why": "That Is Not What We Trained = هذا ليس ما تدربنا عليه"
+      "why": "Referee = حكم المباراة"
      },
      {
-      "q": "«lift» معناها إيه؟",
+      "q": "«Goal» معناها إيه؟",
       "options": [
-       "هل (ماضي)",
-       "محلل",
-       "غلط",
-       "أسانسير"
+       "سلطة",
+       "فريقك",
+       "تكرار / تدريب",
+       "هدف (الكورة في الشبكة)"
       ],
       "answer": 3,
-      "why": "lift = أسانسير"
+      "why": "Goal = هدف (الكورة في الشبكة)"
      },
      {
-      "q": "«point» معناها إيه؟",
+      "q": "«try» معناها إيه؟",
       "options": [
-       "نقطة/رأي",
-       "يستخدم",
-       "أوصل لـ",
-       "إصابة"
+       "يحاول",
+       "مقال",
+       "تأمين (بوليصة)",
+       "هل (ماضي)"
       ],
       "answer": 0,
-      "why": "point = نقطة/رأي"
+      "why": "try = يحاول"
      },
      {
-      "q": "«counter» معناها إيه؟",
+      "q": "«rent» معناها إيه؟",
       "options": [
-       "خطة",
-       "هجمة مرتدة (اختصار)",
-       "يقابل",
-       "يوافق"
+       "أنا بشتغل مع",
+       "إيجار",
+       "يتهجى",
+       "الدرجة التانية"
       ],
       "answer": 1,
-      "why": "counter = هجمة مرتدة (اختصار)"
+      "why": "rent = إيجار"
      }
     ]
    },
@@ -1458,48 +1453,48 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«safe hands» معناها إيه؟",
+      "q": "«any» معناها إيه؟",
       "options": [
-       "آمن",
-       "يستغل",
-       "إيدين أمينة",
-       "حافظ على الخط"
+       "حجم العينة",
+       "مواجهة فردية مع الحارس",
+       "أي",
+       "التركيز"
       ],
       "answer": 2,
-      "why": "safe hands = إيدين أمينة"
+      "why": "any = أي"
      },
      {
-      "q": "«first-time shot» معناها إيه؟",
+      "q": "«watched» معناها إيه؟",
       "options": [
-       "ساعة إيقاف",
-       "يمرر (هو)",
-       "هنبقى نبلغك",
-       "تسديدة من أول لمسة"
+       "عشرة",
+       "واحد كمان",
+       "قياس",
+       "اتفرج (ماضي)"
       ],
       "answer": 3,
-      "why": "first-time shot = تسديدة من أول لمسة"
+      "why": "watched = اتفرج (ماضي)"
      },
      {
-      "q": "«Scan the Field» معناها إيه؟",
+      "q": "«Goalkeeper Positioning» معناها إيه؟",
       "options": [
-       "امسح الملعب",
-       "يجري",
-       "حرف كبير",
-       "الخط الأول"
+       "تمركز الحارس",
+       "يكون",
+       "صعّبها",
+       "يبلّغ"
       ],
       "answer": 0,
-      "why": "Scan the Field = امسح الملعب"
+      "why": "Goalkeeper Positioning = تمركز الحارس"
      },
      {
-      "q": "«small letter» معناها إيه؟",
+      "q": "«show inside» معناها إيه؟",
       "options": [
-       "أسلوب اللعب",
-       "حرف صغير",
-       "التهاب",
-       "تمريرة بينية"
+       "يشرح",
+       "وجّهه لجوه",
+       "خلينا نبدأ",
+       "مرتبط باللعبة"
       ],
       "answer": 1,
-      "why": "small letter = حرف صغير"
+      "why": "show inside = وجّهه لجوه"
      }
     ]
    }
