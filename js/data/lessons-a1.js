@@ -1,4 +1,4 @@
-/* دروس a1 — 90 درسًا مكتوبًا */
+/* دروس a1 — 95 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U1-1-L01": {
   "id": "U1-1-L01",
@@ -26643,6 +26643,1602 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "He will return on Monday.",
     "a": "هيرجع يوم الاتنين."
+   }
+  ]
+ },
+ "U2-5-L01": {
+  "id": "U2-5-L01",
+  "titleEn": "Vocabulary review 150–400",
+  "goal": "تراجع أهم الكلمات من 150 لـ400 اللي اتعلمتها في A1.1 و A1.2.",
+  "minutes": 25,
+  "explain": [
+   "المراجعة دي بتغطي: التدريب، المهارات، الإصابات، الحياة اليومية، الأكاديمية.",
+   "أي كلمة مش ثابتة، افتح درسها — مفيش فايدة من مراجعة بدون تصحيح."
+  ],
+  "words": [
+   {
+    "en": "session plan",
+    "ar": "خطة الحصة",
+    "pron": "سيشن پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is session plan.",
+     "a": "خطة الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "warm-up",
+    "ar": "إحماء",
+    "pron": "وورم أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is warm-up.",
+     "a": "إحماء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drill",
+    "ar": "تمرين",
+    "pron": "دريل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is drill.",
+     "a": "تمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "intensity",
+    "ar": "شدة",
+    "pron": "إنتنسِتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is intensity.",
+     "a": "شدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first touch",
+    "ar": "لمسة أولى",
+    "pron": "فيرست تاتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is first touch.",
+     "a": "لمسة أولى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inside foot",
+    "ar": "باطن القدم",
+    "pron": "إنسايد فوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is inside foot.",
+     "a": "باطن القدم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "through ball",
+    "ar": "بينية",
+    "pron": "ثرو بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is through ball.",
+     "a": "بينية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finish",
+    "ar": "إنهاء",
+    "pron": "فينش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is finish.",
+     "a": "إنهاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sprain",
+    "ar": "التواء",
+    "pron": "سپرين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is sprain.",
+     "a": "التواء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strain",
+    "ar": "شد",
+    "pron": "سترين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is strain.",
+     "a": "شد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hamstring",
+    "ar": "العضلة الخلفية",
+    "pron": "هامسترينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is hamstring.",
+     "a": "العضلة الخلفية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "physio",
+    "ar": "أخصائي تأهيل",
+    "pron": "فيزيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is physio.",
+     "a": "أخصائي تأهيل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "head coach",
+    "ar": "المدرب الرئيسي",
+    "pron": "هيد كوتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is head coach.",
+     "a": "المدرب الرئيسي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "director",
+    "ar": "مدير",
+    "pron": "دايركتور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is director.",
+     "a": "مدير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "booking",
+    "ar": "حجز",
+    "pron": "بوكينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is booking.",
+     "a": "حجز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "receipt",
+    "ar": "إيصال",
+    "pron": "رِسيپت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is receipt.",
+     "a": "إيصال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "enough",
+    "ar": "كفاية",
+    "pron": "إنَف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is enough.",
+     "a": "كفاية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set up",
+    "ar": "يجهّز",
+    "pron": "سِت أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is set up.",
+     "a": "يجهّز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "safe",
+    "ar": "آمن",
+    "pron": "سيف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is safe.",
+     "a": "آمن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "ريبورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is report.",
+     "a": "تقرير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a booking.",
+     "a": "عندي حجز."
+    },
+    {
+     "e": "We have enough time.",
+     "a": "عندنا وقت كفاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The session plan is ready.",
+     "a": "خطة الحصة جاهزة."
+    },
+    {
+     "e": "He has a hamstring strain.",
+     "a": "عنده شد في العضلة الخلفية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "say",
+    "prompt": "قول 15 كلمة من غير ما تبص",
+    "model": "warm-up, drill, first touch, through ball, sprain, strain, physio, head coach, booking, enough, safe, report, intensity, finish, hamstring"
+   },
+   {
+    "type": "write",
+    "prompt": "اكتب 10 كلمات من الوحدة",
+    "model": "drill, warm-up, sprain, physio, director, booking, receipt, safe, enough, report"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «session plan»؟",
+    "options": [
+     "خطة الحصة",
+     "إحماء",
+     "تمرين",
+     "شدة"
+    ],
+    "answer": 0,
+    "why": "session plan = خطة الحصة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إحماء» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "session plan",
+     "warm-up",
+     "drill",
+     "intensity"
+    ],
+    "answer": 1,
+    "why": "إحماء = warm-up"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "The",
+     "plan",
+     "ready.",
+     "session"
+    ],
+    "answer": "The session plan is ready.",
+    "ar": "خطة الحصة جاهزة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session plan is ready.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تمرين",
+     "شدة",
+     "خطة الحصة جاهزة.",
+     "عندي حجز."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خطة الحصة جاهزة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تمرين» — تقول إيه في الملعب؟",
+    "options": [
+     "session plan",
+     "warm-up",
+     "intensity",
+     "drill"
+    ],
+    "answer": 3,
+    "why": "تمرين = drill"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "intensity معناها؟",
+    "options": [
+     "شدة",
+     "مدة",
+     "عدد"
+    ],
+    "answer": 0,
+    "why": "intensity = شدة."
+   },
+   {
+    "q": "receipt معناها؟",
+    "options": [
+     "إيصال",
+     "حجز",
+     "فاتورة شهرية"
+    ],
+    "answer": 0,
+    "why": "receipt = إيصال."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "session plan",
+     "back": "خطة الحصة"
+    },
+    {
+     "front": "warm-up",
+     "back": "إحماء"
+    },
+    {
+     "front": "drill",
+     "back": "تمرين"
+    },
+    {
+     "front": "intensity",
+     "back": "شدة"
+    },
+    {
+     "front": "first touch",
+     "back": "لمسة أولى"
+    },
+    {
+     "front": "inside foot",
+     "back": "باطن القدم"
+    },
+    {
+     "front": "through ball",
+     "back": "بينية"
+    },
+    {
+     "front": "finish",
+     "back": "إنهاء"
+    }
+   ],
+   "prev": [
+    "U2-4-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "10 كلمات بس.",
+   "bullets": [
+    "drill · warm-up · pass · shoot · sprain · physio · safe · report · booking · enough"
+   ],
+   "examples": [
+    {
+     "e": "drill",
+     "a": "تمرين"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Set up the pitch.",
+    "a": "جهّز الملعب."
+   }
+  ]
+ },
+ "U2-5-L02": {
+  "id": "U2-5-L02",
+  "titleEn": "Reading: an academy advert",
+  "goal": "تقرا إعلان أكاديمية وتطلع منه الشروط والمواعيد.",
+  "minutes": 22,
+  "explain": [
+   "الإعلان فيه: مين مطلوب، المواعيد، الشروط، وطريقة التواصل.",
+   "كلمات مفتاحية: looking for, required, experience, contact, apply.",
+   "القراءة السريعة دي مهارة شغل حقيقية."
+  ],
+  "words": [
+   {
+    "en": "looking for",
+    "ar": "بيدوّر على",
+    "pron": "لوكينج فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We are looking for a coach.",
+     "a": "بندوّر على مدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "required",
+    "ar": "مطلوب",
+    "pron": "ريكوايَرد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Experience is required.",
+     "a": "الخبرة مطلوبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "experience",
+    "ar": "خبرة",
+    "pron": "إكسپيرينس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two years of experience.",
+     "a": "سنتين خبرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "apply",
+    "ar": "يتقدم",
+    "pron": "أپلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Apply by email.",
+     "a": "قدّم بالإيميل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "contact",
+    "ar": "تواصل",
+    "pron": "كونتاكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Contact us today.",
+     "a": "تواصل معانا النهاردة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "part-time",
+    "ar": "دوام جزئي",
+    "pron": "پارت تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A part-time job.",
+     "a": "شغل دوام جزئي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "full-time",
+    "ar": "دوام كامل",
+    "pron": "فول تايم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Full-time position.",
+     "a": "وظيفة دوام كامل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "closing date",
+    "ar": "آخر ميعاد",
+    "pron": "كلوزينج ديت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Closing date: Friday.",
+     "a": "آخر ميعاد: الجمعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Apply by email.",
+     "a": "قدّم بالإيميل."
+    },
+    {
+     "e": "Contact us today.",
+     "a": "تواصل معانا النهاردة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We are looking for an assistant coach.",
+     "a": "بندوّر على مدرب مساعد."
+    },
+    {
+     "e": "Experience with young players is required.",
+     "a": "الخبرة مع الصغيرين مطلوبة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل من إعلان أكاديمية",
+    "model": "We are looking for a coach. Experience is required. It is a part-time job. Apply by email."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا الإعلان بصوت عالي",
+    "model": "We are looking for a coach with experience. Part-time. Apply by email before Friday."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «looking for»؟",
+    "options": [
+     "بيدوّر على",
+     "مطلوب",
+     "خبرة",
+     "يتقدم"
+    ],
+    "answer": 0,
+    "why": "looking for = بيدوّر على"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مطلوب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "looking for",
+     "required",
+     "experience",
+     "apply"
+    ],
+    "answer": 1,
+    "why": "مطلوب = required"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "an",
+     "are",
+     "for",
+     "coach.",
+     "looking",
+     "assistant"
+    ],
+    "answer": "We are looking for an assistant coach.",
+    "ar": "بندوّر على مدرب مساعد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We are looking for an assistant coach.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خبرة",
+     "يتقدم",
+     "بندوّر على مدرب مساعد.",
+     "قدّم بالإيميل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بندوّر على مدرب مساعد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خبرة» — تقول إيه في الملعب؟",
+    "options": [
+     "looking for",
+     "required",
+     "apply",
+     "experience"
+    ],
+    "answer": 3,
+    "why": "خبرة = experience"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "required معناها؟",
+    "options": [
+     "مطلوب",
+     "اختياري",
+     "ممنوع"
+    ],
+    "answer": 0,
+    "why": "required = مطلوب."
+   },
+   {
+    "q": "apply معناها؟",
+    "options": [
+     "يتقدم",
+     "يتصل",
+     "يدفع"
+    ],
+    "answer": 0,
+    "why": "apply = يتقدم للوظيفة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "looking for",
+     "back": "بيدوّر على"
+    },
+    {
+     "front": "required",
+     "back": "مطلوب"
+    },
+    {
+     "front": "experience",
+     "back": "خبرة"
+    },
+    {
+     "front": "apply",
+     "back": "يتقدم"
+    },
+    {
+     "front": "contact",
+     "back": "تواصل"
+    },
+    {
+     "front": "part-time",
+     "back": "دوام جزئي"
+    },
+    {
+     "front": "full-time",
+     "back": "دوام كامل"
+    },
+    {
+     "front": "closing date",
+     "back": "آخر ميعاد"
+    }
+   ],
+   "prev": [
+    "U2-5-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: looking for, required, apply.",
+   "bullets": [
+    "بندوّر على · مطلوب · قدّم"
+   ],
+   "examples": [
+    {
+     "e": "Apply by email.",
+     "a": "قدّم بالإيميل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Part-time job.",
+    "a": "شغل دوام جزئي."
+   }
+  ]
+ },
+ "U2-5-L03": {
+  "id": "U2-5-L03",
+  "titleEn": "Writing: a short parent message",
+  "goal": "تكتب رسالة قصيرة لولي أمر بأسلوب مهني ودود.",
+  "minutes": 22,
+  "explain": [
+   "الرسالة: تحية → سبب الرسالة → معلومة واضحة → شكر.",
+   "مثال: Good evening. This is Coach Mohamed. Training is at six tomorrow. Thank you.",
+   "في الواتساب: قصير ومحترم من غير رموز كتير."
+  ],
+  "words": [
+   {
+    "en": "message",
+    "ar": "رسالة",
+    "pron": "مِسيج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short message.",
+     "a": "رسالة قصيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tomorrow",
+    "ar": "بكرة",
+    "pron": "تومورو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Training is tomorrow.",
+     "a": "التدريب بكرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sorry",
+    "ar": "آسف",
+    "pron": "سوري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sorry for the late message.",
+     "a": "آسف على الرسالة المتأخرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inform",
+    "ar": "يبلّغ",
+    "pron": "إنفورم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want to inform you.",
+     "a": "عايز أبلغك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "change",
+    "ar": "تغيير",
+    "pron": "تشينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is a change.",
+     "a": "فيه تغيير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cancel",
+    "ar": "يلغي",
+    "pron": "كانسل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Training is cancelled.",
+     "a": "التدريب ملغي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confirm",
+    "ar": "يأكد",
+    "pron": "كونفيرم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Please confirm.",
+     "a": "أكد لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "regards",
+    "ar": "تحياتي",
+    "pron": "ريجاردز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Best regards.",
+     "a": "أطيب التحيات"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Sorry for the late message.",
+     "a": "آسف على الرسالة المتأخرة."
+    },
+    {
+     "e": "Best regards.",
+     "a": "أطيب التحيات."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Training is cancelled today.",
+     "a": "التدريب ملغي النهاردة."
+    },
+    {
+     "e": "Please confirm the time.",
+     "a": "أكد الوقت لو سمحت."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب رسالة لولي أمر عن تغيير ميعاد",
+    "model": "Good evening. This is Coach Mohamed. Training is at seven tomorrow, not six. Sorry for the change. Thank you."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرا الرسالة بصوت عالي",
+    "model": "Good evening. Training is at seven tomorrow. Thank you."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «message»؟",
+    "options": [
+     "رسالة",
+     "بكرة",
+     "آسف",
+     "يبلّغ"
+    ],
+    "answer": 0,
+    "why": "message = رسالة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بكرة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "message",
+     "tomorrow",
+     "sorry",
+     "inform"
+    ],
+    "answer": 1,
+    "why": "بكرة = tomorrow"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "today.",
+     "Training",
+     "cancelled"
+    ],
+    "answer": "Training is cancelled today.",
+    "ar": "التدريب ملغي النهاردة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Training is cancelled today.» — إيه اللي بيطلبه؟",
+    "options": [
+     "آسف",
+     "يبلّغ",
+     "التدريب ملغي النهاردة.",
+     "آسف على الرسالة المتأخرة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التدريب ملغي النهاردة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «آسف» — تقول إيه في الملعب؟",
+    "options": [
+     "message",
+     "tomorrow",
+     "inform",
+     "sorry"
+    ],
+    "answer": 3,
+    "why": "آسف = sorry"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أفضل بداية لرسالة لولي أمر؟",
+    "options": [
+     "Good evening, this is Coach Mohamed.",
+     "Hey!",
+     "What?"
+    ],
+    "answer": 0,
+    "why": "تحية + تعريف."
+   },
+   {
+    "q": "cancel معناها؟",
+    "options": [
+     "يلغي",
+     "يأكد",
+     "يغيّر"
+    ],
+    "answer": 0,
+    "why": "cancel = يلغي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "message",
+     "back": "رسالة"
+    },
+    {
+     "front": "tomorrow",
+     "back": "بكرة"
+    },
+    {
+     "front": "sorry",
+     "back": "آسف"
+    },
+    {
+     "front": "inform",
+     "back": "يبلّغ"
+    },
+    {
+     "front": "change",
+     "back": "تغيير"
+    },
+    {
+     "front": "cancel",
+     "back": "يلغي"
+    },
+    {
+     "front": "confirm",
+     "back": "يأكد"
+    },
+    {
+     "front": "regards",
+     "back": "تحياتي"
+    }
+   ],
+   "prev": [
+    "U2-5-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل بس.",
+   "bullets": [
+    "Good evening. · Training is at seven. · Thank you."
+   ],
+   "examples": [
+    {
+     "e": "Thank you.",
+     "a": "شكرًا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Please confirm.",
+    "a": "أكد لو سمحت."
+   }
+  ]
+ },
+ "U2-5-L04": {
+  "id": "U2-5-L04",
+  "titleEn": "Speaking: asking for directions",
+  "goal": "تسأل عن عنوان وتفهم الرد وتعيد التأكيد.",
+  "minutes": 22,
+  "explain": [
+   "السؤال: Excuse me, where is the academy? / How do I get to the pitch?",
+   "الرد: Go straight, turn left, it is next to the bank.",
+   "أعد التأكيد: So, left at the corner? — دي أهم خطوة عشان متتوهش."
+  ],
+  "words": [
+   {
+    "en": "excuse me",
+    "ar": "عن إذنك",
+    "pron": "إكسكيوز مي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Excuse me, where is the academy?",
+     "a": "عن إذنك، فين الأكاديمية؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "get to",
+    "ar": "أوصل لـ",
+    "pron": "جيت تو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "How do I get to the pitch?",
+     "a": "أوصل للملعب إزاي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "corner",
+    "ar": "ركن",
+    "pron": "كورنر",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Turn left at the corner.",
+     "a": "لُف شمال عند الركن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "traffic light",
+    "ar": "إشارة",
+    "pron": "ترافيك لايت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "After the traffic light.",
+     "a": "بعد الإشارة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "opposite",
+    "ar": "قصاد",
+    "pron": "أوپوزيت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Opposite the school.",
+     "a": "قصاد المدرسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "behind",
+    "ar": "ورا",
+    "pron": "بِهايند",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Behind the mosque.",
+     "a": "ورا الجامع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "so",
+    "ar": "يعني",
+    "pron": "سو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "So, left at the corner?",
+     "a": "يعني شمال عند الركن؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "thanks",
+    "ar": "شكرًا",
+    "pron": "ثانكس",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Thanks a lot.",
+     "a": "شكرًا جدًا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Excuse me, where is the bank?",
+     "a": "عن إذنك، فين البنك؟"
+    },
+    {
+     "e": "Go straight, then left.",
+     "a": "على طول، وبعدها شمال."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "How do I get to the pitch?",
+     "a": "أوصل للملعب إزاي؟"
+    },
+    {
+     "e": "It is behind the club.",
+     "a": "هو ورا النادي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اسأل عن الأكاديمية وأعد التأكيد",
+    "model": "Excuse me, where is the academy? So, left at the corner?"
+   },
+   {
+    "type": "say",
+    "prompt": "اسأل عن الطريق وأعد التأكيد",
+    "model": "Excuse me, how do I get to the pitch? So, straight and then right?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «excuse me»؟",
+    "options": [
+     "عن إذنك",
+     "أوصل لـ",
+     "ركن",
+     "إشارة"
+    ],
+    "answer": 0,
+    "why": "excuse me = عن إذنك"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أوصل لـ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "excuse me",
+     "get to",
+     "corner",
+     "traffic light"
+    ],
+    "answer": 1,
+    "why": "أوصل لـ = get to"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "do",
+     "to",
+     "How",
+     "get",
+     "the",
+     "pitch?"
+    ],
+    "answer": "How do I get to the pitch?",
+    "ar": "أوصل للملعب إزاي؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «How do I get to the pitch?» — إيه اللي بيطلبه؟",
+    "options": [
+     "ركن",
+     "إشارة",
+     "أوصل للملعب إزاي؟",
+     "عن إذنك، فين البنك؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أوصل للملعب إزاي؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ركن» — تقول إيه في الملعب؟",
+    "options": [
+     "excuse me",
+     "get to",
+     "traffic light",
+     "corner"
+    ],
+    "answer": 3,
+    "why": "ركن = corner"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«أوصل إزاي؟» =؟",
+    "options": [
+     "How do I get to…?",
+     "Where is…?",
+     "What is…?"
+    ],
+    "answer": 0,
+    "why": "How do I get to = أوصل إزاي."
+   },
+   {
+    "q": "opposite معناها؟",
+    "options": [
+     "قصاد",
+     "ورا",
+     "جنب"
+    ],
+    "answer": 0,
+    "why": "opposite = قصاد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "excuse me",
+     "back": "عن إذنك"
+    },
+    {
+     "front": "get to",
+     "back": "أوصل لـ"
+    },
+    {
+     "front": "corner",
+     "back": "ركن"
+    },
+    {
+     "front": "traffic light",
+     "back": "إشارة"
+    },
+    {
+     "front": "opposite",
+     "back": "قصاد"
+    },
+    {
+     "front": "behind",
+     "back": "ورا"
+    },
+    {
+     "front": "so",
+     "back": "يعني"
+    },
+    {
+     "front": "thanks",
+     "back": "شكرًا"
+    }
+   ],
+   "prev": [
+    "U2-5-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: left, right, straight.",
+   "bullets": [
+    "شمال · يمين · على طول"
+   ],
+   "examples": [
+    {
+     "e": "Go straight.",
+     "a": "روح على طول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "So, left at the corner?",
+    "a": "يعني شمال عند الركن؟"
+   }
+  ]
+ },
+ "U2-5-L05": {
+  "id": "U2-5-L05",
+  "titleEn": "Listening: a short sports bulletin",
+  "goal": "تفهم نشرة رياضية قصيرة وتطلع النتيجة والأحداث.",
+  "minutes": 20,
+  "explain": [
+   "النشرة فيها: النتيجة، الهداف، والإصابة أو القرار.",
+   "كلمات: won, lost, drew, scored, injured.",
+   "اسمع الأرقام والنتيجة الأول."
+  ],
+  "words": [
+   {
+    "en": "won",
+    "ar": "كسب",
+    "pron": "وَن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They won 2-1.",
+     "a": "كسبوا 2-1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lost",
+    "ar": "خسر",
+    "pron": "لوست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We lost the match.",
+     "a": "خسرنا المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drew",
+    "ar": "تعادل",
+    "pron": "درو",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "They drew 0-0.",
+     "a": "تعادلوا 0-0"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scored",
+    "ar": "سجل",
+    "pron": "سكورد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He scored twice.",
+     "a": "سجل مرتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "match report",
+    "ar": "تقرير مباراة",
+    "pron": "ماتش ريبورت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The match report is ready.",
+     "a": "تقرير المباراة جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next match",
+    "ar": "المباراة الجاية",
+    "pron": "نيكست ماتش",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Next match on Friday.",
+     "a": "المباراة الجاية الجمعة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "They won 2-1.",
+     "a": "كسبوا 2-1."
+    },
+    {
+     "e": "Next match on Friday.",
+     "a": "المباراة الجاية الجمعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He scored twice in the second half.",
+     "a": "سجل مرتين في الشوط التاني."
+    },
+    {
+     "e": "We drew, but we played well.",
+     "a": "تعادلنا، بس لعبنا كويس."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب نتيجة ومعلومة",
+    "model": "We won 2-1. He scored twice. Next match on Friday."
+   },
+   {
+    "type": "say",
+    "prompt": "قول نتيجة زي نشرة رياضية",
+    "model": "The under-12 team won 3-1. Ali scored twice. Next match on Friday."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «won»؟",
+    "options": [
+     "كسب",
+     "خسر",
+     "تعادل",
+     "سجل"
+    ],
+    "answer": 0,
+    "why": "won = كسب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «خسر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "won",
+     "lost",
+     "drew",
+     "scored"
+    ],
+    "answer": 1,
+    "why": "خسر = lost"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "in",
+     "the",
+     "twice",
+     "half.",
+     "scored",
+     "second"
+    ],
+    "answer": "He scored twice in the second half.",
+    "ar": "سجل مرتين في الشوط التاني."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He scored twice in the second half.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تعادل",
+     "سجل",
+     "سجل مرتين في الشوط التاني.",
+     "كسبوا 2-1."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: سجل مرتين في الشوط التاني."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تعادل» — تقول إيه في الملعب؟",
+    "options": [
+     "won",
+     "lost",
+     "scored",
+     "drew"
+    ],
+    "answer": 3,
+    "why": "تعادل = drew"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "drew معناها؟",
+    "options": [
+     "تعادل",
+     "كسب",
+     "خسر"
+    ],
+    "answer": 0,
+    "why": "drew = تعادل."
+   },
+   {
+    "q": "«سجل مرتين» =؟",
+    "options": [
+     "He scored twice.",
+     "He score twice.",
+     "He scoring twice."
+    ],
+    "answer": 0,
+    "why": "الماضي scored."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "won",
+     "back": "كسب"
+    },
+    {
+     "front": "lost",
+     "back": "خسر"
+    },
+    {
+     "front": "drew",
+     "back": "تعادل"
+    },
+    {
+     "front": "scored",
+     "back": "سجل"
+    },
+    {
+     "front": "match report",
+     "back": "تقرير مباراة"
+    },
+    {
+     "front": "next match",
+     "back": "المباراة الجاية"
+    }
+   ],
+   "prev": [
+    "U2-5-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: won, lost, drew.",
+   "bullets": [
+    "كسب · خسر · تعادل"
+   ],
+   "examples": [
+    {
+     "e": "We won.",
+     "a": "كسبنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He scored twice.",
+    "a": "سجل مرتين."
    }
   ]
  }
