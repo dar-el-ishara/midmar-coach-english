@@ -1,4 +1,4 @@
-/* دروس b1 — 15 درسًا مكتوبًا */
+/* دروس b1 — 20 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -4331,6 +4331,1433 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Change the tempo.",
     "a": "غيّر الإيقاع."
+   }
+  ]
+ },
+ "U4-2-L06": {
+  "id": "U4-2-L06",
+  "titleEn": "Analysing the opponent",
+  "goal": "تحلل الخصم وتحدد نقاط استغلالها.",
+  "minutes": 28,
+  "explain": [
+   "التحليل: shape · build-up pattern · key player · weakness · set pieces.",
+   "الجمل: They build up with a back four. Their left-back pushes high, so we can attack the space.",
+   "التحليل بيبقى بلغة واضحة مش كلام عام."
+  ],
+  "words": [
+   {
+    "en": "opponent",
+    "ar": "الخصم",
+    "pron": "أوپوننت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We analysed the opponent.",
+     "a": "حللنا الخصم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pattern",
+    "ar": "نمط",
+    "pron": "پاتَرن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their build-up pattern is clear.",
+     "a": "نمط بنائهم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "key player",
+    "ar": "لاعب مهم",
+    "pron": "كي پلايَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their key player is the number ten.",
+     "a": "لاعبهم المهم رقم 10"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weakness",
+    "ar": "نقطة ضعف",
+    "pron": "ويكنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their weakness is the left side.",
+     "a": "نقطة ضعفهم الناحية الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "exploit",
+    "ar": "يستغل",
+    "pron": "إكسپلويت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We exploit the space behind.",
+     "a": "بنستغل المساحة وراهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "space behind",
+    "ar": "المساحة ورا",
+    "pron": "سپيس بيهاند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Attack the space behind.",
+     "a": "اهجموا المساحة وراهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set piece",
+    "ar": "كرة ثابتة",
+    "pron": "سِت پيس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "They are strong from set pieces.",
+     "a": "هم أقوياء في الكرات الثابتة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report on",
+    "ar": "تقرير عن",
+    "pron": "رِپورت أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A report on the opponent.",
+     "a": "تقرير عن الخصم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What is their weakness?",
+     "a": "إيه نقطة ضعفهم؟"
+    },
+    {
+     "e": "We can exploit this.",
+     "a": "نقدر نستغل ده."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "They build up with a back four and their left-back pushes high, so we can exploit the space behind.",
+     "a": "بيبنيوا بأربعة في الخلف وظهيرهم الشمال بيطلع عالي، فنبدر نستغل المساحة وراه."
+    },
+    {
+     "e": "Their key player is the number ten and they are strong from set pieces.",
+     "a": "لاعبهم المهم رقم 10 وهم أقوياء في الكرات الثابتة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل تحليل خصم",
+    "model": "They build up with a back four. Their left-back pushes high. We can exploit the space behind him. Their key player is the number ten. They are strong from set pieces."
+   },
+   {
+    "type": "say",
+    "prompt": "حلل الخصم للفريق",
+    "model": "They play a back four and their left-back pushes high. We will attack the space behind him. Their key player is the number ten."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «opponent»؟",
+    "options": [
+     "الخصم",
+     "نمط",
+     "لاعب مهم",
+     "نقطة ضعف"
+    ],
+    "answer": 0,
+    "why": "opponent = الخصم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «نمط» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "opponent",
+     "pattern",
+     "key player",
+     "weakness"
+    ],
+    "answer": 1,
+    "why": "نمط = pattern"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "up",
+     "so",
+     "we",
+     "and",
+     "can",
+     "the",
+     "They",
+     "with",
+     "back",
+     "four",
+     "build",
+     "their",
+     "high,",
+     "space",
+     "pushes",
+     "exploit",
+     "behind.",
+     "left-back"
+    ],
+    "answer": "They build up with a back four and their left-back pushes high, so we can exploit the space behind.",
+    "ar": "بيبنيوا بأربعة في الخلف وظهيرهم الشمال بيطلع عالي، فنبدر نستغل المساحة وراه."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «They build up with a back four and their left-back pushes high, so we can exploit the space behind.» — إيه اللي بيطلبه؟",
+    "options": [
+     "لاعب مهم",
+     "نقطة ضعف",
+     "بيبنيوا بأربعة في الخلف وظهيرهم الشمال بيطلع عالي، فنبدر نستغل المساحة وراه.",
+     "إيه نقطة ضعفهم؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بيبنيوا بأربعة في الخلف وظهيرهم الشمال بيطلع عالي، فنبدر نستغل المساحة وراه."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لاعب مهم» — تقول إيه في الملعب؟",
+    "options": [
+     "opponent",
+     "pattern",
+     "weakness",
+     "key player"
+    ],
+    "answer": 3,
+    "why": "لاعب مهم = key player"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "exploit =؟",
+    "options": [
+     "يستغل",
+     "يتجاهل",
+     "يوقف"
+    ],
+    "answer": 0,
+    "why": "exploit."
+   },
+   {
+    "q": "«المساحة ورا» =؟",
+    "options": [
+     "space behind",
+     "space in front",
+     "half space"
+    ],
+    "answer": 0,
+    "why": "space behind."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "opponent",
+     "back": "الخصم"
+    },
+    {
+     "front": "pattern",
+     "back": "نمط"
+    },
+    {
+     "front": "key player",
+     "back": "لاعب مهم"
+    },
+    {
+     "front": "weakness",
+     "back": "نقطة ضعف"
+    },
+    {
+     "front": "exploit",
+     "back": "يستغل"
+    },
+    {
+     "front": "space behind",
+     "back": "المساحة ورا"
+    },
+    {
+     "front": "set piece",
+     "back": "كرة ثابتة"
+    },
+    {
+     "front": "report on",
+     "back": "تقرير عن"
+    }
+   ],
+   "prev": [
+    "U4-2-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: opponent, weakness, exploit.",
+   "bullets": [
+    "خصم · ضعف · استغل"
+   ],
+   "examples": [
+    {
+     "e": "Their weakness is the left side.",
+     "a": "نقطة ضعفهم الناحية الشمال."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "They are strong from set pieces.",
+    "a": "هم أقوياء في الكرات الثابتة."
+   }
+  ]
+ },
+ "U4-2-L07": {
+  "id": "U4-2-L07",
+  "titleEn": "Daily life: opening a bank account",
+  "goal": "تفتح حساب بنكي وتتعامل مع الموظف بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: I would like to open a bank account. What documents do I need?",
+   "الكلمات: ID, proof of address, statement, transfer, fees.",
+   "مهم لو سافرت للتدريب أو الدورات."
+  ],
+  "words": [
+   {
+    "en": "bank account",
+    "ar": "حساب بنكي",
+    "pron": "بانك أكونت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I would like to open a bank account.",
+     "a": "عايز أفتح حساب بنكي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "proof of address",
+    "ar": "إثبات سكن",
+    "pron": "پروف أوف أدرس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Do I need proof of address?",
+     "a": "محتاج إثبات سكن؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "statement",
+    "ar": "كشف حساب",
+    "pron": "ستيتمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A bank statement.",
+     "a": "كشف حساب بنكي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "transfer",
+    "ar": "تحويل",
+    "pron": "ترانسفَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want to make a transfer.",
+     "a": "عايز أعمل تحويل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fees",
+    "ar": "رسوم",
+    "pron": "فيز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Are there monthly fees?",
+     "a": "في رسوم شهرية؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "withdraw",
+    "ar": "يسحب",
+    "pron": "ويذدرو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want to withdraw cash.",
+     "a": "عايز أسحب كاش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "debit card",
+    "ar": "كارت مدين",
+    "pron": "ديبت كارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can I get a debit card?",
+     "a": "أقدر آخد كارت مدين؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "appointment",
+    "ar": "موعد",
+    "pron": "أپوينتمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have an appointment at ten.",
+     "a": "عندي موعد الساعة 10"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I would like to open an account.",
+     "a": "عايز أفتح حساب."
+    },
+    {
+     "e": "Are there monthly fees?",
+     "a": "في رسوم شهرية؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The club transfers the salary to my bank account.",
+     "a": "النادي بيحول المرتب لحسابي البنكي."
+    },
+    {
+     "e": "I need a statement for the visa.",
+     "a": "محتاج كشف حساب للتأشيرة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب حوار 5 سطور في البنك",
+    "model": "Good morning. I would like to open a bank account. What documents do I need? I have my ID and proof of address. Are there monthly fees? Thank you."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل الحوار بصوت عالي",
+    "model": "Good morning. I would like to open a bank account. I have my passport and proof of address. Can I get a debit card?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «bank account»؟",
+    "options": [
+     "حساب بنكي",
+     "إثبات سكن",
+     "كشف حساب",
+     "تحويل"
+    ],
+    "answer": 0,
+    "why": "bank account = حساب بنكي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إثبات سكن» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "bank account",
+     "proof of address",
+     "statement",
+     "transfer"
+    ],
+    "answer": 1,
+    "why": "إثبات سكن = proof of address"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "to",
+     "my",
+     "The",
+     "the",
+     "club",
+     "bank",
+     "salary",
+     "account.",
+     "transfers"
+    ],
+    "answer": "The club transfers the salary to my bank account.",
+    "ar": "النادي بيحول المرتب لحسابي البنكي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The club transfers the salary to my bank account.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كشف حساب",
+     "تحويل",
+     "النادي بيحول المرتب لحسابي البنكي.",
+     "عايز أفتح حساب."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: النادي بيحول المرتب لحسابي البنكي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كشف حساب» — تقول إيه في الملعب؟",
+    "options": [
+     "bank account",
+     "proof of address",
+     "transfer",
+     "statement"
+    ],
+    "answer": 3,
+    "why": "كشف حساب = statement"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "withdraw =؟",
+    "options": [
+     "يسحب",
+     "يودع",
+     "يحول"
+    ],
+    "answer": 0,
+    "why": "withdraw = يسحب."
+   },
+   {
+    "q": "«كشف حساب» =؟",
+    "options": [
+     "statement",
+     "fees",
+     "transfer"
+    ],
+    "answer": 0,
+    "why": "statement."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "bank account",
+     "back": "حساب بنكي"
+    },
+    {
+     "front": "proof of address",
+     "back": "إثبات سكن"
+    },
+    {
+     "front": "statement",
+     "back": "كشف حساب"
+    },
+    {
+     "front": "transfer",
+     "back": "تحويل"
+    },
+    {
+     "front": "fees",
+     "back": "رسوم"
+    },
+    {
+     "front": "withdraw",
+     "back": "يسحب"
+    },
+    {
+     "front": "debit card",
+     "back": "كارت مدين"
+    },
+    {
+     "front": "appointment",
+     "back": "موعد"
+    }
+   ],
+   "prev": [
+    "U4-2-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: account, fees, card.",
+   "bullets": [
+    "حساب · رسوم · كارت"
+   ],
+   "examples": [
+    {
+     "e": "I would like to open an account.",
+     "a": "عايز أفتح حساب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I want to make a transfer.",
+    "a": "عايز أعمل تحويل."
+   }
+  ]
+ },
+ "U4-2-L08": {
+  "id": "U4-2-L08",
+  "titleEn": "Listening: a coach explains a principle",
+  "goal": "تفهم مدرب في مؤتمر صحفي بيشرح مبدأ.",
+  "minutes": 28,
+  "explain": [
+   "هتسمع: We believe in compactness. When we lose the ball, we counter-press for five seconds.",
+   "ركّز على: الأفكار، الأمثلة، الأرقام.",
+   "بعد السماع، لخص في 4 جمل."
+  ],
+  "words": [
+   {
+    "en": "press conference",
+    "ar": "مؤتمر صحفي",
+    "pron": "پريس كونفرنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "At the press conference…",
+     "a": "في المؤتمر الصحفي…"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "believe in",
+    "ar": "يؤمن بـ",
+    "pron": "بيليڤ إن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We believe in compactness.",
+     "a": "بنؤمن بالتقارب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "journalist",
+    "ar": "صحفي",
+    "pron": "جَرناليست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A journalist asked about the shape.",
+     "a": "صحفي سأل عن الشكل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "question",
+    "ar": "سؤال",
+    "pron": "كوِسچن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A good question.",
+     "a": "سؤال كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "answer",
+    "ar": "إجابة",
+    "pron": "آنسَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short answer.",
+     "a": "إجابة قصيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "explain",
+    "ar": "يشرح",
+    "pron": "إكسپلين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He explained the principle.",
+     "a": "شرح المبدأ"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "That's a good question.",
+     "a": "ده سؤال كويس."
+    },
+    {
+     "e": "I believe in hard work.",
+     "a": "بؤمن بالشغل الجاد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The coach said: we believe in compactness and we counter-press for five seconds.",
+     "a": "المدرب قال: بنؤمن بالتقارب وبنضغط خمس ثواني بعد الفقد."
+    },
+    {
+     "e": "A journalist asked about the shape and he gave a short answer.",
+     "a": "صحفي سأل عن الشكل وأدى إجابة قصيرة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل من المؤتمر",
+    "model": "The coach believes in compactness. He said we counter-press for five seconds. A journalist asked about the shape. He gave a short answer."
+   },
+   {
+    "type": "say",
+    "prompt": "مثّل المدرب في المؤتمر",
+    "model": "We believe in compactness. When we lose the ball, we counter-press for five seconds. That is our principle."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «press conference»؟",
+    "options": [
+     "مؤتمر صحفي",
+     "يؤمن بـ",
+     "صحفي",
+     "سؤال"
+    ],
+    "answer": 0,
+    "why": "press conference = مؤتمر صحفي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يؤمن بـ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "press conference",
+     "believe in",
+     "journalist",
+     "question"
+    ],
+    "answer": 1,
+    "why": "يؤمن بـ = believe in"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "in",
+     "we",
+     "The",
+     "and",
+     "for",
+     "five",
+     "coach",
+     "said:",
+     "believe",
+     "seconds.",
+     "compactness",
+     "counter-press"
+    ],
+    "answer": "The coach said: we believe in compactness and we counter-press for five seconds.",
+    "ar": "المدرب قال: بنؤمن بالتقارب وبنضغط خمس ثواني بعد الفقد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The coach said: we believe in compactness and we counter-press for five seconds.» — إيه اللي بيطلبه؟",
+    "options": [
+     "صحفي",
+     "سؤال",
+     "المدرب قال: بنؤمن بالتقارب وبنضغط خمس ثواني بعد الفقد.",
+     "ده سؤال كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المدرب قال: بنؤمن بالتقارب وبنضغط خمس ثواني بعد الفقد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «صحفي» — تقول إيه في الملعب؟",
+    "options": [
+     "press conference",
+     "believe in",
+     "question",
+     "journalist"
+    ],
+    "answer": 3,
+    "why": "صحفي = journalist"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مؤتمر صحفي» =؟",
+    "options": [
+     "press conference",
+     "press trigger",
+     "press room"
+    ],
+    "answer": 0,
+    "why": "press conference."
+   },
+   {
+    "q": "believe in =؟",
+    "options": [
+     "يؤمن بـ",
+     "يشك في",
+     "يسأل عن"
+    ],
+    "answer": 0,
+    "why": "believe in."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "press conference",
+     "back": "مؤتمر صحفي"
+    },
+    {
+     "front": "believe in",
+     "back": "يؤمن بـ"
+    },
+    {
+     "front": "journalist",
+     "back": "صحفي"
+    },
+    {
+     "front": "question",
+     "back": "سؤال"
+    },
+    {
+     "front": "answer",
+     "back": "إجابة"
+    },
+    {
+     "front": "explain",
+     "back": "يشرح"
+    }
+   ],
+   "prev": [
+    "U4-2-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: conference, journalist, answer.",
+   "bullets": [
+    "مؤتمر · صحفي · إجابة"
+   ],
+   "examples": [
+    {
+     "e": "A good question.",
+     "a": "سؤال كويس."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We believe in compactness.",
+    "a": "بنؤمن بالتقارب."
+   }
+  ]
+ },
+ "U4-2-L09": {
+  "id": "U4-2-L09",
+  "titleEn": "Writing a one-page opponent analysis",
+  "goal": "تكتب تحليل خصم صفحة واحدة منظمة.",
+  "minutes": 30,
+  "explain": [
+   "الأقسام: الشكل · البناء · نقاط القوة · نقاط الضعف · خطتنا · الكرات الثابتة.",
+   "كل قسم 2–3 جمل.",
+   "دي وثيقة بتتقرأ قبل الماتش."
+  ],
+  "words": [
+   {
+    "en": "analysis",
+    "ar": "تحليل",
+    "pron": "أناليسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A one-page analysis.",
+     "a": "تحليل صفحة واحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "section",
+    "ar": "قسم",
+    "pron": "سيكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Each section has two sentences.",
+     "a": "كل قسم فيه جملتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their strength is the right side.",
+     "a": "قوتهم الناحية اليمين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "our plan",
+    "ar": "خطتنا",
+    "pron": "آور پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Our plan is to press high.",
+     "a": "خطتنا نضغط عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "avoid",
+    "ar": "يتجنب",
+    "pron": "أڤويد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Avoid fouls near the box.",
+     "a": "اتجنبوا الفاولات قريب من المنطقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "focus on",
+    "ar": "نركز على",
+    "pron": "فوكَس أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We focus on transitions.",
+     "a": "بنركز على التحولات"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Avoid the traffic.",
+     "a": "اتجنب الزحمة."
+    },
+    {
+     "e": "Focus on one thing.",
+     "a": "ركز على حاجة واحدة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Our plan is to press high and avoid fouls near the box.",
+     "a": "خطتنا نضغط عالي ونتجنب الفاولات قريب من المنطقة."
+    },
+    {
+     "e": "Their strength is the right side, so we focus on transitions.",
+     "a": "قوتهم الناحية اليمين، فبنركز على التحولات."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تحليل خصم صفحة واحدة (6 أقسام)",
+    "model": "Shape: they play 4-2-3-1. Build-up: they use the pivot. Strength: their right side. Weakness: space behind the left-back. Our plan: press high and attack the space. Set pieces: they are strong, so avoid fouls near the box."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التحليل في دقيقة",
+    "model": "They play four-two-three-one. Their strength is the right side. Our plan is to press high and attack the space behind the left-back."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «analysis»؟",
+    "options": [
+     "تحليل",
+     "قسم",
+     "قوة",
+     "خطتنا"
+    ],
+    "answer": 0,
+    "why": "analysis = تحليل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قسم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "analysis",
+     "section",
+     "strength",
+     "our plan"
+    ],
+    "answer": 1,
+    "why": "قسم = section"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "to",
+     "Our",
+     "and",
+     "the",
+     "plan",
+     "high",
+     "near",
+     "box.",
+     "press",
+     "avoid",
+     "fouls"
+    ],
+    "answer": "Our plan is to press high and avoid fouls near the box.",
+    "ar": "خطتنا نضغط عالي ونتجنب الفاولات قريب من المنطقة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Our plan is to press high and avoid fouls near the box.» — إيه اللي بيطلبه؟",
+    "options": [
+     "قوة",
+     "خطتنا",
+     "خطتنا نضغط عالي ونتجنب الفاولات قريب من المنطقة.",
+     "اتجنب الزحمة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خطتنا نضغط عالي ونتجنب الفاولات قريب من المنطقة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «قوة» — تقول إيه في الملعب؟",
+    "options": [
+     "analysis",
+     "section",
+     "our plan",
+     "strength"
+    ],
+    "answer": 3,
+    "why": "قوة = strength"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "strength =؟",
+    "options": [
+     "قوة",
+     "ضعف",
+     "خطة"
+    ],
+    "answer": 0,
+    "why": "strength = قوة."
+   },
+   {
+    "q": "avoid =؟",
+    "options": [
+     "يتجنب",
+     "يطلب",
+     "يبدأ"
+    ],
+    "answer": 0,
+    "why": "avoid."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "analysis",
+     "back": "تحليل"
+    },
+    {
+     "front": "section",
+     "back": "قسم"
+    },
+    {
+     "front": "strength",
+     "back": "قوة"
+    },
+    {
+     "front": "our plan",
+     "back": "خطتنا"
+    },
+    {
+     "front": "avoid",
+     "back": "يتجنب"
+    },
+    {
+     "front": "focus on",
+     "back": "نركز على"
+    }
+   ],
+   "prev": [
+    "U4-2-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أقسام: strength, weakness, plan.",
+   "bullets": [
+    "قوة · ضعف · خطة"
+   ],
+   "examples": [
+    {
+     "e": "Our plan is to press high.",
+     "a": "خطتنا نضغط عالي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Avoid fouls near the box.",
+    "a": "اتجنبوا الفاولات قريب من المنطقة."
+   }
+  ]
+ },
+ "U4-2-L10": {
+  "id": "U4-2-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع الوحدة وتختبر نفسك في التكتيك المتقدم.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: build-up, pressing zones, abstract nouns, principle explanation, in-match instructions, opponent analysis.",
+   "اختبر نفسك: اشرح مبدأ في 8 جمل من غير ما تبص.",
+   "لو عرفت، انت جاهز للبدني."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for the next unit.",
+     "a": "جاهز للوحدة الجاية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident in analysis.",
+     "a": "حاسس بثقة في التحليل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident in analysis.",
+     "a": "حاسس بثقة في التحليل."
+    },
+    {
+     "e": "Ready for the next unit.",
+     "a": "جاهز للوحدة الجاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the opponent analysis.",
+     "a": "خلينا نراجع تحليل الخصم."
+    },
+    {
+     "e": "Your pressing plan is clear now.",
+     "a": "خطة ضغطك واضحة دلوقتي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل تشرح مبدأ الضغط وخطة الخصم",
+    "model": "The principle is collective pressing. The aim is to win the ball in six seconds. A common mistake is pressing alone. Their left-back pushes high. Our plan is to exploit the space behind him. In conclusion, we press in pairs."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض المبدأ والخطة في دقيقة",
+    "model": "The principle is collective pressing. Their left-back pushes high, so we will attack the space behind him."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "opponent",
+     "analysis."
+    ],
+    "answer": "Let's review the opponent analysis.",
+    "ar": "خلينا نراجع تحليل الخصم."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the opponent analysis.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع تحليل الخصم.",
+     "حاسس بثقة في التحليل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع تحليل الخصم."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "build-up =؟",
+    "options": [
+     "بناء الهجمة",
+     "الضغط",
+     "التحول"
+    ],
+    "answer": 0,
+    "why": "build-up."
+   },
+   {
+    "q": "coverage =؟",
+    "options": [
+     "تغطية",
+     "شدة",
+     "تقارب"
+    ],
+    "answer": 0,
+    "why": "coverage."
+   },
+   {
+    "q": "exploit =؟",
+    "options": [
+     "يستغل",
+     "يوقف",
+     "يشرح"
+    ],
+    "answer": 0,
+    "why": "exploit."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U4-2-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: build-up, pressing, analysis.",
+   "bullets": [
+    "بناء · ضغط · تحليل"
+   ],
+   "examples": [
+    {
+     "e": "We work on build-up.",
+     "a": "بنشتغل على البناء."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Our plan is to press high.",
+    "a": "خطتنا نضغط عالي."
    }
   ]
  }
