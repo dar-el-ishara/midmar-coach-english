@@ -1,4 +1,4 @@
-/* دروس b2 — 15 درسًا مكتوبًا */
+/* دروس b2 — 20 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -4315,6 +4315,1380 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Put them in order of importance.",
     "a": "رتبهم حسب الأهمية."
+   }
+  ]
+ },
+ "U5-2-L06": {
+  "id": "U5-2-L06",
+  "titleEn": "Daily life: explaining an admin problem",
+  "goal": "تشرح مشكلة إدارية وتحلها بوضوح.",
+  "minutes": 28,
+  "explain": [
+   "البنية: المشكلة · الأثر · ما تم · الطلب.",
+   "الجمل: There is a delay with the player registration. This affects Saturday's match.",
+   "الوضوح الإداري بيوفر أيام."
+  ],
+  "words": [
+   {
+    "en": "admin",
+    "ar": "إداري",
+    "pron": "أدمِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An admin problem.",
+     "a": "مشكلة إدارية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "delay",
+    "ar": "تأخير",
+    "pron": "ديلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is a delay with the registration.",
+     "a": "في تأخير في التسجيل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "affects",
+    "ar": "يؤثر على",
+    "pron": "أفيكتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This affects Saturday's match.",
+     "a": "ده بيأثر على ماتش السبت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "registration",
+    "ar": "تسجيل",
+    "pron": "ريجستريشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The registration is not complete.",
+     "a": "التسجيل مش مكتمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "incomplete",
+    "ar": "غير مكتمل",
+    "pron": "إنكومپليت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The form is incomplete.",
+     "a": "النموذج غير مكتمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "urgent",
+    "ar": "عاجل",
+    "pron": "أرجنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This is urgent.",
+     "a": "ده عاجل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "process",
+    "ar": "يعالج/إجراء",
+    "pron": "پروسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can we process it today?",
+     "a": "نقدر نعالجه النهاردة؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "There is a delay with my order.",
+     "a": "في تأخير في طلبي."
+    },
+    {
+     "e": "This is urgent.",
+     "a": "ده عاجل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "There is a delay with the player registration and it affects Saturday's match.",
+     "a": "في تأخير في تسجيل اللاعب وده بيأثر على ماتش السبت."
+    },
+    {
+     "e": "The form was sent but it was incomplete.",
+     "a": "النموذج اتبعت بس كان غير مكتمل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب رسالة مشكلة إدارية 5 جمل",
+    "model": "Dear Sir, there is a delay with the registration of two players. This affects Saturday's match. The forms were sent on Monday but one was incomplete. Can we process it today? This is urgent. Thank you."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح المشكلة في مكالمة",
+    "model": "There is a delay with two registrations and it affects Saturday. Can we process it today? It is urgent."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «admin»؟",
+    "options": [
+     "إداري",
+     "تأخير",
+     "يؤثر على",
+     "تسجيل"
+    ],
+    "answer": 0,
+    "why": "admin = إداري"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تأخير» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "admin",
+     "delay",
+     "affects",
+     "registration"
+    ],
+    "answer": 1,
+    "why": "تأخير = delay"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "is",
+     "it",
+     "the",
+     "and",
+     "with",
+     "There",
+     "delay",
+     "player",
+     "match.",
+     "affects",
+     "Saturday's",
+     "registration"
+    ],
+    "answer": "There is a delay with the player registration and it affects Saturday's match.",
+    "ar": "في تأخير في تسجيل اللاعب وده بيأثر على ماتش السبت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «There is a delay with the player registration and it affects Saturday's match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يؤثر على",
+     "تسجيل",
+     "في تأخير في تسجيل اللاعب وده بيأثر على ماتش السبت.",
+     "في تأخير في طلبي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في تأخير في تسجيل اللاعب وده بيأثر على ماتش السبت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يؤثر على» — تقول إيه في الملعب؟",
+    "options": [
+     "admin",
+     "delay",
+     "registration",
+     "affects"
+    ],
+    "answer": 3,
+    "why": "يؤثر على = affects"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "delay =؟",
+    "options": [
+     "تأخير",
+     "تسجيل",
+     "طلب"
+    ],
+    "answer": 0,
+    "why": "delay."
+   },
+   {
+    "q": "incomplete =؟",
+    "options": [
+     "غير مكتمل",
+     "مكتمل",
+     "عاجل"
+    ],
+    "answer": 0,
+    "why": "incomplete."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "admin",
+     "back": "إداري"
+    },
+    {
+     "front": "delay",
+     "back": "تأخير"
+    },
+    {
+     "front": "affects",
+     "back": "يؤثر على"
+    },
+    {
+     "front": "registration",
+     "back": "تسجيل"
+    },
+    {
+     "front": "incomplete",
+     "back": "غير مكتمل"
+    },
+    {
+     "front": "urgent",
+     "back": "عاجل"
+    },
+    {
+     "front": "process",
+     "back": "يعالج/إجراء"
+    }
+   ],
+   "prev": [
+    "U5-2-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: delay, affects, urgent.",
+   "bullets": [
+    "تأخير · يؤثر · عاجل"
+   ],
+   "examples": [
+    {
+     "e": "This is urgent.",
+     "a": "ده عاجل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The form is incomplete.",
+    "a": "النموذج غير مكتمل."
+   }
+  ]
+ },
+ "U5-2-L07": {
+  "id": "U5-2-L07",
+  "titleEn": "Listening: a director discusses an appraisal",
+  "goal": "تسمع مدير فني بيناقش تقييم وتستخرج القرار.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: His technical score is high, but his tactical awareness is average. We need evidence before we promote him.",
+   "دوّن: 3 درجات، 1 شرط، 1 قرار.",
+   "لغة التقييم الرسمية بتحتاج دقة."
+  ],
+  "words": [
+   {
+    "en": "appraisal",
+    "ar": "تقييم أداء",
+    "pron": "أپريزَل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An annual appraisal.",
+     "a": "تقييم أداء سنوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "director",
+    "ar": "مدير فني",
+    "pron": "دايركتَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The director asked for evidence.",
+     "a": "المدير الفني طلب دليل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "awareness",
+    "ar": "وعي",
+    "pron": "أويرنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Tactical awareness is average.",
+     "a": "الوعي التكتيكي متوسط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "promote",
+    "ar": "يرقّي",
+    "pron": "پروموت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We promote him next season.",
+     "a": "هنرقيه الموسم الجاي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "average",
+    "ar": "متوسط",
+    "pron": "أڤريج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An average score.",
+     "a": "درجة متوسطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "condition",
+    "ar": "شرط",
+    "pron": "كونديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One condition: more evidence.",
+     "a": "شرط واحد: دليل أكتر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have an appraisal next week.",
+     "a": "عندي تقييم الأسبوع الجاي."
+    },
+    {
+     "e": "That's an average result.",
+     "a": "دي نتيجة متوسطة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "His technical score is high, but his tactical awareness is average.",
+     "a": "درجته الفنية عالية، بس وعيه التكتيكي متوسط."
+    },
+    {
+     "e": "We need evidence before we promote him.",
+     "a": "محتاجين دليل قبل ما نرقيه."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من النقاش",
+    "model": "Technical score: high. Tactical awareness: average. Physical score: high. Condition: more evidence from three matches. Decision: review in two months."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص النقاش في 40 ثانية",
+    "model": "His technical score is high but his tactical awareness is average. We need more evidence before we promote him."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «appraisal»؟",
+    "options": [
+     "تقييم أداء",
+     "مدير فني",
+     "وعي",
+     "يرقّي"
+    ],
+    "answer": 0,
+    "why": "appraisal = تقييم أداء"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مدير فني» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "appraisal",
+     "director",
+     "awareness",
+     "promote"
+    ],
+    "answer": 1,
+    "why": "مدير فني = director"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "is",
+     "His",
+     "but",
+     "his",
+     "score",
+     "high,",
+     "tactical",
+     "average.",
+     "technical",
+     "awareness"
+    ],
+    "answer": "His technical score is high, but his tactical awareness is average.",
+    "ar": "درجته الفنية عالية، بس وعيه التكتيكي متوسط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «His technical score is high, but his tactical awareness is average.» — إيه اللي بيطلبه؟",
+    "options": [
+     "وعي",
+     "يرقّي",
+     "درجته الفنية عالية، بس وعيه التكتيكي متوسط.",
+     "عندي تقييم الأسبوع الجاي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: درجته الفنية عالية، بس وعيه التكتيكي متوسط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «وعي» — تقول إيه في الملعب؟",
+    "options": [
+     "appraisal",
+     "director",
+     "promote",
+     "awareness"
+    ],
+    "answer": 3,
+    "why": "وعي = awareness"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "appraisal =؟",
+    "options": [
+     "تقييم أداء",
+     "ترقية",
+     "عقد"
+    ],
+    "answer": 0,
+    "why": "appraisal."
+   },
+   {
+    "q": "promote =؟",
+    "options": [
+     "يرقّي",
+     "يوقف",
+     "ينقل"
+    ],
+    "answer": 0,
+    "why": "promote."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "appraisal",
+     "back": "تقييم أداء"
+    },
+    {
+     "front": "director",
+     "back": "مدير فني"
+    },
+    {
+     "front": "awareness",
+     "back": "وعي"
+    },
+    {
+     "front": "promote",
+     "back": "يرقّي"
+    },
+    {
+     "front": "average",
+     "back": "متوسط"
+    },
+    {
+     "front": "condition",
+     "back": "شرط"
+    }
+   ],
+   "prev": [
+    "U5-2-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: appraisal, average, promote.",
+   "bullets": [
+    "تقييم · متوسط · ترقية"
+   ],
+   "examples": [
+    {
+     "e": "An average score.",
+     "a": "درجة متوسطة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One condition: more evidence.",
+    "a": "شرط واحد: دليل أكتر."
+   }
+  ]
+ },
+ "U5-2-L08": {
+  "id": "U5-2-L08",
+  "titleEn": "Writing a 300-word player report",
+  "goal": "تكتب تقرير لاعب 300 كلمة بأسلوب مهني.",
+  "minutes": 32,
+  "explain": [
+   "التوزيع: ملخص 50 · المحاور 150 · الأدلة 50 · التوصيات 50.",
+   "استخدم المجهول واللغة الدقيقة والأرقام.",
+   "300 كلمة = 5 فقرات قصيرة."
+  ],
+  "words": [
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A 300-word report.",
+     "a": "تقرير 300 كلمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "paragraph",
+    "ar": "فقرة",
+    "pron": "پاراجراف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Five short paragraphs.",
+     "a": "خمس فقرات قصيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "performance",
+    "ar": "أداء",
+    "pron": "پرفورمنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His performance is consistent.",
+     "a": "أداؤه ثابت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "potential",
+    "ar": "إمكانات",
+    "pron": "پوتنشَل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He has high potential.",
+     "a": "عنده إمكانات عالية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "develop",
+    "ar": "يطور",
+    "pron": "دِڤيلوپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We develop him step by step.",
+     "a": "بنطوره خطوة بخطوة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessment period",
+    "ar": "فترة التقييم",
+    "pron": "أسِسمِنت پيريَد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "During the assessment period.",
+     "a": "خلال فترة التقييم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Write two paragraphs.",
+     "a": "اكتب فقرتين."
+    },
+    {
+     "e": "He has potential.",
+     "a": "عنده إمكانات."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "During the assessment period he played eight matches and his performance was consistent.",
+     "a": "خلال فترة التقييم لعب تمانية ماتشات وأداؤه كان ثابت."
+    },
+    {
+     "e": "His potential is high, but he must develop his weaker foot.",
+     "a": "إمكاناته عالية، بس لازم يطور رجله الأضعف."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير لاعب 300 كلمة (5 فقرات)",
+    "model": "Summary: a right-back with strong physical qualities and high potential. Technical: his first touch is reliable and his crossing is consistent. Tactical: positioning is average and he is occasionally late to cover. Physical: endurance is high and he completed ninety minutes in eight matches. Mental: focus is good but he reacts to provocation. Evidence: eight matches and video review. Recommendations: extra positioning work, weaker-foot practice twice a week, and a review in two months."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التقرير في 90 ثانية",
+    "model": "This is a report on our right-back. Technically he is reliable and physically he is strong. Tactically he needs positioning work. My recommendation is extra practice twice a week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «report»؟",
+    "options": [
+     "تقرير",
+     "فقرة",
+     "أداء",
+     "إمكانات"
+    ],
+    "answer": 0,
+    "why": "report = تقرير"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «فقرة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "report",
+     "paragraph",
+     "performance",
+     "potential"
+    ],
+    "answer": 1,
+    "why": "فقرة = paragraph"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "he",
+     "the",
+     "and",
+     "his",
+     "was",
+     "eight",
+     "During",
+     "period",
+     "played",
+     "matches",
+     "assessment",
+     "performance",
+     "consistent."
+    ],
+    "answer": "During the assessment period he played eight matches and his performance was consistent.",
+    "ar": "خلال فترة التقييم لعب تمانية ماتشات وأداؤه كان ثابت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «During the assessment period he played eight matches and his performance was consistent.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أداء",
+     "إمكانات",
+     "خلال فترة التقييم لعب تمانية ماتشات وأداؤه كان ثابت.",
+     "اكتب فقرتين."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلال فترة التقييم لعب تمانية ماتشات وأداؤه كان ثابت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أداء» — تقول إيه في الملعب؟",
+    "options": [
+     "report",
+     "paragraph",
+     "potential",
+     "performance"
+    ],
+    "answer": 3,
+    "why": "أداء = performance"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "potential =؟",
+    "options": [
+     "إمكانات",
+     "أداء",
+     "تقرير"
+    ],
+    "answer": 0,
+    "why": "potential."
+   },
+   {
+    "q": "develop =؟",
+    "options": [
+     "يطور",
+     "يوقف",
+     "يقيّم"
+    ],
+    "answer": 0,
+    "why": "develop."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "report",
+     "back": "تقرير"
+    },
+    {
+     "front": "paragraph",
+     "back": "فقرة"
+    },
+    {
+     "front": "performance",
+     "back": "أداء"
+    },
+    {
+     "front": "potential",
+     "back": "إمكانات"
+    },
+    {
+     "front": "develop",
+     "back": "يطور"
+    },
+    {
+     "front": "assessment period",
+     "back": "فترة التقييم"
+    }
+   ],
+   "prev": [
+    "U5-2-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: summary, evidence, recommendations.",
+   "bullets": [
+    "ملخص · دليل · توصيات"
+   ],
+   "examples": [
+    {
+     "e": "He has high potential.",
+     "a": "عنده إمكانات عالية."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "His performance is consistent.",
+    "a": "أداؤه ثابت."
+   }
+  ]
+ },
+ "U5-2-L09": {
+  "id": "U5-2-L09",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة التقييم وتختبر نفسك.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: criteria, scales, wording, report structure, neutral comparison, priorities, admin problem, appraisal, 300-word report.",
+   "اختبر نفسك: قيّم لاعب في 6 جمل بأرقام ودليل.",
+   "الجاي: مقاييس الأداء."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for metrics.",
+     "a": "جاهز للمقاييس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident writing reports.",
+     "a": "حاسس بثقة في كتابة التقارير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident writing reports.",
+     "a": "حاسس بثقة في كتابة التقارير."
+    },
+    {
+     "e": "Ready for the next unit.",
+     "a": "جاهز للوحدة الجاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the player reports.",
+     "a": "خلينا نراجع تقارير اللاعيبة."
+    },
+    {
+     "e": "Your wording is precise and neutral.",
+     "a": "كلامك دقيق ومحايد."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "قيّم لاعب في 6 جمل",
+    "model": "Technically he is a four: his first touch is reliable. Tactically he is a three: he is occasionally late. Physically he is a four. Mentally he is a three under pressure. Evidence: eight matches and video. Priority: positioning, because it affects the block."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقييم بصوت عالي",
+    "model": "Technically he is a four and tactically a three. My first priority is positioning because it affects the block."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "player",
+     "reports."
+    ],
+    "answer": "Let's review the player reports.",
+    "ar": "خلينا نراجع تقارير اللاعيبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the player reports.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع تقارير اللاعيبة.",
+     "حاسس بثقة في كتابة التقارير."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع تقارير اللاعيبة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "criteria =؟",
+    "options": [
+     "معايير",
+     "تقارير",
+     "أرقام"
+    ],
+    "answer": 0,
+    "why": "criteria."
+   },
+   {
+    "q": "«محايد» في المقارنة يعني؟",
+    "options": [
+     "whereas / compared with",
+     "bad / good",
+     "best / worst"
+    ],
+    "answer": 0,
+    "why": "لغة محايدة."
+   },
+   {
+    "q": "impact =؟",
+    "options": [
+     "أثر",
+     "هدف",
+     "دليل"
+    ],
+    "answer": 0,
+    "why": "impact."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U5-2-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: criteria, evidence, priority.",
+   "bullets": [
+    "معايير · دليل · أولوية"
+   ],
+   "examples": [
+    {
+     "e": "Evidence: eight matches.",
+     "a": "الدليل: تمانية ماتشات."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "His performance is consistent.",
+    "a": "أداؤه ثابت."
+   }
+  ]
+ },
+ "U5-2-L10": {
+  "id": "U5-2-L10",
+  "titleEn": "Practical assessment task",
+  "goal": "تنفذ مهمة تقييم عملي كاملة.",
+  "minutes": 32,
+  "explain": [
+   "المهمة: قيّم لاعب من فيديو · اكتب تقرير · اعرضه في دقيقتين.",
+   "المعايير: دقة اللغة، الأدلة، الحياد، التوصيات.",
+   "دي مهمة شغل حقيقية."
+  ],
+  "words": [
+   {
+    "en": "practical",
+    "ar": "عملي",
+    "pron": "پراكتيكل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A practical task.",
+     "a": "مهمة عملية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "task",
+    "ar": "مهمة",
+    "pron": "تاسك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The task takes twenty minutes.",
+     "a": "المهمة بتاخد عشرين دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "observe",
+    "ar": "يلاحظ",
+    "pron": "أوبزيرڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Observe three clips.",
+     "a": "لاحظ تلات مقاطع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "note down",
+    "ar": "يسجل",
+    "pron": "نوت داون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Note down the evidence.",
+     "a": "سجل الأدلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "justify",
+    "ar": "يبرر",
+    "pron": "جَستيفاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Justify your score.",
+     "a": "برر درجتك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fair",
+    "ar": "عادل",
+    "pron": "فير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A fair assessment.",
+     "a": "تقييم عادل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Justify your answer.",
+     "a": "برر إجابتك."
+    },
+    {
+     "e": "That's a fair point.",
+     "a": "دي نقطة عادلة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Observe three clips and note down the evidence before you score.",
+     "a": "لاحظ تلات مقاطع وسجل الأدلة قبل ما تحط درجة."
+    },
+    {
+     "e": "Justify every score with a specific action.",
+     "a": "برر كل درجة بفعل محدد."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقييم عملي من 3 لقطات",
+    "model": "Clip one: he wins the second ball, pressing 4. Clip two: he is late to cover, positioning 2. Clip three: he crosses accurately, technical 4. Overall: a reliable defender who needs positioning work. Recommendation: cover drills twice a week."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التقييم في دقيقتين",
+    "model": "In clip one he wins the second ball. In clip two he is late to cover. My recommendation is cover drills twice a week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «practical»؟",
+    "options": [
+     "عملي",
+     "مهمة",
+     "يلاحظ",
+     "يسجل"
+    ],
+    "answer": 0,
+    "why": "practical = عملي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مهمة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "practical",
+     "task",
+     "observe",
+     "note down"
+    ],
+    "answer": 1,
+    "why": "مهمة = task"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "the",
+     "you",
+     "note",
+     "down",
+     "three",
+     "clips",
+     "before",
+     "score.",
+     "Observe",
+     "evidence"
+    ],
+    "answer": "Observe three clips and note down the evidence before you score.",
+    "ar": "لاحظ تلات مقاطع وسجل الأدلة قبل ما تحط درجة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Observe three clips and note down the evidence before you score.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يلاحظ",
+     "يسجل",
+     "لاحظ تلات مقاطع وسجل الأدلة قبل ما تحط درجة.",
+     "برر إجابتك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: لاحظ تلات مقاطع وسجل الأدلة قبل ما تحط درجة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يلاحظ» — تقول إيه في الملعب؟",
+    "options": [
+     "practical",
+     "task",
+     "note down",
+     "observe"
+    ],
+    "answer": 3,
+    "why": "يلاحظ = observe"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "justify =؟",
+    "options": [
+     "يبرر",
+     "يخمن",
+     "يلغي"
+    ],
+    "answer": 0,
+    "why": "justify."
+   },
+   {
+    "q": "observe =؟",
+    "options": [
+     "يلاحظ",
+     "يلعب",
+     "يوقف"
+    ],
+    "answer": 0,
+    "why": "observe."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "practical",
+     "back": "عملي"
+    },
+    {
+     "front": "task",
+     "back": "مهمة"
+    },
+    {
+     "front": "observe",
+     "back": "يلاحظ"
+    },
+    {
+     "front": "note down",
+     "back": "يسجل"
+    },
+    {
+     "front": "justify",
+     "back": "يبرر"
+    },
+    {
+     "front": "fair",
+     "back": "عادل"
+    }
+   ],
+   "prev": [
+    "U5-2-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات: observe, note, justify.",
+   "bullets": [
+    "لاحظ · سجل · برر"
+   ],
+   "examples": [
+    {
+     "e": "Note down the evidence.",
+     "a": "سجل الأدلة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A fair assessment.",
+    "a": "تقييم عادل."
    }
   ]
  }
