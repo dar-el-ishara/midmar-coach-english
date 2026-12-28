@@ -392,7 +392,7 @@
     return '<h1>خط الصوت</h1>' +
       '<div class="card"><b>الحالة: صوت المتصفح (خطة بديلة).</b>' +
       '<div class="tiny">مفيش ملفات صوت متولّدة لحد الآن. الصوت اللي بتسمعه دلوقتي من المتصفح (speechSynthesis) — <b>مش تسجيل بشري</b>. لما الأصوات تتعتمد وتتولّد، التطبيق هيشغّل الملفات تلقائيًا ويرجع لصوت المتصفح بس لو الملف مش موجود.</div>' +
-      '<div class="kv"><span>نصوص في المانيفست</span><b>' + (window.AUDIO_MANIFEST_COUNT || "—") + '</b></div>' +
+      '<div class="kv"><span>نصوص في المانيفست</span><b>' + (AM.texts || 0) + '</b></div>' +
       '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + '</b></div></div>' +
       '<h2>الأدوار</h2><div class="card">' + roleRows + '</div>' +
       '<h2>الطبقات (تحميل تدريجي)</h2><div class="card">' +

@@ -18,11 +18,41 @@ const W = ctx.window, L = W.LESSONS || {}, G = W.GLOSSARY || [], S = W.SCENARIOS
 
 /* الأدوار: كل دور له صوت مستقل. */
 const ROLES = {
-  coach:   { ar: "شرح المدرب", voice: null, lang: "en-US", rate: 0.95, note: "جمل الشرح والأمثلة في الدروس" },
-  pitch:   { ar: "أوامر الملعب", voice: null, lang: "en-US", rate: 1.05, note: "أوامر وتطبيق كروي — نبرة أمر" },
-  player:  { ar: "لاعب صغير بيكلم المدرب", voice: null, lang: "en-US", rate: 1.0, note: "حوارات المواقف من اللاعب" },
-  pron:    { ar: "الكلمات والحروف (النطق)", voice: null, lang: "en-US", rate: 0.85, note: "كلمة أو حرف واحد — نطق واضح" },
-  arabic:  { ar: "الشرح بالعربي", voice: null, lang: "ar-EG", rate: 0.95, note: "الشرح المصري" }
+  coach: {
+    ar: "شرح المدرب", voice: "Charon", lang: "en-US", rate: 0.95,
+    note: "جمل الشرح والأمثلة في الدروس",
+    instructions: "American English. A friendly football coach explaining something simply to an adult beginner: warm, patient, clear, natural pace with a short pause between sentences."
+  },
+  pitch: {
+    ar: "أوامر الملعب", voice: "Orus", lang: "en-US", rate: 1.05,
+    note: "أوامر وتطبيق كروي — نبرة أمر",
+    instructions: "American English. A coach calling a short command across a football pitch: firm, confident, direct, crisp. No shouting, no sing-song."
+  },
+  player: {
+    ar: "لاعب صغير بيكلم المدرب", voice: "Leda", lang: "en-US", rate: 1.0,
+    note: "حوارات المواقف من اللاعب",
+    instructions: "American English. A young player, about twelve, talking to the coach: youthful, polite, curious, a little eager."
+  },
+  pron: {
+    ar: "الكلمات والحروف (النطق)", voice: "Erinome", lang: "en-US", rate: 0.85,
+    note: "كلمة أو حرف واحد — نطق واضح",
+    instructions: "American English. Precise pronunciation model for a beginner: clear and slightly slow. Do not add a vowel at the end of the word and do not swallow the last sound."
+  },
+  arabic: {
+    ar: "الشرح بالعربي", voice: "Sadachbia", lang: "ar-EG", rate: 0.95,
+    note: "الشرح المصري",
+    instructions: "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, unhurried, everyday words."
+  }
+};
+
+/* مزوّد الصوت المعتمد — الأصوات الخمسة اللي محمد اعتمدها ٢٨/١٢ */
+const PROVIDER = {
+  name: "Gemini TTS",
+  model: "gemini-tts",
+  approved: true,
+  approved_at: "2026-12-28",
+  approved_by: "محمد علي",
+  note: "الصوت مولّد بالذكاء الاصطناعي — مش تسجيل بشري."
 };
 
 const TIERS = {
@@ -34,43 +64,71 @@ const TIERS = {
 };
 
 const seen = new Map(); // key → entry
+const AR_RE = /[\u0600-\u06FF]/;
 function id(text, role) { return crypto.createHash("sha1").update(role + "|" + text).digest("hex").slice(0, 12); }
-function add(text, role, tier, where) {
+
+/* بند واحد بعد الفصل: اللغة بتحدد الدور (عربي → الدور العربي، إنجليزي → دور صاحبه) */
+function addOne(text, role, tier, where, hold) {
   const t = String(text || "").trim();
-  if (!t) return;
-  if (t.length < 2) return;
-  const key = id(t, role);
+  if (!t || t.length < 2) return;
+  const isAr = AR_RE.test(t);
+  const r = isAr ? "arabic" : (role === "arabic" ? "coach" : role);
+  const key = id(t, r);
   if (seen.has(key)) { seen.get(key).n++; return; }
-  seen.set(key, { id: key, role, tier, text: t, file: "audio/" + role + "/" + key + ".mp3", n: 1, where: where || "" });
+  const e = { id: key, role: r, tier, text: t, file: "audio/" + r + "/" + key + ".mp3", n: 1, where: where || "" };
+  if (hold) e.hold = hold;
+  seen.set(key, e);
 }
+
+/* سطر مخلوط (إنجليزي + عربي) بيتقسم لبندين عشان كل لغة تاخد صوتها */
+function add(text, role, tier, where, hold) {
+  const raw = String(text || "").trim();
+  if (!raw) return;
+  if (AR_RE.test(raw) && /[A-Za-z]{2,}/.test(raw)) {
+    const parts = raw.split(/\s+[—–]\s+|\s*[|=·]\s*/).map((x) => x.trim()).filter(Boolean);
+    if (parts.length > 1) { parts.forEach((p) => addOne(p, role, tier, where, hold)); return; }
+  }
+  addOne(raw, role, tier, where, hold);
+}
+
+/* الدروس الـ٣٠ اللي وكيل الاستماع شغال عليها — ممنوع نلمسها أو نولّد صوتها */
+const LISTENING = (function () {
+  const meta = (W.CURRICULUM && W.CURRICULUM.lessonsMeta) || {};
+  return Object.keys(meta).filter((k) => /^الاستماع[:：]/.test(String(meta[k].title_ar || "").trim()));
+})();
+const HOLD_LISTENING = "listening-30";
+const HOLD_GLOSSARY = "glossary";
+const isHoldListening = (lid) => LISTENING.indexOf(lid) !== -1;
 
 /* طبقة ١ و٢: الدروس */
 Object.keys(L).forEach((lid) => {
   const l = L[lid];
+  const hold = isHoldListening(lid) ? HOLD_LISTENING : null;
   (l.words || []).forEach((w) => {
-    add(w.en, "pron", 1, lid);
-    if (w.ex && w.ex.e) add(w.ex.e, "coach", 2, lid);
-    if (w.pitch) add(w.pitch, "pitch", 2, lid);
+    add(w.en, "pron", 1, lid, hold);
+    if (w.ex && w.ex.e) add(w.ex.e, "coach", 2, lid, hold);
+    if (w.pitch) add(w.pitch, "pitch", 2, lid, hold);
   });
-  (l.sounds || []).forEach((s) => { if (s.example && s.example.en) add(s.example.en, "pron", 1, lid); });
-  (l.rule && l.rule.examples || []).forEach((x) => add(x.e, "coach", 2, lid));
-  (l.life && l.life.items || []).forEach((x) => add(x.e, "coach", 2, lid));
-  (l.pitchUse && l.pitchUse.items || []).forEach((x) => add(x.e, "pitch", 2, lid));
-  (l.produce || []).forEach((p) => { if (p.model) add(p.model, "coach", 2, lid); });
-  (l.altExamples || []).forEach((x) => add(x.e, "coach", 2, lid));
-  (l.simpler && l.simpler.examples || []).forEach((x) => add(x.e, "coach", 2, lid));
+  (l.sounds || []).forEach((s) => { if (s.example && s.example.en) add(s.example.en, "pron", 1, lid, hold); });
+  (l.rule && l.rule.examples || []).forEach((x) => add(x.e, "coach", 2, lid, hold));
+  (l.life && l.life.items || []).forEach((x) => add(x.e, "coach", 2, lid, hold));
+  (l.pitchUse && l.pitchUse.items || []).forEach((x) => add(x.e, "pitch", 2, lid, hold));
+  (l.produce || []).forEach((p) => { if (p.model) add(p.model, "coach", 2, lid, hold); });
+  (l.altExamples || []).forEach((x) => add(x.e, "coach", 2, lid, hold));
+  (l.simpler && l.simpler.examples || []).forEach((x) => add(x.e, "coach", 2, lid, hold));
 });
 
 /* الشرح بالعربي (دور عربي مستقل) */
 Object.keys(L).forEach((lid) => {
   const l = L[lid];
-  if (l.goal) add(l.goal, "arabic", 2, lid);
-  (l.explain || []).forEach((x) => add(x, "arabic", 2, lid));
-  if (l.simpler && l.simpler.intro) add(l.simpler.intro, "arabic", 2, lid);
+  const hold = isHoldListening(lid) ? HOLD_LISTENING : null;
+  if (l.goal) add(l.goal, "arabic", 2, lid, hold);
+  (l.explain || []).forEach((x) => add(x, "arabic", 2, lid, hold));
+  if (l.simpler && l.simpler.intro) add(l.simpler.intro, "arabic", 2, lid, hold);
 });
 
 /* طبقة ٣: المعجم */
-G.forEach((g) => { if (g.en) add(g.en, "pron", 3, "glossary"); });
+G.forEach((g) => { if (g.en) add(g.en, "pron", 3, "glossary", HOLD_GLOSSARY); });
 
 /* طبقة ٤: المواقف — كل متحدث بدور صوتي */
 S.forEach((sc) => {
@@ -102,14 +160,17 @@ const chars = entries.reduce((a, e) => a + e.text.length, 0);
 /* تقدير الحجم: ~ ٦٠٠ بايت لكل حرف في mp3 أحادي ٤٨kbps (تقدير محافظ) */
 const estBytes = Math.round(chars * 600);
 
+const holdCounts = {};
+entries.forEach((e) => { const k = e.hold || "ready"; holdCounts[k] = (holdCounts[k] || 0) + 1; });
+const ready = entries.filter((e) => !e.hold);
 const manifest = {
   version: "1",
   generated_at: new Date().toISOString(),
-  note: "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. التوليد لسه ما اشتغلش — الملفات بتتولد بعد اعتماد الأصوات.",
-  provider: { name: null, model: null, approved: false, approved_at: null },
+  note: "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
+  provider: PROVIDER,
   roles: ROLES,
   tiers: TIERS,
-  counts: { entries: entries.length, byRole, byTier, chars, estimatedBytes: estBytes },
+  counts: { entries: entries.length, byRole, byTier, chars, estimatedBytes: estBytes, byHold: holdCounts, ready: ready.length },
   generated: 0,
   entries
 };
@@ -118,10 +179,18 @@ fs.writeFileSync(D("audio/manifest.json"), JSON.stringify(manifest, null, 1));
 
 /* خريطة خفيفة للتطبيق: بس الملفات اللي اتولدت فعلًا (فاضية دلوقتي) */
 const map = { version: "1", generated: 0, roles: ROLES, files: {} };
+map.texts = entries.length;
+map.chars = chars;
+map.estimatedBytes = estBytes;
+map.byRole = byRole;
+map.byTier = byTier;
 if (fs.existsSync(D("audio/generated.json"))) {
   try {
     const gen = JSON.parse(fs.readFileSync(D("audio/generated.json"), "utf8"));
-    Object.keys(gen.files || {}).forEach((k) => { map.files[k] = gen.files[k]; });
+    Object.keys(gen.files || {}).forEach((k) => {
+      const v = gen.files[k];
+      map.files[k] = typeof v === "string" ? v : (v && v.file) || null;
+    });
     map.generated = Object.keys(map.files).length;
   } catch (e) {}
 }
@@ -136,6 +205,26 @@ map.generated = Object.keys(byText).length;
 fs.writeFileSync(D("js/data/audio-map.js"),
   "/* خريطة الصوت — بتتولد من audio/manifest.json + الملفات المتولدة */\nwindow.AUDIOMAP = " + JSON.stringify(map) + ";\n");
 
+/* طابور التوليد: بنود جاهزة بس، مرتبة بالطبقة ثم الدور */
+const queue = ready
+  .slice()
+  .sort((a, b) => (a.tier - b.tier) || a.role.localeCompare(b.role) || (a.where || "").localeCompare(b.where || ""))
+  .map((e) => ({ id: e.id, role: e.role, voice: ROLES[e.role].voice, tier: e.tier, where: e.where, text: e.text, instructions: ROLES[e.role].instructions }));
+fs.writeFileSync(D("audio/queue.jsonl"), queue.map((q) => JSON.stringify(q)).join("\n") + "\n");
+/* عينة تجريبية: ٦ بنود من كل صوت */
+const pilot = [];
+Object.keys(ROLES).forEach((r) => {
+  const pool = queue.filter((q) => q.role === r).sort((a, b) => a.text.length - b.text.length);
+  if (!pool.length) return;
+  [0.05, 0.2, 0.45, 0.65, 0.85, 0.97].forEach((f) => {
+    const q = pool[Math.min(pool.length - 1, Math.round(f * (pool.length - 1)))];
+    if (q && pilot.indexOf(q) === -1) pilot.push(q);
+  });
+});
+fs.writeFileSync(D("audio/queue-pilot.jsonl"), pilot.map((q) => JSON.stringify(q)).join("\n") + "\n");
+
 console.log("صوت: " + entries.length + " نص · " + (estBytes / 1024 / 1024).toFixed(1) + " ميجا تقديري");
+console.log("جاهز للتوليد: " + ready.length + " · موقوف: " + JSON.stringify(holdCounts));
+console.log("دروس الاستماع الموقوفة: " + LISTENING.length);
 console.log("بالأدوار:", JSON.stringify(byRole));
 console.log("بالطبقات:", JSON.stringify(byTier));
