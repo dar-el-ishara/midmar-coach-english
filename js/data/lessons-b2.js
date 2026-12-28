@@ -1,4 +1,4 @@
-/* دروس b2 — 50 درسًا مكتوبًا */
+/* دروس b2 — 55 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -13979,6 +13979,1396 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "One clear recommendation.",
     "a": "توصية واحدة واضحة."
+   }
+  ]
+ },
+ "U5-6-L01": {
+  "id": "U5-6-L01",
+  "titleEn": "Vocabulary review 1500–2500",
+  "goal": "تراجع كلمات B2 الأساسية في مجالات شغلك.",
+  "minutes": 28,
+  "explain": [
+   "المجموعات: تكتيك متقدم · إدارة · بدني · طبي · عمل · أكاديمي.",
+   "لكل كلمة: معنى + مثال من سياقك.",
+   "المراجعة بالسياق بتثبت المصطلح."
+  ],
+  "words": [
+   {
+    "en": "compactness",
+    "ar": "التقارب",
+    "pron": "كومپاكتمس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Compactness wins second balls.",
+     "a": "التقارب بيكسب الكور التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "safeguarding",
+    "ar": "حماية",
+    "pron": "سيفجاردينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Safeguarding is mandatory.",
+     "a": "الحماية إلزامية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "xG",
+    "ar": "الأهداف المتوقعة",
+    "pron": "إكس جي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their xG was 1.8.",
+     "a": "أهدافهم المتوقعة 1.8"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "appraisal",
+    "ar": "تقييم أداء",
+    "pron": "أپريزَل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An annual appraisal.",
+     "a": "تقييم أداء سنوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "resilience",
+    "ar": "مرونة نفسية",
+    "pron": "ريزيليَنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Resilience is trainable.",
+     "a": "المرونة النفسية بتتدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prerequisite",
+    "ar": "شرط مسبق",
+    "pron": "پريـريكوِزيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A prerequisite for the course.",
+     "a": "شرط مسبق للدورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "accountability",
+    "ar": "مسؤولية",
+    "pron": "أكاونتبيليتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Accountability matters.",
+     "a": "المسؤولية مهمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progressive",
+    "ar": "متدرج/متقدم",
+    "pron": "پروجريسِڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Progressive passes.",
+     "a": "تمريرات متقدمة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Accountability matters.",
+     "a": "المسؤولية مهمة."
+    },
+    {
+     "e": "Resilience can be trained.",
+     "a": "المرونة النفسية بتتدرب."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Compactness and progressive passes decide the game.",
+     "a": "التقارب والتمريرات المتقدمة بيحددوا الماتش."
+    },
+    {
+     "e": "Our xG was 1.8 and our pressing was consistent.",
+     "a": "أهدافنا المتوقعة 1.8 وضغطنا كان ثابت."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 8 كلمات بجمل",
+    "model": "Compactness wins second balls. Safeguarding is mandatory. Their xG was 1.8. We have an annual appraisal. Resilience is trainable. A licence is a prerequisite. Accountability matters. We made fourteen progressive passes."
+   },
+   {
+    "type": "say",
+    "prompt": "قول 5 كلمات بجمل",
+    "model": "Compactness wins second balls. Resilience is trainable. Accountability matters."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «compactness»؟",
+    "options": [
+     "التقارب",
+     "حماية",
+     "الأهداف المتوقعة",
+     "تقييم أداء"
+    ],
+    "answer": 0,
+    "why": "compactness = التقارب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حماية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "compactness",
+     "safeguarding",
+     "xG",
+     "appraisal"
+    ],
+    "answer": 1,
+    "why": "حماية = safeguarding"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "the",
+     "game.",
+     "passes",
+     "decide",
+     "Compactness",
+     "progressive"
+    ],
+    "answer": "Compactness and progressive passes decide the game.",
+    "ar": "التقارب والتمريرات المتقدمة بيحددوا الماتش."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Compactness and progressive passes decide the game.» — إيه اللي بيطلبه؟",
+    "options": [
+     "الأهداف المتوقعة",
+     "تقييم أداء",
+     "التقارب والتمريرات المتقدمة بيحددوا الماتش.",
+     "المسؤولية مهمة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التقارب والتمريرات المتقدمة بيحددوا الماتش."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «الأهداف المتوقعة» — تقول إيه في الملعب؟",
+    "options": [
+     "compactness",
+     "safeguarding",
+     "appraisal",
+     "xG"
+    ],
+    "answer": 3,
+    "why": "الأهداف المتوقعة = xG"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "resilience =؟",
+    "options": [
+     "مرونة نفسية",
+     "قوة بدنية",
+     "سرعة"
+    ],
+    "answer": 0,
+    "why": "resilience."
+   },
+   {
+    "q": "prerequisite =؟",
+    "options": [
+     "شرط مسبق",
+     "نتيجة",
+     "هدف"
+    ],
+    "answer": 0,
+    "why": "prerequisite."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "compactness",
+     "back": "التقارب"
+    },
+    {
+     "front": "safeguarding",
+     "back": "حماية"
+    },
+    {
+     "front": "xG",
+     "back": "الأهداف المتوقعة"
+    },
+    {
+     "front": "appraisal",
+     "back": "تقييم أداء"
+    },
+    {
+     "front": "resilience",
+     "back": "مرونة نفسية"
+    },
+    {
+     "front": "prerequisite",
+     "back": "شرط مسبق"
+    },
+    {
+     "front": "accountability",
+     "back": "مسؤولية"
+    },
+    {
+     "front": "progressive",
+     "back": "متدرج/متقدم"
+    }
+   ],
+   "prev": [
+    "U5-5-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "4 كلمات: xG, appraisal, resilience, prerequisite.",
+   "bullets": [
+    "أهداف متوقعة · تقييم · مرونة · شرط"
+   ],
+   "examples": [
+    {
+     "e": "Their xG was 1.8.",
+     "a": "أهدافهم المتوقعة 1.8."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Accountability matters.",
+    "a": "المسؤولية مهمة."
+   }
+  ]
+ },
+ "U5-6-L02": {
+  "id": "U5-6-L02",
+  "titleEn": "Major grammar review",
+  "goal": "تراجع القواعد الكبرى: أزمنة، شرط، مجهول، ربط، تقارير.",
+  "minutes": 30,
+  "explain": [
+   "التراكيب: perfect tenses · conditionals · passive · reported speech · relative clauses.",
+   "الجمل: He said the session had been cancelled. The player who scored was substituted.",
+   "المراجعة الكبرى بتخلي كتابتك أكاديمية."
+  ],
+  "words": [
+   {
+    "en": "reported speech",
+    "ar": "الكلام المنقول",
+    "pron": "رِپورتِد سپيتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He said the session had been cancelled.",
+     "a": "قال إن الحصة اتلغت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "relative clause",
+    "ar": "جملة وصفية",
+    "pron": "ريليتِڤ كلوز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The player who scored was substituted.",
+     "a": "اللاعب اللي سجل اتبدل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "had been cancelled",
+    "ar": "كان اتلغى",
+    "pron": "هاد بين كانسِلد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He said it had been cancelled.",
+     "a": "قال إنه كان اتلغى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "conditional",
+    "ar": "شرطية",
+    "pron": "كونديشِنل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A second conditional.",
+     "a": "شرطية من النوع التاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "passive",
+    "ar": "مجهول",
+    "pron": "پاسيڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The report was written.",
+     "a": "التقرير اتكتب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clause",
+    "ar": "جملة/بند",
+    "pron": "كلوز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A main clause.",
+     "a": "جملة رئيسية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "المراجعة",
+   "body": "reported: He said (that) + past · relative: who/which/that · passive: be + V3 · conditional: if + past, would.",
+   "examples": [
+    {
+     "e": "The player who scored was substituted.",
+     "a": "اللاعب اللي سجل اتبدل."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He said he was tired.",
+     "a": "قال إنه كان تعبان."
+    },
+    {
+     "e": "The man who called was my coach.",
+     "a": "الراجل اللي كلم كان مدربي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He said the session had been cancelled and the plan was changed.",
+     "a": "قال إن الحصة كانت اتلغت والخطة اتغيرت."
+    },
+    {
+     "e": "The player who scored was substituted at half time.",
+     "a": "اللاعب اللي سجل اتبدل في نص الماتش."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل بخمسة تراكيب",
+    "model": "He said the session had been cancelled. The report was written by the analyst. The player who scored was substituted. If we had pressed higher, we would have won. The team that defends better wins titles."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الجمل بصوت عالي",
+    "model": "He said the session had been cancelled. The player who scored was substituted."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «reported speech»؟",
+    "options": [
+     "الكلام المنقول",
+     "جملة وصفية",
+     "كان اتلغى",
+     "شرطية"
+    ],
+    "answer": 0,
+    "why": "reported speech = الكلام المنقول"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «جملة وصفية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "reported speech",
+     "relative clause",
+     "had been cancelled",
+     "conditional"
+    ],
+    "answer": 1,
+    "why": "جملة وصفية = relative clause"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "the",
+     "had",
+     "and",
+     "the",
+     "was",
+     "said",
+     "been",
+     "plan",
+     "session",
+     "changed.",
+     "cancelled"
+    ],
+    "answer": "He said the session had been cancelled and the plan was changed.",
+    "ar": "قال إن الحصة كانت اتلغت والخطة اتغيرت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He said the session had been cancelled and the plan was changed.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كان اتلغى",
+     "شرطية",
+     "قال إن الحصة كانت اتلغت والخطة اتغيرت.",
+     "قال إنه كان تعبان."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قال إن الحصة كانت اتلغت والخطة اتغيرت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كان اتلغى» — تقول إيه في الملعب؟",
+    "options": [
+     "reported speech",
+     "relative clause",
+     "conditional",
+     "had been cancelled"
+    ],
+    "answer": 3,
+    "why": "كان اتلغى = had been cancelled"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "reported: He said he ___ tired.",
+    "options": [
+     "was",
+     "is",
+     "will be"
+    ],
+    "answer": 0,
+    "why": "reported → past."
+   },
+   {
+    "q": "relative: the player ___ scored",
+    "options": [
+     "who",
+     "which",
+     "whose"
+    ],
+    "answer": 0,
+    "why": "who للعاقل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "reported speech",
+     "back": "الكلام المنقول"
+    },
+    {
+     "front": "relative clause",
+     "back": "جملة وصفية"
+    },
+    {
+     "front": "had been cancelled",
+     "back": "كان اتلغى"
+    },
+    {
+     "front": "conditional",
+     "back": "شرطية"
+    },
+    {
+     "front": "passive",
+     "back": "مجهول"
+    },
+    {
+     "front": "clause",
+     "back": "جملة/بند"
+    }
+   ],
+   "prev": [
+    "U5-6-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 تراكيب: said, who, was written.",
+   "bullets": [
+    "قال · اللي · اتكتب"
+   ],
+   "examples": [
+    {
+     "e": "The report was written.",
+     "a": "التقرير اتكتب."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The player who scored was substituted.",
+    "a": "اللاعب اللي سجل اتبدل."
+   }
+  ]
+ },
+ "U5-6-L03": {
+  "id": "U5-6-L03",
+  "titleEn": "Reading: a chapter of a coaching book",
+  "goal": "تقرأ فصل من كتاب تدريبي إنجليزي.",
+  "minutes": 32,
+  "explain": [
+   "النص: Coaching is not about giving answers. It is about designing practices where players find them.",
+   "اقرأ وحدد: الفكرة · الدليل · التطبيق.",
+   "القراءة الطويلة بتبني مفردات أكاديمية."
+  ],
+  "words": [
+   {
+    "en": "chapter",
+    "ar": "فصل",
+    "pron": "تشاپتَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Chapter four.",
+     "a": "الفصل الرابع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "author",
+    "ar": "مؤلف",
+    "pron": "أوثَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The author argues…",
+     "a": "المؤلف يرى…"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "argue",
+    "ar": "يرى/يجادل",
+    "pron": "آرجيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The author argues that players learn by doing.",
+     "a": "المؤلف يرى إن اللاعيبة بتتعلم بالممارسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "principle",
+    "ar": "مبدأ",
+    "pron": "پرينسِپل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching principle.",
+     "a": "مبدأ تدريبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "apply",
+    "ar": "يطبق",
+    "pron": "أپلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "How do we apply this?",
+     "a": "نطبق ده إزاي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "implication",
+    "ar": "تطبيق/أثر",
+    "pron": "إمپليكيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The implications for training.",
+     "a": "الأثر على التدريب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The author argues one point.",
+     "a": "المؤلف بيركز على نقطة واحدة."
+    },
+    {
+     "e": "How do we apply this?",
+     "a": "نطبق ده إزاي؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The author argues that players learn by solving problems in practice.",
+     "a": "المؤلف يرى إن اللاعيبة بتتعلم بحل المشاكل في التمرين."
+    },
+    {
+     "e": "The implication is to design practices, not speeches.",
+     "a": "الأثر إننا نصمم تمارين مش خطب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "لخص الفصل في 5 جمل",
+    "model": "The chapter argues that coaching is about designing practices. Players learn by solving problems. The author gives two examples from youth football. The implication is fewer speeches and more game-related practice. I will apply this in two sessions this week."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص الفصل في 40 ثانية",
+    "model": "The chapter argues that players learn by solving problems. The implication is to design practices, not speeches."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «chapter»؟",
+    "options": [
+     "فصل",
+     "مؤلف",
+     "يرى/يجادل",
+     "مبدأ"
+    ],
+    "answer": 0,
+    "why": "chapter = فصل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مؤلف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "chapter",
+     "author",
+     "argue",
+     "principle"
+    ],
+    "answer": 1,
+    "why": "مؤلف = author"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "by",
+     "in",
+     "The",
+     "that",
+     "learn",
+     "author",
+     "argues",
+     "players",
+     "solving",
+     "problems",
+     "practice."
+    ],
+    "answer": "The author argues that players learn by solving problems in practice.",
+    "ar": "المؤلف يرى إن اللاعيبة بتتعلم بحل المشاكل في التمرين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The author argues that players learn by solving problems in practice.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يرى/يجادل",
+     "مبدأ",
+     "المؤلف يرى إن اللاعيبة بتتعلم بحل المشاكل في التمرين.",
+     "المؤلف بيركز على نقطة واحدة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المؤلف يرى إن اللاعيبة بتتعلم بحل المشاكل في التمرين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يرى/يجادل» — تقول إيه في الملعب؟",
+    "options": [
+     "chapter",
+     "author",
+     "principle",
+     "argue"
+    ],
+    "answer": 3,
+    "why": "يرى/يجادل = argue"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "implication =؟",
+    "options": [
+     "أثر/تطبيق",
+     "فصل",
+     "مؤلف"
+    ],
+    "answer": 0,
+    "why": "implication."
+   },
+   {
+    "q": "author =؟",
+    "options": [
+     "مؤلف",
+     "قارئ",
+     "ناشر"
+    ],
+    "answer": 0,
+    "why": "author."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "chapter",
+     "back": "فصل"
+    },
+    {
+     "front": "author",
+     "back": "مؤلف"
+    },
+    {
+     "front": "argue",
+     "back": "يرى/يجادل"
+    },
+    {
+     "front": "principle",
+     "back": "مبدأ"
+    },
+    {
+     "front": "apply",
+     "back": "يطبق"
+    },
+    {
+     "front": "implication",
+     "back": "تطبيق/أثر"
+    }
+   ],
+   "prev": [
+    "U5-6-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: chapter, author, apply.",
+   "bullets": [
+    "فصل · مؤلف · يطبق"
+   ],
+   "examples": [
+    {
+     "e": "How do we apply this?",
+     "a": "نطبق ده إزاي؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A coaching principle.",
+    "a": "مبدأ تدريبي."
+   }
+  ]
+ },
+ "U5-6-L04": {
+  "id": "U5-6-L04",
+  "titleEn": "Listening: a full coaching conference talk",
+  "goal": "تسمع محاضرة مؤتمر تدريبي كاملة.",
+  "minutes": 32,
+  "explain": [
+   "هتسمع: In the last five years, data has changed how we plan sessions.",
+   "دوّن: 3 أفكار، 2 أرقام، 1 توصية.",
+   "المؤتمرات لغة أكاديمية سريعة."
+  ],
+  "words": [
+   {
+    "en": "conference",
+    "ar": "مؤتمر",
+    "pron": "كونفرنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching conference.",
+     "a": "مؤتمر تدريبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "talk",
+    "ar": "محاضرة",
+    "pron": "توك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A forty-minute talk.",
+     "a": "محاضرة أربعين دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "speaker",
+    "ar": "المتحدث",
+    "pron": "سپيكَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The speaker showed data.",
+     "a": "المتحدث عرض بيانات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "data",
+    "ar": "بيانات",
+    "pron": "داتا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Data changed our planning.",
+     "a": "البيانات غيرت تخطيطنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trend",
+    "ar": "اتجاه",
+    "pron": "تريند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A clear trend.",
+     "a": "اتجاه واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "takeaway",
+    "ar": "الخلاصة العملية",
+    "pron": "تيكـواي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One takeaway: plan less, practise more.",
+     "a": "خلاصة واحدة: خطط أقل، اتمرن أكتر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What's the takeaway?",
+     "a": "إيه الخلاصة؟"
+    },
+    {
+     "e": "There is a clear trend.",
+     "a": "في اتجاه واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The speaker said data has changed how we plan sessions.",
+     "a": "المتحدث قال إن البيانات غيرت طريقة تخطيطنا للحصص."
+    },
+    {
+     "e": "The main takeaway was: plan less, practise more.",
+     "a": "الخلاصة الأساسية: خطط أقل، اتمرن أكتر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من المحاضرة",
+    "model": "The speaker said data has changed session planning. He showed two trends: more game-related practice and fewer isolated drills. Two numbers: 70 percent of time in games, 30 percent in drills. The main takeaway is: plan less, practise more."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص المحاضرة في 40 ثانية",
+    "model": "The speaker said data has changed planning. The main takeaway is plan less and practise more."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «conference»؟",
+    "options": [
+     "مؤتمر",
+     "محاضرة",
+     "المتحدث",
+     "بيانات"
+    ],
+    "answer": 0,
+    "why": "conference = مؤتمر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «محاضرة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "conference",
+     "talk",
+     "speaker",
+     "data"
+    ],
+    "answer": 1,
+    "why": "محاضرة = talk"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "The",
+     "has",
+     "how",
+     "said",
+     "data",
+     "plan",
+     "speaker",
+     "changed",
+     "sessions."
+    ],
+    "answer": "The speaker said data has changed how we plan sessions.",
+    "ar": "المتحدث قال إن البيانات غيرت طريقة تخطيطنا للحصص."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The speaker said data has changed how we plan sessions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "المتحدث",
+     "بيانات",
+     "المتحدث قال إن البيانات غيرت طريقة تخطيطنا للحصص.",
+     "إيه الخلاصة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المتحدث قال إن البيانات غيرت طريقة تخطيطنا للحصص."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «المتحدث» — تقول إيه في الملعب؟",
+    "options": [
+     "conference",
+     "talk",
+     "data",
+     "speaker"
+    ],
+    "answer": 3,
+    "why": "المتحدث = speaker"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "takeaway =؟",
+    "options": [
+     "الخلاصة العملية",
+     "المحاضرة",
+     "البيانات"
+    ],
+    "answer": 0,
+    "why": "takeaway."
+   },
+   {
+    "q": "trend =؟",
+    "options": [
+     "اتجاه",
+     "رقم",
+     "محاضرة"
+    ],
+    "answer": 0,
+    "why": "trend."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "conference",
+     "back": "مؤتمر"
+    },
+    {
+     "front": "talk",
+     "back": "محاضرة"
+    },
+    {
+     "front": "speaker",
+     "back": "المتحدث"
+    },
+    {
+     "front": "data",
+     "back": "بيانات"
+    },
+    {
+     "front": "trend",
+     "back": "اتجاه"
+    },
+    {
+     "front": "takeaway",
+     "back": "الخلاصة العملية"
+    }
+   ],
+   "prev": [
+    "U5-6-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: talk, data, takeaway.",
+   "bullets": [
+    "محاضرة · بيانات · خلاصة"
+   ],
+   "examples": [
+    {
+     "e": "What's the takeaway?",
+     "a": "إيه الخلاصة؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A clear trend.",
+    "a": "اتجاه واضح."
+   }
+  ]
+ },
+ "U5-6-L05": {
+  "id": "U5-6-L05",
+  "titleEn": "Speaking: a full job interview",
+  "goal": "تعمل مقابلة عمل كاملة بالإنجليزي.",
+  "minutes": 32,
+  "explain": [
+   "الأسئلة: tell me about yourself · why us · your experience · a difficult situation · your goals.",
+   "الاستراتيجية: 3 جمل لكل إجابة + مثال.",
+   "المقابلة الكاملة بتحتاج تدريب."
+  ],
+  "words": [
+   {
+    "en": "tell me about yourself",
+    "ar": "احكيلي عن نفسك",
+    "pron": "تيل مي أباونت يورسيلف",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Tell me about yourself.",
+     "a": "احكيلي عن نفسك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "why us",
+    "ar": "ليه إحنا؟",
+    "pron": "واي أس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Why do you want to join us?",
+     "a": "ليه عايز تنضم لينا؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "difficult situation",
+    "ar": "موقف صعب",
+    "pron": "ديفيكَلت سيتشويشِن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Describe a difficult situation.",
+     "a": "اوصف موقف صعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "pron": "جول",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "My goal is to work abroad.",
+     "a": "هدفي أشتغل بره"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينث",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "My strength is planning.",
+     "a": "قوتي التخطيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "available",
+    "ar": "متاح",
+    "pron": "أڤيلبل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I am available from July.",
+     "a": "متاح من يوليو"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My goal is clear.",
+     "a": "هدفي واضح."
+    },
+    {
+     "e": "I am available from July.",
+     "a": "متاح من يوليو."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Tell me about yourself: I am a youth coach with five years of experience.",
+     "a": "احكيلي عن نفسك: أنا مدرب ناشئين بخمس سنين خبرة."
+    },
+    {
+     "e": "A difficult situation was a cancelled pitch; I moved the session indoors.",
+     "a": "موقف صعب كان ملعب ملغي؛ نقلت الحصة لجوه."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب إجابات مقابلة كاملة (6 جمل)",
+    "model": "I am a youth coach with five years of experience. I coached under-14 and under-16 teams. My strength is session planning and analysis. A difficult situation was a cancelled pitch, and I moved the session indoors. My goal is to work in a professional academy. I am available from July."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل المقابلة بصوت عالي",
+    "model": "I am a youth coach with five years of experience. My strength is session planning. My goal is to work in a professional academy."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «tell me about yourself»؟",
+    "options": [
+     "احكيلي عن نفسك",
+     "ليه إحنا؟",
+     "موقف صعب",
+     "هدف"
+    ],
+    "answer": 0,
+    "why": "tell me about yourself = احكيلي عن نفسك"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ليه إحنا؟» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "tell me about yourself",
+     "why us",
+     "difficult situation",
+     "goal"
+    ],
+    "answer": 1,
+    "why": "ليه إحنا؟ = why us"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "me",
+     "am",
+     "of",
+     "Tell",
+     "with",
+     "five",
+     "about",
+     "youth",
+     "coach",
+     "years",
+     "yourself:",
+     "experience."
+    ],
+    "answer": "Tell me about yourself: I am a youth coach with five years of experience.",
+    "ar": "احكيلي عن نفسك: أنا مدرب ناشئين بخمس سنين خبرة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Tell me about yourself: I am a youth coach with five years of experience.» — إيه اللي بيطلبه؟",
+    "options": [
+     "موقف صعب",
+     "هدف",
+     "احكيلي عن نفسك: أنا مدرب ناشئين بخمس سنين خبرة.",
+     "هدفي واضح."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: احكيلي عن نفسك: أنا مدرب ناشئين بخمس سنين خبرة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «موقف صعب» — تقول إيه في الملعب؟",
+    "options": [
+     "tell me about yourself",
+     "why us",
+     "goal",
+     "difficult situation"
+    ],
+    "answer": 3,
+    "why": "موقف صعب = difficult situation"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«موقف صعب» =؟",
+    "options": [
+     "difficult situation",
+     "easy task",
+     "long day"
+    ],
+    "answer": 0,
+    "why": "difficult situation."
+   },
+   {
+    "q": "available =؟",
+    "options": [
+     "متاح",
+     "مشغول",
+     "مسافر"
+    ],
+    "answer": 0,
+    "why": "available."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "tell me about yourself",
+     "back": "احكيلي عن نفسك"
+    },
+    {
+     "front": "why us",
+     "back": "ليه إحنا؟"
+    },
+    {
+     "front": "difficult situation",
+     "back": "موقف صعب"
+    },
+    {
+     "front": "goal",
+     "back": "هدف"
+    },
+    {
+     "front": "strength",
+     "back": "قوة"
+    },
+    {
+     "front": "available",
+     "back": "متاح"
+    }
+   ],
+   "prev": [
+    "U5-6-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أسئلة: yourself, why us, goals.",
+   "bullets": [
+    "نفسك · ليه إحنا · أهداف"
+   ],
+   "examples": [
+    {
+     "e": "Tell me about yourself.",
+     "a": "احكيلي عن نفسك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "My goal is to work abroad.",
+    "a": "هدفي أشتغل بره."
    }
   ]
  }
