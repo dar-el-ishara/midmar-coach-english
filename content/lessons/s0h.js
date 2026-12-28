@@ -84,7 +84,7 @@ module.exports = [
       E({ en: "okay", ar: "تمام", pron: "أوكي", pos: "تعبير", ex: { e: "Okay, coach.", a: "تمام يا كوتش." }, pitch: "Okay, one more time." }),
       E({ en: "minute", ar: "دقيقة", pron: "مينِت", pos: "اسم", ex: { e: "One minute.", a: "دقيقة واحدة." }, pitch: "One minute rest." }),
       E({ en: "position", ar: "مركز/وضع", pron: "پوزيشِن", pos: "اسم", ex: { e: "Good position.", a: "وضع كويس." }, pitch: "Stay in your position." }),
-      E({ en: "tired", ar: "تعبان", pron: "تايرد", pos: "صفة", ex: { e: "I am not tired.", a: "أنا مش تعبان." }, pitch: "If you are tired, tell me." })],
+      E({ en: "drink", ar: "يشرب", pron: "درينك", pos: "فعل", ex: { e: "Drink some water.", a: "اشرب مية." }, pitch: "Drink water after the drill." })],
     life: { title: "في الحياة اليومية", items: [{ e: "Are you tired?", a: "إنت تعبان؟" }, { e: "One minute, please.", a: "دقيقة لو سمحت." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "Stay in your position.", a: "خليك في مركزك." }, { e: "Okay, one more time.", a: "تمام، مرة كمان." }] },
     produce: [{ type: "say", prompt: "مثّل محادثة: مدرب يسأل لاعب إذا كان تعبان", model: "Are you tired? Yes, coach. Okay, one minute rest." }, { type: "write", prompt: "اكتب «خليك في مركزك»", model: "Stay in your position." }],

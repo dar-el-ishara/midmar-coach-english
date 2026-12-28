@@ -1,6 +1,8 @@
 /* S0 · U0-1 · L01–L05: الحروف والأصوات */
 const H = require("./_helpers");
 
+/* أسماء مفردة في الطبيعة بتاخد the مش a/an (the sun). */
+const UNIQUE_NOUNS = { sun: 1, sky: 1, moon: 1 };
 function letterLesson(o) {
   const ws = H.letterWords(o.subset), ss = H.letterSounds(o.subset);
   const first = H.byLetter[o.subset[0]], second = H.byLetter[o.subset[1]], third = H.byLetter[o.subset[2]];
@@ -9,7 +11,7 @@ function letterLesson(o) {
       [second.name_ar, third.name_ar, H.byLetter[o.subset[3]].name_ar], "اسم الحرف غير صوته. " + first.L + " اسمه «" + first.name_ar + "»."),
     H.mcqDim("word", "أنهي كلمة بتبدأ بصوت حرف " + second.L + "؟", second.word,
       [first.word, third.word, H.byLetter[o.subset[4]].word], "صوت " + second.L + " هو " + second.sound_ar + "، و" + second.word + " بتبدأ بالصوت ده."),
-    H.order("رتّب الجملة", "This is " + (/^[aeiou]/i.test(first.word) ? "an " : "a ") + first.word, "دي " + first.word_ar, ["is", "This", (/^[aeiou]/i.test(first.word) ? "an" : "a"), first.word].sort((a, b) => a.length - b.length)),
+    H.order("رتّب الجملة", "This is " + (UNIQUE_NOUNS[first.word] ? "the " : (/^[aeiou]/i.test(first.word) ? "an " : "a ")) + first.word, "دي " + first.word_ar, ["is", "This", (UNIQUE_NOUNS[first.word] ? "the" : (/^[aeiou]/i.test(first.word) ? "an" : "a")), first.word].sort((a, b) => a.length - b.length)),
     H.mcqDim("conversation", "المدرب قال: " + second.word.toUpperCase().split("").join("-") + ". إيه الكلمة؟", second.word,
       [first.word, third.word, H.byLetter[o.subset[4]].word], "التهجئة بتتقال حرف حرف: " + second.word + " = " + second.word.toUpperCase().split("").join("-") + "."),
     H.mcqDim("pitch", "عايز تقول للاعب «" + third.word_ar + "» — تقول إيه؟", third.word,
@@ -64,7 +66,7 @@ module.exports = [
     goal: "تكمّل الحروف من G لـ L بنفس الطريقة: الاسم، الصوت، وكلمة لكل حرف.",
     explain: [
       "نفس طريقة الدرس اللي قبله. الحرف ليه اسم وصوت، والكلمة بتثبّت الصوت.",
-      "خد بالك من G: ليها صوتين — «ج» قبل e/i (زي giant)، و«ج مصرية» قبل a/o/u (زي goal). في الملعب هتسمع goal أكتر.",
+      "خد بالك من G: ليها صوتين — /dʒ/ قبل e/i (زي giant)، و/g/ قبل a/o/u (زي goal). «الجيم المصرية» = /g/، فمتسمهاش «ج». في الملعب هتسمع goal أكتر.",
       "K ساعات بتبقى ساكتة في أول الكلمة قبل n: know بتتقال «نو» مش «كنو».",
       "I اسمه «آي» لكن صوته جوه الكلمة «إ» زي in."
     ],
@@ -79,10 +81,10 @@ module.exports = [
     produce: [
       { type: "say", prompt: "قول الحروف: G H I J K L", model: "G, H, I, J, K, L" },
       { type: "write", prompt: "اكتب كلمة «هدف» بالإنجليزي", model: "goal" },
-      { type: "say", prompt: "قول كلمتين بحرف L", model: "line, ladder" }
+      { type: "say", prompt: "قول كلمتين بحرف L", model: "line, lip" }
     ],
     quiz: [
-      { q: "G في كلمة goal بتتنطق إزاي؟", options: ["ج مصرية (g)", "ج عادية", "ساكتة"], answer: 0, why: "قبل a/o/u صوت G بيبقى «ج» مصرية زي goal." },
+      { q: "G في كلمة goal بتتنطق إزاي؟", options: ["/g/ زي goal", "/dʒ/ زي giant", "ساكتة"], answer: 0, why: "قبل a/o/u صوت G بيبقى /g/ زي goal." },
       { q: "كلمة line معناها؟", options: ["خط", "مرمى", "شبكة"], answer: 0, why: "line = خط." },
       { q: "K في كلمة know؟", options: ["ساكتة، بتتقال «نو»", "بتتنطق ك", "بتتنطق ج"], answer: 0, why: "K قبل n في أول الكلمة بتسكت." }
     ],

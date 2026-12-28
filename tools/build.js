@@ -40,7 +40,12 @@ const EXIT_TESTS = {
 };
 
 function buildCurriculum() {
-  const rows = parseCSV(fs.readFileSync("/downloads/prerequisites-12329d4e.csv", "utf8"));
+  /* الخريطة المصدر بقت جوّه الريبو (content/datasets/prerequisites.csv) بدل مسار خارجي،
+     عشان البناء يشتغل من أي نسخة clone. الملف ده اتولّد من js/data/curriculum.js نفسه
+     والبناء طلع مطابق حرفيًا للخريطة اللي كانت موجودة. */
+  const csvPath = [D("content/datasets/prerequisites.csv"), "/downloads/prerequisites-12329d4e.csv"].find((p) => fs.existsSync(p));
+  if (!csvPath) throw new Error("مفيش ملف الخريطة content/datasets/prerequisites.csv");
+  const rows = parseCSV(fs.readFileSync(csvPath, "utf8"));
   const stageOrder = ["S0", "S1", "S2", "S3", "S4", "S5"];
   const stages = stageOrder.map((id) => {
     const rs = rows.filter((r) => r.stage === id);

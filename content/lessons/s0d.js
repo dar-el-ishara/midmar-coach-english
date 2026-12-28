@@ -6,6 +6,8 @@ const colourWords = W.colors.map((c) => E({ en: c.en, ar: c.ar, pron: c.pron, po
   .concat([E({ en: "circle", ar: "دايرة", pron: "سيركل", pos: "اسم", ex: { e: "Make a circle.", a: "اعملوا دايرة." }, pitch: "Stand in a circle." }),
     E({ en: "square", ar: "مربع", pron: "سكوير", pos: "اسم", ex: { e: "Draw a square.", a: "ارسم مربع." }, pitch: "Play in a square." }),
     E({ en: "line", ar: "خط", pron: "لاين", pos: "اسم", ex: { e: "Make a line.", a: "اعملوا خط." }, pitch: "Two lines, please." }),
+    E({ en: "triangle", ar: "مثلث", pron: "ترايانجل", pos: "اسم", ex: { e: "Make a triangle.", a: "اعملوا مثلث." }, pitch: "Set the cones in a triangle." }),
+    E({ en: "triangle", ar: "مثلث", pron: "ترايانجل", pos: "اسم", ex: { e: "Make a triangle.", a: "اعملوا مثلث." }, pitch: "Set the cones in a triangle." }),
     E({ en: "shape", ar: "شكل", pron: "شيپ", pos: "اسم", ex: { e: "What shape is this?", a: "ده شكل إيه؟" }, pitch: "Make the shape with cones." })]);
 const five = H.cmdWords(["Stand", "Run", "Stop", "Look", "Listen"]);
 
@@ -14,11 +16,11 @@ module.exports = [
     goal: "تعدّ من صفر لـ20 بالإنجليزي وتستخدم الأرقام في تمرين حقيقي.",
     explain: ["الأرقام من 0 لـ12 لازم تتحفظ حفظ: zero, one, two … twelve. من 13 لـ19 بتبقى -teen، و20 = twenty.",
       "في التمرين مش هتعد لـ20 بس — هتقول: ten reps، two laps، three sets.",
-      "خد بالك من thirteen (13) وthirty (30): الفرق في النبرة والنهاية."],
+      "خد بالك من thirteen (13) — النبرة على الآخر (thir-TEEN). والـ30 (thirty) نبرتها على الأول (THIR-ty)، وهتيجي في درس الأرقام 20–100."],
     words: nums020,
     life: { title: "في الحياة اليومية", items: [{ e: "Two coffees, please.", a: "اتنين قهوة لو سمحت." }, { e: "I have three kids.", a: "عندي تلات عيال." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "Ten reps.", a: "عشر تكرارات." }, { e: "Two laps, please.", a: "لفتين لو سمحت." }] },
-    produce: [{ type: "say", prompt: "عدّ من 0 لـ20 بصوت عالي", model: "zero one two three four five six seven eight nine ten eleven twelve" }, { type: "write", prompt: "اكتب رقم 15 بالحروف", model: "fifteen" }],
+    produce: [{ type: "say", prompt: "عدّ من 0 لـ20 بصوت عالي", model: "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty" }, { type: "write", prompt: "اكتب رقم 15 بالحروف", model: "fifteen" }],
     quiz: [{ q: "15 بالحروف؟", options: ["fifteen", "fifty", "five-ten"], answer: 0, why: "15 = fifteen، و50 = fifty." },
       { q: "two laps معناها؟", options: ["لفتين", "عشر تكرارات", "تلات مجموعات"], answer: 0, why: "laps = لفات." },
       { q: "20 =؟", options: ["twenty", "twelve", "twelve-teen"], answer: 0, why: "20 = twenty." }],
@@ -34,7 +36,7 @@ module.exports = [
     rule: { title: "الصفة قبل الاسم", body: "في الإنجليزي الصفة قبل الاسم: red cone (مش cone red) · blue bib.", examples: [{ e: "the red cones", a: "المخاريط الحمرا" }, { e: "a blue bib", a: "فيست أزرق" }] },
     life: { title: "في الحياة اليومية", items: [{ e: "The white shirt is mine.", a: "القميص الأبيض بتاعي." }, { e: "I like the green one.", a: "عاجبني الأخضر." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "Stand in a circle.", a: "قفوا في دايرة." }, { e: "Use the red cones.", a: "استخدم المخاريط الحمرا." }] },
-    produce: [{ type: "say", prompt: "قول 4 ألوان و4 أشكال", model: "red, blue, green, yellow, circle, square, line, cone" }, { type: "write", prompt: "اكتب: فيست أزرق", model: "a blue bib" }],
+    produce: [{ type: "say", prompt: "قول 4 ألوان و4 أشكال", model: "red, blue, green, yellow, circle, square, line, triangle" }, { type: "write", prompt: "اكتب: فيست أزرق", model: "a blue bib" }],
     quiz: [{ q: "الصفة مكانها فين؟", options: ["قبل الاسم", "بعد الاسم", "في آخر الجملة"], answer: 0, why: "red cone مش cone red." },
       { q: "circle معناها؟", options: ["دايرة", "مربع", "خط"], answer: 0, why: "circle = دايرة." },
       { q: "«فيست أزرق» =؟", options: ["a blue bib", "a bib blue", "blue a bib"], answer: 0, why: "الصفة قبل الاسم." }],

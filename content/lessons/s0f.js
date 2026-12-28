@@ -9,7 +9,7 @@ module.exports = [
       "الفرق مش في الأدب بس — الفرق في الموقف. please في الملعب بتضيّع وقت."],
     words: [E({ en: "please", ar: "لو سمحت", pron: "پليز", pos: "تعبير", ex: { e: "Please sit down.", a: "اقعد لو سمحت." }, pitch: "Please wait here." }),
       E({ en: "thank you", ar: "شكرًا", pron: "ثانك يو", pos: "تعبير", ex: { e: "Thank you very much.", a: "شكرًا جزيلًا." }, pitch: "Thank you, good session." }),
-      E({ en: "excuse me", ar: "عن إذنك / لو سمحت", pron: "إكسكيوز مي", pos: "تعبير", ex: { e: "Excuse me, where is the office?", a: "لو سمحت، فين المكتب؟" }, pitch: "Excuse me, coach?" }),
+      E({ en: "excuse me", ar: "عن إذنك", pron: "إكسكيوز مي", pos: "تعبير", ex: { e: "Excuse me, where is the office?", a: "لو سمحت، فين المكتب؟" }, pitch: "Excuse me, coach?" }),
       E({ en: "can you", ar: "تقدر / ممكن", pron: "كان يو", pos: "تعبير", ex: { e: "Can you help me?", a: "تقدر تساعدني؟" }, pitch: "Can you take the cones?" })],
     rule: { title: "أمر + please", body: "please بتيجي في آخر الجملة أو أولها. و«Can you…?» ألطف من الأمر المباشر.", examples: [{ e: "Please sit down.", a: "اقعد لو سمحت." }, { e: "Can you help me, please?", a: "ممكن تساعدني لو سمحت؟" }] },
     life: { title: "في الحياة اليومية", items: [{ e: "Excuse me, where is the office?", a: "لو سمحت، فين المكتب؟" }, { e: "Can you help me, please?", a: "ممكن تساعدني لو سمحت؟" }] },

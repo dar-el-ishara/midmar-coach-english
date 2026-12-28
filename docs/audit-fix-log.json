@@ -1,0 +1,601 @@
+{
+ "appliedAt": "2026-12-28T08:51:57.848Z",
+ "total": 58,
+ "summary": {
+  "applied": 21,
+  "already": 37
+ },
+ "files": [
+  "content/lessons/s0b.js",
+  "content/lessons/s0g.js",
+  "content/lessons/s1b.js",
+  "content/lessons/s1c.js",
+  "content/lessons/s1d.js",
+  "content/lessons/s1e.js",
+  "content/lessons/s1f.js",
+  "content/lessons/s1g.js",
+  "content/lessons/s1h.js"
+ ],
+ "entries": [
+  {
+   "err": "S01-038",
+   "lesson": "U0-1-L09",
+   "file": "content/lessons/s0b.js",
+   "why": "أسماء الحروف غلط: C = «سي» مش «ك»، وE = «إي».",
+   "status": "applied",
+   "line": 89,
+   "find": "altExamples: [{ e: \"Spell the word: c-o-n-e.\", a: \"تهجى الكلمة: ك-و-ن-إ.\" }]",
+   "replace": "altExamples: [{ e: \"Spell the word: c-o-n-e.\", a: \"تهجى الكلمة: سي-أو-إن-إي.\" }]"
+  },
+  {
+   "err": "S01-039",
+   "lesson": "U0-4-L01",
+   "file": "content/lessons/s0g.js",
+   "why": "محتاجين نكتب ترجمة الجملة نفسها لكل كلمة بدل ما المولّد يخمّنها.",
+   "status": "applied",
+   "line": 3,
+   "find": "const mk = (rows, pos, dom) => rows.map(([en, ar, pron, pitch]) => E({ en, ar, pron, pos: pos || \"اسم\", ex: { e: pitch || (\"This is \" + en + \".\"), a: ar }, pitch: pitch || \"\" }));",
+   "replace": "const mk = (rows, pos, dom) => rows.map(([en, ar, pron, pitch, pitchAr]) => E({ en, ar, pron, pos: pos || \"اسم\", ex: { e: pitch || (\"This is \" + en + \".\"), a: pitchAr || ar }, pitch: pitch || \"\" }));"
+  },
+  {
+   "err": "S01-040",
+   "lesson": "U0-4-L01",
+   "file": "content/lessons/s0g.js",
+   "why": "«This is an agility» جملة غلط (agility غير معدودة) — بقى ليها جملة حقيقية هي وثلاث كلمات مجاورة.",
+   "status": "applied",
+   "line": 8,
+   "find": "[\"speed\", \"سرعة\", \"سپيد\"], [\"agility\", \"رشاقة\", \"أجيلتي\"], [\"technique\", \"مهارة/تكنيك\", \"تكنيك\"], [\"tactics\", \"تكتيك\", \"تكتيكس\"],",
+   "replace": "[\"speed\", \"سرعة\", \"سپيد\", \"Speed wins duels.\", \"السرعة بتكسب الالتحامات\"], [\"agility\", \"رشاقة\", \"أجيلتي\", \"Agility training is twice a week.\", \"تدريب الرشاقة مرتين في الأسبوع\"], [\"technique\", \"مهارة/تكنيك\", \"تكنيك\", \"Technique comes before speed.\", \"المهارة قبل السرعة\"], [\"tactics\", \"تكتيك\", \"تكتيكس\", \"We work on tactics every week.\", \"بنشتغل على التكتيك كل أسبوع\"],"
+  },
+  {
+   "err": "S01-041",
+   "lesson": "U1-2-L01",
+   "file": "content/lessons/s1b.js",
+   "why": "«الالتحام» فيها ألف زايدة في الترجمة وفي المثال.",
+   "status": "applied",
+   "line": 71,
+   "find": "[\"win the duel\", \"اكسب الالتحام\", \"وين ذَ ديوَل\", \"Win your duels!\", \"اكسبوا الالتحامات!\"]",
+   "replace": "[\"win the duel\", \"اكسب التحام\", \"وين ذَ ديوَل\", \"Win your duels!\", \"اكسبوا التحامات\"]"
+  },
+  {
+   "err": "S01-042",
+   "lesson": "U1-2-L01",
+   "file": "content/lessons/s1b.js",
+   "why": "باقي التطبيق بيقول «الكورة» — وحّدنا التسجيل في نفس الدرس.",
+   "status": "applied",
+   "line": 69,
+   "find": "[\"second ball\", \"الكرة الثانية\", \"سيكند بول\"",
+   "replace": "[\"second ball\", \"الكورة التانية\", \"سيكند بول\""
+  },
+  {
+   "err": "S01-043",
+   "lesson": "U1-2-L08",
+   "file": "content/lessons/s1c.js",
+   "why": "train = قطر هنا و«يتدرب» في U1-3-L05 — المعنيين لازم يبانوا.",
+   "status": "applied",
+   "line": 62,
+   "find": "[\"train\", \"قطر\", \"ترين\", \"The train is late.\", \"القطر متأخر\"]",
+   "replace": "[\"train\", \"قطر (اسم) / يتدرّب (فعل)\", \"ترين\", \"The train is late.\", \"القطر متأخر\"]"
+  },
+  {
+   "err": "S01-044",
+   "lesson": "U1-3-L01",
+   "file": "content/lessons/s1d.js",
+   "why": "«بالظبط» لوحدها مش معنى o'clock.",
+   "status": "applied",
+   "line": 11,
+   "find": "[\"o'clock\", \"بالظبط\", \"أوكلوك\"",
+   "replace": "[\"o'clock\", \"الساعة كاملة (بالظبط على الساعة)\", \"أوكلوك\""
+  },
+  {
+   "err": "S01-045",
+   "lesson": "U1-3-L01",
+   "file": "content/lessons/s1d.js",
+   "why": "half في U0-3-L01 = نص الملعب/شوط — لازم المعنيين يفضلوا مربوطين.",
+   "status": "applied",
+   "line": 14,
+   "find": "[\"half\", \"نص\", \"هاف\", \"Half an hour.\", \"نص ساعة\"]",
+   "replace": "[\"half\", \"نص (وفي الملعب: نص الملعب / الشوط)\", \"هاف\", \"Half an hour.\", \"نص ساعة\"]"
+  },
+  {
+   "err": "S01-046",
+   "lesson": "U1-3-L04",
+   "file": "content/lessons/s1d.js",
+   "why": "أمثلة «This is Sunday / This is every / This is tomorrow» غلط — بقى لكل كلمة جملة حقيقية بترجمتها الكاملة.",
+   "status": "applied",
+   "line": 64,
+   "find": "    words: mk([[\"Sunday\", \"الأحد\", \"سندي\"], [\"Monday\", \"الاتنين\", \"مندي\"], [\"Tuesday\", \"التلات\", \"تيوزدي\"], [\"Wednesday\", \"الأربع\", \"وينزدي\"],\n      [\"Thursday\", \"الخميس\", \"ثيرزدي\"], [\"Friday\", \"الجمعة\", \"فرايدي\"], [\"Saturday\", \"السبت\", \"ساتردي\"], [\"week\", \"أسبوع\", \"ويك\"],\n      [\"today\", \"النهاردة\", \"تودي\"], [\"tomorrow\", \"بكرة\", \"تومورو\"], [\"every\", \"كل\", \"إڤري\"], [\"schedule\", \"جدول\", \"سكيدجول\"],\n      [\"training day\", \"يوم تدريب\", \"ترينينج داي\"], [\"rest day\", \"يوم راحة\", \"رست داي\"]], \"اسم\"),",
+   "replace": "    words: mk([[\"Sunday\", \"الأحد\", \"سندي\", \"Today is Sunday.\", \"النهاردة الأحد\"], [\"Monday\", \"الاتنين\", \"مندي\", \"Training is on Monday.\", \"التدريب يوم الاتنين\"], [\"Tuesday\", \"التلات\", \"تيوزدي\", \"We play on Tuesday.\", \"بنلعب يوم التلات\"], [\"Wednesday\", \"الأربع\", \"وينزدي\", \"Wednesday is a rest day.\", \"الأربع يوم راحة\"],\n      [\"Thursday\", \"الخميس\", \"ثيرزدي\", \"We train on Thursday.\", \"بنتدرب يوم الخميس\"], [\"Friday\", \"الجمعة\", \"فرايدي\", \"The match is on Friday.\", \"المباراة يوم الجمعة\"], [\"Saturday\", \"السبت\", \"ساتردي\", \"Saturday is busy.\", \"السبت مشغول\"], [\"week\", \"أسبوع\", \"ويك\", \"This week is busy.\", \"الأسبوع ده مشغول\"],\n      [\"today\", \"النهاردة\", \"تودي\", \"Today is Monday.\", \"النهاردة الاتنين\"], [\"tomorrow\", \"بكرة\", \"تومورو\", \"Tomorrow is a rest day.\", \"بكرة يوم راحة\"], [\"every\", \"كل\", \"إڤري\", \"I train every day.\", \"بتدرب كل يوم\"], [\"schedule\", \"جدول\", \"سكيدجول\", \"The schedule is on the wall.\", \"الجدول على الحيطة\"],\n      [\"training day\", \"يوم تدريب\", \"ترينينج داي\", \"Tuesday is a training day.\", \"التلات يوم تدريب\"], [\"rest day\", \"يوم راحة\", \"رست داي\", \"Sunday is a rest day.\", \"الأحد يوم راحة\"]], \"اسم\"),"
+  },
+  {
+   "err": "S01-047",
+   "lesson": "U1-3-L10",
+   "file": "content/lessons/s1e.js",
+   "why": "أمثلة «This is session plan / This is organize / This is check» غلط أو مش جمل — بقت جمل حقيقية.",
+   "status": "applied",
+   "line": 81,
+   "find": "    words: mk([[\"session plan\", \"خطة الحصة\", \"سيشن پلان\"], [\"duration\", \"مدة\", \"ديوريشِن\"], [\"weekly\", \"أسبوعي\", \"ويكلي\"],\n      [\"routine\", \"روتين\", \"روتين\"], [\"organize\", \"ينظّم\", \"أورجنايز\"], [\"check\", \"يتأكد\", \"تشيك\"]], \"اسم\"),",
+   "replace": "    words: mk([[\"session plan\", \"خطة الحصة\", \"سيشن پلان\", \"The session plan is ready.\", \"خطة الحصة جاهزة\"], [\"duration\", \"مدة\", \"ديوريشِن\", \"The duration is sixty minutes.\", \"المدة ستين دقيقة\"], [\"weekly\", \"أسبوعي\", \"ويكلي\", \"My weekly routine is simple.\", \"روتيني الأسبوعي بسيط\"],\n      [\"routine\", \"روتين\", \"روتين\", \"This is my routine.\", \"ده روتيني\"], [\"organize\", \"ينظّم\", \"أورجنايز\", \"Organize the session.\", \"نظّم الحصة\"], [\"check\", \"يتأكد\", \"تشيك\", \"Check the time.\", \"اتأكد من الوقت\"]], \"اسم\"),"
+  },
+  {
+   "err": "S01-048",
+   "lesson": "U1-4-L01",
+   "file": "content/lessons/s1f.js",
+   "why": "director وmanager كانوا الاتنين «مدير» في نفس الدرس.",
+   "status": "applied",
+   "line": 12,
+   "find": "[\"director\", \"مدير\", \"دايركتور\"",
+   "replace": "[\"director\", \"مدير الأكاديمية\", \"دايركتور\""
+  },
+  {
+   "err": "S01-049",
+   "lesson": "U1-4-L01",
+   "file": "content/lessons/s1f.js",
+   "why": "نفس السبب: لازم فرق بين الوظيفتين.",
+   "status": "applied",
+   "line": 16,
+   "find": "[\"manager\", \"مدير\", \"مانجر\"",
+   "replace": "[\"manager\", \"المدير (مدير الفريق)\", \"مانجر\""
+  },
+  {
+   "err": "S01-050",
+   "lesson": "U1-4-L02",
+   "file": "content/lessons/s1f.js",
+   "why": "«تمان» غلط؛ الصح «تمانية».",
+   "status": "applied",
+   "line": 35,
+   "find": "{ e: \"He is eight years old.\", a: \"عنده تمان سنين.\" }",
+   "replace": "{ e: \"He is eight years old.\", a: \"عنده تمانية سنين.\" }"
+  },
+  {
+   "err": "S01-051",
+   "lesson": "U1-4-L02",
+   "file": "content/lessons/s1f.js",
+   "why": "«قديم» مش عمر — الدرس كله عن العمر.",
+   "status": "applied",
+   "line": 32,
+   "find": "[\"old\", \"كبير/قديم\", \"أولد\"",
+   "replace": "[\"old\", \"كبير في السن (وفي سياق تاني: قديم)\", \"أولد\""
+  },
+  {
+   "err": "S01-052",
+   "lesson": "U1-4-L03",
+   "file": "content/lessons/s1f.js",
+   "why": "«الفرق عن الماضي» مش بيشرح حاجة؛ الشرح كان مبهم.",
+   "status": "applied",
+   "line": 47,
+   "find": "\"الفرق عن الماضي: my team (بتاعي) ≠ our team (بتاعنا).\"",
+   "replace": "\"الفرق بين my وour: my team = فريقي، our team = فريقنا (أنا + غيري).\""
+  },
+  {
+   "err": "S01-053",
+   "lesson": "U1-4-L09",
+   "file": "content/lessons/s1g.js",
+   "why": "under-12 لوحدها ناقصة — لازم team.",
+   "status": "applied",
+   "line": 67,
+   "find": "\"He works with the under-12.\", \"بيشتغل مع تحت 12\"",
+   "replace": "\"He works with the under-12 team.\", \"بيشتغل مع فريق تحت 12\""
+  },
+  {
+   "err": "S01-054",
+   "lesson": "U1-4-L09",
+   "file": "content/lessons/s1g.js",
+   "why": "نفس التصحيح في التطبيق الكروي.",
+   "status": "applied",
+   "line": 70,
+   "find": "{ e: \"He works with the under-12.\", a: \"بيشتغ",
+   "replace": "{ e: \"He works with the under-12 team.\", a: \"بيشتغ"
+  },
+  {
+   "err": "S01-055",
+   "lesson": "U1-4-L09",
+   "file": "content/lessons/s1g.js",
+   "why": "نفس التصحيح في نموذج الإنتاج.",
+   "status": "applied",
+   "line": 85,
+   "find": "The physio works with the under-12. The staff meeting is at five.",
+   "replace": "The physio works with the under-12 team. The staff meeting is at five."
+  },
+  {
+   "err": "S01-056",
+   "lesson": "U1-4-L10",
+   "file": "content/lessons/s1g.js",
+   "why": "أمثلة «This is staff meeting / This is report / This is note / This is list» ناقصة — بقت جمل حقيقية.",
+   "status": "applied",
+   "line": 81,
+   "find": "    words: mk([[\"staff meeting\", \"اجتماع الجهاز\", \"ستاف ميتينج\"], [\"report\", \"تقرير\", \"ريبورت\"], [\"note\", \"ملاحظة\", \"نوت\"],\n      [\"list\", \"قائمة\", \"ليست\"], [\"ready\", \"جاهز\", \"ريدي\"], [\"next week\", \"الأسبوع الجاي\", \"نيكست ويك\"]], \"اسم\"),",
+   "replace": "    words: mk([[\"staff meeting\", \"اجتماع الجهاز\", \"ستاف ميتينج\", \"The staff meeting is at five.\", \"اجتماع الجهاز الساعة خمسة\"], [\"report\", \"تقرير\", \"ريبورت\", \"Write a short report.\", \"اكتب تقرير قصير\"], [\"note\", \"ملاحظة\", \"نوت\", \"Write a note.\", \"اكتب ملاحظة\"],\n      [\"list\", \"قائمة\", \"ليست\", \"This is the list.\", \"دي القائمة\"], [\"ready\", \"جاهز\", \"ريدي\", \"I am ready.\", \"أنا جاهز\"], [\"next week\", \"الأسبوع الجاي\", \"نيكست ويك\", \"See you next week.\", \"أشوفك الأسبوع الجاي\"]], \"اسم\"),"
+  },
+  {
+   "err": "S01-057",
+   "lesson": "U1-5-L01",
+   "file": "content/lessons/s1h.js",
+   "why": "14 من 20 مثال كانوا «This is X» من غير أداة أو بترجمة كلمة واحدة — بقوا جمل حقيقية بترجمة كاملة.",
+   "status": "applied",
+   "line": 11,
+   "find": "    words: mk([[\"coach\", \"مدرب\", \"كوتش\"], [\"player\", \"لاعب\", \"پلاير\"], [\"team\", \"فريق\", \"تيم\"], [\"match\", \"مباراة\", \"ماتش\"],\n      [\"pitch\", \"ملعب\", \"پيتش\"], [\"ball\", \"كورة\", \"بول\"], [\"pass\", \"تمرير\", \"پاس\"], [\"shoot\", \"يسدد\", \"شوت\"],\n      [\"goal\", \"هدف/مرمى\", \"جول\"], [\"training\", \"تدريب\", \"ترينينج\"], [\"session\", \"حصة\", \"سيشن\"], [\"drill\", \"تمرين\", \"دريل\"],\n      [\"warm-up\", \"إحماء\", \"وورم أپ\"], [\"player position\", \"مركز اللاعب\", \"پوزيشِن\"], [\"fitness\", \"لياقة\", \"فيتنس\"], [\"speed\", \"سرعة\", \"سپيد\"],\n      [\"strength\", \"قوة\", \"سترينجث\"], [\"recovery\", \"استشفاء\", \"ريكَڤري\"], [\"injury\", \"إصابة\", \"إنجري\"], [\"plan\", \"خطة\", \"پلان\"]], \"اسم\"),",
+   "replace": "    words: mk([[\"coach\", \"مدرب\", \"كوتش\", \"This is the coach.\", \"ده المدرب\"], [\"player\", \"لاعب\", \"پلاير\", \"This is a player.\", \"ده لاعب\"], [\"team\", \"فريق\", \"تيم\", \"The team is ready.\", \"الفريق جاهز\"], [\"match\", \"مباراة\", \"ماتش\", \"This is a match.\", \"دي مباراة\"],\n      [\"pitch\", \"ملعب\", \"پيتش\", \"The pitch is dry.\", \"الملعب ناشف\"], [\"ball\", \"كورة\", \"بول\", \"Pass the ball.\", \"مرّر الكورة\"], [\"pass\", \"تمرير\", \"پاس\", \"This is a pass.\", \"دي تمريرة\"], [\"shoot\", \"يسدد\", \"شوت\", \"Shoot first time!\", \"سدد من أول لمسة\"],\n      [\"goal\", \"هدف/مرمى\", \"جول\", \"He scored a goal.\", \"سجل هدف\"], [\"training\", \"تدريب\", \"ترينينج\", \"Training starts at six.\", \"التدريب بيبدأ الساعة ستة\"], [\"session\", \"حصة\", \"سيشن\", \"The session is 60 minutes.\", \"الحصة 60 دقيقة\"], [\"drill\", \"تمرين\", \"دريل\", \"This is a drill.\", \"ده تمرين\"],\n      [\"warm-up\", \"إحماء\", \"وورم أپ\", \"We start with a warm-up.\", \"بنبدأ بإحماء\"], [\"player position\", \"مركز اللاعب\", \"پوزيشِن\", \"This is the player's position.\", \"ده مركز اللاعب\"], [\"fitness\", \"لياقة\", \"فيتنس\", \"Fitness is important.\", \"اللياقة مهمة\"], [\"speed\", \"سرعة\", \"سپيد\", \"Speed wins duels.\", \"السرعة بتكسب الالتحامات\"],\n      [\"strength\", \"قوة\", \"سترينجث\", \"Strength training is on Monday.\", \"تدريب القوة يوم الاتنين\"], [\"recovery\", \"استشفاء\", \"ريكَڤري\", \"Recovery takes two days.\", \"الاستشفاء بياخد يومين\"], [\"injury\", \"إصابة\", \"إنجري\", \"He has a small injury.\", \"عنده إصابة صغيرة\"], [\"plan\", \"خطة\", \"پلان\", \"This is the plan.\", \"دي الخطة\"]], \"اسم\"),"
+  },
+  {
+   "err": "S01-058",
+   "lesson": "U1-5-L07",
+   "file": "content/lessons/s1h.js",
+   "why": "mistake وwrong كانوا بنفس الترجمة «غلط» فالاتنين صح في نفس السؤال.",
+   "status": "applied",
+   "line": 112,
+   "find": "    words: mk([[\"mistake\", \"غلط\", \"مِستيك\", \"One mistake, no problem.\", \"غلط واحد، مفيش مشكلة\"], [\"correct\", \"صح\", \"كوركت\", \"That is correct.\", \"ده صح\"],\n      [\"wrong\", \"غلط\", \"رونج\", \"This is wrong.\", \"ده غلط\"]",
+   "replace": "    words: mk([[\"mistake\", \"غلطة (اسم)\", \"مِستيك\", \"One mistake, no problem.\", \"غلطة واحدة، مفيش مشكلة\"], [\"correct\", \"صح\", \"كوركت\", \"That is correct.\", \"ده صح\"],\n      [\"wrong\", \"غلط (صفة)\", \"رونج\", \"This is wrong.\", \"ده غلط\"]"
+  },
+  {
+   "err": "S01-001",
+   "lesson": "U0-1-L01",
+   "file": "content/datasets/letters.json",
+   "why": "مثال حرف E كان eleven وصوته /ɪ/ مش /e/، والتِب كان عن الـe الساكنة مش عن صوت الحرف.",
+   "status": "already",
+   "line": 0,
+   "find": "\"word\": \"eleven\",\n  \"word_ar\": \"أحد عشر\",\n  \"word_pron\": \"إيليڤن\",\n  \"tip\": \"في الآخر ساكتة غالبًا: «لاين» line مش «لايني».\"",
+   "replace": "\"word\": \"egg\",\n  \"word_ar\": \"بيضة\",\n  \"word_pron\": \"إج\",\n  \"tip\": \"زي «إ» في «إنت» بس أقصر. (وe في آخر الكلمة ساكتة غالبًا زي line — دي هتلاقيها في دروس القراءة.)\""
+  },
+  {
+   "err": "S01-002",
+   "lesson": "U0-1-L02",
+   "file": "content/lessons/s0a.js",
+   "why": "الشرح كان بيسمي /dʒ/ «ج» و/g/ «ج مصرية»، والمصري «ج» عنده = /g/ أصلاً، فالشرح مش بيفرّق.",
+   "status": "already",
+   "line": 0,
+   "find": "خد بالك من G: ليها صوتين — «ج» قبل e/i (زي giant)، و«ج مصرية» قبل a/o/u (زي goal).",
+   "replace": "خد بالك من G: ليها صوتين — /dʒ/ قبل e/i (زي giant)، و/g/ قبل a/o/u (زي goal). «الجيم المصرية» = /g/، فمتسمهاش «ج»."
+  },
+  {
+   "err": "S01-003",
+   "lesson": "U0-1-L02",
+   "file": "content/lessons/s0a.js",
+   "why": "ladder مش من كلمات الدرس؛ النموذج بيطلب كلمة المتعلم مش شايفها.",
+   "status": "already",
+   "line": 0,
+   "find": "{ type: \"say\", prompt: \"قول كلمتين بحرف L\", model: \"line, ladder\" }",
+   "replace": "{ type: \"say\", prompt: \"قول كلمتين بحرف L\", model: \"line, lip\" }"
+  },
+  {
+   "err": "S01-004",
+   "lesson": "U0-1-L02",
+   "file": "content/lessons/s0a.js",
+   "why": "خيار «ج عادية» مش معرّف، و«ج مصرية» مش تسمية دقيقة للصوت.",
+   "status": "already",
+   "line": 0,
+   "find": "{ q: \"G في كلمة goal بتتنطق إزاي؟\", options: [\"ج مصرية (g)\", \"ج عادية\", \"ساكتة\"], answer: 0, why: \"قبل a/o/u صوت G بيبقى «ج» مصرية زي goal.\" }",
+   "replace": "{ q: \"G في كلمة goal بتتنطق إزاي؟\", options: [\"/g/ زي goal\", \"/dʒ/ زي giant\", \"ساكتة\"], answer: 0, why: \"قبل a/o/u صوت G بيبقى /g/ زي goal.\" }"
+  },
+  {
+   "err": "S01-005",
+   "lesson": "U0-1-L03",
+   "file": "content/datasets/letters.json",
+   "why": "اسم P كان مكتوب «بي (پ)» و«بي» هي اسم B — والدرس كله عن الفرق بينهم.",
+   "status": "already",
+   "line": 0,
+   "find": "\"L\": \"P\",\n  \"name_ar\": \"بي (پ)\",",
+   "replace": "\"L\": \"P\",\n  \"name_ar\": \"پي\","
+  },
+  {
+   "err": "S01-006",
+   "lesson": "U0-1-L06",
+   "file": "content/lessons/s0b.js",
+   "why": "الجملة غلط علميًا: السواكن بتتقرأ، اللي مش بيتكوّن هو المقطع من غير حركة.",
+   "status": "already",
+   "line": 0,
+   "find": "من غيرها الحروف سواكن ومش بتتقرأ.",
+   "replace": "من غيرها الكلمة مش بتتكوّن — كل مقطع لازم فيه حركة."
+  },
+  {
+   "err": "S01-007",
+   "lesson": "U0-2-L04",
+   "file": "content/lessons/_helpers.js",
+   "why": "المولّد كان بيكرر الخيار الصح لما الدرس فيه 3 كلمات؛ محتاجين نقطة استبدال صريحة.",
+   "status": "already",
+   "line": 0,
+   "find": "  return {\n    id: o.id, titleEn: o.titleEn, goal: o.goal, minutes: o.minutes || 20,\n    explain: o.explain, words: ws, sounds: o.sounds || [], rule: o.rule || null,",
+   "replace": "  /* بنود التدقيق بتقدر تستبدل تدريب مولّد بالكامل (زي سؤال فيه إجابتين صح) من غير ما تتخانق مع المولّد. */\n  if (o.replaceDrills) Object.keys(o.replaceDrills).forEach((k) => { drills[+k] = o.replaceDrills[k]; });\n  return {\n    id: o.id, titleEn: o.titleEn, goal: o.goal, minutes: o.minutes || 20,\n    explain: o.explain, words: ws, sounds: o.sounds || [], rule: o.rule || null,"
+  },
+  {
+   "err": "S01-008",
+   "lesson": "U0-1-L06",
+   "file": "content/lessons/s0b.js",
+   "why": "سؤال «إيه معنى a؟» عن صوت + علامات تنصيص متداخلة؛ بقى سؤال صوت حقيقي.",
+   "status": "already",
+   "line": 0,
+   "find": "    words: vowels, sounds: H.extra.vowels.map",
+   "replace": "    words: vowels,\n    replaceDrills: { 0: H.mcqDim(\"meaning\", \"إيه الصوت اللي بيديه الحرف a في كلمة pass؟\", \"آ قصيرة\", [\"إ قصيرة\", \"أو قصيرة\"], \"a في pass = /æ/ — صوت «آ» قصير.\") },\n    sounds: H.extra.vowels.map"
+  },
+  {
+   "err": "S01-009",
+   "lesson": "U0-1-L08",
+   "file": "content/lessons/s0b.js",
+   "why": "stop كان «قف» وStand «قِف» — نفس الترجمة لأمرين مختلفين.",
+   "status": "already",
+   "line": 0,
+   "find": "stop: \"قف\"",
+   "replace": "stop: \"وقّف / بلاش\""
+  },
+  {
+   "err": "S01-010",
+   "lesson": "U0-2-L02",
+   "file": "content/lessons/s0c.js",
+   "why": "نطق bibs كان «بيز» — الصح «بيبز».",
+   "status": "already",
+   "line": 0,
+   "find": "altExamples: [{ e: \"bibs\", a: \"بيز (فستات)\" }]",
+   "replace": "altExamples: [{ e: \"bibs\", a: \"بيبز (فستات)\" }]"
+  },
+  {
+   "err": "S01-011",
+   "lesson": "U0-2-L03",
+   "file": "content/lessons/s0c.js",
+   "why": "session مقطعين مش تلاتة، والاختبار في نفس الدرس كان بيقول مقطعين — تناقض داخلي.",
+   "status": "already",
+   "line": 0,
+   "find": "coach (مقطع واحد)، train-ing (اتنين)، ses-si-on (تلاتة).",
+   "replace": "coach (مقطع واحد)، train-ing (اتنين)، session (اتنين: ses-sion)."
+  },
+  {
+   "err": "S01-012",
+   "lesson": "U0-2-L04",
+   "file": "content/lessons/s0c.js",
+   "why": "الدرس كان 3 كلمات، والمولّد بيكرر الخيار الصح في 3 تدريبات. كلمة رابعة بتخلي الاختيارات أربعة مختلفة.",
+   "status": "already",
+   "line": 0,
+   "find": "E({ en: \"repeat\", ar: \"يكرر\", pron: \"ريپيت\", pos: \"فعل\", ex: { e: \"Repeat after me.\", a: \"كرر ورايا.\" }, pitch: \"Repeat the command.\" })]",
+   "replace": "E({ en: \"repeat\", ar: \"يكرر\", pron: \"ريپيت\", pos: \"فعل\", ex: { e: \"Repeat after me.\", a: \"كرر ورايا.\" }, pitch: \"Repeat the command.\" }),\n      E({ en: \"sound\", ar: \"صوت\", pron: \"ساوند\", pos: \"اسم\", ex: { e: \"Say the sound.\", a: \"قول الصوت.\" }, pitch: \"Listen to the sound.\" })]"
+  },
+  {
+   "err": "S01-013",
+   "lesson": "U0-2-L06",
+   "file": "content/lessons/s0d.js",
+   "why": "الـ30 مش في درس 0–20؛ اتشرحت كإشارة لدرس جاي بدل ما تتدرس هنا.",
+   "status": "already",
+   "line": 0,
+   "find": "خد بالك من thirteen (13) وthirty (30): الفرق في النبرة والنهاية.",
+   "replace": "خد بالك من thirteen (13) — النبرة على الآخر (thir-TEEN). والـ30 (thirty) نبرتها على الأول (THIR-ty)، وهتيجي في درس الأرقام 20–100."
+  },
+  {
+   "err": "S01-014",
+   "lesson": "U0-2-L06",
+   "file": "content/lessons/s0d.js",
+   "why": "المطلوب عدّ لـ20 والنموذج كان واقف عند 12.",
+   "status": "already",
+   "line": 0,
+   "find": "model: \"zero one two three four five six seven eight nine ten eleven twelve\" }",
+   "replace": "model: \"zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty\" }"
+  },
+  {
+   "err": "S01-015",
+   "lesson": "U0-2-L07",
+   "file": "content/lessons/s0d.js",
+   "why": "cone مش شكل؛ اتحولت لـtriangle.",
+   "status": "already",
+   "line": 0,
+   "find": "model: \"red, blue, green, yellow, circle, square, line, cone\" }",
+   "replace": "model: \"red, blue, green, yellow, circle, square, line, triangle\" }"
+  },
+  {
+   "err": "S01-016",
+   "lesson": "U0-2-L07",
+   "file": "content/lessons/s0d.js",
+   "why": "triangle بقت مطلوبة في الإنتاج، فلازم تبقى من كلمات الدرس.",
+   "status": "already",
+   "line": 0,
+   "find": "    E({ en: \"shape\", ar: \"شكل\", pron: \"شيپ\", pos: \"اسم\", ex: { e: \"What shape is this?\", a: \"ده شكل إيه؟\" }, pitch: \"Make the shape with cones.\" })]);",
+   "replace": "    E({ en: \"triangle\", ar: \"مثلث\", pron: \"ترايانجل\", pos: \"اسم\", ex: { e: \"Make a triangle.\", a: \"اعملوا مثلث.\" }, pitch: \"Set the cones in a triangle.\" }),\n    E({ en: \"shape\", ar: \"شكل\", pron: \"شيپ\", pos: \"اسم\", ex: { e: \"What shape is this?\", a: \"ده شكل إيه؟\" }, pitch: \"Make the shape with cones.\" })]);"
+  },
+  {
+   "err": "S01-017",
+   "lesson": "U0-2-L08",
+   "file": "content/datasets/coach-words.json",
+   "why": "Stand وStop كانوا بنفس الترجمة «قِف» فالاتنين صح في نفس السؤال.",
+   "status": "already",
+   "line": 0,
+   "find": "\"en\": \"Stand\",\n   \"ar\": \"قِف\",",
+   "replace": "\"en\": \"Stand\",\n   \"ar\": \"قِف (تقف مكانك)\","
+  },
+  {
+   "err": "S01-018",
+   "lesson": "U0-2-L08",
+   "file": "content/datasets/coach-words.json",
+   "why": "نفس السبب: لازم ترجمة مختلفة لكل أمر.",
+   "status": "already",
+   "line": 0,
+   "find": "\"en\": \"Stop\",\n   \"ar\": \"قِف / بلاش\",",
+   "replace": "\"en\": \"Stop\",\n   \"ar\": \"وقّف (الحاجة اللي بتعملها)\","
+  },
+  {
+   "err": "S01-019",
+   "lesson": "U0-3-L01",
+   "file": "content/datasets/coach-words.json",
+   "why": "half = نص/شوط؛ «نص الملعب» معنى تاني (half a pitch) وده بيلخبط.",
+   "status": "already",
+   "line": 0,
+   "find": "\"ar\": \"نص الملعب / شوط\",",
+   "replace": "\"ar\": \"نص / شوط (نص المباراة)\","
+  },
+  {
+   "err": "S01-020",
+   "lesson": "U0-3-L05",
+   "file": "content/datasets/coach-words.json",
+   "why": "«شوط» مش معنى kick ولا shoot؛ والصيغة كانت أمر مخاطب في قاموس أفعال.",
+   "status": "already",
+   "line": 0,
+   "find": "\"en\": \"Kick\",\n   \"ar\": \"ارفس / شوط\",",
+   "replace": "\"en\": \"Kick\",\n   \"ar\": \"يرفس / يشوط\","
+  },
+  {
+   "err": "S01-021",
+   "lesson": "U0-3-L05",
+   "file": "content/datasets/coach-words.json",
+   "why": "«اتلف» معناها يخرّب — غلط في المعنى.",
+   "status": "already",
+   "line": 0,
+   "find": "\"en\": \"Turn\",\n   \"ar\": \"اتلف / لُف\",",
+   "replace": "\"en\": \"Turn\",\n   \"ar\": \"لُف / غيّر اتجاهك\","
+  },
+  {
+   "err": "S01-022",
+   "lesson": "U0-3-L01",
+   "file": "content/lessons/s0e.js",
+   "why": "خيارين كانوا صح تقريبًا («نص/شوط» و«نص الملعب بس»).",
+   "status": "already",
+   "line": 0,
+   "find": "{ q: \"half معناها؟\", options: [\"نص/شوط\", \"نص الملعب بس\", \"الركن\"], answer: 0, why: \"half = نص (والشوط كمان).\" }",
+   "replace": "{ q: \"half معناها؟\", options: [\"نص/شوط\", \"الركن\", \"المرمى\"], answer: 0, why: \"half = نص (والشوط كمان).\" }"
+  },
+  {
+   "err": "S01-023",
+   "lesson": "U0-3-L03",
+   "file": "content/lessons/_helpers.js",
+   "why": "«تمنين» غلط؛ الصح «تمانين» (اتصلحت في eighty وeighty-five وكل جملها).",
+   "status": "already",
+   "line": 0,
+   "find": "70:\"سبعين\",80:\"تمنين\",90:\"تسعين\"",
+   "replace": "70:\"سبعين\",80:\"تمانين\",90:\"تسعين\""
+  },
+  {
+   "err": "S01-024",
+   "lesson": "U0-3-L05",
+   "file": "content/lessons/s0e.js",
+   "why": "Stop مش من أوامر الدرس الـ20.",
+   "status": "already",
+   "line": 0,
+   "find": "model: \"Pass! Shoot! Run! Stop! Turn! Change! Go! Come! Wait! Finish!\" }",
+   "replace": "model: \"Pass! Shoot! Run! Jog! Turn! Change! Go! Come! Wait! Finish!\" }"
+  },
+  {
+   "err": "S01-025",
+   "lesson": "U0-3-L05",
+   "file": "content/lessons/s0e.js",
+   "why": "shoot = يسدد/يشوط، مش «شوط».",
+   "status": "already",
+   "line": 0,
+   "find": "{ type: \"write\", prompt: \"اكتب أمر «شوط»\", model: \"Shoot\" }",
+   "replace": "{ type: \"write\", prompt: \"اكتب أمر «سدد»\", model: \"Shoot\" }"
+  },
+  {
+   "err": "S01-026",
+   "lesson": "U0-3-L05",
+   "file": "content/lessons/_helpers.js",
+   "why": "كل word.ex.a كان ترجمة الكلمة بس (Pass the ball. => مرّر) بدل ترجمة الجملة.",
+   "status": "already",
+   "line": 0,
+   "find": "function cmdWords(list) {\n  return list.map((en) => {\n    const c = words.commands.find((x) => x.en === en);\n    return { en: c.en, ar: c.ar, pron: c.pron, pos: \"فعل أمر\", ex: { e: c.pitch, a: c.ar }, pitch: c.pitch };\n  });\n}",
+   "replace": "/* ترجمة جملة الأمر نفسها (مش الكلمة بس) — عشان المثال الإنجليزي يبقى مترجم كامل. */\nconst COMMAND_SENTENCE_AR = {\n  \"Stand on the line.\": \"قف على الخط.\", \"Stop! Stop the ball.\": \"قف! وقّف الكورة.\", \"Go on my whistle.\": \"ابدأ على صفارتي.\",\n  \"Come here, please.\": \"تعالى هنا لو سمحت.\", \"Look at the ball.\": \"بص على الكورة.\", \"Listen to me.\": \"اسمع كلامي.\",\n  \"Pass the ball.\": \"مرّر الكورة.\", \"Shoot first time.\": \"سدد من أول لمسة.\", \"Run to the cone.\": \"اجري للمخروط.\",\n  \"Jog two laps.\": \"اجري جري خفيف لفتين.\", \"Sprint ten meters.\": \"اجري بأقصى سرعة عشرة متر.\", \"Jump and head the ball.\": \"انط واضرب الكورة برأسك.\",\n  \"Turn with the ball.\": \"لُف بالكورة.\", \"Kick with your laces.\": \"ارفس بمشط القدم.\", \"Throw the ball in.\": \"ارمِ الكورة من التماس.\",\n  \"Catch the ball.\": \"امسك الكورة.\", \"Wait for the pass.\": \"استنى التمريرة.\", \"Start on my signal.\": \"ابدأ على إشارتي.\",\n  \"Finish the move.\": \"خلّص الهجمة.\", \"Change sides.\": \"غيّر الجهات.\", \"Follow your pass.\": \"اتبع تمريرتك.\",\n  \"Watch the far post.\": \"راقب القائم البعيد.\", \"Take one step back.\": \"خد خطوة لورا.\", \"Give me the ball.\": \"إدّيني الكورة.\"\n};\nfunction cmdWords(list) {\n  return list.map((en) => {\n    const c = words.commands.find((x) => x.en === en);\n    return { en: c.en, ar: c.ar, pron: c.pron, pos: \"فعل أمر\", ex: { e: c.pitch, a: COMMAND_SENTENCE_AR[c.pitch] || c.ar }, pitch: c.pitch };\n  });\n}"
+  },
+  {
+   "err": "S01-027",
+   "lesson": "U0-3-L06",
+   "file": "content/lessons/s0f.js",
+   "why": "«عن إذنك / لو سمحت» بيخلي خيار please وexcuse me الاتنين صح.",
+   "status": "already",
+   "line": 0,
+   "find": "E({ en: \"excuse me\", ar: \"عن إذنك / لو سمحت\",",
+   "replace": "E({ en: \"excuse me\", ar: \"عن إذنك\","
+  },
+  {
+   "err": "S01-028",
+   "lesson": "U0-4-L01",
+   "file": "content/lessons/s0g.js",
+   "why": "goal كان «هدف» هنا و«مرمى» في دروس تانية — وحّدنا المعنى في مكان واحد.",
+   "status": "already",
+   "line": 0,
+   "find": "[\"goal\", \"هدف\", \"جول\"]",
+   "replace": "[\"goal\", \"مرمى / هدف\", \"جول\"]"
+  },
+  {
+   "err": "S01-029",
+   "lesson": "U0-4-L02",
+   "file": "content/lessons/s0g.js",
+   "why": "card في U1-5-L03 كان «بطاقة» — الترجمة بقت محددة.",
+   "status": "already",
+   "line": 0,
+   "find": "[\"card\", \"كارت\", \"كارد\"]",
+   "replace": "[\"card\", \"كارت (أصفر/أحمر)\", \"كارد\"]"
+  },
+  {
+   "err": "S01-030",
+   "lesson": "U0-4-L02",
+   "file": "content/lessons/s0g.js",
+   "why": "score كان «نتيجة/يسجل» هنا و«درجة» في U1-5-L09.",
+   "status": "already",
+   "line": 0,
+   "find": "[\"score\", \"نتيجة/يسجل\", \"سكور\"]",
+   "replace": "[\"score\", \"نتيجة المباراة / يسجّل\", \"سكور\"]"
+  },
+  {
+   "err": "S01-031",
+   "lesson": "U0-4-L02",
+   "file": "content/lessons/s0g.js",
+   "why": "التطبيق بيقول «الكورة» في باقي الدروس — وحّدنا التسجيل.",
+   "status": "already",
+   "line": 0,
+   "find": "[\"second ball\", \"الكرة الثانية\", \"سيكند بول\"]",
+   "replace": "[\"second ball\", \"الكورة التانية\", \"سيكند بول\"]"
+  },
+  {
+   "err": "S01-032",
+   "lesson": "U0-4-L02",
+   "file": "content/lessons/s0g.js",
+   "why": "«الالتحام» فيها ألف زايدة.",
+   "status": "already",
+   "line": 0,
+   "find": "altExamples: [{ e: \"Win the duel.\", a: \"اكسب الالتحام.\" }]",
+   "replace": "altExamples: [{ e: \"Win the duel.\", a: \"اكسب التحام.\" }]"
+  },
+  {
+   "err": "S01-033",
+   "lesson": "U0-4-L09",
+   "file": "content/lessons/s0h.js",
+   "why": "tired كانت مكتوبة مرتين في نفس الدرس؛ المدخل التاني بقى كلمة جديدة من نفس المشهد.",
+   "status": "already",
+   "line": 0,
+   "find": "E({ en: \"tired\", ar: \"تعبان\", pron: \"تايرد\", pos: \"صفة\", ex: { e: \"I am not tired.\", a: \"أنا مش تعبان.\" }, pitch: \"If you are tired, tell me.\" })]",
+   "replace": "E({ en: \"drink\", ar: \"يشرب\", pron: \"درينك\", pos: \"فعل\", ex: { e: \"Drink some water.\", a: \"اشرب مية.\" }, pitch: \"Drink water after the drill.\" })]"
+  },
+  {
+   "err": "S01-034",
+   "lesson": "U0-1-L07",
+   "file": "content/lessons/s0b.js",
+   "why": "حقل example كان بياخد نص عربي (وصف الغلط) مكان الكلمة الإنجليزية، وsym كان اسم الخطأ مش الرمز الصوتي.",
+   "status": "already",
+   "line": 0,
+   "find": "    sounds: H.extra.pronErrors.slice(0, 4).map((p) => ({ sym: p.id, name_ar: p.ar, ipa: \"\", example: { en: p.example, ar: p.fix }, tip: p.fix })),",
+   "replace": "    sounds: [\n      { sym: \"/p/ vs /b/\", name_ar: \"P مقابل B\", ipa: \"/p/ /b/\", example: { en: \"pass / bass\", ar: \"پاس / باس\" }, tip: \"P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق.\" },\n      { sym: \"/v/ vs /f/\", name_ar: \"V مقابل F\", ipa: \"/v/ /f/\", example: { en: \"voice / face\", ar: \"ڤويس / فيس\" }, tip: \"V فيها صوت (ڤ): الشفة السفلية على الأسنان العليا مع اهتزاز في الحلق. F من غير صوت.\" },\n      { sym: \"/θ/ /ð/\", name_ar: \"TH (ث/ذ)\", ipa: \"/θ/ /ð/\", example: { en: \"three / this\", ar: \"ثري / ذيس\" }, tip: \"حط طرف اللسان بين الأسنان واطلع هوا (ث) أو شغّل صوت (ذ).\" },\n      { sym: \"/ŋ/\", name_ar: \"NG (ن غنّاء)\", ipa: \"/ŋ/\", example: { en: \"running\", ar: \"رَنينغ\" }, tip: \"صوت واحد من الأنف في الآخر، من غير «ج» منفصلة.\" }\n    ],"
+  },
+  {
+   "err": "S01-035",
+   "lesson": "U0-1-L07",
+   "file": "content/datasets/extra-sounds.json",
+   "why": "الشرح كان مكتوب فيه كلمة خارجة حرفيًا وبتظهر للمتعلم.",
+   "status": "already",
+   "line": 0,
+   "find": "\"example\":\"pass تبقى bass، وpitch تبقى bitch\",",
+   "replace": "\"example\": \"pass تبقى bass، وpitch تبقى كلمة تانية خالص\","
+  },
+  {
+   "err": "S01-036",
+   "lesson": "U0-1-L04",
+   "file": "content/lessons/s0a.js",
+   "why": "بعد ما كلمة حرف S بقت sun، جملة التدريب بقت «This is a sun» — الشمس واحدة، فالأداة the. (أثر جانبي لإصلاح S01 سابق)",
+   "status": "already",
+   "line": 0,
+   "find": "    H.order(\"رتّب الجملة\", \"This is \" + (/^[aeiou]/i.test(first.word) ? \"an \" : \"a \") + first.word, \"دي \" + first.word_ar, [\"is\", \"This\", (/^[aeiou]/i.test(first.word) ? \"an\" : \"a\"), first.word].sort((a, b) => a.length - b.length)),",
+   "replace": "    H.order(\"رتّب الجملة\", \"This is \" + (UNIQUE_NOUNS[first.word] ? \"the \" : (/^[aeiou]/i.test(first.word) ? \"an \" : \"a \")) + first.word, \"دي \" + first.word_ar, [\"is\", \"This\", (UNIQUE_NOUNS[first.word] ? \"the\" : (/^[aeiou]/i.test(first.word) ? \"an\" : \"a\")), first.word].sort((a, b) => a.length - b.length)),"
+  },
+  {
+   "err": "S01-037",
+   "lesson": "U0-1-L04",
+   "file": "content/lessons/s0a.js",
+   "why": "تعريف القائمة اللي استخدمها بند S01-036.",
+   "status": "already",
+   "line": 0,
+   "find": "function letterLesson(o) {",
+   "replace": "/* أسماء مفردة في الطبيعة بتاخد the مش a/an (the sun). */\nconst UNIQUE_NOUNS = { sun: 1, sky: 1, moon: 1 };\nfunction letterLesson(o) {"
+  }
+ ]
+}

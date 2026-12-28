@@ -48,10 +48,21 @@ function wordEntry(o) {
   return { en: o.en, ar: o.ar, pron: o.pron || "", pos: o.pos || "اسم", ipa: o.ipa || "",
     ex: o.ex || { e: o.en, a: o.ar }, pitch: o.pitch || "" };
 }
+/* ترجمة جملة الأمر نفسها (مش الكلمة بس) — عشان المثال الإنجليزي يبقى مترجم كامل. */
+const COMMAND_SENTENCE_AR = {
+  "Stand on the line.": "قف على الخط.", "Stop! Stop the ball.": "قف! وقّف الكورة.", "Go on my whistle.": "ابدأ على صفارتي.",
+  "Come here, please.": "تعالى هنا لو سمحت.", "Look at the ball.": "بص على الكورة.", "Listen to me.": "اسمع كلامي.",
+  "Pass the ball.": "مرّر الكورة.", "Shoot first time.": "سدد من أول لمسة.", "Run to the cone.": "اجري للمخروط.",
+  "Jog two laps.": "اجري جري خفيف لفتين.", "Sprint ten meters.": "اجري بأقصى سرعة عشرة متر.", "Jump and head the ball.": "انط واضرب الكورة برأسك.",
+  "Turn with the ball.": "لُف بالكورة.", "Kick with your laces.": "ارفس بمشط القدم.", "Throw the ball in.": "ارمِ الكورة من التماس.",
+  "Catch the ball.": "امسك الكورة.", "Wait for the pass.": "استنى التمريرة.", "Start on my signal.": "ابدأ على إشارتي.",
+  "Finish the move.": "خلّص الهجمة.", "Change sides.": "غيّر الجهات.", "Follow your pass.": "اتبع تمريرتك.",
+  "Watch the far post.": "راقب القائم البعيد.", "Take one step back.": "خد خطوة لورا.", "Give me the ball.": "إدّيني الكورة."
+};
 function cmdWords(list) {
   return list.map((en) => {
     const c = words.commands.find((x) => x.en === en);
-    return { en: c.en, ar: c.ar, pron: c.pron, pos: "فعل أمر", ex: { e: c.pitch, a: c.ar }, pitch: c.pitch };
+    return { en: c.en, ar: c.ar, pron: c.pron, pos: "فعل أمر", ex: { e: c.pitch, a: COMMAND_SENTENCE_AR[c.pitch] || c.ar }, pitch: c.pitch };
   });
 }
 function numWord(n) {
@@ -68,7 +79,7 @@ function numAr(n) {
   if (n <= 19) return ones[n];
   if (n < 100) {
     const t = Math.floor(n / 10) * 10, u = n % 10;
-    const tens = { 20:"عشرين",30:"تلاتين",40:"أربعين",50:"خمسين",60:"ستين",70:"سبعين",80:"تمنين",90:"تسعين" };
+    const tens = { 20:"عشرين",30:"تلاتين",40:"أربعين",50:"خمسين",60:"ستين",70:"سبعين",80:"تمانين",90:"تسعين" };
     return u ? ones[u] + " و" + tens[t] : tens[t];
   }
   return String(n);
@@ -105,6 +116,10 @@ function vocabLesson(o) {
     mcqDim("conversation", "المدرب قال: «" + convItem.e + "» — إيه اللي بيطلبه؟", convItem.a, wrongs, "الجملة معناها: " + convItem.a),
     mcqDim("pitch", "اللاعب محتاج «" + w(2).ar + "» — تقول إيه في الملعب؟", w(2).en, [w(0).en, w(1).en, w(3).en], w(2).ar + " = " + w(2).en)
   ];
+  /* بنود التدقيق بتقدر تستبدل تدريب مولّد بالكامل (زي سؤال فيه إجابتين صح) من غير ما تتخانق مع المولّد. */
+  if (o.replaceDrills) Object.keys(o.replaceDrills).forEach((k) => { drills[+k] = o.replaceDrills[k]; });
+  /* بنود التدقيق بتقدر تستبدل تدريب مولّد بالكامل (زي سؤال فيه إجابتين صح) من غير ما تتخانق مع المولّد. */
+  if (o.replaceDrills) Object.keys(o.replaceDrills).forEach((k) => { drills[+k] = o.replaceDrills[k]; });
   return {
     id: o.id, titleEn: o.titleEn, goal: o.goal, minutes: o.minutes || 20,
     explain: o.explain, words: ws, sounds: o.sounds || [], rule: o.rule || null,

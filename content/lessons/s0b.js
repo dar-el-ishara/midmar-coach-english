@@ -7,17 +7,19 @@ const absent = [E({ en: "pass", ar: "يمرر", pron: "پاس", pos: "فعل", i
   E({ en: "three", ar: "تلاتة", pron: "ثري", pos: "عدد", ipa: "/θriː/", ex: { e: "Three laps.", a: "تلات لفات." }, pitch: "Three sets of ten." }),
   E({ en: "running", ar: "جري", pron: "رَنينج", pos: "اسم", ipa: "/ˈrʌnɪŋ/", ex: { e: "Running is good.", a: "الجري حاجة كويسة." }, pitch: "Running with the ball." })];
 const core20 = ["ball", "cone", "goal", "pitch", "team", "coach", "player", "match", "pass", "shoot", "run", "stop", "line", "box", "net", "whistle", "bib", "drill", "warm-up", "training"];
-const ar20 = { ball: "كورة", cone: "مخروط", goal: "مرمى", pitch: "ملعب", team: "فريق", coach: "مدرب", player: "لاعب", match: "مباراة", pass: "تمرير", shoot: "يسدد", run: "اجري", stop: "قف", line: "خط", box: "منطقة الجزاء", net: "شبكة", whistle: "صافرة", bib: "فيست", drill: "تمرين", "warm-up": "إحماء", training: "تدريب" };
+const ar20 = { ball: "كورة", cone: "مخروط", goal: "مرمى", pitch: "ملعب", team: "فريق", coach: "مدرب", player: "لاعب", match: "مباراة", pass: "تمرير", shoot: "يسدد", run: "اجري", stop: "وقّف / بلاش", line: "خط", box: "منطقة الجزاء", net: "شبكة", whistle: "صافرة", bib: "فيست", drill: "تمرين", "warm-up": "إحماء", training: "تدريب" };
 const pr20 = { ball: "بول", cone: "كون", goal: "جول", pitch: "پيتش", team: "تيم", coach: "كوتش", player: "پلاير", match: "ماتش", pass: "پاس", shoot: "شوت", run: "رَن", stop: "ستوب", line: "لاين", box: "بوكس", net: "نيت", whistle: "ويسل", bib: "بيب", drill: "دريل", "warm-up": "وورم أپ", training: "ترينينج" };
 const words20 = core20.map((en) => E({ en, ar: ar20[en], pron: pr20[en], pos: "اسم", ex: { e: "This is a " + en + ".", a: "ده " + ar20[en] + "." }, pitch: en === "ball" ? "Pass the ball." : "Look at the " + en + "." }));
 
 module.exports = [
   V({ id: "U0-1-L06", titleEn: "Short vowels a e i o u", minutes: 20, prev: ["U0-1-L05"],
     goal: "تسمع الفرق بين الحركات القصيرة الخمسة، وتنطق كلمة قصيرة صح.",
-    explain: ["الحروف المتحركة (a e i o u) هي روح الكلمة. من غيرها الحروف سواكن ومش بتتقرأ.",
+    explain: ["الحروف المتحركة (a e i o u) هي روح الكلمة. من غيرها الكلمة مش بتتكوّن — كل مقطع لازم فيه حركة.",
       "كل حركة ليها صوت قصير: a = «آ» قصيرة (pass)، e = «إ» (ten)، i = «إ» قصيرة (kick)، o = «أو» قصيرة (box)، u = «أ» (run).",
       "الفخ الكبير: إنت بتضيف حركة بين السواكن. pass مش «پاسِ» — هي «پاس» بس."],
-    words: vowels, sounds: H.extra.vowels.map((v) => ({ sym: v.sym, name_ar: v.name_ar, ipa: v.ipa, example: { en: v.word, ar: v.word_ar }, tip: v.tip })),
+    words: vowels,
+    replaceDrills: { 0: H.mcqDim("meaning", "إيه الصوت اللي بيديه الحرف a في كلمة pass؟", "آ قصيرة", ["إ قصيرة", "أو قصيرة"], "a في pass = /æ/ — صوت «آ» قصير.") },
+    sounds: H.extra.vowels.map((v) => ({ sym: v.sym, name_ar: v.name_ar, ipa: v.ipa, example: { en: v.word, ar: v.word_ar }, tip: v.tip })),
     life: { title: "في الحياة اليومية", items: [{ e: "Ten minutes, please.", a: "عشر دقايق لو سمحت." }, { e: "This bag is full.", a: "الشنطة دي مليانة." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "Pass the ball.", a: "مرّر الكورة." }, { e: "Ten reps, quick.", a: "عشر تكرارات، بسرعة." }] },
     produce: [{ type: "say", prompt: "قول الكلمات دي من غير حركة زيادة: pass · ten · kick · box · run", model: "pass, ten, kick, box, run" },
@@ -34,7 +36,12 @@ module.exports = [
       "الخطر إنك تستبدلها بأقرب صوت عربي، فالكلمة تتغير: pass/bass، voice/face، three/tree.",
       "الحل مش حفظ، الحل مكان اللسان والشفة. كل صوت ليه حركة فم واحدة صح."],
     words: absent,
-    sounds: H.extra.pronErrors.slice(0, 4).map((p) => ({ sym: p.id, name_ar: p.ar, ipa: "", example: { en: p.example, ar: p.fix }, tip: p.fix })),
+    sounds: [
+      { sym: "/p/ vs /b/", name_ar: "P مقابل B", ipa: "/p/ /b/", example: { en: "pass / bass", ar: "پاس / باس" }, tip: "P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق." },
+      { sym: "/v/ vs /f/", name_ar: "V مقابل F", ipa: "/v/ /f/", example: { en: "voice / face", ar: "ڤويس / فيس" }, tip: "V فيها صوت (ڤ): الشفة السفلية على الأسنان العليا مع اهتزاز في الحلق. F من غير صوت." },
+      { sym: "/θ/ /ð/", name_ar: "TH (ث/ذ)", ipa: "/θ/ /ð/", example: { en: "three / this", ar: "ثري / ذيس" }, tip: "حط طرف اللسان بين الأسنان واطلع هوا (ث) أو شغّل صوت (ذ)." },
+      { sym: "/ŋ/", name_ar: "NG (ن غنّاء)", ipa: "/ŋ/", example: { en: "running", ar: "رَنينغ" }, tip: "صوت واحد من الأنف في الآخر، من غير «ج» منفصلة." }
+    ],
     life: { title: "في الحياة اليومية", items: [{ e: "Very nice to meet you.", a: "فرصة سعيدة جدًا." }, { e: "Thank you.", a: "شكرًا." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "Pass the ball.", a: "مرّر الكورة." }, { e: "Three against two.", a: "تلاتة ضد اتنين." }] },
     produce: [{ type: "say", prompt: "قول الأزواج: pass/bass · voice/face · three/tree", model: "pass, bass, voice, face, three, tree" },
@@ -79,7 +86,7 @@ module.exports = [
       { q: "أول حرف في اسمك بيتقال؟", options: ["باسم الحرف", "بصوت الحرف", "بالعربي"], answer: 0, why: "التهجئة بأسماء الحروف." },
       { q: "last name معناها؟", options: ["اسم العيلة", "الاسم الأول", "اللقب في الملعب"], answer: 0, why: "last name = اسم العيلة." }],
     simpler: { intro: "ابدأ باسمك الأول بس.", bullets: ["M-O-H-A-M-E-D = محمد.", "كل حرف باسمه: M = إم، O = أو."], examples: [{ e: "M", a: "إم" }, { e: "A", a: "إيه" }] },
-    altExamples: [{ e: "Spell the word: c-o-n-e.", a: "تهجى الكلمة: ك-و-ن-إ." }] }),
+    altExamples: [{ e: "Spell the word: c-o-n-e.", a: "تهجى الكلمة: سي-أو-إن-إي." }] }),
 
   V({ id: "U0-1-L10", titleEn: "Unit review and sound test", minutes: 20, prev: ["U0-1-L01", "U0-1-L02", "U0-1-L03", "U0-1-L04", "U0-1-L05", "U0-1-L06", "U0-1-L07", "U0-1-L08", "U0-1-L09"],
     goal: "تراجع كل حروف الوحدة وأصواتها وتتأكد إنك بتقرأ كلمة قصيرة من غير مساعدة.",

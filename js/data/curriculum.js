@@ -6503,7 +6503,7 @@ window.CURRICULUM = {
   {
    "id": "p-b",
    "ar": "تنطق P زي B",
-   "example": "pass تبقى bass، وpitch تبقى bitch",
+   "example": "pass تبقى bass، وpitch تبقى كلمة تانية خالص",
    "fix": "P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق.",
    "drill": "قول أزواج: pass/bass · pin/bin · cap/cab."
   },

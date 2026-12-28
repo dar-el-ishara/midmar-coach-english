@@ -59,7 +59,7 @@ module.exports = [
       "في مصر بتقول «مشوار» — بالإنجليزي trip أو journey."],
     words: mk([["bus", "أتوبيس", "بَس", "I take the bus.", "بركب الأتوبيس"], ["car", "عربية", "كار", "My car is old.", "عربيتي قديمة"],
       ["taxi", "تاكسي", "تاكسي", "Take a taxi.", "خد تاكسي"], ["metro", "مترو", "ميترو", "The metro is fast.", "المترو سريع"],
-      ["train", "قطر", "ترين", "The train is late.", "القطر متأخر"], ["walk", "يمشي", "ووك", "I walk to the pitch.", "بروح الملعب مشي"],
+      ["train", "قطر (اسم) / يتدرّب (فعل)", "ترين", "The train is late.", "القطر متأخر"], ["walk", "يمشي", "ووك", "I walk to the pitch.", "بروح الملعب مشي"],
       ["trip", "مشوار", "تريپ", "It is a short trip.", "ده مشوار قصير"], ["station", "محطة", "ستيشن", "Where is the station?", "فين المحطة؟"],
       ["ticket", "تذكرة", "تيكت", "One ticket, please.", "تذكرة لو سمحت"], ["time", "وقت", "تايم", "What time is the bus?", "الأتوبيس الساعة كام؟"],
       ["late", "متأخر", "ليت", "I am late.", "أنا متأخر"], ["early", "بدري", "إيرلي", "I am early.", "أنا بدري"],
