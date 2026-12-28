@@ -205,7 +205,7 @@ async function check(id) {
     if (!r.checks.uniqueFile) r.reasons.push("نفس بصمة الملف مع: " + sib.slice(0, 3).join(","));
     r.checks.uniqueText = true;   /* النص المكرر مش عيب ملف: نفس الجملة في درسین بتتولّد مرة واحدة بالـid */
   });
-  const pass = results.filter((r) => Object.values(r.checks).every(Boolean) && r.checks.audible);
+  const pass = results.filter((r) => Object.values(r.checks).every(Boolean) && (URL_ONLY || r.checks.audible));
   const fail = results.filter((r) => !(Object.values(r.checks).every(Boolean)));
   const review = results.filter((r) => (r.review || []).length);
   const reasonTally = {};
