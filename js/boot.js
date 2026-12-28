@@ -1,7 +1,7 @@
 /* MIDMAR FOOTBALL COACH ENGLISH — الراوتر والأحداث */
 (function () {
   "use strict";
-  var MCE = window.MCE, V = window.VIEWS, esc = MCE.esc, escT = MCE.escT;
+  var MCE = window.MCE, V = window.VIEWS, esc = MCE.esc, escT = MCE.escBdi;
   var view = document.getElementById("view");
   var backBtn = document.getElementById("backBtn");
   var tabbar = document.getElementById("tabbar");
@@ -211,7 +211,7 @@
     if (!slots) return;
     var chosen = cur.order[i] || [];
     slots.innerHTML = chosen.map(function (k, pos) {
-      return '<button type="button" class="tok" data-unpick="' + i + ':' + k + '">' + esc(d.words[k]) + '</button>';
+      return '<button type="button" class="tok" data-unpick="' + i + ':' + k + '">' + escT(d.words[k]) + '</button>';
     }).join("") || '<span class="tiny">اضغط الكلمات بالترتيب</span>';
     Array.prototype.forEach.call(pool.querySelectorAll(".tok"), function (b) {
       var k = +b.dataset.tok.split(":")[1];
@@ -311,9 +311,9 @@
     var box = lxEl('[data-lxtranscript="' + id + '"]');
     if (!box) return;
     if (!box.getAttribute("data-filled")) {
-      box.innerHTML = '<b>نص الاستماع الكامل</b><div class="tiny" style="margin-top:4px">' + esc(L.gistAr) + '</div>' +
+      box.innerHTML = '<b>نص الاستماع الكامل</b><div class="tiny" style="margin-top:4px">' + escT(L.gistAr) + '</div>' +
         L.lines.map(function (l) {
-          return '<div class="tiny ltr" style="text-align:left;margin-top:6px"><b>' + esc(l.spName) + ':</b> ' + esc(l.t) + '</div>';
+          return '<div class="tiny ltr" style="text-align:left;margin-top:6px"><b>' + escT(l.spName) + ':</b> ' + esc(l.t) + '</div>';
         }).join("") +
         '<div class="tiny" style="margin-top:8px">النص مكتوب للتطبيق واتولّد منه الصوت آليًا — مش تسجيل بشري.</div>';
       box.setAttribute("data-filled", "1");
@@ -358,7 +358,7 @@
     if (!slots || !pool) return;
     var chosen = cur.lxOrder[i] || [];
     slots.innerHTML = chosen.map(function (k) {
-      return '<button type="button" class="tok" data-lxunpick="' + i + ':' + k + '">' + esc(e.words[k]) + '</button>';
+      return '<button type="button" class="tok" data-lxunpick="' + i + ':' + k + '">' + escT(e.words[k]) + '</button>';
     }).join("") || '<span class="tiny">اضغط الكلمات بالترتيب</span>';
     Array.prototype.forEach.call(pool.querySelectorAll(".tok"), function (b) {
       var k = +b.dataset.lxtok.split(":")[1];
@@ -432,7 +432,7 @@
     enableReveal(i);
     var rows = r.criteria.map(function (c) {
       var pct = Math.round(c.score * 100);
-      return '<div class="row between" style="gap:8px;align-items:center"><span class="tiny">' + esc(c.ar) + '</span>' +
+      return '<div class="row between" style="gap:8px;align-items:center"><span class="tiny">' + escT(c.ar) + '</span>' +
         '<span class="tiny ltr"><b>' + pct + '%</b></span></div>' +
         '<div class="bar" style="margin-bottom:6px"><i style="width:' + pct + '%"></i></div>' +
         '<div class="tiny" style="margin-bottom:8px">' + escT(c.note) + '</div>';
@@ -502,7 +502,7 @@
     if (box) {
       var rows = T.sections.map(function (sec) {
         var v = r.sections[sec.id] || 0;
-        return '<div class="row between"><span class="tiny">' + esc(sec.ar) + '</span><span class="tiny ltr"><b>' + Math.round(v * 100) + '%</b></span></div>' +
+        return '<div class="row between"><span class="tiny">' + escT(sec.ar) + '</span><span class="tiny ltr"><b>' + Math.round(v * 100) + '%</b></span></div>' +
           '<div class="bar" style="margin-bottom:6px"><i style="width:' + Math.round(v * 100) + '%"></i></div>';
       }).join("");
       box.innerHTML = '<div class="card"><div class="row between"><b>النتيجة: ' + Math.round(r.total * 100) + '%</b>' +

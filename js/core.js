@@ -16,10 +16,16 @@
      الحل: كل مقطع لاتيني بيتلف في bdi dir=ltr، والباقي عربي زي ما هو.
      بيتطبّق على نص متعمَّل esc بالفعل، فمفيش خطر حقن HTML. */
   MCE.isolateLatin = function (html) {
-    /* لف كل مقطع إنجليزي في bdi dir=ltr، ومعاه أي علامات ترقيم عربية حواليها:
-       أقواس · شرطات · علامات تنصيص · نقطتين · فاصلة · علامة استفهام.
-       من غير كده القوس بيتحسب على السياق العربي فيتقفل في مكان غلط. */
-    var s = String(html == null ? "" : html);
+    /* لو النص جايّ من البناء وفيه bdi جاهز، بنسيب الأجزاء المعزولة زي ما هي وبنعزل الباقي بس */
+    var raw = String(html == null ? "" : html);
+    if (raw.indexOf('<bdi dir="ltr">') >= 0) {
+      return raw.split(/(<bdi dir="ltr">[\s\S]*?<\/bdi>)/g).map(function (p, i) {
+        return i % 2 ? p : isolateRun(p);
+      }).join("");
+    }
+    return isolateRun(raw);
+  };
+  function isolateRun(s) {
     var OPEN = "(\\[{«\"'\u201C\u2018";
     var CLOSE = ")\\]}»\"'\u201D\u2019.,;:!?\u2026";
     var re = /[A-Za-z0-9][A-Za-z0-9'’\-\.\,\;\:\!\?\/\(\)\[\]\{«»"\u201C\u201D\u2018\u2019\u2026\+&%# ]*/g;
@@ -49,8 +55,14 @@
       last = e2;
     }
     return out + s.slice(last);
-  };
+  }
   MCE.escT = function (s) { return MCE.isolateLatin(MCE.esc(s)); };
+  /* للحقول اللي البناء حط فيها bdi: بيعمل esc لكل حاجة، وبعدين يرجّع وسوم bdi بس.
+     أي وسم تاني بيفضل متعمَّل esc، فمفيش خطر حقن HTML. */
+  MCE.escBdi = function (s) {
+    var x = MCE.esc(s).replace(/&lt;bdi dir=&quot;ltr&quot;&gt;/g, '<bdi dir="ltr">').replace(/&lt;\/bdi&gt;/g, "</bdi>");
+    return MCE.isolateLatin(x);
+  };
   MCE.todayKey = function (d) {
     d = d || new Date();
     var m = ("0" + (d.getMonth() + 1)).slice(-2), day = ("0" + d.getDate()).slice(-2);
