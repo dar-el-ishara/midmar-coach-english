@@ -471,7 +471,7 @@
     }).join("");
     return '<h1>خط الصوت</h1>' +
       '<div class="card"><b>الصوت: مولّد بالذكاء الاصطناعي (Gemini TTS) — <u>مش تسجيل بشري</u>.</b>' +
-      '<div class="tiny">الأصوات الخمسة معتمدة من محمد (Charon · Orus · Leda · Erinome · Sadachbia) والشرح بالعربي بصوت Sadachbia. ' +
+      '<div class="tiny">الأصوات الخمسة معتمدة من محمد (Charon · Leda · Erinome · Sadachbia) والشرح بالعربي بصوت Sadachbia. ' +
       (AM.generated ? 'الملفات المتولّدة بتشتغل من التطبيق مباشرة، ولو ملف مش موجود التطبيق بيرجع لصوت المتصفح (speechSynthesis) لحد ما يتولّد.' : 'لسه مفيش ملفات صوت متولّدة، فالتطبيق بيشغّل صوت المتصفح (speechSynthesis) مؤقتًا — برضه مش تسجيل بشري.') + '</div>' +
       '<div class="kv"><span>نصوص في المانيفست</span><b>' + (AM.texts || 0) + '</b></div>' +
       '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + ' / ' + (AM.texts || 0) + '</b></div>' +

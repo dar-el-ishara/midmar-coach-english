@@ -24,7 +24,8 @@ const ROLES = {
     instructions: "American English. A friendly football coach explaining something simply to an adult beginner: warm, patient, clear, unhurried. Speak at about 110 words per minute, with a short pause between sentences."
   },
   pitch: {
-    ar: "أوامر الملعب", voice: "Orus", lang: "en-US", rate: 1.05,
+    /* ٢٨/١٢: محمد قرر إن صوت أوامر الملعب هو نفسه صوت شرح المدرب (Charon) — Orus اتشال */
+    ar: "أوامر الملعب", voice: "Charon", lang: "en-US", rate: 1.05,
     note: "أوامر وتطبيق كروي — نبرة أمر",
     instructions: "American English. A coach calling a short command across a football pitch: firm, confident, direct. Speak at about 110 words per minute and leave a clear gap between commands. No shouting, no sing-song."
   },
