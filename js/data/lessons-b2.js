@@ -1,4 +1,4 @@
-/* دروس b2 — 55 درسًا مكتوبًا */
+/* دروس b2 — 60 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -15369,6 +15369,1367 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "My goal is to work abroad.",
     "a": "هدفي أشتغل بره."
+   }
+  ]
+ },
+ "U5-6-L06": {
+  "id": "U5-6-L06",
+  "titleEn": "Writing a job application pack",
+  "goal": "تكتب حزمة توظيف: CV + cover letter.",
+  "minutes": 32,
+  "explain": [
+   "الحزمة: CV صفحة + cover letter 200 كلمة.",
+   "الخطاب: ليه أنا · ماذا أقدم · مثال · طلب مقابلة.",
+   "الحزمة الجاهزة بتزود فرصك."
+  ],
+  "words": [
+   {
+    "en": "cover letter",
+    "ar": "خطاب تقديم",
+    "pron": "كَڤَر ليتَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A cover letter.",
+     "a": "خطاب تقديم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "apply for",
+    "ar": "يقدم على",
+    "pron": "أپلاي فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am applying for the coaching role.",
+     "a": "بقدم على وظيفة التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "relevant experience",
+    "ar": "خبرة مناسبة",
+    "pron": "ريليڤَنت إكسپيرينس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Five years of relevant experience.",
+     "a": "خمس سنين خبرة مناسبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "highlight",
+    "ar": "يبرز",
+    "pron": "هايلايت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Highlight your results.",
+     "a": "برز نتايجك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attach",
+    "ar": "يرفق",
+    "pron": "أتاتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I attach my CV.",
+     "a": "أرفق سيرتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "interview",
+    "ar": "مقابلة",
+    "pron": "إنتَرڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I would welcome an interview.",
+     "a": "أرحب بمقابلة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I am applying for the role.",
+     "a": "بقدم على الوظيفة."
+    },
+    {
+     "e": "I attach my CV.",
+     "a": "أرفق سيرتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I am applying for the youth coach role with five years of relevant experience.",
+     "a": "بقدم على وظيفة مدرب ناشئين بخمس سنين خبرة مناسبة."
+    },
+    {
+     "e": "I highlight two results: promotion and a new session library.",
+     "a": "ببرز نتيجتين: الصعود ومكتبة حصص جديدة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب cover letter 6 سطور",
+    "model": "Dear Sir or Madam, I am applying for the youth coach role at your academy. I have five years of relevant experience with under-14 and under-16 teams. My strength is session planning and analysis. I highlight two results: promotion in 2025 and a new session library. I attach my CV and I would welcome an interview. Kind regards, Mohamed Ali."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ الخطاب بصوت عالي",
+    "model": "I am applying for the youth coach role. I have five years of relevant experience and I attach my CV."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «cover letter»؟",
+    "options": [
+     "خطاب تقديم",
+     "يقدم على",
+     "خبرة مناسبة",
+     "يبرز"
+    ],
+    "answer": 0,
+    "why": "cover letter = خطاب تقديم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يقدم على» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "cover letter",
+     "apply for",
+     "relevant experience",
+     "highlight"
+    ],
+    "answer": 1,
+    "why": "يقدم على = apply for"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "am",
+     "of",
+     "for",
+     "the",
+     "role",
+     "with",
+     "five",
+     "youth",
+     "coach",
+     "years",
+     "applying",
+     "relevant",
+     "experience."
+    ],
+    "answer": "I am applying for the youth coach role with five years of relevant experience.",
+    "ar": "بقدم على وظيفة مدرب ناشئين بخمس سنين خبرة مناسبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I am applying for the youth coach role with five years of relevant experience.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خبرة مناسبة",
+     "يبرز",
+     "بقدم على وظيفة مدرب ناشئين بخمس سنين خبرة مناسبة.",
+     "بقدم على الوظيفة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بقدم على وظيفة مدرب ناشئين بخمس سنين خبرة مناسبة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خبرة مناسبة» — تقول إيه في الملعب؟",
+    "options": [
+     "cover letter",
+     "apply for",
+     "highlight",
+     "relevant experience"
+    ],
+    "answer": 3,
+    "why": "خبرة مناسبة = relevant experience"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "cover letter =؟",
+    "options": [
+     "خطاب تقديم",
+     "سيرة ذاتية",
+     "توصية"
+    ],
+    "answer": 0,
+    "why": "cover letter."
+   },
+   {
+    "q": "relevant experience =؟",
+    "options": [
+     "خبرة مناسبة",
+     "خبرة قديمة",
+     "خبرة قليلة"
+    ],
+    "answer": 0,
+    "why": "relevant experience."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "cover letter",
+     "back": "خطاب تقديم"
+    },
+    {
+     "front": "apply for",
+     "back": "يقدم على"
+    },
+    {
+     "front": "relevant experience",
+     "back": "خبرة مناسبة"
+    },
+    {
+     "front": "highlight",
+     "back": "يبرز"
+    },
+    {
+     "front": "attach",
+     "back": "يرفق"
+    },
+    {
+     "front": "interview",
+     "back": "مقابلة"
+    }
+   ],
+   "prev": [
+    "U5-6-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: apply, experience, interview.",
+   "bullets": [
+    "أقدم · خبرة · مقابلة"
+   ],
+   "examples": [
+    {
+     "e": "I attach my CV.",
+     "a": "أرفق سيرتي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Highlight your results.",
+    "a": "برز نتايجك."
+   }
+  ]
+ },
+ "U5-6-L07": {
+  "id": "U5-6-L07",
+  "titleEn": "A full working week in a foreign academy",
+  "goal": "تتعامل مع أسبوع عمل كامل في أكاديمية أجنبية.",
+  "minutes": 32,
+  "explain": [
+   "المهام: plan sessions · lead drills · write reports · join meetings · talk to parents.",
+   "الجمل: On Monday I plan three sessions. On Tuesday I lead the under-14 group.",
+   "الأسبوع الكامل بيجمع كل المهارات."
+  ],
+  "words": [
+   {
+    "en": "lead",
+    "ar": "يقود",
+    "pron": "ليد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I lead the under-14 group.",
+     "a": "أنا بقود مجموعة تحت 14"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan sessions",
+    "ar": "يخطط حصص",
+    "pron": "پلان سيشنز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I plan three sessions.",
+     "a": "بخطط تلات حصص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two reports a week.",
+     "a": "تقريرين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "meeting",
+    "ar": "اجتماع",
+    "pron": "ميتينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A staff meeting on Thursday.",
+     "a": "اجتماع جهاز الخميس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "parents",
+    "ar": "أولياء الأمور",
+    "pron": "پيرنتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Talk to parents on Friday.",
+     "a": "اتكلم مع الأهل الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "schedule",
+    "ar": "جدول",
+    "pron": "سكيدجول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A full schedule.",
+     "a": "جدول كامل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My schedule is full.",
+     "a": "جدولي كامل."
+    },
+    {
+     "e": "I lead the team.",
+     "a": "أنا بقود الفريق."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "On Monday I plan three sessions and on Tuesday I lead the under-14 group.",
+     "a": "الاتنين بخطط تلات حصص والتلات بقود مجموعة تحت 14."
+    },
+    {
+     "e": "Thursday is the staff meeting and Friday is parent meetings.",
+     "a": "الخميس اجتماع الجهاز والجمعة مقابلات الأهل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب أسبوع عمل كامل في 6 جمل",
+    "model": "On Monday I plan three sessions and review the last match. On Tuesday I lead the under-14 group. On Wednesday I write two reports. On Thursday I join the staff meeting. On Friday I meet parents. On Saturday I analyse the match."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح أسبوعك في دقيقة",
+    "model": "On Monday I plan sessions. On Tuesday I lead the under-14 group. On Thursday I join the staff meeting and on Friday I meet parents."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «lead»؟",
+    "options": [
+     "يقود",
+     "يخطط حصص",
+     "تقرير",
+     "اجتماع"
+    ],
+    "answer": 0,
+    "why": "lead = يقود"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يخطط حصص» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "lead",
+     "plan sessions",
+     "report",
+     "meeting"
+    ],
+    "answer": 1,
+    "why": "يخطط حصص = plan sessions"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "I",
+     "On",
+     "on",
+     "and",
+     "the",
+     "plan",
+     "lead",
+     "three",
+     "Monday",
+     "group.",
+     "Tuesday",
+     "sessions",
+     "under-14"
+    ],
+    "answer": "On Monday I plan three sessions and on Tuesday I lead the under-14 group.",
+    "ar": "الاتنين بخطط تلات حصص والتلات بقود مجموعة تحت 14."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «On Monday I plan three sessions and on Tuesday I lead the under-14 group.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تقرير",
+     "اجتماع",
+     "الاتنين بخطط تلات حصص والتلات بقود مجموعة تحت 14.",
+     "جدولي كامل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الاتنين بخطط تلات حصص والتلات بقود مجموعة تحت 14."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تقرير» — تقول إيه في الملعب؟",
+    "options": [
+     "lead",
+     "plan sessions",
+     "meeting",
+     "report"
+    ],
+    "answer": 3,
+    "why": "تقرير = report"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "lead =؟",
+    "options": [
+     "يقود",
+     "يخطط",
+     "يكتب"
+    ],
+    "answer": 0,
+    "why": "lead."
+   },
+   {
+    "q": "schedule =؟",
+    "options": [
+     "جدول",
+     "تقرير",
+     "اجتماع"
+    ],
+    "answer": 0,
+    "why": "schedule."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "lead",
+     "back": "يقود"
+    },
+    {
+     "front": "plan sessions",
+     "back": "يخطط حصص"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    },
+    {
+     "front": "meeting",
+     "back": "اجتماع"
+    },
+    {
+     "front": "parents",
+     "back": "أولياء الأمور"
+    },
+    {
+     "front": "schedule",
+     "back": "جدول"
+    }
+   ],
+   "prev": [
+    "U5-6-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 مهام: plan, lead, report.",
+   "bullets": [
+    "خطط · قود · تقرير"
+   ],
+   "examples": [
+    {
+     "e": "I plan three sessions.",
+     "a": "بخطط تلات حصص."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A full schedule.",
+    "a": "جدول كامل."
+   }
+  ]
+ },
+ "U5-6-L08": {
+  "id": "U5-6-L08",
+  "titleEn": "Graduation project: five work documents",
+  "goal": "تجهز مشروع تخرج: 5 وثائق عمل بالإنجليزي.",
+  "minutes": 34,
+  "explain": [
+   "الوثائق: خطة حصة · تقرير لاعب · تحليل خصم · تقرير مباراة · خطاب رسمي.",
+   "كل وثيقة بمعاييرها.",
+   "دي حصيلة المنهج كله."
+  ],
+  "words": [
+   {
+    "en": "graduation project",
+    "ar": "مشروع التخرج",
+    "pron": "جرادجوويشِن پروجكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The graduation project.",
+     "a": "مشروع التخرج"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "document",
+    "ar": "وثيقة",
+    "pron": "دوكيومنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Five work documents.",
+     "a": "خمس وثائق عمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "standard",
+    "ar": "معيار",
+    "pron": "ستاندرد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Each document has a standard.",
+     "a": "كل وثيقة لها معيار"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "portfolio",
+    "ar": "ملف أعمال",
+    "pron": "پورتـفوليو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A professional portfolio.",
+     "a": "ملف أعمال احترافي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Peer review.",
+     "a": "مراجعة من زميل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "submit",
+    "ar": "يقدم",
+    "pron": "سَبمِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Submit the portfolio.",
+     "a": "قدم ملف الأعمال"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a portfolio.",
+     "a": "عندي ملف أعمال."
+    },
+    {
+     "e": "Submit it on time.",
+     "a": "قدمه في الميعاد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The portfolio contains a session plan, a player report, an opponent analysis, a match report and a formal letter.",
+     "a": "ملف الأعمال فيه خطة حصة وتقرير لاعب وتحليل خصم وتقرير مباراة وخطاب رسمي."
+    },
+    {
+     "e": "Each document is reviewed against a clear standard.",
+     "a": "كل وثيقة بتتراجع على معيار واضح."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب قائمة مشروع التخرج بمعاييره",
+    "model": "1. Session plan: clear objective and progression. 2. Player report: four criteria with evidence. 3. Opponent analysis: shape, strengths, plan. 4. Match report: result, turning point, next steps. 5. Formal letter: correct structure and polite request."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض المشروع في دقيقة",
+    "model": "My portfolio has five documents. The session plan has a clear objective and the player report has evidence for every score."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «graduation project»؟",
+    "options": [
+     "مشروع التخرج",
+     "وثيقة",
+     "معيار",
+     "ملف أعمال"
+    ],
+    "answer": 0,
+    "why": "graduation project = مشروع التخرج"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «وثيقة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "graduation project",
+     "document",
+     "standard",
+     "portfolio"
+    ],
+    "answer": 1,
+    "why": "وثيقة = document"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "an",
+     "The",
+     "and",
+     "plan,",
+     "match",
+     "player",
+     "report",
+     "formal",
+     "session",
+     "report,",
+     "letter.",
+     "contains",
+     "opponent",
+     "portfolio",
+     "analysis,"
+    ],
+    "answer": "The portfolio contains a session plan, a player report, an opponent analysis, a match report and a formal letter.",
+    "ar": "ملف الأعمال فيه خطة حصة وتقرير لاعب وتحليل خصم وتقرير مباراة وخطاب رسمي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The portfolio contains a session plan, a player report, an opponent analysis, a match report and a formal letter.» — إيه اللي بيطلبه؟",
+    "options": [
+     "معيار",
+     "ملف أعمال",
+     "ملف الأعمال فيه خطة حصة وتقرير لاعب وتحليل خصم وتقرير مباراة وخطاب رسمي.",
+     "عندي ملف أعمال."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ملف الأعمال فيه خطة حصة وتقرير لاعب وتحليل خصم وتقرير مباراة وخطاب رسمي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «معيار» — تقول إيه في الملعب؟",
+    "options": [
+     "graduation project",
+     "document",
+     "portfolio",
+     "standard"
+    ],
+    "answer": 3,
+    "why": "معيار = standard"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "portfolio =؟",
+    "options": [
+     "ملف أعمال",
+     "وثيقة",
+     "معيار"
+    ],
+    "answer": 0,
+    "why": "portfolio."
+   },
+   {
+    "q": "submit =؟",
+    "options": [
+     "يقدم",
+     "يؤجل",
+     "يلغي"
+    ],
+    "answer": 0,
+    "why": "submit."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "graduation project",
+     "back": "مشروع التخرج"
+    },
+    {
+     "front": "document",
+     "back": "وثيقة"
+    },
+    {
+     "front": "standard",
+     "back": "معيار"
+    },
+    {
+     "front": "portfolio",
+     "back": "ملف أعمال"
+    },
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "submit",
+     "back": "يقدم"
+    }
+   ],
+   "prev": [
+    "U5-6-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 وثائق: plan, report, analysis.",
+   "bullets": [
+    "خطة · تقرير · تحليل"
+   ],
+   "examples": [
+    {
+     "e": "Five work documents.",
+     "a": "خمس وثائق عمل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Peer review.",
+    "a": "مراجعة من زميل."
+   }
+  ]
+ },
+ "U5-6-L09": {
+  "id": "U5-6-L09",
+  "titleEn": "Final B2 test, four skills",
+  "goal": "تختبر مستواك النهائي B2 في الأربع مهارات.",
+  "minutes": 34,
+  "explain": [
+   "القراءة: فصل كتاب · الاستماع: محاضرة مؤتمر · الكتابة: تحليل 400 كلمة · الكلام: مقابلة عمل.",
+   "المعيار: 70% يعني جاهز للعمل بالإنجليزي.",
+   "الاختبار النهائي وثيقة تقدم."
+  ],
+  "words": [
+   {
+    "en": "final test",
+    "ar": "الاختبار النهائي",
+    "pron": "فاينل تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The final B2 test.",
+     "a": "الاختبار النهائي B2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "section",
+    "ar": "قسم",
+    "pron": "سيكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four sections.",
+     "a": "أربع أقسام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "score",
+    "ar": "درجة",
+    "pron": "سكور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The score is out of one hundred.",
+     "a": "الدرجة من مية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "criterion",
+    "ar": "معيار",
+    "pron": "كرايتيريَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Each criterion is marked.",
+     "a": "كل معيار بيتصحح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "certificate",
+    "ar": "شهادة",
+    "pron": "سِرتيفيكِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A certificate of completion.",
+     "a": "شهادة إتمام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "level",
+    "ar": "مستوى",
+    "pron": "ليڤل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Your level is B2.",
+     "a": "مستواك B2"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My level is B2.",
+     "a": "مستواي B2."
+    },
+    {
+     "e": "I received the certificate.",
+     "a": "استلمت الشهادة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The speaking section is a full job interview.",
+     "a": "قسم الكلام مقابلة عمل كاملة."
+    },
+    {
+     "e": "The writing section is a four-hundred-word analysis.",
+     "a": "قسم الكتابة تحليل 400 كلمة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تحليل 400 كلمة (اختبار الكتابة)",
+    "model": "Context: a league match against a direct rival. In possession we used width and made sixteen progressive passes, but only four shots on target. Out of possession we pressed in the first line and won the second ball eleven times. Numbers: xG 1.4, PPDA 8.1, possession 54 percent. The turning point was the substitution after sixty minutes. Conclusion: the plan worked, but finishing needs work. Recommendations: shooting practice twice a week and earlier pressing triggers."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل المقابلة (اختبار الكلام)",
+    "model": "I am a youth coach with five years of experience. My strength is planning and analysis. My goal is to work in a professional academy."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «final test»؟",
+    "options": [
+     "الاختبار النهائي",
+     "قسم",
+     "درجة",
+     "معيار"
+    ],
+    "answer": 0,
+    "why": "final test = الاختبار النهائي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قسم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "final test",
+     "section",
+     "score",
+     "criterion"
+    ],
+    "answer": 1,
+    "why": "قسم = section"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "is",
+     "The",
+     "job",
+     "full",
+     "section",
+     "speaking",
+     "interview."
+    ],
+    "answer": "The speaking section is a full job interview.",
+    "ar": "قسم الكلام مقابلة عمل كاملة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The speaking section is a full job interview.» — إيه اللي بيطلبه؟",
+    "options": [
+     "درجة",
+     "معيار",
+     "قسم الكلام مقابلة عمل كاملة.",
+     "مستواي B2."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قسم الكلام مقابلة عمل كاملة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «درجة» — تقول إيه في الملعب؟",
+    "options": [
+     "final test",
+     "section",
+     "criterion",
+     "score"
+    ],
+    "answer": 3,
+    "why": "درجة = score"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "certificate =؟",
+    "options": [
+     "شهادة",
+     "اختبار",
+     "درجة"
+    ],
+    "answer": 0,
+    "why": "certificate."
+   },
+   {
+    "q": "level =؟",
+    "options": [
+     "مستوى",
+     "قسم",
+     "معيار"
+    ],
+    "answer": 0,
+    "why": "level."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "final test",
+     "back": "الاختبار النهائي"
+    },
+    {
+     "front": "section",
+     "back": "قسم"
+    },
+    {
+     "front": "score",
+     "back": "درجة"
+    },
+    {
+     "front": "criterion",
+     "back": "معيار"
+    },
+    {
+     "front": "certificate",
+     "back": "شهادة"
+    },
+    {
+     "front": "level",
+     "back": "مستوى"
+    }
+   ],
+   "prev": [
+    "U5-6-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "4 أقسام: reading, listening, writing, speaking.",
+   "bullets": [
+    "قراءة · استماع · كتابة · كلام"
+   ],
+   "examples": [
+    {
+     "e": "My level is B2.",
+     "a": "مستواي B2."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A certificate of completion.",
+    "a": "شهادة إتمام."
+   }
+  ]
+ },
+ "U5-6-L10": {
+  "id": "U5-6-L10",
+  "titleEn": "Plan for C1 and beyond",
+  "goal": "تبني خطة C1 والاستمرار بعد المنهج.",
+  "minutes": 28,
+  "explain": [
+   "C1 = تفاوض، محاضرات، كتابة أكاديمية، مصطلحات متخصصة.",
+   "خطتك: قراءة أسبوعية · محاضرات · محادثة مع أجانب · كتابة شهرية.",
+   "الاستمرار أهم من الوصول."
+  ],
+  "words": [
+   {
+    "en": "continue",
+    "ar": "يكمل",
+    "pron": "كونتينيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Continue every week.",
+     "a": "كمّل كل أسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "advanced",
+    "ar": "متقدم",
+    "pron": "أدڤانست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Advanced English.",
+     "a": "إنجليزي متقدم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "negotiate",
+    "ar": "يتفاوض",
+    "pron": "نيجوشييت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Negotiate a contract.",
+     "a": "تفاوض على عقد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "academic writing",
+    "ar": "كتابة أكاديمية",
+    "pron": "أكاديميك رايتينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Academic writing skills.",
+     "a": "مهارات الكتابة الأكاديمية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fluency",
+    "ar": "طلاقة",
+    "pron": "فلوينسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Fluency comes from use.",
+     "a": "الطلاقة بتيجي من الاستخدام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "habit",
+    "ar": "عادة",
+    "pron": "هابِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A daily habit.",
+     "a": "عادة يومية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "A daily habit.",
+     "a": "عادة يومية."
+    },
+    {
+     "e": "Fluency comes from use.",
+     "a": "الطلاقة بتيجي من الاستخدام."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "At C1 I will negotiate contracts and give lectures in English.",
+     "a": "في C1 هتفاوض على عقود وأدي محاضرات بالإنجليزي."
+    },
+    {
+     "e": "The habit matters more than the level.",
+     "a": "العادة أهم من المستوى."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن خطة C1",
+    "model": "My next goal is C1 English. I will read one chapter a week and listen to two lectures a month. I will write one report every month. I will speak with foreign coaches when I can. Fluency comes from use, so I will keep a daily habit."
+   },
+   {
+    "type": "say",
+    "prompt": "قول خطتك بصوت عالي",
+    "model": "My goal is C1. I will read every week and write every month. Fluency comes from use."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «continue»؟",
+    "options": [
+     "يكمل",
+     "متقدم",
+     "يتفاوض",
+     "كتابة أكاديمية"
+    ],
+    "answer": 0,
+    "why": "continue = يكمل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «متقدم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "continue",
+     "advanced",
+     "negotiate",
+     "academic writing"
+    ],
+    "answer": 1,
+    "why": "متقدم = advanced"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "At",
+     "C1",
+     "in",
+     "and",
+     "will",
+     "give",
+     "lectures",
+     "English.",
+     "negotiate",
+     "contracts"
+    ],
+    "answer": "At C1 I will negotiate contracts and give lectures in English.",
+    "ar": "في C1 هتفاوض على عقود وأدي محاضرات بالإنجليزي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «At C1 I will negotiate contracts and give lectures in English.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يتفاوض",
+     "كتابة أكاديمية",
+     "في C1 هتفاوض على عقود وأدي محاضرات بالإنجليزي.",
+     "عادة يومية."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في C1 هتفاوض على عقود وأدي محاضرات بالإنجليزي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يتفاوض» — تقول إيه في الملعب؟",
+    "options": [
+     "continue",
+     "advanced",
+     "academic writing",
+     "negotiate"
+    ],
+    "answer": 3,
+    "why": "يتفاوض = negotiate"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "fluency =؟",
+    "options": [
+     "طلاقة",
+     "سرعة",
+     "دقة"
+    ],
+    "answer": 0,
+    "why": "fluency."
+   },
+   {
+    "q": "habit =؟",
+    "options": [
+     "عادة",
+     "هدف",
+     "مستوى"
+    ],
+    "answer": 0,
+    "why": "habit."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "continue",
+     "back": "يكمل"
+    },
+    {
+     "front": "advanced",
+     "back": "متقدم"
+    },
+    {
+     "front": "negotiate",
+     "back": "يتفاوض"
+    },
+    {
+     "front": "academic writing",
+     "back": "كتابة أكاديمية"
+    },
+    {
+     "front": "fluency",
+     "back": "طلاقة"
+    },
+    {
+     "front": "habit",
+     "back": "عادة"
+    }
+   ],
+   "prev": [
+    "U5-6-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: continue, habit, fluency.",
+   "bullets": [
+    "كمّل · عادة · طلاقة"
+   ],
+   "examples": [
+    {
+     "e": "Continue every week.",
+     "a": "كمّل كل أسبوع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Academic writing skills.",
+    "a": "مهارات الكتابة الأكاديمية."
    }
   ]
  }
