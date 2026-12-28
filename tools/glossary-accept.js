@@ -8,10 +8,11 @@ const ROOT = path.join(__dirname, "..");
 const gfile = path.join(ROOT, "js", "data", "glossary.js");
 
 /* ---------- ١) قراءة المعجم ---------- */
-const raw = fs.readFileSync(gfile, "utf8");
-const dataStart = raw.indexOf("[");
-const header = raw.slice(0, dataStart);
-const data = JSON.parse(raw.slice(dataStart).replace(/;\s*$/, ""));
+const GF = require("./lib/glossfile");
+const parsed = GF.read();
+const header = parsed.header;
+const data = parsed.data;
+const aliases = parsed.aliases;
 
 /* ---------- ٢) النطق: مصادر حقيقية ---------- */
 const WIKT = "https://en.wiktionary.org/wiki/";
@@ -42,7 +43,7 @@ data.forEach((g) => {
     g.ipa = ""; g.ipa_source = ""; g.ipa_note = "مفيش IPA موثوق";
   }
 });
-fs.writeFileSync(gfile, header + JSON.stringify(data) + ";\n");
+GF.write(header, data, aliases);
 fs.writeFileSync(path.join(ROOT, "docs", "ipa-fixes.json"), JSON.stringify({ applied: applied.length, entries: applied, noSource: NO_SOURCE }, null, 1));
 
 /* ---------- ٣) الفحص على ٥ محاور (على البيانات النهائية) ---------- */

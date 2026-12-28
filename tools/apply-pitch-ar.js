@@ -8,10 +8,11 @@ const ROOT = path.join(__dirname, "..");
 const gfile = path.join(ROOT, "js", "data", "glossary.js");
 const T = JSON.parse(fs.readFileSync(path.join(ROOT, "content", "datasets", "pitch-ar-translations.json"), "utf8"));
 
-const raw = fs.readFileSync(gfile, "utf8");
-const i = raw.indexOf("[");
-const header = raw.slice(0, i);
-const data = JSON.parse(raw.slice(i).replace(/;\s*$/, ""));
+const GF = require("./lib/glossfile");
+const parsed = GF.read();
+const header = parsed.header;
+const data = parsed.data;
+const aliases = parsed.aliases;
 
 const log = { filled: 0, split: 0, review: [], notFound: [] };
 data.forEach((g) => {
@@ -31,7 +32,7 @@ data.forEach((g) => {
   log.detail.push({ id: g.id, en: g.ex_pitch, before: before.ex_pitch_ar, after: g.ex_pitch_ar, split: !!t.split, review: !!t.review });
 });
 
-fs.writeFileSync(gfile, header + JSON.stringify(data) + ";\n");
+GF.write(header, data, aliases);
 const summary = { filled: log.filled, split: log.split, review: log.review.length, notFound: log.notFound.length, notFoundIds: log.notFound, reviewIds: log.review };
 fs.writeFileSync(path.join(ROOT, "docs", "pitch-ar-fixes.json"), JSON.stringify({ summary, entries: log.detail || [] }, null, 1));
 console.log(JSON.stringify(summary, null, 1));

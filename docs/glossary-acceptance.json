@@ -1,16 +1,16 @@
 {
  "summary": {
-  "total": 1847,
-  "withIpa": 1844,
+  "total": 1846,
+  "withIpa": 1843,
   "withoutIpa": 3,
   "ipaFixedNow": 6,
   "needsExpert": 3,
-  "okAllAxes": 1842,
-  "needsReview": 5,
+  "okAllAxes": 1843,
+  "needsReview": 3,
   "issues": [
    {
     "axis": "writing",
-    "count": 1
+    "count": 0
    },
    {
     "axis": "meaning",
@@ -18,7 +18,7 @@
    },
    {
     "axis": "translation",
-    "count": 1
+    "count": 0
    },
    {
     "axis": "context",
@@ -10464,14 +10464,12 @@
   {
    "id": "one-hundred",
    "en": "one hundred",
-   "ar": "100",
+   "ar": "مية",
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈwʌn ˈhʌndrəd/",
-   "status": "needs-review",
-   "problems": [
-    "translation: الترجمة مش عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "one-more",
@@ -10655,25 +10653,13 @@
   },
   {
    "id": "organisation",
-   "en": "organization",
+   "en": "Organization",
    "ar": "تنظيم",
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˌɔrɡənɪˈzeɪʃən/",
    "status": "ok",
    "problems": []
-  },
-  {
-   "id": "organization",
-   "en": "Organization",
-   "ar": "التنظيم",
-   "pos": "اسم",
-   "level": "A1",
-   "ipa": "/ˌɔrɡənəˈzeɪʃən/",
-   "status": "needs-review",
-   "problems": [
-    "writing: مكرر مع organisation"
-   ]
   },
   {
    "id": "organize",
