@@ -22,7 +22,7 @@ window.EXITTESTS = [
       "options": [
        "الفيست أصفر.",
        "ده غلط صغير.",
-       "دي رشاقة.",
+       "تدريب الرشاقة مرتين في الأسبوع",
        "الحصة 60 دقيقة."
       ],
       "answer": 3,
@@ -36,7 +36,7 @@ window.EXITTESTS = [
        "الفيست أصفر.",
        "الحصة 60 دقيقة.",
        "ده غلط صغير.",
-       "دي رشاقة."
+       "تدريب الرشاقة مرتين في الأسبوع"
       ],
       "answer": 0,
       "why": "The bib is yellow. = الفيست أصفر."
@@ -49,23 +49,23 @@ window.EXITTESTS = [
        "الحصة 60 دقيقة.",
        "ده غلط صغير.",
        "الفيست أصفر.",
-       "دي رشاقة."
+       "تدريب الرشاقة مرتين في الأسبوع"
       ],
       "answer": 1,
       "why": "It is a small mistake. = ده غلط صغير."
      },
      {
       "type": "listen",
-      "audio": "This is an agility.",
+      "audio": "Agility training is twice a week.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
        "الحصة 60 دقيقة.",
        "الفيست أصفر.",
-       "دي رشاقة.",
+       "تدريب الرشاقة مرتين في الأسبوع",
        "ده غلط صغير."
       ],
       "answer": 2,
-      "why": "This is an agility. = دي رشاقة."
+      "why": "Agility training is twice a week. = تدريب الرشاقة مرتين في الأسبوع"
      }
     ]
    },
@@ -266,55 +266,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "He has a fever.",
+      "audio": "What is his age?",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "عنده سخونية",
-       "المدرب عمل كلام للفريق.",
-       "المترو سريع",
-       "المدير مشغول"
+       "عمره كام؟",
+       "قدمه الشمال محتاجة شغل",
+       "الفريق جاهز",
+       "بنتدرب مرتين في الأسبوع"
       ],
       "answer": 0,
-      "why": "He has a fever. = عنده سخونية"
+      "why": "What is his age? = عمره كام؟"
      },
      {
       "type": "listen",
-      "audio": "The coach gave a team talk.",
+      "audio": "His left foot needs work.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "عنده سخونية",
-       "المدرب عمل كلام للفريق.",
-       "المترو سريع",
-       "المدير مشغول"
+       "عمره كام؟",
+       "قدمه الشمال محتاجة شغل",
+       "الفريق جاهز",
+       "بنتدرب مرتين في الأسبوع"
       ],
       "answer": 1,
-      "why": "The coach gave a team talk. = المدرب عمل كلام للفريق."
+      "why": "His left foot needs work. = قدمه الشمال محتاجة شغل"
      },
      {
       "type": "listen",
-      "audio": "The metro is fast.",
+      "audio": "The team is ready.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "عنده سخونية",
-       "المدرب عمل كلام للفريق.",
-       "المترو سريع",
-       "المدير مشغول"
+       "عمره كام؟",
+       "قدمه الشمال محتاجة شغل",
+       "الفريق جاهز",
+       "بنتدرب مرتين في الأسبوع"
       ],
       "answer": 2,
-      "why": "The metro is fast. = المترو سريع"
+      "why": "The team is ready. = الفريق جاهز"
      },
      {
       "type": "listen",
-      "audio": "The manager is busy.",
+      "audio": "We train twice a week.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "عنده سخونية",
-       "المدرب عمل كلام للفريق.",
-       "المترو سريع",
-       "المدير مشغول"
+       "عمره كام؟",
+       "قدمه الشمال محتاجة شغل",
+       "الفريق جاهز",
+       "بنتدرب مرتين في الأسبوع"
       ],
       "answer": 3,
-      "why": "The manager is busy. = المدير مشغول"
+      "why": "We train twice a week. = بنتدرب مرتين في الأسبوع"
      }
     ]
    },
@@ -512,55 +512,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Sharp edges, be careful.",
+      "audio": "He needs first aid.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "هتصل بيك",
-       "حواف حادة، خد بالك",
-       "ده روتين يومي.",
-       "التكلفة كام؟"
+       "كور التدريب قديمة",
+       "محتاج إسعاف أولي",
+       "محتاج يومين راحة",
+       "أنا بشتغل دلوقتي"
       ],
       "answer": 1,
-      "why": "Sharp edges, be careful. = حواف حادة، خد بالك"
+      "why": "He needs first aid. = محتاج إسعاف أولي"
      },
      {
       "type": "listen",
-      "audio": "I will call you.",
+      "audio": "Training balls are old.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "حواف حادة، خد بالك",
-       "ده روتين يومي.",
-       "هتصل بيك",
-       "التكلفة كام؟"
+       "محتاج إسعاف أولي",
+       "محتاج يومين راحة",
+       "كور التدريب قديمة",
+       "أنا بشتغل دلوقتي"
       ],
       "answer": 2,
-      "why": "I will call you. = هتصل بيك"
+      "why": "Training balls are old. = كور التدريب قديمة"
      },
      {
       "type": "listen",
-      "audio": "This is a daily routine.",
+      "audio": "He needs two days of rest.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "حواف حادة، خد بالك",
-       "هتصل بيك",
-       "التكلفة كام؟",
-       "ده روتين يومي."
+       "محتاج إسعاف أولي",
+       "كور التدريب قديمة",
+       "أنا بشتغل دلوقتي",
+       "محتاج يومين راحة"
       ],
       "answer": 3,
-      "why": "This is a daily routine. = ده روتين يومي."
+      "why": "He needs two days of rest. = محتاج يومين راحة"
      },
      {
       "type": "listen",
-      "audio": "What is the cost?",
+      "audio": "I am working now.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "التكلفة كام؟",
-       "حواف حادة، خد بالك",
-       "هتصل بيك",
-       "ده روتين يومي."
+       "أنا بشتغل دلوقتي",
+       "محتاج إسعاف أولي",
+       "كور التدريب قديمة",
+       "محتاج يومين راحة"
       ],
       "answer": 0,
-      "why": "What is the cost? = التكلفة كام؟"
+      "why": "I am working now. = أنا بشتغل دلوقتي"
      }
     ]
    },
@@ -585,40 +585,40 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "The hotel is near. I have a booking. Check in at two. Check out at eleven.",
+    "passage": "Do you coach here? I don't work on Friday. He doesn't train today. Do you always arrive early?",
     "items": [
      {
-      "q": "في الفقرة: «The hotel is near.» — معناها إيه؟",
+      "q": "في الفقرة: «Do you coach here?» — معناها إيه؟",
       "options": [
-       "عندي حجز",
-       "الدخول الساعة اتنين",
-       "الخروج الساعة حداشر",
-       "الفندق قريب"
+       "أنا مش بشتغل الجمعة",
+       "هو مش بيتدرب النهاردة",
+       "بتوصل بدري دايمًا؟",
+       "إنت بتدرب هنا؟"
       ],
       "answer": 3,
-      "why": "The hotel is near. = الفندق قريب"
+      "why": "Do you coach here? = إنت بتدرب هنا؟"
      },
      {
-      "q": "في الفقرة: «I have a booking.» — معناها إيه؟",
+      "q": "في الفقرة: «I don't work on Friday.» — معناها إيه؟",
       "options": [
-       "عندي حجز",
-       "الفندق قريب",
-       "الدخول الساعة اتنين",
-       "الخروج الساعة حداشر"
+       "أنا مش بشتغل الجمعة",
+       "إنت بتدرب هنا؟",
+       "هو مش بيتدرب النهاردة",
+       "بتوصل بدري دايمًا؟"
       ],
       "answer": 0,
-      "why": "I have a booking. = عندي حجز"
+      "why": "I don't work on Friday. = أنا مش بشتغل الجمعة"
      },
      {
-      "q": "في الفقرة: «Check in at two.» — معناها إيه؟",
+      "q": "في الفقرة: «He doesn't train today.» — معناها إيه؟",
       "options": [
-       "الفندق قريب",
-       "الدخول الساعة اتنين",
-       "عندي حجز",
-       "الخروج الساعة حداشر"
+       "إنت بتدرب هنا؟",
+       "هو مش بيتدرب النهاردة",
+       "أنا مش بشتغل الجمعة",
+       "بتوصل بدري دايمًا؟"
       ],
       "answer": 1,
-      "why": "Check in at two. = الدخول الساعة اتنين"
+      "why": "He doesn't train today. = هو مش بيتدرب النهاردة"
      }
     ]
    },
@@ -764,55 +764,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Players will be able to pass.",
+      "audio": "Go on a quick break.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "خلصنا الساعة سبعة",
-       "نقطة ضعفهم الناحية اليمين",
-       "اللاعيبة هيقدروا يمرروا",
-       "الأسبوع الجاي بنلعب بره"
+       "هنتدرب بكرة",
+       "متاح يوم الجمعة؟",
+       "اطلع في هجمة سريعة",
+       "نقطة التحول كان الهدف"
       ],
       "answer": 2,
-      "why": "Players will be able to pass. = اللاعيبة هيقدروا يمرروا"
+      "why": "Go on a quick break. = اطلع في هجمة سريعة"
      },
      {
       "type": "listen",
-      "audio": "We finished at seven.",
+      "audio": "We are going to train tomorrow.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اللاعيبة هيقدروا يمرروا",
-       "نقطة ضعفهم الناحية اليمين",
-       "الأسبوع الجاي بنلعب بره",
-       "خلصنا الساعة سبعة"
+       "اطلع في هجمة سريعة",
+       "متاح يوم الجمعة؟",
+       "نقطة التحول كان الهدف",
+       "هنتدرب بكرة"
       ],
       "answer": 3,
-      "why": "We finished at seven. = خلصنا الساعة سبعة"
+      "why": "We are going to train tomorrow. = هنتدرب بكرة"
      },
      {
       "type": "listen",
-      "audio": "Their weakness is the right side.",
+      "audio": "Is it available on Friday?",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "نقطة ضعفهم الناحية اليمين",
-       "اللاعيبة هيقدروا يمرروا",
-       "خلصنا الساعة سبعة",
-       "الأسبوع الجاي بنلعب بره"
+       "متاح يوم الجمعة؟",
+       "اطلع في هجمة سريعة",
+       "هنتدرب بكرة",
+       "نقطة التحول كان الهدف"
       ],
       "answer": 0,
-      "why": "Their weakness is the right side. = نقطة ضعفهم الناحية اليمين"
+      "why": "Is it available on Friday? = متاح يوم الجمعة؟"
      },
      {
       "type": "listen",
-      "audio": "Next week we play away.",
+      "audio": "The turning point was the goal.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اللاعيبة هيقدروا يمرروا",
-       "الأسبوع الجاي بنلعب بره",
-       "خلصنا الساعة سبعة",
-       "نقطة ضعفهم الناحية اليمين"
+       "اطلع في هجمة سريعة",
+       "نقطة التحول كان الهدف",
+       "هنتدرب بكرة",
+       "متاح يوم الجمعة؟"
       ],
       "answer": 1,
-      "why": "Next week we play away. = الأسبوع الجاي بنلعب بره"
+      "why": "The turning point was the goal. = نقطة التحول كان الهدف"
      }
     ]
    },
@@ -1015,55 +1015,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "We work on build-up.",
+      "audio": "Write a short summary.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "ممكن تأكد التاريخ؟",
-       "أنا متحمس جدًا",
-       "التدفئة مش شغالة",
-       "بنشتغل على البناء"
+       "حسب المقال الضغط جماعي",
+       "التراص بيكسب الكور التانية",
+       "مشكلتي الأساسية الاستماع",
+       "اكتب ملخص قصير"
       ],
       "answer": 3,
-      "why": "We work on build-up. = بنشتغل على البناء"
+      "why": "Write a short summary. = اكتب ملخص قصير"
      },
      {
       "type": "listen",
-      "audio": "Could you confirm the date?",
+      "audio": "According to the article, pressing is collective.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "ممكن تأكد التاريخ؟",
-       "بنشتغل على البناء",
-       "أنا متحمس جدًا",
-       "التدفئة مش شغالة"
+       "حسب المقال الضغط جماعي",
+       "اكتب ملخص قصير",
+       "التراص بيكسب الكور التانية",
+       "مشكلتي الأساسية الاستماع"
       ],
       "answer": 0,
-      "why": "Could you confirm the date? = ممكن تأكد التاريخ؟"
+      "why": "According to the article, pressing is collective. = حسب المقال الضغط جماعي"
      },
      {
       "type": "listen",
-      "audio": "I am highly motivated.",
+      "audio": "Compactness wins second balls.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنشتغل على البناء",
-       "أنا متحمس جدًا",
-       "ممكن تأكد التاريخ؟",
-       "التدفئة مش شغالة"
+       "اكتب ملخص قصير",
+       "التراص بيكسب الكور التانية",
+       "حسب المقال الضغط جماعي",
+       "مشكلتي الأساسية الاستماع"
       ],
       "answer": 1,
-      "why": "I am highly motivated. = أنا متحمس جدًا"
+      "why": "Compactness wins second balls. = التراص بيكسب الكور التانية"
      },
      {
       "type": "listen",
-      "audio": "The heating is not working.",
+      "audio": "My main problem is listening.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنشتغل على البناء",
-       "ممكن تأكد التاريخ؟",
-       "التدفئة مش شغالة",
-       "أنا متحمس جدًا"
+       "اكتب ملخص قصير",
+       "حسب المقال الضغط جماعي",
+       "مشكلتي الأساسية الاستماع",
+       "التراص بيكسب الكور التانية"
       ],
       "answer": 2,
-      "why": "The heating is not working. = التدفئة مش شغالة"
+      "why": "My main problem is listening. = مشكلتي الأساسية الاستماع"
      }
     ]
    },
