@@ -68,6 +68,7 @@ if (fs.existsSync(genPath)) {
 
 let ok = 0, skip = 0, fail = 0, bytes = 0, seconds = 0;
 const listening = {};
+const touched = [];   /* بنود الاستدعاء الحالي — للرفع */
 const rows = fs.readFileSync(mapPath, "utf8").split("\n").map((l) => l.trim()).filter(Boolean);
 rows.forEach((line) => {
   const [key, src] = line.split("\t");
@@ -127,8 +128,6 @@ if (fs.existsSync(planPath)) {
   });
 }
 
-/* سجل آخر دفعة: أي بنود اتناولت في الاستدعاء ده (عشان الرفع يبقى للجديد بس) */
-const touched = [];
 const total = Object.keys(files).length;
 
 fs.writeFileSync(D("audio/last-ingest.json"), JSON.stringify({ at: new Date().toISOString(), ids: touched }, null, 1));
