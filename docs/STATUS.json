@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-28T01:46:40.983Z",
+  "built": "2026-12-28T01:48:32.333Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
@@ -66,7 +66,7 @@
   "scenarios": 10,
   "sources": 6,
   "completion": {
-    "percent": 98.6,
+    "percent": 82.2,
     "tasks": [
       {
         "id": "map",
@@ -83,13 +83,13 @@
       {
         "id": "s0",
         "name": "دروس Pre-A1 (S0 · 40)",
-        "weight": 15,
+        "weight": 10,
         "done": 1
       },
       {
         "id": "s1",
         "name": "دروس A1.1 (S1 · 50)",
-        "weight": 15,
+        "weight": 10,
         "done": 1
       },
       {
@@ -97,6 +97,24 @@
         "name": "دروس A1.2 (S2 · 50)",
         "weight": 10,
         "done": 1
+      },
+      {
+        "id": "s3",
+        "name": "دروس A2 (S3 · 60)",
+        "weight": 10,
+        "done": 1
+      },
+      {
+        "id": "s4",
+        "name": "دروس B1 (S4 · 60)",
+        "weight": 10,
+        "done": 0
+      },
+      {
+        "id": "s5",
+        "name": "دروس B2 (S5 · 60)",
+        "weight": 10,
+        "done": 0
       },
       {
         "id": "scenarios",
