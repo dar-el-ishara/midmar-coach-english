@@ -11,6 +11,7 @@
     return String(s || "").toLowerCase().replace(/[.,!?;:"'’]/g, "").replace(/\s+/g, " ").trim();
   }
   function go(hash) { location.hash = hash; }
+  var exState = { answers: {}, checks: {}, writing: null };
 
   function route() {
     var h = (location.hash || "#/home").replace(/^#\/?/, "");
@@ -22,6 +23,7 @@
     if (name === "lesson") { cur.lesson = arg; html = V.lesson(arg); }
     else if (name === "term") html = V.term(arg);
     else if (name === "scenario") html = V.scenario(arg);
+    else if (name === "exittest") { exState = { answers: {}, checks: {}, writing: null }; html = V.exittest(arg); }
     else if (V[name]) html = V[name]();
     else html = V.home();
     view.innerHTML = html;
@@ -40,6 +42,10 @@
     window.scrollTo(0, 0);
     document.title = "إنجليزي المدرب" + (name === "lesson" && MCE.meta(arg).title_ar ? " — " + MCE.meta(arg).title_ar : "");
   }
+  document.addEventListener("change", function (ev) {
+    var cb = ev.target;
+    if (cb && cb.dataset && cb.dataset.excheck) { exState.checks[cb.dataset.excheck] = cb.checked; }
+  });
   window.addEventListener("hashchange", route);
 
   /* ---------- المراجعة ---------- */
@@ -57,7 +63,7 @@
 
   /* ---------- الأحداث ---------- */
   document.addEventListener("click", function (ev) {
-    var t = ev.target.closest("[data-speak],[data-term],[data-dl],[data-dp],[data-rate],[data-grade],[data-opt],[data-qopt],[data-spopt],[data-tok],[data-checkorder],[data-resetorder],[data-checktype],[data-checkprod],[data-revealprod]");
+    var t = ev.target.closest("[data-speak],[data-term],[data-dl],[data-dp],[data-rate],[data-grade],[data-opt],[data-qopt],[data-spopt],[data-tok],[data-checkorder],[data-resetorder],[data-checktype],[data-checkprod],[data-revealprod],[data-saydid],[data-exopt],[data-exfinish],[data-ds]");
     if (t) {
       var el = t;
       if (el.dataset.speak) {
@@ -67,6 +73,7 @@
       if (el.dataset.term) { go("#/term/" + el.dataset.term); return; }
       if (el.dataset.dl) { V._dictState.level = el.dataset.dl; route(); return; }
       if (el.dataset.dp) { V._dictState.pos = el.dataset.dp; route(); return; }
+      if (el.dataset.ds) { V._dictState.section = el.dataset.ds; route(); return; }
       if (el.dataset.rate) { MCE.state.settings.rate = parseFloat(el.dataset.rate); MCE.save(); route(); return; }
       if (el.dataset.grade) {
         var card = (V._queue || [])[V._qi || 0];
@@ -84,6 +91,9 @@
       if (el.dataset.checktype != null) { checkType(parseInt(el.dataset.checktype, 10)); return; }
       if (el.dataset.checkprod != null) { checkProd(parseInt(el.dataset.checkprod, 10)); return; }
       if (el.dataset.revealprod != null) { revealProd(parseInt(el.dataset.revealprod, 10)); return; }
+      if (el.dataset.saydid != null) { sayDid(parseInt(el.dataset.saydid, 10)); return; }
+      if (el.dataset.exopt) { exAnswer(el.dataset.exopt); return; }
+      if (el.dataset.exfinish) { exFinish(el.dataset.exfinish); return; }
     }
     var id = ev.target.id;
     if (id === "finishLesson") { finish(); }
@@ -248,22 +258,102 @@
     node.className = "feedback " + (k === pr.answer ? "ok" : "no");
     node.innerHTML = (k === pr.answer ? "تمام ✓ " : "الأفضل: <b>" + esc(pr.options[pr.answer]) + "</b>. ") + esc(pr.why || "");
   }
+  function enableReveal(i) {
+    var b = document.querySelector('[data-revealprod="' + i + '"]');
+    if (b) b.disabled = false;
+  }
   function checkProd(i) {
     var les = lesson(); var p = (les.produce || [])[i];
     var inp = document.querySelector('[data-prod="' + i + '"]');
     var node = document.querySelector('[data-prodfb="' + i + '"]');
     var val = inp ? inp.value : "";
-    var ok = norm(val) === norm(p.model);
+    if (!String(val).trim()) { node.hidden = false; node.className = "feedback no"; node.innerHTML = "اكتب إجابتك الأول، بعدها أقدر أقيّمها."; return; }
+    var words = (les.words || []).map(function (w) { return w.en; });
+    var r = MCE.assessWriting({ answer: val, model: p.model || "", prompt: p.prompt || "", words: words });
+    MCE.recordProduction(cur.lesson, r.score, { score: r.score, needsHuman: r.needsHuman });
+    enableReveal(i);
+    var rows = r.criteria.map(function (c) {
+      var pct = Math.round(c.score * 100);
+      return '<div class="row between" style="gap:8px;align-items:center"><span class="tiny">' + esc(c.ar) + '</span>' +
+        '<span class="tiny ltr"><b>' + pct + '%</b></span></div>' +
+        '<div class="bar" style="margin-bottom:6px"><i style="width:' + pct + '%"></i></div>' +
+        '<div class="tiny" style="margin-bottom:8px">' + esc(c.note) + '</div>';
+    }).join("");
     node.hidden = false;
-    node.className = "feedback " + (ok ? "ok" : "no");
-    node.innerHTML = ok ? "مظبوط ✓" : "قريب. النموذج: <b class=\"en\">" + esc(p.model) + "</b> — قارن وقولها بصوت عالي.";
+    node.className = "feedback " + (r.score >= 0.6 ? "ok" : "no");
+    node.innerHTML = '<div style="font-weight:700;margin-bottom:6px">درجة الإنتاج: ' + Math.round(r.score * 100) + '% من 5 معايير</div>' + rows +
+      (r.needsHuman ? '<div class="tiny">الحالة دي محتاجة تقييم بشري (مدرس): الإجابة في النص أو طويلة/معقدة. التصحيح الآلي هنا معايير مش حكم نهائي.</div>' : '') +
+      '<div class="tiny">المعايير: صحة اللغة · وضوح المعنى · طبيعية التعبير · ملاءمة المصطلح · القدرة على التواصل.</div>';
+    refreshDims();
   }
   function revealProd(i) {
     var les = lesson(); var p = (les.produce || [])[i];
+    var btn = document.querySelector('[data-revealprod="' + i + '"]');
+    if (btn && btn.disabled) return;
     var node = document.querySelector('[data-prodfb="' + i + '"]');
     node.hidden = false;
     node.className = "feedback ok";
     node.innerHTML = "النموذج: <b class=\"en\">" + esc(p.model) + "</b> <button type=\"button\" class=\"btn ghost small\" data-speak=\"" + esc(p.model) + "\" data-lang=\"en\">اسمع</button>";
+  }
+  function sayDid(i) {
+    var les = lesson(); var p = (les.produce || [])[i];
+    MCE.recordProduction(cur.lesson, 1, { say: true });
+    enableReveal(i);
+    var node = document.querySelector('[data-prodfb="' + i + '"]');
+    node.hidden = false; node.className = "feedback ok";
+    node.innerHTML = "اتسجل إنك قلتها ✓ (مفيش تسجيل صوتي في النسخة دي — الصوت صوت المتصفح، والتقييم النهائي للنطق محتاج مدرس).";
+    refreshDims();
+  }
+  /* ---------- اختبارات الخروج ---------- */
+  function exAnswer(key) {
+    var parts = key.split(":");
+    var secId = parts[0], ii = parseInt(parts[1], 10), k = parseInt(parts[2], 10);
+    var T = (window.EXITTESTS || []).filter(function (t) { return t.id === (cur.examId || ""); })[0] || (window.EXITTESTS || []).filter(function (t) { return t.id === (location.hash.split("/")[2] || ""); })[0];
+    if (!T) return;
+    var sec = T.sections.filter(function (x) { return x.id === secId; })[0];
+    if (!sec) return;
+    var it = sec.items[ii];
+    exState.answers[secId + ":" + ii] = k;
+    var btns = document.querySelectorAll('[data-exopt^="' + secId + ":" + ii + ':"]');
+    Array.prototype.forEach.call(btns, function (b, idx) {
+      b.classList.remove("correct", "wrong");
+      b.classList.add(idx === it.answer ? "correct" : (idx === k ? "wrong" : ""));
+    });
+    var fb = document.querySelector('[data-exfb="' + secId + ":" + ii + '"]');
+    if (fb) { fb.hidden = false; fb.className = "feedback " + (k === it.answer ? "ok" : "no"); fb.innerHTML = (k === it.answer ? "صح ✓ " : "الغلط. ") + esc(it.why || ""); }
+  }
+  function exFinish(stage) {
+    var T = (window.EXITTESTS || []).filter(function (t) { return t.id === stage; })[0];
+    if (!T) return;
+    var writingScore = 0, writingHtml = "";
+    var ta = document.querySelector('[data-exwrite="0"]');
+    var wIt = (T.sections.filter(function (x) { return x.id === "writing"; })[0] || {}).items[0] || {};
+    if (ta && String(ta.value).trim()) {
+      var wr = MCE.assessWriting({ answer: ta.value, model: wIt.model || "", prompt: wIt.prompt || "", words: wIt.words || [] });
+      writingScore = wr.score;
+      writingHtml = '<b>' + Math.round(wr.score * 100) + '%</b> · ' + wr.criteria.map(function (c) { return esc(c.ar) + ": " + Math.round(c.score * 100) + "%"; }).join(" · ") +
+        (wr.needsHuman ? '<div class="tiny">الحالة محتاجة تقييم بشري (مدرس).</div>' : '');
+      var wfb = document.querySelector('[data-exwfb="0"]');
+      if (wfb) { wfb.hidden = false; wfb.className = "feedback " + (wr.score >= 0.6 ? "ok" : "no"); wfb.innerHTML = writingHtml; }
+    }
+    var r = MCE.scoreExitTest(T, exState.answers, exState.checks, writingScore);
+    MCE.state.exams = MCE.state.exams || {};
+    MCE.state.exams[stage] = { sections: r.sections, total: r.total, passed: r.passed, at: new Date().toISOString() };
+    MCE.save();
+    var box = document.getElementById("exResult");
+    if (box) {
+      var rows = T.sections.map(function (sec) {
+        var v = r.sections[sec.id] || 0;
+        return '<div class="row between"><span class="tiny">' + esc(sec.ar) + '</span><span class="tiny ltr"><b>' + Math.round(v * 100) + '%</b></span></div>' +
+          '<div class="bar" style="margin-bottom:6px"><i style="width:' + Math.round(v * 100) + '%"></i></div>';
+      }).join("");
+      box.innerHTML = '<div class="card"><div class="row between"><b>النتيجة: ' + Math.round(r.total * 100) + '%</b>' +
+        '<span class="pill ' + (r.passed ? 'ok' : 'warn') + '">' + (r.passed ? "نجحت" : "لسه") + '</span></div>' + rows +
+        '<div class="tiny">المعيار: كل قسم ٦٠٪ + الإجمالي ٦٥٪.</div>' +
+        (r.missing.length ? '<div class="tiny">أقسام فيها بنود من غير إجابة: ' + esc(r.missing.join(" · ")) + '</div>' : '') +
+        '<div class="tiny">الكلام تقييم ذاتي (تشيك ليست) — النطق النهائي محتاج مدرس. الكتابة تقييم بخمسة معايير.</div></div>';
+      box.scrollIntoView({ block: "center" });
+    }
   }
   function finish() {
     var id = cur.lesson;

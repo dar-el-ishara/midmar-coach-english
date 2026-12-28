@@ -174,15 +174,16 @@
     /* 8 إنتاج (40%) */
     var prod = les.produce || [];
     var pHtml = prod.map(function (p, i) {
-      var out = '<div class="word"><div class="tiny">' + (p.type === "write" ? "اكتب" : "قول بصوت عالي") + '</div><div style="font-weight:700">' + esc(p.prompt) + '</div>';
-      if (p.model) out += '<div class="tiny">نموذج: <span class="en">' + esc(p.model) + '</span> ' + speakBtn(p.model, "en") + '</div>';
+      var out = '<div class="word"><div class="tiny">' + (p.type === "write" ? "اكتب" : "قول بصوت عالي") + '</div><div style="font-weight:700">' + esc(p.prompt) + '</div>' +
+        '<div class="tiny">النموذج مخفي لحد ما تحاول — المحاولة الأول، بعدها النموذج.</div>';
       if (p.type === "write") {
-        out += '<input class="search" data-prod="' + i + '" placeholder="اكتب الجملة بالإنجليزي" style="margin-top:8px" />' +
-          '<div class="row" style="margin-top:8px"><button type="button" class="btn small" data-checkprod="' + i + '">صحّح لي</button>' +
-          '<button type="button" class="btn ghost small" data-revealprod="' + i + '">ورّيني النموذج</button></div>' +
+        out += '<textarea class="search" data-prod="' + i + '" rows="2" placeholder="اكتب إجابتك بالإنجليزي" style="margin-top:8px;width:100%;font-family:inherit"></textarea>' +
+          '<div class="row" style="margin-top:8px"><button type="button" class="btn small" data-checkprod="' + i + '">قيّم كتابتي</button>' +
+          '<button type="button" class="btn ghost small" data-revealprod="' + i + '" disabled>ورّيني النموذج</button></div>' +
           '<div class="feedback" data-prodfb="' + i + '" hidden></div>';
       } else {
-        out += '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost small" data-revealprod="' + i + '">قلتها — ورّيني النموذج</button></div>' +
+        out += '<div class="row" style="margin-top:8px"><button type="button" class="btn small" data-saydid="' + i + '">قلتها بصوت عالي</button>' +
+          '<button type="button" class="btn ghost small" data-revealprod="' + i + '" disabled>ورّيني النموذج</button></div>' +
           '<div class="feedback" data-prodfb="' + i + '" hidden></div>';
       }
       return out + '</div>';
@@ -275,7 +276,7 @@
   var MCE = window.MCE, esc = MCE.esc, V = window.VIEWS;
   var speakBtn = V.speakBtn, exBlock = V.exBlock, sec = V.sec, pill = V.pill, bar = V.bar;
 
-  V._dictState = { q: "", level: "all", pos: "all", domain: "all", limit: 60 };
+  V._dictState = { q: "", level: "all", pos: "all", domain: "all", section: "all", limit: 60 };
 
   /* ---------- المعجم ---------- */
   V.dict = function () {
@@ -283,11 +284,13 @@
     var levels = ["all"].concat(unique(G.map(function (g) { return g.level; })));
     var poss = ["all"].concat(unique(G.map(function (g) { return g.pos; })));
     var doms = ["all"].concat(unique(G.map(function (g) { return (g.domains || [])[0]; })));
+    var sections = [{ id: "all", ar: "كل الأقسام" }, { id: "general", ar: "General Life English" }, { id: "football", ar: "إنجليزي كروي" }];
     var q = s.q.trim().toLowerCase();
     var list = G.filter(function (g) {
       if (s.level !== "all" && g.level !== s.level) return false;
       if (s.pos !== "all" && g.pos !== s.pos) return false;
       if (s.domain !== "all" && (g.domains || []).indexOf(s.domain) < 0) return false;
+      if (s.section && s.section !== "all" && g.section !== s.section) return false;
       if (!q) return true;
       return (g.en || "").toLowerCase().indexOf(q) >= 0 || (g.ar || "").indexOf(q) >= 0 || (g.pron || "").indexOf(q) >= 0;
     });
@@ -295,6 +298,9 @@
       '<input class="search" id="dictQ" placeholder="اكتب كلمة إنجليزي أو معناها بالعربي" value="' + esc(s.q) + '" style="margin-top:8px" />' +
       '<div class="chipline" id="dictLevels" style="margin-top:8px">' + levels.map(function (l) {
         return '<button type="button" class="chip" data-dl="' + esc(l) + '" aria-pressed="' + (s.level === l) + '">' + esc(l === "all" ? "كل المستويات" : l) + '</button>';
+      }).join("") + '</div>' +
+      '<div class="chipline" id="dictSections" style="margin-top:8px">' + sections.map(function (x) {
+        return '<button type="button" class="chip" data-ds="' + esc(x.id) + '" aria-pressed="' + ((s.section || "all") === x.id) + '">' + esc(x.ar) + '</button>';
       }).join("") + '</div>' +
       '<div class="chipline" id="dictPos">' + poss.map(function (p) {
         return '<button type="button" class="chip" data-dp="' + esc(p) + '" aria-pressed="' + (s.pos === p) + '">' + esc(p === "all" ? "كل الأنواع" : p) + '</button>';
@@ -365,6 +371,58 @@
   };
 
   /* ---------- التقدم ---------- */
+  /* ---------- اختبارات الخروج ---------- */
+  V.exittest = function (stage) {
+    var list = window.EXITTESTS || [];
+    var st = MCE.state.exams || {};
+    if (!stage) {
+      var rows = list.map(function (t) {
+        var r = st[t.id];
+        var badge = r ? (r.passed ? '<span class="pill ok">نجحت · ' + Math.round(r.total * 100) + '%</span>' : '<span class="pill warn">' + Math.round(r.total * 100) + '%</span>') : '<span class="pill grey">لسه</span>';
+        return '<a class="card tight" href="#/exittest/' + t.id + '" style="text-decoration:none;color:inherit;display:block">' +
+          '<div class="row between"><b>' + esc(t.cefr) + ' — ' + esc(t.title_ar) + '</b>' + badge + '</div>' +
+          '<div class="tiny">استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي · النجاح: ٦٠٪ لكل قسم و٦٥٪ إجمالي</div></a>';
+      }).join("");
+      return '<h1>اختبارات الخروج</h1>' +
+        '<div class="card"><b>إكمال الدروس مش دليل إنك وصلت المستوى.</b><div class="tiny">الاختبارات دي هي اللي بتقيس. كل اختبار بيغطي ست أقسام، وكل قسم له معيار نجاح معلن. التقييم الآلي بيغطي الاستماع والقراءة والإنجليزي العام والكروي، والكتابة بخمسة معايير. الكلام محتاج مدرس للحكم النهائي على النطق.</div></div>' +
+        rows + '<div class="tiny">الصوت في قسم الاستماع صوت المتصفح (speechSynthesis) — مفيش تسجيلات بشرية في النسخة دي.</div>';
+    }
+    var T = list.filter(function (t) { return t.id === stage; })[0];
+    if (!T) return '<div class="empty">الاختبار مش موجود.</div><a class="btn ghost block" href="#/exittest">كل الاختبارات</a>';
+    var h = '<h1>' + esc(T.cefr) + ' — ' + esc(T.title_ar) + '</h1>' +
+      '<div class="card"><b>معيار النجاح:</b> كل قسم ٦٠٪ على الأقل، والإجمالي ٦٥٪. ' +
+      '<div class="tiny">' + esc(T.note) + '</div></div>';
+    T.sections.forEach(function (sec, si) {
+      var body = "";
+      if (sec.passage) body += '<div class="card" style="background:#F5F3EC"><div class="en" style="line-height:1.7">' + esc(sec.passage) + '</div></div>';
+      sec.items.forEach(function (it, ii) {
+        var key = sec.id + ":" + ii;
+        if (sec.id === "writing") {
+          body += '<div class="word"><div class="tiny">مهمة كتابة</div><div style="font-weight:700">' + esc(it.prompt) + '</div>' +
+            '<textarea class="search" data-exwrite="' + ii + '" rows="4" style="margin-top:8px;width:100%;font-family:inherit" placeholder="اكتب إجابتك بالإنجليزي"></textarea>' +
+            '<div class="feedback" data-exwfb="' + ii + '" hidden></div></div>';
+        } else if (sec.id === "speaking") {
+          body += '<div class="word"><div class="tiny">مهمة كلام</div><div style="font-weight:700">' + esc(it.prompt) + '</div>' +
+            '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost small" data-speak="' + esc(it.prompt) + '" data-lang="en">اسمع النموذج</button></div>' +
+            (it.checklist || []).map(function (c, k) {
+              return '<label class="row" style="gap:8px;margin-top:8px;align-items:flex-start"><input type="checkbox" data-excheck="' + ii + ':' + k + '" /><span class="tiny">' + esc(c) + '</span></label>';
+            }).join("") + '</div>';
+        } else {
+          if (it.audio) body += '<div class="row" style="margin-bottom:6px"><button type="button" class="btn small" data-speak="' + esc(it.audio) + '" data-lang="en">اسمع</button><span class="tiny">صوت المتصفح</span></div>';
+          body += '<div class="word"><div class="q">' + esc(it.q) + '</div>' +
+            it.options.map(function (o, k) {
+              return '<button type="button" class="opt" data-exopt="' + key + ':' + k + '">' + esc(o) + '</button>';
+            }).join("") + '<div class="feedback" data-exfb="' + key + '" hidden></div></div>';
+        }
+      });
+      h += '<div class="card"><div class="row between"><b>' + (si + 1) + ' · ' + esc(sec.ar) + '</b><span class="tiny">' + sec.items.length + ' بند</span></div>' +
+        (sec.hint ? '<div class="tiny">' + esc(sec.hint) + '</div>' : '') + body + '</div>';
+    });
+    h += '<button type="button" class="btn block" data-exfinish="' + T.id + '">خلّص الاختبار واحسب النتيجة</button>' +
+      '<div id="exResult"></div><a class="btn ghost block" style="margin-top:8px" href="#/exittest">كل الاختبارات</a>';
+    return h;
+  };
+
   V.progress = function () {
     var cs = MCE.contentStats(), st = MCE.state.stats, rv = MCE.reviewStats();
     var done = MCE.writtenIds.filter(MCE.isDone).length, mast = MCE.writtenIds.filter(MCE.isMastered).length;
@@ -372,7 +430,9 @@
       '<div class="stat"><b>' + done + '</b><span>درس مكتمل</span></div>' +
       '<div class="stat"><b>' + mast + '</b><span>درس متقن</span></div>' +
       '<div class="stat"><b>' + (st.minutes || 0) + '</b><span>دقيقة تعلّم</span></div></div>';
-    h += '<div class="card"><div class="row between"><b>إتقان المحتوى المكتوب</b><span class="tiny">' + mast + '/' + cs.lessonsWritten + '</span></div>' + bar(cs.lessonsWritten ? mast / cs.lessonsWritten : 0) + '</div>';
+    h += '<div class="card"><div class="row between"><b>إتقان المحتوى المكتوب</b><span class="tiny">' + mast + '/' + cs.lessonsWritten + '</span></div>' + bar(cs.lessonsWritten ? mast / cs.lessonsWritten : 0) +
+      '<div class="tiny">الإتقان = التدريبات ٦٠٪ + الاختبار ١٥٪ + الإنتاج (كلام وكتابة) ٢٥٪. فتح الدرس مش إتقان.</div></div>';
+    h += '<a class="card tight" href="#/exittest" style="display:block;text-decoration:none;color:inherit"><b>اختبارات الخروج الستة</b><div class="tiny">استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي — إكمال الدروس مش دليل وصول المستوى</div></a>';
     h += '<h2>الإتقان في كل مرحلة</h2>';
     MCE.C.stages.forEach(function (s) {
       var ids = MCE.writtenIds.filter(function (id) { return MCE.meta(id).stage === s.id; });
@@ -546,6 +606,100 @@
       });
       return bad.length ? bad.slice(0, 5).join(",") : true;
     });
+    t("أوزان الإتقان بتشمل الإنتاج", function () {
+      var w = MCE.WEIGHTS || {};
+      var sum = (w.drills || 0) + (w.quiz || 0) + (w.produce || 0);
+      if (Math.abs(sum - 1) > 0.001) return "مجموع الأوزان " + sum;
+      if (!(w.produce > 0)) return "وزن الإنتاج صفر";
+      return true;
+    });
+    t("الإنتاج بيأثر على درجة الإتقان", function () {
+      var id = (MCE.writtenIds || [])[0];
+      if (!id) return "مفيش دروس";
+      var before = MCE.masteryScore(id);
+      var r = MCE.lessonRec(id), had = r.produce;
+      r.produce = { score: 1, attempts: 1 };
+      var after = MCE.masteryScore(id);
+      r.produce = had;
+      return after > before ? true : "الدرجة ما اتغيرتش (" + before + " → " + after + ")";
+    });
+    t("بُعد الجملة وبُعد المحادثة جملتين مختلفتين", function () {
+      var bad = [];
+      (MCE.writtenIds || []).forEach(function (id) {
+        var d = (MCE.lesson(id).drills || []);
+        var sen = d.filter(function (x) { return x.dim === "sentence"; })[0];
+        var con = d.filter(function (x) { return x.dim === "conversation"; })[0];
+        if (!sen || !con) return;
+        var m = String(con.q || "").match(/«(.+)»/);
+        if (m && m[1] === sen.answer) bad.push(id);
+      });
+      return bad.length ? bad.length + " درس: " + bad[0] : true;
+    });
+    t("خيارات المحادثة مش الإجابة الصح هي الطويلة الوحيدة", function () {
+      var bad = 0;
+      (MCE.writtenIds || []).forEach(function (id) {
+        var con = (MCE.lesson(id).drills || []).filter(function (x) { return x.dim === "conversation"; })[0];
+        if (!con || !con.options) return;
+        var lens = con.options.map(function (o) { return String(o).length; });
+        var ai = con.answer, max = Math.max.apply(null, lens);
+        var others = lens.filter(function (_, i) { return i !== ai; });
+        if (lens[ai] === max && lens.filter(function (x) { return x === max; }).length === 1 && max > 2 * Math.max.apply(null, others)) bad++;
+      });
+      return bad ? bad + " درس" : true;
+    });
+    t("توزيع مفاتيح إجابة الاختبارات مش موضع واحد", function () {
+      var dist = {};
+      (MCE.writtenIds || []).forEach(function (id) {
+        (MCE.lesson(id).quiz || []).forEach(function (q) { dist[q.answer] = (dist[q.answer] || 0) + 1; });
+      });
+      var keys = Object.keys(dist);
+      if (keys.length < 2) return "كل الإجابات في موضع واحد";
+      var max = Math.max.apply(null, keys.map(function (k) { return dist[k]; }));
+      var total = keys.reduce(function (a, k) { return a + dist[k]; }, 0);
+      return (max / total) <= 0.5 ? true : "موضع واحد فيه " + Math.round(100 * max / total) + "%";
+    });
+    t("اختبارات الخروج الستة موجودة بستة أقسام", function () {
+      var T = window.EXITTESTS || [];
+      if (T.length !== 6) return "عدد الاختبارات " + T.length;
+      var bad = T.filter(function (t) { return (t.sections || []).length !== 6 || !t.pass || !t.pass.section || !t.pass.total; });
+      if (bad.length) return "اختبار ناقص: " + bad[0].id;
+      var empty = T.filter(function (t) { return t.sections.some(function (s) { return !s.items || !s.items.length; }); });
+      return empty.length ? "قسم فاضي في " + empty[0].id : true;
+    });
+    t("نموذج الإجابة مخفي قبل المحاولة", function () {
+      var id = (MCE.writtenIds || []).filter(function (x) { return (MCE.lesson(x).produce || []).some(function (p) { return p.model; }); })[0];
+      if (!id) return "مفيش درس فيه نموذج";
+      var html = V.lesson(id);
+      if (html.indexOf("نموذج:") >= 0) return "النموذج ظاهر قبل المحاولة";
+      if (html.indexOf("ورّيني النموذج") < 0) return "زر النموذج مش موجود";
+      return true;
+    });
+    t("حساب نتيجة اختبار الخروج بيشتغل", function () {
+      var T = (window.EXITTESTS || [])[0];
+      if (!T) return "مفيش اختبارات";
+      var perfect = {}, wrong = {}, checks = {};
+      T.sections.forEach(function (sec) {
+        (sec.items || []).forEach(function (it, ii) {
+          if (sec.id === "speaking") { (it.checklist || []).forEach(function (c, k) { checks[ii + ":" + k] = true; }); return; }
+          if (sec.id === "writing") return;
+          perfect[sec.id + ":" + ii] = it.answer;
+          wrong[sec.id + ":" + ii] = (it.answer + 1) % (it.options || []).length;
+        });
+      });
+      var ok = MCE.scoreExitTest(T, perfect, checks, 1);
+      var no = MCE.scoreExitTest(T, wrong, {}, 0);
+      if (!ok.passed) return "الإجابة الكاملة مش ناجحة (" + Math.round(ok.total * 100) + "%)";
+      if (no.passed) return "الإجابة الغلط عدت";
+      if (!(no.total < ok.total)) return "مفيش فرق بين الصح والغلط";
+      return true;
+    });
+    t("تصحيح الكتابة بالمعايير بيشتغل", function () {
+      var a = MCE.assessWriting({ answer: "We press high and win the ball.", model: "We press high and win the ball in six seconds.", prompt: "اشرح الضغط", words: ["press"] });
+      var b = MCE.assessWriting({ answer: "", model: "x", prompt: "y", words: [] });
+      if (!a || !a.criteria || a.criteria.length !== 5) return "المعايير مش ٥";
+      if (a.score <= b.score) return "الإجابة الفاضية أخدت درجة أعلى";
+      return true;
+    });
     t("كل درس مكتوب عنده شرح وكلمات واختبار", function () {
       var bad = MCE.writtenIds.filter(function (id) {
         var l = MCE.lesson(id);
@@ -571,12 +725,21 @@
     });
     t("حساب الإتقان بيشتغل", function () {
       var id = MCE.writtenIds[0];
-      MCE.state.lessons[id] = { dims: {}, quiz: 1 };
+      var keep = MCE.state.lessons[id];
+      MCE.state.lessons[id] = { dims: {}, quiz: 1, produce: { score: 1, attempts: 1 } };
       MCE.DIMS.forEach(function (d) { MCE.state.lessons[id].dims[d] = 1; });
       var ok = MCE.isMastered(id);
       MCE.DIMS.forEach(function (d) { MCE.state.lessons[id].dims[d] = 0.4; });
       var no = MCE.isMastered(id);
-      return ok && !no ? true : "الإتقان مش بيفرّق بين الحالات";
+      /* الإنتاج لازم يفرق: تدريبات كاملة + اختبار كامل + إنتاج صفر = مش متقن */
+      MCE.DIMS.forEach(function (d) { MCE.state.lessons[id].dims[d] = 1; });
+      MCE.state.lessons[id].produce = { score: 0, attempts: 1 };
+      var noProduce = MCE.isMastered(id);
+      MCE.state.lessons[id] = keep;
+      if (!ok) return "الحالة الكاملة مش متقنة";
+      if (no) return "الحالة الناقصة عدت كمتقنة";
+      if (noProduce) return "الإنتاج مش داخل في الإتقان";
+      return true;
     });
     t("المعجم كله عنده 11 حقل أساسي", function () {
       var G = window.GLOSSARY || [];

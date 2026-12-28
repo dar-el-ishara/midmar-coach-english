@@ -1,0 +1,106 @@
+#!/usr/bin/env node
+/* يبني اختبارات الخروج الستة من المحتوى الحقيقي (مش أسئلة مخترعة).
+   كل اختبار: استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي.
+   المخرج: js/data/exittests.js  (بيتقرأ من التطبيق في #/exittest/S0 … S5) */
+const fs = require("fs"), path = require("path"), vm = require("vm");
+const ROOT = path.resolve(__dirname, "..");
+const D = (p) => path.join(ROOT, p);
+const ctx = { window: {}, console };
+vm.createContext(ctx);
+["js/data/curriculum.js", "js/data/glossary.js", "js/data/lessons-pre-a1.js", "js/data/lessons-a1.js", "js/data/lessons-a2.js", "js/data/lessons-b1.js", "js/data/lessons-b2.js"]
+  .forEach((f) => { if (fs.existsSync(D(f))) vm.runInContext(fs.readFileSync(D(f), "utf8"), ctx, { filename: f }); });
+const W = ctx.window, C = W.CURRICULUM, G = W.GLOSSARY || [], L = W.LESSONS || {};
+const order = C.order;
+const GENERAL = ["D02", "D03", "D04"];
+const isGeneral = (g) => (g.domains || []).length && (g.domains || []).every((d) => GENERAL.indexOf(d) >= 0);
+
+function stageIds(stage) { return order.filter((id) => C.lessonsMeta[id].stage === stage && L[id]); }
+function pick(arr, n, seed) { // اختيار حتمي
+  const out = [], used = {};
+  let x = seed;
+  while (out.length < n && out.length < arr.length) {
+    x = (x * 1103515245 + 12345) % 2147483647;
+    const i = x % arr.length;
+    if (!used[i]) { used[i] = 1; out.push(arr[i]); }
+  }
+  return out;
+}
+function shuffleOptions(correct, wrongs, seed) {
+  const opts = wrongs.slice(0, 3);
+  const pos = seed % (opts.length + 1);
+  opts.splice(pos, 0, correct);
+  return { options: opts, answer: pos };
+}
+
+const TESTS = [];
+["S0", "S1", "S2", "S3", "S4", "S5"].forEach((stage, si) => {
+  const ids = stageIds(stage);
+  const lessons = ids.map((id) => L[id]);
+  const allSentences = [];
+  lessons.forEach((l) => (l.words || []).forEach((w) => { if (w.ex && w.ex.e && w.ex.a) allSentences.push({ e: w.ex.e, a: w.ex.a, en: w.en }); }));
+
+  /* ١ الاستماع: تسمع جملة (صوت المتصفح) وتختار معناها */
+  const listenPicks = pick(allSentences, 4, 17 + si * 31);
+  const listening = listenPicks.map((s, i) => {
+    const wrongs = pick(allSentences.filter((x) => x.a !== s.a), 3, 91 + i * 7 + si).map((x) => x.a);
+    const o = shuffleOptions(s.a, wrongs, 3 + i + si);
+    return { type: "listen", audio: s.e, q: "اسمع الجملة واختار معناها", options: o.options, answer: o.answer, why: s.e + " = " + s.a };
+  });
+
+  /* ٢ القراءة: فقرة من جمل حقيقية من نفس المرحلة + ٣ أسئلة */
+  const passagePicks = pick(allSentences, 4, 53 + si * 11);
+  const passage = passagePicks.map((x) => x.e).join(" ");
+  const reading = passagePicks.slice(0, 3).map((s, i) => {
+    const wrongs = pick(allSentences.filter((x) => x.a !== s.a), 3, 211 + i * 13 + si).map((x) => x.a);
+    const o = shuffleOptions(s.a, wrongs, 1 + i + si);
+    return { q: "في الفقرة: «" + s.e + "» — معناها إيه؟", options: o.options, answer: o.answer, why: s.e + " = " + s.a };
+  });
+
+  /* ٣ الكتابة: مهمة إنتاج حقيقية من نفس المرحلة + نموذجها */
+  const writeTask = (pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "write" && p.model)), 1, 7 + si)[0] || {}).produce || [];
+  const wTask = writeTask.filter((p) => p.type === "write" && p.model)[0] || { prompt: "Write five sentences about your week.", model: "This week I worked on passing. We trained twice. The team improved. Next week we play a match. I will work on finishing." };
+  const writing = [{ prompt: wTask.prompt, model: wTask.model, words: (pick(lessons, 1, 5 + si)[0].words || []).map((x) => x.en) }];
+
+  /* ٤ الكلام: مهمة كلام حقيقية + قائمة تحقق */
+  const sayTask = (pick(lessons.filter((l) => (l.produce || []).some((p) => p.type === "say")), 1, 23 + si)[0] || {}).produce || [];
+  const sTask = sayTask.filter((p) => p.type === "say")[0] || { prompt: "Say five sentences about your team." };
+  const speaking = [{ prompt: sTask.prompt, model: sTask.model || "", checklist: [
+    "قدرت أبدأ الجملة من غير وقفة طويلة",
+    "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
+    "الجملة مفهومة لمستمع مش مصري",
+    "استخدمت مصطلح كروي واحد على الأقل"
+  ] }];
+
+  /* ٥ و٦ إنجليزي عام / كروي: من المعجم الحقيقي */
+  const genPool = G.filter((g) => isGeneral(g) && g.ar && g.en);
+  const footPool = G.filter((g) => !isGeneral(g) && g.ar && g.en);
+  function mcqFrom(pool, seed, n) {
+    return pick(pool, n, seed).map((g, i) => {
+      const wrongs = pick(pool.filter((x) => x.ar !== g.ar), 3, seed + i * 29).map((x) => x.ar);
+      const o = shuffleOptions(g.ar, wrongs, 2 + i + seed);
+      return { q: "«" + g.en + "» معناها إيه؟", options: o.options, answer: o.answer, why: g.en + " = " + g.ar };
+    });
+  }
+  const general = mcqFrom(genPool, 31 + si, 4);
+  const football = mcqFrom(footPool, 71 + si, 4);
+
+  const stageInfo = C.stages.filter((s) => s.id === stage)[0];
+  TESTS.push({
+    id: stage, cefr: stageInfo.cefr, title_ar: stageInfo.ar,
+    note: "إكمال دروس المرحلة مش دليل إنك وصلت المستوى. الاختبار ده هو اللي بيقيس.",
+    pass: { section: 0.6, total: 0.65 },
+    sections: [
+      { id: "listening", ar: "الاستماع", hint: "اضغط «اسمع» — الصوت صوت المتصفح (مش تسجيل بشري).", items: listening },
+      { id: "speaking", ar: "الكلام", hint: "قول إجابتك بصوت عالي وبعدين علّم على اللي قدرت عليه. التقييم النهائي للنطق محتاج مدرس.", items: speaking },
+      { id: "reading", ar: "القراءة", hint: "اقرا الفقرة الأول، بعدين جاوب.", passage: passage, items: reading },
+      { id: "writing", ar: "الكتابة", hint: "اكتب إجابتك — التقييم بخمسة معايير مش مطابقة حرفية.", items: writing },
+      { id: "general", ar: "إنجليزي عام", hint: "مفردات الحياة اليومية.", items: general },
+      { id: "football", ar: "إنجليزي كروي", hint: "مصطلحات التدريب والملعب.", items: football }
+    ]
+  });
+});
+
+fs.writeFileSync(D("js/data/exittests.js"),
+  "/* اختبارات الخروج الستة — مولّدة من محتوى الدروس والمعجم */\nwindow.EXITTESTS = " + JSON.stringify(TESTS, null, 1) + ";\n");
+const summary = TESTS.map((t) => t.id + ":" + t.sections.reduce((a, s) => a + s.items.length, 0) + " بند");
+console.log("exit tests:", TESTS.length, summary.join(" · "));

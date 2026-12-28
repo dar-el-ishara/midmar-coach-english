@@ -204,19 +204,130 @@
     var r = MCE.state.lessons[id];
     return !!(r && r.done);
   };
+  /* أوزان الإتقان: التدريبات ٦٠٪ · الاختبار ١٥٪ · الإنتاج (كلام وكتابة) ٢٥٪ */
+  MCE.WEIGHTS = { drills: 0.6, quiz: 0.15, produce: 0.25 };
+  MCE.PASS = { dim: 0.8, quiz: 0.66, produce: 0.6 };
   MCE.isMastered = function (id) {
     var r = MCE.state.lessons[id];
     if (!r) return false;
     var dims = r.dims || {};
-    var all = MCE.DIMS.every(function (d) { return (dims[d] || 0) >= 0.8; });
-    return all && (r.quiz == null ? false : r.quiz >= 0.66);
+    var all = MCE.DIMS.every(function (d) { return (dims[d] || 0) >= MCE.PASS.dim; });
+    var prod = r.produce && typeof r.produce.score === "number" ? r.produce.score : 0;
+    return all && (r.quiz == null ? false : r.quiz >= MCE.PASS.quiz) && prod >= MCE.PASS.produce;
   };
   MCE.masteryScore = function (id) {
     var r = MCE.state.lessons[id];
     if (!r) return 0;
     var sum = 0, n = MCE.DIMS.length;
     MCE.DIMS.forEach(function (d) { sum += Math.min(1, (r.dims || {})[d] || 0); });
-    return sum / n;
+    var drills = sum / n;
+    var quiz = typeof r.quiz === "number" ? Math.min(1, r.quiz) : 0;
+    var prod = r.produce && typeof r.produce.score === "number" ? Math.min(1, r.produce.score) : 0;
+    return drills * MCE.WEIGHTS.drills + quiz * MCE.WEIGHTS.quiz + prod * MCE.WEIGHTS.produce;
+  };
+  MCE.produceScore = function (id) {
+    var r = MCE.state.lessons[id];
+    return r && r.produce && typeof r.produce.score === "number" ? r.produce.score : 0;
+  };
+  MCE.recordProduction = function (id, score, detail) {
+    var r = MCE.lessonRec(id);
+    r.produce = r.produce || { score: 0, attempts: 0 };
+    r.produce.attempts = (r.produce.attempts || 0) + 1;
+    r.produce.score = Math.max(r.produce.score || 0, Math.min(1, score));
+    r.produce.last = detail || null;
+    r.produce.at = new Date().toISOString();
+    MCE.save();
+    return r.produce.score;
+  };
+
+  /* ---------- حساب نتيجة اختبار الخروج (دالة نقية عشان تتختبر) ---------- */
+  MCE.scoreExitTest = function (test, answers, checks, writingScore) {
+    var sections = {}, total = 0, n = 0, missing = [];
+    (test.sections || []).forEach(function (sec) {
+      var ratio = 0;
+      if (sec.id === "writing") {
+        ratio = typeof writingScore === "number" ? writingScore : 0;
+        if (!writingScore) missing.push(sec.ar);
+      } else if (sec.id === "speaking") {
+        var tot = 0, done = 0;
+        (sec.items || []).forEach(function (it, ii) {
+          (it.checklist || []).forEach(function (c, k) { tot++; if (checks[ii + ":" + k]) done++; });
+        });
+        ratio = tot ? done / tot : 0;
+        if (!done) missing.push(sec.ar);
+      } else {
+        var correct = 0;
+        (sec.items || []).forEach(function (it, ii) {
+          var a = answers[sec.id + ":" + ii];
+          if (a === undefined) missing.push(sec.ar);
+          if (a === it.answer) correct++;
+        });
+        ratio = sec.items.length ? correct / sec.items.length : 0;
+      }
+      sections[sec.id] = Math.round(ratio * 100) / 100;
+      total += ratio; n++;
+    });
+    var overall = n ? total / n : 0;
+    var allPass = Object.keys(sections).every(function (k) { return sections[k] >= test.pass.section; });
+    return { sections: sections, total: Math.round(overall * 1000) / 1000, passed: allPass && overall >= test.pass.total, missing: missing };
+  };
+
+  /* ---------- تصحيح الكتابة بالمعايير (مش مطابقة حرفية) ---------- */
+  var FOOTBALL_TERMS = ["ball", "pass", "press", "session", "drill", "team", "player", "coach", "match", "pitch", "formation", "warm-up", "training", "keeper", "striker", "midfield", "defence", "attack", "load", "injury", "report", "plan", "goal", "cone", "winger", "shape", "block", "transition", "possession"];
+  MCE.assessWriting = function (opts) {
+    var answer = String((opts && opts.answer) || "").trim();
+    var model = String((opts && opts.model) || "").trim();
+    var prompt = String((opts && opts.prompt) || "");
+    var targetWords = (opts && opts.words) || [];
+    var words = answer.split(/\s+/).filter(Boolean);
+    var modelWords = model.split(/\s+/).filter(Boolean);
+    var lower = answer.toLowerCase();
+    var criteria = [];
+    var needsHuman = false;
+
+    /* ١ صحة اللغة الأساسية: حرف كبير في البداية، نقطة أو علامة في الآخر، مفيش تكرار كلمة ورا بعضها */
+    var caps = /^[A-Z]/.test(answer);
+    var endPunct = /[.!?]$/.test(answer);
+    var doubled = /\b(\w+)\s+\1\b/i.test(answer);
+    var acc = (caps ? 0.4 : 0) + (endPunct ? 0.4 : 0) + (doubled ? 0 : 0.2);
+    if (!answer) acc = 0;
+    criteria.push({ id: "accuracy", ar: "صحة اللغة الأساسية", score: acc, note: !answer ? "مفيش إجابة" : (!caps ? "ابدأ بحرف كبير" : (!endPunct ? "اقفل الجملة بنقطة" : (doubled ? "فيه كلمة مكررة" : "شكل الجملة سليم"))) });
+
+    /* ٢ وضوح المعنى: كلمات من النموذج أو من كلمات الدرس ظهرت */
+    var key = modelWords.map(function (w) { return w.toLowerCase().replace(/[^a-z'-]/g, ""); }).filter(function (w) { return w.length > 2; });
+    var hits = 0;
+    key.forEach(function (w) { if (lower.indexOf(w) >= 0) hits++; });
+    var clarity = key.length ? Math.min(1, (hits / Math.max(4, Math.round(key.length * 0.4)))) : (words.length >= 3 ? 0.6 : 0.2);
+    criteria.push({ id: "clarity", ar: "وضوح المعنى", score: clarity, note: key.length ? ("غطيت " + hits + " من الكلمات المفتاحية") : "مفيش نموذج للمقارنة" });
+
+    /* ٣ طبيعية التعبير: طول معقول + مش كلمة واحدة + مفيش عربي جوه الإنجليزي */
+    var arabicInside = /[\u0600-\u06FF]/.test(answer);
+    var lengthRatio = modelWords.length ? Math.min(1, words.length / Math.max(3, modelWords.length * 0.6)) : Math.min(1, words.length / 6);
+    var natural = lengthRatio * (arabicInside ? 0.5 : 1) * (words.length < 2 ? 0.4 : 1);
+    criteria.push({ id: "natural", ar: "طبيعية التعبير", score: natural, note: arabicInside ? "شيل العربي من الجملة الإنجليزية" : (words.length < 2 ? "الجملة قصيرة جدًا" : "طول الجملة معقول") });
+
+    /* ٤ ملاءمة المصطلح الكروي */
+    var wanted = targetWords.concat(FOOTBALL_TERMS).map(function (w) { return String(w).toLowerCase(); });
+    var found = wanted.filter(function (w) { return w && lower.indexOf(w) >= 0; });
+    var terms = found.length ? Math.min(1, found.length / 2) : 0;
+    criteria.push({ id: "terms", ar: "ملاءمة المصطلح الكروي", score: terms, note: found.length ? ("استخدمت: " + found.slice(0, 4).join(", ")) : "مفيش مصطلح كروي واضح" });
+
+    /* ٥ القدرة على التواصل في موقف عملي: فيه فعل + فاعل تقديري (جملة كاملة) */
+    var hasVerbish = /\b(is|are|was|were|am|have|has|had|will|can|must|should|want|need|play|plays|played|train|trains|trained|pass|passes|passed|press|presses|pressed|go|goes|went|make|makes|made|use|uses|used|do|does|did|say|says|said|think|know|like|need|give|gives|take|takes|keep|keeps)\b/i.test(answer);
+    var comm = (hasVerbish ? 0.6 : 0) + (words.length >= 4 ? 0.4 : 0);
+    criteria.push({ id: "communication", ar: "القدرة على التواصل", score: comm, note: hasVerbish ? "فيه جملة كاملة" : "الجملة ناقصة فعل" });
+
+    var total = 0;
+    criteria.forEach(function (c) { total += c.score; });
+    var score = Math.round((total / criteria.length) * 100) / 100;
+
+    /* إمتى محتاج تقييم بشري: إجابة طويلة/معقدة، أو الدرجة في النص، أو مفيش إجابة نقارن بيها */
+    if (!answer) needsHuman = false;
+    else if (score >= 0.45 && score <= 0.7) needsHuman = true;
+    else if (words.length > 45) needsHuman = true;
+    else if (!model) needsHuman = true;
+
+    return { score: score, criteria: criteria, needsHuman: needsHuman, words: words.length, prompt: prompt };
   };
   MCE.recordDrill = function (id, dim, correct) {
     var r = MCE.lessonRec(id);

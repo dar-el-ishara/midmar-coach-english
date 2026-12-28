@@ -84,11 +84,25 @@ module.exports = { letters, extra, words, byLetter, mkMcq, mcqDim, order, typeDr
 function vocabLesson(o) {
   const ws = o.words;
   const w = (i) => ws[i % ws.length];
+  /* بُعد «الجملة» و«المحادثة» لازم يكونوا جملتين مختلفتين:
+     الجملة من التطبيق الكروي، والمحادثة من التطبيق الحياتي (أو العكس لو الحياتي مش موجود). */
+  const sentItem = o.pitchUse.items[0];
+  const convItem = (o.life && o.life.items && o.life.items[0] && o.life.items[0].e !== sentItem.e) ? o.life.items[0] : (o.pitchUse.items[1] || o.life.items[0] || sentItem);
+  /* خيارات المحادثة من جمل دروس بنفس الطول، مش كلمات مفردة */
+  const pool = [].concat(
+    (o.pitchUse.items || []).map((x) => x.a),
+    (o.life.items || []).map((x) => x.a),
+    (o.altExamples || []).map((x) => x.a),
+    ((o.simpler && o.simpler.examples) || []).map((x) => x.a)
+  ).filter((a) => a && a !== convItem.a && String(a).split(/\s+/).length >= 2);
+  const wrongs = [];
+  pool.forEach((a) => { if (wrongs.length < 3 && wrongs.indexOf(a) < 0) wrongs.push(a); });
+  while (wrongs.length < 3) wrongs.push(w(wrongs.length + 4).ar + " — مش ده اللي اتقال");
   const drills = [
     mcqDim("meaning", "إيه معنى «" + w(0).en + "»؟", w(0).ar, [w(1).ar, w(2).ar, w(3).ar], w(0).en + " = " + w(0).ar),
     mcqDim("word", "عايز تقول «" + w(1).ar + "» — أنهي كلمة إنجليزية؟", w(1).en, [w(0).en, w(2).en, w(3).en], w(1).ar + " = " + w(1).en),
-    order("رتّب الجملة", o.pitchUse.items[0].e, o.pitchUse.items[0].a, o.pitchUse.items[0].e.split(" ").sort((a, b) => a.length - b.length)),
-    mcqDim("conversation", "المدرب قال: «" + o.pitchUse.items[0].e + "» — إيه اللي بيطلبه؟", o.pitchUse.items[0].a, [w(2).ar, w(3).ar, o.life.items[0].a], "الجملة معناها: " + o.pitchUse.items[0].a),
+    order("رتّب الجملة", sentItem.e, sentItem.a, sentItem.e.split(" ").sort((a, b) => a.length - b.length)),
+    mcqDim("conversation", "المدرب قال: «" + convItem.e + "» — إيه اللي بيطلبه؟", convItem.a, wrongs, "الجملة معناها: " + convItem.a),
     mcqDim("pitch", "اللاعب محتاج «" + w(2).ar + "» — تقول إيه في الملعب؟", w(2).en, [w(0).en, w(1).en, w(3).en], w(2).ar + " = " + w(2).en)
   ];
   return {

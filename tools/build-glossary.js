@@ -45,6 +45,7 @@ function main() {
       confusable: t.vs || "",
       mistakes: t.sub || "",
       level: LEVEL_MAP[t.level] || "A1",
+      section: "football",
       domains: [SEC_DOMAIN[t.sec] || "D02"],
       topic: secTitle[t.sec] || "",
       first_lesson: "",
@@ -75,6 +76,7 @@ function main() {
           ex_life: ex.e || "", ex_life_ar: ex.a || "",
           ex_pitch: w.pitch || "", ex_pitch_ar: "",
           level: STAGE_LEVEL[meta.stage] || "A1",
+          section: (["D02","D03","D04"].indexOf(meta.domain) >= 0 ? "general" : "football"),
           domains: [meta.domain || "D02"], first_lesson: id, topic: meta.title_ar || ""
         };
         if (out.has(key)) {
