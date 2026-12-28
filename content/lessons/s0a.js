@@ -9,7 +9,7 @@ function letterLesson(o) {
       [second.name_ar, third.name_ar, H.byLetter[o.subset[3]].name_ar], "اسم الحرف غير صوته. " + first.L + " اسمه «" + first.name_ar + "»."),
     H.mcqDim("word", "أنهي كلمة بتبدأ بصوت حرف " + second.L + "؟", second.word,
       [first.word, third.word, H.byLetter[o.subset[4]].word], "صوت " + second.L + " هو " + second.sound_ar + "، و" + second.word + " بتبدأ بالصوت ده."),
-    H.order("رتّب الجملة", "This is a " + first.word, "دي " + first.word_ar, ["is", "This", "a", first.word].sort((a, b) => a.length - b.length)),
+    H.order("رتّب الجملة", "This is " + (/^[aeiou]/i.test(first.word) ? "an " : "a ") + first.word, "دي " + first.word_ar, ["is", "This", (/^[aeiou]/i.test(first.word) ? "an" : "a"), first.word].sort((a, b) => a.length - b.length)),
     H.mcqDim("conversation", "المدرب قال: " + second.word.toUpperCase().split("").join("-") + ". إيه الكلمة؟", second.word,
       [first.word, third.word, H.byLetter[o.subset[4]].word], "التهجئة بتتقال حرف حرف: " + second.word + " = " + second.word.toUpperCase().split("").join("-") + "."),
     H.mcqDim("pitch", "عايز تقول للاعب «" + third.word_ar + "» — تقول إيه؟", third.word,

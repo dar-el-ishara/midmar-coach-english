@@ -223,12 +223,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "order",
     "q": "رتّب الجملة",
     "words": [
-     "a",
      "is",
+     "an",
      "This",
      "apple"
     ],
-    "answer": "This is a apple",
+    "answer": "This is an apple",
     "ar": "دي تفاحة"
    },
    {
