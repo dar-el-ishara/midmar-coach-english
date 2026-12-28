@@ -13,6 +13,26 @@ const manifest = JSON.parse(fs.readFileSync(D("audio/manifest.json"), "utf8"));
 const byId = {};
 (manifest.entries || []).forEach((e) => { byId[e.id] = e; });
 
+/* أسماء مسطّحة: role/nnnn → id (عشان main يسمّي الملفات بأرقام ثابتة) */
+const byNum = {};
+const nameFiles = fs.readdirSync(D("audio")).filter((f) => /^naming-.*\.tsv$/.test(f));
+nameFiles.forEach((f) => {
+  fs.readFileSync(D("audio/" + f), "utf8").split("\n").slice(1).forEach((ln) => {
+    const c = ln.split("\t");
+    if (c.length < 5) return;
+    byNum[c[2] + "/" + c[0]] = c[4];
+    if (c[1]) byNum[c[1]] = c[4];
+  });
+});
+function resolveId(key) {
+  const k = String(key || "").trim();
+  if (byId[k]) return k;
+  if (byNum[k]) return byNum[k];
+  const m = k.match(/^([a-z]+)\/(\d+)$/);
+  if (m) return byNum[m[1] + "/" + String(parseInt(m[2], 10)).padStart(4, "0")] || null;
+  return null;
+}
+
 const genPath = D("audio/generated.json");
 let files = {};
 if (fs.existsSync(genPath)) {
@@ -23,9 +43,10 @@ let ok = 0, skip = 0, fail = 0, bytes = 0, seconds = 0;
 const listening = {};
 const rows = fs.readFileSync(mapPath, "utf8").split("\n").map((l) => l.trim()).filter(Boolean);
 rows.forEach((line) => {
-  const [id, src] = line.split("\t");
-  const e = byId[id];
-  if (!e) { console.error("بند مش في المانيفست: " + id); fail++; return; }
+  const [key, src] = line.split("\t");
+  const id = resolveId(key);
+  const e = id ? byId[id] : null;
+  if (!e) { console.error("بند مش في المانيفست: " + key); fail++; return; }
   if (!src || !fs.existsSync(src)) { console.error("الملف مش موجود: " + (src || "—") + " (" + id + ")"); fail++; return; }
   const outRel = "audio/" + e.role + "/" + id + ".mp3";
   const outAbs = D(outRel);

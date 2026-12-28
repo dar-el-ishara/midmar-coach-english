@@ -1,0 +1,97 @@
+n	file	role	voice	id	where	text
+0001	mce-coach-0001.mp3	coach	Charon	eb4acf318ab7	sc-academy-manager	Good morning. Welcome to the academy.
+0002	mce-coach-0002.mp3	coach	Charon	d1df2bb5b19d	sc-academy-manager	Good morning. My name is Mohamed Ali. Nice to meet you.
+0003	mce-coach-0003.mp3	coach	Charon	2e9070aed6e2	sc-academy-manager	Nice to meet you too. What is your experience?
+0004	mce-coach-0004.mp3	coach	Charon	bfb305ff8fb2	sc-academy-manager	I am a football coach from Egypt. I work with young players, under 12.
+0005	mce-coach-0005.mp3	coach	Charon	1810ba649b40	sc-academy-manager	Good. Do you speak English?
+0006	mce-coach-0006.mp3	coach	Charon	e4efc9f99ad8	sc-academy-manager	A little. I am learning every day.
+0007	mce-coach-0007.mp3	coach	Charon	33a83e698bb8	sc-academy-manager	Good morning. My name is Mohamed Ali.
+0008	mce-coach-0008.mp3	coach	Charon	b0bae0f29d49	sc-academy-manager	I am a football coach from Egypt.
+0009	mce-coach-0009.mp3	coach	Charon	f89089161abf	sc-academy-manager	Can you show me the pitch, please?
+0010	mce-coach-0010.mp3	coach	Charon	7fe774cc21c2	sc-correct-player	Good effort. Come here one second.
+0011	mce-coach-0011.mp3	coach	Charon	300c3cb693ef	sc-correct-player	No problem. Look forward first. If the pass is on, play it.
+0012	mce-coach-0012.mp3	coach	Charon	ff82dfafbb27	sc-correct-player	I know. Try and lose it — that is fine. Never looking is the problem.
+0013	mce-coach-0013.mp3	coach	Charon	b7f85b529d06	sc-correct-player	Good effort. Try again.
+0014	mce-coach-0014.mp3	coach	Charon	91270bb1fb44	sc-correct-player	Look forward first.
+0015	mce-coach-0015.mp3	coach	Charon	c6801b24cf0a	sc-correct-player	If the pass is on, play it.
+0016	mce-coach-0016.mp3	coach	Charon	462904962192	sc-correct-player	Keep your head up.
+0017	mce-coach-0017.mp3	coach	Charon	27a1da0e7b6c	sc-correct-player	I would rather you try and lose it than never look.
+0018	mce-coach-0018.mp3	coach	Charon	6d6dfc07f575	sc-daily-contact	Good morning. I am sorry, I will be 10 minutes late.
+0019	mce-coach-0019.mp3	coach	Charon	166fa5bf8e4d	sc-daily-contact	No problem. The pitch is free.
+0020	mce-coach-0020.mp3	coach	Charon	2a5d93e52fbf	sc-daily-contact	Thank you. Can we also get more cones, please?
+0021	mce-coach-0021.mp3	coach	Charon	2442c79879a8	sc-daily-contact	Yes, I will bring them.
+0022	mce-coach-0022.mp3	coach	Charon	32816a698247	sc-daily-contact	Thank you for your help. See you tomorrow.
+0023	mce-coach-0023.mp3	coach	Charon	d2b27150c40e	sc-daily-contact	Can we move the session to 6 pm?
+0024	mce-coach-0024.mp3	coach	Charon	de57c0593ce2	sc-daily-contact	We need more cones, please.
+0025	mce-coach-0025.mp3	coach	Charon	4ff201661542	sc-explain-drill	Listen, please. This drill is for passing. Work in pairs.
+0026	mce-coach-0026.mp3	coach	Charon	6d5cc36a8601	sc-explain-drill	One ball for each pair. Pass, then move.
+0027	mce-coach-0027.mp3	coach	Charon	01fa3eeea665	sc-explain-drill	Ten minutes. Then we change.
+0028	mce-coach-0028.mp3	coach	Charon	dc02ca363280	sc-explain-drill	Listen, please. This drill is for passing.
+0029	mce-coach-0029.mp3	coach	Charon	375c7d4bf3bc	sc-explain-drill	Work in pairs.
+0030	mce-coach-0030.mp3	coach	Charon	392429efab0f	sc-explain-drill	One ball for each pair.
+0031	mce-coach-0031.mp3	coach	Charon	498dec58d592	sc-explain-drill	Pass with your right foot, then move.
+0032	mce-coach-0032.mp3	coach	Charon	eef4d807b66f	sc-job-interview	My name is Mohamed Ali. I am a football coach from Egypt.
+0033	mce-coach-0033.mp3	coach	Charon	6e4179237c50	sc-job-interview	What is your strength?
+0034	mce-coach-0034.mp3	coach	Charon	ceb79a61ccb3	sc-job-interview	My strength is working with young players. I plan sessions with a clear objective.
+0035	mce-coach-0035.mp3	coach	Charon	3de437eefe27	sc-job-interview	And your weakness?
+0036	mce-coach-0036.mp3	coach	Charon	a53066af8e62	sc-job-interview	My English is still improving. I learn from my mistakes every day.
+0037	mce-coach-0037.mp3	coach	Charon	b5d081242aec	sc-job-interview	My strength is working with young players.
+0038	mce-coach-0038.mp3	coach	Charon	71260cb5b6d7	sc-job-interview	I plan sessions with a clear objective.
+0039	mce-coach-0039.mp3	coach	Charon	e1e359d15369	sc-job-interview	I learn from my mistakes.
+0040	mce-coach-0040.mp3	coach	Charon	e81a943496da	sc-match-analysis	We had 60 percent possession, but we lost the ball in midfield.
+0041	mce-coach-0041.mp3	coach	Charon	5e98256115bf	sc-match-analysis	And the goal?
+0042	mce-coach-0042.mp3	coach	Charon	531c9836c91f	sc-match-analysis	They scored from a counter-attack. That's why we changed the shape.
+0043	mce-coach-0043.mp3	coach	Charon	6809c8953b20	sc-match-analysis	What do we work on this week?
+0044	mce-coach-0044.mp3	coach	Charon	760fd2c2b0e8	sc-match-analysis	First touches and passing under pressure.
+0045	mce-coach-0045.mp3	coach	Charon	be2d86d3c440	sc-match-analysis	We had 60 percent possession.
+0046	mce-coach-0046.mp3	coach	Charon	ae41fa7870fd	sc-match-analysis	We lost the ball in midfield.
+0047	mce-coach-0047.mp3	coach	Charon	e61fce7ca0bc	sc-match-analysis	They scored from a counter-attack.
+0048	mce-coach-0048.mp3	coach	Charon	372b5c7e36cc	sc-match-analysis	That's why we changed the shape.
+0049	mce-coach-0049.mp3	coach	Charon	a9b2fd34d309	sc-match-analysis	We need better first touches.
+0050	mce-coach-0050.mp3	coach	Charon	2fc63d615d48	sc-match-instructions	Stay compact! Don't leave space between the lines.
+0051	mce-coach-0051.mp3	coach	Charon	a683128b33cd	sc-match-instructions	Yes, press the ball. Two minutes left. Keep going!
+0052	mce-coach-0052.mp3	coach	Charon	ca491c9fa5dc	sc-match-instructions	Play forward, not back!
+0053	mce-coach-0053.mp3	coach	Charon	8edd3db674a6	sc-match-instructions	Stay compact! Don't leave space.
+0054	mce-coach-0054.mp3	coach	Charon	fa6e1431ba49	sc-match-instructions	Press the ball!
+0055	mce-coach-0055.mp3	coach	Charon	92300c1fb392	sc-match-instructions	Two minutes left. Keep going!
+0056	mce-coach-0056.mp3	coach	Charon	4606ac4ee07b	sc-match-instructions	Well done, keep this shape.
+0057	mce-coach-0057.mp3	coach	Charon	39d8457ede92	sc-parent	Why is my son not playing?
+0058	mce-coach-0058.mp3	coach	Charon	07cb3ddd1423	sc-parent	I understand your concern. He is improving in training.
+0059	mce-coach-0059.mp3	coach	Charon	771057ee7e14	sc-parent	But he plays at home every day.
+0060	mce-coach-0060.mp3	coach	Charon	1f22281bf9fe	sc-parent	That is good. He needs more time with the ball and more confidence.
+0061	mce-coach-0061.mp3	coach	Charon	15a388ecd8d6	sc-parent	So, will he play?
+0062	mce-coach-0062.mp3	coach	Charon	118efb470271	sc-parent	Yes. We will give him minutes this month. Thank you for coming.
+0063	mce-coach-0063.mp3	coach	Charon	d5a183abfd33	sc-parent	I understand your concern.
+0064	mce-coach-0064.mp3	coach	Charon	90acdf60e261	sc-parent	He is improving in training.
+0065	mce-coach-0065.mp3	coach	Charon	501911a953b0	sc-parent	He needs more time with the ball.
+0066	mce-coach-0066.mp3	coach	Charon	2c19dfbc4324	sc-parent	We will give him minutes this month.
+0067	mce-coach-0067.mp3	coach	Charon	834242c35927	sc-parent	Thank you for coming.
+0068	mce-coach-0068.mp3	coach	Charon	9fa70cb97b4b	sc-player-report	Can you write a short report on Youssef?
+0069	mce-coach-0069.mp3	coach	Charon	b3ad3605e9d4	sc-player-report	Yes. Strength, area to improve, and a recommendation.
+0070	mce-coach-0070.mp3	coach	Charon	34884cd1b965	sc-player-report	Keep it short, please.
+0071	mce-coach-0071.mp3	coach	Charon	57aacc416fbc	sc-player-report	He is strong in one-v-one duels. His first touch needs work. He listens and improves quickly.
+0072	mce-coach-0072.mp3	coach	Charon	eff0b7370910	sc-player-report	Recommendation?
+0073	mce-coach-0073.mp3	coach	Charon	837c58eadb31	sc-player-report	Keep him with the under-14 group. Overall, a positive month.
+0074	mce-coach-0074.mp3	coach	Charon	02a3d355bf70	sc-player-report	He is strong in one-v-one duels.
+0075	mce-coach-0075.mp3	coach	Charon	ff89bad139ae	sc-player-report	His first touch needs work.
+0076	mce-coach-0076.mp3	coach	Charon	7debd5b60d31	sc-player-report	He listens and improves quickly.
+0077	mce-coach-0077.mp3	coach	Charon	1ff17f9beefc	sc-player-report	Recommendation: keep him with the under-14 group.
+0078	mce-coach-0078.mp3	coach	Charon	0bc43e0af056	sc-player-report	Overall, a positive month.
+0079	mce-coach-0079.mp3	coach	Charon	1182bb223adb	sc-staff-meeting	Let's start with the video from Saturday.
+0080	mce-coach-0080.mp3	coach	Charon	d89da33a19e9	sc-staff-meeting	The pressing was late in the second half.
+0081	mce-coach-0081.mp3	coach	Charon	006ea7cfb12a	sc-staff-meeting	I agree, but I would add recovery. The players were tired.
+0082	mce-coach-0082.mp3	coach	Charon	e4f1d6786421	sc-staff-meeting	I can take the recovery session on Tuesday.
+0083	mce-coach-0083.mp3	coach	Charon	5ad431c84205	sc-staff-meeting	Good. Can you take the warm-up on Thursday too?
+0084	mce-coach-0084.mp3	coach	Charon	d11ce846b9d6	sc-staff-meeting	Yes, no problem.
+0085	mce-coach-0085.mp3	coach	Charon	b1c6582b12f6	sc-staff-meeting	So, we agree on this plan.
+0086	mce-coach-0086.mp3	coach	Charon	78a7a7decf6c	sc-staff-meeting	I think we need more work on pressing.
+0087	mce-coach-0087.mp3	coach	Charon	32298c27a7df	sc-staff-meeting	I agree, but I would add recovery.
+0088	mce-coach-0088.mp3	coach	Charon	27379a7304cb	sc-staff-meeting	Can you take the warm-up?
+0089	mce-coach-0089.mp3	coach	Charon	df6da71dd43d	sc-staff-meeting	Let's start with the video.
+0090	mce-player-0090.mp3	player	Leda	ca2cd7e6d791	sc-correct-player	Sorry, coach.
+0091	mce-player-0091.mp3	player	Leda	bd7e8cfc7c05	sc-correct-player	Okay, coach. I am scared to lose the ball.
+0092	mce-player-0092.mp3	player	Leda	0e3636b1e208	sc-correct-player	Okay. I will try.
+0093	mce-player-0093.mp3	player	Leda	14353a3a6fd4	sc-explain-drill	Coach, one ball or two?
+0094	mce-player-0094.mp3	player	Leda	45e4f693e80c	sc-explain-drill	How many minutes?
+0095	mce-player-0095.mp3	player	Leda	0db195112d38	sc-match-instructions	Coach, press now?
+0096	mce-player-0096.mp3	player	Leda	3ad1d2bf9d6d	sc-match-instructions	Okay!
