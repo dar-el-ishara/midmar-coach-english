@@ -218,11 +218,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«إحنا جاهزين» =؟",
     "options": [
+     "We am ready.",
      "We are ready.",
-     "We is ready.",
-     "We am ready."
+     "We is ready."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "we + are."
    }
   ],
@@ -486,11 +486,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«دول مخاريط» =؟",
     "options": [
-     "These are cones.",
      "This is cones.",
-     "These is cones."
+     "These is cones.",
+     "These are cones."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الجمع + these are."
    },
    {
@@ -763,21 +763,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«لاعيبتي» =؟",
     "options": [
+     "me players",
      "my players",
-     "players my",
-     "me players"
+     "players my"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "الصفة قبل الاسم."
    },
    {
     "q": "she → ؟",
     "options": [
-     "her",
      "his",
-     "their"
+     "their",
+     "her"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "she → her."
    }
   ],
@@ -1050,11 +1050,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«لاعبين صغيرين» =؟",
     "options": [
+     "players youngs",
      "young players",
-     "youngs players",
-     "players youngs"
+     "youngs players"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "الصفة مش بتاخد s."
    }
   ],
@@ -1317,11 +1317,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«فيه عشر مخاريط» =؟",
     "options": [
-     "There are ten cones.",
      "There is ten cones.",
-     "There ten cones."
+     "There ten cones.",
+     "There are ten cones."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الجمع + there are."
    },
    {
@@ -1604,21 +1604,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "knee معناها؟",
     "options": [
+     "كتف",
      "ركبة",
-     "كاحل",
-     "كتف"
+     "كاحل"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "knee = ركبة."
    },
    {
     "q": "«قدمي» بالجمع foot → ؟",
     "options": [
-     "feet",
      "foots",
-     "footes"
+     "footes",
+     "feet"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "foot → feet."
    }
   ],
@@ -1898,11 +1898,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "physio معناها؟",
     "options": [
+     "حكم",
      "أخصائي تأهيل",
-     "مدرب",
-     "حكم"
+     "مدرب"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "physio = أخصائي العلاج الطبيعي."
    }
   ],
@@ -2022,8 +2022,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "تعبير",
     "ipa": "",
     "ex": {
-     "e": "This is cheap.",
-     "a": "ده رخيص"
+     "e": "This ball is cheap.",
+     "a": "الكورة دي رخيصة."
     },
     "pitch": ""
    },
@@ -2224,11 +2224,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بكام؟» =؟",
     "options": [
-     "How much?",
      "How many?",
-     "Where?"
+     "Where?",
+     "How much?"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "السعر بـ how much."
    },
    {
@@ -2496,21 +2496,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "needs work معناها؟",
     "options": [
+     "تمام",
      "محتاج شغل",
-     "شغال",
-     "تمام"
+     "شغال"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "needs work = محتاج تحسين."
    },
    {
     "q": "weak معناها؟",
     "options": [
-     "ضعيف",
      "قوي",
-     "سريع"
+     "سريع",
+     "ضعيف"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "weak = ضعيف."
    }
   ],
@@ -2581,8 +2581,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is review.",
-     "a": "مراجعة"
+     "e": "This is a review.",
+     "a": "دي مراجعة."
     },
     "pitch": ""
    },
@@ -2593,8 +2593,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is test.",
-     "a": "اختبار"
+     "e": "This is a test.",
+     "a": "ده اختبار."
     },
     "pitch": ""
    },
@@ -2605,8 +2605,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is question.",
-     "a": "سؤال"
+     "e": "This is a question.",
+     "a": "ده سؤال."
     },
     "pitch": ""
    },
@@ -2617,8 +2617,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is answer.",
-     "a": "إجابة"
+     "e": "This is an answer.",
+     "a": "دي إجابة."
     },
     "pitch": ""
    },
@@ -2629,8 +2629,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is remember.",
-     "a": "يتذكر"
+     "e": "This is a remember.",
+     "a": "ده يتذكر."
     },
     "pitch": ""
    },
@@ -2642,7 +2642,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is practice.",
-     "a": "تدريب"
+     "a": "ده تدريب."
     },
     "pitch": ""
    }
@@ -2767,11 +2767,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الصح: «جناح سريع»",
     "options": [
+     "fast winger a",
      "a fast winger",
-     "a winger fast",
-     "fast winger a"
+     "a winger fast"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "الصفة قبل الاسم."
    }
   ],
@@ -3323,11 +3323,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "hold the line معناها؟",
     "options": [
-     "حافظ على الخط",
      "اطلع الخط",
-     "ارجع لورا"
+     "ارجع لورا",
+     "حافظ على الخط"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "hold = حافظ."
    },
    {
@@ -3582,21 +3582,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«متجريش» =؟",
     "options": [
+     "Not run.",
      "Don't run.",
-     "No run.",
-     "Not run."
+     "No run."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Don't + فعل."
    },
    {
     "q": "Don't stop معناها؟",
     "options": [
-     "متوقفش",
      "قف",
-     "استنى"
+     "استنى",
+     "متوقفش"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "النهي = متوقفش."
    }
   ],
@@ -3856,11 +3856,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "آخر خطوة بتبدأ بـ؟",
     "options": [
+     "next",
      "finally",
-     "first",
-     "next"
+     "first"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "finally = في الآخر."
    }
   ],
@@ -4134,11 +4134,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أهم سؤال بعد الشرح؟",
     "options": [
-     "Any questions?",
      "Where is the ball?",
-     "Who is he?"
+     "Who is he?",
+     "Any questions?"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "بيوفر وقت وبيتأكد من الفهم."
    },
    {
@@ -4404,21 +4404,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أهم كلمة في الأمر بتاخد؟",
     "options": [
+     "مفيش نبرة",
      "نبرة أقوى",
-     "نبرة أهدى",
-     "مفيش نبرة"
+     "نبرة أهدى"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "النبرة على الكلمة المهمة."
    },
    {
     "q": "في الشرح الصوت بيبقى؟",
     "options": [
-     "هادي وواضح",
      "عالي جدًا",
-     "سريع"
+     "سريع",
+     "هادي وواضح"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الشرح هادي، الأوامر عالية."
    }
   ],
@@ -4676,11 +4676,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "well done معناها؟",
     "options": [
+     "استنى",
      "برافو",
-     "غلط",
-     "استنى"
+     "غلط"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "well done = أحسنت."
    }
   ],
@@ -4952,11 +4952,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "come out معناها للحارس؟",
     "options": [
-     "اطلع من المرمى",
      "ارجع",
-     "اقف"
+     "اقف",
+     "اطلع من المرمى"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "come out = يطلع للمهاجم."
    },
    {
@@ -5320,21 +5320,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«أوصل إزاي؟» =؟",
     "options": [
+     "What time?",
      "How do I get to…?",
-     "Where do I go?",
-     "What time?"
+     "Where do I go?"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "How do I get to = أوصل إزاي."
    },
    {
     "q": "late معناها؟",
     "options": [
-     "متأخر",
      "بدري",
-     "سريع"
+     "سريع",
+     "متأخر"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "late = متأخر."
    }
   ],
@@ -5601,11 +5601,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "التطبيق بيسجّل صوت؟",
     "options": [
+     "أيوه بس مدفوع",
      "لأ، بس بتقدر تسجل بمسجل التليفون",
-     "أيوه",
-     "أيوه بس مدفوع"
+     "أيوه"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "مفيش تسجيل في النسخة دي."
    }
   ],
@@ -5676,8 +5676,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is command.",
-     "a": "أمر"
+     "e": "This is a command.",
+     "a": "ده أمر."
     },
     "pitch": ""
    },
@@ -5688,8 +5688,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is instruction.",
-     "a": "تعليمات"
+     "e": "This is an instruction.",
+     "a": "ده تعليمات."
     },
     "pitch": ""
    },
@@ -5700,8 +5700,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is team talk.",
-     "a": "كلام الفريق"
+     "e": "The coach gave a team talk.",
+     "a": "المدرب عمل كلام للفريق."
     },
     "pitch": ""
    },
@@ -5712,8 +5712,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is whistle.",
-     "a": "صافرة"
+     "e": "This is a whistle.",
+     "a": "دي صافرة."
     },
     "pitch": ""
    },
@@ -5724,8 +5724,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is signal.",
-     "a": "إشارة"
+     "e": "This is a signal.",
+     "a": "دي إشارة."
     },
     "pitch": ""
    },
@@ -5736,8 +5736,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is half-time.",
-     "a": "بين الشوطين"
+     "e": "This is a half-time.",
+     "a": "ده بين الشوطين."
     },
     "pitch": ""
    }
@@ -5852,11 +5852,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«حافظ على الخط» =؟",
     "options": [
-     "Hold the line.",
      "Keep the ball.",
-     "Drop back."
+     "Drop back.",
+     "Hold the line."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "hold the line."
    },
    {
@@ -6157,21 +6157,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "6:30 =؟",
     "options": [
+     "quarter past six",
      "half past six",
-     "six thirty past",
-     "quarter past six"
+     "six thirty past"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "half past = والنص."
    },
    {
     "q": "6:45 =؟",
     "options": [
-     "quarter to seven",
      "quarter past six",
-     "half past six"
+     "half past six",
+     "quarter to seven"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "quarter to = إلا ربع."
    }
   ],
@@ -6451,11 +6451,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "How long بتسأل عن؟",
     "options": [
+     "السعر",
      "المدة",
-     "المكان",
-     "السعر"
+     "المكان"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "How long = قد إيه (مدة)."
    }
   ],
@@ -6754,11 +6754,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "ترتيب الحصة الصح:",
     "options": [
-     "warm-up → main → cool-down",
      "main → warm-up → cool-down",
-     "cool-down → main"
+     "cool-down → main",
+     "warm-up → main → cool-down"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الإحماء الأول دايمًا."
    },
    {
@@ -6848,8 +6848,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Sunday.",
-     "a": "الأحد"
+     "e": "Sunday is a rest day.",
+     "a": "الحد يوم راحة."
     },
     "pitch": ""
    },
@@ -6860,8 +6860,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Monday.",
-     "a": "الاتنين"
+     "e": "Monday is a training day.",
+     "a": "الاتنين يوم تدريب."
     },
     "pitch": ""
    },
@@ -6872,8 +6872,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Tuesday.",
-     "a": "التلات"
+     "e": "Tuesday is a training day.",
+     "a": "التلات يوم تدريب."
     },
     "pitch": ""
    },
@@ -6884,8 +6884,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Wednesday.",
-     "a": "الأربع"
+     "e": "Wednesday is a training day.",
+     "a": "الأربع يوم تدريب."
     },
     "pitch": ""
    },
@@ -6896,8 +6896,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Thursday.",
-     "a": "الخميس"
+     "e": "Thursday is a training day.",
+     "a": "الخميس يوم تدريب."
     },
     "pitch": ""
    },
@@ -6908,8 +6908,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Friday.",
-     "a": "الجمعة"
+     "e": "Friday is match day.",
+     "a": "الجمعة يوم الماتش."
     },
     "pitch": ""
    },
@@ -6920,8 +6920,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is Saturday.",
-     "a": "السبت"
+     "e": "Saturday is match day.",
+     "a": "السبت يوم الماتش."
     },
     "pitch": ""
    },
@@ -6932,8 +6932,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is week.",
-     "a": "أسبوع"
+     "e": "This is a week.",
+     "a": "ده أسبوع."
     },
     "pitch": ""
    },
@@ -6944,8 +6944,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is today.",
-     "a": "النهاردة"
+     "e": "Today we work on passing.",
+     "a": "النهاردة بنشتغل على التمرير."
     },
     "pitch": ""
    },
@@ -6956,8 +6956,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is tomorrow.",
-     "a": "بكرة"
+     "e": "Tomorrow we play a match.",
+     "a": "بكرة بنلعب ماتش."
     },
     "pitch": ""
    },
@@ -6968,8 +6968,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is every.",
-     "a": "كل"
+     "e": "We train every day.",
+     "a": "بنتدرب كل يوم."
     },
     "pitch": ""
    },
@@ -6981,7 +6981,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is schedule.",
-     "a": "جدول"
+     "a": "ده جدول."
     },
     "pitch": ""
    },
@@ -6992,8 +6992,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is training day.",
-     "a": "يوم تدريب"
+     "e": "Monday is a training day.",
+     "a": "الاتنين يوم تدريب."
     },
     "pitch": ""
    },
@@ -7004,8 +7004,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is rest day.",
-     "a": "يوم راحة"
+     "e": "Sunday is a rest day.",
+     "a": "الحد يوم راحة."
     },
     "pitch": ""
    }
@@ -7132,21 +7132,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«التدريب يوم التلات» =؟",
     "options": [
+     "Training Tuesday is.",
      "Training is on Tuesday.",
-     "Training is in Tuesday.",
-     "Training Tuesday is."
+     "Training is in Tuesday."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "on + اليوم."
    },
    {
     "q": "tomorrow معناها؟",
     "options": [
-     "بكرة",
      "النهاردة",
-     "أمس"
+     "أمس",
+     "بكرة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "tomorrow = بكرة."
    }
   ],
@@ -7451,11 +7451,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بنتدرب مرتين في الأسبوع» =؟",
     "options": [
+     "We trains twice a week.",
      "We train twice a week.",
-     "We training twice a week.",
-     "We trains twice a week."
+     "We training twice a week."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "we + فعل مجرد."
    }
   ],
@@ -7727,11 +7727,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "مكان الظرف الصح:",
     "options": [
-     "I always arrive early.",
      "I arrive always early.",
-     "Always I arrive early."
+     "Always I arrive early.",
+     "I always arrive early."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "قبل الفعل الأساسي."
    },
    {
@@ -8027,21 +8027,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«تلات مجموعات من عشرة» =؟",
     "options": [
+     "Ten sets of three.",
      "Three sets of ten reps.",
-     "Three reps of ten sets.",
-     "Ten sets of three."
+     "Three reps of ten sets."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "sets of reps."
    },
    {
     "q": "recovery معناها؟",
     "options": [
-     "استشفاء",
      "شدة",
-     "حمل"
+     "حمل",
+     "استشفاء"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "recovery = استشفاء."
    }
   ],
@@ -8405,11 +8405,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "delicious معناها؟",
     "options": [
+     "غالي",
      "لذيذ",
-     "سخن",
-     "غالي"
+     "سخن"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "delicious = لذيذ."
    }
   ],
@@ -8667,11 +8667,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أول جزء في الحصة؟",
     "options": [
-     "warm-up",
      "game",
-     "cool-down"
+     "cool-down",
+     "warm-up"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الإحماء الأول."
    },
    {
@@ -8752,8 +8752,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is session plan.",
-     "a": "خطة الحصة"
+     "e": "I wrote the session plan.",
+     "a": "كتبت خطة الحصة."
     },
     "pitch": ""
    },
@@ -8765,7 +8765,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is duration.",
-     "a": "مدة"
+     "a": "دي مدة."
     },
     "pitch": ""
    },
@@ -8776,8 +8776,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is weekly.",
-     "a": "أسبوعي"
+     "e": "This is a weekly plan.",
+     "a": "دي خطة أسبوعية."
     },
     "pitch": ""
    },
@@ -8789,7 +8789,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is routine.",
-     "a": "روتين"
+     "a": "ده روتين."
     },
     "pitch": ""
    },
@@ -8800,8 +8800,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is organise.",
-     "a": "ينظّم"
+     "e": "This is an organise.",
+     "a": "ده ينظّم."
     },
     "pitch": ""
    },
@@ -8812,8 +8812,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is check.",
-     "a": "يتأكد"
+     "e": "This is a check.",
+     "a": "ده يتأكد."
     },
     "pitch": ""
    }
@@ -8930,21 +8930,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«التدريب الساعة 6:30» =؟",
     "options": [
+     "Training half past.",
      "Training is at half past six.",
-     "Training is at six half.",
-     "Training half past."
+     "Training is at six half."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "half past six = 6:30."
    },
    {
     "q": "«تلات مجموعات من عشرة» =؟",
     "options": [
-     "Three sets of ten.",
      "Ten sets of three.",
-     "Three of ten sets."
+     "Three of ten sets.",
+     "Three sets of ten."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "sets of reps."
    }
   ],
@@ -9288,11 +9288,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "scout معناها؟",
     "options": [
+     "إداري",
      "كشاف مواهب",
-     "مدير",
-     "إداري"
+     "مدير"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "scout = كشاف."
    }
   ],
@@ -9587,11 +9587,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«عنده كام سنة؟» =؟",
     "options": [
-     "How old is he?",
      "How much is he?",
-     "What old is he?"
+     "What old is he?",
+     "How old is he?"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "How old = كام سنة."
    },
    {
@@ -9882,21 +9882,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "Ali → ؟",
     "options": [
+     "their team",
      "his team",
-     "her team",
-     "their team"
+     "her team"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Ali مذكر → his."
    },
    {
     "q": "«أكاديميتنا» =؟",
     "options": [
-     "our academy",
      "your academy",
-     "their academy"
+     "their academy",
+     "our academy"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "our = بتاعنا."
    }
   ],
@@ -10200,11 +10200,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "جمع match؟",
     "options": [
+     "matchies",
      "matches",
-     "matchs",
-     "matchies"
+     "matchs"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "+es بعد ch."
    }
   ],
@@ -10496,11 +10496,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أكتر أدبًا؟",
     "options": [
-     "Could you help me, please?",
      "Help me!",
-     "You help."
+     "You help.",
+     "Could you help me, please?"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "Could you + please = ألطف."
    },
    {
@@ -10780,21 +10780,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«مين» =؟",
     "options": [
+     "where",
      "who",
-     "what",
-     "where"
+     "what"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "who = مين."
    },
    {
     "q": "«إمتى» =؟",
     "options": [
-     "when",
      "where",
-     "why"
+     "why",
+     "when"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "when = إمتى."
    }
   ],
@@ -11128,11 +11128,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "medicine معناها؟",
     "options": [
+     "ميعاد",
      "دوا",
-     "دكتور",
-     "ميعاد"
+     "دكتور"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "medicine = دوا."
    }
   ],
@@ -11463,11 +11463,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«جنب» =؟",
     "options": [
-     "next to",
      "behind",
-     "inside"
+     "inside",
+     "next to"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "next to = جنب."
    },
    {
@@ -11569,8 +11569,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "This is the staff.",
-     "a": "ده الجهاز الفني"
+     "e": "The staff meeting is at five.",
+     "a": "اجتماع الجهاز الساعة خمسة."
     },
     "pitch": ""
    },
@@ -11605,8 +11605,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "This is my team.",
-     "a": "ده فريقي"
+     "e": "My team is ready.",
+     "a": "فريقي جاهز."
     },
     "pitch": ""
    },
@@ -11735,21 +11735,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ده علي، مساعدي» =؟",
     "options": [
+     "Ali is this my assistant.",
      "This is Ali, my assistant.",
-     "This Ali my assistant.",
-     "Ali is this my assistant."
+     "This Ali my assistant."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "This is + الاسم."
    },
    {
     "q": "works with معناها؟",
     "options": [
-     "بيشتغل مع",
      "بيلعب مع",
-     "بيسكن مع"
+     "بيسكن مع",
+     "بيشتغل مع"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "works with = بيشتغل مع."
    }
   ],
@@ -11820,8 +11820,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is staff meeting.",
-     "a": "اجتماع الجهاز"
+     "e": "The staff meeting starts at five.",
+     "a": "اجتماع الجهاز بيبدأ الساعة خمسة."
     },
     "pitch": ""
    },
@@ -11832,8 +11832,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is report.",
-     "a": "تقرير"
+     "e": "This is a report.",
+     "a": "ده تقرير."
     },
     "pitch": ""
    },
@@ -11844,8 +11844,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is note.",
-     "a": "ملاحظة"
+     "e": "This is a note.",
+     "a": "دي ملاحظة."
     },
     "pitch": ""
    },
@@ -11856,8 +11856,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is list.",
-     "a": "قائمة"
+     "e": "This is a list.",
+     "a": "دي قائمة."
     },
     "pitch": ""
    },
@@ -11868,8 +11868,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is ready.",
-     "a": "جاهز"
+     "e": "The team is ready.",
+     "a": "الفريق جاهز."
     },
     "pitch": ""
    },
@@ -11880,8 +11880,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is next week.",
-     "a": "الأسبوع الجاي"
+     "e": "Next week we play away.",
+     "a": "الأسبوع الجاي بنلعب بره."
     },
     "pitch": ""
    }
@@ -12007,11 +12007,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ممكن آخد الملعب؟» =؟",
     "options": [
+     "I have pitch?",
      "Can I have the pitch?",
-     "Can I go the pitch?",
-     "I have pitch?"
+     "Can I go the pitch?"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "Can I have = ممكن آخد."
    }
   ],
@@ -12091,8 +12091,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is coach.",
-     "a": "مدرب"
+     "e": "This is a coach.",
+     "a": "ده مدرب."
     },
     "pitch": ""
    },
@@ -12103,8 +12103,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is player.",
-     "a": "لاعب"
+     "e": "This is a player.",
+     "a": "ده لاعب."
     },
     "pitch": ""
    },
@@ -12115,8 +12115,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is team.",
-     "a": "فريق"
+     "e": "My team is ready.",
+     "a": "فريقي جاهز."
     },
     "pitch": ""
    },
@@ -12127,8 +12127,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is match.",
-     "a": "مباراة"
+     "e": "This is a match.",
+     "a": "دي مباراة."
     },
     "pitch": ""
    },
@@ -12139,8 +12139,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is pitch.",
-     "a": "ملعب"
+     "e": "This is a pitch.",
+     "a": "ده ملعب."
     },
     "pitch": ""
    },
@@ -12151,8 +12151,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is ball.",
-     "a": "كورة"
+     "e": "This is a ball.",
+     "a": "دي كورة."
     },
     "pitch": ""
    },
@@ -12163,20 +12163,20 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is pass.",
-     "a": "تمرير"
+     "e": "Pass the ball.",
+     "a": "مرّر الكورة."
     },
     "pitch": ""
    },
    {
     "en": "shoot",
-    "ar": "شوط",
+    "ar": "يسدد",
     "pron": "شوت",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is shoot.",
-     "a": "شوط"
+     "e": "Shoot first time!",
+     "a": "سدد من أول لمسة!"
     },
     "pitch": ""
    },
@@ -12187,8 +12187,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is goal.",
-     "a": "هدف/مرمى"
+     "e": "This is a goal.",
+     "a": "ده هدف/مرمى."
     },
     "pitch": ""
    },
@@ -12199,8 +12199,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is training.",
-     "a": "تدريب"
+     "e": "Training starts at six.",
+     "a": "التدريب بيبدأ الساعة ستة."
     },
     "pitch": ""
    },
@@ -12211,8 +12211,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is session.",
-     "a": "حصة"
+     "e": "This is a session.",
+     "a": "دي حصة."
     },
     "pitch": ""
    },
@@ -12223,8 +12223,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is drill.",
-     "a": "تمرين"
+     "e": "This is a drill.",
+     "a": "ده تمرين."
     },
     "pitch": ""
    },
@@ -12235,8 +12235,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is warm-up.",
-     "a": "إحماء"
+     "e": "We start with a warm-up.",
+     "a": "بنبدأ بإحماء."
     },
     "pitch": ""
    },
@@ -12247,8 +12247,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is player position.",
-     "a": "مركز اللاعب"
+     "e": "His position is central midfield.",
+     "a": "مركزه وسط الملعب."
     },
     "pitch": ""
    },
@@ -12260,7 +12260,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is fitness.",
-     "a": "لياقة"
+     "a": "دي لياقة."
     },
     "pitch": ""
    },
@@ -12272,7 +12272,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is speed.",
-     "a": "سرعة"
+     "a": "دي سرعة."
     },
     "pitch": ""
    },
@@ -12284,7 +12284,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is strength.",
-     "a": "قوة"
+     "a": "دي قوة."
     },
     "pitch": ""
    },
@@ -12296,7 +12296,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is recovery.",
-     "a": "استشفاء"
+     "a": "دي استشفاء."
     },
     "pitch": ""
    },
@@ -12308,7 +12308,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is injury.",
-     "a": "إصابة"
+     "a": "دي إصابة."
     },
     "pitch": ""
    },
@@ -12319,8 +12319,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is plan.",
-     "a": "خطة"
+     "e": "This is a plan.",
+     "a": "دي خطة."
     },
     "pitch": ""
    }
@@ -12439,11 +12439,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "session معناها؟",
     "options": [
-     "حصة تدريب",
      "مباراة",
-     "ملعب"
+     "ملعب",
+     "حصة تدريب"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "session = حصة."
    },
    {
@@ -12489,7 +12489,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     },
     {
      "front": "shoot",
-     "back": "شوط"
+     "back": "يسدد"
     }
    ],
    "prev": [
@@ -12735,21 +12735,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "V بتتنطق؟",
     "options": [
+     "ب",
      "ڤ",
-     "ف",
-     "ب"
+     "ف"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "V = ڤ."
    },
    {
     "q": "TH في three؟",
     "options": [
-     "ث",
      "ت",
-     "س"
+     "س",
+     "ث"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "اللسان بين الأسنان."
    }
   ],
@@ -13015,11 +13015,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "weakness معناها؟",
     "options": [
+     "مركز",
      "نقطة ضعف",
-     "قوة",
-     "مركز"
+     "قوة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "weakness = نقطة ضعف."
    }
   ],
@@ -13269,11 +13269,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«أنا بستمتع» =؟",
     "options": [
-     "I enjoy",
      "I like it much",
-     "I am enjoy"
+     "I am enjoy",
+     "I enjoy"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "I enjoy + اسم/فعل+ing."
    },
    {
@@ -13535,21 +13535,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أهم حاجة في الكلام 60 ثانية؟",
     "options": [
+     "تستخدم كلمات صعبة",
      "متسكتش",
-     "تتكلم بسرعة",
-     "تستخدم كلمات صعبة"
+     "تتكلم بسرعة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "الاستمرار أهم من الكمال."
    },
    {
     "q": "challenge معناها؟",
     "options": [
-     "تحدي",
      "سهل",
-     "هدف"
+     "هدف",
+     "تحدي"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "challenge = تحدي."
    }
   ],
@@ -13808,11 +13808,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "mean معناها؟",
     "options": [
+     "يقول",
      "يعني",
-     "يسمع",
-     "يقول"
+     "يسمع"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "mean = يعني."
    }
   ],
@@ -13910,8 +13910,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is wrong.",
-     "a": "ده غلط"
+     "e": "This is a wrong.",
+     "a": "ده غلط."
     },
     "pitch": ""
    },
@@ -14063,11 +14063,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الصح: «أنا مدرب»",
     "options": [
-     "I am a coach.",
      "I am coach.",
-     "I coach am."
+     "I coach am.",
+     "I am a coach."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "لازم a قبل الوظيفة."
    },
    {
@@ -14149,8 +14149,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is my project.",
-     "a": "ده مشروعي"
+     "e": "This is a project.",
+     "a": "ده مشروع."
     },
     "pitch": ""
    },
@@ -14328,21 +14328,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أول حاجة في الشرح؟",
     "options": [
+     "الوقت",
      "الهدف",
-     "الأدوات",
-     "الوقت"
+     "الأدوات"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "الهدف الأول."
    },
    {
     "q": "equipment معناها؟",
     "options": [
-     "أدوات",
      "هدف",
-     "قاعدة"
+     "قاعدة",
+     "أدوات"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "equipment = أدوات."
    }
   ],
@@ -14603,11 +14603,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "score معناها؟",
     "options": [
+     "مهارة",
      "درجة/نتيجة",
-     "امتحان",
-     "مهارة"
+     "امتحان"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "score = درجة."
    }
   ],
@@ -14858,11 +14858,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أفضل مراجعة؟",
     "options": [
-     "يومية قصيرة",
      "مرة في الشهر طويلة",
-     "قبل الاختبار بس"
+     "قبل الاختبار بس",
+     "يومية قصيرة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "المراجعة القصيرة اليومية بتثبّت."
    },
    {
@@ -15158,21 +15158,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "he + pass =؟",
     "options": [
+     "he passing",
      "he passes",
-     "he pass",
-     "he passing"
+     "he pass"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "+es بعد s."
    },
    {
     "q": "they + train =؟",
     "options": [
-     "they train",
      "they trains",
-     "they training"
+     "they training",
+     "they train"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "they + فعل مجرد."
    }
   ],
@@ -15452,11 +15452,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«هو مش بيتدرب» =؟",
     "options": [
+     "He not train.",
      "He doesn't train.",
-     "He don't train.",
-     "He not train."
+     "He don't train."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "he → doesn't."
    }
   ],
@@ -15730,11 +15730,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بصحى بدري» =؟",
     "options": [
-     "I wake up early.",
      "I wake up late.",
-     "I go up early."
+     "I go up early.",
+     "I wake up early."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "wake up = يصحى."
    },
    {
@@ -16034,21 +16034,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الصح: «بحب أتفرج»",
     "options": [
+     "I like to watching.",
      "I like watching.",
-     "I like watch.",
-     "I like to watching."
+     "I like watch."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "like + ing."
    },
    {
     "q": "hobby معناها؟",
     "options": [
-     "هواية",
      "شغل",
-     "وقت"
+     "وقت",
+     "هواية"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "hobby = هواية."
    }
   ],
@@ -16324,11 +16324,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "before معناها؟",
     "options": [
+     "في الآخر",
      "قبل",
-     "بعد",
-     "في الآخر"
+     "بعد"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "before = قبل."
    }
   ],
@@ -16650,11 +16650,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أدب الطلب:",
     "options": [
-     "I would like…, please.",
      "Give me food.",
-     "I want now."
+     "I want now.",
+     "I would like…, please."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "would like = ألطف من want."
    },
    {
@@ -16993,21 +16993,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ممكن أقيسه؟» =؟",
     "options": [
+     "Can I buy it?",
      "Can I try it on?",
-     "Can I wear it?",
-     "Can I buy it?"
+     "Can I wear it?"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "try on = يقيس."
    },
    {
     "q": "shorts معناها؟",
     "options": [
-     "شورت",
      "قميص",
-     "جاكيت"
+     "جاكيت",
+     "شورت"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "shorts = شورت."
    }
   ],
@@ -17275,11 +17275,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "busy معناها؟",
     "options": [
+     "تعبان",
      "مشغول",
-     "فاضي",
-     "تعبان"
+     "فاضي"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "busy = مشغول."
    }
   ],
@@ -17529,11 +17529,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أفضل جملة؟",
     "options": [
-     "I start at five.",
      "I start five o'clock in the morning at the pitch.",
-     "Start five."
+     "Start five.",
+     "I start at five."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "القصير الواضح أفضل."
    },
    {
@@ -17615,7 +17615,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is routine.",
-     "a": "روتين"
+     "a": "ده روتين."
     },
     "pitch": ""
    },
@@ -17626,8 +17626,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is daily.",
-     "a": "يومي"
+     "e": "This is a daily routine.",
+     "a": "ده روتين يومي."
     },
     "pitch": ""
    },
@@ -17638,8 +17638,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is plan.",
-     "a": "خطة"
+     "e": "This is a plan.",
+     "a": "دي خطة."
     },
     "pitch": ""
    },
@@ -17650,8 +17650,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is task.",
-     "a": "مهمة"
+     "e": "This is a task.",
+     "a": "دي مهمة."
     },
     "pitch": ""
    },
@@ -17662,8 +17662,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is finish.",
-     "a": "ينتهي"
+     "e": "This is a finish.",
+     "a": "ده ينتهي."
     },
     "pitch": ""
    },
@@ -17674,8 +17674,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is start.",
-     "a": "يبدأ"
+     "e": "This is a start.",
+     "a": "ده يبدأ."
     },
     "pitch": ""
    }
@@ -17792,21 +17792,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الصح:",
     "options": [
+     "Do he plays?",
      "Does he play?",
-     "Does he plays?",
-     "Do he plays?"
+     "Does he plays?"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "does + فعل مجرد."
    },
    {
     "q": "«بحب أتفرج» =؟",
     "options": [
-     "I like watching.",
      "I like watch.",
-     "I watching like."
+     "I watching like.",
+     "I like watching."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "like + ing."
    }
   ],
@@ -18110,11 +18110,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "fewer بتستخدم مع؟",
     "options": [
+     "أي حاجة",
      "المعدود",
-     "غير المعدود",
-     "أي حاجة"
+     "غير المعدود"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "fewer + جمع معدود."
    }
   ],
@@ -18406,11 +18406,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«تحت» =؟",
     "options": [
-     "under",
      "on",
-     "in"
+     "in",
+     "under"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "under = تحت."
    },
    {
@@ -18702,21 +18702,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«حدد المساحة» =؟",
     "options": [
+     "Put out the area.",
      "Mark out the area.",
-     "Make out the area.",
-     "Put out the area."
+     "Make out the area."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "mark out = يحدد."
    },
    {
     "q": "set up معناها؟",
     "options": [
-     "يجهّز",
      "ينظف",
-     "يقفل"
+     "يقفل",
+     "يجهّز"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "set up = يجهّز."
    }
   ],
@@ -19010,11 +19010,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "size 3 لمين؟",
     "options": [
+     "للحراس بس",
      "للصغيرين",
-     "للكبار",
-     "للحراس بس"
+     "للكبار"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "المقاسات الأصغر للصغيرين."
    }
   ],
@@ -19297,11 +19297,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«خد بالك» =؟",
     "options": [
-     "Be careful.",
      "Be safe.",
-     "Be ready."
+     "Be ready.",
+     "Be careful."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "be careful = خد بالك."
    },
    {
@@ -19641,21 +19641,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "withdraw معناها؟",
     "options": [
+     "يحول",
      "يسحب",
-     "يدفع",
-     "يحول"
+     "يدفع"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "withdraw = يسحب فلوس."
    },
    {
     "q": "«أقدر أدفع بالكارت؟» =؟",
     "options": [
-     "Can I pay by card?",
      "Can I pay with cash?",
-     "Can I pay card?"
+     "Can I pay card?",
+     "Can I pay by card?"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "pay by card."
    }
   ],
@@ -19948,11 +19948,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "hold on معناها؟",
     "options": [
+     "اتصل تاني",
      "استنى لحظة",
-     "اقفل",
-     "اتصل تاني"
+     "اقفل"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "hold on = استنى."
    }
   ],
@@ -20209,11 +20209,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«هات الفستات» =؟",
     "options": [
-     "Bring the bibs.",
      "Take the bibs.",
-     "Put the bibs."
+     "Put the bibs.",
+     "Bring the bibs."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "bring = هات."
    },
    {
@@ -20355,8 +20355,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Is it enough?",
-     "a": "كفاية؟"
+     "e": "We have enough balls.",
+     "a": "عندنا كور كفاية."
     },
     "pitch": ""
    }
@@ -20475,21 +20475,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«محتاجين 10 كور» =؟",
     "options": [
+     "We needing 10 balls.",
      "We need 10 balls.",
-     "We need 10 ball.",
-     "We needing 10 balls."
+     "We need 10 ball."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "need + اسم جمع."
    },
    {
     "q": "item معناها؟",
     "options": [
-     "بند/أداة",
      "قائمة",
-     "عدد"
+     "عدد",
+     "بند/أداة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "item = بند."
    }
   ],
@@ -20560,8 +20560,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is equipment list.",
-     "a": "قائمة معدات"
+     "e": "I wrote the equipment list.",
+     "a": "كتبت قائمة المعدات."
     },
     "pitch": ""
    },
@@ -20572,8 +20572,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is set-up.",
-     "a": "تجهيز"
+     "e": "This is a set-up.",
+     "a": "ده تجهيز."
     },
     "pitch": ""
    },
@@ -20584,8 +20584,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is check.",
-     "a": "يتأكد"
+     "e": "This is a check.",
+     "a": "ده يتأكد."
     },
     "pitch": ""
    },
@@ -20596,8 +20596,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is safe.",
-     "a": "آمن"
+     "e": "The area is safe.",
+     "a": "المساحة آمنة."
     },
     "pitch": ""
    },
@@ -20608,8 +20608,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is enough.",
-     "a": "كفاية"
+     "e": "We have enough balls.",
+     "a": "عندنا كور كفاية."
     },
     "pitch": ""
    },
@@ -20620,8 +20620,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is ready.",
-     "a": "جاهز"
+     "e": "The team is ready.",
+     "a": "الفريق جاهز."
     },
     "pitch": ""
    }
@@ -20748,11 +20748,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«محتاجين مخاريط أكتر» =؟",
     "options": [
+     "We need many cone.",
      "We need more cones.",
-     "We need much cones.",
-     "We need many cone."
+     "We need much cones."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "more + اسم."
    }
   ],
@@ -21058,11 +21058,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "receive معناها؟",
     "options": [
-     "يستقبل",
      "يمرر",
-     "يسدد"
+     "يسدد",
+     "يستقبل"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "receive = يستقبل."
    },
    {
@@ -21377,21 +21377,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "volley معناها؟",
     "options": [
+     "بينية",
      "تسديدة طايرة",
-     "رأسية",
-     "بينية"
+     "رأسية"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "volley = تسديدة قبل ما تنزل."
    },
    {
     "q": "«سدد على المرمى» =؟",
     "options": [
-     "Hit the target.",
      "Hit the ball.",
-     "Hit the post."
+     "Hit the post.",
+     "Hit the target."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "target = المرمى."
    }
   ],
@@ -21508,7 +21508,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "Take him on!",
-     "a": "واجهه!"
+     "a": "واجهه في واحد ضد واحد!"
     },
     "pitch": ""
    },
@@ -21708,11 +21708,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ادخل لجوه» =؟",
     "options": [
+     "Turn back.",
      "Cut inside.",
-     "Go wide.",
-     "Turn back."
+     "Go wide."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "cut inside = يدخل لجوه."
    }
   ],
@@ -21995,11 +21995,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "header معناها؟",
     "options": [
-     "ضربة رأس",
      "راس",
-     "نطة"
+     "نطة",
+     "ضربة رأس"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "header = ضربة رأس."
    },
    {
@@ -22278,21 +22278,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الترتيب الصح:",
     "options": [
+     "The ball pass quickly.",
      "Pass the ball quickly.",
-     "Pass quickly the ball.",
-     "The ball pass quickly."
+     "Pass quickly the ball."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "فعل + مفعول + طريقة."
    },
    {
     "q": "«على الأرض» =؟",
     "options": [
-     "on the ground",
      "in the ground",
-     "at the ground"
+     "at the ground",
+     "on the ground"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "on the ground."
    }
   ],
@@ -22574,11 +22574,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بدري» =؟",
     "options": [
+     "wider",
      "earlier",
-     "later",
-     "wider"
+     "later"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "earlier = بدري."
    }
   ],
@@ -22910,11 +22910,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«الفطار شامل؟» =؟",
     "options": [
-     "Is breakfast included?",
      "Is breakfast free?",
-     "Breakfast is?"
+     "Breakfast is?",
+     "Is breakfast included?"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "included = شامل."
    },
    {
@@ -23182,21 +23182,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "demonstrate معناها؟",
     "options": [
+     "يصحح",
      "يوضّح بالعمل",
-     "يشرح بالكلام",
-     "يصحح"
+     "يشرح بالكلام"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "demonstrate = يعملها قدامك."
    },
    {
     "q": "«كرر ورايا» =؟",
     "options": [
-     "Repeat after me.",
      "Repeat me.",
-     "Repeat to me."
+     "Repeat to me.",
+     "Repeat after me."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "repeat after me."
    }
   ],
@@ -23459,11 +23459,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "duration معناها؟",
     "options": [
+     "تصحيح",
      "مدة",
-     "هدف",
-     "تصحيح"
+     "هدف"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "duration = مدة."
    }
   ],
@@ -23535,7 +23535,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is skill.",
-     "a": "مهارة"
+     "a": "دي مهارة."
     },
     "pitch": ""
    },
@@ -23547,7 +23547,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is technique.",
-     "a": "تكنيك"
+     "a": "ده تكنيك."
     },
     "pitch": ""
    },
@@ -23559,7 +23559,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is practice.",
-     "a": "تدريب"
+     "a": "ده تدريب."
     },
     "pitch": ""
    },
@@ -23570,8 +23570,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is improve.",
-     "a": "يتحسن"
+     "e": "This is an improve.",
+     "a": "ده يتحسن."
     },
     "pitch": ""
    },
@@ -23582,8 +23582,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is session focus.",
-     "a": "تركيز الحصة"
+     "e": "Today's session focus is passing.",
+     "a": "تركيز حصة النهاردة التمرير."
     },
     "pitch": ""
    },
@@ -23595,7 +23595,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is quality.",
-     "a": "جودة"
+     "a": "دي جودة."
     },
     "pitch": ""
    }
@@ -23712,11 +23712,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«سدد من أول لمسة» =؟",
     "options": [
-     "Shoot first time.",
      "Shoot first touch.",
-     "Shoot one time."
+     "Shoot one time.",
+     "Shoot first time."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "first time."
    },
    {
@@ -24056,21 +24056,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "hamstring معناها؟",
     "options": [
+     "الركبة",
      "العضلة الخلفية للفخذ",
-     "السمانة",
-     "الركبة"
+     "السمانة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "hamstring = العضلة الخلفية."
    },
    {
     "q": "calf معناها؟",
     "options": [
-     "سمانة",
      "فخذ",
-     "كتف"
+     "كتف",
+     "سمانة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "calf = السمانة."
    }
   ],
@@ -24362,11 +24362,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "cramp معناها؟",
     "options": [
+     "ورم",
      "تشنج",
-     "كدمة",
-     "ورم"
+     "كدمة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "cramp = تشنج."
    }
   ],
@@ -24650,11 +24650,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "ice معناها؟",
     "options": [
-     "تلج",
      "رباط",
-     "راحة"
+     "راحة",
+     "تلج"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "ice = تلج."
    },
    {
@@ -24923,21 +24923,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«هو مصاب» =؟",
     "options": [
+     "He injured.",
      "He is injured.",
-     "He is injury.",
-     "He injured."
+     "He is injury."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "injured صفة."
    },
    {
     "q": "أسرع طلب مساعدة؟",
     "options": [
-     "Help!",
      "Could you possibly assist?",
-     "I need assistance."
+     "I need assistance.",
+     "Help!"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "في الطوارئ الأقصر أفضل."
    }
   ],
@@ -25223,11 +25223,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "come back معناها؟",
     "options": [
+     "اقعد",
      "ارجع تاني",
-     "امشي",
-     "اقعد"
+     "امشي"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "come back = ارجع."
    }
   ],
@@ -25509,11 +25509,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بيوجعني لما بجري» =؟",
     "options": [
-     "It hurts when I run.",
      "It hurt when I run.",
-     "It hurts when I running."
+     "It hurts when I running.",
+     "It hurts when I run."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "hurts مع it."
    },
    {
@@ -25780,21 +25780,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«مش قادر أجري» =؟",
     "options": [
+     "I not run.",
      "I can't run.",
-     "I don't can run.",
-     "I not run."
+     "I don't can run."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "can't + فعل."
    },
    {
     "q": "since معناها؟",
     "options": [
-     "من (وقت)",
      "بعد",
-     "قبل"
+     "قبل",
+     "من (وقت)"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "since = من وقت."
    }
   ],
@@ -26055,11 +26055,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "during معناها؟",
     "options": [
+     "قبل",
      "خلال",
-     "بعد",
-     "قبل"
+     "بعد"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "during = خلال."
    }
   ],
@@ -26307,11 +26307,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أفضل طريقة لكلمة طويلة؟",
     "options": [
-     "تقسّمها مقاطع",
      "تقراها بسرعة",
-     "تختصرها"
+     "تختصرها",
+     "تقسّمها مقاطع"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "التقسيم بيثبت النطق."
    },
    {
@@ -26392,8 +26392,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is injury report.",
-     "a": "تقرير إصابة"
+     "e": "I sent the injury report.",
+     "a": "بعتّ تقرير الإصابة."
     },
     "pitch": ""
    },
@@ -26404,8 +26404,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is first aid.",
-     "a": "إسعاف أولي"
+     "e": "He needs first aid.",
+     "a": "محتاج إسعاف أولي."
     },
     "pitch": ""
    },
@@ -26416,8 +26416,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is physio.",
-     "a": "أخصائي تأهيل"
+     "e": "This is a physio.",
+     "a": "ده أخصائي تأهيل."
     },
     "pitch": ""
    },
@@ -26429,7 +26429,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is rest.",
-     "a": "راحة"
+     "a": "دي راحة."
     },
     "pitch": ""
    },
@@ -26440,8 +26440,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is return.",
-     "a": "رجوع"
+     "e": "This is a return.",
+     "a": "ده رجوع."
     },
     "pitch": ""
    },
@@ -26453,7 +26453,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is assessment.",
-     "a": "تقييم"
+     "a": "ده تقييم."
     },
     "pitch": ""
    }
@@ -26570,21 +26570,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«حط تلج عليه» =؟",
     "options": [
+     "Put it ice.",
      "Put ice on it.",
-     "Put ice in it.",
-     "Put it ice."
+     "Put ice in it."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "on it."
    },
    {
     "q": "«محتاج راحة» =؟",
     "options": [
-     "He needs rest.",
      "He need rest.",
-     "He is rest."
+     "He is rest.",
+     "He needs rest."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "he needs + s."
    }
   ],
@@ -26663,8 +26663,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is session plan.",
-     "a": "خطة الحصة"
+     "e": "I wrote the session plan.",
+     "a": "كتبت خطة الحصة."
     },
     "pitch": ""
    },
@@ -26675,8 +26675,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is warm-up.",
-     "a": "إحماء"
+     "e": "We start with a warm-up.",
+     "a": "بنبدأ بإحماء."
     },
     "pitch": ""
    },
@@ -26687,8 +26687,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is drill.",
-     "a": "تمرين"
+     "e": "This is a drill.",
+     "a": "ده تمرين."
     },
     "pitch": ""
    },
@@ -26700,7 +26700,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is intensity.",
-     "a": "شدة"
+     "a": "دي شدة."
     },
     "pitch": ""
    },
@@ -26711,8 +26711,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is first touch.",
-     "a": "لمسة أولى"
+     "e": "His first touch was excellent.",
+     "a": "لمسته الأولى كانت ممتازة."
     },
     "pitch": ""
    },
@@ -26723,8 +26723,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is inside foot.",
-     "a": "باطن القدم"
+     "e": "Pass with the inside foot.",
+     "a": "مرّر بباطن القدم."
     },
     "pitch": ""
    },
@@ -26735,8 +26735,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is through ball.",
-     "a": "بينية"
+     "e": "He played a through ball.",
+     "a": "لعب بينية."
     },
     "pitch": ""
    },
@@ -26747,8 +26747,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is finish.",
-     "a": "إنهاء"
+     "e": "This is a finish.",
+     "a": "دي إنهاء."
     },
     "pitch": ""
    },
@@ -26759,8 +26759,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is sprain.",
-     "a": "التواء"
+     "e": "This is a sprain.",
+     "a": "دي التواء."
     },
     "pitch": ""
    },
@@ -26771,8 +26771,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is strain.",
-     "a": "شد"
+     "e": "This is a strain.",
+     "a": "ده شد."
     },
     "pitch": ""
    },
@@ -26783,8 +26783,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is hamstring.",
-     "a": "العضلة الخلفية"
+     "e": "This is a hamstring.",
+     "a": "دي العضلة الخلفية."
     },
     "pitch": ""
    },
@@ -26795,8 +26795,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is physio.",
-     "a": "أخصائي تأهيل"
+     "e": "This is a physio.",
+     "a": "ده أخصائي تأهيل."
     },
     "pitch": ""
    },
@@ -26807,8 +26807,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is head coach.",
-     "a": "المدرب الرئيسي"
+     "e": "The head coach leads the session.",
+     "a": "المدرب الرئيسي بيقود الحصة."
     },
     "pitch": ""
    },
@@ -26819,8 +26819,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is director.",
-     "a": "مدير"
+     "e": "This is a director.",
+     "a": "ده مدير."
     },
     "pitch": ""
    },
@@ -26831,8 +26831,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is booking.",
-     "a": "حجز"
+     "e": "This is a booking.",
+     "a": "ده حجز."
     },
     "pitch": ""
    },
@@ -26843,8 +26843,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is receipt.",
-     "a": "إيصال"
+     "e": "This is a receipt.",
+     "a": "ده إيصال."
     },
     "pitch": ""
    },
@@ -26855,8 +26855,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is enough.",
-     "a": "كفاية"
+     "e": "We have enough balls.",
+     "a": "عندنا كور كفاية."
     },
     "pitch": ""
    },
@@ -26867,8 +26867,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is set up.",
-     "a": "يجهّز"
+     "e": "We set up the area before training.",
+     "a": "بنجهز المساحة قبل التدريب."
     },
     "pitch": ""
    },
@@ -26879,8 +26879,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is safe.",
-     "a": "آمن"
+     "e": "The area is safe.",
+     "a": "المساحة آمنة."
     },
     "pitch": ""
    },
@@ -26891,8 +26891,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is report.",
-     "a": "تقرير"
+     "e": "This is a report.",
+     "a": "ده تقرير."
     },
     "pitch": ""
    }
@@ -27019,11 +27019,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "receipt معناها؟",
     "options": [
+     "فاتورة شهرية",
      "إيصال",
-     "حجز",
-     "فاتورة شهرية"
+     "حجز"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "receipt = إيصال."
    }
   ],
@@ -27307,11 +27307,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "required معناها؟",
     "options": [
-     "مطلوب",
      "اختياري",
-     "ممنوع"
+     "ممنوع",
+     "مطلوب"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "required = مطلوب."
    },
    {
@@ -27602,21 +27602,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أفضل بداية لرسالة لولي أمر؟",
     "options": [
+     "What?",
      "Good evening, this is Coach Mohamed.",
-     "Hey!",
-     "What?"
+     "Hey!"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "تحية + تعريف."
    },
    {
     "q": "cancel معناها؟",
     "options": [
-     "يلغي",
      "يأكد",
-     "يغيّر"
+     "يغيّر",
+     "يلغي"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "cancel = يلغي."
    }
   ],
@@ -27910,11 +27910,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "opposite معناها؟",
     "options": [
+     "جنب",
      "قصاد",
-     "ورا",
-     "جنب"
+     "ورا"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "opposite = قصاد."
    }
   ],
@@ -28174,11 +28174,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "drew معناها؟",
     "options": [
-     "تعادل",
      "كسب",
-     "خسر"
+     "خسر",
+     "تعادل"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "drew = تعادل."
    },
    {
@@ -28478,21 +28478,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«تكلفتها عشرين جنيه» =؟",
     "options": [
+     "It is cost twenty pounds.",
      "It costs twenty pounds.",
-     "It cost twenty pound.",
-     "It is cost twenty pounds."
+     "It cost twenty pound."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "costs + s."
    },
    {
     "q": "«بعد عشر دقايق» =؟",
     "options": [
-     "In ten minutes.",
      "For ten minutes.",
-     "At ten minutes."
+     "At ten minutes.",
+     "In ten minutes."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "in = بعد (مستقبل)."
    }
   ],
@@ -28774,11 +28774,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بشتغل دلوقتي» =؟",
     "options": [
+     "I am work now.",
      "I am working now.",
-     "I work now.",
-     "I am work now."
+     "I work now."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "المستمر: am + ing."
    }
   ],
@@ -28864,7 +28864,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is your group.",
-     "a": "دي مجموعتك"
+     "a": "دي مجموعتك."
     },
     "pitch": ""
    },
@@ -29056,11 +29056,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أول جملة لاستقبال لاعب؟",
     "options": [
-     "Welcome to the team.",
      "Where is the ball?",
-     "Run!"
+     "Run!",
+     "Welcome to the team."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "الترحيب الأول."
    },
    {
@@ -29149,8 +29149,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is exam.",
-     "a": "امتحان"
+     "e": "This is an exam.",
+     "a": "ده امتحان."
     },
     "pitch": ""
    },
@@ -29161,8 +29161,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is pass.",
-     "a": "ينجح"
+     "e": "Pass the ball.",
+     "a": "مرّر الكورة."
     },
     "pitch": ""
    },
@@ -29173,8 +29173,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is result.",
-     "a": "نتيجة"
+     "e": "This is a result.",
+     "a": "دي نتيجة."
     },
     "pitch": ""
    },
@@ -29186,7 +29186,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "This is skill.",
-     "a": "مهارة"
+     "a": "دي مهارة."
     },
     "pitch": ""
    },
@@ -29197,8 +29197,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is level.",
-     "a": "مستوى"
+     "e": "This is a level.",
+     "a": "ده مستوى."
     },
     "pitch": ""
    },
@@ -29209,8 +29209,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is ready.",
-     "a": "جاهز"
+     "e": "The team is ready.",
+     "a": "الفريق جاهز."
     },
     "pitch": ""
    }
@@ -29327,21 +29327,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بنتدرب مرتين في الأسبوع» =؟",
     "options": [
+     "We trains twice a week.",
      "We train twice a week.",
-     "We training twice a week.",
-     "We trains twice a week."
+     "We training twice a week."
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "we + فعل مجرد."
    },
    {
     "q": "«سدد من أول لمسة» =؟",
     "options": [
-     "Shoot first time.",
      "Shoot one time.",
-     "Shoot first touch."
+     "Shoot first touch.",
+     "Shoot first time."
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "first time."
    }
   ],
@@ -29602,11 +29602,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "goal معناها؟",
     "options": [
+     "مراجعة",
      "هدف",
-     "خطة",
-     "مراجعة"
+     "خطة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "goal = هدف."
    }
   ],

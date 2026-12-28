@@ -137,12 +137,12 @@ module.exports = [
       { e: "Very good!", a: "جيد جدًا!" }
     ] },
     pitchUse: { title: "في الملعب", items: [
-      { e: "Shoot! Shoot now!", a: "شوط! شوط دلوقتي!" },
+      { e: "Shoot! Shoot now!", a: "سدد! سدد دلوقتي!" },
       { e: "Use your voice.", a: "استخدم صوتك (اتكلم)." }
     ] },
     produce: [
       { type: "say", prompt: "قول: very — ferry — voice — face", model: "very, ferry, voice, face" },
-      { type: "write", prompt: "اكتب كلمة «شوط» بالإنجليزي", model: "shoot" },
+      { type: "write", prompt: "اكتب كلمة «يسدد» بالإنجليزي", model: "shoot" },
       { type: "say", prompt: "قول الحروف: S T U V W X", model: "S, T, U, V, W, X" }
     ],
     quiz: [
@@ -151,7 +151,7 @@ module.exports = [
       { q: "كلمة team معناها؟", options: ["فريق", "تمرين", "ملعب"], answer: 0, why: "team = فريق." }
     ],
     simpler: { intro: "حرفين بس: S و V.", bullets: ["S = س، وsh = ش.", "V = ڤ، مش ف."],
-      examples: [{ e: "shoot", a: "شوط" }, { e: "voice", a: "ڤويس (صوت)" }] },
+      examples: [{ e: "shoot", a: "يسدد" }, { e: "voice", a: "ڤويس (صوت)" }] },
     altExamples: [{ e: "W for warm-up.", a: "و لإحماء." }, { e: "X in box.", a: "إكس في بوكس." }]
   }),
   letterLesson({

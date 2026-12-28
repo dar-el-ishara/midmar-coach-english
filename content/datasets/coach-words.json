@@ -1,79 +1,414 @@
 {
- "commands":[
-  {"en":"Stand","ar":"قِف","pron":"ستاند","use":"توقف اللاعب في مكانه","pitch":"Stand on the line."},
-  {"en":"Stop","ar":"قِف / بلاش","pron":"ستوب","use":"توقف اللعب أو الحركة فورًا","pitch":"Stop! Stop the ball."},
-  {"en":"Go","ar":"روح / ابدأ","pron":"جو","use":"إشارة البدء","pitch":"Go on my whistle."},
-  {"en":"Come","ar":"تعالى","pron":"كَم","use":"تنادي لاعب يقرب منك","pitch":"Come here, please."},
-  {"en":"Look","ar":"بُص","pron":"لوك","use":"توجيه النظر","pitch":"Look at the ball."},
-  {"en":"Listen","ar":"اسمع","pron":"ليسن","use":"تطلب انتباه للكلام","pitch":"Listen to me."},
-  {"en":"Pass","ar":"مرّر","pron":"پاس","use":"تمرير الكورة لزميل","pitch":"Pass the ball."},
-  {"en":"Shoot","ar":"شوط","pron":"شوت","use":"تسديد على المرمى","pitch":"Shoot first time."},
-  {"en":"Run","ar":"اجري","pron":"رَن","use":"جري عادي","pitch":"Run to the cone."},
-  {"en":"Jog","ar":"اجري جري خفيف","pron":"جوج","use":"جري خفيف للإحماء","pitch":"Jog two laps."},
-  {"en":"Sprint","ar":"اجري بأقصى سرعة","pron":"سپرينت","use":"جري سريع لمسافة قصيرة","pitch":"Sprint ten metres."},
-  {"en":"Jump","ar":"انط","pron":"جامپ","use":"نط من الأرض","pitch":"Jump and head the ball."},
-  {"en":"Turn","ar":"اتلف / لُف","pron":"تورن","use":"تغيير الاتجاه","pitch":"Turn with the ball."},
-  {"en":"Kick","ar":"ارفس / شوط","pron":"كيك","use":"ضرب الكورة بالقدم","pitch":"Kick with your laces."},
-  {"en":"Throw","ar":"ارمِ","pron":"ثرو","use":"رمي الكورة باليد","pitch":"Throw the ball in."},
-  {"en":"Catch","ar":"امسك","pron":"كاتش","use":"استقبال الكورة بالإيد","pitch":"Catch the ball."},
-  {"en":"Wait","ar":"استنى","pron":"ويت","use":"تطلب تأخير الحركة","pitch":"Wait for the pass."},
-  {"en":"Start","ar":"ابدأ","pron":"ستارت","use":"بداية التمرين","pitch":"Start on my signal."},
-  {"en":"Finish","ar":"خلّص","pron":"فينش","use":"نهاية التمرين أو إنهاء الهجمة","pitch":"Finish the move."},
-  {"en":"Change","ar":"غيّر","pron":"تشينج","use":"تبديل لاعب أو اتجاه","pitch":"Change sides."},
-  {"en":"Follow","ar":"اتبع","pron":"فولو","use":"يمشي ورا حاجة","pitch":"Follow your pass."},
-  {"en":"Watch","ar":"راقب","pron":"واتش","use":"متابعة بالعين","pitch":"Watch the far post."},
-  {"en":"Take","ar":"خُد","pron":"تيك","use":"استلام حاجة","pitch":"Take one step back."},
-  {"en":"Give","ar":"إدّي","pron":"جيڤ","use":"تسليم حاجة","pitch":"Give me the ball."}
+ "commands": [
+  {
+   "en": "Stand",
+   "ar": "قِف",
+   "pron": "ستاند",
+   "use": "توقف اللاعب في مكانه",
+   "pitch": "Stand on the line."
+  },
+  {
+   "en": "Stop",
+   "ar": "قِف / بلاش",
+   "pron": "ستوب",
+   "use": "توقف اللعب أو الحركة فورًا",
+   "pitch": "Stop! Stop the ball."
+  },
+  {
+   "en": "Go",
+   "ar": "روح / ابدأ",
+   "pron": "جو",
+   "use": "إشارة البدء",
+   "pitch": "Go on my whistle."
+  },
+  {
+   "en": "Come",
+   "ar": "تعالى",
+   "pron": "كَم",
+   "use": "تنادي لاعب يقرب منك",
+   "pitch": "Come here, please."
+  },
+  {
+   "en": "Look",
+   "ar": "بُص",
+   "pron": "لوك",
+   "use": "توجيه النظر",
+   "pitch": "Look at the ball."
+  },
+  {
+   "en": "Listen",
+   "ar": "اسمع",
+   "pron": "ليسن",
+   "use": "تطلب انتباه للكلام",
+   "pitch": "Listen to me."
+  },
+  {
+   "en": "Pass",
+   "ar": "مرّر",
+   "pron": "پاس",
+   "use": "تمرير الكورة لزميل",
+   "pitch": "Pass the ball."
+  },
+  {
+   "en": "Shoot",
+   "ar": "سدد",
+   "pron": "شوت",
+   "use": "تسديد على المرمى",
+   "pitch": "Shoot first time."
+  },
+  {
+   "en": "Run",
+   "ar": "اجري",
+   "pron": "رَن",
+   "use": "جري عادي",
+   "pitch": "Run to the cone."
+  },
+  {
+   "en": "Jog",
+   "ar": "اجري جري خفيف",
+   "pron": "جوج",
+   "use": "جري خفيف للإحماء",
+   "pitch": "Jog two laps."
+  },
+  {
+   "en": "Sprint",
+   "ar": "اجري بأقصى سرعة",
+   "pron": "سپرينت",
+   "use": "جري سريع لمسافة قصيرة",
+   "pitch": "Sprint ten metres."
+  },
+  {
+   "en": "Jump",
+   "ar": "انط",
+   "pron": "جامپ",
+   "use": "نط من الأرض",
+   "pitch": "Jump and head the ball."
+  },
+  {
+   "en": "Turn",
+   "ar": "اتلف / لُف",
+   "pron": "تورن",
+   "use": "تغيير الاتجاه",
+   "pitch": "Turn with the ball."
+  },
+  {
+   "en": "Kick",
+   "ar": "ارفس / شوط",
+   "pron": "كيك",
+   "use": "ضرب الكورة بالقدم",
+   "pitch": "Kick with your laces."
+  },
+  {
+   "en": "Throw",
+   "ar": "ارمِ",
+   "pron": "ثرو",
+   "use": "رمي الكورة باليد",
+   "pitch": "Throw the ball in."
+  },
+  {
+   "en": "Catch",
+   "ar": "امسك",
+   "pron": "كاتش",
+   "use": "استقبال الكورة بالإيد",
+   "pitch": "Catch the ball."
+  },
+  {
+   "en": "Wait",
+   "ar": "استنى",
+   "pron": "ويت",
+   "use": "تطلب تأخير الحركة",
+   "pitch": "Wait for the pass."
+  },
+  {
+   "en": "Start",
+   "ar": "ابدأ",
+   "pron": "ستارت",
+   "use": "بداية التمرين",
+   "pitch": "Start on my signal."
+  },
+  {
+   "en": "Finish",
+   "ar": "خلّص",
+   "pron": "فينش",
+   "use": "نهاية التمرين أو إنهاء الهجمة",
+   "pitch": "Finish the move."
+  },
+  {
+   "en": "Change",
+   "ar": "غيّر",
+   "pron": "تشينج",
+   "use": "تبديل لاعب أو اتجاه",
+   "pitch": "Change sides."
+  },
+  {
+   "en": "Follow",
+   "ar": "اتبع",
+   "pron": "فولو",
+   "use": "يمشي ورا حاجة",
+   "pitch": "Follow your pass."
+  },
+  {
+   "en": "Watch",
+   "ar": "راقب",
+   "pron": "واتش",
+   "use": "متابعة بالعين",
+   "pitch": "Watch the far post."
+  },
+  {
+   "en": "Take",
+   "ar": "خُد",
+   "pron": "تيك",
+   "use": "استلام حاجة",
+   "pitch": "Take one step back."
+  },
+  {
+   "en": "Give",
+   "ar": "إدّي",
+   "pron": "جيڤ",
+   "use": "تسليم حاجة",
+   "pitch": "Give me the ball."
+  }
  ],
- "pitchParts":[
-  {"en":"pitch","ar":"الملعب","pron":"پيتش","note":"الكلمة الأشهر لملعب الكورة"},
-  {"en":"half","ar":"نص الملعب / شوط","pron":"هاف","note":"half = نص، وfirst half = الشوط الأول"},
-  {"en":"line","ar":"خط","pron":"لاين","note":"أي خط على الأرض"},
-  {"en":"circle","ar":"دايرة","pron":"سيركل","note":"center circle = دايرة المنتصف"},
-  {"en":"box","ar":"منطقة الجزاء","pron":"بوكس","note":"penalty box / area بنفس المعنى"},
-  {"en":"goal","ar":"مرمى / هدف","pron":"جول","note":"goal = المرمى وكمان الهدف"},
-  {"en":"net","ar":"شبكة","pron":"نيت","note":"الشبكة اللي ورا المرمى"},
-  {"en":"corner","ar":"الركن / ضربة ركنية","pron":"كورنر","note":"corner flag = علم الركن"},
-  {"en":"sideline","ar":"الخط الجانبي","pron":"سايدلاين","note":"في الإنجليزي البريطاني touchline"},
-  {"en":"centre spot","ar":"نقطة المنتصف","pron":"سِنتر سپوت","note":"اللي بتبدأ منها المباراة"},
-  {"en":"penalty spot","ar":"نقطة الجزاء","pron":"پينالتي سپوت","note":"على بعد 11 متر من المرمى"},
-  {"en":"halfway line","ar":"خط المنتصف","pron":"هافوي لاين","note":"بيقسم الملعب نصين"}
+ "pitchParts": [
+  {
+   "en": "pitch",
+   "ar": "الملعب",
+   "pron": "پيتش",
+   "note": "الكلمة الأشهر لملعب الكورة"
+  },
+  {
+   "en": "half",
+   "ar": "نص الملعب / شوط",
+   "pron": "هاف",
+   "note": "half = نص، وfirst half = الشوط الأول"
+  },
+  {
+   "en": "line",
+   "ar": "خط",
+   "pron": "لاين",
+   "note": "أي خط على الأرض"
+  },
+  {
+   "en": "circle",
+   "ar": "دايرة",
+   "pron": "سيركل",
+   "note": "center circle = دايرة المنتصف"
+  },
+  {
+   "en": "box",
+   "ar": "منطقة الجزاء",
+   "pron": "بوكس",
+   "note": "penalty box / area بنفس المعنى"
+  },
+  {
+   "en": "goal",
+   "ar": "مرمى / هدف",
+   "pron": "جول",
+   "note": "goal = المرمى وكمان الهدف"
+  },
+  {
+   "en": "net",
+   "ar": "شبكة",
+   "pron": "نيت",
+   "note": "الشبكة اللي ورا المرمى"
+  },
+  {
+   "en": "corner",
+   "ar": "الركن / ضربة ركنية",
+   "pron": "كورنر",
+   "note": "corner flag = علم الركن"
+  },
+  {
+   "en": "sideline",
+   "ar": "الخط الجانبي",
+   "pron": "سايدلاين",
+   "note": "في الإنجليزي البريطاني touchline"
+  },
+  {
+   "en": "centre spot",
+   "ar": "نقطة المنتصف",
+   "pron": "سِنتر سپوت",
+   "note": "اللي بتبدأ منها المباراة"
+  },
+  {
+   "en": "penalty spot",
+   "ar": "نقطة الجزاء",
+   "pron": "پينالتي سپوت",
+   "note": "على بعد 11 متر من المرمى"
+  },
+  {
+   "en": "halfway line",
+   "ar": "خط المنتصف",
+   "pron": "هافوي لاين",
+   "note": "بيقسم الملعب نصين"
+  }
  ],
- "equipment":[
-  {"en":"ball","ar":"كورة","pron":"بول"},
-  {"en":"cone","ar":"مخروط تدريب","pron":"كون"},
-  {"en":"bib","ar":"بلوزة تدريب (فيست)","pron":"بيب"},
-  {"en":"whistle","ar":"صافرة","pron":"ويسل"},
-  {"en":"ladder","ar":"سلم رشاقة","pron":"لادر"},
-  {"en":"marker","ar":"علامة أرضية","pron":"ماركر"},
-  {"en":"mannequin","ar":"مجسم مدافع ثابت","pron":"مانيكين"},
-  {"en":"pole","ar":"عمود","pron":"پول"},
-  {"en":"hurdle","ar":"حاجز صغير","pron":"هيردل"},
-  {"en":"stopwatch","ar":"ساعة إيقاف","pron":"ستوپواتش"},
-  {"en":"tactics board","ar":"سبورة تكتيك","pron":"تكتيكس بورد"},
-  {"en":"goal","ar":"مرمى","pron":"جول"}
+ "equipment": [
+  {
+   "en": "ball",
+   "ar": "كورة",
+   "pron": "بول"
+  },
+  {
+   "en": "cone",
+   "ar": "مخروط تدريب",
+   "pron": "كون"
+  },
+  {
+   "en": "bib",
+   "ar": "بلوزة تدريب (فيست)",
+   "pron": "بيب"
+  },
+  {
+   "en": "whistle",
+   "ar": "صافرة",
+   "pron": "ويسل"
+  },
+  {
+   "en": "ladder",
+   "ar": "سلم رشاقة",
+   "pron": "لادر"
+  },
+  {
+   "en": "marker",
+   "ar": "علامة أرضية",
+   "pron": "ماركر"
+  },
+  {
+   "en": "mannequin",
+   "ar": "مجسم مدافع ثابت",
+   "pron": "مانيكين"
+  },
+  {
+   "en": "pole",
+   "ar": "عمود",
+   "pron": "پول"
+  },
+  {
+   "en": "hurdle",
+   "ar": "حاجز صغير",
+   "pron": "هيردل"
+  },
+  {
+   "en": "stopwatch",
+   "ar": "ساعة إيقاف",
+   "pron": "ستوپواتش"
+  },
+  {
+   "en": "tactics board",
+   "ar": "سبورة تكتيك",
+   "pron": "تكتيكس بورد"
+  },
+  {
+   "en": "goal",
+   "ar": "مرمى",
+   "pron": "جول"
+  }
  ],
- "colours":[
-  {"en":"red","ar":"أحمر","pron":"ريد"},
-  {"en":"blue","ar":"أزرق","pron":"بلو"},
-  {"en":"green","ar":"أخضر","pron":"جرين"},
-  {"en":"yellow","ar":"أصفر","pron":"يلو"},
-  {"en":"white","ar":"أبيض","pron":"وايت"},
-  {"en":"black","ar":"أسود","pron":"بلاك"},
-  {"en":"orange","ar":"برتقالي","pron":"أورنج"}
+ "colours": [
+  {
+   "en": "red",
+   "ar": "أحمر",
+   "pron": "ريد"
+  },
+  {
+   "en": "blue",
+   "ar": "أزرق",
+   "pron": "بلو"
+  },
+  {
+   "en": "green",
+   "ar": "أخضر",
+   "pron": "جرين"
+  },
+  {
+   "en": "yellow",
+   "ar": "أصفر",
+   "pron": "يلو"
+  },
+  {
+   "en": "white",
+   "ar": "أبيض",
+   "pron": "وايت"
+  },
+  {
+   "en": "black",
+   "ar": "أسود",
+   "pron": "بلاك"
+  },
+  {
+   "en": "orange",
+   "ar": "برتقالي",
+   "pron": "أورنج"
+  }
  ],
- "positions":[
-  {"en":"goalkeeper","ar":"حارس مرمى","pron":"جولكيپر","short":"GK"},
-  {"en":"defender","ar":"مدافع","pron":"ديفندر"},
-  {"en":"midfielder","ar":"لاعب وسط","pron":"ميدفيلدر"},
-  {"en":"striker","ar":"مهاجم","pron":"سترايكر"},
-  {"en":"winger","ar":"جناح","pron":"وينجر"},
-  {"en":"full-back","ar":"ظهير","pron":"فول باك"},
-  {"en":"centre-back","ar":"قلب دفاع","pron":"سنتر باك"}
+ "positions": [
+  {
+   "en": "goalkeeper",
+   "ar": "حارس مرمى",
+   "pron": "جولكيپر",
+   "short": "GK"
+  },
+  {
+   "en": "defender",
+   "ar": "مدافع",
+   "pron": "ديفندر"
+  },
+  {
+   "en": "midfielder",
+   "ar": "لاعب وسط",
+   "pron": "ميدفيلدر"
+  },
+  {
+   "en": "striker",
+   "ar": "مهاجم",
+   "pron": "سترايكر"
+  },
+  {
+   "en": "winger",
+   "ar": "جناح",
+   "pron": "وينجر"
+  },
+  {
+   "en": "full-back",
+   "ar": "ظهير",
+   "pron": "فول باك"
+  },
+  {
+   "en": "centre-back",
+   "ar": "قلب دفاع",
+   "pron": "سنتر باك"
+  }
  ],
- "numbersWords":{
-  "0":"zero","1":"one","2":"two","3":"three","4":"four","5":"five","6":"six","7":"seven","8":"eight","9":"nine","10":"ten",
-  "11":"eleven","12":"twelve","13":"thirteen","14":"fourteen","15":"fifteen","16":"sixteen","17":"seventeen","18":"eighteen","19":"nineteen","20":"twenty",
-  "30":"thirty","40":"forty","50":"fifty","60":"sixty","70":"seventy","80":"eighty","90":"ninety","100":"one hundred"
+ "numbersWords": {
+  "0": "zero",
+  "1": "one",
+  "2": "two",
+  "3": "three",
+  "4": "four",
+  "5": "five",
+  "6": "six",
+  "7": "seven",
+  "8": "eight",
+  "9": "nine",
+  "10": "ten",
+  "11": "eleven",
+  "12": "twelve",
+  "13": "thirteen",
+  "14": "fourteen",
+  "15": "fifteen",
+  "16": "sixteen",
+  "17": "seventeen",
+  "18": "eighteen",
+  "19": "nineteen",
+  "20": "twenty",
+  "30": "thirty",
+  "40": "forty",
+  "50": "fifty",
+  "60": "sixty",
+  "70": "seventy",
+  "80": "eighty",
+  "90": "ninety",
+  "100": "one hundred"
  }
 }

@@ -1,0 +1,398 @@
+{
+ "tactics": {
+  "e": "We work on tactics every week.",
+  "a": "بنشتغل على التكتيك كل أسبوع."
+ },
+ "free kick": {
+  "e": "We scored from a free kick.",
+  "a": "سجلنا من ضربة حرة."
+ },
+ "first touch": {
+  "e": "His first touch was excellent.",
+  "a": "لمسته الأولى كانت ممتازة."
+ },
+ "second ball": {
+  "e": "We won the second ball.",
+  "a": "كسبنا الكرة الثانية."
+ },
+ "this": {
+  "e": "This is my cone.",
+  "a": "ده مخروطي."
+ },
+ "this is": {
+  "e": "This is a ball.",
+  "a": "دي كورة."
+ },
+ "my": {
+  "e": "This is my ball.",
+  "a": "دي كورتي."
+ },
+ "cheap": {
+  "e": "This ball is cheap.",
+  "a": "الكورة دي رخيصة."
+ },
+ "new": {
+  "e": "This is a new ball.",
+  "a": "دي كورة جديدة."
+ },
+ "old": {
+  "e": "This is an old net.",
+  "a": "دي شبكة قديمة."
+ },
+ "team talk": {
+  "e": "The coach gave a team talk.",
+  "a": "المدرب عمل كلام للفريق."
+ },
+ "training day": {
+  "e": "Monday is a training day.",
+  "a": "الاتنين يوم تدريب."
+ },
+ "rest day": {
+  "e": "Sunday is a rest day.",
+  "a": "الحد يوم راحة."
+ },
+ "session plan": {
+  "e": "I wrote the session plan.",
+  "a": "كتبت خطة الحصة."
+ },
+ "staff": {
+  "e": "The staff meeting is at five.",
+  "a": "اجتماع الجهاز الساعة خمسة."
+ },
+ "team": {
+  "e": "My team is ready.",
+  "a": "فريقي جاهز."
+ },
+ "staff meeting": {
+  "e": "The staff meeting starts at five.",
+  "a": "اجتماع الجهاز بيبدأ الساعة خمسة."
+ },
+ "next week": {
+  "e": "Next week we play away.",
+  "a": "الأسبوع الجاي بنلعب بره."
+ },
+ "last week": {
+  "e": "Last week we won two-one.",
+  "a": "الأسبوع اللي فات كسبنا 2-1."
+ },
+ "player position": {
+  "e": "His position is central midfield.",
+  "a": "مركزه وسط الملعب."
+ },
+ "equipment list": {
+  "e": "I wrote the equipment list.",
+  "a": "كتبت قائمة المعدات."
+ },
+ "session focus": {
+  "e": "Today's session focus is passing.",
+  "a": "تركيز حصة النهاردة التمرير."
+ },
+ "injury report": {
+  "e": "I sent the injury report.",
+  "a": "بعتّ تقرير الإصابة."
+ },
+ "first aid": {
+  "e": "He needs first aid.",
+  "a": "محتاج إسعاف أولي."
+ },
+ "inside foot": {
+  "e": "Pass with the inside foot.",
+  "a": "مرّر بباطن القدم."
+ },
+ "through ball": {
+  "e": "He played a through ball.",
+  "a": "لعب بينية."
+ },
+ "head coach": {
+  "e": "The head coach leads the session.",
+  "a": "المدرب الرئيسي بيقود الحصة."
+ },
+ "set up": {
+  "e": "We set up the area before training.",
+  "a": "بنجهز المساحة قبل التدريب."
+ },
+ "group": {
+  "e": "This is your group.",
+  "a": "دي مجموعتك."
+ },
+ "warning": {
+  "e": "This is your last warning.",
+  "a": "ده إنذارك الأخير."
+ },
+ "every": {
+  "e": "We train every day.",
+  "a": "بنتدرب كل يوم."
+ },
+ "did": {
+  "e": "Did you train yesterday?",
+  "a": "اتدربت إمبارح؟"
+ },
+ "Is he improving?": {
+  "e": "Is he improving?",
+  "a": "هو بيتحسن؟"
+ },
+ "make it easier": {
+  "e": "Make it easier.",
+  "a": "سهّلها."
+ },
+ "make it harder": {
+  "e": "Make it harder.",
+  "a": "صعّبها."
+ },
+ "take on": {
+  "e": "Take him on!",
+  "a": "واجهه في واحد ضد واحد!"
+ },
+ "ready": {
+  "e": "The team is ready.",
+  "a": "الفريق جاهز."
+ },
+ "safe": {
+  "e": "The area is safe.",
+  "a": "المساحة آمنة."
+ },
+ "enough": {
+  "e": "We have enough balls.",
+  "a": "عندنا كور كفاية."
+ },
+ "daily": {
+  "e": "This is a daily routine.",
+  "a": "ده روتين يومي."
+ },
+ "weekly": {
+  "e": "This is a weekly plan.",
+  "a": "دي خطة أسبوعية."
+ },
+ "yesterday": {
+  "e": "Yesterday we trained at six.",
+  "a": "إمبارح اتدربنا الساعة ستة."
+ },
+ "today": {
+  "e": "Today we work on passing.",
+  "a": "النهاردة بنشتغل على التمرير."
+ },
+ "tomorrow": {
+  "e": "Tomorrow we play a match.",
+  "a": "بكرة بنلعب ماتش."
+ },
+ "Sunday": {
+  "e": "Sunday is a rest day.",
+  "a": "الحد يوم راحة."
+ },
+ "Monday": {
+  "e": "Monday is a training day.",
+  "a": "الاتنين يوم تدريب."
+ },
+ "Tuesday": {
+  "e": "Tuesday is a training day.",
+  "a": "التلات يوم تدريب."
+ },
+ "Wednesday": {
+  "e": "Wednesday is a training day.",
+  "a": "الأربع يوم تدريب."
+ },
+ "Thursday": {
+  "e": "Thursday is a training day.",
+  "a": "الخميس يوم تدريب."
+ },
+ "Friday": {
+  "e": "Friday is match day.",
+  "a": "الجمعة يوم الماتش."
+ },
+ "Saturday": {
+  "e": "Saturday is match day.",
+  "a": "السبت يوم الماتش."
+ },
+ "apple": {
+  "e": "This is an apple.",
+  "a": "دي تفاحة."
+ },
+ "yellow": {
+  "e": "The card is yellow.",
+  "a": "الكارت أصفر."
+ },
+ "understand": {
+  "e": "Do you understand?",
+  "a": "فاهم؟"
+ },
+ "scores": {
+  "e": "And he scores!",
+  "a": "وسجل!"
+ },
+ "didn't go": {
+  "e": "I didn't go yesterday.",
+  "a": "ماروحتش إمبارح."
+ },
+ "will improve": {
+  "e": "He will improve.",
+  "a": "هو هيتحسن."
+ },
+ "support": {
+  "e": "I will support you.",
+  "a": "هساندك."
+ },
+ "warm-up": {
+  "e": "We start with a warm-up.",
+  "a": "بنبدأ بإحماء."
+ },
+ "training": {
+  "e": "Training starts at six.",
+  "a": "التدريب بيبدأ الساعة ستة."
+ },
+ "shoot": {
+  "e": "Shoot first time!",
+  "a": "سدد من أول لمسة!"
+ },
+ "pass": {
+  "e": "Pass the ball.",
+  "a": "مرّر الكورة."
+ },
+ "run": {
+  "e": "Run to the cone.",
+  "a": "اجري للمخروط."
+ },
+ "stop": {
+  "e": "Stop and listen.",
+  "a": "قف واسمع."
+ },
+ "Stand": {
+  "e": "Stand on the line.",
+  "a": "قِف على الخط."
+ },
+ "Look": {
+  "e": "Look at the ball.",
+  "a": "بُص على الكورة."
+ },
+ "Listen": {
+  "e": "Listen to me.",
+  "a": "اسمع كلامي."
+ },
+ "Shoot": {
+  "e": "Shoot first time.",
+  "a": "سدد من أول لمسة."
+ },
+ "Jump": {
+  "e": "Jump and head the ball.",
+  "a": "انط واضرب الكورة برأسك."
+ },
+ "Throw": {
+  "e": "Throw the ball in.",
+  "a": "ارمِ الكورة من التماس."
+ },
+ "Catch": {
+  "e": "Catch the ball.",
+  "a": "امسك الكورة."
+ },
+ "Wait": {
+  "e": "Wait for the pass.",
+  "a": "استنى التمريرة."
+ },
+ "Start": {
+  "e": "Start on my signal.",
+  "a": "ابدأ على إشارتي."
+ },
+ "Finish": {
+  "e": "Finish the move.",
+  "a": "خلّص الهجمة."
+ },
+ "Follow": {
+  "e": "Follow your pass.",
+  "a": "اتبع تمريرتك."
+ },
+ "Watch": {
+  "e": "Watch the far post.",
+  "a": "راقب القائم البعيد."
+ },
+ "Take": {
+  "e": "Take one step back.",
+  "a": "خد خطوة لورا."
+ },
+ "Give": {
+  "e": "Give me the ball.",
+  "a": "إدّيني الكورة."
+ },
+ "Come": {
+  "e": "Come here, please.",
+  "a": "تعالى هنا لو سمحت."
+ },
+ "go": {
+  "e": "Go to the line.",
+  "a": "روح على الخط."
+ },
+ "give": {
+  "e": "Give me the ball.",
+  "a": "إدّيني الكورة."
+ },
+ "take": {
+  "e": "Take a cone.",
+  "a": "خد مخروط."
+ },
+ "put": {
+  "e": "Put it here.",
+  "a": "حطها هنا."
+ },
+ "make": {
+  "e": "Make two lines.",
+  "a": "اعمل خطين."
+ },
+ "hold": {
+  "e": "Hold the ball.",
+  "a": "امسك الكورة."
+ },
+ "how are you": {
+  "e": "How are you today?",
+  "a": "إزيك النهاردة؟"
+ },
+ "see you": {
+  "e": "See you tomorrow.",
+  "a": "أشوفك بكرة."
+ },
+ "bread": {
+  "e": "I eat bread.",
+  "a": "بأكل عيش."
+ },
+ "rice": {
+  "e": "Rice and chicken.",
+  "a": "رز وفراخ."
+ },
+ "meat": {
+  "e": "No meat today.",
+  "a": "مفيش لحمة النهاردة."
+ },
+ "fish": {
+  "e": "I like fish.",
+  "a": "بحب السمك."
+ },
+ "milk": {
+  "e": "A glass of milk.",
+  "a": "كوباية لبن."
+ },
+ "tea": {
+  "e": "Tea with milk.",
+  "a": "شاي بلبن."
+ },
+ "coffee": {
+  "e": "One coffee, please.",
+  "a": "قهوة واحدة لو سمحت."
+ },
+ "fruit": {
+  "e": "Fruit is good.",
+  "a": "الفاكهة كويسة."
+ },
+ "breakfast": {
+  "e": "Breakfast at seven.",
+  "a": "الفطار الساعة سبعة."
+ },
+ "yes": {
+  "e": "Yes, it is.",
+  "a": "أيوه، هو كده."
+ },
+ "Run": {
+  "e": "Run to the cone.",
+  "a": "اجري للمخروط."
+ },
+ "Pass": {
+  "e": "Pass the ball.",
+  "a": "مرّر الكورة."
+ }
+}

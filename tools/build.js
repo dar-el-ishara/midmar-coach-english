@@ -115,7 +115,80 @@ function loadSpecs() {
   return out;
 }
 
+/* ---- تصحيح الأمثلة والترجمات ----
+   باجات مكتشفة في التدقيق: جمل زي «This is a apple» و«This is a shoot» (أداة غلط أو فعل مكان اسم)،
+   وترجمة عربية كلمة واحدة لجملة كاملة. الحل هنا وقت البناء: قواعد ثابتة + جدول استثناءات
+   في content/fixes/examples-fix.json. السجل الكامل (قبل/بعد) بيتكتب في docs/example-fixes.json. */
+const UNCOUNTABLE = new Set(["training","fitness","stretching","technique","tactics","possession","pressure","space","tempo","progress","recovery","rest","intensity","load","movement","offside","quality","speed","strength","skill","assessment","duration","routine","schedule","practice","injury","football"]);
+function arFeminine(ar) { const t = String(ar).trim(); return /ة$/.test(t) || /اء$/.test(t); }
+function firstPerson(ar) { const t = String(ar).trim(); return /^ي/.test(t) ? "أ" + t.slice(1) : t; }
+function normaliseExamples(specs) {
+  let overrides = {};
+  try { overrides = JSON.parse(fs.readFileSync(D("content/fixes/examples-fix.json"), "utf8")); } catch (e) {}
+  const log = [];
+  Object.keys(specs).sort().forEach((id) => {
+    (specs[id].words || []).forEach((w, wi) => {
+      const ex = w.ex || {};
+      const e = String(ex.e || "");
+      const a = String(ex.a || "");
+      const key = w.en;
+      const fallback = /^This is /.test(e);
+      const truncated = e.split(/\s+/).length >= 3 && !/\s/.test(a.trim());
+      if (!fallback && !truncated) return;
+      let next = null;
+      if (overrides[key]) next = overrides[key];
+      else if (fallback) {
+        if (w.pos === "فعل") next = { e: "I want to " + w.en + ".", a: "عايز " + firstPerson(w.ar) + "." };
+        else if (w.pos === "صفة" || w.pos === "صفة ملكية" || w.pos === "تعبير") next = { e: "It is " + w.en + ".", a: "ده " + w.ar + "." };
+        else {
+          const unc = UNCOUNTABLE.has(String(w.en).toLowerCase());
+          const art = unc ? "" : (/^[aeiou]/i.test(w.en) ? "an " : "a ");
+          next = { e: "This is " + art + w.en + ".", a: (arFeminine(w.ar) ? "دي " : "ده ") + w.ar + "." };
+        }
+      }
+      if (!next) return;
+      if (next.e === e && next.a === a) return;
+      log.push({ lesson: id, wordIndex: wi, en: w.en, before: { e, a }, after: next });
+      w.ex = { e: next.e, a: next.a };
+    });
+  });
+  try { fs.writeFileSync(D("docs/example-fixes.json"), JSON.stringify({ total: log.length, entries: log }, null, 0)); } catch (e) {}
+  return log;
+}
+
+/* ---- توزيع مفاتيح الإجابة في الاختبارات (حتمي ومتوازن) ----
+   المشكلة: كل الـ quiz كانت answer: 0، فالمتعلم ينجح بالضغط على أول خيار.
+   الحل: ترتيب الخيارات بيتدار بحيث الإجابة الصح تيجي في موضع متوازن،
+   بنفس الترتيب في كل بناء (حتمي، مش عشوائي كل تحميل). نصوص الأسئلة والخيارات مش بتتغير. */
+function normaliseQuizKeys(specs) {
+  const ids = Object.keys(specs).sort();
+  const log = [];
+  let k = 0;
+  ids.forEach((id) => {
+    const les = specs[id];
+    (les.quiz || []).forEach((q, qi) => {
+      if (!Array.isArray(q.options) || typeof q.answer !== "number") return;
+      const n = q.options.length;
+      if (n < 2) return;
+      const target = k % n;              // توزيع متساوي على المواضع
+      k++;
+      const oldIndex = q.answer;
+      if (oldIndex === target) { log.push({ id, qi, n, before: oldIndex, after: target, moved: false }); return; }
+      // إزاحة دائرية للخيارات لحد ما الإجابة تيجي في الموضع المستهدف
+      const shift = (oldIndex - target + n) % n;
+      const opts = q.options.slice(shift).concat(q.options.slice(0, shift));
+      q.options = opts;
+      q.answer = target;
+      log.push({ id, qi, n, before: oldIndex, after: target, moved: true });
+    });
+  });
+  return log;
+}
+
 function buildLessons(C, specs) {
+  const exampleLog = normaliseExamples(specs);
+  const quizLog = normaliseQuizKeys(specs);
+  try { fs.writeFileSync(D("docs/quiz-key-map.json"), JSON.stringify({ total: quizLog.length, moved: quizLog.filter((x) => x.moved).length, entries: quizLog }, null, 0)); } catch (e) {}
   const byFile = {};
   const meta = C.lessonsMeta;
   let unknown = [];

@@ -7,7 +7,7 @@ const absent = [E({ en: "pass", ar: "يمرر", pron: "پاس", pos: "فعل", i
   E({ en: "three", ar: "تلاتة", pron: "ثري", pos: "عدد", ipa: "/θriː/", ex: { e: "Three laps.", a: "تلات لفات." }, pitch: "Three sets of ten." }),
   E({ en: "running", ar: "جري", pron: "رَنينج", pos: "اسم", ipa: "/ˈrʌnɪŋ/", ex: { e: "Running is good.", a: "الجري حاجة كويسة." }, pitch: "Running with the ball." })];
 const core20 = ["ball", "cone", "goal", "pitch", "team", "coach", "player", "match", "pass", "shoot", "run", "stop", "line", "box", "net", "whistle", "bib", "drill", "warm-up", "training"];
-const ar20 = { ball: "كورة", cone: "مخروط", goal: "مرمى", pitch: "ملعب", team: "فريق", coach: "مدرب", player: "لاعب", match: "مباراة", pass: "تمرير", shoot: "شوط", run: "اجري", stop: "قف", line: "خط", box: "منطقة الجزاء", net: "شبكة", whistle: "صافرة", bib: "فيست", drill: "تمرين", "warm-up": "إحماء", training: "تدريب" };
+const ar20 = { ball: "كورة", cone: "مخروط", goal: "مرمى", pitch: "ملعب", team: "فريق", coach: "مدرب", player: "لاعب", match: "مباراة", pass: "تمرير", shoot: "يسدد", run: "اجري", stop: "قف", line: "خط", box: "منطقة الجزاء", net: "شبكة", whistle: "صافرة", bib: "فيست", drill: "تمرين", "warm-up": "إحماء", training: "تدريب" };
 const pr20 = { ball: "بول", cone: "كون", goal: "جول", pitch: "پيتش", team: "تيم", coach: "كوتش", player: "پلاير", match: "ماتش", pass: "پاس", shoot: "شوت", run: "رَن", stop: "ستوب", line: "لاين", box: "بوكس", net: "نيت", whistle: "ويسل", bib: "بيب", drill: "دريل", "warm-up": "وورم أپ", training: "ترينينج" };
 const words20 = core20.map((en) => E({ en, ar: ar20[en], pron: pr20[en], pos: "اسم", ex: { e: "This is a " + en + ".", a: "ده " + ar20[en] + "." }, pitch: en === "ball" ? "Pass the ball." : "Look at the " + en + "." }));
 

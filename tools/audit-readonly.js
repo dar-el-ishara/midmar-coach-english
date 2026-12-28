@@ -26,6 +26,7 @@ const out = {
   lessons: { words: 0, drills: 0, quizzes: 0, produces: 0, dimsPerLesson: {}, noRule: 0, explainUnder2: 0, produceUnder2: 0 },
   words: { total: 0, emptyPron: 0, emptyPitchExample: 0, fallbackExample: 0, emptyIpa: 0 },
   drills: { badAnswerIndex: 0, missingDims: [] },
+  quiz: { total: 0, answerDistribution: {}, optionCounts: {} },
   glossary: { total: G.length, withIpa: 0, withMistakes: 0, missingCoreFields: 0, missingByField: {}, duplicateIds: [] },
   scenarios: S.length,
   sources: (W.SOURCES && W.SOURCES.items || []).length
@@ -46,7 +47,13 @@ ids.forEach((id) => {
   out.lessons.dimsPerLesson[dims.size] = (out.lessons.dimsPerLesson[dims.size] || 0) + 1;
   if (dims.size < 5) out.drills.missingDims.push(id);
   (l.drills || []).forEach((d) => { if (d.options && Array.isArray(d.options) && d.options.length && !(typeof d.answer === "number" && d.answer >= 0 && d.answer < d.options.length)) out.drills.badAnswerIndex++; });
-  (l.quiz || []).forEach((q) => { if (!(typeof q.answer === "number" && q.answer >= 0 && q.answer < (q.options || []).length)) out.drills.badAnswerIndex++; });
+  (l.quiz || []).forEach((q) => {
+    out.quiz.total++;
+    out.quiz.answerDistribution[q.answer] = (out.quiz.answerDistribution[q.answer] || 0) + 1;
+    const n = (q.options || []).length;
+    out.quiz.optionCounts[n] = (out.quiz.optionCounts[n] || 0) + 1;
+    if (!(typeof q.answer === "number" && q.answer >= 0 && q.answer < n)) out.drills.badAnswerIndex++;
+  });
   (l.words || []).forEach((w) => {
     out.words.total++;
     if (!w.pron) out.words.emptyPron++;

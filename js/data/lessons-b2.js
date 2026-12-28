@@ -224,11 +224,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "specific praise =؟",
     "options": [
-     "مدح محدد",
      "مدح عام",
-     "نقد"
+     "نقد",
+     "مدح محدد"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "specific praise."
    },
    {
@@ -367,7 +367,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "ipa": "",
     "ex": {
      "e": "I will support you.",
-     "a": "هساندك"
+     "a": "هساندك."
     },
     "pitch": ""
    },
@@ -527,21 +527,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "accountability =؟",
     "options": [
+     "مكافأة",
      "مسؤولية",
-     "عقاب",
-     "مكافأة"
+     "عقاب"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "accountability."
    },
    {
     "q": "«محتاج منك» =؟",
     "options": [
-     "I need you to",
      "I want you",
-     "You must"
+     "You must",
+     "I need you to"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "I need you to."
    }
   ],
@@ -837,11 +837,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "standards =؟",
     "options": [
+     "تدريبات",
      "معايير",
-     "مباريات",
-     "تدريبات"
+     "مباريات"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "standards."
    }
   ],
@@ -945,8 +945,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is your warning.",
-     "a": "ده إنذارك"
+     "e": "This is your last warning.",
+     "a": "ده إنذارك الأخير."
     },
     "pitch": ""
    },
@@ -1132,11 +1132,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "consequence =؟",
     "options": [
-     "نتيجة/عقوبة",
      "سبب",
-     "مكافأة"
+     "مكافأة",
+     "نتيجة/عقوبة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "consequence."
    },
    {
@@ -1414,21 +1414,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "one-to-one =؟",
     "options": [
+     "مباراة",
      "محادثة فردية",
-     "اجتماع فريق",
-     "مباراة"
+     "اجتماع فريق"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "one-to-one."
    },
    {
     "q": "«نتفق على» =؟",
     "options": [
-     "agree on",
      "agree with",
-     "agree to"
+     "agree to",
+     "agree on"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "agree on."
    }
   ],
@@ -1707,11 +1707,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "misunderstanding =؟",
     "options": [
+     "اعتذار",
      "سوء فهم",
-     "اتفاق",
-     "اعتذار"
+     "اتفاق"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "misunderstanding."
    }
   ],
@@ -1984,11 +1984,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "anxiety =؟",
     "options": [
-     "قلق",
      "ثقة",
-     "تركيز"
+     "تركيز",
+     "قلق"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "anxiety."
    },
    {
@@ -2262,21 +2262,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "currently =؟",
     "options": [
+     "قريبًا",
      "حاليًا",
-     "سابقًا",
-     "قريبًا"
+     "سابقًا"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "currently."
    },
    {
     "q": "timeline =؟",
     "options": [
-     "جدول زمني",
      "هدف",
-     "قياس"
+     "قياس",
+     "جدول زمني"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "timeline."
    }
   ],
@@ -2550,11 +2550,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "benefit =؟",
     "options": [
+     "قرار",
      "فايدة",
-     "خطر",
-     "قرار"
+     "خطر"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "benefit."
    }
   ],
@@ -2804,11 +2804,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "feedback =؟",
     "options": [
-     "تغذية راجعة",
      "خطة",
-     "عقوبة"
+     "عقوبة",
+     "تغذية راجعة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "feedback."
    },
    {
@@ -2824,11 +2824,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "accountability =؟",
     "options": [
+     "احترام",
      "مسؤولية",
-     "ثقة",
-     "احترام"
+     "ثقة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "accountability."
    }
   ],
@@ -3108,11 +3108,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "tactical =؟",
     "options": [
-     "تكتيكي",
      "بدني",
-     "ذهني"
+     "ذهني",
+     "تكتيكي"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "tactical."
    },
    {
@@ -3408,21 +3408,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "consistently =؟",
     "options": [
+     "أبدًا",
      "بشكل ثابت",
-     "أحيانًا",
-     "أبدًا"
+     "أحيانًا"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "consistently."
    },
    {
     "q": "inconsistent =؟",
     "options": [
-     "غير ثابت",
      "ممتاز",
-     "سريع"
+     "سريع",
+     "غير ثابت"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "inconsistent."
    }
   ],
@@ -3703,11 +3703,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«توصية» =؟",
     "options": [
+     "evidence",
      "recommendation",
-     "summary",
-     "evidence"
+     "summary"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "recommendation."
    }
   ],
@@ -3964,11 +3964,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "whereas =؟",
     "options": [
-     "بينما",
      "لأن",
-     "لذلك"
+     "لذلك",
+     "بينما"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "whereas."
    },
    {
@@ -4246,21 +4246,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "affects =؟",
     "options": [
+     "يبدأ",
      "يؤثر على",
-     "يوقف",
-     "يبدأ"
+     "يوقف"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "affects."
    },
    {
     "q": "long-term =؟",
     "options": [
-     "طويل المدى",
      "قصير المدى",
-     "فوري"
+     "فوري",
+     "طويل المدى"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "long-term."
    }
   ],
@@ -4396,8 +4396,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is urgent.",
-     "a": "ده عاجل"
+     "e": "This is an urgent.",
+     "a": "ده عاجل."
     },
     "pitch": ""
    },
@@ -4544,11 +4544,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "incomplete =؟",
     "options": [
+     "عاجل",
      "غير مكتمل",
-     "مكتمل",
-     "عاجل"
+     "مكتمل"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "incomplete."
    }
   ],
@@ -4808,11 +4808,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "appraisal =؟",
     "options": [
-     "تقييم أداء",
      "ترقية",
-     "عقد"
+     "عقد",
+     "تقييم أداء"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "appraisal."
    },
    {
@@ -5080,21 +5080,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "potential =؟",
     "options": [
+     "تقرير",
      "إمكانات",
-     "أداء",
-     "تقرير"
+     "أداء"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "potential."
    },
    {
     "q": "develop =؟",
     "options": [
-     "يطور",
      "يوقف",
-     "يقيّم"
+     "يقيّم",
+     "يطور"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "develop."
    }
   ],
@@ -5354,21 +5354,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«محايد» في المقارنة يعني؟",
     "options": [
+     "best / worst",
      "whereas / compared with",
-     "bad / good",
-     "best / worst"
+     "bad / good"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "لغة محايدة."
    },
    {
     "q": "impact =؟",
     "options": [
-     "أثر",
      "هدف",
-     "دليل"
+     "دليل",
+     "أثر"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "impact."
    }
   ],
@@ -5634,11 +5634,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "observe =؟",
     "options": [
+     "يوقف",
      "يلاحظ",
-     "يلعب",
-     "يوقف"
+     "يلعب"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "observe."
    }
   ],
@@ -5907,11 +5907,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "xG =؟",
     "options": [
-     "الأهداف المتوقعة",
      "الأهداف المسجلة",
-     "التمريرات"
+     "التمريرات",
+     "الأهداف المتوقعة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "expected goals."
    },
    {
@@ -6178,21 +6178,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "finding =؟",
     "options": [
+     "مقياس",
      "استنتاج",
-     "إجراء",
-     "مقياس"
+     "إجراء"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "finding."
    },
    {
     "q": "phases =؟",
     "options": [
-     "مراحل",
      "أرقام",
-     "ملاحظات"
+     "ملاحظات",
+     "مراحل"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "phases."
    }
   ],
@@ -6459,11 +6459,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "outcome =؟",
     "options": [
+     "القرار",
      "النتيجة",
-     "البديل",
-     "القرار"
+     "البديل"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "outcome."
    }
   ],
@@ -6720,11 +6720,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "interpret =؟",
     "options": [
-     "يفسر",
      "يضيف",
-     "يقلل"
+     "يقلل",
+     "يفسر"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "interpret."
    },
    {
@@ -6997,21 +6997,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ده بيوضح» =؟",
     "options": [
+     "This starts",
      "This shows",
-     "This stops",
-     "This starts"
+     "This stops"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "This shows."
    },
    {
     "q": "therefore =؟",
     "options": [
-     "لذلك",
      "لكن",
-     "أيضًا"
+     "أيضًا",
+     "لذلك"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "therefore."
    }
   ],
@@ -7288,11 +7288,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "included =؟",
     "options": [
+     "مجاني",
      "مشمول",
-     "منفصل",
-     "مجاني"
+     "منفصل"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "included."
    }
   ],
@@ -7554,11 +7554,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "turning point =؟",
     "options": [
-     "نقطة التحول",
      "النتيجة",
-     "التحليل"
+     "التحليل",
+     "نقطة التحول"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "turning point."
    },
    {
@@ -7825,21 +7825,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "out of possession =؟",
     "options": [
+     "في الراحة",
      "في الفقد",
-     "في الحيازة",
-     "في الراحة"
+     "في الحيازة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "out of possession."
    },
    {
     "q": "conclusion =؟",
     "options": [
-     "خلاصة",
      "سياق",
-     "دليل"
+     "دليل",
+     "خلاصة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "conclusion."
    }
   ],
@@ -8099,21 +8099,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "interpret =؟",
     "options": [
+     "يقيس",
      "يفسر",
-     "يضيف",
-     "يقيس"
+     "يضيف"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "interpret."
    },
    {
     "q": "concede =؟",
     "options": [
-     "يستقبل هدف",
      "يسجل",
-     "يصدد"
+     "يصدد",
+     "يستقبل هدف"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "concede."
    }
   ],
@@ -8382,11 +8382,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "key message =؟",
     "options": [
+     "السؤال",
      "الرسالة الأساسية",
-     "الشريحة",
-     "السؤال"
+     "الشريحة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "key message."
    }
   ],
@@ -8657,11 +8657,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "licence =؟",
     "options": [
-     "رخصة",
      "شارة",
-     "ملف"
+     "ملف",
+     "رخصة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "licence."
    },
    {
@@ -8941,21 +8941,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "safeguarding =؟",
     "options": [
+     "تقييم",
      "حماية",
-     "تدريب",
-     "تقييم"
+     "تدريب"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "safeguarding."
    },
    {
     "q": "mandatory =؟",
     "options": [
-     "إلزامي",
      "اختياري",
-     "ممنوع"
+     "ممنوع",
+     "إلزامي"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "mandatory."
    }
   ],
@@ -9236,11 +9236,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "requirement =؟",
     "options": [
+     "تأمين",
      "متطلب",
-     "نسخة",
-     "تأمين"
+     "نسخة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "requirement."
    }
   ],
@@ -9514,11 +9514,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "on behalf of =؟",
     "options": [
-     "بالنيابة عن",
      "بسبب",
-     "ضد"
+     "ضد",
+     "بالنيابة عن"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "on behalf of."
    },
    {
@@ -9802,21 +9802,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "no later than =؟",
     "options": [
+     "قبل بأسبوع",
      "في موعد أقصاه",
-     "بعد",
-     "قبل بأسبوع"
+     "بعد"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "no later than."
    },
    {
     "q": "comply with =؟",
     "options": [
-     "يلتزم بـ",
      "يعترض على",
-     "يطلب"
+     "يطلب",
+     "يلتزم بـ"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "comply with."
    }
   ],
@@ -10099,11 +10099,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "submit =؟",
     "options": [
+     "يؤجل",
      "يقدم",
-     "يلغي",
-     "يؤجل"
+     "يلغي"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "submit."
    }
   ],
@@ -10363,11 +10363,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "missing documents =؟",
     "options": [
-     "مستندات ناقصة",
      "مستندات مكتملة",
-     "مستندات قديمة"
+     "مستندات قديمة",
+     "مستندات ناقصة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "missing documents."
    },
    {
@@ -10631,21 +10631,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "we kindly request =؟",
     "options": [
+     "نؤكد",
      "نرجو التكرم",
-     "نرفض",
-     "نؤكد"
+     "نرفض"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "kindly request."
    },
    {
     "q": "attachments =؟",
     "options": [
-     "مرفقات",
      "شروط",
-     "مواعيد"
+     "مواعيد",
+     "مرفقات"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "attachments."
    }
   ],
@@ -10905,21 +10905,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "safeguarding =؟",
     "options": [
+     "تسجيل",
      "حماية",
-     "ترخيص",
-     "تسجيل"
+     "ترخيص"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "safeguarding."
    },
    {
     "q": "valid =؟",
     "options": [
-     "ساري",
      "منتهي",
-     "ناقص"
+     "ناقص",
+     "ساري"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "valid."
    }
   ],
@@ -11183,11 +11183,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "feedback =؟",
     "options": [
+     "نتيجة",
      "ملاحظات",
-     "اختبار",
-     "نتيجة"
+     "اختبار"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "feedback."
    }
   ],
@@ -11454,11 +11454,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "distribution =؟",
     "options": [
-     "توزيع الكرة",
      "التصدي",
-     "التحكم"
+     "التحكم",
+     "توزيع الكرة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "distribution."
    },
    {
@@ -11727,21 +11727,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "footwork =؟",
     "options": [
+     "التمركز",
      "حركة القدمين",
-     "التصدي",
-     "التمركز"
+     "التصدي"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "footwork."
    },
    {
     "q": "progressive =؟",
     "options": [
-     "متدرج",
      "ثابت",
-     "عشوائي"
+     "عشوائي",
+     "متدرج"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "progressive."
    }
   ],
@@ -12007,11 +12007,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "recovery =؟",
     "options": [
+     "ماتش",
      "استشفاء",
-     "تدريب",
-     "ماتش"
+     "تدريب"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "recovery."
    }
   ],
@@ -12271,11 +12271,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "save percentage =؟",
     "options": [
-     "نسبة الإنقاذ",
      "دقة التوزيع",
-     "عدد العرضيات"
+     "عدد العرضيات",
+     "نسبة الإنقاذ"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "save percentage."
    },
    {
@@ -12552,21 +12552,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "due =؟",
     "options": [
+     "ملغي",
      "مستحق",
-     "مدفوع",
-     "ملغي"
+     "مدفوع"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "due."
    },
    {
     "q": "utilities =؟",
     "options": [
-     "مرافق",
      "إيجار",
-     "إيصال"
+     "إيصال",
+     "مرافق"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "utilities."
    }
   ],
@@ -12839,11 +12839,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "criterion =؟",
     "options": [
+     "بوابة",
      "معيار",
-     "تمرين",
-     "بوابة"
+     "تمرين"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "criterion."
    }
   ],
@@ -13097,11 +13097,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "evidence =؟",
     "options": [
-     "دليل",
      "توصية",
-     "ملخص"
+     "ملخص",
+     "دليل"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "evidence."
    },
    {
@@ -13370,21 +13370,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "frequency =؟",
     "options": [
+     "محتوى",
      "تكرار",
-     "هدف",
-     "محتوى"
+     "هدف"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "frequency."
    },
    {
     "q": "justify =؟",
     "options": [
-     "يبرر",
      "يقيس",
-     "يبدأ"
+     "يبدأ",
+     "يبرر"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "justify."
    }
   ],
@@ -13644,21 +13644,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "save percentage =؟",
     "options": [
+     "عدد المباريات",
      "نسبة الإنقاذ",
-     "دقة التوزيع",
-     "عدد المباريات"
+     "دقة التوزيع"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "save percentage."
    },
    {
     "q": "footwork =؟",
     "options": [
-     "حركة القدمين",
      "التمركز",
-     "الغطس"
+     "الغطس",
+     "حركة القدمين"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "footwork."
    }
   ],
@@ -13924,11 +13924,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«توصية» =؟",
     "options": [
+     "score",
      "recommendation",
-     "clip",
-     "score"
+     "clip"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "recommendation."
    }
   ],
@@ -14204,11 +14204,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "resilience =؟",
     "options": [
-     "مرونة نفسية",
      "قوة بدنية",
-     "سرعة"
+     "سرعة",
+     "مرونة نفسية"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "resilience."
    },
    {
@@ -14492,21 +14492,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "reported: He said he ___ tired.",
     "options": [
+     "will be",
      "was",
-     "is",
-     "will be"
+     "is"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "reported → past."
    },
    {
     "q": "relative: the player ___ scored",
     "options": [
-     "who",
      "which",
-     "whose"
+     "whose",
+     "who"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "who للعاقل."
    }
   ],
@@ -14772,11 +14772,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "author =؟",
     "options": [
+     "ناشر",
      "مؤلف",
-     "قارئ",
-     "ناشر"
+     "قارئ"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "author."
    }
   ],
@@ -15031,11 +15031,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "takeaway =؟",
     "options": [
-     "الخلاصة العملية",
      "المحاضرة",
-     "البيانات"
+     "البيانات",
+     "الخلاصة العملية"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "takeaway."
    },
    {
@@ -15304,21 +15304,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«موقف صعب» =؟",
     "options": [
+     "long day",
      "difficult situation",
-     "easy task",
-     "long day"
+     "easy task"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "difficult situation."
    },
    {
     "q": "available =؟",
     "options": [
-     "متاح",
      "مشغول",
-     "مسافر"
+     "مسافر",
+     "متاح"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "available."
    }
   ],
@@ -15587,11 +15587,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "relevant experience =؟",
     "options": [
+     "خبرة قليلة",
      "خبرة مناسبة",
-     "خبرة قديمة",
-     "خبرة قليلة"
+     "خبرة قديمة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "relevant experience."
    }
   ],
@@ -15850,11 +15850,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "lead =؟",
     "options": [
-     "يقود",
      "يخطط",
-     "يكتب"
+     "يكتب",
+     "يقود"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "lead."
    },
    {
@@ -16128,21 +16128,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "portfolio =؟",
     "options": [
+     "معيار",
      "ملف أعمال",
-     "وثيقة",
-     "معيار"
+     "وثيقة"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "portfolio."
    },
    {
     "q": "submit =؟",
     "options": [
-     "يقدم",
      "يؤجل",
-     "يلغي"
+     "يلغي",
+     "يقدم"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "submit."
    }
   ],
@@ -16405,11 +16405,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "level =؟",
     "options": [
+     "معيار",
      "مستوى",
-     "قسم",
-     "معيار"
+     "قسم"
     ],
-    "answer": 0,
+    "answer": 1,
     "why": "level."
    }
   ],
@@ -16665,11 +16665,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "fluency =؟",
     "options": [
-     "طلاقة",
      "سرعة",
-     "دقة"
+     "دقة",
+     "طلاقة"
     ],
-    "answer": 0,
+    "answer": 2,
     "why": "fluency."
    },
    {
