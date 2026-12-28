@@ -21,27 +21,27 @@ const ROLES = {
   coach: {
     ar: "شرح المدرب", voice: "Charon", lang: "en-US", rate: 0.95,
     note: "جمل الشرح والأمثلة في الدروس",
-    instructions: "American English. A friendly football coach explaining something simply to an adult beginner: warm, patient, clear, natural pace with a short pause between sentences."
+    instructions: "American English. A friendly football coach explaining something simply to an adult beginner: warm, patient, clear, unhurried. Speak at about 110 words per minute, with a short pause between sentences."
   },
   pitch: {
     ar: "أوامر الملعب", voice: "Orus", lang: "en-US", rate: 1.05,
     note: "أوامر وتطبيق كروي — نبرة أمر",
-    instructions: "American English. A coach calling a short command across a football pitch: firm, confident, direct, crisp. No shouting, no sing-song."
+    instructions: "American English. A coach calling a short command across a football pitch: firm, confident, direct. Speak at about 110 words per minute and leave a clear gap between commands. No shouting, no sing-song."
   },
   player: {
     ar: "لاعب صغير بيكلم المدرب", voice: "Leda", lang: "en-US", rate: 1.0,
     note: "حوارات المواقف من اللاعب",
-    instructions: "American English. A young player, about twelve, talking to the coach: youthful, polite, curious, a little eager."
+    instructions: "American English. A young player, about twelve, talking to the coach: youthful, polite, curious, a little eager. Speak at about 110 words per minute."
   },
   pron: {
     ar: "الكلمات والحروف (النطق)", voice: "Erinome", lang: "en-US", rate: 0.85,
     note: "كلمة أو حرف واحد — نطق واضح",
-    instructions: "American English. Precise pronunciation model for a beginner: clear and slightly slow. Do not add a vowel at the end of the word and do not swallow the last sound."
+    instructions: "American English. Precise pronunciation model for a beginner: clear and slow, about 110 words per minute. Do not add a vowel at the end of the word and do not swallow the last sound."
   },
   arabic: {
     ar: "الشرح بالعربي", voice: "Sadachbia", lang: "ar-EG", rate: 0.95,
     note: "الشرح المصري",
-    instructions: "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, unhurried, everyday words."
+    instructions: "Egyptian Arabic as spoken in Cairo. A friendly coach explaining to an adult beginner: natural, warm, everyday words, at about 110 words per minute with a short pause between sentences."
   }
 };
 
