@@ -20,7 +20,17 @@
     var arg = parts.slice(1).join("/");
     cur = { lesson: null, drills: {}, quiz: {}, order: {}, prod: {} };
     var html;
-    if (name === "lesson") { cur.lesson = arg; html = V.lesson(arg); }
+    if (name === "lesson") {
+      cur.lesson = arg; html = V.lesson(arg);
+      /* تحميل تدريجي: بنجهّز صوت الدرس اللي اتفتح بس */
+      try {
+        var les0 = MCE.lesson(arg);
+        if (les0 && window.MCEAudio) {
+          MCEAudio.prefetch((les0.words || []).map(function (w) { return w.en; }), "pron", 8);
+          MCEAudio.prefetch(((les0.pitchUse && les0.pitchUse.items) || []).map(function (x) { return x.e; }), "pitch", 4);
+        }
+      } catch (e) {}
+    }
     else if (name === "term") html = V.term(arg);
     else if (name === "scenario") html = V.scenario(arg);
     else if (name === "exittest") { exState = { answers: {}, checks: {}, writing: null }; html = V.exittest(arg); }
@@ -67,7 +77,9 @@
     if (t) {
       var el = t;
       if (el.dataset.speak) {
-        MCE.speech.speak(el.dataset.speak, { lang: el.dataset.lang });
+        var role = el.dataset.role || (el.dataset.lang === "ar" ? "arabic" : "coach");
+        if (window.MCEAudio) { MCEAudio.play(el.dataset.speak, role); }
+        else { MCE.speech.speak(el.dataset.speak, { lang: el.dataset.lang }); }
         return;
       }
       if (el.dataset.term) { go("#/term/" + el.dataset.term); return; }

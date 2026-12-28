@@ -1,9 +1,9 @@
 /* خدمة العمل أوفلاين: الشبكة الأول (عشان التحديثات توصل)، والكاش بديل لما النت يقطع */
-const CACHE = "mce-v2";
+const CACHE = "mce-v3";
 const ASSETS = [
   "./", "./index.html", "./manifest.webmanifest", "./css/app.css",
-  "./js/core.js", "./js/views.js", "./js/boot.js",
-  "./js/data/curriculum.js", "./js/data/glossary.js", "./js/data/scenarios.js", "./js/data/sources.js",
+  "./js/core.js", "./js/audio.js", "./js/views.js", "./js/boot.js",
+  "./js/data/curriculum.js", "./js/data/glossary.js", "./js/data/scenarios.js", "./js/data/sources.js", "./js/data/audio-map.js", "./js/data/exittests.js",
   "./js/data/lessons-pre-a1.js", "./js/data/lessons-a1.js", "./js/data/lessons-a2.js",
   "./js/data/lessons-b1.js", "./js/data/lessons-b2.js", "./js/data/lessons-c1.js"
 ];
@@ -15,6 +15,16 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
+  /* صوت متولّد: كاش أول (بنحمّله مرة واحدة ويفضل أوفلاين) */
+  const url = new URL(e.request.url);
+  if (url.pathname.indexOf("/audio/") >= 0) {
+    e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+      return res;
+    })));
+    return;
+  }
   e.respondWith(
     fetch(e.request).then((res) => {
       const copy = res.clone();

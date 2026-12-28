@@ -3,11 +3,18 @@
   "use strict";
   var MCE = window.MCE, esc = MCE.esc, V = (window.VIEWS = {});
 
-  function speakBtn(text, lang, cls) {
-    return '<button type="button" class="speak ' + (cls || "") + '" data-speak="' + esc(text) + '" data-lang="' + (lang || "en") + '" aria-label="اسمع">🔊</button>';
+  function speakRole(text, lang, role) {
+    if (role) return role;
+    if ((lang || "en") === "ar") return "arabic";
+    var w = String(text || "").trim().split(/\s+/).length;
+    return w <= 2 ? "pron" : "coach";
   }
-  function exBlock(e, a) {
-    return '<div class="ex"><div class="row between"><span class="e">' + esc(e) + '</span>' + speakBtn(e, "en") + '</div>' +
+  function speakBtn(text, lang, cls, role) {
+    return '<button type="button" class="speak ' + (cls || "") + '" data-speak="' + esc(text) + '" data-lang="' + (lang || "en") +
+      '" data-role="' + esc(speakRole(text, lang, role)) + '" aria-label="اسمع">🔊</button>';
+  }
+  function exBlock(e, a, role) {
+    return '<div class="ex"><div class="row between"><span class="e">' + esc(e) + '</span>' + speakBtn(e, "en", "", role) + '</div>' +
       '<div class="row between"><span class="a">' + esc(a) + '</span>' + speakBtn(a, "ar") + '</div></div>';
   }
   function sec(title, num, body) {
@@ -57,9 +64,11 @@
       '<a class="card tight" href="#/progress" style="text-decoration:none;color:inherit"><b>تقدمي</b><div class="tiny">إتقانك في كل بُعد</div></a>' +
       '<a class="card tight" href="#/pron" style="text-decoration:none;color:inherit"><b>النطق</b><div class="tiny">أخطاء العربي المتوقعة</div></a>' +
       '</div>';
-    h += '<h2>عن الصوت</h2><div class="card tight"><div class="tiny">الصوت هنا «صوت المتصفح» (speechSynthesis). ' +
+    var AM0 = window.AUDIOMAP || { generated: 0 };
+    h += '<h2>عن الصوت</h2><div class="card tight"><div class="tiny">الصوت هنا «صوت المتصفح» (speechSynthesis) — <b>مش تسجيل بشري</b> ومش صوت مدرب حقيقي. ' +
       (MCE.speech.supported ? 'المتصفح بيدعمه على الجهاز ده.' : 'المتصفح ده مش بيدعم الصوت، فالأزرار مش هتنطق.') +
-      ' مفيش صوت مسجّل في النسخة دي، والبنية جاهزة لإضافة صوت مسجّل بعدين.</div></div>';
+      ' خط الصوت جاهز بأدوار مختلفة (شرح المدرب · أوامر الملعب · لاعب · نطق الكلمات · عربي) وملفات صوت متولّدة: ' + (AM0.generated || 0) + '.</div>' +
+      '<a class="btn ghost small" href="#/audio" style="margin-top:8px">تفاصيل خط الصوت</a></div>';
     return h;
   };
 
@@ -168,7 +177,7 @@
 
     /* 7 تطبيق كروي */
     if (les.pitchUse) {
-      h += sec("تطبيق في الملعب", 7, '<b>' + esc(les.pitchUse.title) + '</b>' + (les.pitchUse.items || []).map(function (x) { return exBlock(x.e, x.a); }).join(""));
+      h += sec("تطبيق في الملعب", 7, '<b>' + esc(les.pitchUse.title) + '</b>' + (les.pitchUse.items || []).map(function (x) { return exBlock(x.e, x.a, "pitch"); }).join(""));
     }
 
     /* 8 إنتاج (40%) */
@@ -371,6 +380,29 @@
   };
 
   /* ---------- التقدم ---------- */
+  /* ---------- خط الصوت ---------- */
+  V.audio = function () {
+    var AM = window.AUDIOMAP || { generated: 0, roles: {}, files: {} };
+    var roles = AM.roles || {};
+    var roleRows = Object.keys(roles).map(function (k) {
+      var r = roles[k];
+      return '<div class="word"><div class="row between"><b>' + esc(r.ar || k) + '</b><span class="tiny ltr">' + esc(r.lang || "") + '</span></div>' +
+        '<div class="tiny">' + esc(r.note || "") + ' · سرعة ' + esc(String(r.rate || 1)) + ' · الصوت المعتمد: ' + (r.voice ? '<span class="ltr">' + esc(r.voice) + '</span>' : "لسه ما اتعينش") + '</div></div>';
+    }).join("");
+    return '<h1>خط الصوت</h1>' +
+      '<div class="card"><b>الحالة: صوت المتصفح (خطة بديلة).</b>' +
+      '<div class="tiny">مفيش ملفات صوت متولّدة لحد الآن. الصوت اللي بتسمعه دلوقتي من المتصفح (speechSynthesis) — <b>مش تسجيل بشري</b>. لما الأصوات تتعتمد وتتولّد، التطبيق هيشغّل الملفات تلقائيًا ويرجع لصوت المتصفح بس لو الملف مش موجود.</div>' +
+      '<div class="kv"><span>نصوص في المانيفست</span><b>' + (window.AUDIO_MANIFEST_COUNT || "—") + '</b></div>' +
+      '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + '</b></div></div>' +
+      '<h2>الأدوار</h2><div class="card">' + roleRows + '</div>' +
+      '<h2>الطبقات (تحميل تدريجي)</h2><div class="card">' +
+      '<div class="tiny">١ · الحروف وكلمات الدروس (نطق) — أصغر طبقة وأول ما يتولّد</div>' +
+      '<div class="tiny">٢ · جمل الدروس (شرح المدرب + أوامر الملعب + الشرح بالعربي)</div>' +
+      '<div class="tiny">٣ · المعجم كامل</div>' +
+      '<div class="tiny">٤ · المواقف العشرة</div>' +
+      '<div class="tiny">التطبيق بيحمّل صوت الدرس المفتوح بس، والباقي عند الطلب — والأوفلاين بيشتغل بعد أول تشغيل للملف.</div></div>';
+  };
+
   /* ---------- اختبارات الخروج ---------- */
   V.exittest = function (stage) {
     var list = window.EXITTESTS || [];
@@ -665,6 +697,16 @@
       if (bad.length) return "اختبار ناقص: " + bad[0].id;
       var empty = T.filter(function (t) { return t.sections.some(function (s) { return !s.items || !s.items.length; }); });
       return empty.length ? "قسم فاضي في " + empty[0].id : true;
+    });
+    t("خط الصوت: خمسة أدوار وخريطة سليمة", function () {
+      var AM = window.AUDIOMAP || {};
+      var roles = Object.keys(AM.roles || {});
+      if (roles.length !== 5) return "عدد الأدوار " + roles.length;
+      ["coach", "pitch", "player", "pron", "arabic"].forEach(function (k) { if (roles.indexOf(k) < 0) throw new Error("ناقص " + k); });
+      if (typeof AM.generated !== "number") return "عدد الملفات مش رقم";
+      if (!window.MCEAudio || typeof MCEAudio.play !== "function") return "محرك الصوت مش محمّل";
+      if (MCEAudio.available() && AM.generated !== Object.keys(AM.files || {}).length) return "الخريطة مش متسقة";
+      return true;
     });
     t("نموذج الإجابة مخفي قبل المحاولة", function () {
       var id = (MCE.writtenIds || []).filter(function (x) { return (MCE.lesson(x).produce || []).some(function (p) { return p.model; }); })[0];
