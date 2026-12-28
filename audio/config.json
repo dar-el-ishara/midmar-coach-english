@@ -1,5 +1,5 @@
 {
-  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-pilot",
-  "release_tag": "audio-pilot",
-  "note": "الصوت بيتحمل من release assets. عيّنة الاعتماد (٤ ملفات) في release audio-pilot؛ الدفعات الجاية ليها tag خاص بيها."
+  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v1",
+  "release_tag": "audio-v1",
+  "note": "كل ملفات الصوت بتترفع على tag واحد (audio-v1) عشان الـbase يفضل ثابت — الدفعات بتتضاف عليه ملف ورا ملف."
 }

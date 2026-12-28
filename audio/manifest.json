@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T08:06:33.769Z",
+ "generated_at": "2026-12-28T08:20:40.966Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -12,8 +12,8 @@
  },
  "hosting": {
   "mode": "release-assets",
-  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-pilot",
-  "release_tag": "audio-pilot",
+  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v1",
+  "release_tag": "audio-v1",
   "note": "ملفات الصوت بتتحمل من رابط الـrelease؛ لو الملف مش موجود أو الشبكة واقفة، التطبيق بيرجع لصوت المتصفح."
  },
  "roles": {
@@ -90370,5 +90370,5 @@
    "where": "listen:U5-6-L04"
   }
  ],
- "generated": 4
+ "generated": 100
 }

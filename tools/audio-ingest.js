@@ -20,14 +20,41 @@ nameFiles.forEach((f) => {
   fs.readFileSync(D("audio/" + f), "utf8").split("\n").slice(1).forEach((ln) => {
     const c = ln.split("\t");
     if (c.length < 5) return;
-    byNum[c[2] + "/" + c[0]] = c[4];
-    if (c[1]) byNum[c[1]] = c[4];
+    byNum[c[2] + "/" + c[0]] = c[4];            /* role/0001 */
+    if (c[3]) byNum[c[3] + "/" + c[0]] = c[4];  /* Charon/0001 (اسم الصوت) */
+    if (c[1]) byNum[c[1]] = c[4];               /* اسم الملف المسطّح */
   });
 });
-function resolveId(key) {
+/* ترقيم داخل كل صوت: Charon/0001 = أول بند لصوت Charon، Leda/0001 = أول بند لـLeda */
+const byRoleNum = {};
+(function () {
+  const qp = D("audio/queue.jsonl");
+  if (!fs.existsSync(qp)) return;
+  const seen = {};
+  fs.readFileSync(qp, "utf8").split("\n").filter(Boolean).forEach((ln) => {
+    let x; try { x = JSON.parse(ln); } catch (e) { return; }
+    const r = x.role;
+    seen[r] = (seen[r] || 0) + 1;
+    byRoleNum[r + "/" + String(seen[r]).padStart(4, "0")] = x.id;
+    /* مش بنفهرس باسم الصوت هنا: Charon بيخدم دورين (coach وpitch) فالاسم مش فريد */
+  });
+})();
+
+function resolveId(key, src) {
   const k = String(key || "").trim();
   if (byId[k]) return k;
+  /* اسم الملف هو أوضح مفتاح: mce-coach-0001.mp3 */
+  const base = src ? require("path").basename(String(src).trim()) : "";
+  if (base && byNum[base]) return byNum[base];
+  if (byRoleNum[k]) return byRoleNum[k];
   if (byNum[k]) return byNum[k];
+  /* اسم الصوت + رقم: Leda/0001 → دور player (الرقم داخل الدور) */
+  const vr = { Charon: ["coach", "pitch"], Leda: ["player"], Erinome: ["pron"], Sadachbia: ["arabic"] };
+  const vm = k.match(/^([A-Za-z]+)\/(\d+)$/);
+  if (vm && vr[vm[1]]) {
+    const num = String(parseInt(vm[2], 10)).padStart(4, "0");
+    for (const r of vr[vm[1]]) if (byRoleNum[r + "/" + num]) return byRoleNum[r + "/" + num];
+  }
   const m = k.match(/^([a-z]+)\/(\d+)$/);
   if (m) return byNum[m[1] + "/" + String(parseInt(m[2], 10)).padStart(4, "0")] || null;
   return null;
@@ -44,7 +71,7 @@ const listening = {};
 const rows = fs.readFileSync(mapPath, "utf8").split("\n").map((l) => l.trim()).filter(Boolean);
 rows.forEach((line) => {
   const [key, src] = line.split("\t");
-  const id = resolveId(key);
+  const id = resolveId(key, src);
   const e = id ? byId[id] : null;
   if (!e) { console.error("بند مش في المانيفست: " + key); fail++; return; }
   if (!src || !fs.existsSync(src)) { console.error("الملف مش موجود: " + (src || "—") + " (" + id + ")"); fail++; return; }
@@ -52,7 +79,12 @@ rows.forEach((line) => {
   const outAbs = D(outRel);
   fs.mkdirSync(path.dirname(outAbs), { recursive: true });
   try {
-    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "24000", "-b:a", "32k", outAbs], { stdio: "pipe" });
+    if (/\.mp3$/i.test(src)) {
+      /* الملف جاهز mp3 من المزوّد — بننسخه زي ما هو من غير إعادة ترميز (مفيش خسارة جودة) */
+      fs.copyFileSync(src, outAbs);
+    } else {
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "24000", "-b:a", "32k", outAbs], { stdio: "pipe" });
+    }
     const d = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", outAbs]).toString().trim()) || 0;
     const size = fs.statSync(outAbs).size;
     files[id] = {
