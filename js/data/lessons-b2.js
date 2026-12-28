@@ -1,4 +1,4 @@
-/* دروس b2 — 20 درسًا مكتوبًا */
+/* دروس b2 — 25 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -5689,6 +5689,1379 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "A fair assessment.",
     "a": "تقييم عادل."
+   }
+  ]
+ },
+ "U5-3-L01": {
+  "id": "U5-3-L01",
+  "titleEn": "Performance metrics",
+  "goal": "تستخدم مصطلحات الإحصاء: xG, PPDA, progressive passes.",
+  "minutes": 28,
+  "explain": [
+   "xG = الأهداف المتوقعة · PPDA = تمريرات الخصم قبل التدخل · progressive passes = تمريرات متقدمة.",
+   "الجمل: Their xG was 1.8 from twelve shots.",
+   "المقاييس بتضيف دقة للتحليل."
+  ],
+  "words": [
+   {
+    "en": "expected goals (xG)",
+    "ar": "الأهداف المتوقعة",
+    "pron": "إكسپكتِد جولز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their xG was 1.8.",
+     "a": "أهدافهم المتوقعة 1.8"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "PPDA",
+    "ar": "تمريرات قبل التدخل",
+    "pron": "پي پي دي إي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A low PPDA means high pressing.",
+     "a": "PPDA قليل معناها ضغط عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progressive passes",
+    "ar": "تمريرات متقدمة",
+    "pron": "پروجريسِڤ پاسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twelve progressive passes.",
+     "a": "اتناشر تمريرة متقدمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "possession",
+    "ar": "حيازة",
+    "pron": "پوزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We had 58 percent possession.",
+     "a": "كان عندنا حيازة 58%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "metric",
+    "ar": "مقياس",
+    "pron": "ميترك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A useful metric.",
+     "a": "مقياس مفيد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sample",
+    "ar": "عينة",
+    "pron": "سآمپل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small sample of five matches.",
+     "a": "عينة صغيرة من خمس ماتشات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "context",
+    "ar": "سياق",
+    "pron": "كونتيكست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Numbers need context.",
+     "a": "الأرقام محتاجة سياق"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The numbers need context.",
+     "a": "الأرقام محتاجة سياق."
+    },
+    {
+     "e": "That's a useful metric.",
+     "a": "ده مقياس مفيد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Their xG was 1.8 from twelve shots, but the sample is small.",
+     "a": "أهدافهم المتوقعة 1.8 من اتناشر تسديدة، بس العينة صغيرة."
+    },
+    {
+     "e": "A low PPDA means they press high and force long passes.",
+     "a": "PPDA قليل معناه بيضغطوا عالي وبيجبروا الكور الطويلة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل بمقاييس",
+    "model": "Their xG was 1.8 from twelve shots. Our PPDA was 7.2, which means high pressing. We made fourteen progressive passes. We had 58 percent possession. The sample is small, so numbers need context."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح المقاييس بصوت عالي",
+    "model": "Their xG was 1.8 and our PPDA was 7.2. We had 58 percent possession, but the sample is small."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «expected goals (xG)»؟",
+    "options": [
+     "الأهداف المتوقعة",
+     "تمريرات قبل التدخل",
+     "تمريرات متقدمة",
+     "حيازة"
+    ],
+    "answer": 0,
+    "why": "expected goals (xG) = الأهداف المتوقعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تمريرات قبل التدخل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "expected goals (xG)",
+     "PPDA",
+     "progressive passes",
+     "possession"
+    ],
+    "answer": 1,
+    "why": "تمريرات قبل التدخل = PPDA"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "xG",
+     "is",
+     "was",
+     "1.8",
+     "but",
+     "the",
+     "from",
+     "Their",
+     "twelve",
+     "shots,",
+     "sample",
+     "small."
+    ],
+    "answer": "Their xG was 1.8 from twelve shots, but the sample is small.",
+    "ar": "أهدافهم المتوقعة 1.8 من اتناشر تسديدة، بس العينة صغيرة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Their xG was 1.8 from twelve shots, but the sample is small.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تمريرات متقدمة",
+     "حيازة",
+     "أهدافهم المتوقعة 1.8 من اتناشر تسديدة، بس العينة صغيرة.",
+     "الأرقام محتاجة سياق."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أهدافهم المتوقعة 1.8 من اتناشر تسديدة، بس العينة صغيرة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تمريرات متقدمة» — تقول إيه في الملعب؟",
+    "options": [
+     "expected goals (xG)",
+     "PPDA",
+     "possession",
+     "progressive passes"
+    ],
+    "answer": 3,
+    "why": "تمريرات متقدمة = progressive passes"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "xG =؟",
+    "options": [
+     "الأهداف المتوقعة",
+     "الأهداف المسجلة",
+     "التمريرات"
+    ],
+    "answer": 0,
+    "why": "expected goals."
+   },
+   {
+    "q": "PPDA قليل يعني؟",
+    "options": [
+     "ضغط عالي",
+     "دفاع عميق",
+     "حيازة قليلة"
+    ],
+    "answer": 0,
+    "why": "PPDA قليل = ضغط عالي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "expected goals (xG)",
+     "back": "الأهداف المتوقعة"
+    },
+    {
+     "front": "PPDA",
+     "back": "تمريرات قبل التدخل"
+    },
+    {
+     "front": "progressive passes",
+     "back": "تمريرات متقدمة"
+    },
+    {
+     "front": "possession",
+     "back": "حيازة"
+    },
+    {
+     "front": "metric",
+     "back": "مقياس"
+    },
+    {
+     "front": "sample",
+     "back": "عينة"
+    },
+    {
+     "front": "context",
+     "back": "سياق"
+    }
+   ],
+   "prev": [
+    "U5-2-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: xG, PPDA, possession.",
+   "bullets": [
+    "أهداف متوقعة · PPDA · حيازة"
+   ],
+   "examples": [
+    {
+     "e": "Their xG was 1.8.",
+     "a": "أهدافهم المتوقعة 1.8."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Numbers need context.",
+    "a": "الأرقام محتاجة سياق."
+   }
+  ]
+ },
+ "U5-3-L02": {
+  "id": "U5-3-L02",
+  "titleEn": "Reading a professional performance report",
+  "goal": "تقرأ تقرير أداء احترافي وتفهم بنيته.",
+  "minutes": 30,
+  "explain": [
+   "التقرير: team summary · phases · key metrics · individual notes · actions.",
+   "اقرأ وحدد: 3 أرقام، 2 مشاكل، 1 توصية.",
+   "التقارير الاحترافية مختصرة ومباشرة."
+  ],
+  "words": [
+   {
+    "en": "phases",
+    "ar": "مراحل اللعب",
+    "pron": "فيزِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In and out of possession phases.",
+     "a": "مراحل الحيازة والفقد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "key metrics",
+    "ar": "المقاييس الأساسية",
+    "pron": "كي ميترِكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Key metrics are highlighted.",
+     "a": "المقاييس الأساسية بارزة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "individual notes",
+    "ar": "ملاحظات فردية",
+    "pron": "إنديڤيجوَل نوتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Individual notes for four players.",
+     "a": "ملاحظات فردية لأربع لاعيبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "highlight",
+    "ar": "يبرز",
+    "pron": "هايلايت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The report highlights the press.",
+     "a": "التقرير بيبرز الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finding",
+    "ar": "نتيجة/استنتاج",
+    "pron": "فايندينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three findings.",
+     "a": "تلات استنتاجات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "action",
+    "ar": "إجراء",
+    "pron": "أكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One action: reduce the load.",
+     "a": "إجراء واحد: قلل الحمل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The report highlights one problem.",
+     "a": "التقرير بيبرز مشكلة واحدة."
+    },
+    {
+     "e": "What are the findings?",
+     "a": "إيه الاستنتاجات؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The report covers the in-possession and out-of-possession phases.",
+     "a": "التقرير بيغطي مراحل الحيازة والفقد."
+    },
+    {
+     "e": "The key finding is that we lose the ball in the middle third.",
+     "a": "الاستنتاج الأساسي إننا بنفقد الكورة في التلت الأوسط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من تقرير أداء",
+    "model": "The report covers two phases. Key metrics: xG 1.8, PPDA 7.2. Finding one: we lose the ball in the middle third. Finding two: our press is late. Action: reduce the load and train transitions."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص التقرير في 40 ثانية",
+    "model": "The report covers both phases. The key finding is that we lose the ball in the middle third, so the action is more transition training."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «phases»؟",
+    "options": [
+     "مراحل اللعب",
+     "المقاييس الأساسية",
+     "ملاحظات فردية",
+     "يبرز"
+    ],
+    "answer": 0,
+    "why": "phases = مراحل اللعب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «المقاييس الأساسية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "phases",
+     "key metrics",
+     "individual notes",
+     "highlight"
+    ],
+    "answer": 1,
+    "why": "المقاييس الأساسية = key metrics"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "the",
+     "and",
+     "report",
+     "covers",
+     "phases.",
+     "in-possession",
+     "out-of-possession"
+    ],
+    "answer": "The report covers the in-possession and out-of-possession phases.",
+    "ar": "التقرير بيغطي مراحل الحيازة والفقد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The report covers the in-possession and out-of-possession phases.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ملاحظات فردية",
+     "يبرز",
+     "التقرير بيغطي مراحل الحيازة والفقد.",
+     "التقرير بيبرز مشكلة واحدة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التقرير بيغطي مراحل الحيازة والفقد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ملاحظات فردية» — تقول إيه في الملعب؟",
+    "options": [
+     "phases",
+     "key metrics",
+     "highlight",
+     "individual notes"
+    ],
+    "answer": 3,
+    "why": "ملاحظات فردية = individual notes"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "finding =؟",
+    "options": [
+     "استنتاج",
+     "إجراء",
+     "مقياس"
+    ],
+    "answer": 0,
+    "why": "finding."
+   },
+   {
+    "q": "phases =؟",
+    "options": [
+     "مراحل",
+     "أرقام",
+     "ملاحظات"
+    ],
+    "answer": 0,
+    "why": "phases."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "phases",
+     "back": "مراحل اللعب"
+    },
+    {
+     "front": "key metrics",
+     "back": "المقاييس الأساسية"
+    },
+    {
+     "front": "individual notes",
+     "back": "ملاحظات فردية"
+    },
+    {
+     "front": "highlight",
+     "back": "يبرز"
+    },
+    {
+     "front": "finding",
+     "back": "نتيجة/استنتاج"
+    },
+    {
+     "front": "action",
+     "back": "إجراء"
+    }
+   ],
+   "prev": [
+    "U5-3-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: phases, key metrics, action.",
+   "bullets": [
+    "مراحل · مقاييس · إجراء"
+   ],
+   "examples": [
+    {
+     "e": "One action: reduce the load.",
+     "a": "إجراء واحد: قلل الحمل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The report highlights the press.",
+    "a": "التقرير بيبرز الضغط."
+   }
+  ]
+ },
+ "U5-3-L03": {
+  "id": "U5-3-L03",
+  "titleEn": "Describing a video clip",
+  "goal": "توصف لقطة فيديو بدقة زمنية ومكانية.",
+  "minutes": 28,
+  "explain": [
+   "استخدم: at the start of the clip · in the left half-space · when the ball travels · he steps up.",
+   "الترتيب: الموقف · القرار · النتيجة · البديل.",
+   "الوصف الدقيق بيمنع الجدل."
+  ],
+  "words": [
+   {
+    "en": "clip",
+    "ar": "مقطع",
+    "pron": "كليپ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "At the start of the clip.",
+     "a": "في بداية المقطع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half-space",
+    "ar": "نصف المساحة",
+    "pron": "هاف سپيس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "In the left half-space.",
+     "a": "في نصف المساحة الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "steps up",
+    "ar": "يطلع",
+    "pron": "ستيپس أپ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He steps up too early.",
+     "a": "هو بيطلع بدري أوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "when the ball travels",
+    "ar": "لما الكورة بتتحرك",
+    "pron": "وِن ذا بول تراڤلز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "When the ball travels, he jumps.",
+     "a": "لما الكورة بتتحرك هو بيطلع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "outcome",
+    "ar": "النتيجة",
+    "pron": "آوتكَم",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The outcome was a chance.",
+     "a": "النتيجة كانت فرصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "alternative",
+    "ar": "بديل",
+    "pron": "أولتِرنيتِڤ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The alternative was to hold.",
+     "a": "البديل كان يحافظ على مكانه"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "At the start of the video…",
+     "a": "في بداية الفيديو…"
+    },
+    {
+     "e": "The outcome was good.",
+     "a": "النتيجة كانت كويسة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "At the start of the clip he is in the left half-space.",
+     "a": "في بداية المقطع هو في نصف المساحة الشمال."
+    },
+    {
+     "e": "When the ball travels, he steps up too early; the outcome was a chance for them.",
+     "a": "لما الكورة بتتحرك بيطلع بدري أوي؛ والنتيجة كانت فرصة ليهم."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اوصف لقطة في 5 جمل",
+    "model": "At the start of the clip he is in the left half-space. When the ball travels to the winger, he steps up too early. The outcome was a chance for them. The alternative was to hold the line. We will train this movement twice a week."
+   },
+   {
+    "type": "say",
+    "prompt": "اوصف اللقطة بصوت عالي",
+    "model": "At the start of the clip he is in the left half-space. When the ball travels, he steps up too early and they create a chance."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «clip»؟",
+    "options": [
+     "مقطع",
+     "نصف المساحة",
+     "يطلع",
+     "لما الكورة بتتحرك"
+    ],
+    "answer": 0,
+    "why": "clip = مقطع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «نصف المساحة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "clip",
+     "half-space",
+     "steps up",
+     "when the ball travels"
+    ],
+    "answer": 1,
+    "why": "نصف المساحة = half-space"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "At",
+     "of",
+     "he",
+     "is",
+     "in",
+     "the",
+     "the",
+     "the",
+     "clip",
+     "left",
+     "start",
+     "half-space."
+    ],
+    "answer": "At the start of the clip he is in the left half-space.",
+    "ar": "في بداية المقطع هو في نصف المساحة الشمال."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «At the start of the clip he is in the left half-space.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يطلع",
+     "لما الكورة بتتحرك",
+     "في بداية المقطع هو في نصف المساحة الشمال.",
+     "في بداية الفيديو…"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في بداية المقطع هو في نصف المساحة الشمال."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يطلع» — تقول إيه في الملعب؟",
+    "options": [
+     "clip",
+     "half-space",
+     "when the ball travels",
+     "steps up"
+    ],
+    "answer": 3,
+    "why": "يطلع = steps up"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "half-space =؟",
+    "options": [
+     "نصف المساحة",
+     "خط التماس",
+     "المنطقة"
+    ],
+    "answer": 0,
+    "why": "half-space."
+   },
+   {
+    "q": "outcome =؟",
+    "options": [
+     "النتيجة",
+     "البديل",
+     "القرار"
+    ],
+    "answer": 0,
+    "why": "outcome."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "clip",
+     "back": "مقطع"
+    },
+    {
+     "front": "half-space",
+     "back": "نصف المساحة"
+    },
+    {
+     "front": "steps up",
+     "back": "يطلع"
+    },
+    {
+     "front": "when the ball travels",
+     "back": "لما الكورة بتتحرك"
+    },
+    {
+     "front": "outcome",
+     "back": "النتيجة"
+    },
+    {
+     "front": "alternative",
+     "back": "بديل"
+    }
+   ],
+   "prev": [
+    "U5-3-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: at the start, when the ball travels, the outcome.",
+   "bullets": [
+    "البداية · لما الكورة تتحرك · النتيجة"
+   ],
+   "examples": [
+    {
+     "e": "At the start of the clip…",
+     "a": "في بداية المقطع…"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The alternative was to hold.",
+    "a": "البديل كان يحافظ على مكانه."
+   }
+  ]
+ },
+ "U5-3-L04": {
+  "id": "U5-3-L04",
+  "titleEn": "From numbers to coaching decisions",
+  "goal": "تربط الأرقام بقرار تدريبي واضح.",
+  "minutes": 30,
+  "explain": [
+   "الخطوات: رقم · تفسير · قرار · قياس.",
+   "الجمل: We concede from set pieces, so we will add two defensive set-piece sessions.",
+   "الرقم من غير قرار بيبقى معلومة ميتة."
+  ],
+  "words": [
+   {
+    "en": "interpret",
+    "ar": "يفسر",
+    "pron": "إنتَرپريت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "How do you interpret this number?",
+     "a": "بتفسر الرقم ده إزاي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decision",
+    "ar": "قرار",
+    "pron": "ديسيجن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The decision follows the data.",
+     "a": "القرار بيتبع البيانات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "add",
+    "ar": "يضيف",
+    "pron": "آد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We will add two sessions.",
+     "a": "هنضيف حصتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reduce",
+    "ar": "يقلل",
+    "pron": "ريدوس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We will reduce the load.",
+     "a": "هنقلل الحمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "concede",
+    "ar": "يستقبل هدف",
+    "pron": "كونسيد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We concede from corners.",
+     "a": "بنسجل علينا من الركنيات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "measure the effect",
+    "ar": "نقيس الأثر",
+    "pron": "ميجَر ذي إفكت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "We will measure the effect in four weeks.",
+     "a": "هنقيس الأثر في أربع أسابيع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Let's reduce the cost.",
+     "a": "خلينا نقلل التكلفة."
+    },
+    {
+     "e": "We will measure the result.",
+     "a": "هنقيس النتيجة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We concede from set pieces, so we will add two defensive sessions.",
+     "a": "بنسجل علينا من الكرات الثابتة، فهنضيف حصتين دفاع."
+    },
+    {
+     "e": "We will measure the effect in four weeks.",
+     "a": "هنقيس الأثر في أربع أسابيع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب رقم → تفسير → قرار → قياس (4 جمل)",
+    "model": "We conceded five goals from corners in eight matches. I interpret this as poor marking. We will add two defensive set-piece sessions each week. We will measure the effect in four weeks."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح القرار من الرقم",
+    "model": "We conceded five goals from corners, so we will add two set-piece sessions and measure the effect in four weeks."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «interpret»؟",
+    "options": [
+     "يفسر",
+     "قرار",
+     "يضيف",
+     "يقلل"
+    ],
+    "answer": 0,
+    "why": "interpret = يفسر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قرار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "interpret",
+     "decision",
+     "add",
+     "reduce"
+    ],
+    "answer": 1,
+    "why": "قرار = decision"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "so",
+     "we",
+     "set",
+     "add",
+     "two",
+     "from",
+     "will",
+     "concede",
+     "pieces,",
+     "defensive",
+     "sessions."
+    ],
+    "answer": "We concede from set pieces, so we will add two defensive sessions.",
+    "ar": "بنسجل علينا من الكرات الثابتة، فهنضيف حصتين دفاع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We concede from set pieces, so we will add two defensive sessions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يضيف",
+     "يقلل",
+     "بنسجل علينا من الكرات الثابتة، فهنضيف حصتين دفاع.",
+     "خلينا نقلل التكلفة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنسجل علينا من الكرات الثابتة، فهنضيف حصتين دفاع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يضيف» — تقول إيه في الملعب؟",
+    "options": [
+     "interpret",
+     "decision",
+     "reduce",
+     "add"
+    ],
+    "answer": 3,
+    "why": "يضيف = add"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "interpret =؟",
+    "options": [
+     "يفسر",
+     "يضيف",
+     "يقلل"
+    ],
+    "answer": 0,
+    "why": "interpret."
+   },
+   {
+    "q": "concede =؟",
+    "options": [
+     "يستقبل هدف",
+     "يسجل هدف",
+     "يصدد"
+    ],
+    "answer": 0,
+    "why": "concede."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "interpret",
+     "back": "يفسر"
+    },
+    {
+     "front": "decision",
+     "back": "قرار"
+    },
+    {
+     "front": "add",
+     "back": "يضيف"
+    },
+    {
+     "front": "reduce",
+     "back": "يقلل"
+    },
+    {
+     "front": "concede",
+     "back": "يستقبل هدف"
+    },
+    {
+     "front": "measure the effect",
+     "back": "نقيس الأثر"
+    }
+   ],
+   "prev": [
+    "U5-3-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "4 خطوات: number, interpretation, decision, measure.",
+   "bullets": [
+    "رقم · تفسير · قرار · قياس"
+   ],
+   "examples": [
+    {
+     "e": "We will reduce the load.",
+     "a": "هنقلل الحمل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We will measure the effect.",
+    "a": "هنقيس الأثر."
+   }
+  ]
+ },
+ "U5-3-L05": {
+  "id": "U5-3-L05",
+  "titleEn": "Presenting a five-minute analysis",
+  "goal": "تقدم تحليل مباراة في 5 دقايق.",
+  "minutes": 32,
+  "explain": [
+   "الهيكل: النتيجة والسياق (1د) · الأرقام (1د) · 3 لقطات (2د) · القرارات (1د).",
+   "عبارات: Let's look at the first clip. This shows… Therefore we will…",
+   "العرض القوي بيربط الأرقام بالفيديو."
+  ],
+  "words": [
+   {
+    "en": "let's look at",
+    "ar": "خلينا نبص على",
+    "pron": "ليتس لوك آت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Let's look at the first clip.",
+     "a": "خلينا نبص على المقطع الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "this shows",
+    "ar": "ده بيوضح",
+    "pron": "ذيس شوز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "This shows our press is late.",
+     "a": "ده بيوضح إن ضغطنا متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "therefore",
+    "ar": "لذلك",
+    "pron": "ذيرفور",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Therefore we will change the trigger.",
+     "a": "لذلك هنغير المحفز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clip",
+    "ar": "مقطع",
+    "pron": "كليپ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Three clips.",
+     "a": "تلات مقاطع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "summary",
+    "ar": "ملخص",
+    "pron": "سَمَري",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "A short summary first.",
+     "a": "ملخص قصير الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Two recommendations.",
+     "a": "توصيتين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Let's look at the numbers.",
+     "a": "خلينا نبص على الأرقام."
+    },
+    {
+     "e": "This shows the problem.",
+     "a": "ده بيوضح المشكلة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's look at the first clip: this shows our press is late, therefore we will change the trigger.",
+     "a": "خلينا نبص على المقطع الأول: ده بيوضح إن ضغطنا متأخر، لذلك هنغير المحفز."
+    },
+    {
+     "e": "Two recommendations: earlier pressing and better cover.",
+     "a": "توصيتين: ضغط أبدر وتغطية أحسن."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سكريبت عرض 5 دقايق",
+    "model": "Summary: we drew one-one with 58 percent possession. Let's look at the numbers: xG 1.8 and PPDA 7.2. Let's look at the first clip: this shows our press is late. The second clip shows poor cover behind. Therefore we will change the trigger and add cover drills. Two recommendations: earlier pressing and better communication."
+   },
+   {
+    "type": "say",
+    "prompt": "قدم العرض بصوت عالي",
+    "model": "We drew one-one with 58 percent possession. Let's look at the first clip: this shows our press is late. Therefore we will change the trigger."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «let's look at»؟",
+    "options": [
+     "خلينا نبص على",
+     "ده بيوضح",
+     "لذلك",
+     "مقطع"
+    ],
+    "answer": 0,
+    "why": "let's look at = خلينا نبص على"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ده بيوضح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "let's look at",
+     "this shows",
+     "therefore",
+     "clip"
+    ],
+    "answer": 1,
+    "why": "ده بيوضح = this shows"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "at",
+     "is",
+     "we",
+     "the",
+     "our",
+     "the",
+     "look",
+     "this",
+     "will",
+     "Let's",
+     "first",
+     "clip:",
+     "shows",
+     "press",
+     "late,",
+     "change",
+     "trigger.",
+     "therefore"
+    ],
+    "answer": "Let's look at the first clip: this shows our press is late, therefore we will change the trigger.",
+    "ar": "خلينا نبص على المقطع الأول: ده بيوضح إن ضغطنا متأخر، لذلك هنغير المحفز."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's look at the first clip: this shows our press is late, therefore we will change the trigger.» — إيه اللي بيطلبه؟",
+    "options": [
+     "لذلك",
+     "مقطع",
+     "خلينا نبص على المقطع الأول: ده بيوضح إن ضغطنا متأخر، لذلك هنغير المحفز.",
+     "خلينا نبص على الأرقام."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نبص على المقطع الأول: ده بيوضح إن ضغطنا متأخر، لذلك هنغير المحفز."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لذلك» — تقول إيه في الملعب؟",
+    "options": [
+     "let's look at",
+     "this shows",
+     "clip",
+     "therefore"
+    ],
+    "answer": 3,
+    "why": "لذلك = therefore"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«ده بيوضح» =؟",
+    "options": [
+     "This shows",
+     "This stops",
+     "This starts"
+    ],
+    "answer": 0,
+    "why": "This shows."
+   },
+   {
+    "q": "therefore =؟",
+    "options": [
+     "لذلك",
+     "لكن",
+     "أيضًا"
+    ],
+    "answer": 0,
+    "why": "therefore."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "let's look at",
+     "back": "خلينا نبص على"
+    },
+    {
+     "front": "this shows",
+     "back": "ده بيوضح"
+    },
+    {
+     "front": "therefore",
+     "back": "لذلك"
+    },
+    {
+     "front": "clip",
+     "back": "مقطع"
+    },
+    {
+     "front": "summary",
+     "back": "ملخص"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    }
+   ],
+   "prev": [
+    "U5-3-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: summary, this shows, therefore.",
+   "bullets": [
+    "ملخص · بيوضح · لذلك"
+   ],
+   "examples": [
+    {
+     "e": "Let's look at the first clip.",
+     "a": "خلينا نبص على المقطع الأول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Two recommendations.",
+    "a": "توصيتين."
    }
   ]
  }
