@@ -1,4 +1,4 @@
-/* دروس b1 — 20 درسًا مكتوبًا */
+/* دروس b1 — 25 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -5758,6 +5758,1508 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Our plan is to press high.",
     "a": "خطتنا نضغط عالي."
+   }
+  ]
+ },
+ "U4-3-L01": {
+  "id": "U4-3-L01",
+  "titleEn": "Training load",
+  "goal": "تتكلم عن الحمل التدريبي: load, volume, intensity.",
+  "minutes": 26,
+  "explain": [
+   "load = الحمل الكلي · volume = الحجم (كمية الشغل) · intensity = الشدة (قد إيه صعب).",
+   "الجمل: We reduce the volume before a match. The intensity stays high.",
+   "الموازنة بينهم هي مفتاح الإعداد."
+  ],
+  "words": [
+   {
+    "en": "load",
+    "ar": "حمل",
+    "pron": "لود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The training load is high.",
+     "a": "الحمل التدريبي عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "volume",
+    "ar": "حجم",
+    "pron": "ڤوليوم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We reduce the volume.",
+     "a": "بنقلل الحجم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "intensity",
+    "ar": "شدة",
+    "pron": "إنتنسيتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The intensity stays high.",
+     "a": "الشدة بتفضل عالية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session load",
+    "ar": "حمل الحصة",
+    "pron": "سيشن لود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Session load is measured.",
+     "a": "حمل الحصة بيتقاس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recovery day",
+    "ar": "يوم استشفاء",
+    "pron": "ريكَوَري داي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Tomorrow is a recovery day.",
+     "a": "بكرة يوم استشفاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "overload",
+    "ar": "زيادة الحمل",
+    "pron": "أوڤرلود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Progressive overload.",
+     "a": "زيادة تدريجية للحمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "taper",
+    "ar": "تخفيف قبل الماتش",
+    "pron": "تيپَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We taper before the match.",
+     "a": "بنخفف قبل الماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "monitor",
+    "ar": "يراقب",
+    "pron": "مونيتَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We monitor the load weekly.",
+     "a": "بنراقب الحمل أسبوعيًا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My workload is high this week.",
+     "a": "شغلي كتير الأسبوع ده."
+    },
+    {
+     "e": "I need a recovery day.",
+     "a": "محتاج يوم استشفاء."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We reduce the volume but the intensity stays high.",
+     "a": "بنقلل الحجم بس الشدة بتفضل عالية."
+    },
+    {
+     "e": "We monitor the session load every week.",
+     "a": "بنراقب حمل الحصة كل أسبوع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن الحمل",
+    "model": "The training load is high this week. We reduce the volume before the match. The intensity stays high. Tomorrow is a recovery day."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة الحمل",
+    "model": "This week the load is high. We reduce the volume on Thursday and keep the intensity. Friday is a recovery day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «load»؟",
+    "options": [
+     "حمل",
+     "حجم",
+     "شدة",
+     "حمل الحصة"
+    ],
+    "answer": 0,
+    "why": "load = حمل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حجم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "load",
+     "volume",
+     "intensity",
+     "session load"
+    ],
+    "answer": 1,
+    "why": "حجم = volume"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "the",
+     "but",
+     "the",
+     "stays",
+     "high.",
+     "reduce",
+     "volume",
+     "intensity"
+    ],
+    "answer": "We reduce the volume but the intensity stays high.",
+    "ar": "بنقلل الحجم بس الشدة بتفضل عالية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We reduce the volume but the intensity stays high.» — إيه اللي بيطلبه؟",
+    "options": [
+     "شدة",
+     "حمل الحصة",
+     "بنقلل الحجم بس الشدة بتفضل عالية.",
+     "شغلي كتير الأسبوع ده."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنقلل الحجم بس الشدة بتفضل عالية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «شدة» — تقول إيه في الملعب؟",
+    "options": [
+     "load",
+     "volume",
+     "session load",
+     "intensity"
+    ],
+    "answer": 3,
+    "why": "شدة = intensity"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "volume =؟",
+    "options": [
+     "حجم",
+     "شدة",
+     "حمل"
+    ],
+    "answer": 0,
+    "why": "volume = حجم."
+   },
+   {
+    "q": "«تخفيف قبل الماتش» =؟",
+    "options": [
+     "taper",
+     "overload",
+     "monitor"
+    ],
+    "answer": 0,
+    "why": "taper."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "load",
+     "back": "حمل"
+    },
+    {
+     "front": "volume",
+     "back": "حجم"
+    },
+    {
+     "front": "intensity",
+     "back": "شدة"
+    },
+    {
+     "front": "session load",
+     "back": "حمل الحصة"
+    },
+    {
+     "front": "recovery day",
+     "back": "يوم استشفاء"
+    },
+    {
+     "front": "overload",
+     "back": "زيادة الحمل"
+    },
+    {
+     "front": "taper",
+     "back": "تخفيف قبل الماتش"
+    },
+    {
+     "front": "monitor",
+     "back": "يراقب"
+    }
+   ],
+   "prev": [
+    "U4-2-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: load, volume, intensity.",
+   "bullets": [
+    "حمل · حجم · شدة"
+   ],
+   "examples": [
+    {
+     "e": "The load is high.",
+     "a": "الحمل عالي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Tomorrow is a recovery day.",
+    "a": "بكرة يوم استشفاء."
+   }
+  ]
+ },
+ "U4-3-L02": {
+  "id": "U4-3-L02",
+  "titleEn": "RPE and recovery",
+  "goal": "تستخدم مقياس الجهد RPE وتشرح الاستشفاء.",
+  "minutes": 26,
+  "explain": [
+   "RPE = معدل الجهد المتصور من 1 لـ10. اللاعب بيقيّم صعوبة الحصة.",
+   "الجمل: His RPE was eight. He needs more recovery.",
+   "الاستشفاء: sleep, nutrition, mobility, rest day."
+  ],
+  "words": [
+   {
+    "en": "RPE",
+    "ar": "مقياس الجهد",
+    "pron": "آر پي إي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His RPE was eight.",
+     "a": "مقياس جهده كان 8"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rate",
+    "ar": "معدل/يقيّم",
+    "pron": "ريت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Rate the session from one to ten.",
+     "a": "قيّم الحصة من 1 لـ10"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recovery",
+    "ar": "استشفاء",
+    "pron": "ريكَوَري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Recovery takes two days.",
+     "a": "الاستشفاء بياخد يومين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "soreness",
+    "ar": "شد عضلي/ألم",
+    "pron": "سورنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He reported soreness.",
+     "a": "قال إن عنده ألم عضلي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sleep quality",
+    "ar": "جودة النوم",
+    "pron": "سليپ كووليتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sleep quality is important.",
+     "a": "جودة النوم مهمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mobility",
+    "ar": "مرونة/حركة",
+    "pron": "موبيليتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Mobility work after training.",
+     "a": "شغل مرونة بعد التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fatigue",
+    "ar": "إجهاد",
+    "pron": "فاتيج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Fatigue is high.",
+     "a": "الإجهاد عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "readiness",
+    "ar": "الجاهزية",
+    "pron": "ريدينس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Readiness is low today.",
+     "a": "الجاهزية قليلة النهاردة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "How tired are you, from one to ten?",
+     "a": "تعبان قد إيه من 1 لـ10؟"
+    },
+    {
+     "e": "Sleep quality matters.",
+     "a": "جودة النوم مهمة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "His RPE was eight, so he needs more recovery.",
+     "a": "مقياس جهده كان 8، فمحتاج استشفاء أكتر."
+    },
+    {
+     "e": "Readiness is low today, so we reduce the volume.",
+     "a": "الجاهزية قليلة النهاردة، فبنقلل الحجم."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن RPE والاستشفاء",
+    "model": "His RPE was eight. He reported soreness. Sleep quality was poor. Readiness is low today, so we reduce the volume."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح حالة اللاعب للجهاز",
+    "model": "His RPE was eight and he reported soreness. His readiness is low, so he needs a recovery day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «RPE»؟",
+    "options": [
+     "مقياس الجهد",
+     "معدل/يقيّم",
+     "استشفاء",
+     "شد عضلي/ألم"
+    ],
+    "answer": 0,
+    "why": "RPE = مقياس الجهد"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «معدل/يقيّم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "RPE",
+     "rate",
+     "recovery",
+     "soreness"
+    ],
+    "answer": 1,
+    "why": "معدل/يقيّم = rate"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "so",
+     "he",
+     "His",
+     "RPE",
+     "was",
+     "more",
+     "needs",
+     "eight,",
+     "recovery."
+    ],
+    "answer": "His RPE was eight, so he needs more recovery.",
+    "ar": "مقياس جهده كان 8، فمحتاج استشفاء أكتر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «His RPE was eight, so he needs more recovery.» — إيه اللي بيطلبه؟",
+    "options": [
+     "استشفاء",
+     "شد عضلي/ألم",
+     "مقياس جهده كان 8، فمحتاج استشفاء أكتر.",
+     "تعبان قد إيه من 1 لـ10؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مقياس جهده كان 8، فمحتاج استشفاء أكتر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «استشفاء» — تقول إيه في الملعب؟",
+    "options": [
+     "RPE",
+     "rate",
+     "soreness",
+     "recovery"
+    ],
+    "answer": 3,
+    "why": "استشفاء = recovery"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "RPE =؟",
+    "options": [
+     "مقياس الجهد",
+     "نوع تمرين",
+     "إصابة"
+    ],
+    "answer": 0,
+    "why": "RPE."
+   },
+   {
+    "q": "fatigue =؟",
+    "options": [
+     "إجهاد",
+     "نشاط",
+     "قوة"
+    ],
+    "answer": 0,
+    "why": "fatigue."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "RPE",
+     "back": "مقياس الجهد"
+    },
+    {
+     "front": "rate",
+     "back": "معدل/يقيّم"
+    },
+    {
+     "front": "recovery",
+     "back": "استشفاء"
+    },
+    {
+     "front": "soreness",
+     "back": "شد عضلي/ألم"
+    },
+    {
+     "front": "sleep quality",
+     "back": "جودة النوم"
+    },
+    {
+     "front": "mobility",
+     "back": "مرونة/حركة"
+    },
+    {
+     "front": "fatigue",
+     "back": "إجهاد"
+    },
+    {
+     "front": "readiness",
+     "back": "الجاهزية"
+    }
+   ],
+   "prev": [
+    "U4-3-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: RPE, recovery, fatigue.",
+   "bullets": [
+    "جهد · استشفاء · إجهاد"
+   ],
+   "examples": [
+    {
+     "e": "His RPE was eight.",
+     "a": "مقياس جهده كان 8."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Readiness is low today.",
+    "a": "الجاهزية قليلة النهاردة."
+   }
+  ]
+ },
+ "U4-3-L03": {
+  "id": "U4-3-L03",
+  "titleEn": "Nutrition basics",
+  "goal": "تشرح أساسيات التغذية والترطيب للاعبين.",
+  "minutes": 26,
+  "explain": [
+   "macros = protein, carbohydrates, fats · hydration = شرب المياه.",
+   "الجمل: Players need protein after training. Hydration before, during and after.",
+   "التغذية جزء من الإعداد."
+  ],
+  "words": [
+   {
+    "en": "nutrition",
+    "ar": "تغذية",
+    "pron": "نيوتريشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Nutrition is part of training.",
+     "a": "التغذية جزء من التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "protein",
+    "ar": "بروتين",
+    "pron": "پروتين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Protein after training.",
+     "a": "بروتين بعد التدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "carbohydrates",
+    "ar": "كربوهيدرات",
+    "pron": "كاربوهيدريتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Carbohydrates before a match.",
+     "a": "كربوهيدرات قبل الماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fats",
+    "ar": "دهون",
+    "pron": "فاتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Healthy fats.",
+     "a": "دهون صحية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hydration",
+    "ar": "ترطيب",
+    "pron": "هايدريشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Hydration is essential.",
+     "a": "الترطيب أساسي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "meal",
+    "ar": "وجبة",
+    "pron": "ميل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three meals a day.",
+     "a": "تلات وجبات في اليوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "supplement",
+    "ar": "مكمل",
+    "pron": "سَپلمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "No supplements without advice.",
+     "a": "مفيش مكملات من غير استشارة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "balanced diet",
+    "ar": "نظام غذائي متوازن",
+    "pron": "بالانست دايت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A balanced diet.",
+     "a": "نظام غذائي متوازن"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Drink more water.",
+     "a": "اشرب مياه أكتر."
+    },
+    {
+     "e": "I eat three meals a day.",
+     "a": "بأكل تلات وجبات في اليوم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Players need protein after training and carbohydrates before a match.",
+     "a": "اللاعيبة محتاجين بروتين بعد التدريب وكربوهيدرات قبل الماتش."
+    },
+    {
+     "e": "Hydration is essential in hot weather.",
+     "a": "الترطيب أساسي في الجو الحار."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل نصايح تغذية",
+    "model": "Players need protein after training. Carbohydrates before a match. Hydration before, during and after. No supplements without advice."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح نصايح التغذية للفريق",
+    "model": "Eat carbohydrates before the match and protein after training. Drink water before, during and after."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «nutrition»؟",
+    "options": [
+     "تغذية",
+     "بروتين",
+     "كربوهيدرات",
+     "دهون"
+    ],
+    "answer": 0,
+    "why": "nutrition = تغذية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بروتين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "nutrition",
+     "protein",
+     "carbohydrates",
+     "fats"
+    ],
+    "answer": 1,
+    "why": "بروتين = protein"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "and",
+     "need",
+     "after",
+     "before",
+     "match.",
+     "Players",
+     "protein",
+     "training",
+     "carbohydrates"
+    ],
+    "answer": "Players need protein after training and carbohydrates before a match.",
+    "ar": "اللاعيبة محتاجين بروتين بعد التدريب وكربوهيدرات قبل الماتش."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Players need protein after training and carbohydrates before a match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كربوهيدرات",
+     "دهون",
+     "اللاعيبة محتاجين بروتين بعد التدريب وكربوهيدرات قبل الماتش.",
+     "اشرب مياه أكتر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اللاعيبة محتاجين بروتين بعد التدريب وكربوهيدرات قبل الماتش."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كربوهيدرات» — تقول إيه في الملعب؟",
+    "options": [
+     "nutrition",
+     "protein",
+     "fats",
+     "carbohydrates"
+    ],
+    "answer": 3,
+    "why": "كربوهيدرات = carbohydrates"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "hydration =؟",
+    "options": [
+     "ترطيب",
+     "تغذية",
+     "راحة"
+    ],
+    "answer": 0,
+    "why": "hydration."
+   },
+   {
+    "q": "«نظام غذائي متوازن» =؟",
+    "options": [
+     "a balanced diet",
+     "a big meal",
+     "a fast diet"
+    ],
+    "answer": 0,
+    "why": "balanced diet."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "nutrition",
+     "back": "تغذية"
+    },
+    {
+     "front": "protein",
+     "back": "بروتين"
+    },
+    {
+     "front": "carbohydrates",
+     "back": "كربوهيدرات"
+    },
+    {
+     "front": "fats",
+     "back": "دهون"
+    },
+    {
+     "front": "hydration",
+     "back": "ترطيب"
+    },
+    {
+     "front": "meal",
+     "back": "وجبة"
+    },
+    {
+     "front": "supplement",
+     "back": "مكمل"
+    },
+    {
+     "front": "balanced diet",
+     "back": "نظام غذائي متوازن"
+    }
+   ],
+   "prev": [
+    "U4-3-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: protein, carbs, hydration.",
+   "bullets": [
+    "بروتين · كربوهيدرات · ترطيب"
+   ],
+   "examples": [
+    {
+     "e": "Drink more water.",
+     "a": "اشرب مياه أكتر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A balanced diet.",
+    "a": "نظام غذائي متوازن."
+   }
+  ]
+ },
+ "U4-3-L04": {
+  "id": "U4-3-L04",
+  "titleEn": "Injury prevention",
+  "goal": "تشرح الوقاية من الإصابات: screening, warm-up.",
+  "minutes": 26,
+  "explain": [
+   "الوقاية: screening (فحص) · warm-up · load management · strength work · recovery.",
+   "الجمل: We screen players every month. The warm-up includes mobility and activation.",
+   "الوقاية أرخص من العلاج."
+  ],
+  "words": [
+   {
+    "en": "injury prevention",
+    "ar": "الوقاية من الإصابات",
+    "pron": "إنجَري پريڤنشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Injury prevention is a priority.",
+     "a": "الوقاية من الإصابات أولوية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "screening",
+    "ar": "فحص",
+    "pron": "سكرينينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We screen players every month.",
+     "a": "بنفحص اللاعيبة كل شهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "warm-up",
+    "ar": "تسخين",
+    "pron": "وورم أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The warm-up includes activation.",
+     "a": "التسخين بيشمل تنشيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "activation",
+    "ar": "تنشيط",
+    "pron": "أكتيڤيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Activation exercises.",
+     "a": "تمارين تنشيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "load management",
+    "ar": "إدارة الحمل",
+    "pron": "لود مانجمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Load management prevents injuries.",
+     "a": "إدارة الحمل بتمنع الإصابات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength work",
+    "ar": "شغل قوة",
+    "pron": "سترينث ويرك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Strength work twice a week.",
+     "a": "شغل قوة مرتين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "risk",
+    "ar": "خطر",
+    "pron": "ريسك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "High risk of injury.",
+     "a": "خطر إصابة عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prevent",
+    "ar": "يمنع",
+    "pron": "پريڤنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We prevent injuries with screening.",
+     "a": "بنمنع الإصابات بالفحص"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Warm up before you run.",
+     "a": "سخّن قبل ما تجري."
+    },
+    {
+     "e": "Prevention is better.",
+     "a": "الوقاية أحسن."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The warm-up includes mobility and activation to prevent injuries.",
+     "a": "التسخين بيشمل مرونة وتنشيط عشان نمنع الإصابات."
+    },
+    {
+     "e": "Load management reduces the risk.",
+     "a": "إدارة الحمل بتقلل الخطر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن الوقاية",
+    "model": "We screen players every month. The warm-up includes mobility and activation. Load management prevents injuries. Strength work twice a week reduces the risk."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة الوقاية",
+    "model": "We screen players every month and the warm-up includes activation. Load management prevents injuries."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «injury prevention»؟",
+    "options": [
+     "الوقاية من الإصابات",
+     "فحص",
+     "تسخين",
+     "تنشيط"
+    ],
+    "answer": 0,
+    "why": "injury prevention = الوقاية من الإصابات"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «فحص» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "injury prevention",
+     "screening",
+     "warm-up",
+     "activation"
+    ],
+    "answer": 1,
+    "why": "فحص = screening"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "to",
+     "The",
+     "and",
+     "warm-up",
+     "prevent",
+     "includes",
+     "mobility",
+     "injuries.",
+     "activation"
+    ],
+    "answer": "The warm-up includes mobility and activation to prevent injuries.",
+    "ar": "التسخين بيشمل مرونة وتنشيط عشان نمنع الإصابات."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The warm-up includes mobility and activation to prevent injuries.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تسخين",
+     "تنشيط",
+     "التسخين بيشمل مرونة وتنشيط عشان نمنع الإصابات.",
+     "سخّن قبل ما تجري."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التسخين بيشمل مرونة وتنشيط عشان نمنع الإصابات."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تسخين» — تقول إيه في الملعب؟",
+    "options": [
+     "injury prevention",
+     "screening",
+     "activation",
+     "warm-up"
+    ],
+    "answer": 3,
+    "why": "تسخين = warm-up"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "screening =؟",
+    "options": [
+     "فحص",
+     "تسخين",
+     "علاج"
+    ],
+    "answer": 0,
+    "why": "screening."
+   },
+   {
+    "q": "prevent =؟",
+    "options": [
+     "يمنع",
+     "يزيد",
+     "يعالج"
+    ],
+    "answer": 0,
+    "why": "prevent."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "injury prevention",
+     "back": "الوقاية من الإصابات"
+    },
+    {
+     "front": "screening",
+     "back": "فحص"
+    },
+    {
+     "front": "warm-up",
+     "back": "تسخين"
+    },
+    {
+     "front": "activation",
+     "back": "تنشيط"
+    },
+    {
+     "front": "load management",
+     "back": "إدارة الحمل"
+    },
+    {
+     "front": "strength work",
+     "back": "شغل قوة"
+    },
+    {
+     "front": "risk",
+     "back": "خطر"
+    },
+    {
+     "front": "prevent",
+     "back": "يمنع"
+    }
+   ],
+   "prev": [
+    "U4-3-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: warm-up, screening, risk.",
+   "bullets": [
+    "تسخين · فحص · خطر"
+   ],
+   "examples": [
+    {
+     "e": "The warm-up is important.",
+     "a": "التسخين مهم."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Load management prevents injuries.",
+    "a": "إدارة الحمل بتمنع الإصابات."
+   }
+  ]
+ },
+ "U4-3-L05": {
+  "id": "U4-3-L05",
+  "titleEn": "Explaining a weekly physical plan",
+  "goal": "تشرح برنامج أسبوع بدني كامل.",
+  "minutes": 28,
+  "explain": [
+   "الخطة: Monday high · Tuesday medium · Wednesday recovery · Thursday high · Friday low · Saturday match · Sunday rest.",
+   "الجمل: Monday is the highest load. Friday is low intensity.",
+   "الترتيب بيحمي اللاعب من الإجهاد."
+  ],
+  "words": [
+   {
+    "en": "weekly plan",
+    "ar": "خطة أسبوعية",
+    "pron": "ويكلي پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A weekly physical plan.",
+     "a": "خطة بدنية أسبوعية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "high load",
+    "ar": "حمل عالي",
+    "pron": "هاي لود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Monday is high load.",
+     "a": "الاتنين حمل عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "medium",
+    "ar": "متوسط",
+    "pron": "ميديَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Tuesday is medium.",
+     "a": "التلات متوسط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "low intensity",
+    "ar": "شدة قليلة",
+    "pron": "لو إنتنسيتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Friday is low intensity.",
+     "a": "الجمعة شدة قليلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rest day",
+    "ar": "يوم راحة",
+    "pron": "ريست داي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sunday is a rest day.",
+     "a": "الحد يوم راحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "match day",
+    "ar": "يوم الماتش",
+    "pron": "ماتش داي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Saturday is match day.",
+     "a": "السبت يوم الماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "schedule",
+    "ar": "جدول",
+    "pron": "سكيدجول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Here is the schedule.",
+     "a": "ده الجدول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan for",
+    "ar": "خطة لـ",
+    "pron": "پلان فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The plan for next week.",
+     "a": "خطة الأسبوع الجاي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My week is busy.",
+     "a": "أسبوعي مشغول."
+    },
+    {
+     "e": "Sunday is my rest day.",
+     "a": "الحد يوم راحتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Monday is the highest load and Friday is low intensity.",
+     "a": "الاتنين أعلى حمل والجمعة شدة قليلة."
+    },
+    {
+     "e": "Wednesday is recovery and Sunday is a rest day.",
+     "a": "الأربع استشفاء والحد يوم راحة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة أسبوع بدني 7 أيام",
+    "model": "Monday: high load. Tuesday: medium. Wednesday: recovery. Thursday: high load. Friday: low intensity. Saturday: match day. Sunday: rest day."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة للفريق",
+    "model": "Monday is the highest load. Wednesday is recovery. Friday is low intensity because Saturday is match day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «weekly plan»؟",
+    "options": [
+     "خطة أسبوعية",
+     "حمل عالي",
+     "متوسط",
+     "شدة قليلة"
+    ],
+    "answer": 0,
+    "why": "weekly plan = خطة أسبوعية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حمل عالي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "weekly plan",
+     "high load",
+     "medium",
+     "low intensity"
+    ],
+    "answer": 1,
+    "why": "حمل عالي = high load"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "is",
+     "the",
+     "and",
+     "low",
+     "load",
+     "Monday",
+     "Friday",
+     "highest",
+     "intensity."
+    ],
+    "answer": "Monday is the highest load and Friday is low intensity.",
+    "ar": "الاتنين أعلى حمل والجمعة شدة قليلة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Monday is the highest load and Friday is low intensity.» — إيه اللي بيطلبه؟",
+    "options": [
+     "متوسط",
+     "شدة قليلة",
+     "الاتنين أعلى حمل والجمعة شدة قليلة.",
+     "أسبوعي مشغول."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الاتنين أعلى حمل والجمعة شدة قليلة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «متوسط» — تقول إيه في الملعب؟",
+    "options": [
+     "weekly plan",
+     "high load",
+     "low intensity",
+     "medium"
+    ],
+    "answer": 3,
+    "why": "متوسط = medium"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«يوم راحة» =؟",
+    "options": [
+     "rest day",
+     "match day",
+     "high load"
+    ],
+    "answer": 0,
+    "why": "rest day."
+   },
+   {
+    "q": "medium =؟",
+    "options": [
+     "متوسط",
+     "عالي",
+     "قليل"
+    ],
+    "answer": 0,
+    "why": "medium."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "weekly plan",
+     "back": "خطة أسبوعية"
+    },
+    {
+     "front": "high load",
+     "back": "حمل عالي"
+    },
+    {
+     "front": "medium",
+     "back": "متوسط"
+    },
+    {
+     "front": "low intensity",
+     "back": "شدة قليلة"
+    },
+    {
+     "front": "rest day",
+     "back": "يوم راحة"
+    },
+    {
+     "front": "match day",
+     "back": "يوم الماتش"
+    },
+    {
+     "front": "schedule",
+     "back": "جدول"
+    },
+    {
+     "front": "plan for",
+     "back": "خطة لـ"
+    }
+   ],
+   "prev": [
+    "U4-3-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أيام: high, recovery, rest.",
+   "bullets": [
+    "عالي · استشفاء · راحة"
+   ],
+   "examples": [
+    {
+     "e": "Sunday is a rest day.",
+     "a": "الحد يوم راحة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Here is the schedule.",
+    "a": "ده الجدول."
    }
   ]
  }
