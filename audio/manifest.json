@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T10:51:49.700Z",
+ "generated_at": "2026-12-28T10:56:58.916Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -2365,7 +2365,7 @@
    "tier": 2,
    "text": "Today is Sunday.",
    "file": "audio/coach/595db5828306.mp3",
-   "n": 3,
+   "n": 2,
    "where": "U0-2-L01"
   },
   {
@@ -12112,7 +12112,7 @@
    "tier": 2,
    "text": "Mark the number 9.",
    "file": "audio/coach/37a4d0b70349.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U1-2-L01"
   },
   {
@@ -12220,7 +12220,7 @@
    "tier": 2,
    "text": "Two touches max.",
    "file": "audio/coach/968eadf45d4f.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U1-2-L01"
   },
   {
@@ -48544,7 +48544,7 @@
    "tier": 2,
    "text": "An annual subscription.",
    "file": "audio/coach/65b0e3282ab8.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-3-L06"
   },
   {
@@ -49786,7 +49786,7 @@
    "tier": 2,
    "text": "No later than seven days before.",
    "file": "audio/coach/2614738ada52.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-4-L05"
   },
   {
@@ -53143,7 +53143,7 @@
    "tier": 2,
    "text": "Little did we know the line was broken.",
    "file": "audio/coach/5f122dab8721.mp3",
-   "n": 2,
+   "n": 1,
    "where": "U5-7-L02"
   },
   {
