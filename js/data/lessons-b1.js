@@ -1,4 +1,4 @@
-/* دروس b1 — 10 درسًا مكتوبًا */
+/* دروس b1 — 15 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -2816,6 +2816,1521 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Therefore, we changed the shape.",
     "a": "لذلك غيرنا الشكل."
+   }
+  ]
+ },
+ "U4-2-L01": {
+  "id": "U4-2-L01",
+  "titleEn": "Build-up play",
+  "goal": "تشرح بناء الهجمة من الخلف بلغة تكتيكية.",
+  "minutes": 26,
+  "explain": [
+   "build-up = أول خطوة في الهجمة من الحارس أو الدفاع.",
+   "مصطلحات: goalkeeper in possession, split centre-backs, pivot, third man run, line-breaking pass.",
+   "الجمل: We build up with a back three. The pivot drops between the lines."
+  ],
+  "words": [
+   {
+    "en": "build-up",
+    "ar": "بناء الهجمة",
+    "pron": "بيلد أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We work on build-up.",
+     "a": "بنشتغل على بناء الهجمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "split centre-backs",
+    "ar": "قلبي دفاع متفرقين",
+    "pron": "سپليت سنتر باكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Split the centre-backs wide.",
+     "a": "فرّق قلبي الدفاع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pivot",
+    "ar": "محور",
+    "pron": "پيڤوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The pivot drops deep.",
+     "a": "المحور بينزل لورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "third man run",
+    "ar": "تحرك اللاعب التالت",
+    "pron": "ثِرد مان رَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A third man run breaks the line.",
+     "a": "تحرك اللاعب التالت بيكسر الخط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "line-breaking pass",
+    "ar": "تمريرة كاسرة للخط",
+    "pron": "لاين بريكينج پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He plays a line-breaking pass.",
+     "a": "بيلعب تمريرة كاسرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress the ball",
+    "ar": "تقدّم الكورة",
+    "pron": "پروجريس ذا بول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We progress the ball through the pivot.",
+     "a": "بنقدم الكورة عن طريق المحور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "outlet",
+    "ar": "مخرج للكورة",
+    "pron": "آوتلت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The winger is an outlet.",
+     "a": "الجناح مخرج للكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "press-resistant",
+    "ar": "مقاوم للضغط",
+    "pron": "پريس ريزيستنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He is press-resistant.",
+     "a": "هو مقاوم للضغط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "We build step by step.",
+     "a": "بنبني خطوة بخطوة."
+    },
+    {
+     "e": "Find an outlet.",
+     "a": "لاقي مخرج."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We build up with a back three and the pivot drops between the lines.",
+     "a": "بنبني بهدف بثلاثة في الخلف والمحور بينزل بين الخطوط."
+    },
+    {
+     "e": "If they press, we play a line-breaking pass to the winger.",
+     "a": "لو ضغطوا، بنلعب تمريرة كاسرة للجناح."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن بناء الهجمة",
+    "model": "We build up with a back three. The centre-backs split wide. The pivot drops between the lines. We progress the ball through the pivot. If they press, we play a line-breaking pass."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة البناء في 45 ثانية",
+    "model": "We build up with a back three. The pivot drops and we progress the ball. When they press, we use the winger as an outlet."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «build-up»؟",
+    "options": [
+     "بناء الهجمة",
+     "قلبي دفاع متفرقين",
+     "محور",
+     "تحرك اللاعب التالت"
+    ],
+    "answer": 0,
+    "why": "build-up = بناء الهجمة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قلبي دفاع متفرقين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "build-up",
+     "split centre-backs",
+     "pivot",
+     "third man run"
+    ],
+    "answer": 1,
+    "why": "قلبي دفاع متفرقين = split centre-backs"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "We",
+     "up",
+     "and",
+     "the",
+     "the",
+     "with",
+     "back",
+     "build",
+     "three",
+     "pivot",
+     "drops",
+     "lines.",
+     "between"
+    ],
+    "answer": "We build up with a back three and the pivot drops between the lines.",
+    "ar": "بنبني بهدف بثلاثة في الخلف والمحور بينزل بين الخطوط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We build up with a back three and the pivot drops between the lines.» — إيه اللي بيطلبه؟",
+    "options": [
+     "محور",
+     "تحرك اللاعب التالت",
+     "بنبني بهدف بثلاثة في الخلف والمحور بينزل بين الخطوط.",
+     "بنبني خطوة بخطوة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنبني بهدف بثلاثة في الخلف والمحور بينزل بين الخطوط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «محور» — تقول إيه في الملعب؟",
+    "options": [
+     "build-up",
+     "split centre-backs",
+     "third man run",
+     "pivot"
+    ],
+    "answer": 3,
+    "why": "محور = pivot"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "pivot =؟",
+    "options": [
+     "محور",
+     "جناح",
+     "حارس"
+    ],
+    "answer": 0,
+    "why": "pivot = محور."
+   },
+   {
+    "q": "«تمريرة كاسرة للخط» =؟",
+    "options": [
+     "line-breaking pass",
+     "long ball",
+     "back pass"
+    ],
+    "answer": 0,
+    "why": "line-breaking pass."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "build-up",
+     "back": "بناء الهجمة"
+    },
+    {
+     "front": "split centre-backs",
+     "back": "قلبي دفاع متفرقين"
+    },
+    {
+     "front": "pivot",
+     "back": "محور"
+    },
+    {
+     "front": "third man run",
+     "back": "تحرك اللاعب التالت"
+    },
+    {
+     "front": "line-breaking pass",
+     "back": "تمريرة كاسرة للخط"
+    },
+    {
+     "front": "progress the ball",
+     "back": "تقدّم الكورة"
+    },
+    {
+     "front": "outlet",
+     "back": "مخرج للكورة"
+    },
+    {
+     "front": "press-resistant",
+     "back": "مقاوم للضغط"
+    }
+   ],
+   "prev": [
+    "U4-1-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: build-up, pivot, outlet.",
+   "bullets": [
+    "بناء · محور · مخرج"
+   ],
+   "examples": [
+    {
+     "e": "We work on build-up.",
+     "a": "بنشتغل على بناء الهجمة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He is press-resistant.",
+    "a": "هو مقاوم للضغط."
+   }
+  ]
+ },
+ "U4-2-L02": {
+  "id": "U4-2-L02",
+  "titleEn": "High pressing zones",
+  "goal": "تحدد مناطق الضغط العالي وتشرحها.",
+  "minutes": 26,
+  "explain": [
+   "مناطق الضغط: first line (المهاجمين) · second line (الوسط) · third line (الدفاع).",
+   "الجمل: We press in the first line. The trigger is a pass to the full-back.",
+   "الضغط العالي محتاج تزامن."
+  ],
+  "words": [
+   {
+    "en": "first line",
+    "ar": "الخط الأول",
+    "pron": "فيرست لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We press in the first line.",
+     "a": "بنضغط في الخط الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "second line",
+    "ar": "الخط التاني",
+    "pron": "سيكند لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The second line steps up.",
+     "a": "الخط التاني بيطلع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trigger",
+    "ar": "محفّز",
+    "pron": "تريجَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The trigger is a back pass.",
+     "a": "المحفز تمريرة لورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "trap",
+    "ar": "فخ",
+    "pron": "تراپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We set a trap on the touchline.",
+     "a": "بنعمل فخ على خط التماس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "touchline",
+    "ar": "خط التماس",
+    "pron": "تاتشلاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Trap them on the touchline.",
+     "a": "احصرهم على خط التماس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "jump",
+    "ar": "يقفز (يطلع بسرعة)",
+    "pron": "جَمپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The winger jumps to press.",
+     "a": "الجناح بيطلع يضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cover behind",
+    "ar": "تغطية ورا",
+    "pron": "كَوَر بيهاند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We cover behind the press.",
+     "a": "بنغطي ورا الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "screen",
+    "ar": "يقطع/يستر",
+    "pron": "سكرين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Screen the pass into midfield.",
+     "a": "اقطع التمريرة للوسط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Set a trap.",
+     "a": "اعمل فخ."
+    },
+    {
+     "e": "Cover behind.",
+     "a": "غطي ورا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We press in the first line and trap them on the touchline.",
+     "a": "بنضغط في الخط الأول ونحصرهم على خط التماس."
+    },
+    {
+     "e": "The trigger is a pass to the full-back; then the winger jumps.",
+     "a": "المحفز تمريرة للظهير؛ بعدها الجناح بيطلع يضغط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن الضغط العالي",
+    "model": "We press in the first line. The trigger is a pass to the full-back. We trap them on the touchline. The midfield screens the pass into the middle."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة الضغط",
+    "model": "We press in the first line. When they pass to the full-back, the winger jumps and we trap them on the touchline."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «first line»؟",
+    "options": [
+     "الخط الأول",
+     "الخط التاني",
+     "محفّز",
+     "فخ"
+    ],
+    "answer": 0,
+    "why": "first line = الخط الأول"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الخط التاني» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "first line",
+     "second line",
+     "trigger",
+     "trap"
+    ],
+    "answer": 1,
+    "why": "الخط التاني = second line"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "in",
+     "on",
+     "the",
+     "and",
+     "the",
+     "line",
+     "trap",
+     "them",
+     "press",
+     "first",
+     "touchline."
+    ],
+    "answer": "We press in the first line and trap them on the touchline.",
+    "ar": "بنضغط في الخط الأول ونحصرهم على خط التماس."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We press in the first line and trap them on the touchline.» — إيه اللي بيطلبه؟",
+    "options": [
+     "محفّز",
+     "فخ",
+     "بنضغط في الخط الأول ونحصرهم على خط التماس.",
+     "اعمل فخ."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنضغط في الخط الأول ونحصرهم على خط التماس."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «محفّز» — تقول إيه في الملعب؟",
+    "options": [
+     "first line",
+     "second line",
+     "trap",
+     "trigger"
+    ],
+    "answer": 3,
+    "why": "محفّز = trigger"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "trigger =؟",
+    "options": [
+     "محفّز",
+     "فخ",
+     "خط"
+    ],
+    "answer": 0,
+    "why": "trigger."
+   },
+   {
+    "q": "«خط التماس» =؟",
+    "options": [
+     "touchline",
+     "first line",
+     "goal line"
+    ],
+    "answer": 0,
+    "why": "touchline."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "first line",
+     "back": "الخط الأول"
+    },
+    {
+     "front": "second line",
+     "back": "الخط التاني"
+    },
+    {
+     "front": "trigger",
+     "back": "محفّز"
+    },
+    {
+     "front": "trap",
+     "back": "فخ"
+    },
+    {
+     "front": "touchline",
+     "back": "خط التماس"
+    },
+    {
+     "front": "jump",
+     "back": "يقفز (يطلع بسرعة)"
+    },
+    {
+     "front": "cover behind",
+     "back": "تغطية ورا"
+    },
+    {
+     "front": "screen",
+     "back": "يقطع/يستر"
+    }
+   ],
+   "prev": [
+    "U4-2-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: first line, trigger, trap.",
+   "bullets": [
+    "خط أول · محفز · فخ"
+   ],
+   "examples": [
+    {
+     "e": "We press in the first line.",
+     "a": "بنضغط في الخط الأول."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We cover behind the press.",
+    "a": "بنغطي ورا الضغط."
+   }
+  ]
+ },
+ "U4-2-L03": {
+  "id": "U4-2-L03",
+  "titleEn": "Abstract tactical nouns",
+  "goal": "تستخدم الأسماء المجردة: pressing, coverage, compactness.",
+  "minutes": 26,
+  "explain": [
+   "في التحليل بنحوّل الأفعال لأسماء: press → pressing · cover → coverage · compact → compactness.",
+   "الجمل: Our pressing was excellent. Their coverage was poor.",
+   "الأسماء دي بتخلي كلامك أكاديمي ومحترف."
+  ],
+  "words": [
+   {
+    "en": "pressing",
+    "ar": "الضغط",
+    "pron": "پريسينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Our pressing was excellent.",
+     "a": "ضغطنا كان ممتاز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "coverage",
+    "ar": "التغطية",
+    "pron": "كَوَريج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Their coverage was poor.",
+     "a": "تغطيتهم كانت ضعيفة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "compactness",
+    "ar": "التقارب",
+    "pron": "كومپاكتمس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Compactness wins second balls.",
+     "a": "التقارب بيكسب الكور التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "intensity",
+    "ar": "الشدة",
+    "pron": "إنتنسيتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The intensity dropped.",
+     "a": "الشدة نزلت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "organisation",
+    "ar": "التنظيم",
+    "pron": "أورجنايزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Defensive organisation was good.",
+     "a": "التنظيم الدفاعي كان كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "transition",
+    "ar": "التحول",
+    "pron": "ترانزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Transition speed is key.",
+     "a": "سرعة التحول مهمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decision-making",
+    "ar": "اتخاذ القرار",
+    "pron": "ديسيجن ميكينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Decision-making under pressure.",
+     "a": "اتخاذ القرار تحت الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "effectiveness",
+    "ar": "الفاعلية",
+    "pron": "إفكتيڤنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The effectiveness of the press.",
+     "a": "فاعلية الضغط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "من الفعل للاسم",
+   "body": "press→pressing · cover→coverage · compact→compactness · organise→organisation · effective→effectiveness.",
+   "examples": [
+    {
+     "e": "Our pressing created chances.",
+     "a": "ضغطنا عمل فرص."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Organisation is important.",
+     "a": "التنظيم مهم."
+    },
+    {
+     "e": "The intensity of the work.",
+     "a": "شدة الشغل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Our pressing was good, but our coverage behind it was poor.",
+     "a": "ضغطنا كان كويس، بس تغطيتنا وراه كانت ضعيفة."
+    },
+    {
+     "e": "Compactness and intensity decide second balls.",
+     "a": "التقارب والشدة بيحددوا الكور التانية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 أسماء مجردة بجمل",
+    "model": "Our pressing was excellent. Their coverage was poor. Compactness wins second balls. The intensity dropped in the second half. Defensive organisation was good."
+   },
+   {
+    "type": "say",
+    "prompt": "حلل بالأسماء المجردة",
+    "model": "Our pressing was good, but our coverage was poor. The intensity dropped after sixty minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «pressing»؟",
+    "options": [
+     "الضغط",
+     "التغطية",
+     "التقارب",
+     "الشدة"
+    ],
+    "answer": 0,
+    "why": "pressing = الضغط"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «التغطية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "pressing",
+     "coverage",
+     "compactness",
+     "intensity"
+    ],
+    "answer": 1,
+    "why": "التغطية = coverage"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "it",
+     "Our",
+     "was",
+     "but",
+     "our",
+     "was",
+     "good,",
+     "poor.",
+     "behind",
+     "pressing",
+     "coverage"
+    ],
+    "answer": "Our pressing was good, but our coverage behind it was poor.",
+    "ar": "ضغطنا كان كويس، بس تغطيتنا وراه كانت ضعيفة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Our pressing was good, but our coverage behind it was poor.» — إيه اللي بيطلبه؟",
+    "options": [
+     "التقارب",
+     "الشدة",
+     "ضغطنا كان كويس، بس تغطيتنا وراه كانت ضعيفة.",
+     "التنظيم مهم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ضغطنا كان كويس، بس تغطيتنا وراه كانت ضعيفة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «التقارب» — تقول إيه في الملعب؟",
+    "options": [
+     "pressing",
+     "coverage",
+     "intensity",
+     "compactness"
+    ],
+    "answer": 3,
+    "why": "التقارب = compactness"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "compactness =؟",
+    "options": [
+     "التقارب",
+     "التغطية",
+     "الشدة"
+    ],
+    "answer": 0,
+    "why": "compactness."
+   },
+   {
+    "q": "اسم coverage من الفعل؟",
+    "options": [
+     "cover",
+     "covering",
+     "covered"
+    ],
+    "answer": 0,
+    "why": "coverage من cover."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "pressing",
+     "back": "الضغط"
+    },
+    {
+     "front": "coverage",
+     "back": "التغطية"
+    },
+    {
+     "front": "compactness",
+     "back": "التقارب"
+    },
+    {
+     "front": "intensity",
+     "back": "الشدة"
+    },
+    {
+     "front": "organisation",
+     "back": "التنظيم"
+    },
+    {
+     "front": "transition",
+     "back": "التحول"
+    },
+    {
+     "front": "decision-making",
+     "back": "اتخاذ القرار"
+    },
+    {
+     "front": "effectiveness",
+     "back": "الفاعلية"
+    }
+   ],
+   "prev": [
+    "U4-2-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أسماء: pressing, coverage, intensity.",
+   "bullets": [
+    "ضغط · تغطية · شدة"
+   ],
+   "examples": [
+    {
+     "e": "Our pressing was excellent.",
+     "a": "ضغطنا كان ممتاز."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Decision-making under pressure.",
+    "a": "اتخاذ القرار تحت الضغط."
+   }
+  ]
+ },
+ "U4-2-L04": {
+  "id": "U4-2-L04",
+  "titleEn": "Explaining a principle in eight sentences",
+  "goal": "تشرح مبدأ تكتيكي كامل في 8 جمل.",
+  "minutes": 30,
+  "explain": [
+   "الترتيب: التعريف · الهدف · الحالة · مثال · الخطأ الشائع · التصحيح · القياس · الخلاصة.",
+   "استخدم: The principle is… The aim is… For example… A common mistake is…",
+   "دي مهارة المدرب المحترف."
+  ],
+  "words": [
+   {
+    "en": "principle",
+    "ar": "مبدأ",
+    "pron": "پرينسِپل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The principle is simple.",
+     "a": "المبدأ بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "aim",
+    "ar": "هدف",
+    "pron": "إيم",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The aim is to win the ball.",
+     "a": "الهدف نكسب الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "for example",
+    "ar": "مثلًا",
+    "pron": "فور إيجزآمپل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "For example, in the first line.",
+     "a": "مثلًا في الخط الأول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "common mistake",
+    "ar": "غلط شائع",
+    "pron": "كومن ميستيك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "A common mistake is pressing alone.",
+     "a": "الغلط الشائع الضغط لوحدك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "correction",
+    "ar": "تصحيح",
+    "pron": "كوريشن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The correction is simple.",
+     "a": "التصحيح بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "measure",
+    "ar": "قياس",
+    "pron": "ميجَر",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We measure second balls.",
+     "a": "بنقيس الكور التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in conclusion",
+    "ar": "في الخلاصة",
+    "pron": "إن كونكلوجن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "In conclusion, press together.",
+     "a": "في الخلاصة، اضغطوا مع بعض"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The principle is simple.",
+     "a": "المبدأ بسيط."
+    },
+    {
+     "e": "In conclusion, we agree.",
+     "a": "في الخلاصة، إحنا موافقين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The principle is collective pressing. The aim is to win the ball in six seconds. A common mistake is pressing alone.",
+     "a": "المبدأ هو الضغط الجماعي. الهدف نكسب الكورة في ست ثواني. الغلط الشائع الضغط لوحدك."
+    },
+    {
+     "e": "We measure second balls to check the press.",
+     "a": "بنقيس الكور التانية عشان نتأكد من الضغط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 8 جمل تشرح مبدأ الضغط",
+    "model": "The principle is collective pressing. The aim is to win the ball quickly. It works in the first line. For example, when they pass to the full-back, the winger jumps. A common mistake is pressing alone. The correction is to press in pairs. We measure second balls. In conclusion, press together or do not press at all."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح المبدأ في دقيقة",
+    "model": "The principle is collective pressing. The aim is to win the ball in six seconds. A common mistake is pressing alone, so we press in pairs."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «principle»؟",
+    "options": [
+     "مبدأ",
+     "هدف",
+     "مثلًا",
+     "غلط شائع"
+    ],
+    "answer": 0,
+    "why": "principle = مبدأ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هدف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "principle",
+     "aim",
+     "for example",
+     "common mistake"
+    ],
+    "answer": 1,
+    "why": "هدف = aim"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "A",
+     "is",
+     "is",
+     "to",
+     "in",
+     "is",
+     "The",
+     "The",
+     "aim",
+     "win",
+     "the",
+     "six",
+     "ball",
+     "common",
+     "alone.",
+     "mistake",
+     "seconds.",
+     "pressing",
+     "principle",
+     "pressing.",
+     "collective"
+    ],
+    "answer": "The principle is collective pressing. The aim is to win the ball in six seconds. A common mistake is pressing alone.",
+    "ar": "المبدأ هو الضغط الجماعي. الهدف نكسب الكورة في ست ثواني. الغلط الشائع الضغط لوحدك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The principle is collective pressing. The aim is to win the ball in six seconds. A common mistake is pressing alone.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مثلًا",
+     "غلط شائع",
+     "المبدأ هو الضغط الجماعي. الهدف نكسب الكورة في ست ثواني. الغلط الشائع الضغط لوحدك.",
+     "المبدأ بسيط."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المبدأ هو الضغط الجماعي. الهدف نكسب الكورة في ست ثواني. الغلط الشائع الضغط لوحدك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مثلًا» — تقول إيه في الملعب؟",
+    "options": [
+     "principle",
+     "aim",
+     "common mistake",
+     "for example"
+    ],
+    "answer": 3,
+    "why": "مثلًا = for example"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«غلط شائع» =؟",
+    "options": [
+     "A common mistake",
+     "A good idea",
+     "A new rule"
+    ],
+    "answer": 0,
+    "why": "common mistake."
+   },
+   {
+    "q": "measure =؟",
+    "options": [
+     "قياس",
+     "تصحيح",
+     "هدف"
+    ],
+    "answer": 0,
+    "why": "measure."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "principle",
+     "back": "مبدأ"
+    },
+    {
+     "front": "aim",
+     "back": "هدف"
+    },
+    {
+     "front": "for example",
+     "back": "مثلًا"
+    },
+    {
+     "front": "common mistake",
+     "back": "غلط شائع"
+    },
+    {
+     "front": "correction",
+     "back": "تصحيح"
+    },
+    {
+     "front": "measure",
+     "back": "قياس"
+    },
+    {
+     "front": "in conclusion",
+     "back": "في الخلاصة"
+    }
+   ],
+   "prev": [
+    "U4-2-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: principle, aim, mistake.",
+   "bullets": [
+    "مبدأ · هدف · غلط"
+   ],
+   "examples": [
+    {
+     "e": "The principle is simple.",
+     "a": "المبدأ بسيط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "In conclusion, press together.",
+    "a": "في الخلاصة، اضغطوا مع بعض."
+   }
+  ]
+ },
+ "U4-2-L05": {
+  "id": "U4-2-L05",
+  "titleEn": "In-match tactical instructions",
+  "goal": "تدي أوامر تكتيكية وقت المباراة بسرعة ووضوح.",
+  "minutes": 26,
+  "explain": [
+   "الأوامر قصيرة: Drop! Step up! Switch! Tight! Wide! Man on!",
+   "الجمل الأطول: Don't jump, hold the line. Keep the block compact.",
+   "في الماتش مفيش وقت للشرح."
+  ],
+  "words": [
+   {
+    "en": "step up",
+    "ar": "اطلع",
+    "pron": "ستيپ أپ",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Step up!",
+     "a": "اطلعوا!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "drop",
+    "ar": "انزل لورا",
+    "pron": "دروپ",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Drop five metres!",
+     "a": "انزلوا خمس متر!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hold the line",
+    "ar": "حافظ على الخط",
+    "pron": "هولد ذا لاين",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Hold the line!",
+     "a": "حافظوا على الخط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "switch",
+    "ar": "حوّل اللعب",
+    "pron": "سويتش",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Switch it!",
+     "a": "حوّلها!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "man on",
+    "ar": "في راجل وراك",
+    "pron": "مان أون",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Man on!",
+     "a": "في راجل وراك!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tight",
+    "ar": "قريب",
+    "pron": "تايت",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Stay tight.",
+     "a": "خليكوا قريبين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "second ball",
+    "ar": "الكورة التانية",
+    "pron": "سيكند بول",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Win the second ball!",
+     "a": "اكسبوا الكورة التانية!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tempo",
+    "ar": "الإيقاع",
+    "pron": "تيمپو",
+    "pos": "أمر",
+    "ipa": "",
+    "ex": {
+     "e": "Change the tempo.",
+     "a": "غيّر الإيقاع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Man on!",
+     "a": "خد بالك وراك!"
+    },
+    {
+     "e": "Step up, please.",
+     "a": "اطلع لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Hold the line! Don't jump! Win the second ball!",
+     "a": "حافظوا على الخط! متطلعوش! اكسبوا الكورة التانية!"
+    },
+    {
+     "e": "Switch it and change the tempo.",
+     "a": "حوّلها وغيّر الإيقاع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 أوامر ماتش",
+    "model": "Hold the line. Step up. Drop five metres. Switch it. Win the second ball. Man on."
+   },
+   {
+    "type": "say",
+    "prompt": "ادي أوامر بصوت مدرب في ماتش",
+    "model": "Hold the line! Don't jump! Tight! Win the second ball! Switch it!"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «step up»؟",
+    "options": [
+     "اطلع",
+     "انزل لورا",
+     "حافظ على الخط",
+     "حوّل اللعب"
+    ],
+    "answer": 0,
+    "why": "step up = اطلع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «انزل لورا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "step up",
+     "drop",
+     "hold the line",
+     "switch"
+    ],
+    "answer": 1,
+    "why": "انزل لورا = drop"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Win",
+     "the",
+     "Hold",
+     "line!",
+     "Don't",
+     "jump!",
+     "ball!",
+     "second"
+    ],
+    "answer": "Hold the line! Don't jump! Win the second ball!",
+    "ar": "حافظوا على الخط! متطلعوش! اكسبوا الكورة التانية!"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Hold the line! Don't jump! Win the second ball!» — إيه اللي بيطلبه؟",
+    "options": [
+     "حافظ على الخط",
+     "حوّل اللعب",
+     "حافظوا على الخط! متطلعوش! اكسبوا الكورة التانية!",
+     "خد بالك وراك!"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: حافظوا على الخط! متطلعوش! اكسبوا الكورة التانية!"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «حافظ على الخط» — تقول إيه في الملعب؟",
+    "options": [
+     "step up",
+     "drop",
+     "switch",
+     "hold the line"
+    ],
+    "answer": 3,
+    "why": "حافظ على الخط = hold the line"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "hold the line =؟",
+    "options": [
+     "حافظ على الخط",
+     "اطلع",
+     "انزل"
+    ],
+    "answer": 0,
+    "why": "hold the line."
+   },
+   {
+    "q": "man on =؟",
+    "options": [
+     "في راجل وراك",
+     "في مساحة",
+     "خد الكورة"
+    ],
+    "answer": 0,
+    "why": "man on."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "step up",
+     "back": "اطلع"
+    },
+    {
+     "front": "drop",
+     "back": "انزل لورا"
+    },
+    {
+     "front": "hold the line",
+     "back": "حافظ على الخط"
+    },
+    {
+     "front": "switch",
+     "back": "حوّل اللعب"
+    },
+    {
+     "front": "man on",
+     "back": "في راجل وراك"
+    },
+    {
+     "front": "tight",
+     "back": "قريب"
+    },
+    {
+     "front": "second ball",
+     "back": "الكورة التانية"
+    },
+    {
+     "front": "tempo",
+     "back": "الإيقاع"
+    }
+   ],
+   "prev": [
+    "U4-2-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أوامر: hold, step up, switch.",
+   "bullets": [
+    "حافظ · اطلع · حوّل"
+   ],
+   "examples": [
+    {
+     "e": "Hold the line!",
+     "a": "حافظوا على الخط!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Change the tempo.",
+    "a": "غيّر الإيقاع."
    }
   ]
  }
