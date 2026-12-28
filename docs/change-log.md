@@ -431,3 +431,9 @@
 | بنود الطابور المتأثرة | ١٧٠٩ بند دور `arabic` | نفس الـ١٧٠٩، بوصف سرعة عادية |
 
 **التحقق:** أي عينة عربية جديدة لازم تطلع بالسرعة دي؛ الوصف في `tools/build-audio.js` → `ROLES.arabic.instructions` هو المصدر الوحيد للسرعة.
+
+## ١٤) إصلاح نحوي في مثال مصطلح (٢٨ ديسمبر)
+
+| المصطلح | قبل | بعد | السبب |
+|---|---|---|---|
+| Expected Goals (`ex_life`) | «Expected goals **shows** chance quality, not only the score.» | «Expected goals **show** chance quality, not only the score.» | الفاعل جمع (expected goals) فالفعل يبقى show. سكربت `apply-glossary-audit-fixes.js` كان بيستهدف جملة تانية (`was` → `were`) فسجّل `value-differs`؛ الجملة الحالية كانت فيها نفس نوع الخطأ. |
