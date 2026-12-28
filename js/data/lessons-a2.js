@@ -1,4 +1,4 @@
-/* دروس a2 — 35 درسًا مكتوبًا */
+/* دروس a2 — 40 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -10182,6 +10182,1438 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "They control the middle.",
     "a": "هم بيتحكموا في الوسط."
+   }
+  ]
+ },
+ "U3-4-L06": {
+  "id": "U3-4-L06",
+  "titleEn": "Future forms for plans",
+  "goal": "تتكلم عن خططك بـ will و going to.",
+  "minutes": 24,
+  "explain": [
+   "will = قرار لحظي أو توقع · going to = خطة متفق عليها.",
+   "الجمل: We will press high. We are going to train tomorrow.",
+   "في التحليل: They will attack on the left."
+  ],
+  "words": [
+   {
+    "en": "will",
+    "ar": "هـ (مستقبل)",
+    "pron": "ويل",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "We will press high.",
+     "a": "هنضغط عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "going to",
+    "ar": "هـ (خطة)",
+    "pron": "جوينج تو",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "We are going to train tomorrow.",
+     "a": "هنتدرب بكرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tomorrow",
+    "ar": "بكرة",
+    "pron": "تومورو",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "The match is tomorrow.",
+     "a": "الماتش بكرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next week",
+    "ar": "الأسبوع الجاي",
+    "pron": "نيكست ويك",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "Next week we play away.",
+     "a": "الأسبوع الجاي بنلعب بره"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plan to",
+    "ar": "مخطط لـ",
+    "pron": "پلان تو",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "We plan to change the shape.",
+     "a": "مخططين نغير الشكل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "probably",
+    "ar": "غالبًا",
+    "pron": "پروبابلي",
+    "pos": "فعل مساعد",
+    "ipa": "",
+    "ex": {
+     "e": "They will probably press.",
+     "a": "غالبًا هيضغطوا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "will / going to",
+   "body": "will + فعل مجرد (توقع/قرار) · am/is/are going to + فعل (خطة).",
+   "examples": [
+    {
+     "e": "We are going to train tomorrow.",
+     "a": "هنتدرب بكرة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I'm going to rest tomorrow.",
+     "a": "هرتاح بكرة."
+    },
+    {
+     "e": "I will call you.",
+     "a": "هكلمك."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We are going to press their left side.",
+     "a": "هنضغط على ناحيتهم الشمال."
+    },
+    {
+     "e": "They will probably play long balls.",
+     "a": "غالبًا هيلعبوا كور طويلة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل عن خطة بكرة",
+    "model": "We are going to train tomorrow. We will work on pressing. We will probably play a game."
+   },
+   {
+    "type": "say",
+    "prompt": "قول خطتك للأسبوع",
+    "model": "Tomorrow we are going to train. Next week we will play away."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «will»؟",
+    "options": [
+     "هـ (مستقبل)",
+     "هـ (خطة)",
+     "بكرة",
+     "الأسبوع الجاي"
+    ],
+    "answer": 0,
+    "why": "will = هـ (مستقبل)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هـ (خطة)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "will",
+     "going to",
+     "tomorrow",
+     "next week"
+    ],
+    "answer": 1,
+    "why": "هـ (خطة) = going to"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "to",
+     "are",
+     "left",
+     "going",
+     "press",
+     "their",
+     "side."
+    ],
+    "answer": "We are going to press their left side.",
+    "ar": "هنضغط على ناحيتهم الشمال."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We are going to press their left side.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بكرة",
+     "الأسبوع الجاي",
+     "هنضغط على ناحيتهم الشمال.",
+     "هرتاح بكرة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هنضغط على ناحيتهم الشمال."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بكرة» — تقول إيه في الملعب؟",
+    "options": [
+     "will",
+     "going to",
+     "next week",
+     "tomorrow"
+    ],
+    "answer": 3,
+    "why": "بكرة = tomorrow"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«خطة متفق عليها» بتاخد؟",
+    "options": [
+     "going to",
+     "will",
+     "must"
+    ],
+    "answer": 0,
+    "why": "going to للخطط."
+   },
+   {
+    "q": "probably معناها؟",
+    "options": [
+     "غالبًا",
+     "أكيد",
+     "مستحيل"
+    ],
+    "answer": 0,
+    "why": "probably = غالبًا."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "will",
+     "back": "هـ (مستقبل)"
+    },
+    {
+     "front": "going to",
+     "back": "هـ (خطة)"
+    },
+    {
+     "front": "tomorrow",
+     "back": "بكرة"
+    },
+    {
+     "front": "next week",
+     "back": "الأسبوع الجاي"
+    },
+    {
+     "front": "plan to",
+     "back": "مخطط لـ"
+    },
+    {
+     "front": "probably",
+     "back": "غالبًا"
+    }
+   ],
+   "prev": [
+    "U3-4-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: will, going to.",
+   "bullets": [
+    "هـ · هـ (خطة)"
+   ],
+   "examples": [
+    {
+     "e": "We will press.",
+     "a": "هنضغط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Next week we play away.",
+    "a": "الأسبوع الجاي بنلعب بره."
+   }
+  ]
+ },
+ "U3-4-L07": {
+  "id": "U3-4-L07",
+  "titleEn": "Daily life: calling an academy",
+  "goal": "تعمل مكالمة إنجليزي مع أكاديمية أو نادي.",
+  "minutes": 24,
+  "explain": [
+   "البداية: Hello, this is Mohamed from Cairo. I'd like to ask about…",
+   "الأسئلة: What time is the session? How much is it? Can I visit?",
+   "النهاية: Thank you. I'll call again. Goodbye."
+  ],
+  "words": [
+   {
+    "en": "this is",
+    "ar": "أنا (في التليفون)",
+    "pron": "ذيس إز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Hello, this is Mohamed.",
+     "a": "ألو، أنا محمد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I'd like to",
+    "ar": "عايز",
+    "pron": "آيد لايك تو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I'd like to ask about the sessions.",
+     "a": "عايز أسأل عن الحصص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ask about",
+    "ar": "يسأل عن",
+    "pron": "آسك أباونت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I'm asking about prices.",
+     "a": "بسأل عن الأسعار"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "price",
+    "ar": "سعر",
+    "pron": "برايس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "What's the price?",
+     "a": "السعر كام؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "available",
+    "ar": "متاح",
+    "pron": "أڤيلبل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Is it available on Friday?",
+     "a": "متاح يوم الجمعة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "visit",
+    "ar": "يزور",
+    "pron": "ڤيزيت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Can I visit the academy?",
+     "a": "أقدر أزور الأكاديمية؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "call back",
+    "ar": "يعاود الاتصال",
+    "pron": "كول باك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I'll call back later.",
+     "a": "هعاود الاتصال بعدين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goodbye",
+    "ar": "مع السلامة",
+    "pron": "جودباي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Thank you, goodbye.",
+     "a": "شكرًا، مع السلامة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I'd like to ask about the price.",
+     "a": "عايز أسأل عن السعر."
+    },
+    {
+     "e": "Can I visit on Friday?",
+     "a": "أقدر أزور يوم الجمعة؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Hello, this is Mohamed from Cairo. I'd like to ask about the under-14 sessions.",
+     "a": "ألو، أنا محمد من القاهرة. عايز أسأل عن حصص تحت 14."
+    },
+    {
+     "e": "Is the session available on Friday?",
+     "a": "الحصة متاحة يوم الجمعة؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 سطور لمكالمة",
+    "model": "Hello, this is Mohamed. I'd like to ask about the sessions. What time is the session? What's the price? Thank you, goodbye."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل المكالمة بصوت عالي",
+    "model": "Hello, this is Mohamed from Cairo. I'd like to ask about the under-14 sessions. Can I visit on Friday?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «this is»؟",
+    "options": [
+     "أنا (في التليفون)",
+     "عايز",
+     "يسأل عن",
+     "سعر"
+    ],
+    "answer": 0,
+    "why": "this is = أنا (في التليفون)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عايز» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "this is",
+     "I'd like to",
+     "ask about",
+     "price"
+    ],
+    "answer": 1,
+    "why": "عايز = I'd like to"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "to",
+     "I'd",
+     "ask",
+     "the",
+     "this",
+     "from",
+     "like",
+     "about",
+     "Hello,",
+     "Cairo.",
+     "Mohamed",
+     "under-14",
+     "sessions."
+    ],
+    "answer": "Hello, this is Mohamed from Cairo. I'd like to ask about the under-14 sessions.",
+    "ar": "ألو، أنا محمد من القاهرة. عايز أسأل عن حصص تحت 14."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Hello, this is Mohamed from Cairo. I'd like to ask about the under-14 sessions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يسأل عن",
+     "سعر",
+     "ألو، أنا محمد من القاهرة. عايز أسأل عن حصص تحت 14.",
+     "عايز أسأل عن السعر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ألو، أنا محمد من القاهرة. عايز أسأل عن حصص تحت 14."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يسأل عن» — تقول إيه في الملعب؟",
+    "options": [
+     "this is",
+     "I'd like to",
+     "price",
+     "ask about"
+    ],
+    "answer": 3,
+    "why": "يسأل عن = ask about"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«عايز أسأل عن» =؟",
+    "options": [
+     "I'd like to ask about",
+     "I want to go",
+     "I need to pay"
+    ],
+    "answer": 0,
+    "why": "I'd like to ask about."
+   },
+   {
+    "q": "available معناها؟",
+    "options": [
+     "متاح",
+     "غالي",
+     "بعيد"
+    ],
+    "answer": 0,
+    "why": "available = متاح."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "this is",
+     "back": "أنا (في التليفون)"
+    },
+    {
+     "front": "I'd like to",
+     "back": "عايز"
+    },
+    {
+     "front": "ask about",
+     "back": "يسأل عن"
+    },
+    {
+     "front": "price",
+     "back": "سعر"
+    },
+    {
+     "front": "available",
+     "back": "متاح"
+    },
+    {
+     "front": "visit",
+     "back": "يزور"
+    },
+    {
+     "front": "call back",
+     "back": "يعاود الاتصال"
+    },
+    {
+     "front": "goodbye",
+     "back": "مع السلامة"
+    }
+   ],
+   "prev": [
+    "U3-4-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 جمل: this is, I'd like, thank you.",
+   "bullets": [
+    "أنا · عايز · شكرًا"
+   ],
+   "examples": [
+    {
+     "e": "Hello, this is Mohamed.",
+     "a": "ألو، أنا محمد."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I'll call back later.",
+    "a": "هعاود الاتصال بعدين."
+   }
+  ]
+ },
+ "U3-4-L08": {
+  "id": "U3-4-L08",
+  "titleEn": "Listening: short match commentary",
+  "goal": "تفهم تعليق مباراة قصير بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "هتسمع: He plays it wide… a cross… and it's a goal!",
+   "ركّز على الأفعال: plays, crosses, shoots, saves, scores.",
+   "بعد السماع، اكتب 3 أحداث بالترتيب."
+  ],
+  "words": [
+   {
+    "en": "commentary",
+    "ar": "تعليق",
+    "pron": "كومنتری",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Short commentary.",
+     "a": "تعليق قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "plays it wide",
+    "ar": "بيلعبها للجنب",
+    "pron": "پليز إت وايد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He plays it wide.",
+     "a": "بيلعبها للجنب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cross",
+    "ar": "عرضية",
+    "pron": "كروس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A cross into the box.",
+     "a": "عرضية في المنطقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "shoots",
+    "ar": "يسدد",
+    "pron": "شوتس",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "He shoots!",
+     "a": "بيسدد!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "saves",
+    "ar": "ينقذ",
+    "pron": "سيڤز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The keeper saves.",
+     "a": "الحارس بينقذ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scores",
+    "ar": "يسجل",
+    "pron": "سكورز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "And he scores!",
+     "a": "وسجل!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "header",
+    "ar": "رأسية",
+    "pron": "هيدَر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A header from the corner.",
+     "a": "رأسية من الركنية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "crowd",
+    "ar": "الجمهور",
+    "pron": "كرواد",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The crowd is loud.",
+     "a": "الجمهور صوته عالي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He plays it safe.",
+     "a": "بيلعبها بأمان."
+    },
+    {
+     "e": "Great save!",
+     "a": "إنقاذ رائع!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He plays it wide, the winger crosses, and the striker scores.",
+     "a": "بيلعبها للجنب، الجناح بيعمل عرضية، والمهاجم بيسجل."
+    },
+    {
+     "e": "The keeper saves with a header.",
+     "a": "الحارس بينقذ رأسية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 أحداث زي التعليق",
+    "model": "He plays it wide. The winger crosses. The striker scores."
+   },
+   {
+    "type": "say",
+    "prompt": "علّق على هجمة في 4 جمل",
+    "model": "He plays it wide. The winger crosses into the box. The striker shoots and scores. The crowd is loud."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «commentary»؟",
+    "options": [
+     "تعليق",
+     "بيلعبها للجنب",
+     "عرضية",
+     "يسدد"
+    ],
+    "answer": 0,
+    "why": "commentary = تعليق"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بيلعبها للجنب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "commentary",
+     "plays it wide",
+     "cross",
+     "shoots"
+    ],
+    "answer": 1,
+    "why": "بيلعبها للجنب = plays it wide"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "it",
+     "the",
+     "and",
+     "the",
+     "plays",
+     "wide,",
+     "winger",
+     "striker",
+     "scores.",
+     "crosses,"
+    ],
+    "answer": "He plays it wide, the winger crosses, and the striker scores.",
+    "ar": "بيلعبها للجنب، الجناح بيعمل عرضية، والمهاجم بيسجل."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He plays it wide, the winger crosses, and the striker scores.» — إيه اللي بيطلبه؟",
+    "options": [
+     "عرضية",
+     "يسدد",
+     "بيلعبها للجنب، الجناح بيعمل عرضية، والمهاجم بيسجل.",
+     "بيلعبها بأمان."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بيلعبها للجنب، الجناح بيعمل عرضية، والمهاجم بيسجل."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «عرضية» — تقول إيه في الملعب؟",
+    "options": [
+     "commentary",
+     "plays it wide",
+     "shoots",
+     "cross"
+    ],
+    "answer": 3,
+    "why": "عرضية = cross"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "cross =؟",
+    "options": [
+     "عرضية",
+     "رأسية",
+     "تسديدة"
+    ],
+    "answer": 0,
+    "why": "cross = عرضية."
+   },
+   {
+    "q": "«بيسدد» =؟",
+    "options": [
+     "shoots",
+     "saves",
+     "scores"
+    ],
+    "answer": 0,
+    "why": "shoots."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "commentary",
+     "back": "تعليق"
+    },
+    {
+     "front": "plays it wide",
+     "back": "بيلعبها للجنب"
+    },
+    {
+     "front": "cross",
+     "back": "عرضية"
+    },
+    {
+     "front": "shoots",
+     "back": "يسدد"
+    },
+    {
+     "front": "saves",
+     "back": "ينقذ"
+    },
+    {
+     "front": "scores",
+     "back": "يسجل"
+    },
+    {
+     "front": "header",
+     "back": "رأسية"
+    },
+    {
+     "front": "crowd",
+     "back": "الجمهور"
+    }
+   ],
+   "prev": [
+    "U3-4-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أفعال: shoots, saves, scores.",
+   "bullets": [
+    "يسدد · ينقذ · يسجل"
+   ],
+   "examples": [
+    {
+     "e": "He shoots and scores.",
+     "a": "بيسدد وبيسجل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A header from the corner.",
+    "a": "رأسية من الركنية."
+   }
+  ]
+ },
+ "U3-4-L09": {
+  "id": "U3-4-L09",
+  "titleEn": "Writing a short match report",
+  "goal": "تكتب تقرير مباراة قصير بأسلوب محترف.",
+  "minutes": 28,
+  "explain": [
+   "التقرير: النتيجة · الهدف/الأهداف · أفضل لاعب · نقطة التحول · تعليق المدرب.",
+   "الجمل: We won two-one. The turning point was the penalty.",
+   "5 جمل كفاية لتقرير واضح."
+  ],
+  "words": [
+   {
+    "en": "match report",
+    "ar": "تقرير مباراة",
+    "pron": "ماتش رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short match report.",
+     "a": "تقرير مباراة قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "won",
+    "ar": "كسب",
+    "pron": "وون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We won two-one.",
+     "a": "كسبنا 2-1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "lost",
+    "ar": "خسر",
+    "pron": "لوست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We lost one-nil.",
+     "a": "خسرنا 1-0"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "turning point",
+    "ar": "نقطة التحول",
+    "pron": "تَرنينج پوينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The turning point was the penalty.",
+     "a": "نقطة التحول كانت ضربة الجزاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "man of the match",
+    "ar": "أفضل لاعب",
+    "pron": "مان أوف ذا ماتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He was man of the match.",
+     "a": "كان أفضل لاعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "coach said",
+    "ar": "المدرب قال",
+    "pron": "كوتش سيد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The coach said we were compact.",
+     "a": "المدرب قال إننا كنا قريبين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "We won the project.",
+     "a": "كسبنا المشروع."
+    },
+    {
+     "e": "That was the turning point.",
+     "a": "دي كانت نقطة التحول."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We won two-one. The turning point was the penalty. Our striker was man of the match.",
+     "a": "كسبنا 2-1. نقطة التحول كانت ضربة الجزاء. مهاجمنا كان أفضل لاعب."
+    },
+    {
+     "e": "The coach said we were compact.",
+     "a": "المدرب قال إننا كنا قريبين."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير مباراة 5 جمل",
+    "model": "We won two-one. We scored in the first half from a corner. They equalised from a penalty. The turning point was our second goal. Our striker was man of the match."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقرير بصوت عالي",
+    "model": "We won two-one. The turning point was our second goal. Our striker was man of the match."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «match report»؟",
+    "options": [
+     "تقرير مباراة",
+     "كسب",
+     "خسر",
+     "نقطة التحول"
+    ],
+    "answer": 0,
+    "why": "match report = تقرير مباراة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كسب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "match report",
+     "won",
+     "lost",
+     "turning point"
+    ],
+    "answer": 1,
+    "why": "كسب = won"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "of",
+     "won",
+     "The",
+     "was",
+     "the",
+     "Our",
+     "was",
+     "man",
+     "the",
+     "point",
+     "match.",
+     "turning",
+     "striker",
+     "two-one.",
+     "penalty."
+    ],
+    "answer": "We won two-one. The turning point was the penalty. Our striker was man of the match.",
+    "ar": "كسبنا 2-1. نقطة التحول كانت ضربة الجزاء. مهاجمنا كان أفضل لاعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We won two-one. The turning point was the penalty. Our striker was man of the match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خسر",
+     "نقطة التحول",
+     "كسبنا 2-1. نقطة التحول كانت ضربة الجزاء. مهاجمنا كان أفضل لاعب.",
+     "كسبنا المشروع."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كسبنا 2-1. نقطة التحول كانت ضربة الجزاء. مهاجمنا كان أفضل لاعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خسر» — تقول إيه في الملعب؟",
+    "options": [
+     "match report",
+     "won",
+     "turning point",
+     "lost"
+    ],
+    "answer": 3,
+    "why": "خسر = lost"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "turning point =؟",
+    "options": [
+     "نقطة التحول",
+     "أفضل لاعب",
+     "النتيجة"
+    ],
+    "answer": 0,
+    "why": "turning point."
+   },
+   {
+    "q": "«كسبنا» =؟",
+    "options": [
+     "We won",
+     "We lost",
+     "We drew"
+    ],
+    "answer": 0,
+    "why": "won = كسبنا."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "match report",
+     "back": "تقرير مباراة"
+    },
+    {
+     "front": "won",
+     "back": "كسب"
+    },
+    {
+     "front": "lost",
+     "back": "خسر"
+    },
+    {
+     "front": "turning point",
+     "back": "نقطة التحول"
+    },
+    {
+     "front": "man of the match",
+     "back": "أفضل لاعب"
+    },
+    {
+     "front": "coach said",
+     "back": "المدرب قال"
+    }
+   ],
+   "prev": [
+    "U3-4-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عناصر: score, turning point, man of the match.",
+   "bullets": [
+    "نتيجة · تحول · أفضل لاعب"
+   ],
+   "examples": [
+    {
+     "e": "We won two-one.",
+     "a": "كسبنا 2-1."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We lost one-nil.",
+    "a": "خسرنا 1-0."
+   }
+  ]
+ },
+ "U3-4-L10": {
+  "id": "U3-4-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع الوحدة وتختبر نفسك في تحليل المباراة.",
+  "minutes": 20,
+  "explain": [
+   "مراجعة: match words, events, comparatives, statistics, analysis, future, phone calls, commentary, report.",
+   "اختبر نفسك: اكتب تقرير 5 جمل وإحصاءتين من غير ما تبص.",
+   "لو عرفت، انت جاهز للوحدة الجاية."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I'm ready.",
+     "a": "أنا جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يتحسن",
+    "pron": "إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "You improved a lot.",
+     "a": "اتحسنت كتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident.",
+     "a": "حاسس بثقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I'm ready for the next unit.",
+     "a": "جاهز للوحدة الجاية."
+    },
+    {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the match report.",
+     "a": "خلينا نراجع تقرير المباراة."
+    },
+    {
+     "e": "You improved a lot this month.",
+     "a": "اتحسنت كتير الشهر ده."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير 5 جمل + إحصاءتين",
+    "model": "We drew one-one. We had 60 percent possession but only two shots on target. Their goal came from a corner. Our problem was the final pass. Next week we are going to work on finishing."
+   },
+   {
+    "type": "say",
+    "prompt": "حلل المباراة في دقيقة",
+    "model": "We drew one-one. We had possession but few shots on target. Next week we are going to work on finishing."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "يتحسن"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "improve"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "match",
+     "review",
+     "report."
+    ],
+    "answer": "Let's review the match report.",
+    "ar": "خلينا نراجع تقرير المباراة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the match report.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "يتحسن",
+     "خلينا نراجع تقرير المباراة.",
+     "جاهز للوحدة الجاية."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع تقرير المباراة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "improve",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "possession =؟",
+    "options": [
+     "حيازة",
+     "تسديد",
+     "خطأ"
+    ],
+    "answer": 0,
+    "why": "حيازة."
+   },
+   {
+    "q": "«خطة متفق عليها» =؟",
+    "options": [
+     "going to",
+     "will",
+     "can"
+    ],
+    "answer": 0,
+    "why": "going to."
+   },
+   {
+    "q": "turning point =؟",
+    "options": [
+     "نقطة التحول",
+     "النتيجة",
+     "الحكم"
+    ],
+    "answer": 0,
+    "why": "نقطة التحول."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "improve",
+     "back": "يتحسن"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U3-4-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: score, shots, report.",
+   "bullets": [
+    "نتيجة · تسديدات · تقرير"
+   ],
+   "examples": [
+    {
+     "e": "We drew one-one.",
+     "a": "تعادلنا 1-1."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "You improved a lot.",
+    "a": "اتحسنت كتير."
    }
   ]
  }
