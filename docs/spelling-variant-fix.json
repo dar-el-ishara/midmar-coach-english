@@ -1,0 +1,24 @@
+{
+ "before": 1846,
+ "after": 1847,
+ "duplicateEn": 0,
+ "duplicateId": 0,
+ "entries": [
+  {
+   "id": "organisation",
+   "en": "Organisation",
+   "ar": "تنظيم",
+   "ipa": "/ˌɔrɡənɪˈzeɪʃən/",
+   "say": true,
+   "variant": "organization"
+  },
+  {
+   "id": "organization",
+   "en": "Organization",
+   "ar": "تنظيم",
+   "ipa": "/ˌɔrɡənɪˈzeɪʃən/",
+   "say": true,
+   "variant": "organisation"
+  }
+ ]
+}

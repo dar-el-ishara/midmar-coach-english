@@ -406,6 +406,12 @@
       (ipaSrc ? '<div class="tiny">الرموز الصوتية: ' + escT(ipaSrc) + '</div>' : "") +
       (g.ukus ? '<div class="tiny">بريطاني/أمريكي: ' + escT(g.ukus) + '</div>' : "") +
       '</div>';
+    if (g.spelling_variant) {
+      var alt = G.filter(function (x) { return x.id === g.spelling_variant; })[0];
+      if (alt) h += '<div class="card tight" style="background:#F5F3EC"><span class="tiny">نفس الكلمة بكتابة تانية: </span>' +
+        '<a class="link" href="#/term/' + esc(alt.id) + '">' + escT(alt.en) + '</a>' +
+        '<span class="tiny"> · نفس النطق ونفس المعنى</span></div>';
+    }
     if (g.usage) h += sec("الاستخدام", 1, escT(g.usage));
     if (g.ex_life) h += sec("مثال في الحياة", 2, exBlock(g.ex_life, g.ex_life_ar || ""));
     if (g.ex_pitch) h += sec("مثال في الملعب", 3, exBlock(g.ex_pitch, g.ex_pitch_ar || ""));
