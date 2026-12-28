@@ -17,7 +17,7 @@ fail=$(node -e 'const q=require("./docs/audio-qa.json");process.stdout.write(Str
 if [ "$PUB" = "--publish" ]; then
   rm -rf /tmp/regen-up && mkdir -p /tmp/regen-up
   node -e 'const fs=require("fs"),g=require("./audio/generated.json");const f=g.files[process.argv[1]];fs.copyFileSync(f.file,"/tmp/regen-up/"+f.remote)' "$ID"
-  bash tools/release-upload.sh audio-v1 /tmp/regen-up | tail -2
+  bash tools/release-upload.sh auto /tmp/regen-up | tail -2
   node tools/build.js >/dev/null
   node tools/build-audio.js | tail -1
   node tools/stats.js >/dev/null

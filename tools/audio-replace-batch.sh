@@ -40,7 +40,7 @@ if [ "$PUB" = "--publish" ]; then
     const base=path.basename(f.remote,".mp3");const neu=base+"-r2.mp3";
     fs.copyFileSync(f.file,"/tmp/rep-up/"+neu);f.remote=neu;});
   fs.writeFileSync("audio/generated.json",JSON.stringify(g,null,1));'
-  bash tools/release-upload.sh audio-v1 /tmp/rep-up | tail -2
+  bash tools/release-upload.sh auto /tmp/rep-up | tail -2
   node tools/build.js >/dev/null
   node tools/build-audio.js | tail -1
   node tools/stats.js >/dev/null

@@ -14,6 +14,23 @@ API="https://api.github.com/repos/$REPO"
 
 [ -d "$DIR" ] || { echo "مفيش فولدر بالمسار ده: $DIR" >&2; exit 1; }
 
+# TAG=auto: اختار أعلى audio-vN لسه فيه مكان (أقل من ٩٥٠ أصل)، وإلا اعمل واحد جديد
+if [ "$TAG" = "auto" ]; then
+  TAG=""
+  for n in 12 11 10 9 8 7 6 5 4 3 2 1; do
+    code=$(curl -s -o /tmp/rt-auto.json -w '%{http_code}' -H "Authorization: token $TOKEN" "$API/releases/tags/audio-v$n")
+    [ "$code" = "200" ] || continue
+    rid=$(jq -r '.id // empty' /tmp/rt-auto.json); cnt=0
+    for pg in 1 2 3 4 5 6 7 8 9 10; do
+      c=$(curl -s -H "Authorization: token $TOKEN" "$API/releases/$rid/assets?per_page=100&page=$pg" | jq 'length')
+      cnt=$((cnt+c)); [ "$c" -lt 100 ] && break
+    done
+    if [ "$cnt" -lt 950 ]; then TAG="audio-v$n"; break; fi
+  done
+  [ -n "$TAG" ] || { TAG="audio-v13"; CREATE="--create"; }
+  echo "التاج المختار تلقائيًا: $TAG"
+fi
+
 if [ "$CREATE" = "--create" ]; then
   code=$(curl -s -o /tmp/rel.json -w '%{http_code}' -X POST "$API/releases" \
     -H "Authorization: token $TOKEN" -H "Accept: application/vnd.github+json" \
@@ -62,6 +79,7 @@ for f in "$DIR"/*.mp3; do
   if [ "$code" = "201" ]; then
     verify_and_log "$TAG" "$name" && up=$((up+1)) || fail=$((fail+1))
   elif grep -q "file_count" /tmp/up.json 2>/dev/null; then
+    for attempt in 1 2 3; do
     # الـrelease اتملى (١٠٠٠ أصل) — نعمل tag جديد ونكمّل عليه
     n=$(printf '%s' "$TAG" | sed 's/.*-v//'); n=$((n+1)); TAG="audio-v$n"
     echo "الـrelease اتملى — بكمل على $TAG" >&2
@@ -71,8 +89,22 @@ for f in "$DIR"/*.mp3; do
     code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
       "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
       -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
-    if [ "$code" = "201" ]; then verify_and_log "$TAG" "$name" && up=$((up+1)) || fail=$((fail+1));
-    else fail=$((fail+1)); echo "FAIL $name ($code) بعد التبديل لـ$TAG" >&2; fi
+    if [ "$code" = "201" ]; then verify_and_log "$TAG" "$name" && up=$((up+1)) || fail=$((fail+1)); break; fi
+    if grep -q "file_count" /tmp/up.json 2>/dev/null; then
+      n=$(printf '%s' "$TAG" | sed 's/.*-v//'); n=$((n+1)); TAG="audio-v$n"
+      echo "الـrelease اتملى تاني — بكمل على $TAG" >&2
+      curl -s -o /dev/null -X POST "$API/releases" -H "Authorization: token $TOKEN" -H "Accept: application/vnd.github+json" \
+        -d "{\"tag_name\":\"$TAG\",\"name\":\"$TAG\",\"body\":\"MIDMAR COACH ENGLISH — audio assets (AI-generated, not human recordings).\"}"
+      rel_id=$(curl -s -H "Authorization: token $TOKEN" "$API/releases/tags/$TAG" | jq -r '.id // empty')
+      code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
+        "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
+        -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
+      if [ "$code" = "201" ]; then verify_and_log "$TAG" "$name" && up=$((up+1)) || fail=$((fail+1)); break; fi
+      [ "$attempt" = "3" ] && { fail=$((fail+1)); echo "FAIL $name ($code) بعد ٣ محاولات" >&2; }
+    else
+      fail=$((fail+1)); echo "FAIL $name ($code) بعد التبديل لـ$TAG" >&2; break
+    fi
+    done
   else
     # إعادة محاولة واحدة للأخطاء العابرة (5xx / قطع اتصال)
     sleep 2

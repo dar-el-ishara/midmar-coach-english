@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T12:19:47.794Z",
+ "generatedAt": "2026-12-28T12:25:50.592Z",
  "scope": "batch:mce-batch-map.tsv",
  "silentThresholdDb": -45,
  "counts": {
@@ -17,7 +17,7 @@
  },
  "failSample": [
   {
-   "id": "02952a4675bd",
+   "id": "01d0c60c10a1",
    "where": "glossary",
    "reasons": [
     "الرابط مش ٢٠٠: مفيش رابط"
@@ -26,7 +26,527 @@
  ],
  "results": [
   {
-   "id": "02952a4675bd",
+   "id": "d67a15f600eb",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d67a15f600eb.mp3",
+   "text": "My Expectation Is. My expectation is simple: arrive ten minutes early."
+  },
+  {
+   "id": "ab2a9158eeee",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-ab2a9158eeee.mp3",
+   "text": "N. net"
+  },
+  {
+   "id": "8119083a8a0c",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-8119083a8a0c.mp3",
+   "text": "my player. My player is ready."
+  },
+  {
+   "id": "d6721cc9f0e3",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d6721cc9f0e3.mp3",
+   "text": "My name is. My name is Mohamed."
+  },
+  {
+   "id": "b6b6f7d2194d",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-b6b6f7d2194d.mp3",
+   "text": "near post. Shoot at the near post."
+  },
+  {
+   "id": "f074bf7dc791",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-f074bf7dc791.mp3",
+   "text": "Name. Say your name."
+  },
+  {
+   "id": "c6b1eaa64858",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-c6b1eaa64858.mp3",
+   "text": "my. My team trains at six."
+  },
+  {
+   "id": "9422b3ec5007",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-9422b3ec5007.mp3",
+   "text": "nearby. Is there a café nearby?"
+  },
+  {
+   "id": "983c16a9d486",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-983c16a9d486.mp3",
+   "text": "neck. Neck strain."
+  },
+  {
+   "id": "6c25923a544a",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-6c25923a544a.mp3",
+   "text": "near. The shop is near."
+  },
+  {
+   "id": "080f9291a2bc",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-080f9291a2bc.mp3",
+   "text": "need to. We need to press."
+  },
+  {
+   "id": "640bf8ef1ada",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-640bf8ef1ada.mp3",
+   "text": "Net. The ball is in the net."
+  },
+  {
+   "id": "c2425c81b2f9",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-c2425c81b2f9.mp3",
+   "text": "Need. We need more width."
+  },
+  {
+   "id": "3fc73d167bf0",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-3fc73d167bf0.mp3",
+   "text": "next item. Next item: injuries."
+  },
+  {
+   "id": "314ed1b3f760",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-314ed1b3f760.mp3",
+   "text": "negotiate. We negotiated the contract."
+  },
+  {
+   "id": "256aee8e064a",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-256aee8e064a.mp3",
+   "text": "next match. Next match on Friday."
+  },
+  {
+   "id": "84464a72b7d1",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-84464a72b7d1.mp3",
+   "text": "never. Never give up."
+  },
+  {
+   "id": "449c9ccaab5a",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-449c9ccaab5a.mp3",
+   "text": "new. I am new here."
+  },
+  {
+   "id": "602b35367074",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-602b35367074.mp3",
+   "text": "next. Next, shoot."
+  },
+  {
+   "id": "eaf1bc9421de",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-eaf1bc9421de.mp3",
+   "text": "needs work. His left foot needs work."
+  },
+  {
+   "id": "8d2121ca9b2a",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-8d2121ca9b2a.mp3",
+   "text": "next week. Next week we play away."
+  },
+  {
+   "id": "c4dd71c51004",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-c4dd71c51004.mp3",
+   "text": "next steps. Next steps: finishing."
+  },
+  {
+   "id": "b087c1cee492",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-b087c1cee492.mp3",
+   "text": "next session. Next session we work on shooting."
+  },
+  {
+   "id": "13d2cd69b6fe",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-13d2cd69b6fe.mp3",
+   "text": "next to. The winger is next to him."
+  },
+  {
+   "id": "c559d677a255",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-c559d677a255.mp3",
+   "text": "nice to meet you. Nice to meet you."
+  },
+  {
+   "id": "a9f584e406d7",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-a9f584e406d7.mp3",
+   "text": "nine. Number 9: nine."
+  },
+  {
+   "id": "37906f46b138",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-37906f46b138.mp3",
+   "text": "night. Two nights."
+  },
+  {
+   "id": "5ec1ae0ae0e1",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-5ec1ae0ae0e1.mp3",
+   "text": "nineteen. Number 19: nineteen."
+  },
+  {
+   "id": "52ec0f66dd0d",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-52ec0f66dd0d.mp3",
+   "text": "next month. Next month we work on finishing."
+  },
+  {
+   "id": "61b7fa8ca763",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-61b7fa8ca763.mp3",
+   "text": "nice to see you. Nice to see you."
+  },
+  {
+   "id": "6e4bbf642ed6",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-6e4bbf642ed6.mp3",
+   "text": "No Excuses. No excuses, we were not ready."
+  },
+  {
+   "id": "ceede90ab3d4",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-ceede90ab3d4.mp3",
+   "text": "no later than. No later than seven days before."
+  },
+  {
+   "id": "668b569fca04",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-668b569fca04.mp3",
+   "text": "ninety-five. We have ninety-five minutes."
+  },
+  {
+   "id": "0f81a2ce096e",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-0f81a2ce096e.mp3",
+   "text": "No Foul. No foul here, let him go."
+  },
+  {
+   "id": "5ef9037f67cd",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-5ef9037f67cd.mp3",
+   "text": "ninety. We have ninety minutes."
+  },
+  {
+   "id": "be14b51b762b",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-be14b51b762b.mp3",
+   "text": "no running. No running for ten days."
+  },
+  {
+   "id": "d38bccdfbc74",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d38bccdfbc74.mp3",
+   "text": "No. No, not there."
+  },
+  {
+   "id": "16ca2fd4979b",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-16ca2fd4979b.mp3",
+   "text": "Not Yet, Try Again. Not yet, try again with the left foot."
+  },
+  {
+   "id": "726898b4320f",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-726898b4320f.mp3",
+   "text": "note. I wrote a note after the match."
+  },
+  {
+   "id": "1fccf547404c",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-1fccf547404c.mp3",
+   "text": "no problem. No problem at all."
+  },
+  {
+   "id": "01d0c60c10a1",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -38,10 +558,10 @@
     "الرابط مش ٢٠٠: مفيش رابط"
    ],
    "url": "",
-   "text": "Maturation. Maturation changes the body faster than training does."
+   "text": "o'clock. At six o'clock."
   },
   {
-   "id": "5e92a2ff0d80",
+   "id": "483c0238c7cb",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -50,11 +570,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-5e92a2ff0d80.mp3",
-   "text": "may not. Players may not play for two clubs."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-483c0238c7cb.mp3",
+   "text": "noticed. I noticed a problem."
   },
   {
-   "id": "db7cddd1a867",
+   "id": "3e5dd5e3b002",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -63,11 +583,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-db7cddd1a867.mp3",
-   "text": "meal. Three meals a day."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-3e5dd5e3b002.mp3",
+   "text": "nutrition. Nutrition is part of training."
   },
   {
-   "id": "2a2beea32f2b",
+   "id": "19033a1dba1a",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -76,11 +596,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-2a2beea32f2b.mp3",
-   "text": "measure. We measure second balls."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-19033a1dba1a.mp3",
+   "text": "notes. Add notes after the session."
   },
   {
-   "id": "909390ca1d00",
+   "id": "959019d04612",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -89,11 +609,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-909390ca1d00.mp3",
-   "text": "may. A team may use five substitutes."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-959019d04612.mp3",
+   "text": "notice. I gave two weeks' notice."
   },
   {
-   "id": "d5775109d74c",
+   "id": "2a99bcd8e3a3",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -102,11 +622,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d5775109d74c.mp3",
-   "text": "mean. What does it mean?"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-2a99bcd8e3a3.mp3",
+   "text": "note down. Note down the evidence."
   },
   {
-   "id": "314f60a43411",
+   "id": "bf4c97e685fd",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -115,11 +635,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-314f60a43411.mp3",
-   "text": "match report. The match report is ready."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-bf4c97e685fd.mp3",
+   "text": "Numerical Inferiority. Accept numerical inferiority far from the ball."
   },
   {
-   "id": "6473f7c0af59",
+   "id": "243afff9e9d5",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -128,11 +648,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-6473f7c0af59.mp3",
-   "text": "matches. Two matches this week."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-243afff9e9d5.mp3",
+   "text": "O. on"
   },
   {
-   "id": "da611fef0ee9",
+   "id": "837432abcd73",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -141,11 +661,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-da611fef0ee9.mp3",
-   "text": "Match Day. Match day is Sunday."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-837432abcd73.mp3",
+   "text": "now. I am working now."
   },
   {
-   "id": "0918e33c8dda",
+   "id": "58a86a2d1e0d",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -154,11 +674,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-0918e33c8dda.mp3",
-   "text": "measure the effect. We will measure the effect in four weeks."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-58a86a2d1e0d.mp3",
+   "text": "Numerical Superiority. We need numerical superiority in build-up."
   },
   {
-   "id": "1af3095a7f59",
+   "id": "f6837d7dda63",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -167,11 +687,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-1af3095a7f59.mp3",
-   "text": "meat. No meat today."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-f6837d7dda63.mp3",
+   "text": "Objective. The objective must be one sentence."
   },
   {
-   "id": "771dac5bb5b8",
+   "id": "1e43c41fb4e5",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -180,11 +700,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-771dac5bb5b8.mp3",
-   "text": "meet. Nice to meet you."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-1e43c41fb4e5.mp3",
+   "text": "okay. Okay, coach."
   },
   {
-   "id": "f97cccfa8fdf",
+   "id": "28e7e69ec681",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -193,11 +713,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-f97cccfa8fdf.mp3",
-   "text": "medium. Medium, please."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-28e7e69ec681.mp3",
+   "text": "of course. Of course, no problem."
   },
   {
-   "id": "537b8718a10d",
+   "id": "89442a3e5cb8",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -206,11 +726,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-537b8718a10d.mp3",
-   "text": "men. Two men are waiting."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-89442a3e5cb8.mp3",
+   "text": "occasionally. He occasionally loses focus."
   },
   {
-   "id": "b27c2d6ce70e",
+   "id": "592c8c7671b0",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -219,11 +739,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-b27c2d6ce70e.mp3",
-   "text": "mechanism. The mechanism was a sprint."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-592c8c7671b0.mp3",
+   "text": "old. The old balls lost their shape."
   },
   {
-   "id": "4346aa30eb34",
+   "id": "04c9dad46ff2",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -232,11 +752,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-4346aa30eb34.mp3",
-   "text": "measured by. It will be measured by video review."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-04c9dad46ff2.mp3",
+   "text": "often. We often watch video."
   },
   {
-   "id": "5d53f0c912dd",
+   "id": "a3031ea377eb",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -245,11 +765,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-5d53f0c912dd.mp3",
-   "text": "Meeting. The meeting starts on time, always."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-a3031ea377eb.mp3",
+   "text": "Observe. Observe for five minutes without talking."
   },
   {
-   "id": "3484808f4223",
+   "id": "238a65e6762d",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -258,11 +778,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-3484808f4223.mp3",
-   "text": "Medical Staff. The medical staff decides on injuries."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-238a65e6762d.mp3",
+   "text": "object. Name the object."
   },
   {
-   "id": "7c39402bf7ac",
+   "id": "f6cca87b28a9",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -271,11 +791,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-7c39402bf7ac.mp3",
-   "text": "medicine. I need medicine."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-f6cca87b28a9.mp3",
+   "text": "Offside Trap. We used the offside trap twice."
   },
   {
-   "id": "0628d507cf43",
+   "id": "f8d2e9649735",
    "role": "pron",
    "where": "glossary",
    "checks": {
@@ -284,528 +804,8 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-0628d507cf43.mp3",
-   "text": "mental. Mentally he is strong."
-  },
-  {
-   "id": "187d75c14194",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-187d75c14194.mp3",
-   "text": "met. I met the players."
-  },
-  {
-   "id": "06c3f6ba7888",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-06c3f6ba7888.mp3",
-   "text": "Mid Block. We defend in a mid block."
-  },
-  {
-   "id": "76b5d6707b9d",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-76b5d6707b9d.mp3",
-   "text": "meter. Read the meter."
-  },
-  {
-   "id": "e07381a41812",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-e07381a41812.mp3",
-   "text": "Mentality. Mentality wins more points than talent."
-  },
-  {
-   "id": "033acfeab2ad",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-033acfeab2ad.mp3",
-   "text": "menu. The menu, please."
-  },
-  {
-   "id": "67dbe418b54e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-67dbe418b54e.mp3",
-   "text": "meters. Twenty meters wide."
-  },
-  {
-   "id": "f93e711b965b",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-f93e711b965b.mp3",
-   "text": "metric. A useful metric."
-  },
-  {
-   "id": "e102be3029c8",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-e102be3029c8.mp3",
-   "text": "Microcycle. The microcycle ends with the match."
-  },
-  {
-   "id": "49e84c932445",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-49e84c932445.mp3",
-   "text": "Message. Send one message, not five."
-  },
-  {
-   "id": "5fe87facbbe5",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-5fe87facbbe5.mp3",
-   "text": "metro. The metro is fast."
-  },
-  {
-   "id": "1597d7107929",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-1597d7107929.mp3",
-   "text": "midfield three. A midfield three."
-  },
-  {
-   "id": "9749b9f6a15c",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-9749b9f6a15c.mp3",
-   "text": "Mini Goal. Score in the mini goal."
-  },
-  {
-   "id": "743be6686fdf",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-743be6686fdf.mp3",
-   "text": "missing documents. Two players are missing documents."
-  },
-  {
-   "id": "cd763ccbc277",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-cd763ccbc277.mp3",
-   "text": "midfield. Our midfield wins the second ball."
-  },
-  {
-   "id": "7023e22f79dc",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-7023e22f79dc.mp3",
-   "text": "mid-test. A B1 mid-test."
-  },
-  {
-   "id": "8f72b6eca9f1",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-8f72b6eca9f1.mp3",
-   "text": "Middle Third. We win the ball in the middle third."
-  },
-  {
-   "id": "3917e6ed523e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-3917e6ed523e.mp3",
-   "text": "milk. A glass of milk."
-  },
-  {
-   "id": "c3adeb85325e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-c3adeb85325e.mp3",
-   "text": "missed. He missed a chance."
-  },
-  {
-   "id": "dd75af70cbd9",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-dd75af70cbd9.mp3",
-   "text": "Minutes. The minutes are shared the same day."
-  },
-  {
-   "id": "aaab336e968e",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-aaab336e968e.mp3",
-   "text": "minute. Five minutes, please."
-  },
-  {
-   "id": "94ea71cb8b10",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-94ea71cb8b10.mp3",
-   "text": "monitor. We monitor the load weekly."
-  },
-  {
-   "id": "5197c5a2ca80",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-5197c5a2ca80.mp3",
-   "text": "money. I have money."
-  },
-  {
-   "id": "e1780cd8d1fc",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-e1780cd8d1fc.mp3",
-   "text": "mistake. It is a small mistake."
-  },
-  {
-   "id": "7ef7a1472d91",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-7ef7a1472d91.mp3",
-   "text": "Monday. Monday is a training day."
-  },
-  {
-   "id": "453cb23fe5eb",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-453cb23fe5eb.mp3",
-   "text": "Mobility. Mobility work before training."
-  },
-  {
-   "id": "d88b11186bd1",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d88b11186bd1.mp3",
-   "text": "misunderstanding. It was a misunderstanding."
-  },
-  {
-   "id": "6b185c6b1e67",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-6b185c6b1e67.mp3",
-   "text": "mother. My mother is at home."
-  },
-  {
-   "id": "2e4e313305fb",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-2e4e313305fb.mp3",
-   "text": "morning. In the morning, I run."
-  },
-  {
-   "id": "69ef0f10b583",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-69ef0f10b583.mp3",
-   "text": "More. More intensity."
-  },
-  {
-   "id": "03f46952d6c9",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-03f46952d6c9.mp3",
-   "text": "Motivate. Motivate with a clear goal, not with shouting."
-  },
-  {
-   "id": "d22f78984f3f",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d22f78984f3f.mp3",
-   "text": "Movement. Watch his movement before the ball."
-  },
-  {
-   "id": "2f82a7f5fba3",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-2f82a7f5fba3.mp3",
-   "text": "Movement Off the Ball. Movement off the ball creates the pass."
-  },
-  {
-   "id": "65efa91bc9ca",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-65efa91bc9ca.mp3",
-   "text": "must. You must stay compact."
-  },
-  {
-   "id": "d4a28a5390fb",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d4a28a5390fb.mp3",
-   "text": "Mr. Mr Ahmed."
-  },
-  {
-   "id": "b9db4c4b5b46",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-b9db4c4b5b46.mp3",
-   "text": "motivated. I am highly motivated."
-  },
-  {
-   "id": "a9ecc0323ec4",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-a9ecc0323ec4.mp3",
-   "text": "Motivation. Intrinsic motivation lasts longer than prizes."
-  },
-  {
-   "id": "baa3a2bb19a1",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-baa3a2bb19a1.mp3",
-   "text": "move. Move faster."
-  },
-  {
-   "id": "d8130f2db5dd",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-d8130f2db5dd.mp3",
-   "text": "much. Not much time."
-  },
-  {
-   "id": "0701997e4950",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-0701997e4950.mp3",
-   "text": "Muscle Strain. He has a muscle strain in the thigh."
-  },
-  {
-   "id": "42b41571d780",
-   "role": "pron",
-   "where": "glossary",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-42b41571d780.mp3",
-   "text": "Muscle. The muscle is tight."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v3/mce-pron-f8d2e9649735.mp3",
+   "text": "Offside. He was offside by half a meter."
   }
  ]
 }
