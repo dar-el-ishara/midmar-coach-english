@@ -1,12 +1,12 @@
 {
-  "built": "2026-12-28T03:58:55.172Z",
+  "built": "2026-12-28T03:59:56.992Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
     "lessons": 320
   },
   "written": {
-    "total": 290,
+    "total": 295,
     "byStage": {
       "S0": {
         "cefr": "Pre-A1",
@@ -36,29 +36,29 @@
       "S5": {
         "cefr": "B2",
         "total": 60,
-        "written": 30
+        "written": 35
       }
     }
   },
   "content": {
-    "words": 2189,
-    "drills": 1450,
-    "quizzes": 632,
-    "produces": 585,
+    "words": 2224,
+    "drills": 1475,
+    "quizzes": 642,
+    "produces": 595,
     "dims": {
-      "meaning": 290,
-      "word": 290,
-      "sentence": 290,
-      "conversation": 290,
-      "pitch": 290
+      "meaning": 295,
+      "word": 295,
+      "sentence": 295,
+      "conversation": 295,
+      "pitch": 295
     }
   },
   "glossary": {
-    "total": 1772,
+    "total": 1797,
     "byLevel": {
       "Pre-A1": 251,
       "A1": 659,
-      "B2": 204,
+      "B2": 229,
       "B1": 371,
       "A2": 287
     }
@@ -66,7 +66,7 @@
   "scenarios": 10,
   "sources": 6,
   "completion": {
-    "percent": 94.7,
+    "percent": 95.4,
     "tasks": [
       {
         "id": "map",
@@ -114,7 +114,7 @@
         "id": "s5",
         "name": "دروس B2 (S5 · 60)",
         "weight": 10,
-        "done": 0.5
+        "done": 0.58
       },
       {
         "id": "scenarios",

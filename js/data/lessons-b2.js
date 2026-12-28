@@ -1,4 +1,4 @@
-/* دروس b2 — 30 درسًا مكتوبًا */
+/* دروس b2 — 35 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -8437,6 +8437,1440 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "This slide shows the data.",
     "a": "الشريحة دي بتوضح البيانات."
+   }
+  ]
+ },
+ "U5-4-L01": {
+  "id": "U5-4-L01",
+  "titleEn": "Coach licensing",
+  "goal": "تتكلم عن تراخيص المدربين UEFA C/B/A/Pro.",
+  "minutes": 26,
+  "explain": [
+   "المسار: UEFA C → UEFA B → UEFA A → UEFA Pro.",
+   "الجمل: I hold a UEFA C licence. The B licence requires a portfolio.",
+   "الترخيص بيفتح فرص شغل."
+  ],
+  "words": [
+   {
+    "en": "licence",
+    "ar": "رخصة",
+    "pron": "لايسِنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I hold a UEFA C licence.",
+     "a": "معايا رخصة UEFA C"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "coaching badge",
+    "ar": "شارة تدريب",
+    "pron": "كوتشينج بادج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching badge.",
+     "a": "شارة تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prerequisite",
+    "ar": "شرط مسبق",
+    "pron": "پريـريكوِزيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The C licence is a prerequisite.",
+     "a": "رخصة C شرط مسبق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "portfolio",
+    "ar": "ملف أعمال",
+    "pron": "پورتـفوليو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A portfolio of sessions.",
+     "a": "ملف حصص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessment",
+    "ar": "تقييم",
+    "pron": "أسِسمِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A practical assessment.",
+     "a": "تقييم عملي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "renew",
+    "ar": "يجدد",
+    "pron": "رينيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The licence must be renewed.",
+     "a": "الرخصة لازم تتجدد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pathway",
+    "ar": "مسار",
+    "pron": "پاثواي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The coaching pathway.",
+     "a": "مسار التدريب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I need to renew my licence.",
+     "a": "محتاج أجدد رخصتي."
+    },
+    {
+     "e": "It is a prerequisite.",
+     "a": "ده شرط مسبق."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I hold a UEFA C licence and I am working towards the B licence.",
+     "a": "معايا رخصة UEFA C وبشتغل على رخصة B."
+    },
+    {
+     "e": "The B licence requires a portfolio and a practical assessment.",
+     "a": "رخصة B محتاجة ملف أعمال وتقييم عملي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن الترخيص",
+    "model": "I hold a UEFA C licence. The C licence is a prerequisite for the B licence. The B licence requires a portfolio and a practical assessment. The licence must be renewed every three years."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح مسارك التدريبي",
+    "model": "I hold a UEFA C licence and I am working towards the B licence. It requires a portfolio and a practical assessment."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «licence»؟",
+    "options": [
+     "رخصة",
+     "شارة تدريب",
+     "شرط مسبق",
+     "ملف أعمال"
+    ],
+    "answer": 0,
+    "why": "licence = رخصة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شارة تدريب» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "licence",
+     "coaching badge",
+     "prerequisite",
+     "portfolio"
+    ],
+    "answer": 1,
+    "why": "شارة تدريب = coaching badge"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "C",
+     "I",
+     "B",
+     "am",
+     "and",
+     "the",
+     "hold",
+     "UEFA",
+     "licence",
+     "working",
+     "towards",
+     "licence."
+    ],
+    "answer": "I hold a UEFA C licence and I am working towards the B licence.",
+    "ar": "معايا رخصة UEFA C وبشتغل على رخصة B."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I hold a UEFA C licence and I am working towards the B licence.» — إيه اللي بيطلبه؟",
+    "options": [
+     "شرط مسبق",
+     "ملف أعمال",
+     "معايا رخصة UEFA C وبشتغل على رخصة B.",
+     "محتاج أجدد رخصتي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: معايا رخصة UEFA C وبشتغل على رخصة B."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «شرط مسبق» — تقول إيه في الملعب؟",
+    "options": [
+     "licence",
+     "coaching badge",
+     "portfolio",
+     "prerequisite"
+    ],
+    "answer": 3,
+    "why": "شرط مسبق = prerequisite"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "licence =؟",
+    "options": [
+     "رخصة",
+     "شارة",
+     "ملف"
+    ],
+    "answer": 0,
+    "why": "licence."
+   },
+   {
+    "q": "prerequisite =؟",
+    "options": [
+     "شرط مسبق",
+     "نتيجة",
+     "تقييم"
+    ],
+    "answer": 0,
+    "why": "prerequisite."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "licence",
+     "back": "رخصة"
+    },
+    {
+     "front": "coaching badge",
+     "back": "شارة تدريب"
+    },
+    {
+     "front": "prerequisite",
+     "back": "شرط مسبق"
+    },
+    {
+     "front": "portfolio",
+     "back": "ملف أعمال"
+    },
+    {
+     "front": "assessment",
+     "back": "تقييم"
+    },
+    {
+     "front": "renew",
+     "back": "يجدد"
+    },
+    {
+     "front": "pathway",
+     "back": "مسار"
+    }
+   ],
+   "prev": [
+    "U5-3-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: licence, portfolio, assessment.",
+   "bullets": [
+    "رخصة · ملف · تقييم"
+   ],
+   "examples": [
+    {
+     "e": "I hold a UEFA C licence.",
+     "a": "معايا رخصة UEFA C."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The coaching pathway.",
+    "a": "مسار التدريب."
+   }
+  ]
+ },
+ "U5-4-L02": {
+  "id": "U5-4-L02",
+  "titleEn": "Safeguarding",
+  "goal": "تفهم حماية الأطفال وتتكلم عنها بجدية.",
+  "minutes": 28,
+  "explain": [
+   "safeguarding = حماية الأطفال والشباب. ممنوع العمل من غير شهادة فحص.",
+   "الجمل: I have a safeguarding certificate. I never work alone with a child behind closed doors.",
+   "دي مسؤولية قانونية وأخلاقية."
+  ],
+  "words": [
+   {
+    "en": "safeguarding",
+    "ar": "حماية",
+    "pron": "سيفجاردينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Safeguarding training is mandatory.",
+     "a": "تدريب الحماية إلزامي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "certificate",
+    "ar": "شهادة",
+    "pron": "سِرتيفيكِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A safeguarding certificate.",
+     "a": "شهادة حماية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mandatory",
+    "ar": "إلزامي",
+    "pron": "مَنداتوري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It is mandatory.",
+     "a": "ده إلزامي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report a concern",
+    "ar": "يبلّغ عن قلق",
+    "pron": "رِپورت أ كونسِرن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Report any concern immediately.",
+     "a": "بلّغ عن أي قلق فورًا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "supervision",
+    "ar": "إشراف",
+    "pron": "سوپَرويژن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Children must be under supervision.",
+     "a": "الأطفال لازم يكونوا تحت إشراف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "code of conduct",
+    "ar": "مدونة سلوك",
+    "pron": "كود أوف كوندَكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The code of conduct is clear.",
+     "a": "مدونة السلوك واضحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "background check",
+    "ar": "فحص خلفية",
+    "pron": "باكجراوند تشيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A background check is required.",
+     "a": "فحص الخلفية مطلوب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It is mandatory.",
+     "a": "ده إلزامي."
+    },
+    {
+     "e": "Report any concern.",
+     "a": "بلّغ عن أي قلق."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I have a safeguarding certificate and a background check.",
+     "a": "معايا شهادة حماية وفحص خلفية."
+    },
+    {
+     "e": "Children must be under supervision at all times.",
+     "a": "الأطفال لازم يكونوا تحت إشراف طول الوقت."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن الحماية",
+    "model": "Safeguarding training is mandatory for every coach. I have a safeguarding certificate and a background check. Children must be under supervision at all times. I never work alone with a child behind closed doors. I report any concern immediately."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح التزامك بالحماية",
+    "model": "I have a safeguarding certificate and a background check. Children are always under supervision and I report any concern immediately."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «safeguarding»؟",
+    "options": [
+     "حماية",
+     "شهادة",
+     "إلزامي",
+     "يبلّغ عن قلق"
+    ],
+    "answer": 0,
+    "why": "safeguarding = حماية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «شهادة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "safeguarding",
+     "certificate",
+     "mandatory",
+     "report a concern"
+    ],
+    "answer": 1,
+    "why": "شهادة = certificate"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "a",
+     "and",
+     "have",
+     "check.",
+     "background",
+     "certificate",
+     "safeguarding"
+    ],
+    "answer": "I have a safeguarding certificate and a background check.",
+    "ar": "معايا شهادة حماية وفحص خلفية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I have a safeguarding certificate and a background check.» — إيه اللي بيطلبه؟",
+    "options": [
+     "إلزامي",
+     "يبلّغ عن قلق",
+     "معايا شهادة حماية وفحص خلفية.",
+     "ده إلزامي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: معايا شهادة حماية وفحص خلفية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «إلزامي» — تقول إيه في الملعب؟",
+    "options": [
+     "safeguarding",
+     "certificate",
+     "report a concern",
+     "mandatory"
+    ],
+    "answer": 3,
+    "why": "إلزامي = mandatory"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "safeguarding =؟",
+    "options": [
+     "حماية",
+     "تدريب",
+     "تقييم"
+    ],
+    "answer": 0,
+    "why": "safeguarding."
+   },
+   {
+    "q": "mandatory =؟",
+    "options": [
+     "إلزامي",
+     "اختياري",
+     "ممنوع"
+    ],
+    "answer": 0,
+    "why": "mandatory."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "safeguarding",
+     "back": "حماية"
+    },
+    {
+     "front": "certificate",
+     "back": "شهادة"
+    },
+    {
+     "front": "mandatory",
+     "back": "إلزامي"
+    },
+    {
+     "front": "report a concern",
+     "back": "يبلّغ عن قلق"
+    },
+    {
+     "front": "supervision",
+     "back": "إشراف"
+    },
+    {
+     "front": "code of conduct",
+     "back": "مدونة سلوك"
+    },
+    {
+     "front": "background check",
+     "back": "فحص خلفية"
+    }
+   ],
+   "prev": [
+    "U5-4-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: safeguarding, certificate, supervision.",
+   "bullets": [
+    "حماية · شهادة · إشراف"
+   ],
+   "examples": [
+    {
+     "e": "It is mandatory.",
+     "a": "ده إلزامي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Report any concern immediately.",
+    "a": "بلّغ عن أي قلق فورًا."
+   }
+  ]
+ },
+ "U5-4-L03": {
+  "id": "U5-4-L03",
+  "titleEn": "Insurance, documents and registration",
+  "goal": "تجهز أوراقك: تأمين، وثائق، تسجيل.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: My documents are complete. The club registration was confirmed.",
+   "الكلمات: valid, expiry, copy, original, confirm.",
+   "الأوراق الناقصة بتوقف الشغل."
+  ],
+  "words": [
+   {
+    "en": "valid",
+    "ar": "ساري",
+    "pron": "ڤالِد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The passport is valid.",
+     "a": "الجواز ساري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "expiry date",
+    "ar": "تاريخ الانتهاء",
+    "pron": "إكسپايري ديت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check the expiry date.",
+     "a": "شوف تاريخ الانتهاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "original",
+    "ar": "أصل",
+    "pron": "أوريجِنل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Bring the original documents.",
+     "a": "هات أصل المستندات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "copy",
+    "ar": "نسخة",
+    "pron": "كوپي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A copy is not enough.",
+     "a": "النسخة مش كفاية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confirm",
+    "ar": "يؤكد",
+    "pron": "كونفِرم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The registration was confirmed.",
+     "a": "التسجيل اتأكد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "complete",
+    "ar": "مكتمل",
+    "pron": "كومپليت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The file is complete.",
+     "a": "الملف مكتمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "requirement",
+    "ar": "متطلب",
+    "pron": "ريكوايرمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One requirement is a medical.",
+     "a": "متطلب واحد هو الكشف الطبي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My passport is valid.",
+     "a": "جوازي ساري."
+    },
+    {
+     "e": "The file is complete.",
+     "a": "الملف مكتمل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "My documents are complete and the club registration was confirmed.",
+     "a": "مستنداتي مكتملة وتسجيل النادي اتأكد."
+    },
+    {
+     "e": "One requirement is a medical certificate.",
+     "a": "متطلب واحد هو شهادة طبية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل عن أوراقك",
+    "model": "My passport is valid until 2029. I have the original documents and two copies. The club registration was confirmed last week. One requirement is a medical certificate. My file is complete."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح جاهزية أوراقك",
+    "model": "My documents are complete. The passport is valid and the registration was confirmed. I have the original medical certificate."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «valid»؟",
+    "options": [
+     "ساري",
+     "تاريخ الانتهاء",
+     "أصل",
+     "نسخة"
+    ],
+    "answer": 0,
+    "why": "valid = ساري"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تاريخ الانتهاء» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "valid",
+     "expiry date",
+     "original",
+     "copy"
+    ],
+    "answer": 1,
+    "why": "تاريخ الانتهاء = expiry date"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "My",
+     "are",
+     "and",
+     "the",
+     "was",
+     "club",
+     "complete",
+     "documents",
+     "confirmed.",
+     "registration"
+    ],
+    "answer": "My documents are complete and the club registration was confirmed.",
+    "ar": "مستنداتي مكتملة وتسجيل النادي اتأكد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «My documents are complete and the club registration was confirmed.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أصل",
+     "نسخة",
+     "مستنداتي مكتملة وتسجيل النادي اتأكد.",
+     "جوازي ساري."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: مستنداتي مكتملة وتسجيل النادي اتأكد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أصل» — تقول إيه في الملعب؟",
+    "options": [
+     "valid",
+     "expiry date",
+     "copy",
+     "original"
+    ],
+    "answer": 3,
+    "why": "أصل = original"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "valid =؟",
+    "options": [
+     "ساري",
+     "منتهي",
+     "ناقص"
+    ],
+    "answer": 0,
+    "why": "valid."
+   },
+   {
+    "q": "requirement =؟",
+    "options": [
+     "متطلب",
+     "نسخة",
+     "تأمين"
+    ],
+    "answer": 0,
+    "why": "requirement."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "valid",
+     "back": "ساري"
+    },
+    {
+     "front": "expiry date",
+     "back": "تاريخ الانتهاء"
+    },
+    {
+     "front": "original",
+     "back": "أصل"
+    },
+    {
+     "front": "copy",
+     "back": "نسخة"
+    },
+    {
+     "front": "confirm",
+     "back": "يؤكد"
+    },
+    {
+     "front": "complete",
+     "back": "مكتمل"
+    },
+    {
+     "front": "requirement",
+     "back": "متطلب"
+    }
+   ],
+   "prev": [
+    "U5-4-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: valid, expiry, complete.",
+   "bullets": [
+    "ساري · انتهاء · مكتمل"
+   ],
+   "examples": [
+    {
+     "e": "The file is complete.",
+     "a": "الملف مكتمل."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The registration was confirmed.",
+    "a": "التسجيل اتأكد."
+   }
+  ]
+ },
+ "U5-4-L04": {
+  "id": "U5-4-L04",
+  "titleEn": "Writing to a federation",
+  "goal": "تكتب خطاب رسمي لاتحاد.",
+  "minutes": 30,
+  "explain": [
+   "البنية: عنوان رسمي · الغرض · التفاصيل · الطلب · التوقيع.",
+   "عبارات: I am writing on behalf of… I would be grateful if… Yours faithfully.",
+   "الرسمية بتبني مصداقية."
+  ],
+  "words": [
+   {
+    "en": "on behalf of",
+    "ar": "بالنيابة عن",
+    "pron": "أون بيهالف أوف",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I am writing on behalf of the academy.",
+     "a": "بكتب بالنيابة عن الأكاديمية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I would be grateful",
+    "ar": "سأكون ممتنًا",
+    "pron": "آي وود بي جريتـفَل",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I would be grateful for a reply.",
+     "a": "هكون ممتن للرد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "enclose",
+    "ar": "أرفق",
+    "pron": "إنكلوز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I enclose the documents.",
+     "a": "أرفق المستندات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "request",
+    "ar": "أطلب",
+    "pron": "ريكوِست",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I request a meeting.",
+     "a": "أطلب اجتماع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Yours faithfully",
+    "ar": "وتفضلوا بقبول الاحترام",
+    "pron": "يورز فيثفلي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Yours faithfully, Mohamed Ali.",
+     "a": "وتفضلوا بقبول الاحترام، محمد علي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reference number",
+    "ar": "رقم مرجعي",
+    "pron": "ريفَرنس نَمبَر",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The reference number is 2024/17.",
+     "a": "الرقم المرجعي 2024/17"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attach",
+    "ar": "يرفق",
+    "pron": "أتاتش",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Please find attached the plan.",
+     "a": "الخطة مرفقة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I am writing on behalf of my team.",
+     "a": "بكتب بالنيابة عن فريقي."
+    },
+    {
+     "e": "I would be grateful for a reply.",
+     "a": "هكون ممتن للرد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I am writing on behalf of the academy to request a friendly match.",
+     "a": "بكتب بالنيابة عن الأكاديمية لطلب مباراة ودية."
+    },
+    {
+     "e": "I enclose the player list and the club licence.",
+     "a": "أرفق قائمة اللاعيبة ورخصة النادي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطاب رسمي 6 سطور",
+    "model": "Dear Sir or Madam, I am writing on behalf of Cairo Youth Academy to request a friendly match in March. I enclose the player list and our club licence. I would be grateful for a reply before 20 February. Yours faithfully, Mohamed Ali, Head Coach."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ الخطاب بصوت عالي",
+    "model": "Dear Sir or Madam, I am writing on behalf of Cairo Youth Academy to request a friendly match. I would be grateful for a reply."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «on behalf of»؟",
+    "options": [
+     "بالنيابة عن",
+     "سأكون ممتنًا",
+     "أرفق",
+     "أطلب"
+    ],
+    "answer": 0,
+    "why": "on behalf of = بالنيابة عن"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «سأكون ممتنًا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "on behalf of",
+     "I would be grateful",
+     "enclose",
+     "request"
+    ],
+    "answer": 1,
+    "why": "سأكون ممتنًا = I would be grateful"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "am",
+     "on",
+     "of",
+     "to",
+     "the",
+     "behalf",
+     "match.",
+     "writing",
+     "academy",
+     "request",
+     "friendly"
+    ],
+    "answer": "I am writing on behalf of the academy to request a friendly match.",
+    "ar": "بكتب بالنيابة عن الأكاديمية لطلب مباراة ودية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I am writing on behalf of the academy to request a friendly match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أرفق",
+     "أطلب",
+     "بكتب بالنيابة عن الأكاديمية لطلب مباراة ودية.",
+     "بكتب بالنيابة عن فريقي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بكتب بالنيابة عن الأكاديمية لطلب مباراة ودية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أرفق» — تقول إيه في الملعب؟",
+    "options": [
+     "on behalf of",
+     "I would be grateful",
+     "request",
+     "enclose"
+    ],
+    "answer": 3,
+    "why": "أرفق = enclose"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "on behalf of =؟",
+    "options": [
+     "بالنيابة عن",
+     "بسبب",
+     "ضد"
+    ],
+    "answer": 0,
+    "why": "on behalf of."
+   },
+   {
+    "q": "enclose =؟",
+    "options": [
+     "أرفق",
+     "ألغي",
+     "أطلب"
+    ],
+    "answer": 0,
+    "why": "enclose."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "on behalf of",
+     "back": "بالنيابة عن"
+    },
+    {
+     "front": "I would be grateful",
+     "back": "سأكون ممتنًا"
+    },
+    {
+     "front": "enclose",
+     "back": "أرفق"
+    },
+    {
+     "front": "request",
+     "back": "أطلب"
+    },
+    {
+     "front": "Yours faithfully",
+     "back": "وتفضلوا بقبول الاحترام"
+    },
+    {
+     "front": "reference number",
+     "back": "رقم مرجعي"
+    },
+    {
+     "front": "attach",
+     "back": "يرفق"
+    }
+   ],
+   "prev": [
+    "U5-4-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: on behalf of, I would be grateful, yours faithfully.",
+   "bullets": [
+    "بالنيابة · ممتن · الاحترام"
+   ],
+   "examples": [
+    {
+     "e": "I would be grateful for a reply.",
+     "a": "هكون ممتن للرد."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I enclose the documents.",
+    "a": "أرفق المستندات."
+   }
+  ]
+ },
+ "U5-4-L05": {
+  "id": "U5-4-L05",
+  "titleEn": "Reading regulations for obligations",
+  "goal": "تقرأ لائحة وتستخرج الالتزامات والمواعيد.",
+  "minutes": 28,
+  "explain": [
+   "كلمات اللوائح: shall, must, may not, is required to, no later than.",
+   "الجمل: Clubs shall submit the list no later than seven days before the match.",
+   "اللائحة بتحمي النادي من العقوبات."
+  ],
+  "words": [
+   {
+    "en": "shall",
+    "ar": "يجب (قانوني)",
+    "pron": "شال",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "Clubs shall submit the list.",
+     "a": "الأندية يجب أن تقدم القائمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "must",
+    "ar": "لازم",
+    "pron": "مَست",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "Coaches must hold a licence.",
+     "a": "المدربين لازم يكون معاهم رخصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "may not",
+    "ar": "غير مسموح",
+    "pron": "مي نوت",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "Players may not play for two clubs.",
+     "a": "مش مسموح للاعب يلعب لناديين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "is required to",
+    "ar": "مطلوب منه",
+    "pron": "إز ريكوايرد تو",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "Each club is required to register.",
+     "a": "كل نادي مطلوب منه التسجيل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "no later than",
+    "ar": "في موعد أقصاه",
+    "pron": "نو ليتَر ذان",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "No later than seven days before.",
+     "a": "في موعد أقصاه سبع أيام قبل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "penalty",
+    "ar": "عقوبة",
+    "pron": "پينالتي",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "The penalty is a fine.",
+     "a": "العقوبة غرامة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "comply with",
+    "ar": "يلتزم بـ",
+    "pron": "كومپلاي ويث",
+    "pos": "أداة",
+    "ipa": "",
+    "ex": {
+     "e": "Clubs must comply with the rules.",
+     "a": "الأندية لازم تلتزم بالقواعد"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "No later than Friday.",
+     "a": "في موعد أقصاه الجمعة."
+    },
+    {
+     "e": "You must comply with the rules.",
+     "a": "لازم تلتزم بالقواعد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Clubs shall submit the list no later than seven days before the match.",
+     "a": "الأندية يجب أن تقدم القائمة في موعد أقصاه سبع أيام قبل الماتش."
+    },
+    {
+     "e": "Coaches must hold a licence and comply with the safeguarding rules.",
+     "a": "المدربين لازم يكون معاهم رخصة ويلتزموا بقواعد الحماية."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "استخرج 4 التزامات من اللائحة",
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid licence. Players may not play for two clubs in the same season. Each club is required to register its academy. The penalty is a fine."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص الالتزامات",
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a licence and players may not play for two clubs."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «shall»؟",
+    "options": [
+     "يجب (قانوني)",
+     "لازم",
+     "غير مسموح",
+     "مطلوب منه"
+    ],
+    "answer": 0,
+    "why": "shall = يجب (قانوني)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «لازم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "shall",
+     "must",
+     "may not",
+     "is required to"
+    ],
+    "answer": 1,
+    "why": "لازم = must"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "no",
+     "the",
+     "the",
+     "list",
+     "than",
+     "days",
+     "Clubs",
+     "shall",
+     "later",
+     "seven",
+     "submit",
+     "before",
+     "match."
+    ],
+    "answer": "Clubs shall submit the list no later than seven days before the match.",
+    "ar": "الأندية يجب أن تقدم القائمة في موعد أقصاه سبع أيام قبل الماتش."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Clubs shall submit the list no later than seven days before the match.» — إيه اللي بيطلبه؟",
+    "options": [
+     "غير مسموح",
+     "مطلوب منه",
+     "الأندية يجب أن تقدم القائمة في موعد أقصاه سبع أيام قبل الماتش.",
+     "في موعد أقصاه الجمعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الأندية يجب أن تقدم القائمة في موعد أقصاه سبع أيام قبل الماتش."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «غير مسموح» — تقول إيه في الملعب؟",
+    "options": [
+     "shall",
+     "must",
+     "is required to",
+     "may not"
+    ],
+    "answer": 3,
+    "why": "غير مسموح = may not"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "no later than =؟",
+    "options": [
+     "في موعد أقصاه",
+     "بعد",
+     "قبل بأسبوع"
+    ],
+    "answer": 0,
+    "why": "no later than."
+   },
+   {
+    "q": "comply with =؟",
+    "options": [
+     "يلتزم بـ",
+     "يعترض على",
+     "يطلب"
+    ],
+    "answer": 0,
+    "why": "comply with."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "shall",
+     "back": "يجب (قانوني)"
+    },
+    {
+     "front": "must",
+     "back": "لازم"
+    },
+    {
+     "front": "may not",
+     "back": "غير مسموح"
+    },
+    {
+     "front": "is required to",
+     "back": "مطلوب منه"
+    },
+    {
+     "front": "no later than",
+     "back": "في موعد أقصاه"
+    },
+    {
+     "front": "penalty",
+     "back": "عقوبة"
+    },
+    {
+     "front": "comply with",
+     "back": "يلتزم بـ"
+    }
+   ],
+   "prev": [
+    "U5-4-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: shall, may not, no later than.",
+   "bullets": [
+    "يجب · غير مسموح · موعد أقصى"
+   ],
+   "examples": [
+    {
+     "e": "Coaches must hold a licence.",
+     "a": "المدربين لازم يكون معاهم رخصة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The penalty is a fine.",
+    "a": "العقوبة غرامة."
    }
   ]
  }
