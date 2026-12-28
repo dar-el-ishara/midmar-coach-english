@@ -1,4 +1,4 @@
-/* دروس b1 — 5 درسًا مكتوبًا */
+/* دروس b1 — 10 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -1425,6 +1425,1397 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "In addition, we worked on set pieces.",
     "a": "كمان اشتغلنا على الكرات الثابتة."
+   }
+  ]
+ },
+ "U4-1-L06": {
+  "id": "U4-1-L06",
+  "titleEn": "Reading: a foreign coaching article",
+  "goal": "تقرأ مقال تدريبي أجنبي وتستخرج الفكرة والأدلة.",
+  "minutes": 28,
+  "explain": [
+   "النص: Modern pressing is not about running more. It is about running together. A compact block of eight players can win the ball in six seconds if the first press is correct.",
+   "اقرأ مرة للفكرة، ومرة للأرقام والكلمات المفتاحية.",
+   "بعدها لخص في 3 جمل."
+  ],
+  "words": [
+   {
+    "en": "article",
+    "ar": "مقال",
+    "pron": "آرتِكل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching article.",
+     "a": "مقال تدريبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "according to the article",
+    "ar": "حسب المقال",
+    "pron": "أكوردينج تو ذي آرتِكل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "According to the article, pressing is collective.",
+     "a": "حسب المقال الضغط جماعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "key point",
+    "ar": "النقطة المفتاحية",
+    "pron": "كي پوينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The key point is compactness.",
+     "a": "النقطة المفتاحية التقارب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "pron": "إڤيدنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is no evidence for that.",
+     "a": "مفيش دليل على ده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "claim",
+    "ar": "يدّعي",
+    "pron": "كليم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The author claims pressing wins games.",
+     "a": "المؤلف بيدّعي إن الضغط بيكسب الماتشات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "summary",
+    "ar": "ملخص",
+    "pron": "سَمَري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Write a short summary.",
+     "a": "اكتب ملخص قصير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "According to the article, prices are rising.",
+     "a": "حسب المقال الأسعار بتزيد."
+    },
+    {
+     "e": "The key point is simple.",
+     "a": "النقطة المفتاحية بسيطة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "According to the article, pressing is collective, not individual.",
+     "a": "حسب المقال الضغط جماعي مش فردي."
+    },
+    {
+     "e": "The key point is that eight compact players can win the ball quickly.",
+     "a": "النقطة المفتاحية إن تمانية لاعبين قريبين يقدروا يكسبوا الكورة بسرعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ملخص 3 جمل للمقال",
+    "model": "The article says pressing is collective. A compact block can win the ball quickly. The key point is running together, not running more."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص المقال في 30 ثانية",
+    "model": "According to the article, pressing is about running together. A compact block of eight can win the ball in six seconds."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «article»؟",
+    "options": [
+     "مقال",
+     "حسب المقال",
+     "النقطة المفتاحية",
+     "دليل"
+    ],
+    "answer": 0,
+    "why": "article = مقال"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حسب المقال» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "article",
+     "according to the article",
+     "key point",
+     "evidence"
+    ],
+    "answer": 1,
+    "why": "حسب المقال = according to the article"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "to",
+     "is",
+     "the",
+     "not",
+     "article,",
+     "pressing",
+     "According",
+     "collective,",
+     "individual."
+    ],
+    "answer": "According to the article, pressing is collective, not individual.",
+    "ar": "حسب المقال الضغط جماعي مش فردي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «According to the article, pressing is collective, not individual.» — إيه اللي بيطلبه؟",
+    "options": [
+     "النقطة المفتاحية",
+     "دليل",
+     "حسب المقال الضغط جماعي مش فردي.",
+     "حسب المقال الأسعار بتزيد."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: حسب المقال الضغط جماعي مش فردي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «النقطة المفتاحية» — تقول إيه في الملعب؟",
+    "options": [
+     "article",
+     "according to the article",
+     "evidence",
+     "key point"
+    ],
+    "answer": 3,
+    "why": "النقطة المفتاحية = key point"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "claim =؟",
+    "options": [
+     "يدّعي",
+     "يثبت",
+     "ينفي"
+    ],
+    "answer": 0,
+    "why": "claim = يدّعي."
+   },
+   {
+    "q": "key point =؟",
+    "options": [
+     "النقطة المفتاحية",
+     "العنوان",
+     "المؤلف"
+    ],
+    "answer": 0,
+    "why": "key point."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "article",
+     "back": "مقال"
+    },
+    {
+     "front": "according to the article",
+     "back": "حسب المقال"
+    },
+    {
+     "front": "key point",
+     "back": "النقطة المفتاحية"
+    },
+    {
+     "front": "evidence",
+     "back": "دليل"
+    },
+    {
+     "front": "claim",
+     "back": "يدّعي"
+    },
+    {
+     "front": "summary",
+     "back": "ملخص"
+    }
+   ],
+   "prev": [
+    "U4-1-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: article, key point, summary.",
+   "bullets": [
+    "مقال · نقطة مفتاحية · ملخص"
+   ],
+   "examples": [
+    {
+     "e": "Write a short summary.",
+     "a": "اكتب ملخص قصير."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "There is no evidence for that.",
+    "a": "مفيش دليل على ده."
+   }
+  ]
+ },
+ "U4-1-L07": {
+  "id": "U4-1-L07",
+  "titleEn": "Writing a 150-word weekly report",
+  "goal": "تكتب تقرير أسبوعي 150 كلمة بأسلوب مهني.",
+  "minutes": 30,
+  "explain": [
+   "الهيكل: عنوان · ما اتعمل · النتائج · المشاكل · خطة الأسبوع الجاي.",
+   "استخدم المجهول والمضارع التام وأدوات الربط.",
+   "150 كلمة = 10 جمل تقريبًا."
+  ],
+  "words": [
+   {
+    "en": "weekly report",
+    "ar": "تقرير أسبوعي",
+    "pron": "ويكلي رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A weekly report.",
+     "a": "تقرير أسبوعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "this week",
+    "ar": "الأسبوع ده",
+    "pron": "ذيس ويك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "This week we worked on build-up.",
+     "a": "الأسبوع ده اشتغلنا على البناء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "outcome",
+    "ar": "نتيجة",
+    "pron": "أوتكَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The outcome was positive.",
+     "a": "النتيجة كانت إيجابية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "issue",
+    "ar": "مشكلة",
+    "pron": "إيشو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One issue was the weather.",
+     "a": "مشكلة واحدة كانت الجو"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next steps",
+    "ar": "الخطوات الجاية",
+    "pron": "نيكست ستيپس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Next steps: finishing.",
+     "a": "الخطوات الجاية: الإنهاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attach",
+    "ar": "يرفق",
+    "pron": "أتاتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Please find the plan attached.",
+     "a": "الخطة مرفقة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Please find the file attached.",
+     "a": "الملف مرفق."
+    },
+    {
+     "e": "Next steps are clear.",
+     "a": "الخطوات الجاية واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "This week we worked on build-up and pressing. The outcome was positive, but one issue was the pitch.",
+     "a": "الأسبوع ده اشتغلنا على البناء من الخلف والضغط. النتيجة كانت إيجابية، بس في مشكلة في الملعب."
+    },
+    {
+     "e": "Next steps: finishing and set pieces.",
+     "a": "الخطوات الجاية: الإنهاء والكرات الثابتة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير أسبوعي 150 كلمة",
+    "model": "Weekly report. This week the under-14 team worked on build-up play and pressing. Two sessions were delivered and one match was played. The outcome was positive: we won two-one and the players were more compact. One issue was the pitch, so the last session was moved indoors. Next steps: finishing and set pieces. The plan for next week is attached. Mohamed Ali, coach."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقرير بصوت عالي",
+    "model": "Weekly report. This week we worked on build-up and pressing. The outcome was positive. Next steps are finishing and set pieces."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «weekly report»؟",
+    "options": [
+     "تقرير أسبوعي",
+     "الأسبوع ده",
+     "نتيجة",
+     "مشكلة"
+    ],
+    "answer": 0,
+    "why": "weekly report = تقرير أسبوعي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الأسبوع ده» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "weekly report",
+     "this week",
+     "outcome",
+     "issue"
+    ],
+    "answer": 1,
+    "why": "الأسبوع ده = this week"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "on",
+     "and",
+     "The",
+     "was",
+     "but",
+     "one",
+     "was",
+     "the",
+     "This",
+     "week",
+     "issue",
+     "worked",
+     "pitch.",
+     "outcome",
+     "build-up",
+     "pressing.",
+     "positive,"
+    ],
+    "answer": "This week we worked on build-up and pressing. The outcome was positive, but one issue was the pitch.",
+    "ar": "الأسبوع ده اشتغلنا على البناء من الخلف والضغط. النتيجة كانت إيجابية، بس في مشكلة في الملعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «This week we worked on build-up and pressing. The outcome was positive, but one issue was the pitch.» — إيه اللي بيطلبه؟",
+    "options": [
+     "نتيجة",
+     "مشكلة",
+     "الأسبوع ده اشتغلنا على البناء من الخلف والضغط. النتيجة كانت إيجابية، بس في مشكلة في الملعب.",
+     "الملف مرفق."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الأسبوع ده اشتغلنا على البناء من الخلف والضغط. النتيجة كانت إيجابية، بس في مشكلة في الملعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «نتيجة» — تقول إيه في الملعب؟",
+    "options": [
+     "weekly report",
+     "this week",
+     "issue",
+     "outcome"
+    ],
+    "answer": 3,
+    "why": "نتيجة = outcome"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«الخطوات الجاية» =؟",
+    "options": [
+     "Next steps",
+     "Last steps",
+     "First steps"
+    ],
+    "answer": 0,
+    "why": "Next steps."
+   },
+   {
+    "q": "issue معناها هنا؟",
+    "options": [
+     "مشكلة",
+     "عدد",
+     "نسخة"
+    ],
+    "answer": 0,
+    "why": "issue = مشكلة."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "weekly report",
+     "back": "تقرير أسبوعي"
+    },
+    {
+     "front": "this week",
+     "back": "الأسبوع ده"
+    },
+    {
+     "front": "outcome",
+     "back": "نتيجة"
+    },
+    {
+     "front": "issue",
+     "back": "مشكلة"
+    },
+    {
+     "front": "next steps",
+     "back": "الخطوات الجاية"
+    },
+    {
+     "front": "attach",
+     "back": "يرفق"
+    }
+   ],
+   "prev": [
+    "U4-1-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "4 أجزاء: this week, outcome, issue, next steps.",
+   "bullets": [
+    "الأسبوع ده · النتيجة · المشكلة · الجاي"
+   ],
+   "examples": [
+    {
+     "e": "This week we worked on pressing.",
+     "a": "الأسبوع ده اشتغلنا على الضغط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Please find the plan attached.",
+    "a": "الخطة مرفقة."
+   }
+  ]
+ },
+ "U4-1-L08": {
+  "id": "U4-1-L08",
+  "titleEn": "Daily life: a housing problem",
+  "goal": "تحل مشكلة سكن مع المالك بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: The heating is not working. The water is cold. Could you send someone?",
+   "الحل: I would like a repair or a reduction in the rent.",
+   "محتاجة نبرة محترمة وواضحة."
+  ],
+  "words": [
+   {
+    "en": "landlord",
+    "ar": "مالك العقار",
+    "pron": "لاندلورد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I called the landlord.",
+     "a": "كلمت المالك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "rent",
+    "ar": "إيجار",
+    "pron": "رِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The rent is due on Friday.",
+     "a": "الإيجار مستحق الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "heating",
+    "ar": "تدفئة",
+    "pron": "هيتينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The heating is not working.",
+     "a": "التدفئة مش شغالة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "repair",
+    "ar": "إصلاح",
+    "pron": "رِپير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need a repair.",
+     "a": "محتاج إصلاح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "leak",
+    "ar": "تسريب",
+    "pron": "ليك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is a leak in the bathroom.",
+     "a": "في تسريب في الحمام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "deposit",
+    "ar": "تأمين",
+    "pron": "ديپوزيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The deposit was paid.",
+     "a": "التأمين اتدفع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "contract",
+    "ar": "عقد",
+    "pron": "كونتراكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The contract is for six months.",
+     "a": "العقد لمدة ست شهور"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "notice",
+    "ar": "إشعار",
+    "pron": "نوتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I gave two weeks' notice.",
+     "a": "أديت إشعار بأسبوعين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "There is a leak in the bathroom.",
+     "a": "في تسريب في الحمام."
+    },
+    {
+     "e": "Could you send someone to repair it?",
+     "a": "ممكن تبعت حد يصلحه؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I need to be clear and polite when I ask for a repair.",
+     "a": "لازم أكون واضح ومحترم لما أطلب إصلاح."
+    },
+    {
+     "e": "The club pays the rent for the flat.",
+     "a": "النادي بيدفع إيجار الشقة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب رسالة للمالك 5 سطور",
+    "model": "Dear Mr Smith, the heating in the flat is not working and there is a leak in the bathroom. Could you send someone to repair it this week? I would also like to discuss the rent. Thank you, Mohamed."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل مكالمة مع المالك",
+    "model": "Hello, this is Mohamed from flat four. The heating is not working. Could you send someone this week?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «landlord»؟",
+    "options": [
+     "مالك العقار",
+     "إيجار",
+     "تدفئة",
+     "إصلاح"
+    ],
+    "answer": 0,
+    "why": "landlord = مالك العقار"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إيجار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "landlord",
+     "rent",
+     "heating",
+     "repair"
+    ],
+    "answer": 1,
+    "why": "إيجار = rent"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "I",
+     "a",
+     "to",
+     "be",
+     "and",
+     "ask",
+     "for",
+     "need",
+     "when",
+     "clear",
+     "polite",
+     "repair."
+    ],
+    "answer": "I need to be clear and polite when I ask for a repair.",
+    "ar": "لازم أكون واضح ومحترم لما أطلب إصلاح."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I need to be clear and polite when I ask for a repair.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تدفئة",
+     "إصلاح",
+     "لازم أكون واضح ومحترم لما أطلب إصلاح.",
+     "في تسريب في الحمام."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: لازم أكون واضح ومحترم لما أطلب إصلاح."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تدفئة» — تقول إيه في الملعب؟",
+    "options": [
+     "landlord",
+     "rent",
+     "repair",
+     "heating"
+    ],
+    "answer": 3,
+    "why": "تدفئة = heating"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "landlord =؟",
+    "options": [
+     "مالك العقار",
+     "المستأجر",
+     "الجار"
+    ],
+    "answer": 0,
+    "why": "landlord."
+   },
+   {
+    "q": "«تسريب» =؟",
+    "options": [
+     "leak",
+     "rent",
+     "deposit"
+    ],
+    "answer": 0,
+    "why": "leak."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "landlord",
+     "back": "مالك العقار"
+    },
+    {
+     "front": "rent",
+     "back": "إيجار"
+    },
+    {
+     "front": "heating",
+     "back": "تدفئة"
+    },
+    {
+     "front": "repair",
+     "back": "إصلاح"
+    },
+    {
+     "front": "leak",
+     "back": "تسريب"
+    },
+    {
+     "front": "deposit",
+     "back": "تأمين"
+    },
+    {
+     "front": "contract",
+     "back": "عقد"
+    },
+    {
+     "front": "notice",
+     "back": "إشعار"
+    }
+   ],
+   "prev": [
+    "U4-1-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: landlord, repair, leak.",
+   "bullets": [
+    "مالك · إصلاح · تسريب"
+   ],
+   "examples": [
+    {
+     "e": "I need a repair.",
+     "a": "محتاج إصلاح."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The rent is due on Friday.",
+    "a": "الإيجار مستحق الجمعة."
+   }
+  ]
+ },
+ "U4-1-L09": {
+  "id": "U4-1-L09",
+  "titleEn": "Listening: a five-minute coaching podcast",
+  "goal": "تسمع بودكاست تدريبي وتستخرج 5 أفكار.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع مدرب بيتكلم عن الضغط والتحولات.",
+   "دوّن: الفكرة الرئيسية، مثالين، رقمين، توصية.",
+   "الاستماع الطويل مهارة B1 الأساسية."
+  ],
+  "words": [
+   {
+    "en": "podcast",
+    "ar": "بودكاست",
+    "pron": "پودكاست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching podcast.",
+     "a": "بودكاست تدريبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "episode",
+    "ar": "حلقة",
+    "pron": "إپيسود",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Episode twelve.",
+     "a": "الحلقة 12"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "host",
+    "ar": "المقدّم",
+    "pron": "هوست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The host asked about pressing.",
+     "a": "المقدم سأل عن الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "guest",
+    "ar": "الضيف",
+    "pron": "جِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The guest is a youth coach.",
+     "a": "الضيف مدرب ناشئين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "main idea",
+    "ar": "الفكرة الرئيسية",
+    "pron": "مين آيديا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The main idea is compactness.",
+     "a": "الفكرة الرئيسية التقارب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My recommendation is simple.",
+     "a": "توصيتي بسيطة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I listen to a podcast every morning.",
+     "a": "بسمع بودكاست كل صباح."
+    },
+    {
+     "e": "The guest was interesting.",
+     "a": "الضيف كان مثير للاهتمام."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The guest said pressing must be collective.",
+     "a": "الضيف قال إن الضغط لازم يكون جماعي."
+    },
+    {
+     "e": "His recommendation was to train transitions every session.",
+     "a": "توصيته كانت نتدرب على التحولات كل حصة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 أفكار من البودكاست",
+    "model": "The main idea is collective pressing. The guest gave two examples from youth football. He mentioned six seconds to win the ball. His recommendation was to train transitions. The host asked about compactness."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص البودكاست في 40 ثانية",
+    "model": "The main idea is that pressing must be collective. The guest recommended training transitions every session."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «podcast»؟",
+    "options": [
+     "بودكاست",
+     "حلقة",
+     "المقدّم",
+     "الضيف"
+    ],
+    "answer": 0,
+    "why": "podcast = بودكاست"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حلقة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "podcast",
+     "episode",
+     "host",
+     "guest"
+    ],
+    "answer": 1,
+    "why": "حلقة = episode"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "be",
+     "The",
+     "said",
+     "must",
+     "guest",
+     "pressing",
+     "collective."
+    ],
+    "answer": "The guest said pressing must be collective.",
+    "ar": "الضيف قال إن الضغط لازم يكون جماعي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The guest said pressing must be collective.» — إيه اللي بيطلبه؟",
+    "options": [
+     "المقدّم",
+     "الضيف",
+     "الضيف قال إن الضغط لازم يكون جماعي.",
+     "بسمع بودكاست كل صباح."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الضيف قال إن الضغط لازم يكون جماعي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «المقدّم» — تقول إيه في الملعب؟",
+    "options": [
+     "podcast",
+     "episode",
+     "guest",
+     "host"
+    ],
+    "answer": 3,
+    "why": "المقدّم = host"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "guest =؟",
+    "options": [
+     "الضيف",
+     "المقدّم",
+     "الحلقة"
+    ],
+    "answer": 0,
+    "why": "guest = الضيف."
+   },
+   {
+    "q": "recommendation =؟",
+    "options": [
+     "توصية",
+     "سؤال",
+     "ملخص"
+    ],
+    "answer": 0,
+    "why": "recommendation."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "podcast",
+     "back": "بودكاست"
+    },
+    {
+     "front": "episode",
+     "back": "حلقة"
+    },
+    {
+     "front": "host",
+     "back": "المقدّم"
+    },
+    {
+     "front": "guest",
+     "back": "الضيف"
+    },
+    {
+     "front": "main idea",
+     "back": "الفكرة الرئيسية"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    }
+   ],
+   "prev": [
+    "U4-1-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: podcast, host, guest.",
+   "bullets": [
+    "بودكاست · مقدم · ضيف"
+   ],
+   "examples": [
+    {
+     "e": "A coaching podcast.",
+     "a": "بودكاست تدريبي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The main idea is compactness.",
+    "a": "الفكرة الرئيسية التقارب."
+   }
+  ]
+ },
+ "U4-1-L10": {
+  "id": "U4-1-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع الوحدة وتختبر نفسك في الأزمنة والربط.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: present perfect, perfect continuous, first conditional, passive, linking.",
+   "اختبر نفسك: اكتب 6 جمل فيها 4 تراكيب مختلفة.",
+   "لو عرفت، انت جاهز للتكتيك المتقدم."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I'm ready for B1 tactics.",
+     "a": "جاهز لتكتيك B1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident writing reports.",
+     "a": "حاسس بثقة في كتابة التقارير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident writing reports.",
+     "a": "حاسس بثقة في كتابة التقارير."
+    },
+    {
+     "e": "Clear progress.",
+     "a": "تقدم واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the report and the plan.",
+     "a": "خلينا نراجع التقرير والخطة."
+    },
+    {
+     "e": "You have improved a lot this month.",
+     "a": "اتحسنت كتير الشهر ده."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل بأربع تراكيب",
+    "model": "I have coached for four years. He has been training since January. If we press high, we will win the ball. The session was cancelled. Although we were tired, we pressed. Therefore, we changed the shape."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الجمل بصوت عالي",
+    "model": "I have coached for four years. If we press high, we will win the ball. The session was cancelled."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "and",
+     "the",
+     "Let's",
+     "plan.",
+     "review",
+     "report"
+    ],
+    "answer": "Let's review the report and the plan.",
+    "ar": "خلينا نراجع التقرير والخطة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the report and the plan.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع التقرير والخطة.",
+     "حاسس بثقة في كتابة التقارير."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع التقرير والخطة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«الحصة اتلغت» =؟",
+    "options": [
+     "The session was cancelled.",
+     "The session has cancelled.",
+     "The session cancelled."
+    ],
+    "answer": 0,
+    "why": "passive."
+   },
+   {
+    "q": "الصح: If he trains, he ___ improve.",
+    "options": [
+     "will",
+     "would",
+     "is"
+    ],
+    "answer": 0,
+    "why": "first conditional."
+   },
+   {
+    "q": "although =؟",
+    "options": [
+     "مع إن",
+     "لأن",
+     "لذلك"
+    ],
+    "answer": 0,
+    "why": "although."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U4-1-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: have + V3, if + present, was + V3.",
+   "bullets": [
+    "خبرة · شرط · مجهول"
+   ],
+   "examples": [
+    {
+     "e": "I have coached for four years.",
+     "a": "درّبت أربع سنين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Therefore, we changed the shape.",
+    "a": "لذلك غيرنا الشكل."
    }
   ]
  }
