@@ -506,10 +506,10 @@
         var badge = r ? (r.passed ? '<span class="pill ok">نجحت · ' + Math.round(r.total * 100) + '%</span>' : '<span class="pill warn">' + Math.round(r.total * 100) + '%</span>') : '<span class="pill gray">لسه</span>';
         return '<a class="card tight" href="#/exittest/' + t.id + '" style="text-decoration:none;color:inherit;display:block">' +
           '<div class="row between"><b>' + esc(t.cefr) + ' — ' + esc(t.title_ar) + '</b>' + badge + '</div>' +
-          '<div class="tiny">استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي · النجاح: ٦٠٪ لكل قسم و٦٥٪ إجمالي</div></a>';
+          '<div class="tiny">استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي · قواعد B2 (S4 وS5) · النجاح: ٦٠٪ لكل قسم و٦٥٪ إجمالي</div></a>';
       }).join("");
       return '<h1>اختبارات الخروج</h1>' +
-        '<div class="card"><b>إكمال الدروس مش دليل إنك وصلت المستوى.</b><div class="tiny">الاختبارات دي هي اللي بتقيس. كل اختبار بيغطي ست أقسام، وكل قسم له معيار نجاح معلن. التقييم الآلي بيغطي الاستماع والقراءة والإنجليزي العام والكروي، والكتابة بخمسة معايير. الكلام محتاج مدرس للحكم النهائي على النطق.</div></div>' +
+        '<div class="card"><b>إكمال الدروس مش دليل إنك وصلت المستوى.</b><div class="tiny">الاختبارات دي هي اللي بتقيس. كل اختبار بيغطي الأقسام الستة الأساسية، وS4 وS5 فيهم قسم قواعد B2 زيادة. التقييم الآلي بيغطي الاستماع والقراءة والإنجليزي العام والكروي وقواعد B2، والكتابة بخمسة معايير. الكلام محتاج مدرس للحكم النهائي على النطق.</div></div>' +
         rows + '<div class="tiny">الصوت في قسم الاستماع صوت المتصفح (speechSynthesis) — مفيش تسجيلات بشرية في النسخة دي.</div>';
     }
     var T = list.filter(function (t) { return t.id === stage; })[0];
@@ -787,10 +787,15 @@
       var total = keys.reduce(function (a, k) { return a + dist[k]; }, 0);
       return (max / total) <= 0.5 ? true : "موضع واحد فيه " + Math.round(100 * max / total) + "%";
     });
-    t("اختبارات الخروج الستة موجودة بستة أقسام", function () {
+    t("اختبارات الخروج الستة موجودة بأقسامها الستة الأساسية", function () {
       var T = window.EXITTESTS || [];
       if (T.length !== 6) return "عدد الاختبارات " + T.length;
-      var bad = T.filter(function (t) { return (t.sections || []).length !== 6 || !t.pass || !t.pass.section || !t.pass.total; });
+      var NEED = ["listening", "speaking", "reading", "writing", "general", "football"];
+      var bad = T.filter(function (t) {
+        if (!t.pass || !t.pass.section || !t.pass.total) return true;
+        var ids = (t.sections || []).map(function (s) { return s.id; });
+        return NEED.some(function (x) { return ids.indexOf(x) < 0; });
+      });
       if (bad.length) return "اختبار ناقص: " + bad[0].id;
       var empty = T.filter(function (t) { return t.sections.some(function (s) { return !s.items || !s.items.length; }); });
       return empty.length ? "قسم فاضي في " + empty[0].id : true;

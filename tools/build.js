@@ -79,7 +79,7 @@ function buildCurriculum() {
   const C = {
     version: "1.0", built: "2026-12-28",
     appName: "MIDMAR FOOTBALL COACH ENGLISH", appNameAr: "إنجليزي المدرب",
-    source: "خريطة معتمدة: 320 درسًا في 32 وحدة و6 مراحل (prerequisites.csv)",
+    source: "خريطة معتمدة: 328 درسًا في 34 وحدة و6 مراحل (prerequisites.csv)",
     stages, units, lessonsMeta, order, domains,
     dims: [
       { id: "meaning", ar: "فهم المعنى", hint: "تفهم الكلمة من معناها العربي" },
@@ -107,7 +107,7 @@ function buildCurriculum() {
 
 function writeCurriculum(C) {
   fs.writeFileSync(D("js/data/curriculum.js"),
-    "/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */\nwindow.CURRICULUM = " + toAmerican(JSON.stringify(C, null, 1)) + ";\n");
+    "/* خريطة المنهج — مولّدة من prerequisites.csv (328 درسًا) */\nwindow.CURRICULUM = " + toAmerican(JSON.stringify(C, null, 1)) + ";\n");
 }
 
 /* ---- توحيد عدد الكلمات في الخريطة مع المحتوى ----
@@ -234,7 +234,52 @@ function normalisePos(specs) {
   return log;
 }
 
+/* ---- نماذج الكتابة الطويلة (MODEL-01..04) ومهمة ١٨٠ كلمة (DEPTH-02) ----
+   التدقيق لقى النماذج ٦٣/٧٤/٧٩/٧٥ كلمة والمطلوب 150/300/400/400. النصوص في content/models/audit-models.js
+   وبتتحقن في مهمة الكتابة بتاعة الدرس وقت البناء، والسجل في docs/long-models-log.json. */
+function applyLongModels(specs) {
+  let M = {};
+  try { M = require(D("content/models/audit-models.js")); } catch (e) { return []; }
+  const log = [];
+  Object.keys(M).forEach((code) => {
+    const m = M[code], les = specs[m.lesson];
+    if (!les) { log.push({ code, lesson: m.lesson, status: "no-lesson" }); return; }
+    const p = (les.produce || []).find((x) => x.type === "write");
+    if (!p) { log.push({ code, lesson: m.lesson, status: "no-write-task" }); return; }
+    const before = String(p.model || "");
+    const w = (t) => String(t).trim().split(/\s+/).filter(Boolean).length;
+    p.model = m.text;
+    log.push({ code, lesson: m.lesson, beforeWords: w(before), afterWords: w(m.text), target: m.target, status: "applied" });
+  });
+  fs.writeFileSync(D("docs/long-models-log.json"), JSON.stringify({ total: log.length, entries: log }, null, 1));
+  return log;
+}
+
+/* ---- TASK-03 (دروس اللقطات) وTASK-04 (مشروع التخرج): استبدال نص مهمة الكتابة بالمادة المبنية ----
+   المطابقة على نص النموذج القديم، والسجل في docs/audit-tasks-log.json. */
+function applyAuditTasks(specs) {
+  let T = {};
+  try { T = require(D("content/models/audit-tasks.js")); } catch (e) { return []; }
+  const log = [];
+  const all = Object.keys(specs).map((k) => specs[k]);
+  const swap = (entry, code) => {
+    const les = all.find((l) => (l.produce || []).some((p) => String(p.model || "").includes(entry.match)));
+    if (!les) { log.push({ code, status: "no-match" }); return; }
+    const p = les.produce.find((x) => String(x.model || "").includes(entry.match));
+    const before = String(p.model || "");
+    p.model = entry.text;
+    if (entry.task) p.prompt = entry.task;
+    log.push({ code, lesson: les.id, status: "applied", beforeChars: before.length, afterChars: entry.text.length });
+  };
+  (T.TASK03 || []).forEach((e) => swap(e, "TASK-03"));
+  if (T.TASK04) swap(T.TASK04, "TASK-04");
+  fs.writeFileSync(D("docs/audit-tasks-log.json"), JSON.stringify({ total: log.length, entries: log }, null, 1));
+  return log;
+}
+
 function buildLessons(C, specs) {
+  const longModels = applyLongModels(specs);
+  const auditTasks = applyAuditTasks(specs);
   const exampleLog = normaliseExamples(specs);
   const posLog = normalisePos(specs);
   const quizLog = normaliseQuizKeys(specs);

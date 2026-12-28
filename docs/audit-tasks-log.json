@@ -1,0 +1,33 @@
+{
+ "total": 4,
+ "entries": [
+  {
+   "code": "TASK-03",
+   "lesson": "U5-2-L10",
+   "status": "applied",
+   "beforeChars": 240,
+   "afterChars": 671
+  },
+  {
+   "code": "TASK-03",
+   "lesson": "U5-3-L03",
+   "status": "applied",
+   "beforeChars": 229,
+   "afterChars": 467
+  },
+  {
+   "code": "TASK-03",
+   "lesson": "U5-5-L10",
+   "status": "applied",
+   "beforeChars": 238,
+   "afterChars": 517
+  },
+  {
+   "code": "TASK-04",
+   "lesson": "U5-6-L08",
+   "status": "applied",
+   "beforeChars": 250,
+   "afterChars": 1304
+  }
+ ]
+}

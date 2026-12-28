@@ -19,6 +19,16 @@ vm.createContext(ctx);
   .forEach((f) => { if (fs.existsSync(D(f))) vm.runInContext(fs.readFileSync(D(f), "utf8"), ctx, { filename: f }); });
 const W = ctx.window, C = W.CURRICULUM, G = W.GLOSSARY || [], L = W.LESSONS || {};
 const order = C.order;
+/* بنود النسخة السابقة: ممنوع حذف بند قديم من اختبار (شرط المستخدم في DEPTH-01) */
+let prevTESTS = [];
+try {
+  const pctx = { window: {}, console: { log() {} } };
+  vm.createContext(pctx);
+  if (fs.existsSync(D("js/data/exittests.js"))) {
+    vm.runInContext(fs.readFileSync(D("js/data/exittests.js"), "utf8"), pctx);
+    prevTESTS = pctx.window.EXITTESTS || [];
+  }
+} catch (e) { prevTESTS = []; }
 const GENERAL = ["D02", "D03", "D04"];
 const isGeneral = (g) => (g.domains || []).length && (g.domains || []).every((d) => GENERAL.indexOf(d) >= 0);
 
@@ -146,6 +156,40 @@ const usedHeadwords = new Set();   // منع تكرار المصطلح بين ا
       { id: "football", ar: "إنجليزي كروي", hint: "مصطلحات التدريب والملعب.", items: football }
     ]
   });
+});
+
+/* ١) الحفاظ على كل بند من النسخة السابقة: أي بند مش موجود في التوليد الجديد بيرجع لنفس القسم */
+if (prevTESTS.length) {
+  TESTS.forEach((t) => {
+    const p = prevTESTS.filter((x) => x.id === t.id)[0];
+    if (!p) return;
+    const have = new Set();
+    t.sections.forEach((s) => (s.items || []).forEach((i) => have.add(String(i.q || i.prompt || i.text || ""))));
+    (p.sections || []).forEach((ps) => {
+      const sec = t.sections.filter((s) => s.id === ps.id)[0];
+      (ps.items || []).forEach((it) => {
+        const key = String(it.q || it.prompt || it.text || "");
+        if (!key || have.has(key)) return;
+        have.add(key);
+        if (sec) sec.items.push(it);
+        else t.sections.push({ id: ps.id + "-kept", ar: (ps.ar || ps.id) + " (بنود محفوظة)", hint: ps.hint || "", items: [it] });
+      });
+    });
+  });
+}
+
+/* ٢) بنود قواعد B2 الجديدة: بنية واحدة لكل سؤال، من دروس U4-7 وU5-7 */
+const GRAMMAR = { S4: ["U4-7-L01", "U4-7-L02", "U4-7-L03", "U4-7-L04"], S5: ["U5-7-L01", "U5-7-L02", "U5-7-L03", "U5-7-L04"] };
+TESTS.forEach((t) => {
+  const ids = GRAMMAR[t.id];
+  if (!ids) return;
+  const items = [];
+  ids.forEach((id) => {
+    const les = L[id];
+    if (!les) return;
+    (les.quiz || []).slice(0, 1).forEach((q) => items.push({ q: q.q, options: q.options, answer: q.answer, why: q.why }));
+  });
+  if (items.length) t.sections.push({ id: "grammar", ar: "قواعد B2", hint: "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.", items: items });
 });
 
 fs.writeFileSync(D("js/data/exittests.js"),
