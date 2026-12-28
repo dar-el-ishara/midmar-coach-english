@@ -1,4 +1,4 @@
-/* دروس b1 — 40 درسًا مكتوبًا */
+/* دروس b1 — 45 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -11567,6 +11567,1430 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I need more practice.",
     "a": "محتاج ممارسة أكتر."
+   }
+  ]
+ },
+ "U4-5-L01": {
+  "id": "U4-5-L01",
+  "titleEn": "Meeting language",
+  "goal": "تستخدم لغة الاجتماعات: agenda, minutes, action points.",
+  "minutes": 26,
+  "explain": [
+   "agenda = جدول الأعمال · minutes = محضر · action points = المهام المتفق عليها.",
+   "الجمل: Let's follow the agenda. I will take the minutes. What are the action points?",
+   "لغة الاجتماعات بتخليك محترف في أي فريق."
+  ],
+  "words": [
+   {
+    "en": "agenda",
+    "ar": "جدول الأعمال",
+    "pron": "أجيندا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's follow the agenda.",
+     "a": "خلينا نمشي على الأجندة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "minutes",
+    "ar": "محضر",
+    "pron": "مينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will take the minutes.",
+     "a": "أنا هكتب المحضر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "action points",
+    "ar": "المهام المتفق عليها",
+    "pron": "أكشن پوينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three action points.",
+     "a": "تلات مهام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "chair",
+    "ar": "يرأس الاجتماع",
+    "pron": "تشير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "She chairs the meeting.",
+     "a": "هي بتترأس الاجتماع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "item",
+    "ar": "بند",
+    "pron": "آيتَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The first item is pressing.",
+     "a": "البند الأول الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "follow up",
+    "ar": "يتابع",
+    "pron": "فولو أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will follow up with the physio.",
+     "a": "هتابع مع العلاج الطبيعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "deadline",
+    "ar": "موعد نهائي",
+    "pron": "ديدلاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The deadline is Friday.",
+     "a": "الموعد النهائي الجمعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decision",
+    "ar": "قرار",
+    "pron": "ديسيجن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "What is the decision?",
+     "a": "إيه القرار؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What's on the agenda?",
+     "a": "إيه على الأجندة؟"
+    },
+    {
+     "e": "The deadline is Friday.",
+     "a": "الموعد النهائي الجمعة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The first item on the agenda is the pressing plan.",
+     "a": "البند الأول في الأجندة خطة الضغط."
+    },
+    {
+     "e": "I will take the minutes and follow up on the action points.",
+     "a": "هكتب المحضر وهتابع المهام."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل اجتماع",
+    "model": "Let's follow the agenda. The first item is the pressing plan. I will take the minutes. The action points are clear."
+   },
+   {
+    "type": "say",
+    "prompt": "افتح اجتماع بصوت عالي",
+    "model": "Good morning. Let's follow the agenda. The first item is the match review. I will take the minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «agenda»؟",
+    "options": [
+     "جدول الأعمال",
+     "محضر",
+     "المهام المتفق عليها",
+     "يرأس الاجتماع"
+    ],
+    "answer": 0,
+    "why": "agenda = جدول الأعمال"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «محضر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "agenda",
+     "minutes",
+     "action points",
+     "chair"
+    ],
+    "answer": 1,
+    "why": "محضر = minutes"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "is",
+     "The",
+     "the",
+     "the",
+     "item",
+     "first",
+     "plan.",
+     "agenda",
+     "pressing"
+    ],
+    "answer": "The first item on the agenda is the pressing plan.",
+    "ar": "البند الأول في الأجندة خطة الضغط."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The first item on the agenda is the pressing plan.» — إيه اللي بيطلبه؟",
+    "options": [
+     "المهام المتفق عليها",
+     "يرأس الاجتماع",
+     "البند الأول في الأجندة خطة الضغط.",
+     "إيه على الأجندة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: البند الأول في الأجندة خطة الضغط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «المهام المتفق عليها» — تقول إيه في الملعب؟",
+    "options": [
+     "agenda",
+     "minutes",
+     "chair",
+     "action points"
+    ],
+    "answer": 3,
+    "why": "المهام المتفق عليها = action points"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "minutes =؟",
+    "options": [
+     "محضر",
+     "دقايق",
+     "أجندة"
+    ],
+    "answer": 0,
+    "why": "minutes = محضر."
+   },
+   {
+    "q": "action points =؟",
+    "options": [
+     "المهام المتفق عليها",
+     "الأجندة",
+     "القرار"
+    ],
+    "answer": 0,
+    "why": "action points."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "agenda",
+     "back": "جدول الأعمال"
+    },
+    {
+     "front": "minutes",
+     "back": "محضر"
+    },
+    {
+     "front": "action points",
+     "back": "المهام المتفق عليها"
+    },
+    {
+     "front": "chair",
+     "back": "يرأس الاجتماع"
+    },
+    {
+     "front": "item",
+     "back": "بند"
+    },
+    {
+     "front": "follow up",
+     "back": "يتابع"
+    },
+    {
+     "front": "deadline",
+     "back": "موعد نهائي"
+    },
+    {
+     "front": "decision",
+     "back": "قرار"
+    }
+   ],
+   "prev": [
+    "U4-4-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: agenda, minutes, action points.",
+   "bullets": [
+    "أجندة · محضر · مهام"
+   ],
+   "examples": [
+    {
+     "e": "Let's follow the agenda.",
+     "a": "خلينا نمشي على الأجندة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The deadline is Friday.",
+    "a": "الموعد النهائي الجمعة."
+   }
+  ]
+ },
+ "U4-5-L02": {
+  "id": "U4-5-L02",
+  "titleEn": "Joining a staff meeting",
+  "goal": "تشارك في اجتماع جهاز فني بفاعلية.",
+  "minutes": 28,
+  "explain": [
+   "عبارات المشاركة: Can I add something? I agree with that. From my point of view…",
+   "الاعتراض: I see your point, but…",
+   "المشاركة الواضحة بتخلي رأيك مسموع."
+  ],
+  "words": [
+   {
+    "en": "Can I add something?",
+    "ar": "ممكن أضيف حاجة؟",
+    "pron": "كان آي آد سَمثينج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Can I add something?",
+     "a": "ممكن أضيف حاجة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I agree with that",
+    "ar": "أنا موافق على ده",
+    "pron": "آي أجري ويث ذات",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I agree with that.",
+     "a": "أنا موافق على ده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "from my point of view",
+    "ar": "من وجهة نظري",
+    "pron": "فروم ماي پوينت أوف ڤيو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "From my point of view, we press too late.",
+     "a": "من وجهة نظري بنضغط متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I see your point, but",
+    "ar": "فاهم وجهة نظرك، بس",
+    "pron": "آي سي يور پوينت بَت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I see your point, but the load is high.",
+     "a": "فاهم وجهة نظرك، بس الحمل عالي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in my experience",
+    "ar": "من خبرتي",
+    "pron": "إن ماي إكسپيرينس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "In my experience, this works.",
+     "a": "من خبرتي ده بيشتغل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "to sum up",
+    "ar": "خلاصة القول",
+    "pron": "تو سَم أپ",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "To sum up, we change the shape.",
+     "a": "خلاصة القول، بنغير الشكل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Can I add something?",
+     "a": "ممكن أضيف حاجة؟"
+    },
+    {
+     "e": "In my experience, it works.",
+     "a": "من خبرتي، ده بيشتغل."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "From my point of view, we press too late and the second line is too deep.",
+     "a": "من وجهة نظري بنضغط متأخر والخط التاني نازل أوي."
+    },
+    {
+     "e": "I see your point, but the load is already high.",
+     "a": "فاهم وجهة نظرك، بس الحمل عالي بالفعل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 مشاركات في اجتماع",
+    "model": "Can I add something? From my point of view, we press too late. I agree with that. I see your point, but the load is high. To sum up, we change the shape."
+   },
+   {
+    "type": "say",
+    "prompt": "شارك في اجتماع بصوت عالي",
+    "model": "Can I add something? From my point of view, the second line is too deep. I see your point, but we need more compactness."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Can I add something?»؟",
+    "options": [
+     "ممكن أضيف حاجة؟",
+     "أنا موافق على ده",
+     "من وجهة نظري",
+     "فاهم وجهة نظرك، بس"
+    ],
+    "answer": 0,
+    "why": "Can I add something? = ممكن أضيف حاجة؟"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أنا موافق على ده» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Can I add something?",
+     "I agree with that",
+     "from my point of view",
+     "I see your point, but"
+    ],
+    "answer": 1,
+    "why": "أنا موافق على ده = I agree with that"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "my",
+     "of",
+     "we",
+     "is",
+     "too",
+     "and",
+     "the",
+     "too",
+     "From",
+     "late",
+     "line",
+     "point",
+     "view,",
+     "press",
+     "deep.",
+     "second"
+    ],
+    "answer": "From my point of view, we press too late and the second line is too deep.",
+    "ar": "من وجهة نظري بنضغط متأخر والخط التاني نازل أوي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «From my point of view, we press too late and the second line is too deep.» — إيه اللي بيطلبه؟",
+    "options": [
+     "من وجهة نظري",
+     "فاهم وجهة نظرك، بس",
+     "من وجهة نظري بنضغط متأخر والخط التاني نازل أوي.",
+     "ممكن أضيف حاجة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: من وجهة نظري بنضغط متأخر والخط التاني نازل أوي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «من وجهة نظري» — تقول إيه في الملعب؟",
+    "options": [
+     "Can I add something?",
+     "I agree with that",
+     "I see your point, but",
+     "from my point of view"
+    ],
+    "answer": 3,
+    "why": "من وجهة نظري = from my point of view"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«من وجهة نظري» =؟",
+    "options": [
+     "From my point of view",
+     "In my experience",
+     "To sum up"
+    ],
+    "answer": 0,
+    "why": "From my point of view."
+   },
+   {
+    "q": "to sum up =؟",
+    "options": [
+     "خلاصة القول",
+     "باختصار شديد",
+     "في النهاية"
+    ],
+    "answer": 0,
+    "why": "to sum up = خلاصة القول."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Can I add something?",
+     "back": "ممكن أضيف حاجة؟"
+    },
+    {
+     "front": "I agree with that",
+     "back": "أنا موافق على ده"
+    },
+    {
+     "front": "from my point of view",
+     "back": "من وجهة نظري"
+    },
+    {
+     "front": "I see your point, but",
+     "back": "فاهم وجهة نظرك، بس"
+    },
+    {
+     "front": "in my experience",
+     "back": "من خبرتي"
+    },
+    {
+     "front": "to sum up",
+     "back": "خلاصة القول"
+    }
+   ],
+   "prev": [
+    "U4-5-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: can I add, I agree, to sum up.",
+   "bullets": [
+    "أضيف · موافق · خلاصة"
+   ],
+   "examples": [
+    {
+     "e": "I agree with that.",
+     "a": "أنا موافق على ده."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "In my experience, this works.",
+    "a": "من خبرتي ده بيشتغل."
+   }
+  ]
+ },
+ "U4-5-L03": {
+  "id": "U4-5-L03",
+  "titleEn": "Writing a CV",
+  "goal": "تكتب سيرة ذاتية إنجليزي بشكل احترافي.",
+  "minutes": 30,
+  "explain": [
+   "الأقسام: Profile · Experience · Qualifications · Skills · Languages · References.",
+   "استخدم أفعال قوية: coached, organised, analysed, improved.",
+   "السي في صفحة واحدة أفضل."
+  ],
+  "words": [
+   {
+    "en": "CV",
+    "ar": "سيرة ذاتية",
+    "pron": "سي ڤي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A one-page CV.",
+     "a": "سيرة ذاتية صفحة واحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "profile",
+    "ar": "نبذة",
+    "pron": "پروفايل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short profile.",
+     "a": "نبذة قصيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "experience",
+    "ar": "خبرة",
+    "pron": "إكسپيرينس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Work experience.",
+     "a": "خبرة العمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "qualifications",
+    "ar": "مؤهلات",
+    "pron": "كووليفيكيشنز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Coaching qualifications.",
+     "a": "مؤهلات تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "skills",
+    "ar": "مهارات",
+    "pron": "سكيلز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Key skills.",
+     "a": "مهارات أساسية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "references",
+    "ar": "توصيات",
+    "pron": "ريفَرنسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "References available.",
+     "a": "توصيات متاحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "coached",
+    "ar": "درّبت",
+    "pron": "كوتشد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Coached under-14 teams.",
+     "a": "درّبت فرق تحت 14"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "achieved",
+    "ar": "حققت",
+    "pron": "أتشيڤد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Achieved promotion.",
+     "a": "حققت صعود"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I need to update my CV.",
+     "a": "محتاج أعدّل السي في."
+    },
+    {
+     "e": "My skills are clear.",
+     "a": "مهاراتي واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I coached under-14 teams for four years and organised weekly sessions.",
+     "a": "درّبت فرق تحت 14 لأربع سنين ونظمت حصص أسبوعية."
+    },
+    {
+     "e": "I achieved promotion with the under-16 team.",
+     "a": "حققت صعود مع فريق تحت 16."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سي في مختصر 6 سطور",
+    "model": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organised weekly sessions. Qualifications: CAF level one. Skills: session planning, analysis, English. Languages: Arabic, English. References available."
+   },
+   {
+    "type": "say",
+    "prompt": "قدّم نفسك في 45 ثانية",
+    "model": "I am a youth football coach with four years of experience. I coached under-14 teams and organised weekly sessions."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «CV»؟",
+    "options": [
+     "سيرة ذاتية",
+     "نبذة",
+     "خبرة",
+     "مؤهلات"
+    ],
+    "answer": 0,
+    "why": "CV = سيرة ذاتية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «نبذة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "CV",
+     "profile",
+     "experience",
+     "qualifications"
+    ],
+    "answer": 1,
+    "why": "نبذة = profile"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "for",
+     "and",
+     "four",
+     "teams",
+     "years",
+     "weekly",
+     "coached",
+     "under-14",
+     "organised",
+     "sessions."
+    ],
+    "answer": "I coached under-14 teams for four years and organised weekly sessions.",
+    "ar": "درّبت فرق تحت 14 لأربع سنين ونظمت حصص أسبوعية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I coached under-14 teams for four years and organised weekly sessions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خبرة",
+     "مؤهلات",
+     "درّبت فرق تحت 14 لأربع سنين ونظمت حصص أسبوعية.",
+     "محتاج أعدّل السي في."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: درّبت فرق تحت 14 لأربع سنين ونظمت حصص أسبوعية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خبرة» — تقول إيه في الملعب؟",
+    "options": [
+     "CV",
+     "profile",
+     "qualifications",
+     "experience"
+    ],
+    "answer": 3,
+    "why": "خبرة = experience"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "qualifications =؟",
+    "options": [
+     "مؤهلات",
+     "خبرة",
+     "مهارات"
+    ],
+    "answer": 0,
+    "why": "qualifications."
+   },
+   {
+    "q": "achieved =؟",
+    "options": [
+     "حققت",
+     "بدأت",
+     "تركت"
+    ],
+    "answer": 0,
+    "why": "achieved."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "CV",
+     "back": "سيرة ذاتية"
+    },
+    {
+     "front": "profile",
+     "back": "نبذة"
+    },
+    {
+     "front": "experience",
+     "back": "خبرة"
+    },
+    {
+     "front": "qualifications",
+     "back": "مؤهلات"
+    },
+    {
+     "front": "skills",
+     "back": "مهارات"
+    },
+    {
+     "front": "references",
+     "back": "توصيات"
+    },
+    {
+     "front": "coached",
+     "back": "درّبت"
+    },
+    {
+     "front": "achieved",
+     "back": "حققت"
+    }
+   ],
+   "prev": [
+    "U4-5-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أقسام: profile, experience, skills.",
+   "bullets": [
+    "نبذة · خبرة · مهارات"
+   ],
+   "examples": [
+    {
+     "e": "A one-page CV.",
+     "a": "سيرة ذاتية صفحة واحدة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "References available.",
+    "a": "توصيات متاحة."
+   }
+  ]
+ },
+ "U4-5-L04": {
+  "id": "U4-5-L04",
+  "titleEn": "Job interview questions",
+  "goal": "تجاوب على أسئلة مقابلة العمل الشائعة.",
+  "minutes": 28,
+  "explain": [
+   "الأسئلة: Tell me about yourself. Why do you want this job? What are your strengths?",
+   "الإجابة: 3 جمل قصيرة: خبرة + مثال + سبب.",
+   "التحضير بيقلل التوتر."
+  ],
+  "words": [
+   {
+    "en": "Tell me about yourself",
+    "ar": "احكيلي عن نفسك",
+    "pron": "تيل مي أباونت يورسيلف",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Tell me about yourself.",
+     "a": "احكيلي عن نفسك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Why do you want this job?",
+    "ar": "ليه عايز الشغل ده؟",
+    "pron": "واي دو يو وونت ذيس جوب",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Why do you want this job?",
+     "a": "ليه عايز الشغل ده؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strengths",
+    "ar": "نقاط قوة",
+    "pron": "سترينثس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "What are your strengths?",
+     "a": "إيه نقاط قوتك؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weakness",
+    "ar": "نقطة ضعف",
+    "pron": "ويكنس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "My weakness is pronunciation.",
+     "a": "نقطة ضعفي النطق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "teamwork",
+    "ar": "عمل جماعي",
+    "pron": "تيم ويرك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I believe in teamwork.",
+     "a": "بؤمن بالعمل الجماعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "motivated",
+    "ar": "متحمس",
+    "pron": "موتيڤيتِد",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I am highly motivated.",
+     "a": "أنا متحمس جدًا"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Tell me about yourself.",
+     "a": "احكيلي عن نفسك."
+    },
+    {
+     "e": "I am highly motivated.",
+     "a": "أنا متحمس جدًا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I am a youth coach with four years of experience. My strength is session planning.",
+     "a": "أنا مدرب ناشئين بخبرة أربع سنين. نقطة قوتي تخطيط الحصص."
+    },
+    {
+     "e": "I want this job because I want to work with professional staff.",
+     "a": "عايز الشغل ده لأني عايز أشتغل مع جهاز احترافي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "جاوب على 3 أسئلة مقابلة",
+    "model": "Tell me about yourself: I am a youth coach with four years of experience. Why this job: I want to work with a professional staff. Strengths: I am organised and I analyse matches."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل مقابلة بصوت عالي",
+    "model": "I am a youth football coach with four years of experience. I coached under-14 teams and organised weekly sessions. I am motivated to work with your academy."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Tell me about yourself»؟",
+    "options": [
+     "احكيلي عن نفسك",
+     "ليه عايز الشغل ده؟",
+     "نقاط قوة",
+     "نقطة ضعف"
+    ],
+    "answer": 0,
+    "why": "Tell me about yourself = احكيلي عن نفسك"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ليه عايز الشغل ده؟» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Tell me about yourself",
+     "Why do you want this job?",
+     "strengths",
+     "weakness"
+    ],
+    "answer": 1,
+    "why": "ليه عايز الشغل ده؟ = Why do you want this job?"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "am",
+     "of",
+     "My",
+     "is",
+     "with",
+     "four",
+     "youth",
+     "coach",
+     "years",
+     "session",
+     "strength",
+     "planning.",
+     "experience."
+    ],
+    "answer": "I am a youth coach with four years of experience. My strength is session planning.",
+    "ar": "أنا مدرب ناشئين بخبرة أربع سنين. نقطة قوتي تخطيط الحصص."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I am a youth coach with four years of experience. My strength is session planning.» — إيه اللي بيطلبه؟",
+    "options": [
+     "نقاط قوة",
+     "نقطة ضعف",
+     "أنا مدرب ناشئين بخبرة أربع سنين. نقطة قوتي تخطيط الحصص.",
+     "احكيلي عن نفسك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أنا مدرب ناشئين بخبرة أربع سنين. نقطة قوتي تخطيط الحصص."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «نقاط قوة» — تقول إيه في الملعب؟",
+    "options": [
+     "Tell me about yourself",
+     "Why do you want this job?",
+     "weakness",
+     "strengths"
+    ],
+    "answer": 3,
+    "why": "نقاط قوة = strengths"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "strengths =؟",
+    "options": [
+     "نقاط قوة",
+     "نقاط ضعف",
+     "خبرة"
+    ],
+    "answer": 0,
+    "why": "strengths."
+   },
+   {
+    "q": "motivated =؟",
+    "options": [
+     "متحمس",
+     "متعب",
+     "مشغول"
+    ],
+    "answer": 0,
+    "why": "motivated."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Tell me about yourself",
+     "back": "احكيلي عن نفسك"
+    },
+    {
+     "front": "Why do you want this job?",
+     "back": "ليه عايز الشغل ده؟"
+    },
+    {
+     "front": "strengths",
+     "back": "نقاط قوة"
+    },
+    {
+     "front": "weakness",
+     "back": "نقطة ضعف"
+    },
+    {
+     "front": "teamwork",
+     "back": "عمل جماعي"
+    },
+    {
+     "front": "motivated",
+     "back": "متحمس"
+    }
+   ],
+   "prev": [
+    "U4-5-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أسئلة: yourself, why, strengths.",
+   "bullets": [
+    "نفسك · ليه · قوتك"
+   ],
+   "examples": [
+    {
+     "e": "Tell me about yourself.",
+     "a": "احكيلي عن نفسك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I believe in teamwork.",
+    "a": "بؤمن بالعمل الجماعي."
+   }
+  ]
+ },
+ "U4-5-L05": {
+  "id": "U4-5-L05",
+  "titleEn": "Answering a hard question",
+  "goal": "تجاوب على سؤال صعب بهدوء واحتراف.",
+  "minutes": 26,
+  "explain": [
+   "الاستراتيجية: خد نفسك · كرر السؤال · جاوب بمثال · اقفل بجملة واضحة.",
+   "الجمل: That's a good question. In my last role, I…",
+   "الصدق مع مثال أقوى من إجابة محفوظة."
+  ],
+  "words": [
+   {
+    "en": "That's a good question",
+    "ar": "ده سؤال كويس",
+    "pron": "ذاتس أ جود كوِسچن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "That's a good question.",
+     "a": "ده سؤال كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in my last role",
+    "ar": "في شغلي السابق",
+    "pron": "إن ماي لاست رول",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "In my last role, I coached under-12s.",
+     "a": "في شغلي السابق درّبت تحت 12"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "challenge",
+    "ar": "تحدي",
+    "pron": "تشالِنج",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "My biggest challenge was the language.",
+     "a": "أكبر تحدي كان اللغة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I handled it by",
+    "ar": "تعاملت معاه بـ",
+    "pron": "آي هاندلد إت باي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I handled it by studying every day.",
+     "a": "تعاملت معاه بالدراسة كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "what I learned",
+    "ar": "اللي اتعلمته",
+    "pron": "ووت آي لِرند",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "What I learned was patience.",
+     "a": "اللي اتعلمته كان الصبر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "honestly",
+    "ar": "بصراحة",
+    "pron": "أونستلي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Honestly, it was difficult.",
+     "a": "بصراحة، كان صعب"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "That's a good question.",
+     "a": "ده سؤال كويس."
+    },
+    {
+     "e": "Honestly, it was difficult.",
+     "a": "بصراحة، كان صعب."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "My biggest challenge was the language. I handled it by studying every day.",
+     "a": "أكبر تحدي كان اللغة. تعاملت معاه بالدراسة كل يوم."
+    },
+    {
+     "e": "In my last role, I coached under-12s and learned patience.",
+     "a": "في شغلي السابق درّبت تحت 12 واتعلمت الصبر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "جاوب على سؤال صعب في 5 جمل",
+    "model": "That's a good question. My biggest challenge was the language. In my last role, I could not explain sessions in English. I handled it by studying every day. What I learned was that small steps work."
+   },
+   {
+    "type": "say",
+    "prompt": "جاوب بصوت عالي",
+    "model": "That's a good question. My biggest challenge was the language, and I handled it by studying every day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «That's a good question»؟",
+    "options": [
+     "ده سؤال كويس",
+     "في شغلي السابق",
+     "تحدي",
+     "تعاملت معاه بـ"
+    ],
+    "answer": 0,
+    "why": "That's a good question = ده سؤال كويس"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «في شغلي السابق» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "That's a good question",
+     "in my last role",
+     "challenge",
+     "I handled it by"
+    ],
+    "answer": 1,
+    "why": "في شغلي السابق = in my last role"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "My",
+     "it",
+     "by",
+     "was",
+     "the",
+     "day.",
+     "every",
+     "biggest",
+     "handled",
+     "studying",
+     "challenge",
+     "language."
+    ],
+    "answer": "My biggest challenge was the language. I handled it by studying every day.",
+    "ar": "أكبر تحدي كان اللغة. تعاملت معاه بالدراسة كل يوم."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «My biggest challenge was the language. I handled it by studying every day.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تحدي",
+     "تعاملت معاه بـ",
+     "أكبر تحدي كان اللغة. تعاملت معاه بالدراسة كل يوم.",
+     "ده سؤال كويس."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أكبر تحدي كان اللغة. تعاملت معاه بالدراسة كل يوم."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تحدي» — تقول إيه في الملعب؟",
+    "options": [
+     "That's a good question",
+     "in my last role",
+     "I handled it by",
+     "challenge"
+    ],
+    "answer": 3,
+    "why": "تحدي = challenge"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "challenge =؟",
+    "options": [
+     "تحدي",
+     "فرصة",
+     "خطأ"
+    ],
+    "answer": 0,
+    "why": "challenge."
+   },
+   {
+    "q": "«بصراحة» =؟",
+    "options": [
+     "Honestly",
+     "Quickly",
+     "Usually"
+    ],
+    "answer": 0,
+    "why": "Honestly."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "That's a good question",
+     "back": "ده سؤال كويس"
+    },
+    {
+     "front": "in my last role",
+     "back": "في شغلي السابق"
+    },
+    {
+     "front": "challenge",
+     "back": "تحدي"
+    },
+    {
+     "front": "I handled it by",
+     "back": "تعاملت معاه بـ"
+    },
+    {
+     "front": "what I learned",
+     "back": "اللي اتعلمته"
+    },
+    {
+     "front": "honestly",
+     "back": "بصراحة"
+    }
+   ],
+   "prev": [
+    "U4-5-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: good question, challenge, learned.",
+   "bullets": [
+    "سؤال كويس · تحدي · اتعلمت"
+   ],
+   "examples": [
+    {
+     "e": "That's a good question.",
+     "a": "ده سؤال كويس."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I handled it by studying.",
+    "a": "تعاملت معاه بالدراسة."
    }
   ]
  }
