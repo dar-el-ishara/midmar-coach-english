@@ -1,408 +1,3370 @@
 {
- "generatedAt": "2026-12-28T11:45:10.074Z",
- "scope": "batch:mce-batch-map.tsv",
+ "generatedAt": "2026-12-28T11:45:53.110Z",
+ "scope": "batch:rep122.tsv",
  "silentThresholdDb": -45,
  "counts": {
-  "checked": 30,
-  "pass": 0,
+  "checked": 122,
+  "pass": 122,
   "fail": 0,
-  "review": 0
+  "review": 96
  },
  "minWordsPerMinute": 75,
- "reviewSample": [],
+ "reviewSample": [
+  {
+   "id": "e1f6b7f5000d",
+   "where": "U0-1-L01",
+   "dur": 1.68,
+   "wpm": 36,
+   "notes": [
+    "معدل الكلام 65 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "cc33513cbfbc",
+   "where": "U0-2-L06",
+   "dur": 1.68,
+   "wpm": 36,
+   "notes": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "7de201d12705",
+   "where": "listen:U5-2-L07",
+   "dur": 1.84,
+   "wpm": 33,
+   "notes": [
+    "معدل الكلام 61 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "a0eb693eb52d",
+   "where": "U0-1-L02",
+   "dur": 1.64,
+   "wpm": 37,
+   "notes": [
+    "معدل الكلام 73 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "0ff0f84f93a1",
+   "where": "U0-1-L02",
+   "dur": 1.52,
+   "wpm": 39,
+   "notes": [
+    "معدل الكلام 70 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "8f63c98b7899",
+   "where": "U0-1-L01",
+   "dur": 1.4,
+   "wpm": 43,
+   "notes": [
+    "معدل الكلام 60 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "eb2aa93039bc",
+   "where": "U0-1-L04",
+   "dur": 2.08,
+   "wpm": 29,
+   "notes": [
+    "معدل الكلام 52 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "6b919b3a7299",
+   "where": "U0-1-L10",
+   "dur": 1.76,
+   "wpm": 34,
+   "notes": [
+    "معدل الكلام 45 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "58b756f75fec",
+   "where": "U0-1-L08",
+   "dur": 1.64,
+   "wpm": 37,
+   "notes": [
+    "معدل الكلام 71 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "500272823227",
+   "where": "U0-1-L09",
+   "dur": 1.52,
+   "wpm": 39,
+   "notes": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "908e2ed8603a",
+   "where": "U0-1-L10",
+   "dur": 1.52,
+   "wpm": 39,
+   "notes": [
+    "معدل الكلام 50 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "8481e1c3e3ec",
+   "where": "U0-1-L05",
+   "dur": 1.76,
+   "wpm": 34,
+   "notes": [
+    "معدل الكلام 65 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "b9d3c3f96c8f",
+   "where": "U0-2-L04",
+   "dur": 1.64,
+   "wpm": 37,
+   "notes": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "d8717d403bab",
+   "where": "U0-1-L08",
+   "dur": 1.2,
+   "wpm": 50,
+   "notes": [
+    "معدل الكلام 67 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  },
+  {
+   "id": "9ded281ee444",
+   "where": "U0-1-L09",
+   "dur": 1.52,
+   "wpm": 39,
+   "notes": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ]
+  }
+ ],
  "humanListening": "لا — فحص آلي بالكامل (ffprobe + volumedetect + HTTP). مفيش سماع بشري.",
  "reasonTally": {},
  "failSample": [],
  "results": [
   {
-   "id": "e9e5acdfa8e9",
+   "id": "e1f6b7f5000d",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L01",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-e9e5acdfa8e9.mp3",
-   "text": "Goal. We scored two goals."
+   "dur": 1.68,
+   "codec": "mp3",
+   "mean": -16.6,
+   "max": -0.1,
+   "sha": "84faf8b457bb423988b21a2c18c26c120164a7fa7de3225a81adc2c0097b5b09",
+   "wpm": 36,
+   "wpmSpeech": 65,
+   "review": [
+    "معدل الكلام 65 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "ball",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e1f6b7f5000d.mp3"
   },
   {
-   "id": "d5d8e1265409",
+   "id": "7a3ff071b36c",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L03",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-d5d8e1265409.mp3",
-   "text": "Goal Kick. Take the goal kick short."
+   "dur": 1.32,
+   "codec": "mp3",
+   "mean": -15.8,
+   "max": 0,
+   "sha": "fb681b1c708d5c987021f225d158a9df5be377ef0e9f6f3816caa0bf430aed63",
+   "wpm": 45,
+   "wpmSpeech": 85,
+   "text": "run",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7a3ff071b36c.mp3"
   },
   {
-   "id": "829173b24aef",
+   "id": "cc33513cbfbc",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L06",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-829173b24aef.mp3",
-   "text": "go straight. Go straight for 200 meters."
+   "dur": 1.68,
+   "codec": "mp3",
+   "mean": -16.4,
+   "max": -2.6,
+   "sha": "c02c53a5c0fd45013db16112e233e90b2b71fcf6cffeafa90f892cfc1496c32b",
+   "wpm": 36,
+   "wpmSpeech": 59,
+   "review": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "eleven",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/cc33513cbfbc.mp3"
   },
   {
-   "id": "e6d51ef40bbf",
-   "role": "pron",
-   "where": "glossary",
+   "id": "7de201d12705",
+   "role": "coach",
+   "where": "listen:U5-2-L07",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-e6d51ef40bbf.mp3",
-   "text": "Go. Go now."
+   "dur": 1.84,
+   "codec": "mp3",
+   "mean": -19.5,
+   "max": -0.2,
+   "sha": "a5fe8b079060443172c324fb410cc50e5cf026e672e06dcfb99976c55e1cc8a8",
+   "wpm": 33,
+   "wpmSpeech": 61,
+   "review": [
+    "معدل الكلام 61 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Tactical?",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/coach/7de201d12705.mp3"
   },
   {
-   "id": "022ef813de30",
+   "id": "c7b1443eba90",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L04",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-022ef813de30.mp3",
-   "text": "go home. I go home after training."
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -17.6,
+   "max": -0.1,
+   "sha": "1c68db04a9556bf9883488bb9780728c8934acd6715add2a7e9b418cc62f6f68",
+   "wpm": 34,
+   "wpmSpeech": 77,
+   "text": "voice",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c7b1443eba90.mp3"
   },
   {
-   "id": "878562b77d9f",
+   "id": "a0eb693eb52d",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L02",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-878562b77d9f.mp3",
-   "text": "go wide. Go wide, winger!"
+   "dur": 1.64,
+   "codec": "mp3",
+   "mean": -16.1,
+   "max": -0.3,
+   "sha": "af0c31a5c3f29bde1ea66e0cb51e8d6deb0dfb5b1938cce020a996762711ec41",
+   "wpm": 37,
+   "wpmSpeech": 73,
+   "review": [
+    "معدل الكلام 73 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "goal",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a0eb693eb52d.mp3"
   },
   {
-   "id": "f9d64a328b7a",
+   "id": "dc902a20529f",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L03",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-f9d64a328b7a.mp3",
-   "text": "Goalkeeper Positioning. Goalkeeper positioning controls the angle."
+   "dur": 1.6,
+   "codec": "mp3",
+   "mean": -18.4,
+   "max": -0.1,
+   "sha": "5dc99bc8002fbef4026b057b5a30f9d88807204f799c01907b22d51c5e482adf",
+   "wpm": 38,
+   "wpmSpeech": 77,
+   "text": "match",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/dc902a20529f.mp3"
   },
   {
-   "id": "d01b98d23208",
+   "id": "1e9d1dc62b3f",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L06",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-d01b98d23208.mp3",
-   "text": "goalkeeper report. A goalkeeper report."
+   "dur": 1.2,
+   "codec": "mp3",
+   "mean": -17.7,
+   "max": 0,
+   "sha": "f7c7dd0f0c86135ec30867d1d918bb803546da714c1a688ccc401b0d068919ff",
+   "wpm": 50,
+   "wpmSpeech": 115,
+   "text": "ten",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1e9d1dc62b3f.mp3"
   },
   {
-   "id": "1676675d70af",
+   "id": "0ff0f84f93a1",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L02",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-1676675d70af.mp3",
-   "text": "Goal Area. The goalkeeper stands in the goal area."
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -18,
+   "max": -0.4,
+   "sha": "a421705bbec5b6b7727f3f1dfac20b41d0bc2a830349f903d4c901f0b67e5c54",
+   "wpm": 39,
+   "wpmSpeech": 70,
+   "review": [
+    "معدل الكلام 70 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "jog",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0ff0f84f93a1.mp3"
   },
   {
-   "id": "cbaa9aa11b54",
+   "id": "8f63c98b7899",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L01",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-cbaa9aa11b54.mp3",
-   "text": "Goalkeeper. He is our goalkeeper."
+   "dur": 1.4,
+   "codec": "mp3",
+   "mean": -16.2,
+   "max": 0,
+   "sha": "bb7529cfcc30fdaf105e95bba443d97eebc8f4d1e2910328dc0331b154e88360",
+   "wpm": 43,
+   "wpmSpeech": 60,
+   "review": [
+    "معدل الكلام 60 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "drill",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8f63c98b7899.mp3"
   },
   {
-   "id": "6834c31530e4",
+   "id": "8d565a70d068",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L03",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-6834c31530e4.mp3",
-   "text": "gone. I have gone there."
+   "dur": 1.36,
+   "codec": "mp3",
+   "mean": -20.1,
+   "max": -0.2,
+   "sha": "ec5d6217b8bc5ce297441eefd09f166f8720b59db5582512368ad9447d77bd7c",
+   "wpm": 44,
+   "wpmSpeech": 77,
+   "text": "pass",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8d565a70d068.mp3"
   },
   {
-   "id": "7cb44c56c56a",
+   "id": "eb2aa93039bc",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L04",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-7cb44c56c56a.mp3",
-   "text": "goes. He goes to the pitch."
+   "dur": 2.08,
+   "codec": "mp3",
+   "mean": -16.6,
+   "max": -1.3,
+   "sha": "33dec5c4143e8752c97945416f0b569bab8331fcb138b4922c2e50a61564536b",
+   "wpm": 29,
+   "wpmSpeech": 52,
+   "review": [
+    "معدل الكلام 52 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "warm-up",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/eb2aa93039bc.mp3"
   },
   {
-   "id": "63568efb83f9",
+   "id": "6b919b3a7299",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L10",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-63568efb83f9.mp3",
-   "text": "Goalposts"
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -18.4,
+   "max": -0.2,
+   "sha": "cde8dc41389d2ae79bd94d0c0f6ab933d95380b7d7b96c14b7b7ea219e9dbe5f",
+   "wpm": 34,
+   "wpmSpeech": 45,
+   "review": [
+    "معدل الكلام 45 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "alphabet",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6b919b3a7299.mp3"
   },
   {
-   "id": "5e20b5d2ff2c",
+   "id": "58b756f75fec",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L08",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-5e20b5d2ff2c.mp3",
-   "text": "good. He is good."
+   "dur": 1.64,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": -1.1,
+   "sha": "80c01b437626d3058fa3cd62e108c3b9118d68c55dc5a24ae89d3eebb36de294",
+   "wpm": 37,
+   "wpmSpeech": 71,
+   "review": [
+    "معدل الكلام 71 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "training",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/58b756f75fec.mp3"
   },
   {
-   "id": "773d2381dd6d",
+   "id": "aeee09045f50",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L08",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-773d2381dd6d.mp3",
-   "text": "Good Job. Good job, everyone."
+   "dur": 1.72,
+   "codec": "mp3",
+   "mean": -17.1,
+   "max": -0.2,
+   "sha": "ddcfef8caa5d5e84cecc6f0e8bb96fe6c714768f525d5b4b206a55db4d31c3ad",
+   "wpm": 35,
+   "wpmSpeech": 82,
+   "text": "whistle",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/aeee09045f50.mp3"
   },
   {
-   "id": "ab63d896e1ee",
+   "id": "500272823227",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L09",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-ab63d896e1ee.mp3",
-   "text": "Goalkeeping. Goalkeeping training is separate."
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -18.3,
+   "max": -0.7,
+   "sha": "44ff2ab88c06c8bb21465c938a56fda6d5f9bf9c65c39290973bebabf59612e0",
+   "wpm": 39,
+   "wpmSpeech": 59,
+   "review": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "spell",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/500272823227.mp3"
   },
   {
-   "id": "73067c03b0f4",
+   "id": "12c52091434a",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L09",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-73067c03b0f4.mp3",
-   "text": "good morning. Good morning, team."
+   "dur": 1.56,
+   "codec": "mp3",
+   "mean": -17.2,
+   "max": -0.8,
+   "sha": "b13912dbc8e244c9ab9e148d63990ebce18d9902720bd46612b9a15627c876bd",
+   "wpm": 38,
+   "wpmSpeech": 79,
+   "text": "letter",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/12c52091434a.mp3"
   },
   {
-   "id": "8258c7a66f53",
+   "id": "908e2ed8603a",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L10",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-8258c7a66f53.mp3",
-   "text": "Goalkeeper Training. Goalkeeper training is twice a week."
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -19.5,
+   "max": -1.9,
+   "sha": "f9ec63c4472e4a2c9580acc9d1b3ab3ecf93ab460a700598c4b76146d9d54baf",
+   "wpm": 39,
+   "wpmSpeech": 50,
+   "review": [
+    "معدل الكلام 50 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "sound",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/908e2ed8603a.mp3"
   },
   {
-   "id": "065142887f9f",
+   "id": "8481e1c3e3ec",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L05",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-065142887f9f.mp3",
-   "text": "good evening. Good evening, coach."
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -15,
+   "max": 0,
+   "sha": "095076c86d0df350868deaede282526d61932e8582672155d0bb8b4a75c30059",
+   "wpm": 34,
+   "wpmSpeech": 65,
+   "review": [
+    "معدل الكلام 65 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "yellow",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8481e1c3e3ec.mp3"
   },
   {
-   "id": "321822d2cc92",
+   "id": "b9d3c3f96c8f",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L04",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-321822d2cc92.mp3",
-   "text": "going to. We are going to train tomorrow."
+   "dur": 1.64,
+   "codec": "mp3",
+   "mean": -18.4,
+   "max": -1.1,
+   "sha": "148bf51652dc594a37395a4f0a4c325a2c7314f9f315a560135a9ecb1f69f8d3",
+   "wpm": 37,
+   "wpmSpeech": 63,
+   "review": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "repeat",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b9d3c3f96c8f.mp3"
   },
   {
-   "id": "efb093946ab1",
+   "id": "d8717d403bab",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L08",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-efb093946ab1.mp3",
-   "text": "Grassroots. Grassroots football is where every player starts."
+   "dur": 1.2,
+   "codec": "mp3",
+   "mean": -16.8,
+   "max": -0.2,
+   "sha": "6ba4caa51ce91b27a62170a8f0f75344c9c4ff5ae20dfaf54d078817183947bb",
+   "wpm": 50,
+   "wpmSpeech": 67,
+   "review": [
+    "معدل الكلام 67 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "bib",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d8717d403bab.mp3"
   },
   {
-   "id": "9605daa22b9a",
+   "id": "9ded281ee444",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L09",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-9605daa22b9a.mp3",
-   "text": "got. He got the ball."
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -16.8,
+   "max": -3.1,
+   "sha": "5efdf036c6bb47d729621d114fa4d8e57f3be12b94c7f0edbea4beaed8070bff",
+   "wpm": 39,
+   "wpmSpeech": 63,
+   "review": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "name",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9ded281ee444.mp3"
   },
   {
-   "id": "2d6c8105b0e1",
+   "id": "bee249aa1336",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L08",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-2d6c8105b0e1.mp3",
-   "text": "Grid. Divide the pitch into a grid."
+   "dur": 1.36,
+   "codec": "mp3",
+   "mean": -21.5,
+   "max": -4.7,
+   "sha": "065414fbb2d8740bcfe964341fd5f4211e87211d61dabe25977124917ec5481a",
+   "wpm": 44,
+   "wpmSpeech": 84,
+   "text": "shoot",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/bee249aa1336.mp3"
   },
   {
-   "id": "895d84d20b97",
+   "id": "d7907e16222f",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L02",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-895d84d20b97.mp3",
-   "text": "Good Movement. Good movement, keep doing that."
+   "dur": 1.36,
+   "codec": "mp3",
+   "mean": -17.2,
+   "max": -0.1,
+   "sha": "fcbe1200fb0eb044272350dda8885137b0f5ca2f338fdf773121f7d9b5079567",
+   "wpm": 44,
+   "wpmSpeech": 80,
+   "text": "line",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d7907e16222f.mp3"
   },
   {
-   "id": "c1de512b9c36",
+   "id": "46385c7d0067",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L06",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-c1de512b9c36.mp3",
-   "text": "Good Question, Let Us Look. Good question, let us look at the clip."
+   "dur": 1.2,
+   "codec": "mp3",
+   "mean": -15.6,
+   "max": -0.2,
+   "sha": "9f665c84fa49ecd6de713147e8abb4325e579c3723865e3715262288805af485",
+   "wpm": 50,
+   "wpmSpeech": 98,
+   "text": "four",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/46385c7d0067.mp3"
   },
   {
-   "id": "c908bf5390f4",
+   "id": "4c5c2b2518ef",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L04",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-c908bf5390f4.mp3",
-   "text": "grade two. A grade two strain."
+   "dur": 2.32,
+   "codec": "mp3",
+   "mean": -17.7,
+   "max": -1.8,
+   "sha": "d5b813eca52bed2d97b958da14d2502d3126cbda4cf26a060a51ab4eea82d921",
+   "wpm": 26,
+   "wpmSpeech": 40,
+   "review": [
+    "معدل الكلام 40 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "pronunciation",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4c5c2b2518ef.mp3"
   },
   {
-   "id": "096f9db4272e",
+   "id": "2ea344c8fbb7",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L06",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-096f9db4272e.mp3",
-   "text": "graduation project. The graduation project."
+   "dur": 1.68,
+   "codec": "mp3",
+   "mean": -17.6,
+   "max": -0.2,
+   "sha": "4c00a97ad745b5a8c409226d49a5ea26d15b62ae15e4339b4d713f2efd424fe2",
+   "wpm": 36,
+   "wpmSpeech": 61,
+   "review": [
+    "معدل الكلام 61 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "six",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2ea344c8fbb7.mp3"
   },
   {
-   "id": "a4339e2c5385",
+   "id": "0944f204f0fd",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L03",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-a4339e2c5385.mp3",
-   "text": "green. The bib is green."
+   "dur": 1.84,
+   "codec": "mp3",
+   "mean": -18.9,
+   "max": 0,
+   "sha": "aaee925701b93ce674b9d26d525c40282369438f7a2c363be2b0a62199cd0bfe",
+   "wpm": 33,
+   "wpmSpeech": 82,
+   "text": "session",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0944f204f0fd.mp3"
   },
   {
-   "id": "617ba136940a",
+   "id": "5e2b0cd5968b",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-2-L02",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-617ba136940a.mp3",
-   "text": "Grass. The grass is wet today."
+   "dur": 1.92,
+   "codec": "mp3",
+   "mean": -19.1,
+   "max": -2.2,
+   "sha": "5422ab51763f1118d5a4b2752354cf3b5a1249072f42bd8e2a7149f2e30562b3",
+   "wpm": 31,
+   "wpmSpeech": 65,
+   "review": [
+    "معدل الكلام 65 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "cones",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5e2b0cd5968b.mp3"
   },
   {
-   "id": "81472134cc93",
+   "id": "96483ff8b4a0",
    "role": "pron",
-   "where": "glossary",
+   "where": "U0-1-L10",
    "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v2/mce-pron-81472134cc93.mp3",
-   "text": "goodbye. Goodbye, coach."
+   "dur": 1.44,
+   "codec": "mp3",
+   "mean": -18,
+   "max": 0,
+   "sha": "cca6934a5dde699482bfcacaeff4c1aee210d94b1f86fee2f14a40e4ece33e1a",
+   "wpm": 42,
+   "wpmSpeech": 86,
+   "text": "write",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/96483ff8b4a0.mp3"
+  },
+  {
+   "id": "eeafbe3b16a8",
+   "role": "pron",
+   "where": "U0-2-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.36,
+   "codec": "mp3",
+   "mean": -15.9,
+   "max": 0,
+   "sha": "959e9e3022ffc713b2d5f11fcc66840ba4f2303a1f2fe20c3cab7710ad262234",
+   "wpm": 51,
+   "wpmSpeech": 92,
+   "text": "capital letter",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/eeafbe3b16a8.mp3"
+  },
+  {
+   "id": "1daeee323570",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.16,
+   "codec": "mp3",
+   "mean": -19.9,
+   "max": -0.8,
+   "sha": "3628f2cb419416fef4e34134831b0f560ff6147946fd99b5db3fdc2d2848ce94",
+   "wpm": 28,
+   "wpmSpeech": 59,
+   "review": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "nine",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1daeee323570.mp3"
+  },
+  {
+   "id": "e29714d260af",
+   "role": "pron",
+   "where": "U0-2-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.48,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": -0.5,
+   "sha": "68fb600996b9485388537c8605e6ff2a1b38a955298b294dcbe7e8ac2da90167",
+   "wpm": 41,
+   "wpmSpeech": 72,
+   "review": [
+    "معدل الكلام 72 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "sign",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e29714d260af.mp3"
+  },
+  {
+   "id": "7cc253cdb0bb",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.48,
+   "codec": "mp3",
+   "mean": -16.4,
+   "max": -1.3,
+   "sha": "fac68c3126d10824342eaf20de9194a48d8222af74ed6eafbfaa908f5417c765",
+   "wpm": 41,
+   "wpmSpeech": 68,
+   "review": [
+    "معدل الكلام 68 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "zero",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7cc253cdb0bb.mp3"
+  },
+  {
+   "id": "94221bca5c6b",
+   "role": "pron",
+   "where": "U0-2-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.32,
+   "codec": "mp3",
+   "mean": -16,
+   "max": 0,
+   "sha": "26b79ed24dfc09053f75e9b676ff544c1260eae45b44b17c9a8d0a18bef01117",
+   "wpm": 52,
+   "wpmSpeech": 60,
+   "review": [
+    "معدل الكلام 60 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "small letter",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/94221bca5c6b.mp3"
+  },
+  {
+   "id": "80ade30a948d",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.88,
+   "codec": "mp3",
+   "mean": -18,
+   "max": -0.2,
+   "sha": "5979c4ffc11a2848b2308a9396e56bcbfe35d0d5adcece6e1b83fb72c6bc6581",
+   "wpm": 32,
+   "wpmSpeech": 50,
+   "review": [
+    "معدل الكلام 50 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "thirteen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/80ade30a948d.mp3"
+  },
+  {
+   "id": "23e175ded539",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.08,
+   "codec": "mp3",
+   "mean": -16.3,
+   "max": 0,
+   "sha": "9b24ff32cddce15e98fef06efbfdce90f680065acd576d1e88a5963fc059e8f9",
+   "wpm": 29,
+   "wpmSpeech": 40,
+   "review": [
+    "معدل الكلام 40 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "seventeen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/23e175ded539.mp3"
+  },
+  {
+   "id": "b44635ecdb3e",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -16.4,
+   "max": -3.3,
+   "sha": "8ca70b08c717435dab95a0541bef7153d7bfd105f968a953aa71161601453041",
+   "wpm": 34,
+   "wpmSpeech": 63,
+   "review": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "blue",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b44635ecdb3e.mp3"
+  },
+  {
+   "id": "04e5253be7fa",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.56,
+   "codec": "mp3",
+   "mean": -16.5,
+   "max": -1.8,
+   "sha": "59b44f38ff9ad89ca58c7591c50232df6563753a6ef738cfc089621a9b817b81",
+   "wpm": 38,
+   "wpmSpeech": 70,
+   "review": [
+    "معدل الكلام 70 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "green",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/04e5253be7fa.mp3"
+  },
+  {
+   "id": "c8d2dabb19d8",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.84,
+   "codec": "mp3",
+   "mean": -15.6,
+   "max": 0,
+   "sha": "9ebde3f9b3965e82a10dd74a5bbbe973ad1ca070bc4aebabb8e3feaa87bb0a2d",
+   "wpm": 33,
+   "wpmSpeech": 67,
+   "review": [
+    "معدل الكلام 67 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "orange",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c8d2dabb19d8.mp3"
+  },
+  {
+   "id": "20046f58254d",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.04,
+   "codec": "mp3",
+   "mean": -19.3,
+   "max": -2.6,
+   "sha": "cd0dfe22325d08795809fb2fdb8c638d22b49144fbcd1e56c4a3c46b7e8794b1",
+   "wpm": 29,
+   "wpmSpeech": 43,
+   "review": [
+    "معدل الكلام 43 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "nineteen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/20046f58254d.mp3"
+  },
+  {
+   "id": "8ba904411b94",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.56,
+   "codec": "mp3",
+   "mean": -16.2,
+   "max": 0,
+   "sha": "81f528402fed1671fdbd0770f4c93eb083eab5ab29201158d682f9da9c66e3ee",
+   "wpm": 38,
+   "wpmSpeech": 72,
+   "review": [
+    "معدل الكلام 72 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "black",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8ba904411b94.mp3"
+  },
+  {
+   "id": "55b662df2be2",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -17.8,
+   "max": -0.3,
+   "sha": "f5c743b2596c611ce3a28bc9e664ac572b06414fa4ca0caa9fa793b03dcbb8ae",
+   "wpm": 34,
+   "wpmSpeech": 62,
+   "review": [
+    "معدل الكلام 62 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "square",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/55b662df2be2.mp3"
+  },
+  {
+   "id": "1a6dab3e0fdb",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.84,
+   "codec": "mp3",
+   "mean": -17.3,
+   "max": -0.7,
+   "sha": "dc5db70fad7d6435cf6fabe495022417683283d24b2af13a75f861323ef4dcde",
+   "wpm": 33,
+   "wpmSpeech": 63,
+   "review": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "eighteen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1a6dab3e0fdb.mp3"
+  },
+  {
+   "id": "9c65697f304a",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2,
+   "codec": "mp3",
+   "mean": -17.7,
+   "max": -0.4,
+   "sha": "2d7d3fd6de9982e79fa0731af447c538aef4e52f6dd904bb66694cd9bf6014fb",
+   "wpm": 30,
+   "wpmSpeech": 49,
+   "review": [
+    "معدل الكلام 49 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "fourteen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9c65697f304a.mp3"
+  },
+  {
+   "id": "d0fd3f571f4b",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -17.1,
+   "max": 0,
+   "sha": "5fc87eff5b212edfdd9826ab8d69179fc865c5118d954cb87af69d200a253c14",
+   "wpm": 39,
+   "wpmSpeech": 88,
+   "text": "red",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d0fd3f571f4b.mp3"
+  },
+  {
+   "id": "8a4225a84156",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.56,
+   "codec": "mp3",
+   "mean": -16.5,
+   "max": 0,
+   "sha": "4f12877127477d5836d10cc4d7dce830f05ecee48c868c758a042fcf67ee6840",
+   "wpm": 38,
+   "wpmSpeech": 72,
+   "review": [
+    "معدل الكلام 72 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "circle",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8a4225a84156.mp3"
+  },
+  {
+   "id": "0f2142660f8e",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.04,
+   "codec": "mp3",
+   "mean": -16.8,
+   "max": -0.3,
+   "sha": "960191ba84d3d3ed37c9d195cdc74a746c422e37893e41386395a56a020593c2",
+   "wpm": 29,
+   "wpmSpeech": 42,
+   "review": [
+    "معدل الكلام 42 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "sixteen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0f2142660f8e.mp3"
+  },
+  {
+   "id": "9a57c76778c5",
+   "role": "pron",
+   "where": "U0-2-L10",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.72,
+   "codec": "mp3",
+   "mean": -17.2,
+   "max": -0.5,
+   "sha": "484487ad9d033de12c586b38f8746a109a81edb09c3107a02d332db9dfc495db",
+   "wpm": 35,
+   "wpmSpeech": 58,
+   "review": [
+    "معدل الكلام 58 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "mistake",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9a57c76778c5.mp3"
+  },
+  {
+   "id": "c362e4fd8178",
+   "role": "pron",
+   "where": "U0-2-L10",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.6,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": -0.2,
+   "sha": "1565c4d1a87d6738f744a3c2e010551cc858d2406d009f62078d55da9d237764",
+   "wpm": 38,
+   "wpmSpeech": 74,
+   "review": [
+    "معدل الكلام 74 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "correct",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c362e4fd8178.mp3"
+  },
+  {
+   "id": "f38edc1f5b28",
+   "role": "pron",
+   "where": "U0-2-L08",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.64,
+   "codec": "mp3",
+   "mean": -18.9,
+   "max": -0.8,
+   "sha": "368c4bf632dfe967e0000105ebb1d90349ec45e220788ea1c0b668e7b493ac93",
+   "wpm": 37,
+   "wpmSpeech": 66,
+   "review": [
+    "معدل الكلام 66 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Stand",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f38edc1f5b28.mp3"
+  },
+  {
+   "id": "b31cdfb579c4",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -19.5,
+   "max": -2,
+   "sha": "44ac76ee1c1332d9fb4261c008aaca94857ffad481d37637031e57b21531aebd",
+   "wpm": 39,
+   "wpmSpeech": 74,
+   "review": [
+    "معدل الكلام 74 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "twenty",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b31cdfb579c4.mp3"
+  },
+  {
+   "id": "c155d994407f",
+   "role": "pron",
+   "where": "U0-2-L09",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.44,
+   "codec": "mp3",
+   "mean": -19.8,
+   "max": -3.2,
+   "sha": "658756d867b73782885f8cd079b8931250172af386b04fd98dc18544566e9fc0",
+   "wpm": 42,
+   "wpmSpeech": 73,
+   "review": [
+    "معدل الكلام 73 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "sorry",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c155d994407f.mp3"
+  },
+  {
+   "id": "77c3b4ff023e",
+   "role": "pron",
+   "where": "U0-3-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.12,
+   "codec": "mp3",
+   "mean": -18.3,
+   "max": -0.7,
+   "sha": "6dfdd95e60ec87b9041f457f53c80a890eb2423d1da7c742651bd01754205abc",
+   "wpm": 57,
+   "wpmSpeech": 66,
+   "review": [
+    "معدل الكلام 66 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "center spot",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/77c3b4ff023e.mp3"
+  },
+  {
+   "id": "09e281709157",
+   "role": "pron",
+   "where": "U0-2-L07",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.56,
+   "codec": "mp3",
+   "mean": -19.4,
+   "max": -1.9,
+   "sha": "e8d3191af46d595c5ff2356d63b25a7e3352be2ea47c400ebdfa7096f4ffbba9",
+   "wpm": 38,
+   "wpmSpeech": 69,
+   "review": [
+    "معدل الكلام 69 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "shape",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/09e281709157.mp3"
+  },
+  {
+   "id": "563b35b24c55",
+   "role": "pron",
+   "where": "U0-2-L08",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.16,
+   "codec": "mp3",
+   "mean": -16.8,
+   "max": 0,
+   "sha": "9c0fd7ea60488e0d011dcb4eb0f0be76100830519bb94fd068f9d12ff13d0897",
+   "wpm": 52,
+   "wpmSpeech": 101,
+   "text": "Look",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/563b35b24c55.mp3"
+  },
+  {
+   "id": "4654ab065bd2",
+   "role": "pron",
+   "where": "U0-2-L10",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.88,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": 0,
+   "sha": "6bf669209c92c04b7bf2984058b870118d18be5b83873165df3443ffa6b60803",
+   "wpm": 32,
+   "wpmSpeech": 51,
+   "review": [
+    "معدل الكلام 51 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "review",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4654ab065bd2.mp3"
+  },
+  {
+   "id": "2062d512ee73",
+   "role": "pron",
+   "where": "U0-2-L06",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.92,
+   "codec": "mp3",
+   "mean": -17.1,
+   "max": -0.3,
+   "sha": "2f5b3a01be60d6cd75d88238bf9bcaf13e2e34a8ad0073f5b030bc323481a078",
+   "wpm": 31,
+   "wpmSpeech": 58,
+   "review": [
+    "معدل الكلام 58 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "fifteen",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2062d512ee73.mp3"
+  },
+  {
+   "id": "a72882e6ad0c",
+   "role": "pron",
+   "where": "U0-3-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -17.9,
+   "max": -0.7,
+   "sha": "69feb0a4bcc84f5fcc4b706b61094396ead344cd46ef6cbf6360b28f706f1c10",
+   "wpm": 34,
+   "wpmSpeech": 51,
+   "review": [
+    "معدل الكلام 51 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "sideline",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a72882e6ad0c.mp3"
+  },
+  {
+   "id": "45670bdd8fa7",
+   "role": "pron",
+   "where": "U0-2-L08",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.28,
+   "codec": "mp3",
+   "mean": -18.6,
+   "max": -0.5,
+   "sha": "c8b90dc16ff35fa946c6e6adabbc80b00b5d7ecdccbc636a3916e58776e24c81",
+   "wpm": 47,
+   "wpmSpeech": 59,
+   "review": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Stop",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/45670bdd8fa7.mp3"
+  },
+  {
+   "id": "88b6227389b8",
+   "role": "pron",
+   "where": "U0-2-L09",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.08,
+   "codec": "mp3",
+   "mean": -18.5,
+   "max": -0.9,
+   "sha": "3c8b172012700828496e2bb95358b7018e74a645832b73cc96365c1c4b4a3d4c",
+   "wpm": 29,
+   "wpmSpeech": 47,
+   "review": [
+    "معدل الكلام 47 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "understand",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/88b6227389b8.mp3"
+  },
+  {
+   "id": "4f34e04beaa8",
+   "role": "pron",
+   "where": "U0-3-L02",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.96,
+   "codec": "mp3",
+   "mean": -16.8,
+   "max": 0,
+   "sha": "b01b29606c82190e155d40469c548cbf80e0d568ba8970cd5da164f1ee2581c6",
+   "wpm": 31,
+   "wpmSpeech": 51,
+   "review": [
+    "معدل الكلام 51 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "mannequin",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4f34e04beaa8.mp3"
+  },
+  {
+   "id": "0afac3d4e4cf",
+   "role": "pron",
+   "where": "U0-3-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.52,
+   "codec": "mp3",
+   "mean": -17.9,
+   "max": -2.3,
+   "sha": "f06e4386d08cb5fbc31c72b3b4a8a5c7dec3eb3033cb584d3fc707dcb45ec2dc",
+   "wpm": 39,
+   "wpmSpeech": 85,
+   "text": "corner",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/0afac3d4e4cf.mp3"
+  },
+  {
+   "id": "88e1a165a32f",
+   "role": "pron",
+   "where": "U0-3-L02",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -17.1,
+   "max": 0,
+   "sha": "87d3a3f221402bb41c4de442973013f88b4b4c38d74efe6c2babb227bc8dae85",
+   "wpm": 34,
+   "wpmSpeech": 64,
+   "review": [
+    "معدل الكلام 64 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "ladder",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/88e1a165a32f.mp3"
+  },
+  {
+   "id": "447308960edc",
+   "role": "pron",
+   "where": "U0-3-L03",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.68,
+   "codec": "mp3",
+   "mean": -16.3,
+   "max": 0,
+   "sha": "a25e5d4429a92351db9832a10b66cb7cb0bc2c2556f5c755d0ea373622506e4d",
+   "wpm": 22,
+   "wpmSpeech": 36,
+   "review": [
+    "معدل الكلام 36 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "thirty-five",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/447308960edc.mp3"
+  },
+  {
+   "id": "13523156641c",
+   "role": "pron",
+   "where": "U0-3-L02",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.92,
+   "codec": "mp3",
+   "mean": -17.3,
+   "max": 0,
+   "sha": "f9407e6cd796f675ffaee6fc8ccd28a561b29a79accd1d6fcc19889d0d6c6661",
+   "wpm": 31,
+   "wpmSpeech": 51,
+   "review": [
+    "معدل الكلام 51 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "stopwatch",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/13523156641c.mp3"
+  },
+  {
+   "id": "1ab219522133",
+   "role": "pron",
+   "where": "U0-3-L03",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.68,
+   "codec": "mp3",
+   "mean": -16.8,
+   "max": -1.2,
+   "sha": "d47631ecd4a92f67007ebfcb9f3bd81e86ffaeb42bbd357a39125a3fe064d1d3",
+   "wpm": 36,
+   "wpmSpeech": 58,
+   "review": [
+    "معدل الكلام 58 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "thirty",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1ab219522133.mp3"
+  },
+  {
+   "id": "5019a4cde1fc",
+   "role": "pron",
+   "where": "U0-2-L09",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.76,
+   "codec": "mp3",
+   "mean": -19.6,
+   "max": -0.2,
+   "sha": "a9ac3f306e044e1aebe0c1d413ffc7c585c6a454b97dd49df60251d48601e95b",
+   "wpm": 34,
+   "wpmSpeech": 77,
+   "text": "again",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/5019a4cde1fc.mp3"
+  },
+  {
+   "id": "60e0479073d7",
+   "role": "pron",
+   "where": "U0-3-L03",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.08,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": -0.2,
+   "sha": "6dfb92fe967d68f93e9fdd53172bef1786b846fe612d67cb8035c6fda96c6a2f",
+   "wpm": 29,
+   "wpmSpeech": 57,
+   "review": [
+    "معدل الكلام 57 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "twenty-five",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/60e0479073d7.mp3"
+  },
+  {
+   "id": "c203ec08d761",
+   "role": "pron",
+   "where": "U0-3-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.48,
+   "codec": "mp3",
+   "mean": -16,
+   "max": 0,
+   "sha": "0887fef66d7c2aaba684223563ee9b72cfc39557e69280e10e864ce53be71090",
+   "wpm": 48,
+   "wpmSpeech": 78,
+   "text": "center circle",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/c203ec08d761.mp3"
+  },
+  {
+   "id": "7557cf82bd1f",
+   "role": "pron",
+   "where": "U0-3-L01",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 9.68,
+   "codec": "mp3",
+   "mean": -16.6,
+   "max": 0,
+   "sha": "f71bf79f75d10c3abe79937b8b1bc36fd3adf768d54be608ea2028f782cf4344",
+   "wpm": 12,
+   "wpmSpeech": 17,
+   "review": [
+    "معدل الكلام 17 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "halfway line",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/7557cf82bd1f.mp3"
+  },
+  {
+   "id": "353f89ce1d85",
+   "role": "pron",
+   "where": "U0-3-L02",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.48,
+   "codec": "mp3",
+   "mean": -16.4,
+   "max": 0,
+   "sha": "dd380cf1d9a8d53e3cc0b3f4b2e86d64331ee5126d5d5d979cd6c894883ee9cc",
+   "wpm": 41,
+   "wpmSpeech": 73,
+   "review": [
+    "معدل الكلام 73 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "marker",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/353f89ce1d85.mp3"
+  },
+  {
+   "id": "b54de17d756e",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 7.2,
+   "codec": "mp3",
+   "mean": -17.9,
+   "max": -0.2,
+   "sha": "4f68f9ca2fcfd9c4baeaf78a667c9ff5258342a4ecc22554231c1cfb7470fb70",
+   "wpm": 42,
+   "wpmSpeech": 59,
+   "review": [
+    "معدل الكلام 59 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Age-Appropriate. Keep the language age-appropriate.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/b54de17d756e.mp3"
+  },
+  {
+   "id": "9767194ce8ea",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.36,
+   "codec": "mp3",
+   "mean": -18.4,
+   "max": -0.3,
+   "sha": "660a8f36bb95359f4fe5ea036f393b9edcf40e83091983452325a40b91ecc0f3",
+   "wpm": 34,
+   "wpmSpeech": 63,
+   "review": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "achieved. Achieved promotion.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9767194ce8ea.mp3"
+  },
+  {
+   "id": "79955c999bbc",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.76,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": -0.3,
+   "sha": "8db3212a0697215c525399b429ec4ee0222de5b8e8b778246a5c97d366cdc347",
+   "wpm": 36,
+   "wpmSpeech": 60,
+   "review": [
+    "معدل الكلام 60 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "anxiety. Routines reduce anxiety.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/79955c999bbc.mp3"
+  },
+  {
+   "id": "e8924eb6057b",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.8,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": 0,
+   "sha": "22bcdad63259f91a094d78b7878a8a7884d26d78804892076530f6f0db1c0b0a",
+   "wpm": 43,
+   "wpmSpeech": 54,
+   "review": [
+    "معدل الكلام 54 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Attacking Principles",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e8924eb6057b.mp3"
+  },
+  {
+   "id": "ef40b1d1ef70",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.8,
+   "codec": "mp3",
+   "mean": -18.6,
+   "max": 0,
+   "sha": "30e08bfeaff4660ae6befa051bc1a3d8975c471a2766500fbe3be991c12c7165",
+   "wpm": 41,
+   "wpmSpeech": 58,
+   "review": [
+    "معدل الكلام 58 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "anticipate. Anticipate the pass.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/ef40b1d1ef70.mp3"
+  },
+  {
+   "id": "aaa479b97d50",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 4.08,
+   "codec": "mp3",
+   "mean": -18.3,
+   "max": 0,
+   "sha": "b2e064b4e83e6a0d6c710c0a55103fa23494e366db072081c8638431546f4f85",
+   "wpm": 44,
+   "wpmSpeech": 71,
+   "review": [
+    "معدل الكلام 71 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "advice. Some advice.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/aaa479b97d50.mp3"
+  },
+  {
+   "id": "6292541ebf77",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2,
+   "codec": "mp3",
+   "mean": -18,
+   "max": 0,
+   "sha": "443d6c9c1f83333d97d456745a0b12c0edb07b4b20876112115f2d53bc862bbf",
+   "wpm": 30,
+   "wpmSpeech": 54,
+   "review": [
+    "معدل الكلام 54 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Adductors",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6292541ebf77.mp3"
+  },
+  {
+   "id": "4ab1ba92e273",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 10,
+   "codec": "mp3",
+   "mean": -17.7,
+   "max": 0,
+   "sha": "763e5ecc04ea2c8d23bb26d26bd74b6c880ed2b84aeb0aa356f3f3549168b4be",
+   "wpm": 42,
+   "wpmSpeech": 62,
+   "review": [
+    "معدل الكلام 62 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Anaerobic Capacity. Anaerobic capacity decides repeated sprints.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4ab1ba92e273.mp3"
+  },
+  {
+   "id": "72f3c58ffac2",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.08,
+   "codec": "mp3",
+   "mean": -18.5,
+   "max": 0,
+   "sha": "9892d78f6f9c1108f64d945e8eb80ed407e38d1f650a2010fabe3c26219f49c5",
+   "wpm": 30,
+   "wpmSpeech": 48,
+   "review": [
+    "معدل الكلام 48 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "accountability. Accountability matters.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/72f3c58ffac2.mp3"
+  },
+  {
+   "id": "2f2e5b978808",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.92,
+   "codec": "mp3",
+   "mean": -17.8,
+   "max": 0,
+   "sha": "ce38024e46bb9c1a9e9daa79e68097802ee021fca2d5e61ad502e000f9bd3ba3",
+   "wpm": 35,
+   "wpmSpeech": 56,
+   "review": [
+    "معدل الكلام 56 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "analysis. A one-page analysis.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2f2e5b978808.mp3"
+  },
+  {
+   "id": "a77a10e5aaaa",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.6,
+   "codec": "mp3",
+   "mean": -17.4,
+   "max": 0,
+   "sha": "73412397ba809afb273ef76e13441b405bfbc0f04f7aaf177928099d89f65412",
+   "wpm": 45,
+   "wpmSpeech": 69,
+   "review": [
+    "معدل الكلام 69 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "academic writing. Academic writing skills.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a77a10e5aaaa.mp3"
+  },
+  {
+   "id": "aceaed3a3483",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 4.84,
+   "codec": "mp3",
+   "mean": -17.9,
+   "max": 0,
+   "sha": "7dc4fca3b85fc952d8261436a42553b6f0088bc9ac34d63d809e10d0a55c860d",
+   "wpm": 37,
+   "wpmSpeech": 63,
+   "review": [
+    "معدل الكلام 63 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "advanced. Advanced English.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/aceaed3a3483.mp3"
+  },
+  {
+   "id": "99b173f4b349",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.92,
+   "codec": "mp3",
+   "mean": -16.6,
+   "max": -0.2,
+   "sha": "7e3e60979ef3650cc0dcf9146322dfcab25f926d0e02dbd98404216823168fe4",
+   "wpm": 31,
+   "wpmSpeech": 38,
+   "review": [
+    "معدل الكلام 38 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Build-Up",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/99b173f4b349.mp3"
+  },
+  {
+   "id": "d2bc7375108f",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 1.56,
+   "codec": "mp3",
+   "mean": -21.1,
+   "max": -1.2,
+   "sha": "6e141b587cde777f23f3197ed69350658897cdccaa44e24bf129f9c2384a7adf",
+   "wpm": 38,
+   "wpmSpeech": 81,
+   "text": "Catching",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d2bc7375108f.mp3"
+  },
+  {
+   "id": "4522491ad121",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.28,
+   "codec": "mp3",
+   "mean": -17.9,
+   "max": 0,
+   "sha": "7eed9cfc9eb9b2fbdf18be6f0c26e4a37514c0188579241979a4911631223aed",
+   "wpm": 38,
+   "wpmSpeech": 67,
+   "review": [
+    "معدل الكلام 67 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "coached. Coached under-14 teams.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/4522491ad121.mp3"
+  },
+  {
+   "id": "2e10106b4501",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.16,
+   "codec": "mp3",
+   "mean": -18.6,
+   "max": 0,
+   "sha": "9f6f60e35e42ad634397a775f82155b459f4476cc6b92282f2b847d218402afe",
+   "wpm": 49,
+   "wpmSpeech": 79,
+   "text": "coaching badge. A coaching badge.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2e10106b4501.mp3"
+  },
+  {
+   "id": "f36633add139",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.68,
+   "codec": "mp3",
+   "mean": -18.4,
+   "max": 0,
+   "sha": "68788111250f0ca56124c640f3008b1adb1706825eaed4b9772d5b4c2316a322",
+   "wpm": 42,
+   "wpmSpeech": 64,
+   "review": [
+    "معدل الكلام 64 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "certificate. A safeguarding certificate.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f36633add139.mp3"
+  },
+  {
+   "id": "8f499beaef80",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 9.76,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": -0.3,
+   "sha": "26e44838db7baee1bc4b8cc099f39717a370850b846db2be3e6ac758b735ffce",
+   "wpm": 49,
+   "wpmSpeech": 67,
+   "review": [
+    "معدل الكلام 67 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Body Orientation. Body orientation decides the next pass.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/8f499beaef80.mp3"
+  },
+  {
+   "id": "76edda87ecce",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 4.72,
+   "codec": "mp3",
+   "mean": -18.7,
+   "max": 0,
+   "sha": "f2b736d62a02b606ab18e137e1121d7c377479870fb6662c8c7fe2ddd1caaca4",
+   "wpm": 38,
+   "wpmSpeech": 71,
+   "review": [
+    "معدل الكلام 71 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "compact. Stay compact.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/76edda87ecce.mp3"
+  },
+  {
+   "id": "f3a10d7d5416",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 9.48,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": 0,
+   "sha": "7123a40a9c7e48646441f88e7e982a4d0ca0108b8e5564082d690b22b424d78d",
+   "wpm": 44,
+   "wpmSpeech": 71,
+   "review": [
+    "معدل الكلام 71 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Box-to-Box Midfielder. He is a box-to-box midfielder.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/f3a10d7d5416.mp3"
+  },
+  {
+   "id": "1fbafd257551",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.28,
+   "codec": "mp3",
+   "mean": -17.7,
+   "max": -0.1,
+   "sha": "2e682c0cb90c5ea67d14d1ad4cbde5e91f3e707d77ed2877a748583ac53d9a11",
+   "wpm": 34,
+   "wpmSpeech": 67,
+   "review": [
+    "معدل الكلام 67 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "commentary. Short commentary.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/1fbafd257551.mp3"
+  },
+  {
+   "id": "95b3cf99a527",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.36,
+   "codec": "mp3",
+   "mean": -17.5,
+   "max": -0.1,
+   "sha": "3a9a4c58ce8f4896ac71a65f35332451c5b869df8aec7dd68da78e4c4f5a879e",
+   "wpm": 57,
+   "wpmSpeech": 73,
+   "review": [
+    "معدل الكلام 73 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "believe in. We believe in compactness.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/95b3cf99a527.mp3"
+  },
+  {
+   "id": "6dbf79758aa1",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.48,
+   "codec": "mp3",
+   "mean": -16.6,
+   "max": 0,
+   "sha": "01868ba9812260b1ca7a92ba508370096f33f72295d4c4280c317ac552d8ce15",
+   "wpm": 46,
+   "wpmSpeech": 66,
+   "review": [
+    "معدل الكلام 66 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "carbohydrates. Carbohydrates before a match.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6dbf79758aa1.mp3"
+  },
+  {
+   "id": "9961de395215",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 4.44,
+   "codec": "mp3",
+   "mean": -19.1,
+   "max": 0,
+   "sha": "98a23574d6eb617a377d32d559684b780fe90289a7933048a36a5bc6b10f5a44",
+   "wpm": 41,
+   "wpmSpeech": 69,
+   "review": [
+    "معدل الكلام 69 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Change. Change sides.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9961de395215.mp3"
+  },
+  {
+   "id": "48cec4a4b702",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.24,
+   "codec": "mp3",
+   "mean": -19.2,
+   "max": -0.1,
+   "sha": "f4bf19ef86d71c4e7d196f3565405c10b80b573c56a2c3433ff89b3adf7a3744",
+   "wpm": 34,
+   "wpmSpeech": 71,
+   "review": [
+    "معدل الكلام 71 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "confirm. Please confirm.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/48cec4a4b702.mp3"
+  },
+  {
+   "id": "77da9f4ae730",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.76,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": 0,
+   "sha": "e5f61d699827935b99d9b8a398e6c4be4d31b36f15c89bb4a0eeca3d1b4923ca",
+   "wpm": 44,
+   "wpmSpeech": 72,
+   "review": [
+    "معدل الكلام 72 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "defense. Our defense stays compact.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/77da9f4ae730.mp3"
+  },
+  {
+   "id": "e44d910ae155",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.44,
+   "codec": "mp3",
+   "mean": -18.4,
+   "max": -0.8,
+   "sha": "f6277ec4337a52b486ad9c937d7d05c09103f46f222617d96cd1d3b41517620c",
+   "wpm": 44,
+   "wpmSpeech": 75,
+   "text": "continue. Continue every day.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e44d910ae155.mp3"
+  },
+  {
+   "id": "2f4b61f287ad",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 7.24,
+   "codec": "mp3",
+   "mean": -18.9,
+   "max": -0.8,
+   "sha": "86b8f36a966c85043fe09504f9de714925d9d8ed7ad019db4e8e70ce7708f3c1",
+   "wpm": 41,
+   "wpmSpeech": 72,
+   "review": [
+    "معدل الكلام 72 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "consistently. He consistently wins duels.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2f4b61f287ad.mp3"
+  },
+  {
+   "id": "6db7c0bf33a1",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.16,
+   "codec": "mp3",
+   "mean": -18,
+   "max": -0.1,
+   "sha": "b44afd2e2b25af296c7b8b2ac8cd6c9a7d069d5830c2b95632e9d88c5d8133a2",
+   "wpm": 39,
+   "wpmSpeech": 64,
+   "review": [
+    "معدل الكلام 64 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "context. Numbers need context.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6db7c0bf33a1.mp3"
+  },
+  {
+   "id": "6f0b43631d3c",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 8.04,
+   "codec": "mp3",
+   "mean": -17.2,
+   "max": 0,
+   "sha": "6bc5f7e15d70c7cf5b087a119848a44bcf83dcbcb091b5f3c3fbc1e4aa187ca8",
+   "wpm": 52,
+   "wpmSpeech": 79,
+   "text": "Defensive Midfielder. He is our defensive midfielder.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/6f0b43631d3c.mp3"
+  },
+  {
+   "id": "ecbd8caa884e",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.8,
+   "codec": "mp3",
+   "mean": -18.2,
+   "max": 0,
+   "sha": "daea1c0c04f0314abe6fdf0bf2e062a4cf6f1c37fd07baf8036831caa9049578",
+   "wpm": 41,
+   "wpmSpeech": 74,
+   "review": [
+    "معدل الكلام 74 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "complex. A complex text.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/ecbd8caa884e.mp3"
+  },
+  {
+   "id": "9805c41eafd6",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.04,
+   "codec": "mp3",
+   "mean": -18.7,
+   "max": 0,
+   "sha": "a458e8b8e64260d398927f6e3fca04a3ed4f2b27e90ec0eec7c330f6d1e990f5",
+   "wpm": 40,
+   "wpmSpeech": 68,
+   "review": [
+    "معدل الكلام 68 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "counter-attack. A quick counter-attack.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/9805c41eafd6.mp3"
+  },
+  {
+   "id": "2199d82a55cc",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 3.2,
+   "codec": "mp3",
+   "mean": -17.7,
+   "max": -1,
+   "sha": "19b8eb9f2329f93857d9c55987975c60727aea839c778d10f027b4986abd84ab",
+   "wpm": 38,
+   "wpmSpeech": 48,
+   "review": [
+    "معدل الكلام 48 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Defensive Principles",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/2199d82a55cc.mp3"
+  },
+  {
+   "id": "754b567813f7",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.68,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": -0.1,
+   "sha": "ded0be6375aaecc8fbd1c46a3719b805d772a67b9f686daa69d724351dac78f1",
+   "wpm": 45,
+   "wpmSpeech": 70,
+   "review": [
+    "معدل الكلام 70 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "conclusion. The conclusion is positive.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/754b567813f7.mp3"
+  },
+  {
+   "id": "3969bf71b3f3",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.72,
+   "codec": "mp3",
+   "mean": -19,
+   "max": -0.4,
+   "sha": "8a6814dfb19e3c52e240a34c235ad2164e2312d87168977f2c98db2582caf9b4",
+   "wpm": 42,
+   "wpmSpeech": 77,
+   "text": "confident. I feel confident.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3969bf71b3f3.mp3"
+  },
+  {
+   "id": "40c2b641f0ae",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.04,
+   "codec": "mp3",
+   "mean": -16.7,
+   "max": 0,
+   "sha": "861e89b8fd5e5751554d4c116f692d1b05bb49932db038d8e19b52ce81aadbd4",
+   "wpm": 48,
+   "wpmSpeech": 75,
+   "text": "delay. Delay the attack.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/40c2b641f0ae.mp3"
+  },
+  {
+   "id": "02197fcf5bd9",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6,
+   "codec": "mp3",
+   "mean": -17.2,
+   "max": 0,
+   "sha": "784e8ebe474ea23948cc5905a83c1f16e5b76e2e072f382d5e1db088562782b0",
+   "wpm": 40,
+   "wpmSpeech": 69,
+   "review": [
+    "معدل الكلام 69 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "dominated. We dominated possession.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/02197fcf5bd9.mp3"
+  },
+  {
+   "id": "11a5c2b95d80",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.68,
+   "codec": "mp3",
+   "mean": -18.3,
+   "max": -0.1,
+   "sha": "4690c6bef1e183dc7b3f4c5ce57791362a24b407ab7f2022a48b59283ea2727f",
+   "wpm": 45,
+   "wpmSpeech": 68,
+   "review": [
+    "معدل الكلام 68 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "experience. Two years of experience.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/11a5c2b95d80.mp3"
+  },
+  {
+   "id": "3d5e405419a1",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 5.56,
+   "codec": "mp3",
+   "mean": -17,
+   "max": 0,
+   "sha": "d4684e791995566b79218a9d095d0242d161bd608c7d70319b812ea05adcd739",
+   "wpm": 43,
+   "wpmSpeech": 86,
+   "text": "enjoy. I enjoy training.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3d5e405419a1.mp3"
+  },
+  {
+   "id": "3cb01203b115",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 4.28,
+   "codec": "mp3",
+   "mean": -18.3,
+   "max": -0.9,
+   "sha": "79fb194f2d99cc06f4e057d749a1d71dd7626886a781907577766d3bcb5be14c",
+   "wpm": 42,
+   "wpmSpeech": 72,
+   "review": [
+    "معدل الكلام 72 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "dollars. Ten dollars.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3cb01203b115.mp3"
+  },
+  {
+   "id": "a5b2fbd92cc9",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 4.92,
+   "codec": "mp3",
+   "mean": -18.6,
+   "max": 0,
+   "sha": "48f7c2eeb563468d5bc22ce7b341cc71b14fb1015fd30ee4e5ba92ca6fefe265",
+   "wpm": 49,
+   "wpmSpeech": 70,
+   "review": [
+    "معدل الكلام 70 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "documents. Send the documents.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/a5b2fbd92cc9.mp3"
+  },
+  {
+   "id": "e1f392d665a0",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.32,
+   "codec": "mp3",
+   "mean": -18.6,
+   "max": 0,
+   "sha": "21c91c5a4998e1e9423a9c40d37a67ce1561acad516e6d91791e0d9fdf39e673",
+   "wpm": 47,
+   "wpmSpeech": 75,
+   "review": [
+    "معدل الكلام 75 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Distribution. His distribution is excellent.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/e1f392d665a0.mp3"
+  },
+  {
+   "id": "3aeccb50d7fc",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 7.52,
+   "codec": "mp3",
+   "mean": -18.1,
+   "max": 0,
+   "sha": "fa23f64f65255e3dd28098fc3e1419606c3be894405087d7883a289e4cbc21c5",
+   "wpm": 40,
+   "wpmSpeech": 69,
+   "review": [
+    "معدل الكلام 69 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "equipment. Equipment: balls and cones.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3aeccb50d7fc.mp3"
+  },
+  {
+   "id": "ddce168246da",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 9.24,
+   "codec": "mp3",
+   "mean": -18.9,
+   "max": 0,
+   "sha": "13f657d09173b620372021b5cbb6019ddb39968f6a366e3b0186a779e9deb65f",
+   "wpm": 39,
+   "wpmSpeech": 68,
+   "review": [
+    "معدل الكلام 68 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "expected return. Expected return: three weeks.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/ddce168246da.mp3"
+  },
+  {
+   "id": "d30c999f8e1d",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.52,
+   "codec": "mp3",
+   "mean": -17.6,
+   "max": 0,
+   "sha": "c2137251387060afbcf6cf9a73749991cdfc4e32824910b45da6b2bfa8e7c38d",
+   "wpm": 48,
+   "wpmSpeech": 84,
+   "text": "Dropping Deep",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/d30c999f8e1d.mp3"
+  },
+  {
+   "id": "3e5b617a39f2",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 10.36,
+   "codec": "mp3",
+   "mean": -19.9,
+   "max": 0,
+   "sha": "79427b49851ad22c072a5f40dd638ba26034ff65324822abbcc24680b0cdf634",
+   "wpm": 41,
+   "wpmSpeech": 56,
+   "review": [
+    "معدل الكلام 56 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "distribution accuracy. Distribution accuracy is 68 percent.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/3e5b617a39f2.mp3"
+  },
+  {
+   "id": "002b80055ebb",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.8,
+   "codec": "mp3",
+   "mean": -17.2,
+   "max": 0,
+   "sha": "f5140906304465c5b5f6904a57720b238cbcc23703906daa6f1f604f4a91fa2b",
+   "wpm": 35,
+   "wpmSpeech": 61,
+   "review": [
+    "معدل الكلام 61 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "eighteen. Number 18: eighteen.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/002b80055ebb.mp3"
+  },
+  {
+   "id": "de1a21ec13d4",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6,
+   "codec": "mp3",
+   "mean": -18,
+   "max": 0,
+   "sha": "9294cd095309b2466735520f40932be82979b5caf09274f54d551f4a5a4557ed",
+   "wpm": 40,
+   "wpmSpeech": 62,
+   "review": [
+    "معدل الكلام 62 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "document. Five work documents.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/de1a21ec13d4.mp3"
+  },
+  {
+   "id": "022cf6d8f376",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 6.68,
+   "codec": "mp3",
+   "mean": -18.3,
+   "max": 0,
+   "sha": "1dfd9ad8c67806164debb4e5647eaaa93d451db88d4d413d0f97731463e65785",
+   "wpm": 36,
+   "wpmSpeech": 64,
+   "review": [
+    "معدل الكلام 64 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "fifteen. Number 15: fifteen.",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/022cf6d8f376.mp3"
+  },
+  {
+   "id": "46b0a50f5aa2",
+   "role": "pron",
+   "where": "glossary",
+   "checks": {
+    "exists": true,
+    "valid": true,
+    "audible": true,
+    "text": true,
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "dur": 2.92,
+   "codec": "mp3",
+   "mean": -16.6,
+   "max": 0,
+   "sha": "4de888589cc4bc8ae1a711773085fec36e8cee9688633b90a9b15087cf7cbd85",
+   "wpm": 41,
+   "wpmSpeech": 52,
+   "review": [
+    "معدل الكلام 52 كلمة/دقيقة بدون الصمت — تحت الأرضية 75 (احتمال قطع) → أعد توليده مرة وقارن"
+   ],
+   "text": "Exploiting Space",
+   "url": "https://dar-el-ishara.github.io/midmar-coach-english/audio/pron/46b0a50f5aa2.mp3"
   }
  ]
 }
