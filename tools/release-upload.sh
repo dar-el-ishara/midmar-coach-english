@@ -118,7 +118,7 @@ for f in "$DIR"/*.mp3; do
 done
 
 # إعادة بناء السجل من مصدر الحقيقة (أصول كل release) — سطر واحد لكل ملف
-bash tools/audio-hosting-sync.sh | tail -1
+if [ "${NOSYNC:-0}" = "1" ]; then echo "تخطّي المزامنة (NOSYNC=1) — شغّل audio-hosting-sync.sh بعدين"; else bash tools/audio-hosting-sync.sh | tail -1; fi
 # تنبيه بدري قبل سقف الـ١٠٠٠ أصل للـrelease الواحد
 cut -f2 audio/hosting.tsv | sort | uniq -c | while read -r n tag; do
   if [ "$n" -ge 900 ]; then echo "تنبيه: $tag فيه $n أصل — قرب من سقف ١٠٠٠، الدفعة الجاية هتفتح tag جديد" >&2; fi
