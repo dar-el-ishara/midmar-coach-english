@@ -153,7 +153,9 @@
   document.addEventListener("input", function (ev) {
     if (ev.target.id === "dictQ") {
       V._dictState.q = ev.target.value;
+      V._dictState.limit = 60;
       var pos = ev.target.selectionStart;
+      route();
       var q = document.getElementById("dictQ");
       if (q) { q.focus(); q.setSelectionRange(pos, pos); }
     }
