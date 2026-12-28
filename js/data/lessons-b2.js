@@ -1,4 +1,4 @@
-/* دروس b2 — 5 درسًا مكتوبًا */
+/* دروس b2 — 10 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -1479,6 +1479,1406 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Listen more than you speak.",
     "a": "اسمع أكتر ما تتكلم."
+   }
+  ]
+ },
+ "U5-1-L06": {
+  "id": "U5-1-L06",
+  "titleEn": "Daily life: resolving a conflict",
+  "goal": "تحل خلاف مع زميل بهدوء واحتراف.",
+  "minutes": 28,
+  "explain": [
+   "الخطوات: اسمع وجهته · اشرح موقفك بحقائق · لاقي أرضية مشتركة · اتفقوا على خطوة.",
+   "الجمل: I understand your position. From my side, the facts are different. Can we agree on one change?",
+   "الخلاف المحلول بيقوي الفريق."
+  ],
+  "words": [
+   {
+    "en": "conflict",
+    "ar": "خلاف",
+    "pron": "كونفليكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We had a conflict about the plan.",
+     "a": "كان عندنا خلاف على الخطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "position",
+    "ar": "موقف",
+    "pron": "پوزيشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I understand your position.",
+     "a": "فاهم موقفك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "misunderstanding",
+    "ar": "سوء فهم",
+    "pron": "ميسأندَرستاندينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It was a misunderstanding.",
+     "a": "كان سوء فهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "common ground",
+    "ar": "أرضية مشتركة",
+    "pron": "كومن جراوند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's find common ground.",
+     "a": "خلينا نلاقي أرضية مشتركة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "apologise",
+    "ar": "يعتذر",
+    "pron": "أپولوجايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I apologise for my reaction.",
+     "a": "أعتذر عن رد فعلي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "agreement",
+    "ar": "اتفاق",
+    "pron": "أجريمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We reached an agreement.",
+     "a": "وصلنا لاتفاق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "escalate",
+    "ar": "يصعّد",
+    "pron": "إسكليت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We don't need to escalate this.",
+     "a": "مش محتاجين نصعّد الموضوع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It was a misunderstanding.",
+     "a": "كان سوء فهم."
+    },
+    {
+     "e": "Let's find common ground.",
+     "a": "خلينا نلاقي أرضية مشتركة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I understand your position, but from my side the facts are different.",
+     "a": "فاهم موقفك، بس من ناحيتي الحقائق مختلفة."
+    },
+    {
+     "e": "Can we agree on one change for next week?",
+     "a": "نقدر نتفق على تغيير واحد للأسبوع الجاي؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب حل خلاف 5 جمل",
+    "model": "I understand your position. From my side, the facts are different: the session was moved twice. I apologise for my reaction. Can we agree on one change for next week? Let's find common ground."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل الحوار بصوت عالي",
+    "model": "I understand your position. I apologise for my reaction. Can we agree on one change?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «conflict»؟",
+    "options": [
+     "خلاف",
+     "موقف",
+     "سوء فهم",
+     "أرضية مشتركة"
+    ],
+    "answer": 0,
+    "why": "conflict = خلاف"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «موقف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "conflict",
+     "position",
+     "misunderstanding",
+     "common ground"
+    ],
+    "answer": 1,
+    "why": "موقف = position"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "my",
+     "but",
+     "the",
+     "are",
+     "your",
+     "from",
+     "side",
+     "facts",
+     "position,",
+     "understand",
+     "different."
+    ],
+    "answer": "I understand your position, but from my side the facts are different.",
+    "ar": "فاهم موقفك، بس من ناحيتي الحقائق مختلفة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I understand your position, but from my side the facts are different.» — إيه اللي بيطلبه؟",
+    "options": [
+     "سوء فهم",
+     "أرضية مشتركة",
+     "فاهم موقفك، بس من ناحيتي الحقائق مختلفة.",
+     "كان سوء فهم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: فاهم موقفك، بس من ناحيتي الحقائق مختلفة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «سوء فهم» — تقول إيه في الملعب؟",
+    "options": [
+     "conflict",
+     "position",
+     "common ground",
+     "misunderstanding"
+    ],
+    "answer": 3,
+    "why": "سوء فهم = misunderstanding"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "common ground =؟",
+    "options": [
+     "أرضية مشتركة",
+     "خلاف",
+     "اتفاق نهائي"
+    ],
+    "answer": 0,
+    "why": "common ground."
+   },
+   {
+    "q": "misunderstanding =؟",
+    "options": [
+     "سوء فهم",
+     "اتفاق",
+     "اعتذار"
+    ],
+    "answer": 0,
+    "why": "misunderstanding."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "conflict",
+     "back": "خلاف"
+    },
+    {
+     "front": "position",
+     "back": "موقف"
+    },
+    {
+     "front": "misunderstanding",
+     "back": "سوء فهم"
+    },
+    {
+     "front": "common ground",
+     "back": "أرضية مشتركة"
+    },
+    {
+     "front": "apologise",
+     "back": "يعتذر"
+    },
+    {
+     "front": "agreement",
+     "back": "اتفاق"
+    },
+    {
+     "front": "escalate",
+     "back": "يصعّد"
+    }
+   ],
+   "prev": [
+    "U5-1-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات: listen, explain, agree.",
+   "bullets": [
+    "اسمع · اشرح · اتفق"
+   ],
+   "examples": [
+    {
+     "e": "I understand your position.",
+     "a": "فاهم موقفك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We reached an agreement.",
+    "a": "وصلنا لاتفاق."
+   }
+  ]
+ },
+ "U5-1-L07": {
+  "id": "U5-1-L07",
+  "titleEn": "Listening: a sport psychology lecture",
+  "goal": "تسمع محاضرة سيكولوجي رياضية وتستخرج الأدوات.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: Confidence is built through evidence. Routines reduce anxiety. Self-talk must be specific.",
+   "دوّن: 3 أدوات، 2 أمثلة، 1 تحذير.",
+   "اللغة النفسية بقت جزء من تدريب الناشئين."
+  ],
+  "words": [
+   {
+    "en": "confidence",
+    "ar": "ثقة",
+    "pron": "كونفيدنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Confidence is built through evidence.",
+     "a": "الثقة بتتبني بالأدلة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "anxiety",
+    "ar": "قلق",
+    "pron": "أنجزايتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Routines reduce anxiety.",
+     "a": "الروتين بيقلل القلق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "self-talk",
+    "ar": "الحوار الداخلي",
+    "pron": "سيلف توك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Self-talk must be specific.",
+     "a": "الحوار الداخلي لازم يكون محدد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "routine",
+    "ar": "روتين",
+    "pron": "روتين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A pre-match routine.",
+     "a": "روتين قبل الماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "focus",
+    "ar": "تركيز",
+    "pron": "فوكَس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Focus on the next action.",
+     "a": "ركز على الفعل الجاي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "resilience",
+    "ar": "مرونة نفسية",
+    "pron": "ريزيليَنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Resilience is trainable.",
+     "a": "المرونة النفسية بتتدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pressure",
+    "ar": "ضغط",
+    "pron": "پريشَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Under pressure, keep it simple.",
+     "a": "تحت الضغط، خليها بسيطة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a routine before work.",
+     "a": "عندي روتين قبل الشغل."
+    },
+    {
+     "e": "Focus on the next step.",
+     "a": "ركز على الخطوة الجاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Confidence is built through evidence, so we review good actions on video.",
+     "a": "الثقة بتتبني بالأدلة، فبنراجع الأفعال الكويسة في الفيديو."
+    },
+    {
+     "e": "A pre-match routine reduces anxiety.",
+     "a": "روتين قبل الماتش بيقلل القلق."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من المحاضرة",
+    "model": "Confidence is built through evidence. Routines reduce anxiety. Self-talk must be specific. Focus on the next action, not the mistake. Resilience is trainable."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص المحاضرة في 40 ثانية",
+    "model": "Confidence comes from evidence. We use routines before matches and specific self-talk. Resilience can be trained."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «confidence»؟",
+    "options": [
+     "ثقة",
+     "قلق",
+     "الحوار الداخلي",
+     "روتين"
+    ],
+    "answer": 0,
+    "why": "confidence = ثقة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قلق» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "confidence",
+     "anxiety",
+     "self-talk",
+     "routine"
+    ],
+    "answer": 1,
+    "why": "قلق = anxiety"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "so",
+     "we",
+     "on",
+     "good",
+     "built",
+     "review",
+     "video.",
+     "through",
+     "actions",
+     "evidence,",
+     "Confidence"
+    ],
+    "answer": "Confidence is built through evidence, so we review good actions on video.",
+    "ar": "الثقة بتتبني بالأدلة، فبنراجع الأفعال الكويسة في الفيديو."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Confidence is built through evidence, so we review good actions on video.» — إيه اللي بيطلبه؟",
+    "options": [
+     "الحوار الداخلي",
+     "روتين",
+     "الثقة بتتبني بالأدلة، فبنراجع الأفعال الكويسة في الفيديو.",
+     "عندي روتين قبل الشغل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الثقة بتتبني بالأدلة، فبنراجع الأفعال الكويسة في الفيديو."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «الحوار الداخلي» — تقول إيه في الملعب؟",
+    "options": [
+     "confidence",
+     "anxiety",
+     "routine",
+     "self-talk"
+    ],
+    "answer": 3,
+    "why": "الحوار الداخلي = self-talk"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "anxiety =؟",
+    "options": [
+     "قلق",
+     "ثقة",
+     "تركيز"
+    ],
+    "answer": 0,
+    "why": "anxiety."
+   },
+   {
+    "q": "resilience =؟",
+    "options": [
+     "مرونة نفسية",
+     "قوة بدنية",
+     "سرعة"
+    ],
+    "answer": 0,
+    "why": "resilience."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "confidence",
+     "back": "ثقة"
+    },
+    {
+     "front": "anxiety",
+     "back": "قلق"
+    },
+    {
+     "front": "self-talk",
+     "back": "الحوار الداخلي"
+    },
+    {
+     "front": "routine",
+     "back": "روتين"
+    },
+    {
+     "front": "focus",
+     "back": "تركيز"
+    },
+    {
+     "front": "resilience",
+     "back": "مرونة نفسية"
+    },
+    {
+     "front": "pressure",
+     "back": "ضغط"
+    }
+   ],
+   "prev": [
+    "U5-1-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: confidence, routine, focus.",
+   "bullets": [
+    "ثقة · روتين · تركيز"
+   ],
+   "examples": [
+    {
+     "e": "Focus on the next action.",
+     "a": "ركز على الفعل الجاي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Under pressure, keep it simple.",
+    "a": "تحت الضغط، خليها بسيطة."
+   }
+  ]
+ },
+ "U5-1-L08": {
+  "id": "U5-1-L08",
+  "titleEn": "Writing an individual development plan",
+  "goal": "تكتب خطة تطوير فردية للاعب.",
+  "minutes": 30,
+  "explain": [
+   "الأقسام: الوضع الحالي · الهدف · الخطوات · القياس · الموعد.",
+   "استخدم: currently, target, will work on, will be measured by.",
+   "الخطة المكتوبة بتخلي التطوير واضح."
+  ],
+  "words": [
+   {
+    "en": "individual development plan",
+    "ar": "خطة تطوير فردية",
+    "pron": "إنديڤيجوَل دِڤيلوپمنت پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An individual development plan.",
+     "a": "خطة تطوير فردية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "currently",
+    "ar": "حاليًا",
+    "pron": "كَرنتلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Currently he plays as a winger.",
+     "a": "حاليًا بيلعب جناح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "target",
+    "ar": "هدف",
+    "pron": "تارجت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The target is five goals.",
+     "a": "الهدف خمس أهداف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "will work on",
+    "ar": "هيشتغل على",
+    "pron": "ويل ويرك أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He will work on his left foot.",
+     "a": "هيشتغل على رجله الشمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "measured by",
+    "ar": "يتقاس بـ",
+    "pron": "ميجَرد باي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It will be measured by video review.",
+     "a": "هيتقاس بمراجعة الفيديو"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "timeline",
+    "ar": "جدول زمني",
+    "pron": "تايملاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A three-month timeline.",
+     "a": "جدول زمني تلات شهور"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Currently I work in Cairo.",
+     "a": "حاليًا بشتغل في القاهرة."
+    },
+    {
+     "e": "My target is clear.",
+     "a": "هدفي واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Currently he plays as a winger; the target is to add goals to his game.",
+     "a": "حاليًا بيلعب جناح؛ الهدف إنه يضيف أهداف للعبه."
+    },
+    {
+     "e": "It will be measured by video review every month.",
+     "a": "هيتقاس بمراجعة الفيديو كل شهر."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة تطوير فردية 6 سطور",
+    "model": "Currently Omar plays as a right winger. His target is to score five goals in three months. He will work on his left foot and his final pass. Progress will be measured by video review every month. Timeline: March to June. Review meeting: first week of June."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة للاعب",
+    "model": "Currently you play as a winger. Your target is five goals in three months. You will work on your left foot, and we will measure it every month."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «individual development plan»؟",
+    "options": [
+     "خطة تطوير فردية",
+     "حاليًا",
+     "هدف",
+     "هيشتغل على"
+    ],
+    "answer": 0,
+    "why": "individual development plan = خطة تطوير فردية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «حاليًا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "individual development plan",
+     "currently",
+     "target",
+     "will work on"
+    ],
+    "answer": 1,
+    "why": "حاليًا = currently"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "he",
+     "as",
+     "is",
+     "to",
+     "to",
+     "the",
+     "add",
+     "his",
+     "plays",
+     "goals",
+     "game.",
+     "target",
+     "winger;",
+     "Currently"
+    ],
+    "answer": "Currently he plays as a winger; the target is to add goals to his game.",
+    "ar": "حاليًا بيلعب جناح؛ الهدف إنه يضيف أهداف للعبه."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Currently he plays as a winger; the target is to add goals to his game.» — إيه اللي بيطلبه؟",
+    "options": [
+     "هدف",
+     "هيشتغل على",
+     "حاليًا بيلعب جناح؛ الهدف إنه يضيف أهداف للعبه.",
+     "حاليًا بشتغل في القاهرة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: حاليًا بيلعب جناح؛ الهدف إنه يضيف أهداف للعبه."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «هدف» — تقول إيه في الملعب؟",
+    "options": [
+     "individual development plan",
+     "currently",
+     "will work on",
+     "target"
+    ],
+    "answer": 3,
+    "why": "هدف = target"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "currently =؟",
+    "options": [
+     "حاليًا",
+     "سابقًا",
+     "قريبًا"
+    ],
+    "answer": 0,
+    "why": "currently."
+   },
+   {
+    "q": "timeline =؟",
+    "options": [
+     "جدول زمني",
+     "هدف",
+     "قياس"
+    ],
+    "answer": 0,
+    "why": "timeline."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "individual development plan",
+     "back": "خطة تطوير فردية"
+    },
+    {
+     "front": "currently",
+     "back": "حاليًا"
+    },
+    {
+     "front": "target",
+     "back": "هدف"
+    },
+    {
+     "front": "will work on",
+     "back": "هيشتغل على"
+    },
+    {
+     "front": "measured by",
+     "back": "يتقاس بـ"
+    },
+    {
+     "front": "timeline",
+     "back": "جدول زمني"
+    }
+   ],
+   "prev": [
+    "U5-1-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: currently, target, timeline.",
+   "bullets": [
+    "حاليًا · هدف · جدول"
+   ],
+   "examples": [
+    {
+     "e": "The target is five goals.",
+     "a": "الهدف خمس أهداف."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He will work on his left foot.",
+    "a": "هيشتغل على رجله الشمال."
+   }
+  ]
+ },
+ "U5-1-L09": {
+  "id": "U5-1-L09",
+  "titleEn": "Speaking: persuading a player",
+  "goal": "تقنع لاعب بقرار تكتيكي في 3 دقايق.",
+  "minutes": 30,
+  "explain": [
+   "الترتيب: اعترف برأيه · اشرح السبب · ادي مثال · اربطه بمصلحته · اقفل بسؤال.",
+   "الجمل: I hear you. The reason is… If you do this, you will…",
+   "الإقناع مش أمر، هو تفسير واضح."
+  ],
+  "words": [
+   {
+    "en": "I hear you",
+    "ar": "أنا سامعك",
+    "pron": "آي هير يو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I hear you, and I understand.",
+     "a": "سامعك وفاهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "the reason is",
+    "ar": "السبب هو",
+    "pron": "ذي ريزِن إز",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The reason is simple.",
+     "a": "السبب بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "if you do this",
+    "ar": "لو عملت ده",
+    "pron": "إف يو دو ذيس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "If you do this, you will get more of the ball.",
+     "a": "لو عملت ده هتاخد كورة أكتر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "benefit",
+    "ar": "فايدة",
+    "pron": "بينيفِت",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "The benefit is clear.",
+     "a": "الفايدة واضحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "convince",
+    "ar": "يقنع",
+    "pron": "كونڤِنس",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I want to convince him.",
+     "a": "عايز أقنعه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "agree to",
+    "ar": "يوافق على",
+    "pron": "أجري تو",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "He agreed to try it.",
+     "a": "وافق يجربها"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I hear you.",
+     "a": "أنا سامعك."
+    },
+    {
+     "e": "The reason is simple.",
+     "a": "السبب بسيط."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I hear you, but the reason we want you inside is that you will get more of the ball.",
+     "a": "سامعك، بس السبب إننا عايزينك جوه هو إنك هتاخد كورة أكتر."
+    },
+    {
+     "e": "If you do this for two games, we will review the video together.",
+     "a": "لو عملت ده لماتشين، هنراجع الفيديو مع بعض."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب إقناع 5 جمل",
+    "model": "I hear you, and I understand your point. The reason we want you inside is simple: you will get more of the ball. If you do this for two games, we will review the video together. The benefit is more chances for the team. Can we try it on Friday?"
+   },
+   {
+    "type": "say",
+    "prompt": "اقنع اللاعب بصوت عالي",
+    "model": "I hear you. The reason is simple: inside you get more of the ball. If you do this for two games, we will review it together."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «I hear you»؟",
+    "options": [
+     "أنا سامعك",
+     "السبب هو",
+     "لو عملت ده",
+     "فايدة"
+    ],
+    "answer": 0,
+    "why": "I hear you = أنا سامعك"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «السبب هو» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "I hear you",
+     "the reason is",
+     "if you do this",
+     "benefit"
+    ],
+    "answer": 1,
+    "why": "السبب هو = the reason is"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "we",
+     "is",
+     "of",
+     "but",
+     "the",
+     "you",
+     "you",
+     "get",
+     "the",
+     "hear",
+     "you,",
+     "want",
+     "that",
+     "will",
+     "more",
+     "ball.",
+     "reason",
+     "inside"
+    ],
+    "answer": "I hear you, but the reason we want you inside is that you will get more of the ball.",
+    "ar": "سامعك، بس السبب إننا عايزينك جوه هو إنك هتاخد كورة أكتر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I hear you, but the reason we want you inside is that you will get more of the ball.» — إيه اللي بيطلبه؟",
+    "options": [
+     "لو عملت ده",
+     "فايدة",
+     "سامعك، بس السبب إننا عايزينك جوه هو إنك هتاخد كورة أكتر.",
+     "أنا سامعك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: سامعك، بس السبب إننا عايزينك جوه هو إنك هتاخد كورة أكتر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «لو عملت ده» — تقول إيه في الملعب؟",
+    "options": [
+     "I hear you",
+     "the reason is",
+     "benefit",
+     "if you do this"
+    ],
+    "answer": 3,
+    "why": "لو عملت ده = if you do this"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "convince =؟",
+    "options": [
+     "يقنع",
+     "يأمر",
+     "يمنع"
+    ],
+    "answer": 0,
+    "why": "convince."
+   },
+   {
+    "q": "benefit =؟",
+    "options": [
+     "فايدة",
+     "خطر",
+     "قرار"
+    ],
+    "answer": 0,
+    "why": "benefit."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "I hear you",
+     "back": "أنا سامعك"
+    },
+    {
+     "front": "the reason is",
+     "back": "السبب هو"
+    },
+    {
+     "front": "if you do this",
+     "back": "لو عملت ده"
+    },
+    {
+     "front": "benefit",
+     "back": "فايدة"
+    },
+    {
+     "front": "convince",
+     "back": "يقنع"
+    },
+    {
+     "front": "agree to",
+     "back": "يوافق على"
+    }
+   ],
+   "prev": [
+    "U5-1-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عبارات: I hear you, the reason is, if you do this.",
+   "bullets": [
+    "سامعك · السبب · لو عملت"
+   ],
+   "examples": [
+    {
+     "e": "I hear you.",
+     "a": "أنا سامعك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He agreed to try it.",
+    "a": "وافق يجربها."
+   }
+  ]
+ },
+ "U5-1-L10": {
+  "id": "U5-1-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة القيادة وتختبر نفسك.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: motivating language, hard feedback, leadership, discipline, one-to-one, conflict, psychology, development plan, persuasion.",
+   "اختبر نفسك: اكتب تغذية راجعة صعبة + خطة تطوير في 8 جمل.",
+   "الجاي: التقييم."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for assessment.",
+     "a": "جاهز للتقييم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident giving feedback.",
+     "a": "حاسس بثقة في التغذية الراجعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident giving feedback.",
+     "a": "حاسس بثقة في التغذية الراجعة."
+    },
+    {
+     "e": "Ready for the next unit.",
+     "a": "جاهز للوحدة الجاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the development plans.",
+     "a": "خلينا نراجع خطط التطوير."
+    },
+    {
+     "e": "Your feedback was specific and fair.",
+     "a": "تغذيتك كانت محددة وعادلة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تغذية راجعة + خطة تطوير في 8 جمل",
+    "model": "When you arrive late, the group waits. I need you here ten minutes early. Currently you play as a winger. Your target is five goals in three months. You will work on your left foot. We will measure it by video review. I believe in you. We will meet in June."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الاتنين بصوت عالي",
+    "model": "I need you here ten minutes early. Currently you play as a winger and your target is five goals. I believe in you."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "plans.",
+     "development"
+    ],
+    "answer": "Let's review the development plans.",
+    "ar": "خلينا نراجع خطط التطوير."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the development plans.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع خطط التطوير.",
+     "حاسس بثقة في التغذية الراجعة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع خطط التطوير."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "feedback =؟",
+    "options": [
+     "تغذية راجعة",
+     "خطة",
+     "عقوبة"
+    ],
+    "answer": 0,
+    "why": "feedback."
+   },
+   {
+    "q": "«حاليًا» =؟",
+    "options": [
+     "currently",
+     "recently",
+     "finally"
+    ],
+    "answer": 0,
+    "why": "currently."
+   },
+   {
+    "q": "accountability =؟",
+    "options": [
+     "مسؤولية",
+     "ثقة",
+     "احترام"
+    ],
+    "answer": 0,
+    "why": "accountability."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U5-1-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: feedback, target, trust.",
+   "bullets": [
+    "تغذية · هدف · ثقة"
+   ],
+   "examples": [
+    {
+     "e": "I believe in you.",
+     "a": "أنا واثق فيك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Leadership is about trust.",
+    "a": "القيادة عن الثقة."
    }
   ]
  }
