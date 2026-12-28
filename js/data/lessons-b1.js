@@ -1,4 +1,4 @@
-/* دروس b1 — 25 درسًا مكتوبًا */
+/* دروس b1 — 30 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -7260,6 +7260,1437 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Here is the schedule.",
     "a": "ده الجدول."
+   }
+  ]
+ },
+ "U4-3-L06": {
+  "id": "U4-3-L06",
+  "titleEn": "Numbers, percentages and comparison",
+  "goal": "تقرأ وتقول الأرقام والنسب والمقارنات بدقة.",
+  "minutes": 24,
+  "explain": [
+   "الأرقام: twenty-five percent · one and a half · twice · three times.",
+   "المقارنة: twice as much as · half as many as · slightly higher than.",
+   "الدقة في الأرقام بتبني مصداقيتك."
+  ],
+  "words": [
+   {
+    "en": "percent",
+    "ar": "في المية",
+    "pron": "پِرسِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twenty-five percent.",
+     "a": "خمسة وعشرين في المية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "twice",
+    "ar": "مرتين",
+    "pron": "توايس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twice as much.",
+     "a": "مرتين قد كده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "three times",
+    "ar": "تلات مرات",
+    "pron": "ثري تايمز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three times a week.",
+     "a": "تلات مرات في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "slightly",
+    "ar": "بشكل بسيط",
+    "pron": "سلايتلي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Slightly higher.",
+     "a": "أعلى بشكل بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half",
+    "ar": "نص",
+    "pron": "هاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Half as many.",
+     "a": "نص العدد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "average",
+    "ar": "متوسط",
+    "pron": "أڤريج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The average is eighty.",
+     "a": "المتوسط 80"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "increase",
+    "ar": "يزيد",
+    "pron": "إنكريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It increased by ten percent.",
+     "a": "زاد 10%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "decrease",
+    "ar": "يقل",
+    "pron": "ديكريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It decreased by five percent.",
+     "a": "قل 5%"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "المقارنة بالأرقام",
+   "body": "twice as much as · half as many as · increased by ten percent · slightly higher than.",
+   "examples": [
+    {
+     "e": "The load increased by ten percent.",
+     "a": "الحمل زاد 10%."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Prices increased by ten percent.",
+     "a": "الأسعار زادت 10%."
+    },
+    {
+     "e": "It's twice as expensive.",
+     "a": "أغلى مرتين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The training load increased by ten percent and the average RPE is seven.",
+     "a": "الحمل التدريبي زاد 10% ومتوسط مقياس الجهد 7."
+    },
+    {
+     "e": "They run twice as much as us.",
+     "a": "هم بيجروا مرتين قدنا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل بأرقام ونسب",
+    "model": "The load increased by ten percent. The average RPE is seven. They run twice as much as us. Our sprint distance is slightly higher."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الأرقام بصوت عالي",
+    "model": "The load increased by ten percent. The average RPE is seven. They run twice as much as us."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «percent»؟",
+    "options": [
+     "في المية",
+     "مرتين",
+     "تلات مرات",
+     "بشكل بسيط"
+    ],
+    "answer": 0,
+    "why": "percent = في المية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مرتين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "percent",
+     "twice",
+     "three times",
+     "slightly"
+    ],
+    "answer": 1,
+    "why": "مرتين = twice"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "by",
+     "is",
+     "The",
+     "ten",
+     "and",
+     "the",
+     "RPE",
+     "load",
+     "seven.",
+     "percent",
+     "average",
+     "training",
+     "increased"
+    ],
+    "answer": "The training load increased by ten percent and the average RPE is seven.",
+    "ar": "الحمل التدريبي زاد 10% ومتوسط مقياس الجهد 7."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The training load increased by ten percent and the average RPE is seven.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تلات مرات",
+     "بشكل بسيط",
+     "الحمل التدريبي زاد 10% ومتوسط مقياس الجهد 7.",
+     "الأسعار زادت 10%."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الحمل التدريبي زاد 10% ومتوسط مقياس الجهد 7."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تلات مرات» — تقول إيه في الملعب؟",
+    "options": [
+     "percent",
+     "twice",
+     "slightly",
+     "three times"
+    ],
+    "answer": 3,
+    "why": "تلات مرات = three times"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "twice =؟",
+    "options": [
+     "مرتين",
+     "نص",
+     "تلات مرات"
+    ],
+    "answer": 0,
+    "why": "twice = مرتين."
+   },
+   {
+    "q": "decreased =؟",
+    "options": [
+     "قل",
+     "زاد",
+     "ثبت"
+    ],
+    "answer": 0,
+    "why": "decreased."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "percent",
+     "back": "في المية"
+    },
+    {
+     "front": "twice",
+     "back": "مرتين"
+    },
+    {
+     "front": "three times",
+     "back": "تلات مرات"
+    },
+    {
+     "front": "slightly",
+     "back": "بشكل بسيط"
+    },
+    {
+     "front": "half",
+     "back": "نص"
+    },
+    {
+     "front": "average",
+     "back": "متوسط"
+    },
+    {
+     "front": "increase",
+     "back": "يزيد"
+    },
+    {
+     "front": "decrease",
+     "back": "يقل"
+    }
+   ],
+   "prev": [
+    "U4-3-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: percent, twice, average.",
+   "bullets": [
+    "في المية · مرتين · متوسط"
+   ],
+   "examples": [
+    {
+     "e": "Ten percent.",
+     "a": "عشرة في المية."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It decreased by five percent.",
+    "a": "قل 5%."
+   }
+  ]
+ },
+ "U4-3-L07": {
+  "id": "U4-3-L07",
+  "titleEn": "Daily life: explaining a health problem",
+  "goal": "تشرح مشكلة صحية للدكتور بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: I have pain in my knee. It hurts when I run. It started two days ago.",
+   "الكلمات: pain, swelling, sharp, dull, x-ray, prescription.",
+   "الوصف الدقيق بيساعد التشخيص."
+  ],
+  "words": [
+   {
+    "en": "pain",
+    "ar": "ألم",
+    "pron": "بين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have pain in my knee.",
+     "a": "عندي ألم في ركبتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "it hurts",
+    "ar": "بيوجع",
+    "pron": "إت هورتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It hurts when I run.",
+     "a": "بيوجع لما أجري"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "swelling",
+    "ar": "ورم",
+    "pron": "سويلينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "There is some swelling.",
+     "a": "في ورم بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sharp",
+    "ar": "حاد",
+    "pron": "شارپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A sharp pain.",
+     "a": "ألم حاد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "dull",
+    "ar": "مستمر/خفيف",
+    "pron": "دَل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A dull pain.",
+     "a": "ألم مستمر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "x-ray",
+    "ar": "أشعة",
+    "pron": "إكس راي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Do I need an x-ray?",
+     "a": "محتاج أشعة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prescription",
+    "ar": "روشتة",
+    "pron": "پريسكريپشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Here is the prescription.",
+     "a": "دي الروشتة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "appointment",
+    "ar": "موعد",
+    "pron": "أپوينتمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have an appointment at five.",
+     "a": "عندي موعد الساعة 5"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "It hurts when I walk.",
+     "a": "بيوجع لما أمشي."
+    },
+    {
+     "e": "It started two days ago.",
+     "a": "بدأ من يومين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I have a sharp pain in my knee and it hurts when I run.",
+     "a": "عندي ألم حاد في ركبتي وبيوجع لما أجري."
+    },
+    {
+     "e": "There is swelling, but I can walk.",
+     "a": "في ورم، بس أقدر أمشي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 جمل للدكتور",
+    "model": "Good morning. I have pain in my right knee. It is a sharp pain and it hurts when I run. It started two days ago. There is some swelling."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح المشكلة للدكتور",
+    "model": "I have a sharp pain in my knee. It started two days ago and it hurts when I run. Do I need an x-ray?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «pain»؟",
+    "options": [
+     "ألم",
+     "بيوجع",
+     "ورم",
+     "حاد"
+    ],
+    "answer": 0,
+    "why": "pain = ألم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بيوجع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "pain",
+     "it hurts",
+     "swelling",
+     "sharp"
+    ],
+    "answer": 1,
+    "why": "بيوجع = it hurts"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "I",
+     "in",
+     "my",
+     "it",
+     "and",
+     "have",
+     "pain",
+     "knee",
+     "when",
+     "run.",
+     "sharp",
+     "hurts"
+    ],
+    "answer": "I have a sharp pain in my knee and it hurts when I run.",
+    "ar": "عندي ألم حاد في ركبتي وبيوجع لما أجري."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I have a sharp pain in my knee and it hurts when I run.» — إيه اللي بيطلبه؟",
+    "options": [
+     "ورم",
+     "حاد",
+     "عندي ألم حاد في ركبتي وبيوجع لما أجري.",
+     "بيوجع لما أمشي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عندي ألم حاد في ركبتي وبيوجع لما أجري."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «ورم» — تقول إيه في الملعب؟",
+    "options": [
+     "pain",
+     "it hurts",
+     "sharp",
+     "swelling"
+    ],
+    "answer": 3,
+    "why": "ورم = swelling"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "swelling =؟",
+    "options": [
+     "ورم",
+     "ألم",
+     "كسر"
+    ],
+    "answer": 0,
+    "why": "swelling."
+   },
+   {
+    "q": "«بيوجع» =؟",
+    "options": [
+     "It hurts",
+     "It works",
+     "It helps"
+    ],
+    "answer": 0,
+    "why": "It hurts."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "pain",
+     "back": "ألم"
+    },
+    {
+     "front": "it hurts",
+     "back": "بيوجع"
+    },
+    {
+     "front": "swelling",
+     "back": "ورم"
+    },
+    {
+     "front": "sharp",
+     "back": "حاد"
+    },
+    {
+     "front": "dull",
+     "back": "مستمر/خفيف"
+    },
+    {
+     "front": "x-ray",
+     "back": "أشعة"
+    },
+    {
+     "front": "prescription",
+     "back": "روشتة"
+    },
+    {
+     "front": "appointment",
+     "back": "موعد"
+    }
+   ],
+   "prev": [
+    "U4-3-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: pain, hurts, swelling.",
+   "bullets": [
+    "ألم · بيوجع · ورم"
+   ],
+   "examples": [
+    {
+     "e": "I have pain here.",
+     "a": "عندي ألم هنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Do I need an x-ray?",
+    "a": "محتاج أشعة؟"
+   }
+  ]
+ },
+ "U4-3-L08": {
+  "id": "U4-3-L08",
+  "titleEn": "Listening: a fitness lecture",
+  "goal": "تسمع محاضرة إعداد بدني وتستخرج الأرقام.",
+  "minutes": 28,
+  "explain": [
+   "هتسمع: We test speed twice a month. The average sprint distance is eight hundred metres.",
+   "دوّن: 3 أرقام، 2 توصيات، 1 تحذير.",
+   "المحاضرات مليانة أرقام وده اللي بيميز المستوى."
+  ],
+  "words": [
+   {
+    "en": "lecture",
+    "ar": "محاضرة",
+    "pron": "ليكتشَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A fitness lecture.",
+     "a": "محاضرة إعداد بدني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار/قياس",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We test speed twice a month.",
+     "a": "بنقيس السرعة مرتين في الشهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sprint distance",
+    "ar": "مسافة الجري السريع",
+    "pron": "سپرينت ديستنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sprint distance is measured.",
+     "a": "مسافة الجري السريع بتتقاس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "warning",
+    "ar": "تحذير",
+    "pron": "وورنينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One warning: do not overload.",
+     "a": "تحذير واحد: متزودش الحمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two recommendations.",
+     "a": "توصيتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "data",
+    "ar": "بيانات",
+    "pron": "داتا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We collect data every week.",
+     "a": "بنجمع بيانات كل أسبوع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The data is clear.",
+     "a": "البيانات واضحة."
+    },
+    {
+     "e": "That's a warning sign.",
+     "a": "دي علامة تحذير."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We test speed twice a month and the average sprint distance is eight hundred metres.",
+     "a": "بنقيس السرعة مرتين في الشهر ومتوسط مسافة الجري السريع 800 متر."
+    },
+    {
+     "e": "The lecture recommended more recovery and warned about overload.",
+     "a": "المحاضرة أوصت باستشفاء أكتر وحذّرت من زيادة الحمل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من المحاضرة",
+    "model": "We test speed twice a month. The average sprint distance is eight hundred metres. The lecturer recommended more recovery. He warned about overload. We collect data every week."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص المحاضرة في 40 ثانية",
+    "model": "We test speed twice a month. The average sprint distance is eight hundred metres. The main recommendation is more recovery."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «lecture»؟",
+    "options": [
+     "محاضرة",
+     "اختبار/قياس",
+     "مسافة الجري السريع",
+     "تحذير"
+    ],
+    "answer": 0,
+    "why": "lecture = محاضرة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار/قياس» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "lecture",
+     "test",
+     "sprint distance",
+     "warning"
+    ],
+    "answer": 1,
+    "why": "اختبار/قياس = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "We",
+     "is",
+     "and",
+     "the",
+     "test",
+     "speed",
+     "twice",
+     "month",
+     "eight",
+     "sprint",
+     "average",
+     "hundred",
+     "metres.",
+     "distance"
+    ],
+    "answer": "We test speed twice a month and the average sprint distance is eight hundred metres.",
+    "ar": "بنقيس السرعة مرتين في الشهر ومتوسط مسافة الجري السريع 800 متر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We test speed twice a month and the average sprint distance is eight hundred metres.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مسافة الجري السريع",
+     "تحذير",
+     "بنقيس السرعة مرتين في الشهر ومتوسط مسافة الجري السريع 800 متر.",
+     "البيانات واضحة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنقيس السرعة مرتين في الشهر ومتوسط مسافة الجري السريع 800 متر."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مسافة الجري السريع» — تقول إيه في الملعب؟",
+    "options": [
+     "lecture",
+     "test",
+     "warning",
+     "sprint distance"
+    ],
+    "answer": 3,
+    "why": "مسافة الجري السريع = sprint distance"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«تحذير» =؟",
+    "options": [
+     "warning",
+     "recommendation",
+     "data"
+    ],
+    "answer": 0,
+    "why": "warning."
+   },
+   {
+    "q": "sprint distance =؟",
+    "options": [
+     "مسافة الجري السريع",
+     "سرعة",
+     "مسافة المشي"
+    ],
+    "answer": 0,
+    "why": "sprint distance."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "lecture",
+     "back": "محاضرة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار/قياس"
+    },
+    {
+     "front": "sprint distance",
+     "back": "مسافة الجري السريع"
+    },
+    {
+     "front": "warning",
+     "back": "تحذير"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    },
+    {
+     "front": "data",
+     "back": "بيانات"
+    }
+   ],
+   "prev": [
+    "U4-3-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: lecture, test, data.",
+   "bullets": [
+    "محاضرة · قياس · بيانات"
+   ],
+   "examples": [
+    {
+     "e": "We test speed twice a month.",
+     "a": "بنقيس السرعة مرتين في الشهر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We collect data every week.",
+    "a": "بنجمع بيانات كل أسبوع."
+   }
+  ]
+ },
+ "U4-3-L09": {
+  "id": "U4-3-L09",
+  "titleEn": "Writing a weekly physical plan",
+  "goal": "تكتب خطة أسبوع بدني كاملة بالمعايير.",
+  "minutes": 30,
+  "explain": [
+   "الخطة: اليوم · نوع الشغل · الشدة · الحجم · ملاحظات.",
+   "استخدم: high, medium, low, recovery, match day, rest.",
+   "الخطة المكتوبة بتمنع العشوائية."
+  ],
+  "words": [
+   {
+    "en": "session type",
+    "ar": "نوع الحصة",
+    "pron": "سيشن تايپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Session type: speed.",
+     "a": "نوع الحصة: سرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "notes",
+    "ar": "ملاحظات",
+    "pron": "نوتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Notes for the staff.",
+     "a": "ملاحظات للجهاز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Strength session.",
+     "a": "حصة قوة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "speed",
+    "ar": "سرعة",
+    "pron": "سپيد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Speed session.",
+     "a": "حصة سرعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "endurance",
+    "ar": "تحمل",
+    "pron": "إنديورنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Endurance work.",
+     "a": "شغل تحمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mobility",
+    "ar": "مرونة",
+    "pron": "موبيليتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Mobility session.",
+     "a": "حصة مرونة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I have a strength session today.",
+     "a": "عندي حصة قوة النهاردة."
+    },
+    {
+     "e": "Notes are important.",
+     "a": "الملاحظات مهمة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Monday: strength, high intensity, sixty minutes.",
+     "a": "الاتنين: قوة، شدة عالية، ستين دقيقة."
+    },
+    {
+     "e": "Wednesday: mobility and recovery, low intensity.",
+     "a": "الأربع: مرونة واستشفاء، شدة قليلة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة أسبوع بدني 7 أيام بالتفاصيل",
+    "model": "Monday: strength, high intensity, 60 minutes. Tuesday: speed, medium, 45 minutes. Wednesday: mobility and recovery, low, 30 minutes. Thursday: endurance, high, 60 minutes. Friday: activation, low, 30 minutes. Saturday: match day. Sunday: rest. Notes: monitor RPE daily."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة للجهاز",
+    "model": "Monday is strength at high intensity. Wednesday is mobility and recovery. Friday is activation because Saturday is match day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «session type»؟",
+    "options": [
+     "نوع الحصة",
+     "ملاحظات",
+     "قوة",
+     "سرعة"
+    ],
+    "answer": 0,
+    "why": "session type = نوع الحصة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ملاحظات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "session type",
+     "notes",
+     "strength",
+     "speed"
+    ],
+    "answer": 1,
+    "why": "ملاحظات = notes"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "high",
+     "sixty",
+     "Monday:",
+     "minutes.",
+     "strength,",
+     "intensity,"
+    ],
+    "answer": "Monday: strength, high intensity, sixty minutes.",
+    "ar": "الاتنين: قوة، شدة عالية، ستين دقيقة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Monday: strength, high intensity, sixty minutes.» — إيه اللي بيطلبه؟",
+    "options": [
+     "قوة",
+     "سرعة",
+     "الاتنين: قوة، شدة عالية، ستين دقيقة.",
+     "عندي حصة قوة النهاردة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الاتنين: قوة، شدة عالية، ستين دقيقة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «قوة» — تقول إيه في الملعب؟",
+    "options": [
+     "session type",
+     "notes",
+     "speed",
+     "strength"
+    ],
+    "answer": 3,
+    "why": "قوة = strength"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "endurance =؟",
+    "options": [
+     "تحمل",
+     "سرعة",
+     "قوة"
+    ],
+    "answer": 0,
+    "why": "endurance."
+   },
+   {
+    "q": "«نوع الحصة» =؟",
+    "options": [
+     "session type",
+     "session load",
+     "match day"
+    ],
+    "answer": 0,
+    "why": "session type."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "session type",
+     "back": "نوع الحصة"
+    },
+    {
+     "front": "notes",
+     "back": "ملاحظات"
+    },
+    {
+     "front": "strength",
+     "back": "قوة"
+    },
+    {
+     "front": "speed",
+     "back": "سرعة"
+    },
+    {
+     "front": "endurance",
+     "back": "تحمل"
+    },
+    {
+     "front": "mobility",
+     "back": "مرونة"
+    }
+   ],
+   "prev": [
+    "U4-3-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: strength, speed, recovery.",
+   "bullets": [
+    "قوة · سرعة · استشفاء"
+   ],
+   "examples": [
+    {
+     "e": "Strength session today.",
+     "a": "حصة قوة النهاردة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Notes for the staff.",
+    "a": "ملاحظات للجهاز."
+   }
+  ]
+ },
+ "U4-3-L10": {
+  "id": "U4-3-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع الوحدة وتختبر نفسك في الإعداد البدني.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: load, volume, intensity, RPE, recovery, nutrition, prevention, numbers, health, weekly plan.",
+   "اختبر نفسك: اشرح خطة أسبوع بدني في 6 جمل.",
+   "لو عرفت، انت جاهز للإصابات."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for injuries.",
+     "a": "جاهز للإصابات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident with the numbers.",
+     "a": "حاسس بثقة في الأرقام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident with numbers.",
+     "a": "حاسس بثقة في الأرقام."
+    },
+    {
+     "e": "Ready for the next unit.",
+     "a": "جاهز للوحدة الجاية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the weekly plan.",
+     "a": "خلينا نراجع الخطة الأسبوعية."
+    },
+    {
+     "e": "The load is under control now.",
+     "a": "الحمل تحت السيطرة دلوقتي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 جمل عن الأسبوع البدني",
+    "model": "The load is high on Monday. We reduce the volume on Friday. The average RPE is seven. Players need protein after training. Load management prevents injuries. Sunday is a rest day."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الأسبوع في دقيقة",
+    "model": "Monday is high load and Friday is low intensity. The average RPE is seven. We monitor recovery every day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "plan.",
+     "review",
+     "weekly"
+    ],
+    "answer": "Let's review the weekly plan.",
+    "ar": "خلينا نراجع الخطة الأسبوعية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the weekly plan.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع الخطة الأسبوعية.",
+     "حاسس بثقة في الأرقام."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع الخطة الأسبوعية."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "volume =؟",
+    "options": [
+     "حجم",
+     "شدة",
+     "راحة"
+    ],
+    "answer": 0,
+    "why": "volume."
+   },
+   {
+    "q": "RPE =؟",
+    "options": [
+     "مقياس الجهد",
+     "نوع الحصة",
+     "إصابة"
+    ],
+    "answer": 0,
+    "why": "RPE."
+   },
+   {
+    "q": "«استشفاء» =؟",
+    "options": [
+     "recovery",
+     "overload",
+     "taper"
+    ],
+    "answer": 0,
+    "why": "recovery."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U4-3-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: load, RPE, recovery.",
+   "bullets": [
+    "حمل · جهد · استشفاء"
+   ],
+   "examples": [
+    {
+     "e": "The load is high.",
+     "a": "الحمل عالي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Sunday is a rest day.",
+    "a": "الحد يوم راحة."
    }
   ]
  }

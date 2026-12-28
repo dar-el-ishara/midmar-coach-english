@@ -1,12 +1,12 @@
 {
-  "built": "2026-12-28T03:43:53.301Z",
+  "built": "2026-12-28T03:44:53.014Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
     "lessons": 320
   },
   "written": {
-    "total": 225,
+    "total": 230,
     "byStage": {
       "S0": {
         "cefr": "Pre-A1",
@@ -31,7 +31,7 @@
       "S4": {
         "cefr": "B1",
         "total": 60,
-        "written": 25
+        "written": 30
       },
       "S5": {
         "cefr": "B2",
@@ -41,32 +41,32 @@
     }
   },
   "content": {
-    "words": 1756,
-    "drills": 1125,
-    "quizzes": 496,
-    "produces": 455,
+    "words": 1790,
+    "drills": 1150,
+    "quizzes": 507,
+    "produces": 465,
     "dims": {
-      "meaning": 225,
-      "word": 225,
-      "sentence": 225,
-      "conversation": 225,
-      "pitch": 225
+      "meaning": 230,
+      "word": 230,
+      "sentence": 230,
+      "conversation": 230,
+      "pitch": 230
     }
   },
   "glossary": {
-    "total": 1540,
+    "total": 1552,
     "byLevel": {
       "Pre-A1": 251,
       "A1": 659,
       "B2": 89,
-      "B1": 254,
+      "B1": 266,
       "A2": 287
     }
   },
   "scenarios": 10,
   "sources": 6,
   "completion": {
-    "percent": 85.6,
+    "percent": 86.3,
     "tasks": [
       {
         "id": "map",
@@ -108,7 +108,7 @@
         "id": "s4",
         "name": "دروس B1 (S4 · 60)",
         "weight": 10,
-        "done": 0.42
+        "done": 0.5
       },
       {
         "id": "s5",
