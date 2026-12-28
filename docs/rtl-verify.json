@@ -1,0 +1,17 @@
+{
+ "checked": 17055,
+ "leaked": 0,
+ "leakedSample": [],
+ "punctIsolated": 853,
+ "punctNotIsolated": 2,
+ "punctSample": [
+  {
+   "where": "U4-3-L01.drillopt",
+   "chunk": "(RPE × عدد الدقايق)"
+  },
+  {
+   "where": "U0-2-L04.drill[3]",
+   "chunk": "«voice = ڤويس»"
+  }
+ ]
+}
