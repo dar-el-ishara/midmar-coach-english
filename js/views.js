@@ -252,11 +252,12 @@
     }).join("");
     if (prod.length) h += sec("إنتاج: اتكلم واكتب إنت (" + prod.length + ")", 8, pHtml);
 
-    /* 9 الاستماع */
+    /* 9 الاستماع (لو الدرس فيه)، وبعده الأقسام بتترقم على طول */
     var lHtml = listenSec(id);
-    if (lHtml) h += sec("الاستماع", 9, lHtml, "listen");
+    var nBase = 8;
+    if (lHtml) { h += sec("الاستماع", 9, lHtml, "listen"); nBase = 9; }
 
-    /* 10 تدريب تفاعلي */
+    /* تدريب تفاعلي */
     var dHtml = (les.drills || []).map(function (d, i) {
       var dimAr = (MCE.C.dims.filter(function (x) { return x.id === d.dim; })[0] || {}).ar || d.dim;
       var box = '<div class="drill" data-drill="' + i + '"><div class="tiny">' + esc(dimAr) + '</div><div class="q">' + esc(d.q) + '</div>';
@@ -278,7 +279,7 @@
       box += '<div class="feedback" data-fb="' + i + '" hidden></div></div>';
       return box;
     }).join("");
-    h += sec("تدريب تفاعلي", 10, dHtml);
+    h += sec("تدريب تفاعلي", nBase + 1, dHtml);
 
     /* 11 اختبار الفهم */
     var qHtml = (les.quiz || []).map(function (q, i) {
@@ -286,7 +287,7 @@
         q.options.map(function (o, k) { return '<button type="button" class="opt" data-qopt="' + i + ':' + k + '">' + esc(o) + '</button>'; }).join("") +
         '<div class="feedback" data-qfb="' + i + '" hidden></div></div>';
     }).join("");
-    h += sec("اختبار الفهم", 11, qHtml + '<div id="quizResult" class="tiny"></div>');
+    h += sec("اختبار الفهم", nBase + 2, qHtml + '<div id="quizResult" class="tiny"></div>');
 
     /* 12 مراجعة مرتبطة */
     var rev = les.review || { cards: [], prev: [] };
@@ -300,7 +301,7 @@
       rHtml += '<div class="tiny" style="margin-top:8px">كروت المراجعة (' + rev.cards.length + '):</div>' +
         rev.cards.map(function (c) { return '<div class="ex"><div class="en">' + esc(c.front) + '</div><div class="a">' + esc(c.back) + '</div></div>'; }).join("");
     }
-    h += sec("مراجعة مرتبطة", 12, rHtml || '<div class="tiny">مفيش مراجعة مرتبطة في الدرس ده.</div>');
+    h += sec("مراجعة مرتبطة", nBase + 3, rHtml || '<div class="tiny">مفيش مراجعة مرتبطة في الدرس ده.</div>');
 
     /* إعادة شرح أبسط */
     if (les.simpler) {
