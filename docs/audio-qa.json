@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-28T23:26:49.666Z",
- "scope": "batch:mce-map-167.tsv",
+ "generatedAt": "2026-12-28T23:34:39.113Z",
+ "scope": "batch:mce-map-168.tsv",
  "silentThresholdDb": -45,
  "counts": {
   "checked": 60,
@@ -16,784 +16,784 @@
  "failSample": [],
  "results": [
   {
-   "id": "101a8268bf7d",
+   "id": "079fb75e88c2",
    "role": "arabic",
-   "where": "U3-5-L04",
+   "where": "U4-1-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-101a8268bf7d.mp3",
-   "text": "الجمل: He is doing well. We are working on his first touch. Do you have any questions?"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-079fb75e88c2.mp3",
+   "text": "have + التصريف التالت: I have coached."
   },
   {
-   "id": "16ecdd996596",
+   "id": "071dd7582163",
    "role": "arabic",
-   "where": "U3-5-L05",
+   "where": "U3-6-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-16ecdd996596.mp3",
-   "text": "الرد الواضح بيطمن الأهل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-071dd7582163.mp3",
+   "text": "لو عدّيت الاختبار، تبقى جاهز لـB1."
   },
   {
-   "id": "0cb8affdac46",
+   "id": "27918a3586d6",
    "role": "arabic",
-   "where": "U3-5-L06",
+   "where": "U3-6-L08",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-0cb8affdac46.mp3",
-   "text": "الشكوى: There is a problem with… The session started late. The pitch was closed."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-27918a3586d6.mp3",
+   "text": "المعايير: وضوح التعليمات، الوقت، تصحيح الأخطاء، اللغة."
   },
   {
-   "id": "3ac066899b67",
+   "id": "14012cd862ed",
    "role": "arabic",
-   "where": "U3-5-L05",
+   "where": "U3-6-L10",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-3ac066899b67.mp3",
-   "text": "أسئلة شائعة: Is he improving? Will he play? How can I help at home?"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-14012cd862ed.mp3",
+   "text": "تعرف خطة B1 وتجهز نفسك للمستوى الجاي."
   },
   {
-   "id": "2bdbe4dcab4c",
+   "id": "30b1fb3cebd9",
    "role": "arabic",
-   "where": "U3-5-L08",
+   "where": "U3-6-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-2bdbe4dcab4c.mp3",
-   "text": "الرسالة: تحية · ما اتحسن · ما بنشتغل عليه · خطة الشهر الجاي · شكر."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-30b1fb3cebd9.mp3",
+   "text": "غطّي: تدريبات، مباراة، مشكلة، تقدم، خطة."
   },
   {
-   "id": "115d50c624b5",
+   "id": "172828a02270",
    "role": "arabic",
-   "where": "U3-5-L06",
+   "where": "U3-6-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-115d50c624b5.mp3",
-   "text": "تشتكي من مشكلة وتحلها بلغة محترمة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-172828a02270.mp3",
+   "text": "تدير 10 دقايق من حصة بالإنجليزي كامل."
   },
   {
-   "id": "1cc1d496bf2b",
+   "id": "2446925886e6",
    "role": "arabic",
-   "where": "U3-4-L10",
+   "where": "U4-1-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-1cc1d496bf2b.mp3",
-   "text": "اختبر نفسك: اكتب تقرير 5 جمل وإحصاءتين من غير ما تبص."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-2446925886e6.mp3",
+   "text": "مفيدة في الخطط والوعود."
   },
   {
-   "id": "3cc28c6717bb",
+   "id": "09f7765b8090",
    "role": "arabic",
-   "where": "U3-5-L04",
+   "where": "U3-6-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-3cc28c6717bb.mp3",
-   "text": "الاجتماع القصير الواضح أفضل من الطويل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-09f7765b8090.mp3",
+   "text": "جمل لازم تستخدمها: Everyone in. Listen. Two groups. Go. Well done. Stop."
   },
   {
-   "id": "06d9b8bfc09b",
+   "id": "079dea6e1cd0",
    "role": "arabic",
-   "where": "U3-6-L01",
+   "where": "U3-6-L10",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-06d9b8bfc09b.mp3",
-   "text": "تراجع أهم كلمات A2 اللي هتحتاجها كل يوم."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-079dea6e1cd0.mp3",
+   "text": "B1 = تقدر تشرح، تتناقش، وتفهم نص طويل."
   },
   {
-   "id": "319f457dba8a",
+   "id": "3278f17d6f21",
    "role": "arabic",
-   "where": "U3-5-L10",
+   "where": "U3-6-L08",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-319f457dba8a.mp3",
-   "text": "تراجع الوحدة وتختبر نفسك في الكلام مع الأهل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-3278f17d6f21.mp3",
+   "text": "3 كلمات: prepare, run, evaluate."
   },
   {
-   "id": "39bdf5155c43",
+   "id": "06f556abf49e",
    "role": "arabic",
-   "where": "U3-5-L01",
+   "where": "U3-6-L08",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-39bdf5155c43.mp3",
-   "text": "3 جمل: Good evening, thanks, please."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-06f556abf49e.mp3",
+   "text": "تجهز وتدير حصة كاملة بالإنجليزي كمشروع."
   },
   {
-   "id": "0318fc29c573",
+   "id": "20a0b1c8ded5",
    "role": "arabic",
-   "where": "U3-6-L01",
+   "where": "U3-6-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-0318fc29c573.mp3",
-   "text": "لكل كلمة: معنى + مثال."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-20a0b1c8ded5.mp3",
+   "text": "ده أقرب تمرين لشغلك الحقيقي."
   },
   {
-   "id": "57b750b256ee",
+   "id": "6af56793e417",
    "role": "arabic",
-   "where": "U3-5-L07",
+   "where": "U3-6-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-57b750b256ee.mp3",
-   "text": "تفهم اجتماع ولي أمر كامل بالإنجليزي."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-6af56793e417.mp3",
+   "text": "تقرأ تقرير مباراة إنجليزي وتفهم الفكرة."
   },
   {
-   "id": "514da54681cd",
+   "id": "38e0af21e505",
    "role": "arabic",
-   "where": "U3-5-L10",
+   "where": "U4-1-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-514da54681cd.mp3",
-   "text": "لو عرفت، انت جاهز لمراجعة A2 الكبيرة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-38e0af21e505.mp3",
+   "text": "تتكلم عن خبرتك كمدرّب بالمضارع التام."
   },
   {
-   "id": "70dd3902f552",
+   "id": "3537f86002c1",
    "role": "arabic",
-   "where": "U3-5-L03",
+   "where": "U3-6-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-70dd3902f552.mp3",
-   "text": "الاعتذار: I'm sorry about… I apologize for… It won't happen again."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-3537f86002c1.mp3",
+   "text": "اقرأ مرة بسرعة، بعدين مرة تانية وأنت بتدور على الأرقام."
   },
   {
-   "id": "4b624e7511a5",
+   "id": "34b9bc30a33c",
    "role": "arabic",
-   "where": "U3-6-L01",
+   "where": "U3-6-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-4b624e7511a5.mp3",
-   "text": "راجع 4 كلمات: formation, warm-up, possession, improved."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-34b9bc30a33c.mp3",
+   "text": "التعليمات القصيرة هي لغة التدريب الحقيقية."
   },
   {
-   "id": "6734c5d2b336",
+   "id": "7556cb1ce887",
    "role": "arabic",
-   "where": "U3-5-L05",
+   "where": "U4-1-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-6734c5d2b336.mp3",
-   "text": "تفهم أسئلة الأهل وترد عليها بثقة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-7556cb1ce887.mp3",
+   "text": "تتكلم عن نتيجة مشروطة محتملة: لو… هيحصل…"
   },
   {
-   "id": "44064edf5d16",
+   "id": "70eb4135513e",
    "role": "arabic",
-   "where": "U3-5-L08",
+   "where": "U3-6-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-44064edf5d16.mp3",
-   "text": "تكتب رسالة تقدم شهرية لولي الأمر."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-70eb4135513e.mp3",
+   "text": "تسمع حصة كاملة وتستخرج التعليمات."
   },
   {
-   "id": "55c9e4e5d4e4",
+   "id": "4c6c0523607b",
    "role": "arabic",
-   "where": "U3-4-L10",
+   "where": "U4-1-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-55c9e4e5d4e4.mp3",
-   "text": "تراجع الوحدة وتختبر نفسك في تحليل المباراة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-4c6c0523607b.mp3",
+   "text": "بنستخدمه للخبرة اللي مستمرة أو اللي أثرها لسه موجود."
   },
   {
-   "id": "7199c05ea15d",
+   "id": "62dfe8b41288",
    "role": "arabic",
-   "where": "U3-5-L04",
+   "where": "U3-6-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-7199c05ea15d.mp3",
-   "text": "الهيكل: تحية (30ث) · نقطة قوة (45ث) · نقطة تطوير (45ث) · خطة (30ث) · سؤال (30ث)."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-62dfe8b41288.mp3",
+   "text": "10 جمل كفاية لبوست أو تقرير صغير."
   },
   {
-   "id": "553ece053fa5",
+   "id": "78cb60fab039",
    "role": "arabic",
-   "where": "U3-5-L09",
+   "where": "U3-6-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-553ece053fa5.mp3",
-   "text": "التمرين ده بيبني الثقة في الكلام."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-78cb60fab039.mp3",
+   "text": "استخدم: On Monday… Then… We had… I think… Next week…"
   },
   {
-   "id": "676f78bc1ee4",
+   "id": "6d1f4d4e7a28",
    "role": "arabic",
-   "where": "U3-5-L06",
+   "where": "U3-6-L10",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-676f78bc1ee4.mp3",
-   "text": "الشكوى الهادية بتوصل أسرع."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-6d1f4d4e7a28.mp3",
+   "text": "3 كلمات: level, goal, future."
   },
   {
-   "id": "5ee7cf1d15b8",
+   "id": "778e39d68310",
    "role": "arabic",
-   "where": "U3-5-L07",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-5ee7cf1d15b8.mp3",
-   "text": "بعد السماع، اكتب 4 جمل من الاجتماع."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-778e39d68310.mp3",
+   "text": "ماضي: We pressed in the first half."
   },
   {
-   "id": "48f4bb722a90",
+   "id": "44c52f4be7bf",
    "role": "arabic",
-   "where": "U3-5-L06",
+   "where": "U4-1-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-48f4bb722a90.mp3",
-   "text": "الحل: Can we change the time? I suggest we move the session."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-44c52f4be7bf.mp3",
+   "text": "الصيغة: If + present, will + فعل. مثال: If he trains, he will improve."
   },
   {
-   "id": "76a5c7fb330c",
+   "id": "8649e6cd7ec3",
    "role": "arabic",
-   "where": "U3-5-L03",
+   "where": "U4-1-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-76a5c7fb330c.mp3",
-   "text": "الطلب: Could you…? Would you mind…? Can I… please?"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-8649e6cd7ec3.mp3",
+   "text": "If + مضارع, will + فعل."
   },
   {
-   "id": "9c4f009ad8c8",
+   "id": "b3d7a1ba55e7",
    "role": "arabic",
-   "where": "U3-5-L08",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-9c4f009ad8c8.mp3",
-   "text": "3 عناصر: improved, next month, regards."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-b3d7a1ba55e7.mp3",
+   "text": "حاضر: We press high every game."
   },
   {
-   "id": "97eaa9d6c9ca",
+   "id": "87458e85e037",
    "role": "arabic",
-   "where": "U3-5-L01",
+   "where": "U3-6-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-97eaa9d6c9ca.mp3",
-   "text": "التحية: Good evening, Mr Ahmed. Nice to see you. How are you?"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-87458e85e037.mp3",
+   "text": "الترتيب: نظّم اللاعيبة (1د) · اشرح التمرين (2د) · شغّل التمرين (5د) · صحّح (2د)."
   },
   {
-   "id": "89bd49dbcd74",
+   "id": "84f9dc667448",
    "role": "arabic",
-   "where": "U3-5-L09",
+   "where": "U3-6-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-89bd49dbcd74.mp3",
-   "text": "3 كلمات ربط: first, also, finally."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-84f9dc667448.mp3",
+   "text": "هتسمع مدرب بيقول: Right, listen. Two lines. Pass and move. Good. Again. Stop. Water break."
   },
   {
-   "id": "7c8a89376642",
+   "id": "9b8a8e35f826",
    "role": "arabic",
-   "where": "U3-5-L01",
+   "where": "U3-6-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-7c8a89376642.mp3",
-   "text": "تحيي ولي الأمر بأدب وتفتح كلام."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-9b8a8e35f826.mp3",
+   "text": "تكتب 10 جمل عن أسبوعك كمدرّب."
   },
   {
-   "id": "9af2e02e16fe",
+   "id": "a1b92807b6b5",
    "role": "arabic",
-   "where": "U3-5-L07",
+   "where": "U3-6-L08",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-9af2e02e16fe.mp3",
-   "text": "3 عبارات: I hear you, I understand, I agree."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-a1b92807b6b5.mp3",
+   "text": "ده اختبارك الحقيقي قبل B1."
   },
   {
-   "id": "8cf0bca6c0dc",
+   "id": "adf44a8fc9f5",
    "role": "arabic",
-   "where": "U3-5-L10",
+   "where": "U3-6-L10",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-8cf0bca6c0dc.mp3",
-   "text": "راجع: greeting, progress, questions."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-adf44a8fc9f5.mp3",
+   "text": "خطتك: 60 درس B1 · محادثات أطول · قراءة تقارير · كتابة خطط وتحليل."
   },
   {
-   "id": "810c99cf7b1e",
+   "id": "a920c4b39226",
    "role": "arabic",
-   "where": "U3-5-L09",
+   "where": "U3-6-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-810c99cf7b1e.mp3",
-   "text": "ممنوع تسكت: استخدم first, also, and, finally."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-a920c4b39226.mp3",
+   "text": "4 مهارات: reading, listening, writing, speaking."
   },
   {
-   "id": "8780712be314",
+   "id": "a23be488b578",
    "role": "arabic",
-   "where": "U3-5-L04",
+   "where": "U4-1-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-8780712be314.mp3",
-   "text": "3 جمل: doing well, working on, questions."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-a23be488b578.mp3",
+   "text": "مفيد جدًا في وصف حالة اللاعب."
   },
   {
-   "id": "8ecb3b44e878",
+   "id": "7901f2b14bc1",
    "role": "arabic",
-   "where": "U3-6-L01",
+   "where": "U3-6-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-8ecb3b44e878.mp3",
-   "text": "المراجعة على 6 مجموعات: الملعب، الحصة، المباراة، الأهل، السفر، التحليل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-7901f2b14bc1.mp3",
+   "text": "تختبر نفسك في الأربع مهارات على مستوى A2."
   },
   {
-   "id": "911cc33429f2",
+   "id": "a58bec04495c",
    "role": "arabic",
-   "where": "U3-5-L02",
+   "where": "U3-6-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-911cc33429f2.mp3",
-   "text": "دايمًا ابدأ بالحلو."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-a58bec04495c.mp3",
+   "text": "3 تعليمات: listen, again, stop."
   },
   {
-   "id": "9aebe8062d9d",
+   "id": "9874f0ac4d41",
    "role": "arabic",
-   "where": "U3-5-L03",
+   "where": "U3-6-L10",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-9aebe8062d9d.mp3",
-   "text": "تطلب بأدب وتعتذر بشكل محترم."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-9874f0ac4d41.mp3",
+   "text": "المستوى اللي جاي هيفتح لك فرص تدريب بره مصر."
   },
   {
-   "id": "c9845fcd6c16",
+   "id": "ced55611bc69",
    "role": "arabic",
-   "where": "U3-6-L01",
+   "where": "U4-1-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c9845fcd6c16.mp3",
-   "text": "المراجعة المنتظمة أهم من الحفظ مرة واحدة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ced55611bc69.mp3",
+   "text": "بنستخدمه للحاجة اللي بدأت ولسه مستمرة، أو أثرها ظاهر."
   },
   {
-   "id": "a0c0379eea2e",
+   "id": "c0685fc346f6",
    "role": "arabic",
-   "where": "U3-5-L08",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-a0c0379eea2e.mp3",
-   "text": "5 سطور كفاية."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c0685fc346f6.mp3",
+   "text": "مستقبل: We will press on Friday."
   },
   {
-   "id": "bbfc1d94bf1a",
+   "id": "cb74780f4093",
    "role": "arabic",
-   "where": "U3-5-L02",
+   "where": "U3-6-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-bbfc1d94bf1a.mp3",
-   "text": "الصيغة: نقطة قوة + نقطة تطوير."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-cb74780f4093.mp3",
+   "text": "3 تصحيحات: plays, I agree, players."
   },
   {
-   "id": "cdc1603fa03f",
+   "id": "d6d2d0be140e",
    "role": "arabic",
-   "where": "U3-5-L03",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-cdc1603fa03f.mp3",
-   "text": "الأدب بيمنع سوء الفهم."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-d6d2d0be140e.mp3",
+   "text": "تراجع الحاضر والماضي والمستقبل في جمل تدريبية."
   },
   {
-   "id": "a2203e2c3f66",
+   "id": "b5047e8c51f7",
    "role": "arabic",
-   "where": "U3-5-L02",
+   "where": "U3-6-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-a2203e2c3f66.mp3",
-   "text": "الجمل: He has improved a lot. He is more confident now. He needs to work on his left foot."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-b5047e8c51f7.mp3",
+   "text": "تتجنب أشهر أخطاء المصريين في الإنجليزي."
   },
   {
-   "id": "ace0d352971f",
+   "id": "c9ba5105863e",
    "role": "arabic",
-   "where": "U3-5-L08",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ace0d352971f.mp3",
-   "text": "الجمل: This month Omar improved his first touch. Next month we will work on shooting."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c9ba5105863e.mp3",
+   "text": "كل زمن له كلمة دالة: every, now, yesterday, tomorrow."
   },
   {
-   "id": "9f30e3f65e8d",
+   "id": "c42dae68e4fa",
    "role": "arabic",
-   "where": "U3-5-L05",
+   "where": "U3-6-L08",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-9f30e3f65e8d.mp3",
-   "text": "3 ردود: yes, he will, at home."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c42dae68e4fa.mp3",
+   "text": "المشروع: خطة مكتوبة + سكريبت + تنفيذ 20 دقيقة + تقييم نفسك."
   },
   {
-   "id": "b3d5acb0bfda",
+   "id": "c347dc2e1469",
    "role": "arabic",
-   "where": "U3-5-L09",
+   "where": "U4-1-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-b3d5acb0bfda.mp3",
-   "text": "الخطة: 20ث تحية · 30ث تقدم · 25ث خطة · 15ث سؤال."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c347dc2e1469.mp3",
+   "text": "الصيغة: have/has + التصريف التالت. مثال: I have coached for five years."
   },
   {
-   "id": "c81e1b193264",
+   "id": "c404a4a7b948",
    "role": "arabic",
-   "where": "U3-4-L10",
+   "where": "U3-6-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c81e1b193264.mp3",
-   "text": "مراجعة: match words, events, comparatives, statistics, analysis, future, phone calls, commentary, report."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c404a4a7b948.mp3",
+   "text": "3 كلمات: report, at home, after."
   },
   {
-   "id": "ac73b50ac64f",
+   "id": "c68a16f7cf24",
    "role": "arabic",
-   "where": "U3-5-L02",
+   "where": "U3-6-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ac73b50ac64f.mp3",
-   "text": "3 جمل: improved, confident, needs to."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-c68a16f7cf24.mp3",
+   "text": "نص قصير: City won 2-1 at home. They had 62 percent possession but only four shots on target. The turning point was a red card after sixty minutes. The coach said his team were compact and patient."
   },
   {
-   "id": "d55f6bc9ca5a",
+   "id": "ca1c2d6c277a",
    "role": "arabic",
-   "where": "U3-5-L07",
+   "where": "U3-6-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-d55f6bc9ca5a.mp3",
-   "text": "ركّز على الترتيب: تحية، تقدم، خطة، سؤال."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ca1c2d6c277a.mp3",
+   "text": "القراءة: تقرير قصير. · الاستماع: تعليمات مدرب. · الكتابة: خطة حصة. · الكلام: 60 ثانية عن فريقك."
   },
   {
-   "id": "ae3f40038d73",
+   "id": "b69e349b1d79",
    "role": "arabic",
-   "where": "U3-5-L07",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ae3f40038d73.mp3",
-   "text": "هتسمع: Thanks for coming… He is doing well… We are working on… Any questions?"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-b69e349b1d79.mp3",
+   "text": "3 كلمات: now, yesterday, tomorrow."
   },
   {
-   "id": "fb58bae2ca0a",
+   "id": "efab155016b6",
    "role": "arabic",
-   "where": "U3-5-L04",
+   "where": "U4-1-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-fb58bae2ca0a.mp3",
-   "text": "تدير اجتماع 3 دقايق مع ولي أمر."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-efab155016b6.mp3",
+   "text": "مش if + will. الغلطة دي شائعة."
   },
   {
-   "id": "e65c26438d2d",
+   "id": "ddecbb0adc64",
    "role": "arabic",
-   "where": "U3-5-L09",
+   "where": "U4-1-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-e65c26438d2d.mp3",
-   "text": "تتكلم 90 ثانية متواصلة مع ولي أمر."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ddecbb0adc64.mp3",
+   "text": "الصيغة: have/has been + فعل + ing. مثال: He has been training with us since January."
   },
   {
-   "id": "eecf6bcd23ac",
+   "id": "de59da75bbba",
    "role": "arabic",
-   "where": "U3-5-L10",
+   "where": "U3-6-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-eecf6bcd23ac.mp3",
-   "text": "اختبر نفسك: اعمل اجتماع 3 دقايق من غير ما تبص."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-de59da75bbba.mp3",
+   "text": "الغلطات دي بتتكرر كل يوم، وتصحيحها بيرفع مستواك بسرعة."
   },
   {
-   "id": "dc8325a1aa7a",
+   "id": "e2ddc0bc9a71",
    "role": "arabic",
-   "where": "U3-5-L05",
+   "where": "U3-6-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-dc8325a1aa7a.mp3",
-   "text": "الردود: Yes, he is improving. He will play on Friday. He can practice at home."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-e2ddc0bc9a71.mp3",
+   "text": "الاختبار مش نهائي، هو قياس."
   },
   {
-   "id": "fb4beade6c60",
+   "id": "ec3e9729a95e",
    "role": "arabic",
-   "where": "U3-5-L06",
+   "where": "U3-6-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-fb4beade6c60.mp3",
-   "text": "3 كلمات: problem, suggest, solve."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ec3e9729a95e.mp3",
+   "text": "3 أوامر: everyone in, go, stop."
   },
   {
-   "id": "f4b3c48e7ebf",
+   "id": "e1ff2e460bab",
    "role": "arabic",
-   "where": "U3-5-L01",
+   "where": "U3-6-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-f4b3c48e7ebf.mp3",
-   "text": "الفتح: Thanks for coming. I'd like to talk about Omar's progress."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-e1ff2e460bab.mp3",
+   "text": "حاضر مستمر: We are pressing now."
   },
   {
-   "id": "e6dd1f03fe29",
+   "id": "ebc81a3d5845",
    "role": "arabic",
-   "where": "U3-5-L10",
+   "where": "U4-1-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-e6dd1f03fe29.mp3",
-   "text": "مراجعة: greetings, progress, polite requests, meetings, parent questions, complaints, listening, writing, speaking."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ebc81a3d5845.mp3",
+   "text": "كلمات دالة: for, since, already, yet, ever, never."
   },
   {
-   "id": "f893744c4955",
+   "id": "e2094a39f8ce",
    "role": "arabic",
-   "where": "U3-4-L09",
+   "where": "U3-6-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-f893744c4955.mp3",
-   "text": "3 عناصر: score, turning point, man of the match."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-e2094a39f8ce.mp3",
+   "text": "بعد القراءة، جاوب 3 أسئلة."
   },
   {
-   "id": "d63b0790eacc",
+   "id": "db65fc2542f9",
    "role": "arabic",
-   "where": "U3-5-L01",
+   "where": "U3-6-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-d63b0790eacc.mp3",
-   "text": "الأدب بيبني ثقة الأهل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-db65fc2542f9.mp3",
+   "text": "3 بدايات: On Monday, Then, Next week."
   },
   {
-   "id": "ec7467d22618",
+   "id": "de3ee960ffa3",
    "role": "arabic",
-   "where": "U3-5-L03",
+   "where": "U4-1-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-ec7467d22618.mp3",
-   "text": "3 عبارات: Could you, sorry, no problem."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-de3ee960ffa3.mp3",
+   "text": "تستخدم المبني للمجهول في التقارير."
   },
   {
-   "id": "fcb77e0aed0c",
+   "id": "defdd82e1412",
    "role": "arabic",
-   "where": "U3-5-L02",
+   "where": "U3-6-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-fcb77e0aed0c.mp3",
-   "text": "توصف تقدم اللاعب بكلام إيجابي ودقيق."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-defdd82e1412.mp3",
+   "text": "دوّن 6 تعليمات سمعتها."
   },
   {
-   "id": "dc4bc911c939",
+   "id": "feecbc6b14e6",
    "role": "arabic",
-   "where": "U3-4-L10",
+   "where": "U4-1-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-dc4bc911c939.mp3",
-   "text": "راجع: score, shots, report."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v19/mce-arabic-feecbc6b14e6.mp3",
+   "text": "تشرح حالة لاعب مستمرة أو شغل مستمر."
   }
  ]
 }
