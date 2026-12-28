@@ -1,4 +1,4 @@
-/* دروس b2 — 45 درسًا مكتوبًا */
+/* دروس b2 — 50 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -12621,6 +12621,1364 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "The bill is overdue.",
     "a": "الفاتورة متأخرة."
+   }
+  ]
+ },
+ "U5-5-L06": {
+  "id": "U5-5-L06",
+  "titleEn": "Listening: a GK coach explains a drill",
+  "goal": "تسمع مدرب حراس يشرح تمرين وتستخرج التفاصيل.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: Two servers, one cone gate. The keeper starts on the line, then steps out.",
+   "دوّن: التنظيم · الخطوات · المعيار.",
+   "شرح التمرين لازم يكون دقيق."
+  ],
+  "words": [
+   {
+    "en": "drill",
+    "ar": "تمرين",
+    "pron": "دريل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A handling drill.",
+     "a": "تمرين تعامل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "server",
+    "ar": "لاعب يمرر",
+    "pron": "سيرڤَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two servers.",
+     "a": "اتنين بيمرروا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cone gate",
+    "ar": "بوابة كونات",
+    "pron": "كون جيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A cone gate behind.",
+     "a": "بوابة كونات ورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "on the line",
+    "ar": "على الخط",
+    "pron": "أون ذا لاين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He starts on the line.",
+     "a": "بيبدأ على الخط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "steps out",
+    "ar": "يطلع",
+    "pron": "ستيپس آوت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Then he steps out.",
+     "a": "بعد كده بيطلع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "criterion",
+    "ar": "معيار",
+    "pron": "كرايتيريَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The criterion is a clean catch.",
+     "a": "المعيار إمساك نظيف"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Let me explain the steps.",
+     "a": "خليني أشرح الخطوات."
+    },
+    {
+     "e": "The criterion is clear.",
+     "a": "المعيار واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Two servers, one cone gate; the keeper starts on the line and steps out.",
+     "a": "اتنين بيمرروا وبوابة كونات؛ الحارس بيبدأ على الخط ويطلع."
+    },
+    {
+     "e": "The criterion is a clean catch with the correct footwork.",
+     "a": "المعيار إمساك نظيف مع حركة قدمين صح."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب شرح تمرين حارس 5 جمل",
+    "model": "Set two servers outside the area and one cone gate. The keeper starts on the line. On the first pass he steps out and catches. The criterion is a clean catch with correct footwork. Repeat ten times, then change sides."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح التمرين بصوت عالي",
+    "model": "Two servers and one cone gate. The keeper starts on the line, steps out and catches. The criterion is a clean catch."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «drill»؟",
+    "options": [
+     "تمرين",
+     "لاعب يمرر",
+     "بوابة كونات",
+     "على الخط"
+    ],
+    "answer": 0,
+    "why": "drill = تمرين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «لاعب يمرر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "drill",
+     "server",
+     "cone gate",
+     "on the line"
+    ],
+    "answer": 1,
+    "why": "لاعب يمرر = server"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "on",
+     "Two",
+     "one",
+     "the",
+     "the",
+     "and",
+     "cone",
+     "line",
+     "out.",
+     "gate;",
+     "steps",
+     "keeper",
+     "starts",
+     "servers,"
+    ],
+    "answer": "Two servers, one cone gate; the keeper starts on the line and steps out.",
+    "ar": "اتنين بيمرروا وبوابة كونات؛ الحارس بيبدأ على الخط ويطلع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Two servers, one cone gate; the keeper starts on the line and steps out.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بوابة كونات",
+     "على الخط",
+     "اتنين بيمرروا وبوابة كونات؛ الحارس بيبدأ على الخط ويطلع.",
+     "خليني أشرح الخطوات."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اتنين بيمرروا وبوابة كونات؛ الحارس بيبدأ على الخط ويطلع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بوابة كونات» — تقول إيه في الملعب؟",
+    "options": [
+     "drill",
+     "server",
+     "on the line",
+     "cone gate"
+    ],
+    "answer": 3,
+    "why": "بوابة كونات = cone gate"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "server =؟",
+    "options": [
+     "لاعب يمرر",
+     "حارس",
+     "مدرب"
+    ],
+    "answer": 0,
+    "why": "server."
+   },
+   {
+    "q": "criterion =؟",
+    "options": [
+     "معيار",
+     "تمرين",
+     "بوابة"
+    ],
+    "answer": 0,
+    "why": "criterion."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "drill",
+     "back": "تمرين"
+    },
+    {
+     "front": "server",
+     "back": "لاعب يمرر"
+    },
+    {
+     "front": "cone gate",
+     "back": "بوابة كونات"
+    },
+    {
+     "front": "on the line",
+     "back": "على الخط"
+    },
+    {
+     "front": "steps out",
+     "back": "يطلع"
+    },
+    {
+     "front": "criterion",
+     "back": "معيار"
+    }
+   ],
+   "prev": [
+    "U5-5-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: drill, server, criterion.",
+   "bullets": [
+    "تمرين · ممرر · معيار"
+   ],
+   "examples": [
+    {
+     "e": "He starts on the line.",
+     "a": "بيبدأ على الخط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Then he steps out.",
+    "a": "بعد كده بيطلع."
+   }
+  ]
+ },
+ "U5-5-L07": {
+  "id": "U5-5-L07",
+  "titleEn": "Writing a goalkeeper report",
+  "goal": "تكتب تقرير حارس بهيكل وأرقام.",
+  "minutes": 30,
+  "explain": [
+   "الأقسام: الملخص · التصدي · التوزيع · المنطقة · القرارات · التوصيات.",
+   "كل حكم معاه رقم أو لقطة.",
+   "تقرير الحارس تخصص دقيق."
+  ],
+  "words": [
+   {
+    "en": "goalkeeper report",
+    "ar": "تقرير حارس",
+    "pron": "جولكيپَر رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A goalkeeper report.",
+     "a": "تقرير حارس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "summary",
+    "ar": "ملخص",
+    "pron": "سَمَري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start with a summary.",
+     "a": "ابدأ بملخص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His strength is shot-stopping.",
+     "a": "قوته التصدي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weakness",
+    "ar": "ضعف",
+    "pron": "ويكنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His weakness is one-v-one.",
+     "a": "ضعفه الواحد ضد واحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Two recommendations.",
+     "a": "توصيتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "pron": "إڤيدنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Evidence from four matches.",
+     "a": "دليل من أربع ماتشات"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Start with a summary.",
+     "a": "ابدأ بملخص."
+    },
+    {
+     "e": "Two recommendations.",
+     "a": "توصيتين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "His strength is shot-stopping; his weakness is one-v-one decisions.",
+     "a": "قوته التصدي؛ ضعفه قرارات الواحد ضد واحد."
+    },
+    {
+     "e": "Evidence: four matches, six crosses claimed, two errors.",
+     "a": "الدليل: أربع ماتشات، ست عرضيات، خطأين."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير حارس 6 أقسام",
+    "model": "Summary: a reliable goalkeeper with strong shot-stopping. Shot-stopping: four saves per match, save percentage 72. Distribution: 68 percent accuracy, better with the right foot. Box: six crosses claimed in four matches. Decisions: two errors in one-v-one situations. Recommendations: one-v-one practice twice a week and distribution under pressure."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التقرير في دقيقة",
+    "model": "His shot-stopping is strong with a 72 percent save rate. His weakness is one-v-one decisions, so I recommend practice twice a week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «goalkeeper report»؟",
+    "options": [
+     "تقرير حارس",
+     "ملخص",
+     "قوة",
+     "ضعف"
+    ],
+    "answer": 0,
+    "why": "goalkeeper report = تقرير حارس"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «ملخص» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "goalkeeper report",
+     "summary",
+     "strength",
+     "weakness"
+    ],
+    "answer": 1,
+    "why": "ملخص = summary"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "is",
+     "His",
+     "his",
+     "strength",
+     "weakness",
+     "one-v-one",
+     "decisions.",
+     "shot-stopping;"
+    ],
+    "answer": "His strength is shot-stopping; his weakness is one-v-one decisions.",
+    "ar": "قوته التصدي؛ ضعفه قرارات الواحد ضد واحد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «His strength is shot-stopping; his weakness is one-v-one decisions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "قوة",
+     "ضعف",
+     "قوته التصدي؛ ضعفه قرارات الواحد ضد واحد.",
+     "ابدأ بملخص."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قوته التصدي؛ ضعفه قرارات الواحد ضد واحد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «قوة» — تقول إيه في الملعب؟",
+    "options": [
+     "goalkeeper report",
+     "summary",
+     "weakness",
+     "strength"
+    ],
+    "answer": 3,
+    "why": "قوة = strength"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "evidence =؟",
+    "options": [
+     "دليل",
+     "توصية",
+     "ملخص"
+    ],
+    "answer": 0,
+    "why": "evidence."
+   },
+   {
+    "q": "«نقطة ضعف» =؟",
+    "options": [
+     "weakness",
+     "strength",
+     "summary"
+    ],
+    "answer": 0,
+    "why": "weakness."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "goalkeeper report",
+     "back": "تقرير حارس"
+    },
+    {
+     "front": "summary",
+     "back": "ملخص"
+    },
+    {
+     "front": "strength",
+     "back": "قوة"
+    },
+    {
+     "front": "weakness",
+     "back": "ضعف"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    },
+    {
+     "front": "evidence",
+     "back": "دليل"
+    }
+   ],
+   "prev": [
+    "U5-5-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: summary, strength, recommendation.",
+   "bullets": [
+    "ملخص · قوة · توصية"
+   ],
+   "examples": [
+    {
+     "e": "Start with a summary.",
+     "a": "ابدأ بملخص."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Evidence from four matches.",
+    "a": "دليل من أربع ماتشات."
+   }
+  ]
+ },
+ "U5-5-L08": {
+  "id": "U5-5-L08",
+  "titleEn": "Speaking: explaining a specialist plan",
+  "goal": "تشرح خطة تخصصية لحارس في دقيقتين.",
+  "minutes": 30,
+  "explain": [
+   "الترتيب: الهدف · المحتوى · التكرار · القياس.",
+   "الجمل: The aim is better one-v-one decisions. We will work twice a week and measure it in matches.",
+   "الخطة التخصصية بتحتاج تبرير."
+  ],
+  "words": [
+   {
+    "en": "aim",
+    "ar": "هدف",
+    "pron": "إيم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The aim is better decisions.",
+     "a": "الهدف قرارات أحسن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "content",
+    "ar": "محتوى",
+    "pron": "كونتنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The content is one-v-one work.",
+     "a": "المحتوى شغل واحد ضد واحد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "frequency",
+    "ar": "تكرار",
+    "pron": "فريكونسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twice a week.",
+     "a": "مرتين في الأسبوع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "measure",
+    "ar": "يقيس",
+    "pron": "ميجَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We measure it in matches.",
+     "a": "بنقيسه في الماتشات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "justify",
+    "ar": "يبرر",
+    "pron": "جَستيفاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Justify the plan.",
+     "a": "برر الخطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Progress is visible.",
+     "a": "التقدم واضح"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What's the aim?",
+     "a": "إيه الهدف؟"
+    },
+    {
+     "e": "Progress is visible.",
+     "a": "التقدم واضح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The aim is better one-v-one decisions; the content is one-v-one work twice a week.",
+     "a": "الهدف قرارات أحسن في الواحد ضد واحد؛ المحتوى شغل مرتين في الأسبوع."
+    },
+    {
+     "e": "We will measure it in matches, not in training.",
+     "a": "هنقيسه في الماتشات، مش في التدريب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة تخصصية في 5 جمل",
+    "model": "The aim is better one-v-one decisions. The content is one-v-one work and reaction drills. The frequency is twice a week for twenty minutes. We will measure it in matches by counting duels won. Progress will be reviewed in six weeks."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الخطة في دقيقتين",
+    "model": "The aim is better one-v-one decisions. We work twice a week for twenty minutes and measure duels won in matches."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «aim»؟",
+    "options": [
+     "هدف",
+     "محتوى",
+     "تكرار",
+     "يقيس"
+    ],
+    "answer": 0,
+    "why": "aim = هدف"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «محتوى» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "aim",
+     "content",
+     "frequency",
+     "measure"
+    ],
+    "answer": 1,
+    "why": "محتوى = content"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "is",
+     "is",
+     "The",
+     "aim",
+     "the",
+     "work",
+     "twice",
+     "week.",
+     "better",
+     "content",
+     "one-v-one",
+     "one-v-one",
+     "decisions;"
+    ],
+    "answer": "The aim is better one-v-one decisions; the content is one-v-one work twice a week.",
+    "ar": "الهدف قرارات أحسن في الواحد ضد واحد؛ المحتوى شغل مرتين في الأسبوع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The aim is better one-v-one decisions; the content is one-v-one work twice a week.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تكرار",
+     "يقيس",
+     "الهدف قرارات أحسن في الواحد ضد واحد؛ المحتوى شغل مرتين في الأسبوع.",
+     "إيه الهدف؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الهدف قرارات أحسن في الواحد ضد واحد؛ المحتوى شغل مرتين في الأسبوع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تكرار» — تقول إيه في الملعب؟",
+    "options": [
+     "aim",
+     "content",
+     "measure",
+     "frequency"
+    ],
+    "answer": 3,
+    "why": "تكرار = frequency"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "frequency =؟",
+    "options": [
+     "تكرار",
+     "هدف",
+     "محتوى"
+    ],
+    "answer": 0,
+    "why": "frequency."
+   },
+   {
+    "q": "justify =؟",
+    "options": [
+     "يبرر",
+     "يقيس",
+     "يبدأ"
+    ],
+    "answer": 0,
+    "why": "justify."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "aim",
+     "back": "هدف"
+    },
+    {
+     "front": "content",
+     "back": "محتوى"
+    },
+    {
+     "front": "frequency",
+     "back": "تكرار"
+    },
+    {
+     "front": "measure",
+     "back": "يقيس"
+    },
+    {
+     "front": "justify",
+     "back": "يبرر"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    }
+   ],
+   "prev": [
+    "U5-5-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: aim, content, measure.",
+   "bullets": [
+    "هدف · محتوى · قياس"
+   ],
+   "examples": [
+    {
+     "e": "The aim is better decisions.",
+     "a": "الهدف قرارات أحسن."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Progress is visible.",
+    "a": "التقدم واضح."
+   }
+  ]
+ },
+ "U5-5-L09": {
+  "id": "U5-5-L09",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة الحراسة وتختبر نفسك.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: vocabulary, specialist coaching, weekly plan, analysis, bills, listening, report, speaking.",
+   "اختبر نفسك: قيّم حارس في 6 جمل بأرقام.",
+   "الجاي: الاختبار العملي."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for the practical test.",
+     "a": "جاهز للاختبار العملي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident with GK terms.",
+     "a": "حاسس بثقة في مصطلحات الحراسة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident with GK terms.",
+     "a": "حاسس بثقة في مصطلحات الحراسة."
+    },
+    {
+     "e": "Ready for the practical test.",
+     "a": "جاهز للاختبار العملي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the goalkeeper report.",
+     "a": "خلينا نراجع تقرير الحارس."
+    },
+    {
+     "e": "Your analysis is precise now.",
+     "a": "تحليلك دقيق دلوقتي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "قيّم حارس في 6 جمل",
+    "model": "Shot-stopping: 4, four saves per match. Distribution: 3, 68 percent accuracy. Box: 4, six crosses claimed. Decisions: 2, two errors in one-v-one. Evidence: four matches. Priority: one-v-one practice twice a week."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقييم",
+    "model": "His shot-stopping is a four and his decisions are a two. Priority: one-v-one practice twice a week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "report.",
+     "goalkeeper"
+    ],
+    "answer": "Let's review the goalkeeper report.",
+    "ar": "خلينا نراجع تقرير الحارس."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the goalkeeper report.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع تقرير الحارس.",
+     "حاسس بثقة في مصطلحات الحراسة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع تقرير الحارس."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "distribution =؟",
+    "options": [
+     "توزيع",
+     "تصدي",
+     "عرضية"
+    ],
+    "answer": 0,
+    "why": "distribution."
+   },
+   {
+    "q": "save percentage =؟",
+    "options": [
+     "نسبة الإنقاذ",
+     "دقة التوزيع",
+     "عدد المباريات"
+    ],
+    "answer": 0,
+    "why": "save percentage."
+   },
+   {
+    "q": "footwork =؟",
+    "options": [
+     "حركة القدمين",
+     "التمركز",
+     "الغطس"
+    ],
+    "answer": 0,
+    "why": "footwork."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U5-5-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: saves, distribution, decisions.",
+   "bullets": [
+    "إنقاذ · توزيع · قرارات"
+   ],
+   "examples": [
+    {
+     "e": "He made four saves.",
+     "a": "عمل أربع إنقاذات."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Six crosses claimed.",
+    "a": "ست عرضيات."
+   }
+  ]
+ },
+ "U5-5-L10": {
+  "id": "U5-5-L10",
+  "titleEn": "Practical test",
+  "goal": "تنفذ اختبار عملي لتقييم حارس.",
+  "minutes": 32,
+  "explain": [
+   "المهمة: شوف 3 لقطات · قيّم · اكتب تقرير قصير · اعرضه.",
+   "المعايير: دقة المصطلح، الأدلة، التوصية.",
+   "دي مهمة تخصصية حقيقية."
+  ],
+  "words": [
+   {
+    "en": "practical test",
+    "ar": "اختبار عملي",
+    "pron": "پراكتيكل تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A practical test.",
+     "a": "اختبار عملي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clip",
+    "ar": "مقطع",
+    "pron": "كليپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three clips.",
+     "a": "تلات مقاطع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "score",
+    "ar": "درجة",
+    "pron": "سكور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Give a score for each area.",
+     "a": "ادي درجة لكل مجال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "justify",
+    "ar": "يبرر",
+    "pron": "جَستيفاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Justify each score.",
+     "a": "برر كل درجة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One clear recommendation.",
+     "a": "توصية واحدة واضحة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short report.",
+     "a": "تقرير قصير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Justify your score.",
+     "a": "برر درجتك."
+    },
+    {
+     "e": "One clear recommendation.",
+     "a": "توصية واحدة واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Watch three clips, score each area and justify with one action.",
+     "a": "شوف تلات مقاطع، وادي درجة لكل مجال وبرر بفعل واحد."
+    },
+    {
+     "e": "The recommendation must be practical and measurable.",
+     "a": "التوصية لازم تكون عملية وقابلة للقياس."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير اختبار عملي 5 جمل",
+    "model": "Clip one: he claims a cross under pressure, box 4. Clip two: his pass goes out, distribution 2. Clip three: he saves one-v-one, decisions 4. Evidence: three clips from two matches. Recommendation: distribution under pressure twice a week."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التقرير",
+    "model": "In clip one he claims a cross under pressure. In clip two his distribution fails. My recommendation is distribution work twice a week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «practical test»؟",
+    "options": [
+     "اختبار عملي",
+     "مقطع",
+     "درجة",
+     "يبرر"
+    ],
+    "answer": 0,
+    "why": "practical test = اختبار عملي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مقطع» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "practical test",
+     "clip",
+     "score",
+     "justify"
+    ],
+    "answer": 1,
+    "why": "مقطع = clip"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "and",
+     "one",
+     "each",
+     "area",
+     "with",
+     "Watch",
+     "three",
+     "score",
+     "clips,",
+     "justify",
+     "action."
+    ],
+    "answer": "Watch three clips, score each area and justify with one action.",
+    "ar": "شوف تلات مقاطع، وادي درجة لكل مجال وبرر بفعل واحد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Watch three clips, score each area and justify with one action.» — إيه اللي بيطلبه؟",
+    "options": [
+     "درجة",
+     "يبرر",
+     "شوف تلات مقاطع، وادي درجة لكل مجال وبرر بفعل واحد.",
+     "برر درجتك."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: شوف تلات مقاطع، وادي درجة لكل مجال وبرر بفعل واحد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «درجة» — تقول إيه في الملعب؟",
+    "options": [
+     "practical test",
+     "clip",
+     "justify",
+     "score"
+    ],
+    "answer": 3,
+    "why": "درجة = score"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "justify =؟",
+    "options": [
+     "يبرر",
+     "يخمن",
+     "يلغي"
+    ],
+    "answer": 0,
+    "why": "justify."
+   },
+   {
+    "q": "«توصية» =؟",
+    "options": [
+     "recommendation",
+     "clip",
+     "score"
+    ],
+    "answer": 0,
+    "why": "recommendation."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "practical test",
+     "back": "اختبار عملي"
+    },
+    {
+     "front": "clip",
+     "back": "مقطع"
+    },
+    {
+     "front": "score",
+     "back": "درجة"
+    },
+    {
+     "front": "justify",
+     "back": "يبرر"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    }
+   ],
+   "prev": [
+    "U5-5-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات: watch, score, justify.",
+   "bullets": [
+    "شوف · قيّم · برر"
+   ],
+   "examples": [
+    {
+     "e": "Three clips.",
+     "a": "تلات مقاطع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One clear recommendation.",
+    "a": "توصية واحدة واضحة."
    }
   ]
  }
