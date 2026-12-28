@@ -2,7 +2,7 @@
    الملف ده مستقل عن views.js عشان يقلل التعارض، وبيحمّل بعده. */
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = (window.VIEWS = window.VIEWS || {});
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escBdi, V = (window.VIEWS = window.VIEWS || {});
 
   function data() { return window.MISTAKES || { types: [] }; }
   function typeById(id) { return (data().types || []).filter(function (t) { return t.id === id; })[0]; }
@@ -21,8 +21,8 @@
       '<div class="card tight"><div class="tiny">' + ts.length + ' أنواع · ' + items + ' مثال مصحح · مكتوب واحد واحد، مش قالب متكرر</div></div>';
     ts.forEach(function (t) {
       h += '<a class="card tight" href="#/mistakes/' + esc(t.id) + '" style="text-decoration:none;color:inherit;display:block">' +
-        '<div class="row between"><b>' + esc(t.ar) + '</b><span class="pill gray">' + (t.items || []).length + ' مثال</span></div>' +
-        '<div class="tiny ltr" style="text-align:right;direction:ltr;opacity:.7">' + esc(t.en || "") + '</div></a>';
+        '<div class="row between"><b>' + escT(t.ar) + '</b><span class="pill gray">' + (t.items || []).length + ' مثال</span></div>' +
+        '<div class="tiny ltr" style="text-align:right;direction:ltr;opacity:.7">' + escT(t.en || "") + '</div></a>';
     });
     return h;
   };
@@ -31,7 +31,7 @@
   V.mistakeType = function (id) {
     var t = typeById(id);
     if (!t) return '<div class="empty">النوع ده مش موجود.</div><a class="btn block" href="#/mistakes">كل الأنواع</a>';
-    var h = '<h1>' + esc(t.ar) + '</h1>';
+    var h = '<h1>' + escT(t.ar) + '</h1>';
     if (t.why) h += '<div class="card"><div class="tiny">ليه بنغلط؟</div><div>' + escT(t.why) + '</div></div>';
     (t.items || []).forEach(function (it, i) {
       var rightFirst = i % 2 === 1;

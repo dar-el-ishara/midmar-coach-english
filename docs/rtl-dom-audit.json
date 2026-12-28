@@ -1,0 +1,18 @@
+{
+ "lessonsRendered": 328,
+ "lessonsWithLatinOutsideBdi": 0,
+ "lessonSample": [],
+ "glossaryRendered": 1847,
+ "glossaryViolations": 0,
+ "mistakesRendered": 8,
+ "mistakesViolations": 0,
+ "scenariosRendered": 10,
+ "scenariosViolations": 0,
+ "exitTestsRendered": 6,
+ "exitViolations": 0,
+ "exitSample": [],
+ "errors": [],
+ "textsChecked": 41060,
+ "bdiInLastPage": 32,
+ "generated": "2026-12-28T12:22:05"
+}

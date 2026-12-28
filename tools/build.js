@@ -282,7 +282,40 @@ function buildLessons(C, specs) {
   const auditTasks = applyAuditTasks(specs);
   const exampleLog = normaliseExamples(specs);
   const posLog = normalisePos(specs);
+/* ---- عزل النص الإنجليزي جوه النصوص العربية وقت البناء ----
+   جملة إنجليزية جوه فقرة عربية بتترسم RTL فالنقطة والأقواس بتقفز. البناء بيلف كل مقطع إنجليزي في
+   <bdi dir="ltr"> جوه البيانات نفسها، فالتطبيق بيستقبلها جاهزة. الدالة نفسها اللي في js/core.js
+   (بتتقرا منه، مفيش نسخة تانية). السجل في docs/rtl-build-isolation.json. */
+function isolateLessonText(specs) {
+  const { isolateLatin } = require("./lib/isolate");
+  const log = { lessons: 0, fields: {} };
+  const doIt = (key, v) => {
+    if (typeof v !== "string" || !v) return v;
+    const out = isolateLatin(v);
+    if (out !== v) log.fields[key] = (log.fields[key] || 0) + 1;
+    return out;
+  };
+  Object.keys(specs).forEach((id) => {
+    const l = specs[id];
+    let hit = false;
+    const mark = (before, after) => { if (before !== after) hit = true; return after; };
+    l.goal = mark(l.goal, doIt("goal", l.goal));
+    l.explain = (l.explain || []).map((p) => mark(p, doIt("explain", p)));
+    (l.produce || []).forEach((p) => { p.prompt = mark(p.prompt, doIt("produce.prompt", p.prompt)); });
+    (l.drills || []).forEach((d) => { d.q = mark(d.q, doIt("drills.q", d.q)); d.options = (d.options || []).map((o) => mark(o, doIt("drills.options", o))); });
+    (l.quiz || []).forEach((q) => { q.q = mark(q.q, doIt("quiz.q", q.q)); q.options = (q.options || []).map((o) => mark(o, doIt("quiz.options", o))); });
+    if (l.simpler) { l.simpler.intro = mark(l.simpler.intro, doIt("simpler.intro", l.simpler.intro)); l.simpler.bullets = (l.simpler.bullets || []).map((b) => mark(b, doIt("simpler.bullets", b))); }
+    if (l.rule) { l.rule.title = mark(l.rule.title, doIt("rule.title", l.rule.title)); l.rule.body = mark(l.rule.body, doIt("rule.body", l.rule.body)); }
+    (l.sounds || []).forEach((s) => { s.tip = mark(s.tip, doIt("sounds.tip", s.tip)); });
+    l.pronNote = mark(l.pronNote, doIt("pronNote", l.pronNote));
+    if (hit) log.lessons++;
+  });
+  fs.writeFileSync(D("docs/rtl-build-isolation.json"), JSON.stringify(log, null, 1));
+  return log;
+}
+
   const quizLog = normaliseQuizKeys(specs);
+  const rtlLog = isolateLessonText(specs);
   try { fs.writeFileSync(D("docs/quiz-key-map.json"), JSON.stringify({ total: quizLog.length, moved: quizLog.filter((x) => x.moved).length, entries: quizLog }, null, 0)); } catch (e) {}
   const byFile = {};
   const meta = C.lessonsMeta;

@@ -1,7 +1,7 @@
 /* MIDMAR FOOTBALL COACH ENGLISH — الواجهات */
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = (window.VIEWS = {});
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escBdi, V = (window.VIEWS = {});
 
   function speakRole(text, lang, role) {
     if (role) return role;
@@ -20,14 +20,14 @@
       '" data-role="' + esc(speakRole(text, lang, role)) + '" aria-label="اسمع">🔊</button>';
   }
   function exBlock(e, a, role) {
-    return '<div class="ex"><div class="row between"><span class="e">' + esc(e) + '</span>' + speakBtn(e, "en", "", role) + '</div>' +
-      '<div class="row between"><span class="a">' + esc(a) + '</span>' + speakBtn(a, "ar") + '</div></div>';
+    return '<div class="ex"><div class="row between"><span class="e">' + escT(e) + '</span>' + speakBtn(e, "en", "", role) + '</div>' +
+      '<div class="row between"><span class="a">' + escT(a) + '</span>' + speakBtn(a, "ar") + '</div></div>';
   }
   function sec(title, num, body, anchorId) {
     var anchor = anchorId || (/الكلمات/.test(title) ? "words" : (/تدريب/.test(title) ? "drills" : (/اختبار/.test(title) ? "quiz" : (/شرح/.test(title) ? "explain" : ""))));
-    return '<section class="sec"' + (anchor ? ' data-anchor="' + anchor + '"' : "") + '><div class="sec-h"><span class="num">' + num + '</span><span>' + esc(title) + '</span></div><div class="sec-b">' + body + '</div></section>';
+    return '<section class="sec"' + (anchor ? ' data-anchor="' + anchor + '"' : "") + '><div class="sec-h"><span class="num">' + num + '</span><span>' + escT(title) + '</span></div><div class="sec-b">' + body + '</div></section>';
   }
-  function pill(txt, cls) { return '<span class="pill ' + (cls || "") + '">' + esc(txt) + '</span>'; }
+  function pill(txt, cls) { return '<span class="pill ' + (cls || "") + '">' + escT(txt) + '</span>'; }
   function bar(pct) { return '<div class="bar"><i style="width:' + Math.round(pct * 100) + '%"></i></div>'; }
 
   /* ---------- الرئيسية ---------- */
@@ -53,8 +53,8 @@
     if (nextLes) {
       var m = MCE.meta(nextId);
       h += '<div class="card"><div class="row between"><div class="grow"><div class="tiny">الدرس الجاي</div>' +
-        '<div style="font-weight:700;font-size:16px">' + esc(m.title_ar || nextLes.title) + '</div>' +
-        '<div class="tiny ltr" style="text-align:right;direction:ltr">' + esc(m.focus_en || "") + '</div></div>' +
+        '<div style="font-weight:700;font-size:16px">' + escT(m.title_ar || nextLes.title) + '</div>' +
+        '<div class="tiny ltr" style="text-align:right;direction:ltr">' + escT(m.focus_en || "") + '</div></div>' +
         pill(m.cefr || "", "gold") + '</div>' +
         '<a class="btn block" style="margin-top:10px" href="#/lesson/' + nextId + '">افتح الدرس</a></div>';
     }
@@ -87,16 +87,16 @@
       var ids = MCE.lessonIds.filter(function (id) { return MCE.meta(id).stage === stage.id; });
       var written = ids.filter(function (id) { return !!MCE.lesson(id); });
       var done = written.filter(MCE.isDone).length;
-      h += '<div class="card"><div class="row between"><div><b>' + esc(stage.cefr + " · " + stage.ar) + '</b>' +
-        '<div class="tiny">' + esc(stage.title || "") + '</div></div>' +
+      h += '<div class="card"><div class="row between"><div><b>' + escT(stage.cefr + " · " + stage.ar) + '</b>' +
+        '<div class="tiny">' + escT(stage.title || "") + '</div></div>' +
         '<div class="tiny">' + done + '/' + written.length + ' مكتمل</div></div>' +
         '<div style="margin:8px 0">' + bar(written.length ? done / written.length : 0) + '</div>' +
-        '<div class="tiny">' + esc(stage.goal || "") + '</div></div>';
+        '<div class="tiny">' + escT(stage.goal || "") + '</div></div>';
       units.forEach(function (u) {
         var lids = MCE.lessonsOfUnit(u.id);
         var lw = lids.filter(function (id) { return !!MCE.lesson(id); });
         var ld = lw.filter(MCE.isDone).length;
-        h += '<div class="map-unit"><div class="u-h"><div><b>' + esc(u.title_ar) + '</b><div class="tiny">' + lids.length + ' درس · ' + ld + ' مكتمل</div></div>' + pill(u.id, "gray") + '</div>';
+        h += '<div class="map-unit"><div class="u-h"><div><b>' + escT(u.title_ar) + '</b><div class="tiny">' + lids.length + ' درس · ' + ld + ' مكتمل</div></div>' + pill(u.id, "gray") + '</div>';
         lids.forEach(function (id, i) {
           var m = MCE.meta(id), les = MCE.lesson(id);
           var st = MCE.isMastered(id) ? "متقن" : (MCE.isDone(id) ? "خلصته" : "");
@@ -104,11 +104,11 @@
           if (les) {
             h += '<a class="lesson-row ' + (MCE.isDone(id) ? "done" : "") + '" href="#/lesson/' + id + '">' +
               '<span class="idx">' + (MCE.isDone(id) ? "✓" : (i + 1)) + '</span>' +
-              '<span class="tt">' + esc(m.title_ar) + '<span class="sub">' + esc(m.focus_en) + '</span></span>' +
+              '<span class="tt">' + escT(m.title_ar) + '<span class="sub">' + escT(m.focus_en) + '</span></span>' +
               (st ? pill(st, st === "متقن" ? "" : "gray") : (ready ? pill("جاهز", "gold") : pill("لسه", "gray"))) + '</a>';
           } else {
             h += '<div class="lesson-row locked"><span class="idx">' + (i + 1) + '</span>' +
-              '<span class="tt">' + esc(m.title_ar) + '<span class="sub">' + esc(m.focus_en) + '</span></span>' + pill("قادم", "gray") + '</div>';
+              '<span class="tt">' + escT(m.title_ar) + '<span class="sub">' + escT(m.focus_en) + '</span></span>' + pill("قادم", "gray") + '</div>';
           }
         });
         h += '</div>';
@@ -133,7 +133,7 @@
     var h = '<div class="card tight">' +
       '<div class="tiny">' + escT(L.level) + ' · إنجليزي أمريكي · صوت مولّد وقت البناء (مش تسجيل بشري) · ' + '<span data-lxdur="' + esc(id) + '">' + dur + '</span>' + ' · ' + L.wordCount + ' كلمة · ' + L.exercises.length + ' تدريب</div>' +
       '<div style="font-weight:700;margin-top:6px">هدف السماع</div><div class="tiny">' + escT(L.goalAr) + '</div>' +
-      '<div class="tiny" style="margin-top:4px">المتكلمين: ' + esc((L.speakers || []).map(function (x) { return x.display; }).join(" · ")) + '</div>' +
+      '<div class="tiny" style="margin-top:4px">المتكلمين: ' + escT((L.speakers || []).map(function (x) { return x.display; }).join(" · ")) + '</div>' +
       '<audio controls preload="none" data-lxaudio="' + esc(id) + '" src="' + esc(L.audioFile) + '" style="width:100%;margin-top:8px"></audio>' +
       '<div class="row wrap" style="margin-top:8px;gap:6px">' +
         '<button type="button" class="btn ghost small" data-lxreplay="' + esc(id) + '">اسمع من الأول</button>' +
@@ -159,7 +159,7 @@
       } else {
         box += '<div class="order-slots" data-lxslots="' + i + '"></div>' +
           '<div class="row wrap" style="margin-top:8px" data-lxpool="' + i + '">' +
-          e.words.map(function (w, k) { return '<button type="button" class="tok" data-lxtok="' + i + ':' + k + '">' + esc(w) + '</button>'; }).join("") + '</div>' +
+          e.words.map(function (w, k) { return '<button type="button" class="tok" data-lxtok="' + i + ':' + k + '">' + escT(w) + '</button>'; }).join("") + '</div>' +
           '<div class="row" style="margin-top:8px"><button type="button" class="btn small" data-lxcheck="' + i + '">تحقق</button>' +
           '<button type="button" class="btn ghost small" data-lxreset="' + i + '">من الأول</button></div>';
       }
@@ -178,9 +178,9 @@
     if (!les) return '<div class="empty">الدرس ده لسه مش مكتوب في النسخة دي.</div><a class="btn ghost block" href="#/map">ارجع للخريطة</a>';
     var m = MCE.meta(id), rec = MCE.state.lessons[id] || { dims: {} };
     var pre = MCE.prereqStatus(id);
-    var h = '<div class="lesson-head"><div class="row between"><span class="tiny">' + esc(m.unit) + ' · ' + esc(m.cefr || "") + '</span>' + pill(m.domain_ar || "", "gray") + '</div>' +
-      '<h1>' + esc(m.title_ar) + '</h1>' +
-      '<div class="tiny ltr" style="text-align:left">' + esc(les.titleEn || m.focus_en || "") + '</div>' +
+    var h = '<div class="lesson-head"><div class="row between"><span class="tiny">' + escT(m.unit) + ' · ' + escT(m.cefr || "") + '</span>' + pill(m.domain_ar || "", "gray") + '</div>' +
+      '<h1>' + escT(m.title_ar) + '</h1>' +
+      '<div class="tiny ltr" style="text-align:left">' + escT(les.titleEn || m.focus_en || "") + '</div>' +
       '<div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px">' +
       (les.minutes ? pill(les.minutes + " دقيقة", "gray") : "") +
       (MCE.isMastered(id) ? pill("متقن ✓") : (MCE.isDone(id) ? pill("خلصته", "gray") : "")) +
@@ -188,7 +188,7 @@
 
     if (pre.missing.length) {
       h += '<div class="card tight" style="background:#FBF2D6;border-color:#E8D79A"><b>توصية:</b> الدرس ده مبني على ' +
-        pre.missing.map(function (r) { return '<a href="#/lesson/' + r + '">' + esc(MCE.meta(r).title_ar || r) + '</a>'; }).join(" · ") +
+        pre.missing.map(function (r) { return '<a href="#/lesson/' + r + '">' + escT(MCE.meta(r).title_ar || r) + '</a>'; }).join(" · ") +
         '. تقدر تكمّل عادي، بس لو حاسس إنه صعب ارجع ليهم الأول.</div>';
     }
 
@@ -200,12 +200,12 @@
 
     /* 3 الكلمات الجديدة */
     var wHtml = (les.words || []).map(function (w, i) {
-      return '<div class="word" data-w="' + i + '"><div class="row between"><div><span class="w-en">' + esc(w.en) + '</span>' +
-        '<span class="w-tr">' + esc(w.pron || "") + '</span>' + (w.ipa ? ' <span class="tiny ltr">' + esc(w.ipa) + '</span>' : '') + '</div>' +
+      return '<div class="word" data-w="' + i + '"><div class="row between"><div><span class="w-en">' + escT(w.en) + '</span>' +
+        '<span class="w-tr">' + escT(w.pron || "") + '</span>' + (w.ipa ? ' <span class="tiny ltr">' + escT(w.ipa) + '</span>' : '') + '</div>' +
         speakBtn(w.en, "en") + '</div>' +
-        '<div class="w-ar">' + esc(w.ar) + (w.pos ? ' · ' + esc(w.pos) : '') + '</div>' +
+        '<div class="w-ar">' + escT(w.ar) + (w.pos ? ' · ' + escT(w.pos) : '') + '</div>' +
         (w.ex ? exBlock(w.ex.e, w.ex.a) : "") +
-        (w.pitch ? '<div class="tiny">في الملعب: <span class="en">' + esc(w.pitch) + '</span></div>' : "") +
+        (w.pitch ? '<div class="tiny">في الملعب: <span class="en">' + escT(w.pitch) + '</span></div>' : "") +
         '</div>';
     }).join("");
     h += sec("الكلمات الجديدة (" + (les.words || []).length + ")", 3, wHtml || '<div class="tiny">الدرس ده مفيش فيه كلمات جديدة، تركيزه على الصوت والقاعدة.</div>');
@@ -214,9 +214,9 @@
     var sHtml = "";
     if ((les.sounds || []).length) {
       sHtml += (les.sounds || []).map(function (s) {
-        return '<div class="word"><div class="row between"><div><b class="ltr">' + esc(s.sym) + '</b> <span class="w-tr">' + esc(s.name_ar || "") + '</span>' +
-          (s.ipa ? ' <span class="tiny ltr">' + esc(s.ipa) + '</span>' : "") + '</div>' + speakBtn(s.example ? s.example.en : s.sym, "en") + '</div>' +
-          (s.example ? '<div class="tiny ltr" style="text-align:left">' + esc(s.example.en) + ' — ' + esc(s.example.ar) + '</div>' : "") +
+        return '<div class="word"><div class="row between"><div><b class="ltr">' + escT(s.sym) + '</b> <span class="w-tr">' + escT(s.name_ar || "") + '</span>' +
+          (s.ipa ? ' <span class="tiny ltr">' + escT(s.ipa) + '</span>' : "") + '</div>' + speakBtn(s.example ? s.example.en : s.sym, "en") + '</div>' +
+          (s.example ? '<div class="tiny ltr" style="text-align:left">' + escT(s.example.en) + ' — ' + escT(s.example.ar) + '</div>' : "") +
           (s.tip ? '<div class="tiny">' + escT(s.tip) + '</div>' : "") + '</div>';
       }).join("");
     }
@@ -234,12 +234,12 @@
 
     /* 6 تطبيق حياتي */
     if (les.life) {
-      h += sec("تطبيق في الحياة", 6, '<b>' + esc(les.life.title) + '</b>' + (les.life.items || []).map(function (x) { return exBlock(x.e, x.a); }).join(""));
+      h += sec("تطبيق في الحياة", 6, '<b>' + escT(les.life.title) + '</b>' + (les.life.items || []).map(function (x) { return exBlock(x.e, x.a); }).join(""));
     }
 
     /* 7 تطبيق كروي */
     if (les.pitchUse) {
-      h += sec("تطبيق في الملعب", 7, '<b>' + esc(les.pitchUse.title) + '</b>' + (les.pitchUse.items || []).map(function (x) { return exBlock(x.e, x.a, "pitch"); }).join(""));
+      h += sec("تطبيق في الملعب", 7, '<b>' + escT(les.pitchUse.title) + '</b>' + (les.pitchUse.items || []).map(function (x) { return exBlock(x.e, x.a, "pitch"); }).join(""));
     }
 
     /* 8 إنتاج (40%) */
@@ -273,7 +273,7 @@
       if (d.type === "order") {
         box += '<div class="order-slots" data-slots="' + i + '"></div>' +
           '<div class="row wrap" style="margin-top:8px" data-pool="' + i + '">' +
-          d.words.map(function (w, k) { return '<button type="button" class="tok" data-tok="' + i + ':' + k + '">' + esc(w) + '</button>'; }).join("") + '</div>' +
+          d.words.map(function (w, k) { return '<button type="button" class="tok" data-tok="' + i + ':' + k + '">' + escT(w) + '</button>'; }).join("") + '</div>' +
           '<div class="row" style="margin-top:8px"><button type="button" class="btn small" data-checkorder="' + i + '">تحقق</button>' +
           '<button type="button" class="btn ghost small" data-resetorder="' + i + '">من الأول</button></div>';
       } else if (d.type === "type") {
@@ -303,12 +303,12 @@
     var rHtml = "";
     if ((rev.prev || []).length) {
       rHtml += '<div class="tiny">مرتبط بدروس سابقة:</div>' + rev.prev.map(function (r) {
-        return '<a class="btn ghost small" style="margin:4px 4px 0 0" href="#/lesson/' + r + '">' + esc(MCE.meta(r).title_ar || r) + '</a>';
+        return '<a class="btn ghost small" style="margin:4px 4px 0 0" href="#/lesson/' + r + '">' + escT(MCE.meta(r).title_ar || r) + '</a>';
       }).join("");
     }
     if ((rev.cards || []).length) {
       rHtml += '<div class="tiny" style="margin-top:8px">كروت المراجعة (' + rev.cards.length + '):</div>' +
-        rev.cards.map(function (c) { return '<div class="ex"><div class="en">' + esc(c.front) + '</div><div class="a">' + esc(c.back) + '</div></div>'; }).join("");
+        rev.cards.map(function (c) { return '<div class="ex"><div class="en">' + escT(c.front) + '</div><div class="a">' + escT(c.back) + '</div></div>'; }).join("");
     }
     h += sec("مراجعة مرتبطة", nBase + 3, rHtml || '<div class="tiny">مفيش مراجعة مرتبطة في الدرس ده.</div>');
 
@@ -336,12 +336,13 @@
     var r = MCE.state.lessons[id] || { dims: {} };
     return MCE.C.dims.map(function (d) {
       var v = (r.dims || {})[d.id] || 0;
-      return '<div style="margin:6px 0"><div class="row between"><span class="tiny">' + esc(d.ar) + '</span><span class="tiny">' + Math.round(v * 100) + '%</span></div>' +
+      return '<div style="margin:6px 0"><div class="row between"><span class="tiny">' + escT(d.ar) + '</span><span class="tiny">' + Math.round(v * 100) + '%</span></div>' +
         bar(v) + '</div>';
     }).join("");
   }
   V.dimsHtml = dimsHtml;
   V.speakBtn = speakBtn;
+  V.gText = gText;
   V.exBlock = exBlock;
   V.sec = sec;
   V.pill = pill;
@@ -349,7 +350,7 @@
 })();
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = window.VIEWS;
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escBdi, V = window.VIEWS;
   var speakBtn = V.speakBtn, exBlock = V.exBlock, sec = V.sec, pill = V.pill, bar = V.bar;
 
   V._dictState = { q: "", level: "all", pos: "all", domain: "all", section: "all", limit: 60 };
@@ -374,20 +375,20 @@
     var h = '<h1>المعجم</h1><div class="card tight"><div class="tiny">' + G.length + ' مصطلح · بحث وتصفية · يشتغل أوفلاين</div>' +
       '<input class="search" id="dictQ" placeholder="اكتب كلمة إنجليزي أو معناها بالعربي" value="' + esc(s.q) + '" style="margin-top:8px" />' +
       '<div class="chipline" id="dictLevels" style="margin-top:8px">' + levels.map(function (l) {
-        return '<button type="button" class="chip" data-dl="' + esc(l) + '" aria-pressed="' + (s.level === l) + '">' + esc(l === "all" ? "كل المستويات" : l) + '</button>';
+        return '<button type="button" class="chip" data-dl="' + esc(l) + '" aria-pressed="' + (s.level === l) + '">' + escT(l === "all" ? "كل المستويات" : l) + '</button>';
       }).join("") + '</div>' +
       '<div class="chipline" id="dictSections" style="margin-top:8px">' + sections.map(function (x) {
-        return '<button type="button" class="chip" data-ds="' + esc(x.id) + '" aria-pressed="' + ((s.section || "all") === x.id) + '">' + esc(x.ar) + '</button>';
+        return '<button type="button" class="chip" data-ds="' + esc(x.id) + '" aria-pressed="' + ((s.section || "all") === x.id) + '">' + escT(x.ar) + '</button>';
       }).join("") + '</div>' +
       '<div class="chipline" id="dictPos">' + poss.map(function (p) {
-        return '<button type="button" class="chip" data-dp="' + esc(p) + '" aria-pressed="' + (s.pos === p) + '">' + esc(p === "all" ? "كل الأنواع" : p) + '</button>';
+        return '<button type="button" class="chip" data-dp="' + esc(p) + '" aria-pressed="' + (s.pos === p) + '">' + escT(p === "all" ? "كل الأنواع" : p) + '</button>';
       }).join("") + '</div></div>';
     h += '<div class="tiny" style="margin:6px 2px">' + list.length + ' نتيجة</div>';
     if (!list.length) h += '<div class="empty">مفيش نتايج. جرّب كلمة تانية أو شيل الفلتر.</div>';
     h += '<div class="card" style="padding:4px 12px">' + list.slice(0, s.limit).map(function (g, i) {
-      return '<div class="term" data-term="' + esc(g.id) + '"><div class="row between"><span><span class="t-en">' + esc(g.en) + '</span>' +
-        (g.pron ? ' <span class="tiny">' + esc(g.pron) + '</span>' : "") + (g.ipa ? ' <span class="tiny ltr">' + esc(g.ipa) + '</span>' : "") + '</div>' + pill(g.level || "", "gray") + '</div>' +
-        '<div class="t-ar">' + escT(g.ar) + (g.pos ? " · " + esc(g.pos) : "") + '</div></div>';
+      return '<div class="term" data-term="' + esc(g.id) + '"><div class="row between"><span><span class="t-en">' + escT(g.en) + '</span>' +
+        (g.pron ? ' <span class="tiny">' + escT(g.pron) + '</span>' : "") + (g.ipa ? ' <span class="tiny ltr">' + escT(g.ipa) + '</span>' : "") + '</div>' + pill(g.level || "", "gray") + '</div>' +
+        '<div class="t-ar">' + escT(g.ar) + (g.pos ? " · " + escT(g.pos) : "") + '</div></div>';
     }).join("") + '</div>';
     if (list.length > s.limit) h += '<button type="button" class="btn ghost block" id="dictMore">اعرض أكتر (' + (list.length - s.limit) + ')</button>';
     return h;
@@ -400,13 +401,13 @@
     var g = G.filter(function (x) { return x.id === id; })[0];
     if (!g) return '<div class="empty">المصطلح مش موجود.</div>';
     var ipaSrc = g.ipa_source === "cmudict-0.7b" ? "قاموس CMU (أمريكي عام)" : (g.ipa_source ? "بيانات الحروف" : "");
-    var h = '<div class="card"><div class="row between"><div><div class="w-en" style="font-size:22px">' + esc(g.en) + '</div>' +
-      '<div class="tiny ltr" style="text-align:left">' + esc(g.ipa || "") + '</div></div>' + speakBtn(gText(g), "en", "", "pron") + '</div>' +
+    var h = '<div class="card"><div class="row between"><div><div class="w-en" style="font-size:22px">' + escT(g.en) + '</div>' +
+      '<div class="tiny ltr" style="text-align:left">' + escT(g.ipa || "") + '</div></div>' + speakBtn(V.gText(g), "en", "", "pron") + '</div>' +
       '<div style="font-size:18px;font-weight:700;margin-top:6px">' + escT(g.ar) + '</div>' +
-      '<div class="tiny">' + escT(g.pron || "") + (g.pos ? " · " + esc(g.pos) : "") + (g.level ? " · " + esc(g.level) : "") + '</div>' +
+      '<div class="tiny">' + escT(g.pron || "") + (g.pos ? " · " + escT(g.pos) : "") + (g.level ? " · " + escT(g.level) : "") + '</div>' +
       (g.ipa_note ? '<div class="tiny">' + escT(g.ipa_note) + '</div>' : "") +
-      (ipaSrc ? '<div class="tiny">الرموز الصوتية: ' + esc(ipaSrc) + '</div>' : "") +
-      (g.ukus ? '<div class="tiny">بريطاني/أمريكي: ' + esc(g.ukus) + '</div>' : "") +
+      (ipaSrc ? '<div class="tiny">الرموز الصوتية: ' + escT(ipaSrc) + '</div>' : "") +
+      (g.ukus ? '<div class="tiny">بريطاني/أمريكي: ' + escT(g.ukus) + '</div>' : "") +
       '</div>';
     if (g.usage) h += sec("الاستخدام", 1, escT(g.usage));
     if (g.ex_life) h += sec("مثال في الحياة", 2, exBlock(g.ex_life, g.ex_life_ar || ""));
@@ -415,25 +416,25 @@
     if (g.confusable) h += sec("الفرق بين المتشابهات", 5, escT(g.confusable));
     var mh = "";
     (g.mistake_items || []).forEach(function (m) {
-      mh += '<div class="card tight" style="margin-bottom:8px"><div class="row between"><span style="color:#B4453A;font-weight:700">✗ ' + esc(m.wrong) + '</span>' +
-        '<span style="color:#0E4B33;font-weight:700">✓ ' + esc(m.right) + '</span></div>' +
+      mh += '<div class="card tight" style="margin-bottom:8px"><div class="row between"><span style="color:#B4453A;font-weight:700">✗ ' + escT(m.wrong) + '</span>' +
+        '<span style="color:#0E4B33;font-weight:700">✓ ' + escT(m.right) + '</span></div>' +
         '<div class="tiny" style="margin-top:6px">' + escT(m.why) + '</div>' +
         '<div style="margin-top:6px">' + speakBtn(m.right, "en") + '</div></div>';
     });
     if ((g.mistake_refs || []).length) {
       mh += '<div class="tiny" style="margin:6px 0">قواعد مرتبطة:</div><div class="chipline">' + (g.mistake_refs || []).map(function (r) {
         var tt = (V.mistakeTitle ? V.mistakeTitle(r) : r);
-        return '<a class="chip" href="#/mistakes/' + esc(r) + '">' + esc(tt) + '</a>';
+        return '<a class="chip" href="#/mistakes/' + esc(r) + '">' + escT(tt) + '</a>';
       }).join("") + '</div>';
     }
     if (mh) h += sec("أخطاء شائعة", 6, mh);
     if ((g.related || []).length) {
       h += sec("مصطلحات مرتبطة", 6, g.related.map(function (r) {
         var t = (window.GLOSSARY || []).filter(function (x) { return x.en === r; })[0];
-        return t ? '<a class="btn ghost small" style="margin:3px" href="#/term/' + esc(t.id) + '">' + esc(r) + '</a>' : '<span class="pill gray" style="margin:3px">' + esc(r) + '</span>';
+        return t ? '<a class="btn ghost small" style="margin:3px" href="#/term/' + esc(t.id) + '">' + escT(r) + '</a>' : '<span class="pill gray" style="margin:3px">' + escT(r) + '</span>';
       }).join(""));
     }
-    h += '<div class="tiny" style="margin-top:8px">' + (g.first_lesson ? 'أول ظهور: <a href="#/lesson/' + esc(g.first_lesson) + '">' + esc(MCE.meta(g.first_lesson).title_ar || g.first_lesson) + '</a>' : "") + '</div>';
+    h += '<div class="tiny" style="margin-top:8px">' + (g.first_lesson ? 'أول ظهور: <a href="#/lesson/' + esc(g.first_lesson) + '">' + escT(MCE.meta(g.first_lesson).title_ar || g.first_lesson) + '</a>' : "") + '</div>';
     return h;
   };
 
@@ -458,9 +459,9 @@
     if (i >= q.length) return '<div class="empty">خلصت المراجعة النهاردة (' + q.length + ' كارت) 👌</div><a class="btn block" href="#/home">الرئيسية</a>';
     var c = q[i];
     return '<div class="tiny">كارت ' + (i + 1) + ' من ' + q.length + '</div>' +
-      '<div class="row between" style="margin-top:6px"><div class="w-en" style="font-size:22px">' + esc(c.front) + '</div>' + speakBtn(c.front, "en") + '</div>' +
-      '<div id="cardBack" hidden style="margin-top:10px"><div style="font-size:18px;font-weight:700">' + esc(c.back) + '</div>' +
-      (c.pron ? '<div class="tiny">' + esc(c.pron) + '</div>' : "") + '</div>' +
+      '<div class="row between" style="margin-top:6px"><div class="w-en" style="font-size:22px">' + escT(c.front) + '</div>' + speakBtn(c.front, "en") + '</div>' +
+      '<div id="cardBack" hidden style="margin-top:10px"><div style="font-size:18px;font-weight:700">' + escT(c.back) + '</div>' +
+      (c.pron ? '<div class="tiny">' + escT(c.pron) + '</div>' : "") + '</div>' +
       '<button type="button" class="btn block" id="showBack" style="margin-top:10px">ورّيني المعنى</button>' +
       '<div id="gradeRow" class="grid3" hidden style="margin-top:10px">' +
       '<button type="button" class="btn ghost" data-grade="again">مش فاكر</button>' +
@@ -475,8 +476,8 @@
     var roles = AM.roles || {};
     var roleRows = Object.keys(roles).map(function (k) {
       var r = roles[k];
-      return '<div class="word"><div class="row between"><b>' + esc(r.ar || k) + '</b><span class="tiny ltr">' + esc(r.lang || "") + '</span></div>' +
-        '<div class="tiny">' + esc(r.note || "") + ' · سرعة ' + esc(String(r.rate || 1)) + ' · الصوت المعتمد: ' + (r.voice ? '<span class="ltr">' + esc(r.voice) + '</span>' : "لسه ما اتعينش") + '</div></div>';
+      return '<div class="word"><div class="row between"><b>' + escT(r.ar || k) + '</b><span class="tiny ltr">' + escT(r.lang || "") + '</span></div>' +
+        '<div class="tiny">' + escT(r.note || "") + ' · سرعة ' + esc(String(r.rate || 1)) + ' · الصوت المعتمد: ' + (r.voice ? '<span class="ltr">' + escT(r.voice) + '</span>' : "لسه ما اتعينش") + '</div></div>';
     }).join("");
     return '<h1>خط الصوت</h1>' +
       '<div class="card"><b>الصوت: مولّد بالذكاء الاصطناعي (Gemini TTS) — <u>مش تسجيل بشري</u>.</b>' +
@@ -505,7 +506,7 @@
         var r = st[t.id];
         var badge = r ? (r.passed ? '<span class="pill ok">نجحت · ' + Math.round(r.total * 100) + '%</span>' : '<span class="pill warn">' + Math.round(r.total * 100) + '%</span>') : '<span class="pill gray">لسه</span>';
         return '<a class="card tight" href="#/exittest/' + t.id + '" style="text-decoration:none;color:inherit;display:block">' +
-          '<div class="row between"><b>' + esc(t.cefr) + ' — ' + esc(t.title_ar) + '</b>' + badge + '</div>' +
+          '<div class="row between"><b>' + escT(t.cefr) + ' — ' + escT(t.title_ar) + '</b>' + badge + '</div>' +
           '<div class="tiny">استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي · قواعد B2 (S4 وS5) · النجاح: ٦٠٪ لكل قسم و٦٥٪ إجمالي</div></a>';
       }).join("");
       return '<h1>اختبارات الخروج</h1>' +
@@ -514,23 +515,23 @@
     }
     var T = list.filter(function (t) { return t.id === stage; })[0];
     if (!T) return '<div class="empty">الاختبار مش موجود.</div><a class="btn ghost block" href="#/exittest">كل الاختبارات</a>';
-    var h = '<h1>' + esc(T.cefr) + ' — ' + esc(T.title_ar) + '</h1>' +
+    var h = '<h1>' + escT(T.cefr) + ' — ' + escT(T.title_ar) + '</h1>' +
       '<div class="card"><b>معيار النجاح:</b> كل قسم ٦٠٪ على الأقل، والإجمالي ٦٥٪. ' +
-      '<div class="tiny">' + esc(T.note) + '</div></div>';
+      '<div class="tiny">' + escT(T.note) + '</div></div>';
     T.sections.forEach(function (sec, si) {
       var body = "";
-      if (sec.passage) body += '<div class="card" style="background:#F5F3EC"><div class="en" style="line-height:1.7">' + esc(sec.passage) + '</div></div>';
+      if (sec.passage) body += '<div class="card" style="background:#F5F3EC"><div class="en" style="line-height:1.7">' + escT(sec.passage) + '</div></div>';
       sec.items.forEach(function (it, ii) {
         var key = sec.id + ":" + ii;
         if (sec.id === "writing") {
-          body += '<div class="word"><div class="tiny">مهمة كتابة</div><div style="font-weight:700">' + esc(it.prompt) + '</div>' +
+          body += '<div class="word"><div class="tiny">مهمة كتابة</div><div style="font-weight:700">' + escT(it.prompt) + '</div>' +
             '<textarea class="search" data-exwrite="' + ii + '" rows="4" style="margin-top:8px;width:100%;font-family:inherit" placeholder="اكتب إجابتك بالإنجليزي"></textarea>' +
             '<div class="feedback" data-exwfb="' + ii + '" hidden></div></div>';
         } else if (sec.id === "speaking") {
-          body += '<div class="word"><div class="tiny">مهمة كلام</div><div style="font-weight:700">' + esc(it.prompt) + '</div>' +
+          body += '<div class="word"><div class="tiny">مهمة كلام</div><div style="font-weight:700">' + escT(it.prompt) + '</div>' +
             '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost small" data-speak="' + esc(it.prompt) + '" data-lang="en">اسمع النموذج</button></div>' +
             (it.checklist || []).map(function (c, k) {
-              return '<label class="row" style="gap:8px;margin-top:8px;align-items:flex-start"><input type="checkbox" data-excheck="' + ii + ':' + k + '" /><span class="tiny">' + esc(c) + '</span></label>';
+              return '<label class="row" style="gap:8px;margin-top:8px;align-items:flex-start"><input type="checkbox" data-excheck="' + ii + ':' + k + '" /><span class="tiny">' + escT(c) + '</span></label>';
             }).join("") + '</div>';
         } else {
           if (it.audio) body += '<div class="row" style="margin-bottom:6px"><button type="button" class="btn small" data-speak="' + esc(it.audio) + '" data-lang="en">اسمع</button><span class="tiny">صوت المتصفح</span></div>';
@@ -540,8 +541,8 @@
             }).join("") + '<div class="feedback" data-exfb="' + key + '" hidden></div></div>';
         }
       });
-      h += '<div class="card"><div class="row between"><b>' + (si + 1) + ' · ' + esc(sec.ar) + '</b><span class="tiny">' + sec.items.length + ' بند</span></div>' +
-        (sec.hint ? '<div class="tiny">' + esc(sec.hint) + '</div>' : '') + body + '</div>';
+      h += '<div class="card"><div class="row between"><b>' + (si + 1) + ' · ' + escT(sec.ar) + '</b><span class="tiny">' + sec.items.length + ' بند</span></div>' +
+        (sec.hint ? '<div class="tiny">' + escT(sec.hint) + '</div>' : '') + body + '</div>';
     });
     h += '<button type="button" class="btn block" data-exfinish="' + T.id + '">خلّص الاختبار واحسب النتيجة</button>' +
       '<div id="exResult"></div><a class="btn ghost block" style="margin-top:8px" href="#/exittest">كل الاختبارات</a>';
@@ -562,14 +563,14 @@
     MCE.C.stages.forEach(function (s) {
       var ids = MCE.writtenIds.filter(function (id) { return MCE.meta(id).stage === s.id; });
       var d = ids.filter(MCE.isDone).length, m = ids.filter(MCE.isMastered).length;
-      h += '<div class="card tight"><div class="row between"><span><b>' + esc(s.cefr) + '</b> <span class="tiny">' + esc(s.ar) + '</span></span><span class="tiny">' + d + '/' + ids.length + '</span></div>' + bar(ids.length ? d / ids.length : 0) +
+      h += '<div class="card tight"><div class="row between"><span><b>' + escT(s.cefr) + '</b> <span class="tiny">' + escT(s.ar) + '</span></span><span class="tiny">' + d + '/' + ids.length + '</span></div>' + bar(ids.length ? d / ids.length : 0) +
         '<div class="tiny">متقن: ' + m + '</div></div>';
     });
     h += '<h2>أبعاد الإتقان</h2><div class="card">';
     MCE.C.dims.forEach(function (d) {
       var vals = MCE.writtenIds.map(function (id) { var r = MCE.state.lessons[id]; return (r && r.dims[d.id]) || 0; }).filter(function (v) { return v > 0; });
       var avg = vals.length ? vals.reduce(function (a, b) { return a + b; }, 0) / vals.length : 0;
-      h += '<div style="margin:8px 0"><div class="row between"><span class="tiny">' + esc(d.ar) + '</span><span class="tiny">' + Math.round(avg * 100) + '%</span></div>' + bar(avg) + '</div>';
+      h += '<div style="margin:8px 0"><div class="row between"><span class="tiny">' + escT(d.ar) + '</span><span class="tiny">' + Math.round(avg * 100) + '%</span></div>' + bar(avg) + '</div>';
     });
     h += '</div>';
     h += '<h2>الأرقام</h2><div class="card">' +
@@ -587,7 +588,7 @@
 })();
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = window.VIEWS;
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escBdi, V = window.VIEWS;
   var speakBtn = V.speakBtn, exBlock = V.exBlock, sec = V.sec, pill = V.pill, bar = V.bar;
 
   /* ---------- المواقف ---------- */
@@ -605,14 +606,14 @@
   V.scenario = function (id) {
     var s = (window.SCENARIOS || []).filter(function (x) { return x.id === id; })[0];
     if (!s) return '<div class="empty">الموقف مش موجود.</div>';
-    var h = '<div class="lesson-head"><h1>' + esc(s.title) + '</h1><div class="tiny">' + escT(s.situation) + '</div></div>';
+    var h = '<div class="lesson-head"><h1>' + escT(s.title) + '</h1><div class="tiny">' + escT(s.situation) + '</div></div>';
     h += sec("عبارات مفتاحية", 1, (s.phrases || []).map(function (p) {
-      return '<div class="word"><div class="row between"><span class="en" style="font-weight:700">' + esc(p.en) + '</span>' + speakBtn(p.en, "en") + '</div>' +
+      return '<div class="word"><div class="row between"><span class="en" style="font-weight:700">' + escT(p.en) + '</span>' + speakBtn(p.en, "en") + '</div>' +
         '<div class="tiny">' + escT(p.pron || "") + ' — ' + escT(p.ar) + '</div>' + (p.note ? '<div class="tiny">' + escT(p.note) + '</div>' : "") + '</div>';
     }).join(""));
     h += sec("الحوار كامل", 2, (s.dialogue || []).map(function (l) {
-      return '<div class="ex"><div class="row between"><span class="tiny">' + esc(l.who) + '</span>' + speakBtn(l.en, "en") + '</div>' +
-        '<div class="e">' + esc(l.en) + '</div><div class="a">' + esc(l.ar) + '</div></div>';
+      return '<div class="ex"><div class="row between"><span class="tiny">' + escT(l.who) + '</span>' + speakBtn(l.en, "en") + '</div>' +
+        '<div class="e">' + escT(l.en) + '</div><div class="a">' + escT(l.ar) + '</div></div>';
     }).join(""));
     if ((s.practice || []).length) {
       h += sec("تدرّب: اختار الرد المناسب", 3, s.practice.map(function (p, i) {
@@ -621,7 +622,7 @@
           '<div class="feedback" data-spfb="' + i + '" hidden>' + escT(p.why || "") + '</div></div>';
       }).join(""));
     }
-    if ((s.checklist || []).length) h += sec("تشيك ليست قبل الموقف", 4, '<ul>' + s.checklist.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join("") + '</ul>');
+    if ((s.checklist || []).length) h += sec("تشيك ليست قبل الموقف", 4, '<ul>' + s.checklist.map(function (c) { return '<li>' + escT(c) + '</li>'; }).join("") + '</ul>');
     return h;
   };
 
@@ -668,11 +669,11 @@
   /* ---------- المصادر ---------- */
   V.sources = function () {
     var S = window.SOURCES || { items: [] };
-    var h = '<h1>المصادر</h1><p class="muted">' + esc(S.note || "") + '</p><div class="tiny">تاريخ الوصول: ' + esc(S.accessed || "") + '</div>';
+    var h = '<h1>المصادر</h1><p class="muted">' + escT(S.note || "") + '</p><div class="tiny">تاريخ الوصول: ' + esc(S.accessed || "") + '</div>';
     (S.items || []).forEach(function (s) {
-      h += '<div class="card"><b>' + esc(s.title) + '</b><div class="tiny">' + esc(s.org) + ' · ' + esc(s.accessed) + '</div>' +
+      h += '<div class="card"><b>' + escT(s.title) + '</b><div class="tiny">' + escT(s.org) + ' · ' + esc(s.accessed) + '</div>' +
         '<div class="tiny">استُخدم في: ' + esc(s.used) + '</div>' +
-        '<a class="link" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.url) + '</a></div>';
+        '<a class="link" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + escT(s.url) + '</a></div>';
     });
     return h;
   };
@@ -1043,6 +1044,6 @@
       return bad.length ? bad.length + " نوع مش بيفتح" : true;
     });
     return '<h1>اختبار ذاتي</h1><div class="card"><div class="row between"><b>النتيجة</b><span>' + pass + ' ناجح / ' + fail + ' فاشل</span></div>' +
-      '<div class="tiny" style="margin-top:8px;white-space:pre-wrap;direction:ltr;text-align:left">' + esc(out.join("\n")) + '</div></div>';
+      '<div class="tiny" style="margin-top:8px;white-space:pre-wrap;direction:ltr;text-align:left">' + escT(out.join("\n")) + '</div></div>';
   };
 })();

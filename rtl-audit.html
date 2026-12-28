@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="css/app.css" />
+<title>فحص اتجاه النص من الـDOM</title>
+</head>
+<body>
+<pre id="out">running</pre>
+<div id="stage" style="display:none"></div>
+<script src="js/data/glossary.js"></script>
+<script src="js/data/mistakes.js"></script>
+<script src="js/data/curriculum.js"></script>
+<script src="js/data/lessons-pre-a1.js"></script>
+<script src="js/data/lessons-a1.js"></script>
+<script src="js/data/lessons-a2.js"></script>
+<script src="js/data/lessons-b1.js"></script>
+<script src="js/data/lessons-b2.js"></script>
+<script src="js/data/scenarios.js"></script>
+<script src="js/data/audio-map.js"></script>
+<script src="js/data/exittests.js"></script>
+<script src="js/data/listening.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/core.js"></script>
+<script src="js/views.js"></script>
+<script src="js/views-mistakes.js"></script>
+<script>
+/* فحص الاتجاه من الـDOM نفسه: بترسم كل درس وكل صفحة وبتدور على أي حرف لاتيني
+   ظاهر بره <bdi dir="ltr">. المخرج JSON في #out عشان --dump-dom يقراه. */
+(function () {
+  "use strict";
+  var out = { lessons: 0, lessonViolations: [], glossary: 0, glossaryViolations: [], mistakes: 0, mistakesViolations: [], scenarios: 0, scenariosViolations: [], exitTests: 0, exitViolations: [], bdiTotal: 0, textsChecked: 0 };
+  var host = document.getElementById("stage");
+  var LAT = /[A-Za-z]/;
+
+  function scan(where, bucket) {
+    var walker = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null, false);
+    var n, bad = [];
+    while ((n = walker.nextNode())) {
+      var t = n.nodeValue || "";
+      if (!LAT.test(t)) continue;
+      out.textsChecked++;
+      var el = n.parentElement, isolated = false;
+      while (el && el !== host) {
+        if (el.tagName === "BDI" && el.getAttribute("dir") === "ltr") { isolated = true; break; }
+        try { if (window.getComputedStyle(el).direction === "ltr") { isolated = true; break; } } catch (e) {}
+        el = el.parentElement;
+      }
+      if (!isolated) bad.push((n.parentElement ? n.parentElement.outerHTML : t).replace(/\s+/g, " ").slice(0, 120));
+    }
+    if (bad.length) bucket.push({ where: where, sample: bad.slice(0, 3), count: bad.length });
+  }
+
+  function render(html) { host.innerHTML = html; }
+
+  var C = window.CURRICULUM || {}, V = window.VIEWS || {};
+  var errors = [];
+  function safe(where, fn) { try { fn(); } catch (e) { if (errors.length < 5) errors.push(where + ": " + String(e).slice(0, 100)); } }
+  (C.order || []).forEach(function (id) {
+    try { render(V.lesson(id)); out.lessons++; scan(id, out.lessonViolations); } catch (e) { out.lessonViolations.push({ where: id, error: String(e).slice(0, 80) }); }
+  });
+  (window.GLOSSARY || []).forEach(function (g) {
+    safe("term:" + g.id, function () { render(V.term(g.id)); out.glossary++; scan("term:" + g.id, out.glossaryViolations); });
+  });
+  ((window.MISTAKES || {}).types || []).forEach(function (t) {
+    try { render(V.mistakesType ? V.mistakesType(t.id) : ""); out.mistakes++; scan("mistake:" + t.id, out.mistakesViolations); } catch (e) {}
+  });
+  (window.SCENARIOS || []).forEach(function (s) {
+    try { render(V.scenario(s.id)); out.scenarios++; scan("scenario:" + s.id, out.scenariosViolations); } catch (e) {}
+  });
+  (window.EXITTESTS || []).forEach(function (t) {
+    try { render(V.exittest(t.id)); out.exitTests++; scan("exittest:" + t.id, out.exitViolations); } catch (e) {}
+  });
+  out.bdiTotal = document.querySelectorAll('#stage bdi[dir="ltr"]').length;
+  var res = {
+    lessonsRendered: out.lessons,
+    lessonsWithLatinOutsideBdi: out.lessonViolations.length,
+    lessonSample: out.lessonViolations.slice(0, 5),
+    glossaryRendered: out.glossary,
+    glossaryViolations: out.glossaryViolations.length,
+    mistakesRendered: out.mistakes,
+    mistakesViolations: out.mistakesViolations.length,
+    scenariosRendered: out.scenarios,
+    scenariosViolations: out.scenariosViolations.length,
+    exitTestsRendered: out.exitTests,
+    exitViolations: out.exitViolations.length,
+    exitSample: out.exitViolations.slice(0, 3),
+    errors: errors,
+    textsChecked: out.textsChecked,
+    bdiInLastPage: out.bdiTotal
+  };
+  document.getElementById("out").textContent = "RESULT " + JSON.stringify(res);
+})();
+</script>
+</body>
+</html>

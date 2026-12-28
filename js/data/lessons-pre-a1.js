@@ -6,9 +6,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تعرف شكل أول 6 حروف، اسم كل حرف، وصوته جوه الكلمة، وتقرأ كلمة واحدة لكل حرف.",
   "minutes": 20,
   "explain": [
-   "الإنجليزي 26 حرف. كل حرف ليه اسم (زي ما بتقوله في التليفون) وصوت (زي ما بتقوله جوه الكلمة). الاتنين مختلفين، وده أول حاجة لازم تفرّقها.",
-   "خد الحرف A: اسمه «إيه»، لكن صوته جوه الكلمة «آ» زي apple. B اسمه «بي» وصوته «ب» زي ball.",
-   "الدرس ده 6 حروف بس: A B C D E F. متحاولش تحفظ الأبجدية كلها مرة واحدة. حرف حرف، وصوت وصوت.",
+   "الإنجليزي <bdi dir=\"ltr\">26</bdi> حرف. كل حرف ليه اسم (زي ما بتقوله في التليفون) وصوت (زي ما بتقوله جوه الكلمة). الاتنين مختلفين، وده أول حاجة لازم تفرّقها.",
+   "خد الحرف <bdi dir=\"ltr\">A:</bdi> اسمه «إيه»، لكن صوته جوه الكلمة «آ» زي <bdi dir=\"ltr\">apple. B</bdi> اسمه «بي» وصوته «ب» زي <bdi dir=\"ltr\">ball.</bdi>",
+   "الدرس ده 6 حروف بس: <bdi dir=\"ltr\">A B C D E F.</bdi> متحاولش تحفظ الأبجدية كلها مرة واحدة. حرف حرف، وصوت وصوت.",
    "كل حرف هنا معاه كلمة كورة أو حياة يومية بتبدأ بيه، عشان الكلمة تفضل في دماغك بالصوت مش بالحفظ."
   ],
   "words": [
@@ -94,7 +94,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "apple",
      "ar": "تفاحة"
     },
-    "tip": "اسم الحرف إيه، لكن صوته جوه الكلمة «آ» زي apple."
+    "tip": "اسم الحرف إيه، لكن صوته جوه الكلمة «آ» زي <bdi dir=\"ltr\">apple.</bdi>"
    },
    {
     "sym": "B",
@@ -114,7 +114,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "cone",
      "ar": "مخروط تدريب"
     },
-    "tip": "C ليها صوتين: «ك» قبل a/o/u، و«س» قبل e/i (city)."
+    "tip": "<bdi dir=\"ltr\">C</bdi> ليها صوتين: «ك» قبل <bdi dir=\"ltr\">a/o/u</bdi>، و«س» قبل <bdi dir=\"ltr\">e/i (city).</bdi>"
    },
    {
     "sym": "D",
@@ -134,7 +134,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "egg",
      "ar": "بيضة"
     },
-    "tip": "زي «إ» في «إنت» بس أقصر. (وe في آخر الكلمة ساكتة غالبًا زي line — دي هتلاقيها في دروس القراءة.)"
+    "tip": "زي «إ» في «إنت» بس أقصر. (و<bdi dir=\"ltr\">e</bdi> في آخر الكلمة ساكتة غالبًا زي <bdi dir=\"ltr\">line</bdi> — دي هتلاقيها في دروس القراءة.)"
    },
    {
     "sym": "F",
@@ -177,7 +177,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول أسماء الحروف الستة بصوت عالي: A B C D E F",
+    "prompt": "قول أسماء الحروف الستة بصوت عالي: <bdi dir=\"ltr\">A B C D E F</bdi>",
     "model": "A, B, C, D, E, F"
    },
    {
@@ -195,7 +195,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه اسم الحرف A لما تسمعه؟",
+    "q": "إيه اسم الحرف <bdi dir=\"ltr\">A</bdi> لما تسمعه؟",
     "options": [
      "إيه",
      "بي",
@@ -208,12 +208,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "word",
     "type": "mcq",
-    "q": "أنهي كلمة بتبدأ بصوت حرف B؟",
+    "q": "أنهي كلمة بتبدأ بصوت حرف <bdi dir=\"ltr\">B</bdi>؟",
     "options": [
-     "apple",
-     "ball",
-     "cone",
-     "egg"
+     "<bdi dir=\"ltr\">apple</bdi>",
+     "<bdi dir=\"ltr\">ball</bdi>",
+     "<bdi dir=\"ltr\">cone</bdi>",
+     "<bdi dir=\"ltr\">egg</bdi>"
     ],
     "answer": 1,
     "why": "صوت B هو ب، وball بتبدأ بالصوت ده."
@@ -229,17 +229,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "apple"
     ],
     "answer": "This is an apple",
-    "ar": "دي تفاحة"
+    "ar": "دي تفاحة",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: B-A-L-L. إيه الكلمة؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">B-A-L-L.</bdi> إيه الكلمة؟",
     "options": [
-     "apple",
-     "cone",
-     "ball",
-     "egg"
+     "<bdi dir=\"ltr\">apple</bdi>",
+     "<bdi dir=\"ltr\">cone</bdi>",
+     "<bdi dir=\"ltr\">ball</bdi>",
+     "<bdi dir=\"ltr\">egg</bdi>"
     ],
     "answer": 2,
     "why": "التهجئة بتتقال حرف حرف: ball = B-A-L-L."
@@ -249,10 +250,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول للاعب «مخروط تدريب» — تقول إيه؟",
     "options": [
-     "apple",
-     "ball",
-     "egg",
-     "cone"
+     "<bdi dir=\"ltr\">apple</bdi>",
+     "<bdi dir=\"ltr\">ball</bdi>",
+     "<bdi dir=\"ltr\">egg</bdi>",
+     "<bdi dir=\"ltr\">cone</bdi>"
     ],
     "answer": 3,
     "why": "cone = مخروط تدريب."
@@ -270,17 +271,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "A اسمه «إيه» وصوته «آ» في apple."
    },
    {
-    "q": "كلمة cone بتبدأ بصوت أنهي حرف؟",
+    "q": "كلمة <bdi dir=\"ltr\">cone</bdi> بتبدأ بصوت أنهي حرف؟",
     "options": [
-     "F",
-     "C",
-     "A"
+     "<bdi dir=\"ltr\">F</bdi>",
+     "<bdi dir=\"ltr\">C</bdi>",
+     "<bdi dir=\"ltr\">A</bdi>"
     ],
     "answer": 1,
     "why": "cone بتبدأ بصوت /k/ اللي هو حرف C."
    },
    {
-    "q": "كلمة ball معناها إيه؟",
+    "q": "كلمة <bdi dir=\"ltr\">ball</bdi> معناها إيه؟",
     "options": [
      "مخروط",
      "تمرين",
@@ -322,8 +323,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "خلّيها أبسط من كده: حرفين بس النهاردة.",
    "bullets": [
-    "A اسمه «إيه» وصوته «آ» — apple.",
-    "B اسمه «بي» وصوته «ب» — ball."
+    "<bdi dir=\"ltr\">A</bdi> اسمه «إيه» وصوته «آ» — <bdi dir=\"ltr\">apple.</bdi>",
+    "<bdi dir=\"ltr\">B</bdi> اسمه «بي» وصوته «ب» — <bdi dir=\"ltr\">ball.</bdi>"
    ],
    "examples": [
     {
@@ -350,13 +351,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-1-L02": {
   "id": "U0-1-L02",
   "titleEn": "Letter names and sounds G–L",
-  "goal": "تكمّل الحروف من G لـ L بنفس الطريقة: الاسم، الصوت، وكلمة لكل حرف.",
+  "goal": "تكمّل الحروف من <bdi dir=\"ltr\">G</bdi> لـ <bdi dir=\"ltr\">L</bdi> بنفس الطريقة: الاسم، الصوت، وكلمة لكل حرف.",
   "minutes": 20,
   "explain": [
    "نفس طريقة الدرس اللي قبله. الحرف ليه اسم وصوت، والكلمة بتثبّت الصوت.",
-   "خد بالك من G: ليها صوتين — /dʒ/ قبل e/i (زي giant)، و/g/ قبل a/o/u (زي goal). «الجيم المصرية» = /g/، فمتسمهاش «ج». في الملعب هتسمع goal أكتر.",
-   "K ساعات بتبقى ساكتة في أول الكلمة قبل n: know بتتقال «نو» مش «كنو».",
-   "I اسمه «آي» لكن صوته جوه الكلمة «إ» زي in."
+   "خد بالك من <bdi dir=\"ltr\">G:</bdi> ليها صوتين — /<bdi dir=\"ltr\">d</bdi>ʒ/ قبل <bdi dir=\"ltr\">e/i (</bdi>زي <bdi dir=\"ltr\">giant)</bdi>، و/<bdi dir=\"ltr\">g/</bdi> قبل <bdi dir=\"ltr\">a/o/u (</bdi>زي <bdi dir=\"ltr\">goal). «</bdi>الجيم المصرية» = /<bdi dir=\"ltr\">g/</bdi>، فمتسمهاش «ج». في الملعب هتسمع <bdi dir=\"ltr\">goal</bdi> أكتر.",
+   "<bdi dir=\"ltr\">K</bdi> ساعات بتبقى ساكتة في أول الكلمة قبل <bdi dir=\"ltr\">n: know</bdi> بتتقال «نو» مش «كنو».",
+   "<bdi dir=\"ltr\">I</bdi> اسمه «آي» لكن صوته جوه الكلمة «إ» زي <bdi dir=\"ltr\">in.</bdi>"
   ],
   "words": [
    {
@@ -441,7 +442,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "goal",
      "ar": "هدف"
     },
-    "tip": "G صوتين: «ج» قبل e/i، و«ج مصرية» قبل a/o/u زي goal."
+    "tip": "<bdi dir=\"ltr\">G</bdi> صوتين: «ج» قبل <bdi dir=\"ltr\">e/i</bdi>، و«ج مصرية» قبل <bdi dir=\"ltr\">a/o/u</bdi> زي <bdi dir=\"ltr\">goal.</bdi>"
    },
    {
     "sym": "H",
@@ -461,7 +462,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "in",
      "ar": "جوه"
     },
-    "tip": "اسم الحرف «آي»، وصوته جوه الكلمة «إ» زي in."
+    "tip": "اسم الحرف «آي»، وصوته جوه الكلمة «إ» زي <bdi dir=\"ltr\">in.</bdi>"
    },
    {
     "sym": "J",
@@ -481,7 +482,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "kick",
      "ar": "يشوط/رفس"
     },
-    "tip": "K ساكتة قبل n في أول الكلمة: know = «نو»."
+    "tip": "<bdi dir=\"ltr\">K</bdi> ساكتة قبل <bdi dir=\"ltr\">n</bdi> في أول الكلمة: <bdi dir=\"ltr\">know</bdi> = «نو»."
    },
    {
     "sym": "L",
@@ -524,7 +525,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول الحروف: G H I J K L",
+    "prompt": "قول الحروف: <bdi dir=\"ltr\">G H I J K L</bdi>",
     "model": "G, H, I, J, K, L"
    },
    {
@@ -534,7 +535,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "قول كلمتين بحرف L",
+    "prompt": "قول كلمتين بحرف <bdi dir=\"ltr\">L</bdi>",
     "model": "line, lip"
    }
   ],
@@ -542,7 +543,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه اسم الحرف G لما تسمعه؟",
+    "q": "إيه اسم الحرف <bdi dir=\"ltr\">G</bdi> لما تسمعه؟",
     "options": [
      "جي",
      "إيتش",
@@ -555,12 +556,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "word",
     "type": "mcq",
-    "q": "أنهي كلمة بتبدأ بصوت حرف H؟",
+    "q": "أنهي كلمة بتبدأ بصوت حرف <bdi dir=\"ltr\">H</bdi>؟",
     "options": [
-     "goal",
-     "half",
-     "in",
-     "kick"
+     "<bdi dir=\"ltr\">goal</bdi>",
+     "<bdi dir=\"ltr\">half</bdi>",
+     "<bdi dir=\"ltr\">in</bdi>",
+     "<bdi dir=\"ltr\">kick</bdi>"
     ],
     "answer": 1,
     "why": "صوت H هو ه، وhalf بتبدأ بالصوت ده."
@@ -576,17 +577,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "goal"
     ],
     "answer": "This is a goal",
-    "ar": "دي هدف"
+    "ar": "دي هدف",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: H-A-L-F. إيه الكلمة؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">H-A-L-F.</bdi> إيه الكلمة؟",
     "options": [
-     "goal",
-     "in",
-     "half",
-     "kick"
+     "<bdi dir=\"ltr\">goal</bdi>",
+     "<bdi dir=\"ltr\">in</bdi>",
+     "<bdi dir=\"ltr\">half</bdi>",
+     "<bdi dir=\"ltr\">kick</bdi>"
     ],
     "answer": 2,
     "why": "التهجئة بتتقال حرف حرف: half = H-A-L-F."
@@ -596,10 +598,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول للاعب «جوه» — تقول إيه؟",
     "options": [
-     "goal",
-     "half",
-     "kick",
-     "in"
+     "<bdi dir=\"ltr\">goal</bdi>",
+     "<bdi dir=\"ltr\">half</bdi>",
+     "<bdi dir=\"ltr\">kick</bdi>",
+     "<bdi dir=\"ltr\">in</bdi>"
     ],
     "answer": 3,
     "why": "in = جوه."
@@ -607,17 +609,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "G في كلمة goal بتتنطق إزاي؟",
+    "q": "<bdi dir=\"ltr\">G</bdi> في كلمة <bdi dir=\"ltr\">goal</bdi> بتتنطق إزاي؟",
     "options": [
-     "/g/ زي goal",
-     "/dʒ/ زي giant",
+     "/<bdi dir=\"ltr\">g/</bdi> زي <bdi dir=\"ltr\">goal</bdi>",
+     "/<bdi dir=\"ltr\">d</bdi>ʒ/ زي <bdi dir=\"ltr\">giant</bdi>",
      "ساكتة"
     ],
     "answer": 0,
     "why": "قبل a/o/u صوت G بيبقى /g/ زي goal."
    },
    {
-    "q": "كلمة line معناها؟",
+    "q": "كلمة <bdi dir=\"ltr\">line</bdi> معناها؟",
     "options": [
      "شبكة",
      "خط",
@@ -627,7 +629,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "line = خط."
    },
    {
-    "q": "K في كلمة know؟",
+    "q": "<bdi dir=\"ltr\">K</bdi> في كلمة <bdi dir=\"ltr\">know</bdi>؟",
     "options": [
      "بتتنطق ك",
      "بتتنطق ج",
@@ -669,10 +671,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "حرفين بس دلوقتي: G و L.",
+   "intro": "حرفين بس دلوقتي: <bdi dir=\"ltr\">G</bdi> و <bdi dir=\"ltr\">L.</bdi>",
    "bullets": [
-    "G = «جي» اسمه، وصوته «ج مصرية» في goal.",
-    "L = «إل»، وصوته ل زي line."
+    "<bdi dir=\"ltr\">G</bdi> = «جي» اسمه، وصوته «ج مصرية» في <bdi dir=\"ltr\">goal.</bdi>",
+    "<bdi dir=\"ltr\">L</bdi> = «إل»، وصوته ل زي <bdi dir=\"ltr\">line.</bdi>"
    ],
    "examples": [
     {
@@ -699,13 +701,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-1-L03": {
   "id": "U0-1-L03",
   "titleEn": "Letter names and sounds M–R",
-  "goal": "تتعرف على M–R، وأهم حاجة: الفرق بين P و B اللي بيفرق في المعنى.",
+  "goal": "تتعرف على <bdi dir=\"ltr\">M</bdi>–<bdi dir=\"ltr\">R</bdi>، وأهم حاجة: الفرق بين <bdi dir=\"ltr\">P</bdi> و <bdi dir=\"ltr\">B</bdi> اللي بيفرق في المعنى.",
   "minutes": 20,
   "explain": [
-   "أهم حرف في الدرس ده هو P. كتير من المصريين بينطقوه «ب»، وده بيغيّر المعنى: pass تبقى bass، وpitch تبقى كلمة تانية خالص.",
-   "P مهموس: تقفل الشفتين وتنفخ هوا من غير صوت. B فيها صوت من الحلق.",
-   "Q بتيجي مع u تقريبًا دايمًا: qu = «كو» زي quick.",
-   "R الإنجليزية أخف من الر العربية، واللسان مش بيرتعش."
+   "أهم حرف في الدرس ده هو <bdi dir=\"ltr\">P.</bdi> كتير من المصريين بينطقوه «ب»، وده بيغيّر المعنى: <bdi dir=\"ltr\">pass</bdi> تبقى <bdi dir=\"ltr\">bass</bdi>، و<bdi dir=\"ltr\">pitch</bdi> تبقى كلمة تانية خالص.",
+   "<bdi dir=\"ltr\">P</bdi> مهموس: تقفل الشفتين وتنفخ هوا من غير صوت. <bdi dir=\"ltr\">B</bdi> فيها صوت من الحلق.",
+   "<bdi dir=\"ltr\">Q</bdi> بتيجي مع <bdi dir=\"ltr\">u</bdi> تقريبًا دايمًا: <bdi dir=\"ltr\">qu</bdi> = «كو» زي <bdi dir=\"ltr\">quick.</bdi>",
+   "<bdi dir=\"ltr\">R</bdi> الإنجليزية أخف من الر العربية، واللسان مش بيرتعش."
   ],
   "words": [
    {
@@ -810,7 +812,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "on",
      "ar": "على"
     },
-    "tip": "اسمه «أو» (/oʊ/) وصوته القصير «أو» زي on (/ɒn/)."
+    "tip": "اسمه «أو» (/<bdi dir=\"ltr\">o</bdi>ʊ/) وصوته القصير «أو» زي <bdi dir=\"ltr\">on (/</bdi>ɒ<bdi dir=\"ltr\">n/).</bdi>"
    },
    {
     "sym": "P",
@@ -820,7 +822,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "pass",
      "ar": "تمريرة"
     },
-    "tip": "مهم جدًا: P مش ب. اقفل الشفتين وانفخ هوا من غير صوت."
+    "tip": "مهم جدًا: <bdi dir=\"ltr\">P</bdi> مش ب. اقفل الشفتين وانفخ هوا من غير صوت."
    },
    {
     "sym": "Q",
@@ -830,7 +832,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "quick",
      "ar": "سريع"
     },
-    "tip": "Q بتيجي مع u تقريبًا دايمًا: qu = «كو»."
+    "tip": "<bdi dir=\"ltr\">Q</bdi> بتيجي مع <bdi dir=\"ltr\">u</bdi> تقريبًا دايمًا: <bdi dir=\"ltr\">qu</bdi> = «كو»."
    },
    {
     "sym": "R",
@@ -873,7 +875,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول الأزواج دي بصوت عالي: pass / bass — pin / bin",
+    "prompt": "قول الأزواج دي بصوت عالي: <bdi dir=\"ltr\">pass / bass</bdi> — <bdi dir=\"ltr\">pin / bin</bdi>",
     "model": "pass, bass, pin, bin"
    },
    {
@@ -883,7 +885,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "قول الحروف: M N O P Q R",
+    "prompt": "قول الحروف: <bdi dir=\"ltr\">M N O P Q R</bdi>",
     "model": "M, N, O, P, Q, R"
    }
   ],
@@ -891,7 +893,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه اسم الحرف M لما تسمعه؟",
+    "q": "إيه اسم الحرف <bdi dir=\"ltr\">M</bdi> لما تسمعه؟",
     "options": [
      "إم",
      "إن",
@@ -904,12 +906,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "word",
     "type": "mcq",
-    "q": "أنهي كلمة بتبدأ بصوت حرف N؟",
+    "q": "أنهي كلمة بتبدأ بصوت حرف <bdi dir=\"ltr\">N</bdi>؟",
     "options": [
-     "match",
-     "net",
-     "on",
-     "quick"
+     "<bdi dir=\"ltr\">match</bdi>",
+     "<bdi dir=\"ltr\">net</bdi>",
+     "<bdi dir=\"ltr\">on</bdi>",
+     "<bdi dir=\"ltr\">quick</bdi>"
     ],
     "answer": 1,
     "why": "صوت N هو ن، وnet بتبدأ بالصوت ده."
@@ -925,17 +927,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "match"
     ],
     "answer": "This is a match",
-    "ar": "دي مباراة"
+    "ar": "دي مباراة",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: N-E-T. إيه الكلمة؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">N-E-T.</bdi> إيه الكلمة؟",
     "options": [
-     "match",
-     "on",
-     "net",
-     "quick"
+     "<bdi dir=\"ltr\">match</bdi>",
+     "<bdi dir=\"ltr\">on</bdi>",
+     "<bdi dir=\"ltr\">net</bdi>",
+     "<bdi dir=\"ltr\">quick</bdi>"
     ],
     "answer": 2,
     "why": "التهجئة بتتقال حرف حرف: net = N-E-T."
@@ -945,10 +948,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول للاعب «على» — تقول إيه؟",
     "options": [
-     "match",
-     "net",
-     "quick",
-     "on"
+     "<bdi dir=\"ltr\">match</bdi>",
+     "<bdi dir=\"ltr\">net</bdi>",
+     "<bdi dir=\"ltr\">quick</bdi>",
+     "<bdi dir=\"ltr\">on</bdi>"
     ],
     "answer": 3,
     "why": "on = على."
@@ -956,17 +959,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "P مختلفة عن B إزاي؟",
+    "q": "<bdi dir=\"ltr\">P</bdi> مختلفة عن <bdi dir=\"ltr\">B</bdi> إزاي؟",
     "options": [
-     "P من غير صوت (نفخة هوا)",
-     "P فيها صوت",
+     "<bdi dir=\"ltr\">P</bdi> من غير صوت (نفخة هوا)",
+     "<bdi dir=\"ltr\">P</bdi> فيها صوت",
      "مفيش فرق"
     ],
     "answer": 0,
     "why": "P مهموس، B فيها صوت — والفرق بيغيّر معنى الكلمة."
    },
    {
-    "q": "qu بتتنطق إزاي؟",
+    "q": "<bdi dir=\"ltr\">qu</bdi> بتتنطق إزاي؟",
     "options": [
      "كو-و",
      "كو",
@@ -976,7 +979,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "quick = «كويك»."
    },
    {
-    "q": "كلمة match معناها؟",
+    "q": "كلمة <bdi dir=\"ltr\">match</bdi> معناها؟",
     "options": [
      "مرمى",
      "شبكة",
@@ -1018,10 +1021,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "الدرس ده حرف واحد مهم: P.",
+   "intro": "الدرس ده حرف واحد مهم: <bdi dir=\"ltr\">P.</bdi>",
    "bullets": [
-    "P مش ب. جرب: pass — پاس.",
-    "B فيها صوت: ball — بول."
+    "<bdi dir=\"ltr\">P</bdi> مش ب. جرب: <bdi dir=\"ltr\">pass</bdi> — پاس.",
+    "<bdi dir=\"ltr\">B</bdi> فيها صوت: <bdi dir=\"ltr\">ball</bdi> — بول."
    ],
    "examples": [
     {
@@ -1048,13 +1051,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-1-L04": {
   "id": "U0-1-L04",
   "titleEn": "Letter names and sounds S–X",
-  "goal": "تتعرف على S–X، وعلى الفرق بين V و F اللي بيغيّر معنى voice.",
+  "goal": "تتعرف على <bdi dir=\"ltr\">S</bdi>–<bdi dir=\"ltr\">X</bdi>، وعلى الفرق بين <bdi dir=\"ltr\">V</bdi> و <bdi dir=\"ltr\">F</bdi> اللي بيغيّر معنى <bdi dir=\"ltr\">voice.</bdi>",
   "minutes": 20,
   "explain": [
-   "S لوحدها «س»، ومع h بتبقى «ش» زي shoot.",
-   "V مش ف: الشفة السفلية على الأسنان العليا وصوّت من الحلق. voice = «ڤويس» مش «فويس».",
-   "X صوتها ك+س وبتيجي غالبًا في وسط الكلمة زي box.",
-   "U اسمه «يو» وصوته في up «أ»."
+   "<bdi dir=\"ltr\">S</bdi> لوحدها «س»، ومع <bdi dir=\"ltr\">h</bdi> بتبقى «ش» زي <bdi dir=\"ltr\">shoot.</bdi>",
+   "<bdi dir=\"ltr\">V</bdi> مش ف: الشفة السفلية على الأسنان العليا وصوّت من الحلق. <bdi dir=\"ltr\">voice</bdi> = «ڤويس» مش «فويس».",
+   "<bdi dir=\"ltr\">X</bdi> صوتها ك+س وبتيجي غالبًا في وسط الكلمة زي <bdi dir=\"ltr\">box.</bdi>",
+   "<bdi dir=\"ltr\">U</bdi> اسمه «يو» وصوته في <bdi dir=\"ltr\">up «</bdi>أ»."
   ],
   "words": [
    {
@@ -1139,7 +1142,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "sun",
      "ar": "شمس"
     },
-    "tip": "S صوتها «س» زي sun؛ ومع h بتبقى «ش» زي shoot."
+    "tip": "<bdi dir=\"ltr\">S</bdi> صوتها «س» زي <bdi dir=\"ltr\">sun</bdi>؛ ومع <bdi dir=\"ltr\">h</bdi> بتبقى «ش» زي <bdi dir=\"ltr\">shoot.</bdi>"
    },
    {
     "sym": "T",
@@ -1159,7 +1162,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "up",
      "ar": "فوق"
     },
-    "tip": "اسمه «يو»، وصوته في up «أ»."
+    "tip": "اسمه «يو»، وصوته في <bdi dir=\"ltr\">up «</bdi>أ»."
    },
    {
     "sym": "V",
@@ -1169,7 +1172,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "voice",
      "ar": "صوت"
     },
-    "tip": "V مش ف: الشفة على الأسنان وصوّت من الحلق (ڤ)."
+    "tip": "<bdi dir=\"ltr\">V</bdi> مش ف: الشفة على الأسنان وصوّت من الحلق (ڤ)."
    },
    {
     "sym": "W",
@@ -1189,7 +1192,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "box",
      "ar": "منطقة الجزاء"
     },
-    "tip": "صوت X = ك+س، وبيجي غالبًا في وسط الكلمة."
+    "tip": "صوت <bdi dir=\"ltr\">X</bdi> = ك+س، وبيجي غالبًا في وسط الكلمة."
    }
   ],
   "rule": null,
@@ -1222,7 +1225,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول: very — ferry — voice — face",
+    "prompt": "قول: <bdi dir=\"ltr\">very</bdi> — <bdi dir=\"ltr\">ferry</bdi> — <bdi dir=\"ltr\">voice</bdi> — <bdi dir=\"ltr\">face</bdi>",
     "model": "very, ferry, voice, face"
    },
    {
@@ -1232,7 +1235,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "قول الحروف: S T U V W X",
+    "prompt": "قول الحروف: <bdi dir=\"ltr\">S T U V W X</bdi>",
     "model": "S, T, U, V, W, X"
    }
   ],
@@ -1240,7 +1243,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه اسم الحرف S لما تسمعه؟",
+    "q": "إيه اسم الحرف <bdi dir=\"ltr\">S</bdi> لما تسمعه؟",
     "options": [
      "إس",
      "تي",
@@ -1253,12 +1256,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "word",
     "type": "mcq",
-    "q": "أنهي كلمة بتبدأ بصوت حرف T؟",
+    "q": "أنهي كلمة بتبدأ بصوت حرف <bdi dir=\"ltr\">T</bdi>؟",
     "options": [
-     "sun",
-     "team",
-     "up",
-     "warm-up"
+     "<bdi dir=\"ltr\">sun</bdi>",
+     "<bdi dir=\"ltr\">team</bdi>",
+     "<bdi dir=\"ltr\">up</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>"
     ],
     "answer": 1,
     "why": "صوت T هو ت، وteam بتبدأ بالصوت ده."
@@ -1274,17 +1277,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "This"
     ],
     "answer": "This is the sun",
-    "ar": "دي شمس"
+    "ar": "دي شمس",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: T-E-A-M. إيه الكلمة؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">T-E-A-M.</bdi> إيه الكلمة؟",
     "options": [
-     "sun",
-     "up",
-     "team",
-     "warm-up"
+     "<bdi dir=\"ltr\">sun</bdi>",
+     "<bdi dir=\"ltr\">up</bdi>",
+     "<bdi dir=\"ltr\">team</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>"
     ],
     "answer": 2,
     "why": "التهجئة بتتقال حرف حرف: team = T-E-A-M."
@@ -1294,10 +1298,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول للاعب «فوق» — تقول إيه؟",
     "options": [
-     "sun",
-     "team",
-     "warm-up",
-     "up"
+     "<bdi dir=\"ltr\">sun</bdi>",
+     "<bdi dir=\"ltr\">team</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>",
+     "<bdi dir=\"ltr\">up</bdi>"
     ],
     "answer": 3,
     "why": "up = فوق."
@@ -1305,7 +1309,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "V بتتنطق إزاي؟",
+    "q": "<bdi dir=\"ltr\">V</bdi> بتتنطق إزاي؟",
     "options": [
      "ڤ (فيها صوت)",
      "ف",
@@ -1315,7 +1319,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "V = ڤ. F هي اللي من غير صوت."
    },
    {
-    "q": "sh بتدي صوت إيه؟",
+    "q": "<bdi dir=\"ltr\">sh</bdi> بتدي صوت إيه؟",
     "options": [
      "خ",
      "ش",
@@ -1325,7 +1329,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "s + h = ش زي shoot."
    },
    {
-    "q": "كلمة team معناها؟",
+    "q": "كلمة <bdi dir=\"ltr\">team</bdi> معناها؟",
     "options": [
      "تمرين",
      "ملعب",
@@ -1367,10 +1371,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "حرفين بس: S و V.",
+   "intro": "حرفين بس: <bdi dir=\"ltr\">S</bdi> و <bdi dir=\"ltr\">V.</bdi>",
    "bullets": [
-    "S = س، وsh = ش.",
-    "V = ڤ، مش ف."
+    "<bdi dir=\"ltr\">S</bdi> = س، و<bdi dir=\"ltr\">sh</bdi> = ش.",
+    "<bdi dir=\"ltr\">V</bdi> = ڤ، مش ف."
    ],
    "examples": [
     {
@@ -1397,13 +1401,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-1-L05": {
   "id": "U0-1-L05",
   "titleEn": "Y–Z and digraphs sh, ch, th",
-  "goal": "تكمّل الحروف Y و Z، وتتعلم الحروف المركبة sh / ch / th اللي بتدي صوت واحد.",
+  "goal": "تكمّل الحروف <bdi dir=\"ltr\">Y</bdi> و <bdi dir=\"ltr\">Z</bdi>، وتتعلم الحروف المركبة <bdi dir=\"ltr\">sh / ch / th</bdi> اللي بتدي صوت واحد.",
   "minutes": 22,
   "explain": [
-   "خلصنا الحروف كلها بـ Y و Z. Y في أول الكلمة «ي» (yellow)، وفي آخرها «آي» (my).",
-   "الحروف المركبة: حرفين بيتجمعوا ويدّوا صوت واحد. sh = ش، ch = تش، th = ث/ذ.",
-   "th أهم صوت في الدرس: اللسان بين الأسنان. مش «ت» ومش «س». three = «ثري».",
-   "ph = ف (phase)، ng = صوت من الأنف في آخر الكلمة (running)."
+   "خلصنا الحروف كلها بـ <bdi dir=\"ltr\">Y</bdi> و <bdi dir=\"ltr\">Z. Y</bdi> في أول الكلمة «ي» <bdi dir=\"ltr\">(yellow)</bdi>، وفي آخرها «آي» <bdi dir=\"ltr\">(my).</bdi>",
+   "الحروف المركبة: حرفين بيتجمعوا ويدّوا صوت واحد. <bdi dir=\"ltr\">sh</bdi> = ش، <bdi dir=\"ltr\">ch</bdi> = تش، <bdi dir=\"ltr\">th</bdi> = ث/ذ.",
+   "<bdi dir=\"ltr\">th</bdi> أهم صوت في الدرس: اللسان بين الأسنان. مش «ت» ومش «س». <bdi dir=\"ltr\">three</bdi> = «ثري».",
+   "<bdi dir=\"ltr\">ph</bdi> = ف <bdi dir=\"ltr\">(phase)</bdi>، <bdi dir=\"ltr\">ng</bdi> = صوت من الأنف في آخر الكلمة <bdi dir=\"ltr\">(running).</bdi>"
   ],
   "words": [
    {
@@ -1488,7 +1492,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "yellow",
      "ar": "أصفر"
     },
-    "tip": "في أول الكلمة «ي»، وفي الآخر «آي» زي my."
+    "tip": "في أول الكلمة «ي»، وفي الآخر «آي» زي <bdi dir=\"ltr\">my.</bdi>"
    },
    {
     "sym": "Z",
@@ -1518,7 +1522,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "sun",
      "ar": "شمس"
     },
-    "tip": "S صوتها «س» زي sun؛ ومع h بتبقى «ش» زي shoot."
+    "tip": "<bdi dir=\"ltr\">S</bdi> صوتها «س» زي <bdi dir=\"ltr\">sun</bdi>؛ ومع <bdi dir=\"ltr\">h</bdi> بتبقى «ش» زي <bdi dir=\"ltr\">shoot.</bdi>"
    },
    {
     "sym": "T",
@@ -1538,7 +1542,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "cone",
      "ar": "مخروط تدريب"
     },
-    "tip": "C ليها صوتين: «ك» قبل a/o/u، و«س» قبل e/i (city)."
+    "tip": "<bdi dir=\"ltr\">C</bdi> ليها صوتين: «ك» قبل <bdi dir=\"ltr\">a/o/u</bdi>، و«س» قبل <bdi dir=\"ltr\">e/i (city).</bdi>"
    }
   ],
   "rule": null,
@@ -1571,7 +1575,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول الأصوات: sh — ch — th — ph — ng",
+    "prompt": "قول الأصوات: <bdi dir=\"ltr\">sh</bdi> — <bdi dir=\"ltr\">ch</bdi> — <bdi dir=\"ltr\">th</bdi> — <bdi dir=\"ltr\">ph</bdi> — <bdi dir=\"ltr\">ng</bdi>",
     "model": "sh, ch, th, ph, ng"
    },
    {
@@ -1581,7 +1585,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "قول: three · think · this · that",
+    "prompt": "قول: <bdi dir=\"ltr\">three</bdi> · <bdi dir=\"ltr\">think</bdi> · <bdi dir=\"ltr\">this</bdi> · <bdi dir=\"ltr\">that</bdi>",
     "model": "three, think, this, that"
    }
   ],
@@ -1589,7 +1593,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه اسم الحرف Y لما تسمعه؟",
+    "q": "إيه اسم الحرف <bdi dir=\"ltr\">Y</bdi> لما تسمعه؟",
     "options": [
      "واي",
      "زي / زد",
@@ -1602,12 +1606,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "word",
     "type": "mcq",
-    "q": "أنهي كلمة بتبدأ بصوت حرف Z؟",
+    "q": "أنهي كلمة بتبدأ بصوت حرف <bdi dir=\"ltr\">Z</bdi>؟",
     "options": [
-     "yellow",
-     "zone",
-     "warm-up",
-     "team"
+     "<bdi dir=\"ltr\">yellow</bdi>",
+     "<bdi dir=\"ltr\">zone</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>",
+     "<bdi dir=\"ltr\">team</bdi>"
     ],
     "answer": 1,
     "why": "صوت Z هو ز، وzone بتبدأ بالصوت ده."
@@ -1623,17 +1627,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "yellow"
     ],
     "answer": "This is a yellow",
-    "ar": "دي أصفر"
+    "ar": "دي أصفر",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: Z-O-N-E. إيه الكلمة؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">Z-O-N-E.</bdi> إيه الكلمة؟",
     "options": [
-     "yellow",
-     "warm-up",
-     "zone",
-     "team"
+     "<bdi dir=\"ltr\">yellow</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>",
+     "<bdi dir=\"ltr\">zone</bdi>",
+     "<bdi dir=\"ltr\">team</bdi>"
     ],
     "answer": 2,
     "why": "التهجئة بتتقال حرف حرف: zone = Z-O-N-E."
@@ -1643,10 +1648,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول للاعب «إحماء» — تقول إيه؟",
     "options": [
-     "yellow",
-     "zone",
-     "team",
-     "warm-up"
+     "<bdi dir=\"ltr\">yellow</bdi>",
+     "<bdi dir=\"ltr\">zone</bdi>",
+     "<bdi dir=\"ltr\">team</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>"
     ],
     "answer": 3,
     "why": "warm-up = إحماء."
@@ -1654,7 +1659,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "th بتتنطق إزاي؟",
+    "q": "<bdi dir=\"ltr\">th</bdi> بتتنطق إزاي؟",
     "options": [
      "اللسان بين الأسنان (ث/ذ)",
      "ت",
@@ -1664,7 +1669,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "th صوت مش موجود في العربي بالظبط — اللسان بين الأسنان."
    },
    {
-    "q": "ch بتدي صوت؟",
+    "q": "<bdi dir=\"ltr\">ch</bdi> بتدي صوت؟",
     "options": [
      "ش",
      "تش",
@@ -1674,7 +1679,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "ch = تش زي change."
    },
    {
-    "q": "Y في كلمة my بتتنطق؟",
+    "q": "<bdi dir=\"ltr\">Y</bdi> في كلمة <bdi dir=\"ltr\">my</bdi> بتتنطق؟",
     "options": [
      "ي",
      "ساكتة",
@@ -1716,10 +1721,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "صوت واحد بس مهم: th.",
+   "intro": "صوت واحد بس مهم: <bdi dir=\"ltr\">th.</bdi>",
    "bullets": [
     "حط لسانك بين سنانك وقول «ث».",
-    "three = ثري، think = ثينك."
+    "<bdi dir=\"ltr\">three</bdi> = ثري، <bdi dir=\"ltr\">think</bdi> = ثينك."
    ],
    "examples": [
     {
@@ -1749,9 +1754,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تسمع الفرق بين الحركات القصيرة الخمسة، وتنطق كلمة قصيرة صح.",
   "minutes": 20,
   "explain": [
-   "الحروف المتحركة (a e i o u) هي روح الكلمة. من غيرها الكلمة مش بتتكوّن — كل مقطع لازم فيه حركة.",
-   "كل حركة ليها صوت قصير: a = «آ» قصيرة (pass)، e = «إ» (ten)، i = «إ» قصيرة (kick)، o = «أو» قصيرة (box)، u = «أ» (run).",
-   "الفخ الكبير: إنت بتضيف حركة بين السواكن. pass مش «پاسِ» — هي «پاس» بس."
+   "الحروف المتحركة <bdi dir=\"ltr\">(a e i o u)</bdi> هي روح الكلمة. من غيرها الكلمة مش بتتكوّن — كل مقطع لازم فيه حركة.",
+   "كل حركة ليها صوت قصير: <bdi dir=\"ltr\">a</bdi> = «آ» قصيرة <bdi dir=\"ltr\">(pass)</bdi>، <bdi dir=\"ltr\">e</bdi> = «إ» <bdi dir=\"ltr\">(ten)</bdi>، <bdi dir=\"ltr\">i</bdi> = «إ» قصيرة <bdi dir=\"ltr\">(kick)</bdi>، <bdi dir=\"ltr\">o</bdi> = «أو» قصيرة <bdi dir=\"ltr\">(box)</bdi>، <bdi dir=\"ltr\">u</bdi> = «أ» <bdi dir=\"ltr\">(run).</bdi>",
+   "الفخ الكبير: إنت بتضيف حركة بين السواكن. <bdi dir=\"ltr\">pass</bdi> مش «پاسِ» — هي «پاس» بس."
   ],
   "words": [
    {
@@ -1897,7 +1902,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول الكلمات دي من غير حركة زيادة: pass · ten · kick · box · run",
+    "prompt": "قول الكلمات دي من غير حركة زيادة: <bdi dir=\"ltr\">pass</bdi> · <bdi dir=\"ltr\">ten</bdi> · <bdi dir=\"ltr\">kick</bdi> · <bdi dir=\"ltr\">box</bdi> · <bdi dir=\"ltr\">run</bdi>",
     "model": "pass, ten, kick, box, run"
    },
    {
@@ -1910,7 +1915,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه الصوت اللي بيديه الحرف a في كلمة pass؟",
+    "q": "إيه الصوت اللي بيديه الحرف <bdi dir=\"ltr\">a</bdi> في كلمة <bdi dir=\"ltr\">pass</bdi>؟",
     "options": [
      "إ قصيرة",
      "أو قصيرة",
@@ -1924,10 +1929,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «صوت «إ»» — أنهي كلمة إنجليزية؟",
     "options": [
-     "a",
-     "i",
-     "e",
-     "o"
+     "<bdi dir=\"ltr\">a</bdi>",
+     "<bdi dir=\"ltr\">i</bdi>",
+     "<bdi dir=\"ltr\">e</bdi>",
+     "<bdi dir=\"ltr\">o</bdi>"
     ],
     "answer": 2,
     "why": "صوت «إ» = e"
@@ -1943,12 +1948,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "full."
     ],
     "answer": "This bag is full.",
-    "ar": "الشنطة دي مليانة."
+    "ar": "الشنطة دي مليانة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «run» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«run»</bdi> — إيه معناها؟",
     "options": [
      "مرّر الكورة.",
      "عشر تكرارات، بسرعة.",
@@ -1963,10 +1969,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «صوت «إ قصيرة»» — أنهي جملة تقولها؟",
     "options": [
-     "kick — يشوط",
-     "pass — تمريرة",
-     "ten — عشرة",
-     "box — منطقة الجزاء"
+     "<bdi dir=\"ltr\">kick</bdi> — يشوط",
+     "<bdi dir=\"ltr\">pass</bdi> — تمريرة",
+     "<bdi dir=\"ltr\">ten</bdi> — عشرة",
+     "<bdi dir=\"ltr\">box</bdi> — منطقة الجزاء"
     ],
     "answer": 0,
     "why": "صوت «إ قصيرة» = i · kick — يشوط"
@@ -1974,21 +1980,21 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "الحركة القصيرة في كلمة pass هي؟",
+    "q": "الحركة القصيرة في كلمة <bdi dir=\"ltr\">pass</bdi> هي؟",
     "options": [
-     "a = آ قصيرة",
-     "e = إ",
-     "o = أو"
+     "<bdi dir=\"ltr\">a</bdi> = آ قصيرة",
+     "<bdi dir=\"ltr\">e</bdi> = إ",
+     "<bdi dir=\"ltr\">o</bdi> = أو"
     ],
     "answer": 0,
     "why": "pass فيها a قصيرة."
    },
    {
-    "q": "كلمة ten فيها حركة إيه؟",
+    "q": "كلمة <bdi dir=\"ltr\">ten</bdi> فيها حركة إيه؟",
     "options": [
-     "u",
-     "e = إ",
-     "a"
+     "<bdi dir=\"ltr\">u</bdi>",
+     "<bdi dir=\"ltr\">e</bdi> = إ",
+     "<bdi dir=\"ltr\">a</bdi>"
     ],
     "answer": 1,
     "why": "ten = «تين»."
@@ -2032,10 +2038,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "حركتين بس دلوقتي: a و e.",
+   "intro": "حركتين بس دلوقتي: <bdi dir=\"ltr\">a</bdi> و <bdi dir=\"ltr\">e.</bdi>",
    "bullets": [
-    "a = آ قصيرة زي pass.",
-    "e = إ زي ten."
+    "<bdi dir=\"ltr\">a</bdi> = آ قصيرة زي <bdi dir=\"ltr\">pass.</bdi>",
+    "<bdi dir=\"ltr\">e</bdi> = إ زي <bdi dir=\"ltr\">ten.</bdi>"
    ],
    "examples": [
     {
@@ -2065,8 +2071,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تنطق الأصوات الأربعة اللي مش موجودة في العربي، من غير ما تتلخبط مع أقرب صوت عربي.",
   "minutes": 22,
   "explain": [
-   "في الإنجليزي أصوات مش عندنا: P (پ)، V (ڤ)، TH (ث/ذ)، NG (ن غنّاء).",
-   "الخطر إنك تستبدلها بأقرب صوت عربي، فالكلمة تتغير: pass/bass، voice/face، three/tree.",
+   "في الإنجليزي أصوات مش عندنا: <bdi dir=\"ltr\">P (</bdi>پ)، <bdi dir=\"ltr\">V (</bdi>ڤ)، <bdi dir=\"ltr\">TH (</bdi>ث/ذ)، <bdi dir=\"ltr\">NG (</bdi>ن غنّاء).",
+   "الخطر إنك تستبدلها بأقرب صوت عربي، فالكلمة تتغير: <bdi dir=\"ltr\">pass/bass</bdi>، <bdi dir=\"ltr\">voice/face</bdi>، <bdi dir=\"ltr\">three/tree.</bdi>",
    "الحل مش حفظ، الحل مكان اللسان والشفة. كل صوت ليه حركة فم واحدة صح."
   ],
   "words": [
@@ -2128,7 +2134,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "pass / bass",
      "ar": "پاس / باس"
     },
-    "tip": "P مهموس: اقفل الشفتين وانفخ هوا من غير صوت. B فيها صوت من الحلق."
+    "tip": "<bdi dir=\"ltr\">P</bdi> مهموس: اقفل الشفتين وانفخ هوا من غير صوت. <bdi dir=\"ltr\">B</bdi> فيها صوت من الحلق."
    },
    {
     "sym": "/v/ vs /f/",
@@ -2138,7 +2144,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "en": "voice / face",
      "ar": "ڤويس / فيس"
     },
-    "tip": "V فيها صوت (ڤ): الشفة السفلية على الأسنان العليا مع اهتزاز في الحلق. F من غير صوت."
+    "tip": "<bdi dir=\"ltr\">V</bdi> فيها صوت (ڤ): الشفة السفلية على الأسنان العليا مع اهتزاز في الحلق. <bdi dir=\"ltr\">F</bdi> من غير صوت."
    },
    {
     "sym": "/θ/ /ð/",
@@ -2191,7 +2197,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول الأزواج: pass/bass · voice/face · three/tree",
+    "prompt": "قول الأزواج: <bdi dir=\"ltr\">pass/bass</bdi> · <bdi dir=\"ltr\">voice/face</bdi> · <bdi dir=\"ltr\">three/tree</bdi>",
     "model": "pass, bass, voice, face, three, tree"
    },
    {
@@ -2204,7 +2210,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «pass»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«pass»</bdi>؟",
     "options": [
      "صوت",
      "يمرر",
@@ -2219,10 +2225,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «صوت» — أنهي كلمة إنجليزية؟",
     "options": [
-     "pass",
-     "three",
-     "voice",
-     "running"
+     "<bdi dir=\"ltr\">pass</bdi>",
+     "<bdi dir=\"ltr\">three</bdi>",
+     "<bdi dir=\"ltr\">voice</bdi>",
+     "<bdi dir=\"ltr\">running</bdi>"
     ],
     "answer": 2,
     "why": "صوت = voice"
@@ -2239,12 +2245,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Very"
     ],
     "answer": "Very nice to meet you.",
-    "ar": "فرصة سعيدة جدًا."
+    "ar": "فرصة سعيدة جدًا.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «pass» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«pass»</bdi> — إيه معناها؟",
     "options": [
      "مرّر الكورة.",
      "تلاتة ضد اتنين.",
@@ -2259,10 +2266,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «تلاتة» — أنهي جملة تقولها؟",
     "options": [
-     "Three sets of ten.",
-     "Pass with your right foot.",
-     "Coach with a clear voice.",
-     "Running with the ball."
+     "<bdi dir=\"ltr\">Three sets of ten.</bdi>",
+     "<bdi dir=\"ltr\">Pass with your right foot.</bdi>",
+     "<bdi dir=\"ltr\">Coach with a clear voice.</bdi>",
+     "<bdi dir=\"ltr\">Running with the ball.</bdi>"
     ],
     "answer": 0,
     "why": "تلاتة = three · Three sets of ten."
@@ -2270,7 +2277,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "P بتتنطق إزاي؟",
+    "q": "<bdi dir=\"ltr\">P</bdi> بتتنطق إزاي؟",
     "options": [
      "پ — نفخة هوا من غير صوت",
      "ب",
@@ -2280,7 +2287,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "P مهموس."
    },
    {
-    "q": "voice بتبدأ بصوت؟",
+    "q": "<bdi dir=\"ltr\">voice</bdi> بتبدأ بصوت؟",
     "options": [
      "ب",
      "ڤ",
@@ -2290,11 +2297,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "V = ڤ."
    },
    {
-    "q": "running آخرها صوت؟",
+    "q": "<bdi dir=\"ltr\">running</bdi> آخرها صوت؟",
     "options": [
      "نج",
      "ن",
-     "ng من الأنف"
+     "<bdi dir=\"ltr\">ng</bdi> من الأنف"
     ],
     "answer": 2,
     "why": "ng صوت واحد أنفي."
@@ -2324,10 +2331,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "ابدأ بصوت واحد: P.",
+   "intro": "ابدأ بصوت واحد: <bdi dir=\"ltr\">P.</bdi>",
    "bullets": [
-    "حط إيدك قدام بقك وقول pass — لازم تحس هوا.",
-    "لو مفيش هوا، يبقى قلتها B."
+    "حط إيدك قدام بقك وقول <bdi dir=\"ltr\">pass</bdi> — لازم تحس هوا.",
+    "لو مفيش هوا، يبقى قلتها <bdi dir=\"ltr\">B.</bdi>"
    ],
    "examples": [
     {
@@ -2354,11 +2361,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-1-L08": {
   "id": "U0-1-L08",
   "titleEn": "First 20 football words",
-  "goal": "تتعلم أول 20 كلمة كورة تقدر تستخدمها في أي حصة من أول يوم.",
+  "goal": "تتعلم أول <bdi dir=\"ltr\">20</bdi> كلمة كورة تقدر تستخدمها في أي حصة من أول يوم.",
   "minutes": 25,
   "explain": [
-   "دي أول 20 كلمة كورة. مش مصطلحات معقدة — دي الكلمات اللي هتقولها كل يوم في الملعب.",
-   "اتعلمها كصورة وصوت، مش كترجمة: لما تشوف المخروط تقول cone من غير ما تترجم في دماغك.",
+   "دي أول <bdi dir=\"ltr\">20</bdi> كلمة كورة. مش مصطلحات معقدة — دي الكلمات اللي هتقولها كل يوم في الملعب.",
+   "اتعلمها كصورة وصوت، مش كترجمة: لما تشوف المخروط تقول <bdi dir=\"ltr\">cone</bdi> من غير ما تترجم في دماغك.",
    "كل كلمة هنا ليها جملة قصيرة في الملعب، قولها بصوت عالي وإنت شايف الأداة."
   ],
   "words": [
@@ -2634,7 +2641,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "عدّ على 10 كلمات من اللي اتعلمتهم وإنت شايف الأدوات",
+    "prompt": "عدّ على <bdi dir=\"ltr\">10</bdi> كلمات من اللي اتعلمتهم وإنت شايف الأدوات",
     "model": "ball, cone, goal, pitch, team, coach, player, match, pass, shoot"
    },
    {
@@ -2647,7 +2654,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «ball»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«ball»</bdi>؟",
     "options": [
      "مخروط",
      "كورة",
@@ -2662,10 +2669,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «مخروط» — أنهي كلمة إنجليزية؟",
     "options": [
-     "ball",
-     "goal",
-     "cone",
-     "pitch"
+     "<bdi dir=\"ltr\">ball</bdi>",
+     "<bdi dir=\"ltr\">goal</bdi>",
+     "<bdi dir=\"ltr\">cone</bdi>",
+     "<bdi dir=\"ltr\">pitch</bdi>"
     ],
     "answer": 2,
     "why": "مخروط = cone"
@@ -2683,12 +2690,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "the"
     ],
     "answer": "Put the cone on the line.",
-    "ar": "حط المخروط على الخط."
+    "ar": "حط المخروط على الخط.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «coach» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«coach»</bdi> — إيه معناها؟",
     "options": [
      "مرّر الكورة.",
      "دي كورة.",
@@ -2703,10 +2711,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «مرمى» — أنهي جملة تقولها؟",
     "options": [
-     "Look at the goal.",
-     "Pass the ball.",
-     "Look at the cone.",
-     "Look at the pitch."
+     "<bdi dir=\"ltr\">Look at the goal.</bdi>",
+     "<bdi dir=\"ltr\">Pass the ball.</bdi>",
+     "<bdi dir=\"ltr\">Look at the cone.</bdi>",
+     "<bdi dir=\"ltr\">Look at the pitch.</bdi>"
     ],
     "answer": 0,
     "why": "مرمى = goal · Look at the goal."
@@ -2714,7 +2722,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "cone معناها؟",
+    "q": "<bdi dir=\"ltr\">cone</bdi> معناها؟",
     "options": [
      "مخروط تدريب",
      "كورة",
@@ -2724,7 +2732,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "cone = مخروط."
    },
    {
-    "q": "whistle معناها؟",
+    "q": "<bdi dir=\"ltr\">whistle</bdi> معناها؟",
     "options": [
      "شبكة",
      "صافرة",
@@ -2734,7 +2742,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "whistle = صافرة."
    },
    {
-    "q": "bib معناها؟",
+    "q": "<bdi dir=\"ltr\">bib</bdi> معناها؟",
     "options": [
      "مرمى",
      "خط",
@@ -2786,7 +2794,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "خد 5 كلمات بس النهاردة.",
    "bullets": [
-    "ball كورة · cone مخروط · goal مرمى · coach مدرب · team فريق"
+    "<bdi dir=\"ltr\">ball</bdi> كورة · <bdi dir=\"ltr\">cone</bdi> مخروط · <bdi dir=\"ltr\">goal</bdi> مرمى · <bdi dir=\"ltr\">coach</bdi> مدرب · <bdi dir=\"ltr\">team</bdi> فريق"
    ],
    "examples": [
     {
@@ -2816,8 +2824,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تتهجى اسمك بالإنجليزي وتفهم لما حد يتهجى كلمة لك.",
   "minutes": 20,
   "explain": [
-   "لما حد يسألك How do you spell your name? بيطلب منك تقول حروف اسمك واحد واحد.",
-   "مثال: M-O-H-A-M-E-D. كل حرف باسمه مش بصوته.",
+   "لما حد يسألك <bdi dir=\"ltr\">How do you spell your name?</bdi> بيطلب منك تقول حروف اسمك واحد واحد.",
+   "مثال: <bdi dir=\"ltr\">M-O-H-A-M-E-D.</bdi> كل حرف باسمه مش بصوته.",
    "في الأكاديمية الأجنبية هتحتاج ده كتير: في التسجيل، في الإيميل، وفي التليفون."
   ],
   "words": [
@@ -2918,7 +2926,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "قول: How do you spell your name?",
+    "prompt": "قول: <bdi dir=\"ltr\">How do you spell your name?</bdi>",
     "model": "How do you spell your name?"
    }
   ],
@@ -2926,7 +2934,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «name»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«name»</bdi>؟",
     "options": [
      "يتهجى",
      "اسم",
@@ -2941,10 +2949,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «يتهجى» — أنهي كلمة إنجليزية؟",
     "options": [
-     "name",
-     "letter",
-     "spell",
-     "first name"
+     "<bdi dir=\"ltr\">name</bdi>",
+     "<bdi dir=\"ltr\">letter</bdi>",
+     "<bdi dir=\"ltr\">spell</bdi>",
+     "<bdi dir=\"ltr\">first name</bdi>"
     ],
     "answer": 2,
     "why": "يتهجى = spell"
@@ -2962,12 +2970,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "name"
     ],
     "answer": "Spell the name on the sheet.",
-    "ar": "تهجى الاسم اللي في الورقة."
+    "ar": "تهجى الاسم اللي في الورقة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «M» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«M»</bdi> — إيه معناها؟",
     "options": [
      "اكتب اسم اللاعب.",
      "بتهجى اسمك إزاي؟",
@@ -2982,10 +2991,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «حرف» — أنهي جملة تقولها؟",
     "options": [
-     "Circle the letter on the sheet.",
-     "Write the player's name.",
-     "Spell the team name.",
-     "First name and last name, please."
+     "<bdi dir=\"ltr\">Circle the letter on the sheet.</bdi>",
+     "<bdi dir=\"ltr\">Write the player's name.</bdi>",
+     "<bdi dir=\"ltr\">Spell the team name.</bdi>",
+     "<bdi dir=\"ltr\">First name and last name, please.</bdi>"
     ],
     "answer": 0,
     "why": "حرف = letter · Circle the letter on the sheet."
@@ -2993,7 +3002,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "How do you spell your name? معناها؟",
+    "q": "<bdi dir=\"ltr\">How do you spell your name?</bdi> معناها؟",
     "options": [
      "بتهجى اسمك إزاي؟",
      "اسمك إيه؟",
@@ -3013,7 +3022,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "التهجئة بأسماء الحروف."
    },
    {
-    "q": "last name معناها؟",
+    "q": "<bdi dir=\"ltr\">last name</bdi> معناها؟",
     "options": [
      "الاسم الأول",
      "اللقب في الملعب",
@@ -3053,8 +3062,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "ابدأ باسمك الأول بس.",
    "bullets": [
-    "M-O-H-A-M-E-D = محمد.",
-    "كل حرف باسمه: M = إم، O = أو."
+    "<bdi dir=\"ltr\">M-O-H-A-M-E-D</bdi> = محمد.",
+    "كل حرف باسمه: <bdi dir=\"ltr\">M</bdi> = إم، <bdi dir=\"ltr\">O</bdi> = أو."
    ],
    "examples": [
     {
@@ -3080,7 +3089,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تراجع كل حروف الوحدة وأصواتها وتتأكد إنك بتقرأ كلمة قصيرة من غير مساعدة.",
   "minutes": 20,
   "explain": [
-   "الدرس ده مراجعة مش درس جديد. الهدف: تتأكد إن الحروف الـ26 وأصواتها واقفين.",
+   "الدرس ده مراجعة مش درس جديد. الهدف: تتأكد إن الحروف الـ<bdi dir=\"ltr\">26</bdi> وأصواتها واقفين.",
    "لو حرف مش ثابت، ارجع لدرسه. مفيش مشكلة تكرر — التكرار هو اللي بيثبّت.",
    "اختبار الأصوات هنا بيقيس حاجتين: تعرف اسم الحرف، وتعرف صوته في كلمة."
   ],
@@ -3182,7 +3191,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "قول الأبجدية من A لـ M",
+    "prompt": "قول الأبجدية من <bdi dir=\"ltr\">A</bdi> لـ <bdi dir=\"ltr\">M</bdi>",
     "model": "A B C D E F G H I J K L M"
    }
   ],
@@ -3190,7 +3199,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «alphabet»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«alphabet»</bdi>؟",
     "options": [
      "صوت",
      "الأبجدية",
@@ -3205,10 +3214,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «صوت» — أنهي كلمة إنجليزية؟",
     "options": [
-     "alphabet",
-     "read",
-     "sound",
-     "write"
+     "<bdi dir=\"ltr\">alphabet</bdi>",
+     "<bdi dir=\"ltr\">read</bdi>",
+     "<bdi dir=\"ltr\">sound</bdi>",
+     "<bdi dir=\"ltr\">write</bdi>"
     ],
     "answer": 2,
     "why": "صوت = sound"
@@ -3224,12 +3233,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "the"
     ],
     "answer": "Read the team list.",
-    "ar": "اقرأ قائمة الفريق."
+    "ar": "اقرأ قائمة الفريق.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «A B C» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«A B C»</bdi> — إيه معناها؟",
     "options": [
      "اكتب النتيجة.",
      "أقدر أقرأ الكلمة دي.",
@@ -3244,10 +3254,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «يقرأ» — أنهي جملة تقولها؟",
     "options": [
-     "Read the name on the list.",
-     "Say the alphabet slowly.",
-     "Listen to the sound.",
-     "Write the score."
+     "<bdi dir=\"ltr\">Read the name on the list.</bdi>",
+     "<bdi dir=\"ltr\">Say the alphabet slowly.</bdi>",
+     "<bdi dir=\"ltr\">Listen to the sound.</bdi>",
+     "<bdi dir=\"ltr\">Write the score.</bdi>"
     ],
     "answer": 0,
     "why": "يقرأ = read · Read the name on the list."
@@ -3257,9 +3267,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "كام حرف في الإنجليزي؟",
     "options": [
-     "26",
-     "28",
-     "24"
+     "<bdi dir=\"ltr\">26</bdi>",
+     "<bdi dir=\"ltr\">28</bdi>",
+     "<bdi dir=\"ltr\">24</bdi>"
     ],
     "answer": 0,
     "why": "الأبجدية الإنجليزية 26 حرف."
@@ -3275,11 +3285,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "A اسمه «إيه» وصوته «آ»."
    },
    {
-    "q": "الحركة القصيرة في run؟",
+    "q": "الحركة القصيرة في <bdi dir=\"ltr\">run</bdi>؟",
     "options": [
-     "a",
-     "o",
-     "u = أ"
+     "<bdi dir=\"ltr\">a</bdi>",
+     "<bdi dir=\"ltr\">o</bdi>",
+     "<bdi dir=\"ltr\">u</bdi> = أ"
     ],
     "answer": 2,
     "why": "run = رَن."
@@ -3323,7 +3333,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "مراجعة بسيطة: 5 حروف بس.",
    "bullets": [
-    "A إيه · B بي · C سي · D دي · E إي"
+    "<bdi dir=\"ltr\">A</bdi> إيه · <bdi dir=\"ltr\">B</bdi> بي · <bdi dir=\"ltr\">C</bdi> سي · <bdi dir=\"ltr\">D</bdi> دي · <bdi dir=\"ltr\">E</bdi> إي"
    ],
    "examples": [
     {
@@ -3345,8 +3355,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تفرّق بين الحرف الكبير والصغير، وتكتب اسمك بالشكل الصحيح.",
   "minutes": 20,
   "explain": [
-   "كل حرف ليه شكلين: كبير (A) وصغير (a). الكبير بيبدأ الجملة والأسماء، والصغير في وسط الكلام.",
-   "اسمك في الأكاديمية بيتكتب بحرف كبير في الأول: Mohamed، مش mohamed.",
+   "كل حرف ليه شكلين: كبير <bdi dir=\"ltr\">(A)</bdi> وصغير <bdi dir=\"ltr\">(a).</bdi> الكبير بيبدأ الجملة والأسماء، والصغير في وسط الكلام.",
+   "اسمك في الأكاديمية بيتكتب بحرف كبير في الأول: <bdi dir=\"ltr\">Mohamed</bdi>، مش <bdi dir=\"ltr\">mohamed.</bdi>",
    "مش مهم تحفظ الشكلين مرة واحدة؛ المهم تعرف إنهم نفس الحرف بنفس الصوت."
   ],
   "words": [
@@ -3456,7 +3466,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «capital letter»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«capital letter»</bdi>؟",
     "options": [
      "حرف صغير",
      "حرف كبير",
@@ -3471,10 +3481,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «حرف صغير» — أنهي كلمة إنجليزية؟",
     "options": [
-     "capital letter",
-     "sign",
-     "small letter",
-     "write"
+     "<bdi dir=\"ltr\">capital letter</bdi>",
+     "<bdi dir=\"ltr\">sign</bdi>",
+     "<bdi dir=\"ltr\">small letter</bdi>",
+     "<bdi dir=\"ltr\">write</bdi>"
     ],
     "answer": 2,
     "why": "حرف صغير = small letter"
@@ -3492,12 +3502,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "sheet."
     ],
     "answer": "Write the name on the sheet.",
-    "ar": "اكتب الاسم على الورقة."
+    "ar": "اكتب الاسم على الورقة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Ali» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Ali»</bdi> — إيه معناها؟",
     "options": [
      "وقّع ورقة الحضور.",
      "وقّع هنا لو سمحت.",
@@ -3512,10 +3523,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «يوقّع» — أنهي جملة تقولها؟",
     "options": [
-     "Sign the attendance sheet.",
-     "Write the name with a capital letter.",
-     "The email is in small letters.",
-     "Write the player's name."
+     "<bdi dir=\"ltr\">Sign the attendance sheet.</bdi>",
+     "<bdi dir=\"ltr\">Write the name with a capital letter.</bdi>",
+     "<bdi dir=\"ltr\">The email is in small letters.</bdi>",
+     "<bdi dir=\"ltr\">Write the player's name.</bdi>"
     ],
     "answer": 0,
     "why": "يوقّع = sign · Sign the attendance sheet."
@@ -3533,7 +3544,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "الأسماء بتبدأ بحرف كبير."
    },
    {
-    "q": "A و a نفس الحرف؟",
+    "q": "<bdi dir=\"ltr\">A</bdi> و <bdi dir=\"ltr\">a</bdi> نفس الحرف؟",
     "options": [
      "في الإنجليزي بس",
      "أيوه، كبير وصغير",
@@ -3543,7 +3554,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "نفس الحرف بشكلين."
    },
    {
-    "q": "sign معناها؟",
+    "q": "<bdi dir=\"ltr\">sign</bdi> معناها؟",
     "options": [
      "يكتب",
      "يقرأ",
@@ -3579,7 +3590,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "حاجة واحدة بس: الاسم بحرف كبير.",
    "bullets": [
-    "Mohamed صح · mohamed غلط في أول الجملة."
+    "<bdi dir=\"ltr\">Mohamed</bdi> صح · <bdi dir=\"ltr\">mohamed</bdi> غلط في أول الجملة."
    ],
    "examples": [
     {
@@ -3601,7 +3612,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تنطق آخر صوت في الكلمة بوضوح، وتوصل الكلمات من غير ما تقطع الكلام.",
   "minutes": 20,
   "explain": [
-   "المصريين ساعات بيسيبوا آخر صوت في الكلمة: balls تبقى «بول». لازم تسمّع الـ s.",
+   "المصريين ساعات بيسيبوا آخر صوت في الكلمة: <bdi dir=\"ltr\">balls</bdi> تبقى «بول». لازم تسمّع الـ <bdi dir=\"ltr\">s.</bdi>",
    "الوصل معناه إنك متقفش بعد كل كلمة. الجملة بتبقى كتلة واحدة: «پاس ذَ بول» مش «پاس … بول».",
    "ده اللي بيخلي الإنجليزي بتاعك يبان طبيعي مش مقطّع."
   ],
@@ -3686,12 +3697,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول: balls · cones · passes · runs — وسمّع آخر صوت",
+    "prompt": "قول: <bdi dir=\"ltr\">balls</bdi> · <bdi dir=\"ltr\">cones</bdi> · <bdi dir=\"ltr\">passes</bdi> · <bdi dir=\"ltr\">runs</bdi> — وسمّع آخر صوت",
     "model": "balls, cones, passes, runs"
    },
    {
     "type": "write",
-    "prompt": "اكتب جمع «ball»",
+    "prompt": "اكتب جمع <bdi dir=\"ltr\">«ball»</bdi>",
     "model": "balls"
    }
   ],
@@ -3699,7 +3710,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «balls»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«balls»</bdi>؟",
     "options": [
      "مخاريط",
      "كور",
@@ -3714,10 +3725,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «مخاريط» — أنهي كلمة إنجليزية؟",
     "options": [
-     "balls",
-     "pass it",
-     "cones",
-     "pick up"
+     "<bdi dir=\"ltr\">balls</bdi>",
+     "<bdi dir=\"ltr\">pass it</bdi>",
+     "<bdi dir=\"ltr\">cones</bdi>",
+     "<bdi dir=\"ltr\">pick up</bdi>"
     ],
     "answer": 2,
     "why": "مخاريط = cones"
@@ -3733,12 +3744,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "it"
     ],
     "answer": "Pass it to me.",
-    "ar": "مرّرها لي."
+    "ar": "مرّرها لي.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «balls» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«balls»</bdi> — إيه معناها؟",
     "options": [
      "لمّ الكور.",
      "تذكرتين لو سمحت.",
@@ -3753,10 +3765,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «مرّرها» — أنهي جملة تقولها؟",
     "options": [
-     "Pass it first time.",
-     "Collect the balls.",
-     "Put the cones here.",
-     "Pick up the cones."
+     "<bdi dir=\"ltr\">Pass it first time.</bdi>",
+     "<bdi dir=\"ltr\">Collect the balls.</bdi>",
+     "<bdi dir=\"ltr\">Put the cones here.</bdi>",
+     "<bdi dir=\"ltr\">Pick up the cones.</bdi>"
     ],
     "answer": 0,
     "why": "مرّرها = pass it · Pass it first time."
@@ -3764,7 +3776,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "آخر صوت في balls هو؟",
+    "q": "آخر صوت في <bdi dir=\"ltr\">balls</bdi> هو؟",
     "options": [
      "ز",
      "س",
@@ -3784,7 +3796,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "الجملة كتلة واحدة."
    },
    {
-    "q": "pick up معناها؟",
+    "q": "<bdi dir=\"ltr\">pick up</bdi> معناها؟",
     "options": [
      "ارمي",
      "اجري",
@@ -3818,10 +3830,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "صوت واحد: -s.",
+   "intro": "صوت واحد: -<bdi dir=\"ltr\">s.</bdi>",
    "bullets": [
-    "ball ← balls (بولز).",
-    "cone ← cones (كونز)."
+    "<bdi dir=\"ltr\">ball</bdi> ← <bdi dir=\"ltr\">balls (</bdi>بولز).",
+    "<bdi dir=\"ltr\">cone</bdi> ← <bdi dir=\"ltr\">cones (</bdi>كونز)."
    ],
    "examples": [
     {
@@ -3843,7 +3855,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تقسّم الكلمة لمقاطع وتحط النبرة على المقطع الصح.",
   "minutes": 20,
   "explain": [
-   "الكلمة الطويلة بتتقسّم مقاطع: coach (مقطع واحد)، train-ing (اتنين)، session (اتنين: ses-sion).",
+   "الكلمة الطويلة بتتقسّم مقاطع: <bdi dir=\"ltr\">coach (</bdi>مقطع واحد)، <bdi dir=\"ltr\">train-ing (</bdi>اتنين)، <bdi dir=\"ltr\">session (</bdi>اتنين: <bdi dir=\"ltr\">ses-sion).</bdi>",
    "في كل كلمة مقطع واحد بنقوله أقوى وأعلى — ده النبرة. غلطها بيخلي الكلمة مش مفهومة.",
    "قاعدة سهلة للبداية: الكلمات القصيرة نبرتها على المقطع الأول."
   ],
@@ -3928,7 +3940,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول الكلمات وحط النبرة على المقطع الأول: COACH · TRAINER · SESSION",
+    "prompt": "قول الكلمات وحط النبرة على المقطع الأول: <bdi dir=\"ltr\">COACH</bdi> · <bdi dir=\"ltr\">TRAINER</bdi> · <bdi dir=\"ltr\">SESSION</bdi>",
     "model": "COACH, TRAINER, SESSION"
    },
    {
@@ -3941,7 +3953,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «coach»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«coach»</bdi>؟",
     "options": [
      "تدريب",
      "مدرب",
@@ -3956,10 +3968,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «تدريب» — أنهي كلمة إنجليزية؟",
     "options": [
-     "coach",
-     "session",
-     "training",
-     "player"
+     "<bdi dir=\"ltr\">coach</bdi>",
+     "<bdi dir=\"ltr\">session</bdi>",
+     "<bdi dir=\"ltr\">training</bdi>",
+     "<bdi dir=\"ltr\">player</bdi>"
     ],
     "answer": 2,
     "why": "تدريب = training"
@@ -3975,12 +3987,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "six."
     ],
     "answer": "Training is at six.",
-    "ar": "التدريب الساعة ستة."
+    "ar": "التدريب الساعة ستة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «COACH» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«COACH»</bdi> — إيه معناها؟",
     "options": [
      "خطّط الحصة.",
      "الحصة الساعة ستة.",
@@ -3995,10 +4008,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «حصة تدريب» — أنهي جملة تقولها؟",
     "options": [
-     "Plan the session.",
-     "The coach is here.",
-     "Training is at six.",
-     "Each player has a ball."
+     "<bdi dir=\"ltr\">Plan the session.</bdi>",
+     "<bdi dir=\"ltr\">The coach is here.</bdi>",
+     "<bdi dir=\"ltr\">Training is at six.</bdi>",
+     "<bdi dir=\"ltr\">Each player has a ball.</bdi>"
     ],
     "answer": 0,
     "why": "حصة تدريب = session · Plan the session."
@@ -4008,15 +4021,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الكلمة اللي ليها مقطع واحد؟",
     "options": [
-     "coach",
-     "training",
-     "session"
+     "<bdi dir=\"ltr\">coach</bdi>",
+     "<bdi dir=\"ltr\">training</bdi>",
+     "<bdi dir=\"ltr\">session</bdi>"
     ],
     "answer": 0,
     "why": "coach مقطع واحد."
    },
    {
-    "q": "النبرة في session على؟",
+    "q": "النبرة في <bdi dir=\"ltr\">session</bdi> على؟",
     "options": [
      "مفيش نبرة",
      "المقطع الأول",
@@ -4026,7 +4039,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "SES-sion."
    },
    {
-    "q": "training فيها كام مقطع؟",
+    "q": "<bdi dir=\"ltr\">training</bdi> فيها كام مقطع؟",
     "options": [
      "1",
      "3",
@@ -4060,9 +4073,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "خد كلمة واحدة: coach.",
+   "intro": "خد كلمة واحدة: <bdi dir=\"ltr\">coach.</bdi>",
    "bullets": [
-    "مقطع واحد، نبرة على الأول: COACH."
+    "مقطع واحد، نبرة على الأول: <bdi dir=\"ltr\">COACH.</bdi>"
    ],
    "examples": [
     {
@@ -4084,8 +4097,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تفهم نظام كتابة النطق بالحروف العربية اللي التطبيق بيستخدمه، وتعرف إنه مساعدة مش بديل.",
   "minutes": 15,
   "explain": [
-   "في التطبيق كل كلمة إنجليزية جانبها نطق بالحروف العربية: pass = «پاس»، coach = «كوتش».",
-   "الكتابة دي مساعدة تقريبية بس. العربي مش فيه أصوات زي p و v، فبنكتبها «پ» و«ڤ».",
+   "في التطبيق كل كلمة إنجليزية جانبها نطق بالحروف العربية: <bdi dir=\"ltr\">pass</bdi> = «پاس»، <bdi dir=\"ltr\">coach</bdi> = «كوتش».",
+   "الكتابة دي مساعدة تقريبية بس. العربي مش فيه أصوات زي <bdi dir=\"ltr\">p</bdi> و <bdi dir=\"ltr\">v</bdi>، فبنكتبها «پ» و«ڤ».",
    "القاعدة الذهبية: اسمع صوت المتصفح الأول، وبعدين اقرأ النطق العربي كتذكير — مش العكس."
   ],
   "words": [
@@ -4169,7 +4182,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "اسمع الكلمة من التطبيق وكررها 3 مرات: pass",
+    "prompt": "اسمع الكلمة من التطبيق وكررها 3 مرات: <bdi dir=\"ltr\">pass</bdi>",
     "model": "pass"
    },
    {
@@ -4182,7 +4195,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «pronunciation»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«pronunciation»</bdi>؟",
     "options": [
      "يسمع",
      "النطق",
@@ -4197,10 +4210,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «يسمع» — أنهي كلمة إنجليزية؟",
     "options": [
-     "pronunciation",
-     "repeat",
-     "listen",
-     "sound"
+     "<bdi dir=\"ltr\">pronunciation</bdi>",
+     "<bdi dir=\"ltr\">repeat</bdi>",
+     "<bdi dir=\"ltr\">listen</bdi>",
+     "<bdi dir=\"ltr\">sound</bdi>"
     ],
     "answer": 2,
     "why": "يسمع = listen"
@@ -4216,12 +4229,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Listen"
     ],
     "answer": "Listen to the command.",
-    "ar": "اسمع الأمر."
+    "ar": "اسمع الأمر.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «voice = ڤويس» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«voice</bdi> = ڤويس» — إيه معناها؟",
     "options": [
      "كرر الأمر.",
      "كرر ورايا.",
@@ -4236,10 +4250,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «يكرر» — أنهي جملة تقولها؟",
     "options": [
-     "Repeat the command.",
-     "Listen to the pronunciation.",
-     "Listen to the whistle.",
-     "Listen to the sound."
+     "<bdi dir=\"ltr\">Repeat the command.</bdi>",
+     "<bdi dir=\"ltr\">Listen to the pronunciation.</bdi>",
+     "<bdi dir=\"ltr\">Listen to the whistle.</bdi>",
+     "<bdi dir=\"ltr\">Listen to the sound.</bdi>"
     ],
     "answer": 0,
     "why": "يكرر = repeat · Repeat the command."
@@ -4259,15 +4273,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«پ» بتعني صوت؟",
     "options": [
-     "F",
-     "P",
-     "B"
+     "<bdi dir=\"ltr\">F</bdi>",
+     "<bdi dir=\"ltr\">P</bdi>",
+     "<bdi dir=\"ltr\">B</bdi>"
     ],
     "answer": 1,
     "why": "پ = P."
    },
    {
-    "q": "repeat معناها؟",
+    "q": "<bdi dir=\"ltr\">repeat</bdi> معناها؟",
     "options": [
      "يسمع",
      "يقول",
@@ -4323,11 +4337,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-2-L05": {
   "id": "U0-2-L05",
   "titleEn": "First 10 short sentences: I am a coach",
-  "goal": "تقول 10 جمل قصيرة عن نفسك وعن شغلك، وكلها جمل كاملة.",
+  "goal": "تقول <bdi dir=\"ltr\">10</bdi> جمل قصيرة عن نفسك وعن شغلك، وكلها جمل كاملة.",
   "minutes": 22,
   "explain": [
-   "أول جملة في الإنجليزي بتبدأ بـ I am: I am a coach = أنا مدرب.",
-   "لاحظ الـ a قبل الوظيفة: I am a coach، مش I am coach.",
+   "أول جملة في الإنجليزي بتبدأ بـ <bdi dir=\"ltr\">I am: I am a coach</bdi> = أنا مدرب.",
+   "لاحظ الـ <bdi dir=\"ltr\">a</bdi> قبل الوظيفة: <bdi dir=\"ltr\">I am a coach</bdi>، مش <bdi dir=\"ltr\">I am coach.</bdi>",
    "الجمل دي هتقولها كل يوم: في التعريف بنفسك، في التسجيل، وفي أول حصة."
   ],
   "words": [
@@ -4394,8 +4408,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "sounds": [],
   "rule": {
-   "title": "I am + اسم",
-   "body": "I am بتيجي قبل الاسم أو الصفة. وقبل الوظيفة بتحتاج a: I am a coach.",
+   "title": "<bdi dir=\"ltr\">I am +</bdi> اسم",
+   "body": "<bdi dir=\"ltr\">I am</bdi> بتيجي قبل الاسم أو الصفة. وقبل الوظيفة بتحتاج <bdi dir=\"ltr\">a: I am a coach.</bdi>",
    "examples": [
     {
      "e": "I am a coach.",
@@ -4449,7 +4463,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «I am»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«I am»</bdi>؟",
     "options": [
      "مدرب",
      "أنا",
@@ -4464,10 +4478,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «مدرب» — أنهي كلمة إنجليزية؟",
     "options": [
-     "I am",
-     "from",
-     "a coach",
-     "here"
+     "<bdi dir=\"ltr\">I am</bdi>",
+     "<bdi dir=\"ltr\">from</bdi>",
+     "<bdi dir=\"ltr\">a coach</bdi>",
+     "<bdi dir=\"ltr\">here</bdi>"
     ],
     "answer": 2,
     "why": "مدرب = a coach"
@@ -4484,12 +4498,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "coach"
     ],
     "answer": "I am the coach here.",
-    "ar": "أنا المدرب هنا."
+    "ar": "أنا المدرب هنا.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I am a coach.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«I am a coach.»</bdi> — إيه معناها؟",
     "options": [
      "الكور هنا.",
      "أنا من مصر.",
@@ -4504,10 +4519,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «من» — أنهي جملة تقولها؟",
     "options": [
-     "The player is from Cairo.",
-     "I am the coach here.",
-     "We need a coach.",
-     "The balls are here."
+     "<bdi dir=\"ltr\">The player is from Cairo.</bdi>",
+     "<bdi dir=\"ltr\">I am the coach here.</bdi>",
+     "<bdi dir=\"ltr\">We need a coach.</bdi>",
+     "<bdi dir=\"ltr\">The balls are here.</bdi>"
     ],
     "answer": 0,
     "why": "من = from · The player is from Cairo."
@@ -4517,9 +4532,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "إزاي تقول «أنا مدرب»؟",
     "options": [
-     "I am a coach.",
-     "I am coach.",
-     "I coach am."
+     "<bdi dir=\"ltr\">I am a coach.</bdi>",
+     "<bdi dir=\"ltr\">I am coach.</bdi>",
+     "<bdi dir=\"ltr\">I coach am.</bdi>"
     ],
     "answer": 0,
     "why": "لازم a قبل الوظيفة."
@@ -4527,15 +4542,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«أنا من مصر» =؟",
     "options": [
-     "I am Egypt.",
-     "I am from Egypt.",
-     "I from Egypt."
+     "<bdi dir=\"ltr\">I am Egypt.</bdi>",
+     "<bdi dir=\"ltr\">I am from Egypt.</bdi>",
+     "<bdi dir=\"ltr\">I from Egypt.</bdi>"
     ],
     "answer": 1,
     "why": "from = من."
    },
    {
-    "q": "new معناها؟",
+    "q": "<bdi dir=\"ltr\">new</bdi> معناها؟",
     "options": [
      "قديم",
      "كبير",
@@ -4573,11 +4588,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملة واحدة بس: I am a coach.",
+   "intro": "جملة واحدة بس: <bdi dir=\"ltr\">I am a coach.</bdi>",
    "bullets": [
-    "I = أنا",
-    "am = أكون",
-    "a coach = مدرب"
+    "<bdi dir=\"ltr\">I</bdi> = أنا",
+    "<bdi dir=\"ltr\">am</bdi> = أكون",
+    "<bdi dir=\"ltr\">a coach</bdi> = مدرب"
    ],
    "examples": [
     {
@@ -4596,12 +4611,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-2-L06": {
   "id": "U0-2-L06",
   "titleEn": "Numbers 0–20 and counting in drills",
-  "goal": "تعدّ من صفر لـ20 بالإنجليزي وتستخدم الأرقام في تمرين حقيقي.",
+  "goal": "تعدّ من صفر لـ<bdi dir=\"ltr\">20</bdi> بالإنجليزي وتستخدم الأرقام في تمرين حقيقي.",
   "minutes": 22,
   "explain": [
-   "الأرقام من 0 لـ12 لازم تتحفظ حفظ: zero, one, two … twelve. من 13 لـ19 بتبقى -teen، و20 = twenty.",
-   "في التمرين مش هتعد لـ20 بس — هتقول: ten reps، two laps، three sets.",
-   "خد بالك من thirteen (13) — النبرة على الآخر (thir-TEEN). والـ30 (thirty) نبرتها على الأول (THIR-ty)، وهتيجي في درس الأرقام 20–100."
+   "الأرقام من 0 لـ<bdi dir=\"ltr\">12</bdi> لازم تتحفظ حفظ: <bdi dir=\"ltr\">zero, one, two … twelve.</bdi> من <bdi dir=\"ltr\">13</bdi> لـ<bdi dir=\"ltr\">19</bdi> بتبقى -<bdi dir=\"ltr\">teen</bdi>، و<bdi dir=\"ltr\">20</bdi> = <bdi dir=\"ltr\">twenty.</bdi>",
+   "في التمرين مش هتعد لـ<bdi dir=\"ltr\">20</bdi> بس — هتقول: <bdi dir=\"ltr\">ten reps</bdi>، <bdi dir=\"ltr\">two laps</bdi>، <bdi dir=\"ltr\">three sets.</bdi>",
+   "خد بالك من <bdi dir=\"ltr\">thirteen (13)</bdi> — النبرة على الآخر <bdi dir=\"ltr\">(thir-TEEN).</bdi> والـ<bdi dir=\"ltr\">30 (thirty)</bdi> نبرتها على الأول <bdi dir=\"ltr\">(THIR-ty)</bdi>، وهتيجي في درس الأرقام <bdi dir=\"ltr\">20</bdi>–<bdi dir=\"ltr\">100.</bdi>"
   ],
   "words": [
    {
@@ -4867,12 +4882,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "عدّ من 0 لـ20 بصوت عالي",
+    "prompt": "عدّ من 0 لـ<bdi dir=\"ltr\">20</bdi> بصوت عالي",
     "model": "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty"
    },
    {
     "type": "write",
-    "prompt": "اكتب رقم 15 بالحروف",
+    "prompt": "اكتب رقم <bdi dir=\"ltr\">15</bdi> بالحروف",
     "model": "fifteen"
    }
   ],
@@ -4880,7 +4895,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «zero»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«zero»</bdi>؟",
     "options": [
      "واحد",
      "صفر",
@@ -4895,10 +4910,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «واحد» — أنهي كلمة إنجليزية؟",
     "options": [
-     "zero",
-     "two",
-     "one",
-     "three"
+     "<bdi dir=\"ltr\">zero</bdi>",
+     "<bdi dir=\"ltr\">two</bdi>",
+     "<bdi dir=\"ltr\">one</bdi>",
+     "<bdi dir=\"ltr\">three</bdi>"
     ],
     "answer": 2,
     "why": "واحد = one"
@@ -4914,12 +4929,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "I"
     ],
     "answer": "I have three kids.",
-    "ar": "عندي تلات عيال."
+    "ar": "عندي تلات عيال.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «three» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«three»</bdi> — إيه معناها؟",
     "options": [
      "عشر تكرارات.",
      "لفتين لو سمحت.",
@@ -4934,10 +4950,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «اتنين» — أنهي جملة تقولها؟",
     "options": [
-     "Do two reps.",
-     "Do zero reps.",
-     "Do one reps.",
-     "Do three reps."
+     "<bdi dir=\"ltr\">Do two reps.</bdi>",
+     "<bdi dir=\"ltr\">Do zero reps.</bdi>",
+     "<bdi dir=\"ltr\">Do one reps.</bdi>",
+     "<bdi dir=\"ltr\">Do three reps.</bdi>"
     ],
     "answer": 0,
     "why": "اتنين = two · Do two reps."
@@ -4945,17 +4961,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "15 بالحروف؟",
+    "q": "<bdi dir=\"ltr\">15</bdi> بالحروف؟",
     "options": [
-     "fifteen",
-     "fifty",
-     "five-ten"
+     "<bdi dir=\"ltr\">fifteen</bdi>",
+     "<bdi dir=\"ltr\">fifty</bdi>",
+     "<bdi dir=\"ltr\">five-ten</bdi>"
     ],
     "answer": 0,
     "why": "15 = fifteen، و50 = fifty."
    },
    {
-    "q": "two laps معناها؟",
+    "q": "<bdi dir=\"ltr\">two laps</bdi> معناها؟",
     "options": [
      "تلات مجموعات",
      "لفتين",
@@ -4965,11 +4981,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "laps = لفات."
    },
    {
-    "q": "20 =؟",
+    "q": "<bdi dir=\"ltr\">20</bdi> =؟",
     "options": [
-     "twelve",
-     "twelve-teen",
-     "twenty"
+     "<bdi dir=\"ltr\">twelve</bdi>",
+     "<bdi dir=\"ltr\">twelve-teen</bdi>",
+     "<bdi dir=\"ltr\">twenty</bdi>"
     ],
     "answer": 2,
     "why": "20 = twenty."
@@ -5017,7 +5033,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "خد 5 أرقام بس.",
    "bullets": [
-    "one · two · three · four · five"
+    "<bdi dir=\"ltr\">one</bdi> · <bdi dir=\"ltr\">two</bdi> · <bdi dir=\"ltr\">three</bdi> · <bdi dir=\"ltr\">four</bdi> · <bdi dir=\"ltr\">five</bdi>"
    ],
    "examples": [
     {
@@ -5039,8 +5055,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تسمّي الألوان والأشكال وتستخدمها في تنظيم الملعب.",
   "minutes": 20,
   "explain": [
-   "الألوان والأشكال بتستخدمها كل حصة: «the red cones»، «make a circle».",
-   "الصفة بتيجي قبل الاسم في الإنجليزي: red cone، مش cone red. ده عكس العربي.",
+   "الألوان والأشكال بتستخدمها كل حصة: <bdi dir=\"ltr\">«the red cones»</bdi>، <bdi dir=\"ltr\">«make a circle».</bdi>",
+   "الصفة بتيجي قبل الاسم في الإنجليزي: <bdi dir=\"ltr\">red cone</bdi>، مش <bdi dir=\"ltr\">cone red.</bdi> ده عكس العربي.",
    "الأشكال هي أساس تنظيم المساحات: دايرة، مربع، خط."
   ],
   "words": [
@@ -5204,7 +5220,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "الصفة قبل الاسم",
-   "body": "في الإنجليزي الصفة قبل الاسم: red cone (مش cone red) · blue bib.",
+   "body": "في الإنجليزي الصفة قبل الاسم: <bdi dir=\"ltr\">red cone (</bdi>مش <bdi dir=\"ltr\">cone red)</bdi> · <bdi dir=\"ltr\">blue bib.</bdi>",
    "examples": [
     {
      "e": "the red cones",
@@ -5258,7 +5274,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «red»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«red»</bdi>؟",
     "options": [
      "أزرق",
      "أحمر",
@@ -5273,10 +5289,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «أزرق» — أنهي كلمة إنجليزية؟",
     "options": [
-     "red",
-     "green",
-     "blue",
-     "yellow"
+     "<bdi dir=\"ltr\">red</bdi>",
+     "<bdi dir=\"ltr\">green</bdi>",
+     "<bdi dir=\"ltr\">blue</bdi>",
+     "<bdi dir=\"ltr\">yellow</bdi>"
     ],
     "answer": 2,
     "why": "أزرق = blue"
@@ -5292,12 +5308,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a"
     ],
     "answer": "Stand in a circle.",
-    "ar": "قفوا في دايرة."
+    "ar": "قفوا في دايرة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «a yellow bib» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«a yellow bib»</bdi> — إيه معناها؟",
     "options": [
      "استخدم المخاريط الحمرا.",
      "القميص الأبيض بتاعي.",
@@ -5312,10 +5329,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «أخضر» — أنهي جملة تقولها؟",
     "options": [
-     "Use the green cones.",
-     "Use the red cones.",
-     "Use the blue cones.",
-     "Use the yellow cones."
+     "<bdi dir=\"ltr\">Use the green cones.</bdi>",
+     "<bdi dir=\"ltr\">Use the red cones.</bdi>",
+     "<bdi dir=\"ltr\">Use the blue cones.</bdi>",
+     "<bdi dir=\"ltr\">Use the yellow cones.</bdi>"
     ],
     "answer": 0,
     "why": "أخضر = green · Use the green cones."
@@ -5333,7 +5350,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "red cone مش cone red."
    },
    {
-    "q": "circle معناها؟",
+    "q": "<bdi dir=\"ltr\">circle</bdi> معناها؟",
     "options": [
      "خط",
      "دايرة",
@@ -5345,9 +5362,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«فيست أزرق» =؟",
     "options": [
-     "a bib blue",
-     "blue a bib",
-     "a blue bib"
+     "<bdi dir=\"ltr\">a bib blue</bdi>",
+     "<bdi dir=\"ltr\">blue a bib</bdi>",
+     "<bdi dir=\"ltr\">a blue bib</bdi>"
     ],
     "answer": 2,
     "why": "الصفة قبل الاسم."
@@ -5395,7 +5412,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "لونين وشكلين بس.",
    "bullets": [
-    "red أحمر · blue أزرق · circle دايرة · line خط"
+    "<bdi dir=\"ltr\">red</bdi> أحمر · <bdi dir=\"ltr\">blue</bdi> أزرق · <bdi dir=\"ltr\">circle</bdi> دايرة · <bdi dir=\"ltr\">line</bdi> خط"
    ],
    "examples": [
     {
@@ -5417,9 +5434,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تقول وتفهم أول 5 أوامر في الملعب، وتنفّذها من غير ترجمة.",
   "minutes": 20,
   "explain": [
-   "الأمر في الإنجليزي بيبدأ بالفعل من غير I أو you: Stand = قف، Run = اجري.",
+   "الأمر في الإنجليزي بيبدأ بالفعل من غير <bdi dir=\"ltr\">I</bdi> أو <bdi dir=\"ltr\">you: Stand</bdi> = قف، <bdi dir=\"ltr\">Run</bdi> = اجري.",
    "الأوامر دي أقصر جملة في الإنجليزي وأكتر جملة هتقولها في شغلك.",
-   "اتعلمها بالحركة: قول stand وقف، قول run اجري — الجسم بيثبّت أسرع من الورق."
+   "اتعلمها بالحركة: قول <bdi dir=\"ltr\">stand</bdi> وقف، قول <bdi dir=\"ltr\">run</bdi> اجري — الجسم بيثبّت أسرع من الورق."
   ],
   "words": [
    {
@@ -5481,7 +5498,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "صيغة الأمر",
-   "body": "الأمر = الفعل من غير فاعل. Stand · Run · Stop · Look · Listen. وللنفي: Don't + الفعل = Don't run.",
+   "body": "الأمر = الفعل من غير فاعل. <bdi dir=\"ltr\">Stand</bdi> · <bdi dir=\"ltr\">Run</bdi> · <bdi dir=\"ltr\">Stop</bdi> · <bdi dir=\"ltr\">Look</bdi> · <bdi dir=\"ltr\">Listen.</bdi> وللنفي: <bdi dir=\"ltr\">Don't +</bdi> الفعل = <bdi dir=\"ltr\">Don't run.</bdi>",
    "examples": [
     {
      "e": "Stop the ball.",
@@ -5535,7 +5552,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «Stand»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«Stand»</bdi>؟",
     "options": [
      "اجري",
      "قِف (تقف مكانك)",
@@ -5550,10 +5567,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «اجري» — أنهي كلمة إنجليزية؟",
     "options": [
-     "Stand",
-     "Stop",
-     "Run",
-     "Look"
+     "<bdi dir=\"ltr\">Stand</bdi>",
+     "<bdi dir=\"ltr\">Stop</bdi>",
+     "<bdi dir=\"ltr\">Run</bdi>",
+     "<bdi dir=\"ltr\">Look</bdi>"
     ],
     "answer": 2,
     "why": "اجري = Run"
@@ -5569,12 +5586,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Stand"
     ],
     "answer": "Stand on the line.",
-    "ar": "قف على الخط."
+    "ar": "قف على الخط.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Stand» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Stand»</bdi> — إيه معناها؟",
     "options": [
      "بص على الكورة.",
      "قف لو سمحت.",
@@ -5589,10 +5607,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «وقّف (الحاجة اللي بتعملها)» — أنهي جملة تقولها؟",
     "options": [
-     "Stop! Stop the ball.",
-     "Stand on the line.",
-     "Run to the cone.",
-     "Look at the ball."
+     "<bdi dir=\"ltr\">Stop! Stop the ball.</bdi>",
+     "<bdi dir=\"ltr\">Stand on the line.</bdi>",
+     "<bdi dir=\"ltr\">Run to the cone.</bdi>",
+     "<bdi dir=\"ltr\">Look at the ball.</bdi>"
     ],
     "answer": 0,
     "why": "وقّف (الحاجة اللي بتعملها) = Stop · Stop! Stop the ball."
@@ -5603,8 +5621,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "الأمر بيبدأ بإيه؟",
     "options": [
      "الفعل مباشرة",
-     "I",
-     "you"
+     "<bdi dir=\"ltr\">I</bdi>",
+     "<bdi dir=\"ltr\">you</bdi>"
     ],
     "answer": 0,
     "why": "Stand مش You stand."
@@ -5612,15 +5630,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«متجريش» =؟",
     "options": [
-     "Run not",
-     "Don't run",
-     "No run"
+     "<bdi dir=\"ltr\">Run not</bdi>",
+     "<bdi dir=\"ltr\">Don't run</bdi>",
+     "<bdi dir=\"ltr\">No run</bdi>"
     ],
     "answer": 1,
     "why": "النفي بـ Don't + فعل."
    },
    {
-    "q": "Listen معناها؟",
+    "q": "<bdi dir=\"ltr\">Listen</bdi> معناها؟",
     "options": [
      "بص",
      "قف",
@@ -5658,10 +5676,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "أمرين بس: Stand و Stop.",
+   "intro": "أمرين بس: <bdi dir=\"ltr\">Stand</bdi> و <bdi dir=\"ltr\">Stop.</bdi>",
    "bullets": [
-    "Stand = قف.",
-    "Stop = وقّف/بلاش."
+    "<bdi dir=\"ltr\">Stand</bdi> = قف.",
+    "<bdi dir=\"ltr\">Stop</bdi> = وقّف/بلاش."
    ],
    "examples": [
     {
@@ -5685,7 +5703,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "explain": [
    "في الملعب محدش هيعيد الأمر 3 مرات ببطء. لازم تتعود على السرعة الطبيعية.",
    "الطريقة: اسمع الأمر كامل، متوقفش عند كل كلمة، واعتمد على الكلمة المفتاحية (الفعل).",
-   "لو مفهمتش، مش هتسأل «ماذا؟» — هتقول Sorry? أو Again, please?"
+   "لو مفهمتش، مش هتسأل «ماذا؟» — هتقول <bdi dir=\"ltr\">Sorry?</bdi> أو <bdi dir=\"ltr\">Again, please?</bdi>"
   ],
   "words": [
    {
@@ -5781,7 +5799,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «again»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«again»</bdi>؟",
     "options": [
      "آسف / معلش",
      "تاني",
@@ -5796,10 +5814,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «آسف / معلش» — أنهي كلمة إنجليزية؟",
     "options": [
-     "again",
-     "understand",
-     "sorry",
-     "ready"
+     "<bdi dir=\"ltr\">again</bdi>",
+     "<bdi dir=\"ltr\">understand</bdi>",
+     "<bdi dir=\"ltr\">sorry</bdi>",
+     "<bdi dir=\"ltr\">ready</bdi>"
     ],
     "answer": 2,
     "why": "آسف / معلش = sorry"
@@ -5815,12 +5833,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "I"
     ],
     "answer": "Sorry, I don't understand.",
-    "ar": "معلش، أنا مش فاهم."
+    "ar": "معلش، أنا مش فاهم.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Ready? Go!» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Ready? Go!»</bdi> — إيه معناها؟",
     "options": [
      "اعملها تاني.",
      "تاني لو سمحت.",
@@ -5835,10 +5854,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «يفهم» — أنهي جملة تقولها؟",
     "options": [
-     "Do you understand?",
-     "Do it again.",
-     "Sorry, say it again.",
-     "Ready? Go!"
+     "<bdi dir=\"ltr\">Do you understand?</bdi>",
+     "<bdi dir=\"ltr\">Do it again.</bdi>",
+     "<bdi dir=\"ltr\">Sorry, say it again.</bdi>",
+     "<bdi dir=\"ltr\">Ready? Go!</bdi>"
     ],
     "answer": 0,
     "why": "يفهم = understand · Do you understand?"
@@ -5848,15 +5867,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "لو مفهمتش الأمر تقول؟",
     "options": [
-     "Sorry, again please.",
-     "No.",
-     "Stop."
+     "<bdi dir=\"ltr\">Sorry, again please.</bdi>",
+     "<bdi dir=\"ltr\">No.</bdi>",
+     "<bdi dir=\"ltr\">Stop.</bdi>"
     ],
     "answer": 0,
     "why": "أدب + طلب إعادة."
    },
    {
-    "q": "Ready معناها؟",
+    "q": "<bdi dir=\"ltr\">Ready</bdi> معناها؟",
     "options": [
      "سريع",
      "جاهز",
@@ -5900,10 +5919,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملة واحدة: Again, please.",
+   "intro": "جملة واحدة: <bdi dir=\"ltr\">Again, please.</bdi>",
    "bullets": [
-    "Again = تاني.",
-    "please = لو سمحت."
+    "<bdi dir=\"ltr\">Again</bdi> = تاني.",
+    "<bdi dir=\"ltr\">please</bdi> = لو سمحت."
    ],
    "examples": [
     {
@@ -5925,7 +5944,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "مراجعة الوحدة: الأرقام والألوان والأوامر، مع اختبار قراءة ونطق.",
   "minutes": 22,
   "explain": [
-   "الوحدة دي علّمتك: الحروف الكبيرة والصغيرة، أصوات آخر الكلمة، المقاطع، نظام النطق، أول 10 جمل، الأرقام لـ20، الألوان والأشكال، وأول 5 أوامر.",
+   "الوحدة دي علّمتك: الحروف الكبيرة والصغيرة، أصوات آخر الكلمة، المقاطع، نظام النطق، أول <bdi dir=\"ltr\">10</bdi> جمل، الأرقام لـ<bdi dir=\"ltr\">20</bdi>، الألوان والأشكال، وأول 5 أوامر.",
    "المراجعة مش إعادة قراءة — دي اختبار: لو غلطت في حاجة ارجع لدرسها.",
    "الهدف الحقيقي: تقرا كلمة قصيرة أول مرة وتنطقها صح من غير مساعدة."
   ],
@@ -6010,7 +6029,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "اقرا الكلمات دي بصوت عالي: balls · circle · fifteen · ready",
+    "prompt": "اقرا الكلمات دي بصوت عالي: <bdi dir=\"ltr\">balls</bdi> · <bdi dir=\"ltr\">circle</bdi> · <bdi dir=\"ltr\">fifteen</bdi> · <bdi dir=\"ltr\">ready</bdi>",
     "model": "balls, circle, fifteen, ready"
    },
    {
@@ -6023,7 +6042,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «review»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«review»</bdi>؟",
     "options": [
      "اختبار",
      "مراجعة",
@@ -6038,10 +6057,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
     "options": [
-     "review",
-     "correct",
-     "test",
-     "mistake"
+     "<bdi dir=\"ltr\">review</bdi>",
+     "<bdi dir=\"ltr\">correct</bdi>",
+     "<bdi dir=\"ltr\">test</bdi>",
+     "<bdi dir=\"ltr\">mistake</bdi>"
     ],
     "answer": 2,
     "why": "اختبار = test"
@@ -6058,12 +6077,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "session."
     ],
     "answer": "Quick review before the session.",
-    "ar": "مراجعة سريعة قبل الحصة."
+    "ar": "مراجعة سريعة قبل الحصة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Listen and stand.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Listen and stand.»</bdi> — إيه معناها؟",
     "options": [
      "الوضع صح، تمام.",
      "ده غلط صغير.",
@@ -6078,10 +6098,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «صح / صحيح» — أنهي جملة تقولها؟",
     "options": [
-     "Correct position, good.",
-     "Quick review before the session.",
-     "Test the players' passing.",
-     "One mistake, no problem."
+     "<bdi dir=\"ltr\">Correct position, good.</bdi>",
+     "<bdi dir=\"ltr\">Quick review before the session.</bdi>",
+     "<bdi dir=\"ltr\">Test the players' passing.</bdi>",
+     "<bdi dir=\"ltr\">One mistake, no problem.</bdi>"
     ],
     "answer": 0,
     "why": "صح / صحيح = correct · Correct position, good."
@@ -6091,9 +6111,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«عشر تكرارات» =؟",
     "options": [
-     "ten reps",
-     "ten laps",
-     "ten sets"
+     "<bdi dir=\"ltr\">ten reps</bdi>",
+     "<bdi dir=\"ltr\">ten laps</bdi>",
+     "<bdi dir=\"ltr\">ten sets</bdi>"
     ],
     "answer": 0,
     "why": "reps = تكرارات."
@@ -6111,9 +6131,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "الأمر «اسمع» =؟",
     "options": [
-     "Look",
-     "Stand",
-     "Listen"
+     "<bdi dir=\"ltr\">Look</bdi>",
+     "<bdi dir=\"ltr\">Stand</bdi>",
+     "<bdi dir=\"ltr\">Listen</bdi>"
     ],
     "answer": 2,
     "why": "listen = اسمع."
@@ -6153,7 +6173,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "راجع 5 كلمات بس.",
    "bullets": [
-    "red · circle · ten · stand · listen"
+    "<bdi dir=\"ltr\">red</bdi> · <bdi dir=\"ltr\">circle</bdi> · <bdi dir=\"ltr\">ten</bdi> · <bdi dir=\"ltr\">stand</bdi> · <bdi dir=\"ltr\">listen</bdi>"
    ],
    "examples": [
     {
@@ -6175,9 +6195,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تسمّي أجزاء الملعب كلها وتوجّه اللاعيبة بمكان صح.",
   "minutes": 22,
   "explain": [
-   "الملعب بالإنجليزي pitch، وكل جزء ليه اسم: line, circle, box, goal, corner.",
-   "أهم 4 كلمات هتستخدمها كل حصة: box (منطقة الجزاء)، half (نص)، circle (دايرة)، goal (مرمى).",
-   "لما تقول «stand on the line» اللاعب بيروح على الخط — مش محتاج تشرح بالعربي."
+   "الملعب بالإنجليزي <bdi dir=\"ltr\">pitch</bdi>، وكل جزء ليه اسم: <bdi dir=\"ltr\">line, circle, box, goal, corner.</bdi>",
+   "أهم 4 كلمات هتستخدمها كل حصة: <bdi dir=\"ltr\">box (</bdi>منطقة الجزاء)، <bdi dir=\"ltr\">half (</bdi>نص)، <bdi dir=\"ltr\">circle (</bdi>دايرة)، <bdi dir=\"ltr\">goal (</bdi>مرمى).",
+   "لما تقول <bdi dir=\"ltr\">«stand on the line»</bdi> اللاعب بيروح على الخط — مش محتاج تشرح بالعربي."
   ],
   "words": [
    {
@@ -6393,7 +6413,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «pitch»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«pitch»</bdi>؟",
     "options": [
      "نص / شوط (نص المباراة)",
      "الملعب",
@@ -6408,10 +6428,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «نص / شوط (نص المباراة)» — أنهي كلمة إنجليزية؟",
     "options": [
-     "pitch",
-     "line",
-     "half",
-     "circle"
+     "<bdi dir=\"ltr\">pitch</bdi>",
+     "<bdi dir=\"ltr\">line</bdi>",
+     "<bdi dir=\"ltr\">half</bdi>",
+     "<bdi dir=\"ltr\">circle</bdi>"
     ],
     "answer": 2,
     "why": "نص / شوط (نص المباراة) = half"
@@ -6427,12 +6447,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Stand"
     ],
     "answer": "Stand on the line.",
-    "ar": "قف على الخط."
+    "ar": "قف على الخط.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Where is the pitch?» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Where is the pitch?»</bdi> — إيه معناها؟",
     "options": [
      "اشتغلوا في منطقة الجزاء.",
      "الملعب كبير.",
@@ -6447,10 +6468,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «خط» — أنهي جملة تقولها؟",
     "options": [
-     "Look at the line.",
-     "The pitch is dry.",
-     "Look at the half.",
-     "Look at the circle."
+     "<bdi dir=\"ltr\">Look at the line.</bdi>",
+     "<bdi dir=\"ltr\">The pitch is dry.</bdi>",
+     "<bdi dir=\"ltr\">Look at the half.</bdi>",
+     "<bdi dir=\"ltr\">Look at the circle.</bdi>"
     ],
     "answer": 0,
     "why": "خط = line · Look at the line."
@@ -6458,7 +6479,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "box معناها؟",
+    "q": "<bdi dir=\"ltr\">box</bdi> معناها؟",
     "options": [
      "منطقة الجزاء",
      "المرمى",
@@ -6468,7 +6489,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "box = منطقة الجزاء."
    },
    {
-    "q": "half معناها؟",
+    "q": "<bdi dir=\"ltr\">half</bdi> معناها؟",
     "options": [
      "المرمى",
      "نص/شوط",
@@ -6478,7 +6499,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "half = نص (والشوط كمان)."
    },
    {
-    "q": "pitch معناها؟",
+    "q": "<bdi dir=\"ltr\">pitch</bdi> معناها؟",
     "options": [
      "شبكة",
      "صافرة",
@@ -6528,9 +6549,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 أجزاء بس: line, circle, goal.",
+   "intro": "3 أجزاء بس: <bdi dir=\"ltr\">line, circle, goal.</bdi>",
    "bullets": [
-    "line خط · circle دايرة · goal مرمى"
+    "<bdi dir=\"ltr\">line</bdi> خط · <bdi dir=\"ltr\">circle</bdi> دايرة · <bdi dir=\"ltr\">goal</bdi> مرمى"
    ],
    "examples": [
     {
@@ -6552,9 +6573,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تطلب وتسمّي أدوات التدريب، وتقول للاعب يجيب أداة معينة.",
   "minutes": 22,
   "explain": [
-   "أدوات الحصة: ball, cone, bib, whistle, ladder, marker, mannequin, pole, hurdle.",
-   "أهم فعلين مع الأدوات: take (خد) و put (حط).",
-   "لما تقول «Take a bib» اللاعب فاهم على طول — من غير ما تشاور."
+   "أدوات الحصة: <bdi dir=\"ltr\">ball, cone, bib, whistle, ladder, marker, mannequin, pole, hurdle.</bdi>",
+   "أهم فعلين مع الأدوات: <bdi dir=\"ltr\">take (</bdi>خد) و <bdi dir=\"ltr\">put (</bdi>حط).",
+   "لما تقول <bdi dir=\"ltr\">«Take a bib»</bdi> اللاعب فاهم على طول — من غير ما تشاور."
   ],
   "words": [
    {
@@ -6746,7 +6767,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «ball»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«ball»</bdi>؟",
     "options": [
      "مخروط تدريب",
      "كورة",
@@ -6761,10 +6782,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «مخروط تدريب» — أنهي كلمة إنجليزية؟",
     "options": [
-     "ball",
-     "bib",
-     "cone",
-     "whistle"
+     "<bdi dir=\"ltr\">ball</bdi>",
+     "<bdi dir=\"ltr\">bib</bdi>",
+     "<bdi dir=\"ltr\">cone</bdi>",
+     "<bdi dir=\"ltr\">whistle</bdi>"
     ],
     "answer": 2,
     "why": "مخروط تدريب = cone"
@@ -6780,12 +6801,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "here."
     ],
     "answer": "Put the cone here.",
-    "ar": "حط المخروط هنا."
+    "ar": "حط المخروط هنا.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Take a bib.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Take a bib.»</bdi> — إيه معناها؟",
     "options": [
      "خد الشنطة دي.",
      "فين تليفوني؟",
@@ -6800,10 +6822,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «بلوزة تدريب (فيست)» — أنهي جملة تقولها؟",
     "options": [
-     "Put the bib here.",
-     "Put the ball here.",
-     "Put the cone here.",
-     "Put the whistle here."
+     "<bdi dir=\"ltr\">Put the bib here.</bdi>",
+     "<bdi dir=\"ltr\">Put the ball here.</bdi>",
+     "<bdi dir=\"ltr\">Put the cone here.</bdi>",
+     "<bdi dir=\"ltr\">Put the whistle here.</bdi>"
     ],
     "answer": 0,
     "why": "بلوزة تدريب (فيست) = bib · Put the bib here."
@@ -6811,7 +6833,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "ladder معناها؟",
+    "q": "<bdi dir=\"ltr\">ladder</bdi> معناها؟",
     "options": [
      "سلم رشاقة",
      "حاجز",
@@ -6823,15 +6845,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«خد فيست» =؟",
     "options": [
-     "Give a bib.",
-     "Take a bib.",
-     "Put a bib."
+     "<bdi dir=\"ltr\">Give a bib.</bdi>",
+     "<bdi dir=\"ltr\">Take a bib.</bdi>",
+     "<bdi dir=\"ltr\">Put a bib.</bdi>"
     ],
     "answer": 1,
     "why": "take = خد."
    },
    {
-    "q": "whistle معناها؟",
+    "q": "<bdi dir=\"ltr\">whistle</bdi> معناها؟",
     "options": [
      "شبكة",
      "علم",
@@ -6881,9 +6903,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 أدوات بس: ball, cone, bib.",
+   "intro": "3 أدوات بس: <bdi dir=\"ltr\">ball, cone, bib.</bdi>",
    "bullets": [
-    "ball كورة · cone مخروط · bib فيست"
+    "<bdi dir=\"ltr\">ball</bdi> كورة · <bdi dir=\"ltr\">cone</bdi> مخروط · <bdi dir=\"ltr\">bib</bdi> فيست"
    ],
    "examples": [
     {
@@ -6902,12 +6924,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-3-L03": {
   "id": "U0-3-L03",
   "titleEn": "Numbers 20–100; counting down",
-  "goal": "تعدّ من 20 لـ100 وتعدّ تنازليًا في التمرين.",
+  "goal": "تعدّ من <bdi dir=\"ltr\">20</bdi> لـ<bdi dir=\"ltr\">100</bdi> وتعدّ تنازليًا في التمرين.",
   "minutes": 22,
   "explain": [
-   "من 20 لـ99 القاعدة سهلة: العشرات (twenty, thirty…) + الوحدة بشرطة: twenty-one.",
-   "العد التنازلي مهم في التمرين: ten, nine, eight… وبتقوله عشان تخلّي اللاعيبة تخلص في الوقت.",
-   "خد بالك: forty مش fourty، وfifteen ≠ fifty."
+   "من <bdi dir=\"ltr\">20</bdi> لـ<bdi dir=\"ltr\">99</bdi> القاعدة سهلة: العشرات <bdi dir=\"ltr\">(twenty, thirty…) +</bdi> الوحدة بشرطة: <bdi dir=\"ltr\">twenty-one.</bdi>",
+   "العد التنازلي مهم في التمرين: <bdi dir=\"ltr\">ten, nine, eight…</bdi> وبتقوله عشان تخلّي اللاعيبة تخلص في الوقت.",
+   "خد بالك: <bdi dir=\"ltr\">forty</bdi> مش <bdi dir=\"ltr\">fourty</bdi>، و<bdi dir=\"ltr\">fifteen</bdi> ≠ <bdi dir=\"ltr\">fifty.</bdi>"
   ],
   "words": [
    {
@@ -7118,7 +7140,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "بناء الأرقام",
-   "body": "عشرات + وحدة: 21 = twenty-one · 45 = forty-five · 99 = ninety-nine. و100 = one hundred.",
+   "body": "عشرات + وحدة: <bdi dir=\"ltr\">21</bdi> = <bdi dir=\"ltr\">twenty-one</bdi> · <bdi dir=\"ltr\">45</bdi> = <bdi dir=\"ltr\">forty-five</bdi> · <bdi dir=\"ltr\">99</bdi> = <bdi dir=\"ltr\">ninety-nine.</bdi> و<bdi dir=\"ltr\">100</bdi> = <bdi dir=\"ltr\">one hundred.</bdi>",
    "examples": [
     {
      "e": "thirty seconds",
@@ -7159,12 +7181,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "عد تنازلي من 10 لـ0 بالإنجليزي",
+    "prompt": "عد تنازلي من <bdi dir=\"ltr\">10</bdi> لـ0 بالإنجليزي",
     "model": "ten nine eight seven six five four three two one zero"
    },
    {
     "type": "write",
-    "prompt": "اكتب 45 بالحروف",
+    "prompt": "اكتب <bdi dir=\"ltr\">45</bdi> بالحروف",
     "model": "forty-five"
    }
   ],
@@ -7172,7 +7194,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «twenty»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«twenty»</bdi>؟",
     "options": [
      "خمسة وعشرين",
      "عشرين",
@@ -7187,10 +7209,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «خمسة وعشرين» — أنهي كلمة إنجليزية؟",
     "options": [
-     "twenty",
-     "thirty",
-     "twenty-five",
-     "thirty-five"
+     "<bdi dir=\"ltr\">twenty</bdi>",
+     "<bdi dir=\"ltr\">thirty</bdi>",
+     "<bdi dir=\"ltr\">twenty-five</bdi>",
+     "<bdi dir=\"ltr\">thirty-five</bdi>"
     ],
     "answer": 2,
     "why": "خمسة وعشرين = twenty-five"
@@ -7206,12 +7228,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Count"
     ],
     "answer": "Count down from ten.",
-    "ar": "عد تنازلي من عشرة."
+    "ar": "عد تنازلي من عشرة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «thirty» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«thirty»</bdi> — إيه معناها؟",
     "options": [
      "تلاتين ثانية، ابدأ!",
      "بخمسين جنيه.",
@@ -7226,10 +7249,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «تلاتين» — أنهي جملة تقولها؟",
     "options": [
-     "Run for thirty seconds.",
-     "Run for twenty seconds.",
-     "Run for twenty-five seconds.",
-     "Run for thirty-five seconds."
+     "<bdi dir=\"ltr\">Run for thirty seconds.</bdi>",
+     "<bdi dir=\"ltr\">Run for twenty seconds.</bdi>",
+     "<bdi dir=\"ltr\">Run for twenty-five seconds.</bdi>",
+     "<bdi dir=\"ltr\">Run for thirty-five seconds.</bdi>"
     ],
     "answer": 0,
     "why": "تلاتين = thirty · Run for thirty seconds."
@@ -7237,27 +7260,27 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "45 بالحروف؟",
+    "q": "<bdi dir=\"ltr\">45</bdi> بالحروف؟",
     "options": [
-     "forty-five",
-     "fourty-five",
-     "fifty-four"
+     "<bdi dir=\"ltr\">forty-five</bdi>",
+     "<bdi dir=\"ltr\">fourty-five</bdi>",
+     "<bdi dir=\"ltr\">fifty-four</bdi>"
     ],
     "answer": 0,
     "why": "forty من غير u."
    },
    {
-    "q": "100 =؟",
+    "q": "<bdi dir=\"ltr\">100</bdi> =؟",
     "options": [
-     "hundred one",
-     "one hundred",
-     "ten ten"
+     "<bdi dir=\"ltr\">hundred one</bdi>",
+     "<bdi dir=\"ltr\">one hundred</bdi>",
+     "<bdi dir=\"ltr\">ten ten</bdi>"
     ],
     "answer": 1,
     "why": "100 = one hundred."
    },
    {
-    "q": "count down معناها؟",
+    "q": "<bdi dir=\"ltr\">count down</bdi> معناها؟",
     "options": [
      "عد تصاعدي",
      "احسب",
@@ -7307,9 +7330,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 أرقام بس: twenty, thirty, forty.",
+   "intro": "3 أرقام بس: <bdi dir=\"ltr\">twenty, thirty, forty.</bdi>",
    "bullets": [
-    "20 twenty · 30 thirty · 40 forty"
+    "<bdi dir=\"ltr\">20 twenty</bdi> · <bdi dir=\"ltr\">30 thirty</bdi> · <bdi dir=\"ltr\">40 forty</bdi>"
    ],
    "examples": [
     {
@@ -7331,9 +7354,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تستخدم الأرقام في تنظيم الحصة: لفّات، مجموعات، تكرارات، دقايق.",
   "minutes": 20,
   "explain": [
-   "في الحصة الأرقام بتيجي مع كلمات محددة: two laps (لفتين)، three sets (3 مجموعات)، ten reps (10 تكرارات)، five minutes.",
-   "كلمة reps اختصار repetitions = تكرارات، وsets = مجموعات.",
-   "الترتيب في الإنجليزي: الرقم قبل الاسم: three sets مش sets three."
+   "في الحصة الأرقام بتيجي مع كلمات محددة: <bdi dir=\"ltr\">two laps (</bdi>لفتين)، <bdi dir=\"ltr\">three sets (3</bdi> مجموعات)، <bdi dir=\"ltr\">ten reps (10</bdi> تكرارات)، <bdi dir=\"ltr\">five minutes.</bdi>",
+   "كلمة <bdi dir=\"ltr\">reps</bdi> اختصار <bdi dir=\"ltr\">repetitions</bdi> = تكرارات، و<bdi dir=\"ltr\">sets</bdi> = مجموعات.",
+   "الترتيب في الإنجليزي: الرقم قبل الاسم: <bdi dir=\"ltr\">three sets</bdi> مش <bdi dir=\"ltr\">sets three.</bdi>"
   ],
   "words": [
    {
@@ -7428,7 +7451,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول تمرين كامل بالأرقام: 3 مجموعات × 10 تكرارات",
+    "prompt": "قول تمرين كامل بالأرقام: 3 مجموعات × <bdi dir=\"ltr\">10</bdi> تكرارات",
     "model": "Three sets of ten reps."
    },
    {
@@ -7441,7 +7464,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «lap»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«lap»</bdi>؟",
     "options": [
      "مجموعة",
      "لفة",
@@ -7456,10 +7479,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «مجموعة» — أنهي كلمة إنجليزية؟",
     "options": [
-     "lap",
-     "rep",
-     "set",
-     "minute"
+     "<bdi dir=\"ltr\">lap</bdi>",
+     "<bdi dir=\"ltr\">rep</bdi>",
+     "<bdi dir=\"ltr\">set</bdi>",
+     "<bdi dir=\"ltr\">minute</bdi>"
     ],
     "answer": 2,
     "why": "مجموعة = set"
@@ -7475,12 +7498,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Three"
     ],
     "answer": "Three sets of ten.",
-    "ar": "تلات مجموعات من عشرة."
+    "ar": "تلات مجموعات من عشرة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Two laps.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Two laps.»</bdi> — إيه معناها؟",
     "options": [
      "لفتين، بهدوء.",
      "خمس دقايق لو سمحت.",
@@ -7495,10 +7519,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «تكرار» — أنهي جملة تقولها؟",
     "options": [
-     "Ten reps each side.",
-     "Two laps, easy.",
-     "Three sets, two minutes rest.",
-     "Five minutes work, one minute rest."
+     "<bdi dir=\"ltr\">Ten reps each side.</bdi>",
+     "<bdi dir=\"ltr\">Two laps, easy.</bdi>",
+     "<bdi dir=\"ltr\">Three sets, two minutes rest.</bdi>",
+     "<bdi dir=\"ltr\">Five minutes work, one minute rest.</bdi>"
     ],
     "answer": 0,
     "why": "تكرار = rep · Ten reps each side."
@@ -7506,7 +7530,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "reps معناها؟",
+    "q": "<bdi dir=\"ltr\">reps</bdi> معناها؟",
     "options": [
      "تكرارات",
      "لفات",
@@ -7518,15 +7542,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«تلات مجموعات» =؟",
     "options": [
-     "three reps",
-     "three sets",
-     "sets three"
+     "<bdi dir=\"ltr\">three reps</bdi>",
+     "<bdi dir=\"ltr\">three sets</bdi>",
+     "<bdi dir=\"ltr\">sets three</bdi>"
     ],
     "answer": 1,
     "why": "الرقم قبل الاسم."
    },
    {
-    "q": "rest معناها؟",
+    "q": "<bdi dir=\"ltr\">rest</bdi> معناها؟",
     "options": [
      "لفة",
      "دقيقة",
@@ -7564,9 +7588,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملة واحدة: Two laps.",
+   "intro": "جملة واحدة: <bdi dir=\"ltr\">Two laps.</bdi>",
    "bullets": [
-    "two = 2 · laps = لفات"
+    "<bdi dir=\"ltr\">two</bdi> = 2 · <bdi dir=\"ltr\">laps</bdi> = لفات"
    ],
    "examples": [
     {
@@ -7585,11 +7609,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-3-L05": {
   "id": "U0-3-L05",
   "titleEn": "First 20 coaching commands",
-  "goal": "تمتلك 20 أمر تدريب جاهز تستخدمهم في أي حصة من بكرة.",
+  "goal": "تمتلك <bdi dir=\"ltr\">20</bdi> أمر تدريب جاهز تستخدمهم في أي حصة من بكرة.",
   "minutes": 25,
   "explain": [
-   "دي أوامر الحصة الأساسية: pass, shoot, run, jog, sprint, jump, turn, kick, throw, catch, wait, start, finish, change, follow, watch, take, give.",
-   "كل أمر فعل واحد قصير. مفيش «you» ولا «please» في الأمر السريع.",
+   "دي أوامر الحصة الأساسية: <bdi dir=\"ltr\">pass, shoot, run, jog, sprint, jump, turn, kick, throw, catch, wait, start, finish, change, follow, watch, take, give.</bdi>",
+   "كل أمر فعل واحد قصير. مفيش <bdi dir=\"ltr\">«you»</bdi> ولا <bdi dir=\"ltr\">«please»</bdi> في الأمر السريع.",
    "السرعة في الملعب أهم من القواعد: أمر من كلمة واحدة بيوصل أسرع."
   ],
   "words": [
@@ -7845,7 +7869,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول 10 أوامر بسرعة زي ما هتقولها في الملعب",
+    "prompt": "قول <bdi dir=\"ltr\">10</bdi> أوامر بسرعة زي ما هتقولها في الملعب",
     "model": "Pass! Shoot! Run! Jog! Turn! Change! Go! Come! Wait! Finish!"
    },
    {
@@ -7858,7 +7882,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «Pass»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«Pass»</bdi>؟",
     "options": [
      "سدد",
      "مرّر",
@@ -7873,10 +7897,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «سدد» — أنهي كلمة إنجليزية؟",
     "options": [
-     "Pass",
-     "Run",
-     "Shoot",
-     "Jog"
+     "<bdi dir=\"ltr\">Pass</bdi>",
+     "<bdi dir=\"ltr\">Run</bdi>",
+     "<bdi dir=\"ltr\">Shoot</bdi>",
+     "<bdi dir=\"ltr\">Jog</bdi>"
     ],
     "answer": 2,
     "why": "سدد = Shoot"
@@ -7892,12 +7916,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "minute."
     ],
     "answer": "Give me a minute.",
-    "ar": "اديني دقيقة."
+    "ar": "اديني دقيقة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Pass!» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Pass!»</bdi> — إيه معناها؟",
     "options": [
      "مرّر واتبع.",
      "غيّروا الجهات!",
@@ -7912,10 +7937,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «اجري» — أنهي جملة تقولها؟",
     "options": [
-     "Run to the cone.",
-     "Pass the ball.",
-     "Shoot first time.",
-     "Jog two laps."
+     "<bdi dir=\"ltr\">Run to the cone.</bdi>",
+     "<bdi dir=\"ltr\">Pass the ball.</bdi>",
+     "<bdi dir=\"ltr\">Shoot first time.</bdi>",
+     "<bdi dir=\"ltr\">Jog two laps.</bdi>"
     ],
     "answer": 0,
     "why": "اجري = Run · Run to the cone."
@@ -7923,7 +7948,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "sprint معناها؟",
+    "q": "<bdi dir=\"ltr\">sprint</bdi> معناها؟",
     "options": [
      "اجري بأقصى سرعة",
      "اجري خفيف",
@@ -7933,7 +7958,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "sprint = أقصى سرعة."
    },
    {
-    "q": "change sides معناها؟",
+    "q": "<bdi dir=\"ltr\">change sides</bdi> معناها؟",
     "options": [
      "بدّل اللاعب",
      "غيّروا الجهات",
@@ -7943,7 +7968,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "sides = الجهات."
    },
    {
-    "q": "follow معناها؟",
+    "q": "<bdi dir=\"ltr\">follow</bdi> معناها؟",
     "options": [
      "ارمي",
      "امسك",
@@ -7993,9 +8018,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "5 أوامر بس: pass, shoot, run, stop, go.",
+   "intro": "5 أوامر بس: <bdi dir=\"ltr\">pass, shoot, run, stop, go.</bdi>",
    "bullets": [
-    "الأوامر دي بتغطي 80% من الحصة."
+    "الأوامر دي بتغطي <bdi dir=\"ltr\">80%</bdi> من الحصة."
    ],
    "examples": [
     {
@@ -8017,9 +8042,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تفرّق بين الأمر الحاسم في الملعب والأمر المهذب في الكلام العادي.",
   "minutes": 18,
   "explain": [
-   "في الملعب الأمر من غير please: «Pass!» — سريع وحاسم.",
-   "بره الملعب (مع مدير، ولي أمر، حد في الأكاديمية) بتحط please: «Please sit down».",
-   "الفرق مش في الأدب بس — الفرق في الموقف. please في الملعب بتضيّع وقت."
+   "في الملعب الأمر من غير <bdi dir=\"ltr\">please: «Pass!»</bdi> — سريع وحاسم.",
+   "بره الملعب (مع مدير، ولي أمر، حد في الأكاديمية) بتحط <bdi dir=\"ltr\">please: «Please sit down».</bdi>",
+   "الفرق مش في الأدب بس — الفرق في الموقف. <bdi dir=\"ltr\">please</bdi> في الملعب بتضيّع وقت."
   ],
   "words": [
    {
@@ -8073,8 +8098,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "sounds": [],
   "rule": {
-   "title": "أمر + please",
-   "body": "please بتيجي في آخر الجملة أو أولها. و«Can you…?» ألطف من الأمر المباشر.",
+   "title": "أمر + <bdi dir=\"ltr\">please</bdi>",
+   "body": "<bdi dir=\"ltr\">please</bdi> بتيجي في آخر الجملة أو أولها. و<bdi dir=\"ltr\">«Can you…?»</bdi> ألطف من الأمر المباشر.",
    "examples": [
     {
      "e": "Please sit down.",
@@ -8128,7 +8153,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «please»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«please»</bdi>؟",
     "options": [
      "شكرًا",
      "لو سمحت",
@@ -8143,10 +8168,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «شكرًا» — أنهي كلمة إنجليزية؟",
     "options": [
-     "please",
-     "excuse me",
-     "thank you",
-     "can you"
+     "<bdi dir=\"ltr\">please</bdi>",
+     "<bdi dir=\"ltr\">excuse me</bdi>",
+     "<bdi dir=\"ltr\">thank you</bdi>",
+     "<bdi dir=\"ltr\">can you</bdi>"
     ],
     "answer": 2,
     "why": "شكرًا = thank you"
@@ -8162,12 +8187,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Thank"
     ],
     "answer": "Thank you, good session.",
-    "ar": "شكرًا، حصة كويسة."
+    "ar": "شكرًا، حصة كويسة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Water, please.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Water, please.»</bdi> — إيه معناها؟",
     "options": [
      "استنى هنا لو سمحت.",
      "لو سمحت، فين المكتب؟",
@@ -8182,10 +8208,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «عن إذنك» — أنهي جملة تقولها؟",
     "options": [
-     "Excuse me, coach?",
-     "Please wait here.",
-     "Thank you, good session.",
-     "Can you take the cones?"
+     "<bdi dir=\"ltr\">Excuse me, coach?</bdi>",
+     "<bdi dir=\"ltr\">Please wait here.</bdi>",
+     "<bdi dir=\"ltr\">Thank you, good session.</bdi>",
+     "<bdi dir=\"ltr\">Can you take the cones?</bdi>"
     ],
     "answer": 0,
     "why": "عن إذنك = excuse me · Excuse me, coach?"
@@ -8195,8 +8221,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "في الملعب الأمر بيبقى؟",
     "options": [
-     "قصير من غير please",
-     "بـ please دايمًا",
+     "قصير من غير <bdi dir=\"ltr\">please</bdi>",
+     "بـ <bdi dir=\"ltr\">please</bdi> دايمًا",
      "سؤال"
     ],
     "answer": 0,
@@ -8205,15 +8231,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "ألطف طريقة للطلب؟",
     "options": [
-     "You, now!",
-     "Can you…, please?",
-     "Give me!"
+     "<bdi dir=\"ltr\">You, now!</bdi>",
+     "<bdi dir=\"ltr\">Can you…, please?</bdi>",
+     "<bdi dir=\"ltr\">Give me!</bdi>"
     ],
     "answer": 1,
     "why": "Can you + please."
    },
    {
-    "q": "excuse me معناها؟",
+    "q": "<bdi dir=\"ltr\">excuse me</bdi> معناها؟",
     "options": [
      "شكرًا",
      "آسف",
@@ -8247,9 +8273,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "كلمة واحدة: please.",
+   "intro": "كلمة واحدة: <bdi dir=\"ltr\">please.</bdi>",
    "bullets": [
-    "please = لو سمحت.",
+    "<bdi dir=\"ltr\">please</bdi> = لو سمحت.",
     "حطها في آخر الطلب."
    ],
    "examples": [
@@ -8272,9 +8298,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تفهم تعليمات مدرب حقيقية متصلة (مش كلمة كلمة) وتنفّذها.",
   "minutes": 20,
   "explain": [
-   "المدرب مش بيقول أمر واحد — بيقول جملتين تلاتة ورا بعض: «Two lines. Pass and follow. Go!».",
+   "المدرب مش بيقول أمر واحد — بيقول جملتين تلاتة ورا بعض: <bdi dir=\"ltr\">«Two lines. Pass and follow. Go!».</bdi>",
    "مفتاح الفهم: امسك الفعل الأول، والباقي هيتوضّح من الحركة.",
-   "لو فاتتك جملة، متسألش في نص الكلام — استنى آخر التعليمات واسأل: Sorry, again?"
+   "لو فاتتك جملة، متسألش في نص الكلام — استنى آخر التعليمات واسأل: <bdi dir=\"ltr\">Sorry, again?</bdi>"
   ],
   "words": [
    {
@@ -8370,7 +8396,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «instructions»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«instructions»</bdi>؟",
     "options": [
      "خطين",
      "تعليمات",
@@ -8385,10 +8411,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «خطين» — أنهي كلمة إنجليزية؟",
     "options": [
-     "instructions",
-     "face each other",
-     "two lines",
-     "one more time"
+     "<bdi dir=\"ltr\">instructions</bdi>",
+     "<bdi dir=\"ltr\">face each other</bdi>",
+     "<bdi dir=\"ltr\">two lines</bdi>",
+     "<bdi dir=\"ltr\">one more time</bdi>"
     ],
     "answer": 2,
     "why": "خطين = two lines"
@@ -8405,12 +8431,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Two"
     ],
     "answer": "Two lines, face each other.",
-    "ar": "خطين، قابلوا بعض."
+    "ar": "خطين، قابلوا بعض.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Two lines.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Two lines.»</bdi> — إيه معناها؟",
     "options": [
      "مرة كمان، أسرع.",
      "مرة كمان لو سمحت.",
@@ -8425,10 +8452,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «قابلوا بعض» — أنهي جملة تقولها؟",
     "options": [
-     "Two lines, face each other.",
-     "Clear instructions, please.",
-     "One more time, faster.",
-     "Pass the ball to the one more time."
+     "<bdi dir=\"ltr\">Two lines, face each other.</bdi>",
+     "<bdi dir=\"ltr\">Clear instructions, please.</bdi>",
+     "<bdi dir=\"ltr\">One more time, faster.</bdi>",
+     "<bdi dir=\"ltr\">Pass the ball to the one more time.</bdi>"
     ],
     "answer": 0,
     "why": "قابلوا بعض = face each other · Two lines, face each other."
@@ -8438,15 +8465,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "لو فاتتك جملة تقول؟",
     "options": [
-     "Sorry, again?",
-     "No.",
-     "Stop."
+     "<bdi dir=\"ltr\">Sorry, again?</bdi>",
+     "<bdi dir=\"ltr\">No.</bdi>",
+     "<bdi dir=\"ltr\">Stop.</bdi>"
     ],
     "answer": 0,
     "why": "أدب + إعادة."
    },
    {
-    "q": "face each other معناها؟",
+    "q": "<bdi dir=\"ltr\">face each other</bdi> معناها؟",
     "options": [
      "قفوا ورا بعض",
      "قابلوا بعض",
@@ -8456,7 +8483,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "face = قابل."
    },
    {
-    "q": "instructions معناها؟",
+    "q": "<bdi dir=\"ltr\">instructions</bdi> معناها؟",
     "options": [
      "أوامر عسكرية",
      "أسئلة",
@@ -8490,9 +8517,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملة واحدة: Two lines.",
+   "intro": "جملة واحدة: <bdi dir=\"ltr\">Two lines.</bdi>",
    "bullets": [
-    "two = 2 · lines = خطوط"
+    "<bdi dir=\"ltr\">two</bdi> = 2 · <bdi dir=\"ltr\">lines</bdi> = خطوط"
    ],
    "examples": [
     {
@@ -8511,12 +8538,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-3-L08": {
   "id": "U0-3-L08",
   "titleEn": "The -s ending: plurals and verbs",
-  "goal": "تنطق -s في الجمع والفعل صح، وتفرّق بين /s/ و/z/.",
+  "goal": "تنطق -<bdi dir=\"ltr\">s</bdi> في الجمع والفعل صح، وتفرّق بين /<bdi dir=\"ltr\">s/</bdi> و/<bdi dir=\"ltr\">z/.</bdi>",
   "minutes": 20,
   "explain": [
-   "الجمع في الإنجليزي بياخد s: ball → balls، cone → cones.",
-   "الصوت بيبقى /s/ بعد الأصوات اللي من غير اهتزاز (cats)، و/z/ بعد الأصوات اللي فيها اهتزاز (balls, cones).",
-   "نفس الحاجة في الفعل مع he/she: he runs، she passes."
+   "الجمع في الإنجليزي بياخد <bdi dir=\"ltr\">s: ball</bdi> → <bdi dir=\"ltr\">balls</bdi>، <bdi dir=\"ltr\">cone</bdi> → <bdi dir=\"ltr\">cones.</bdi>",
+   "الصوت بيبقى /<bdi dir=\"ltr\">s/</bdi> بعد الأصوات اللي من غير اهتزاز <bdi dir=\"ltr\">(cats)</bdi>، و/<bdi dir=\"ltr\">z/</bdi> بعد الأصوات اللي فيها اهتزاز <bdi dir=\"ltr\">(balls, cones).</bdi>",
+   "نفس الحاجة في الفعل مع <bdi dir=\"ltr\">he/she: he runs</bdi>، <bdi dir=\"ltr\">she passes.</bdi>"
   ],
   "words": [
    {
@@ -8570,8 +8597,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "sounds": [],
   "rule": {
-   "title": "-s = جمع أو فعل",
-   "body": "الاسم بياخد s للجمع (balls)، والفعل بياخد s مع he/she/it (he runs). النطق /s/ أو /z/ حسب الصوت اللي قبلها.",
+   "title": "-<bdi dir=\"ltr\">s</bdi> = جمع أو فعل",
+   "body": "الاسم بياخد <bdi dir=\"ltr\">s</bdi> للجمع <bdi dir=\"ltr\">(balls)</bdi>، والفعل بياخد <bdi dir=\"ltr\">s</bdi> مع <bdi dir=\"ltr\">he/she/it (he runs).</bdi> النطق /<bdi dir=\"ltr\">s/</bdi> أو /<bdi dir=\"ltr\">z/</bdi> حسب الصوت اللي قبلها.",
    "examples": [
     {
      "e": "two cones",
@@ -8612,12 +8639,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول: balls · cats · passes · runs — وسمّع الصوت الأخير",
+    "prompt": "قول: <bdi dir=\"ltr\">balls</bdi> · <bdi dir=\"ltr\">cats</bdi> · <bdi dir=\"ltr\">passes</bdi> · <bdi dir=\"ltr\">runs</bdi> — وسمّع الصوت الأخير",
     "model": "balls, cats, passes, runs"
    },
    {
     "type": "write",
-    "prompt": "اكتب جمع «cone»",
+    "prompt": "اكتب جمع <bdi dir=\"ltr\">«cone»</bdi>",
     "model": "cones"
    }
   ],
@@ -8625,7 +8652,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «balls»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«balls»</bdi>؟",
     "options": [
      "قطط",
      "كور",
@@ -8640,10 +8667,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «قطط» — أنهي كلمة إنجليزية؟",
     "options": [
-     "balls",
-     "passes",
-     "cats",
-     "runs"
+     "<bdi dir=\"ltr\">balls</bdi>",
+     "<bdi dir=\"ltr\">passes</bdi>",
+     "<bdi dir=\"ltr\">cats</bdi>",
+     "<bdi dir=\"ltr\">runs</bdi>"
     ],
     "answer": 2,
     "why": "قطط = cats"
@@ -8659,12 +8686,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "passes"
     ],
     "answer": "He passes and moves.",
-    "ar": "يمرر ويتحرك."
+    "ar": "يمرر ويتحرك.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «cones» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«cones»</bdi> — إيه معناها؟",
     "options": [
      "لمّ الكور.",
      "اتنين قهوة لو سمحت.",
@@ -8679,10 +8707,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «يمرر (هو)» — أنهي جملة تقولها؟",
     "options": [
-     "He passes and moves.",
-     "Collect the balls.",
+     "<bdi dir=\"ltr\">He passes and moves.</bdi>",
+     "<bdi dir=\"ltr\">Collect the balls.</bdi>",
      "—",
-     "He runs to the line."
+     "<bdi dir=\"ltr\">He runs to the line.</bdi>"
     ],
     "answer": 0,
     "why": "يمرر (هو) = passes · He passes and moves."
@@ -8690,7 +8718,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "آخر صوت في cats؟",
+    "q": "آخر صوت في <bdi dir=\"ltr\">cats</bdi>؟",
     "options": [
      "س",
      "ز",
@@ -8700,17 +8728,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "بعد t بتبقى s."
    },
    {
-    "q": "he + run =؟",
+    "q": "<bdi dir=\"ltr\">he + run</bdi> =؟",
     "options": [
-     "he running",
-     "he runs",
-     "he run"
+     "<bdi dir=\"ltr\">he running</bdi>",
+     "<bdi dir=\"ltr\">he runs</bdi>",
+     "<bdi dir=\"ltr\">he run</bdi>"
     ],
     "answer": 1,
     "why": "مع he الفعل بياخد s."
    },
    {
-    "q": "balls آخرها؟",
+    "q": "<bdi dir=\"ltr\">balls</bdi> آخرها؟",
     "options": [
      "س",
      "ش",
@@ -8744,10 +8772,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "حاجة واحدة: الجمع بياخد s.",
+   "intro": "حاجة واحدة: الجمع بياخد <bdi dir=\"ltr\">s.</bdi>",
    "bullets": [
-    "ball → balls.",
-    "cone → cones."
+    "<bdi dir=\"ltr\">ball</bdi> → <bdi dir=\"ltr\">balls.</bdi>",
+    "<bdi dir=\"ltr\">cone</bdi> → <bdi dir=\"ltr\">cones.</bdi>"
    ],
    "examples": [
     {
@@ -8770,7 +8798,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 20,
   "explain": [
    "التعريف المثالي 3 جمل: اسمك، شغلك، وحاجة عن خبرتك أو فريقك.",
-   "مثال: I am Mohamed Ali. I am a football coach. I work with young players.",
+   "مثال: <bdi dir=\"ltr\">I am Mohamed Ali. I am a football coach. I work with young players.</bdi>",
    "دي أول حاجة هتقولها في مقابلة أو أول يوم — حفظها زي اسمك."
   ],
   "words": [
@@ -8826,7 +8854,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "3 جمل التعريف",
-   "body": "1) My name is… 2) I am a… 3) I work with… — وبكده خلصت تعريف محترم.",
+   "body": "<bdi dir=\"ltr\">1) My name is… 2) I am a… 3) I work with…</bdi> — وبكده خلصت تعريف محترم.",
    "examples": [
     {
      "e": "I am a football coach.",
@@ -8880,7 +8908,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «My name is»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«My name is»</bdi>؟",
     "options": [
      "أنا بشتغل مع",
      "اسمي",
@@ -8895,10 +8923,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «أنا بشتغل مع» — أنهي كلمة إنجليزية؟",
     "options": [
-     "My name is",
-     "young players",
-     "I work with",
-     "years"
+     "<bdi dir=\"ltr\">My name is</bdi>",
+     "<bdi dir=\"ltr\">young players</bdi>",
+     "<bdi dir=\"ltr\">I work with</bdi>",
+     "<bdi dir=\"ltr\">years</bdi>"
     ],
     "answer": 2,
     "why": "أنا بشتغل مع = I work with"
@@ -8917,14 +8945,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "I"
     ],
     "answer": "I am the coach of this team.",
-    "ar": "أنا مدرب الفريق ده."
+    "ar": "أنا مدرب الفريق ده.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «My name is Ali.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«My name is Ali.»</bdi> — إيه معناها؟",
     "options": [
-     "بشتغل مع فريق تحت 12.",
+     "بشتغل مع فريق تحت <bdi dir=\"ltr\">12.</bdi>",
      "اسمي محمد علي.",
      "فرصة سعيدة.",
      "اسمي علي."
@@ -8937,10 +8966,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «لاعبين صغيرين» — أنهي جملة تقولها؟",
     "options": [
-     "I coach young players.",
-     "My name is Coach Ali.",
-     "I work with the under-12 team.",
-     "I have two years with this age group."
+     "<bdi dir=\"ltr\">I coach young players.</bdi>",
+     "<bdi dir=\"ltr\">My name is Coach Ali.</bdi>",
+     "<bdi dir=\"ltr\">I work with the under-12 team.</bdi>",
+     "<bdi dir=\"ltr\">I have two years with this age group.</bdi>"
     ],
     "answer": 0,
     "why": "لاعبين صغيرين = young players · I coach young players."
@@ -8950,9 +8979,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "أول جملة في التعريف؟",
     "options": [
-     "My name is…",
-     "I work with…",
-     "I am from…"
+     "<bdi dir=\"ltr\">My name is…</bdi>",
+     "<bdi dir=\"ltr\">I work with…</bdi>",
+     "<bdi dir=\"ltr\">I am from…</bdi>"
     ],
     "answer": 0,
     "why": "ابدأ بالاسم."
@@ -8960,15 +8989,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«بشتغل مع لاعبين صغيرين» =؟",
     "options": [
-     "I work for players.",
-     "I work with young players.",
-     "I play with young players."
+     "<bdi dir=\"ltr\">I work for players.</bdi>",
+     "<bdi dir=\"ltr\">I work with young players.</bdi>",
+     "<bdi dir=\"ltr\">I play with young players.</bdi>"
     ],
     "answer": 1,
     "why": "work with = بشتغل مع."
    },
    {
-    "q": "Nice to meet you معناها؟",
+    "q": "<bdi dir=\"ltr\">Nice to meet you</bdi> معناها؟",
     "options": [
      "إلى اللقاء",
      "شكرًا",
@@ -9002,9 +9031,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملة واحدة: My name is Mohamed.",
+   "intro": "جملة واحدة: <bdi dir=\"ltr\">My name is Mohamed.</bdi>",
    "bullets": [
-    "My name is + اسمك"
+    "<bdi dir=\"ltr\">My name is +</bdi> اسمك"
    ],
    "examples": [
     {
@@ -9026,7 +9055,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "مراجعة أوامر الوحدة وأجزاء الملعب والأرقام، مع اختبار أوامر.",
   "minutes": 20,
   "explain": [
-   "الوحدة دي غطّت: أجزاء الملعب، الأدوات، الأرقام لـ100، الأرقام في الحصة، 20 أمر، please، الاستماع، -s، والتعريف بنفسك.",
+   "الوحدة دي غطّت: أجزاء الملعب، الأدوات، الأرقام لـ<bdi dir=\"ltr\">100</bdi>، الأرقام في الحصة، <bdi dir=\"ltr\">20</bdi> أمر، <bdi dir=\"ltr\">please</bdi>، الاستماع، -<bdi dir=\"ltr\">s</bdi>، والتعريف بنفسك.",
    "المراجعة دي اختبار عملي: خد أمر وقوله بصوت عالي ونفّذه.",
    "أي حاجة غلطت فيها، ارجع لدرسها — مفيش عقاب، في تصحيح."
   ],
@@ -9111,7 +9140,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول 10 أوامر من غير ما تبص على الشاشة",
+    "prompt": "قول <bdi dir=\"ltr\">10</bdi> أوامر من غير ما تبص على الشاشة",
     "model": "Pass, shoot, run, stop, turn, change, go, come, wait, finish"
    },
    {
@@ -9124,7 +9153,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «command»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«command»</bdi>؟",
     "options": [
      "حركة",
      "أمر",
@@ -9139,10 +9168,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «حركة» — أنهي كلمة إنجليزية؟",
     "options": [
-     "command",
-     "practice",
-     "action",
-     "ready"
+     "<bdi dir=\"ltr\">command</bdi>",
+     "<bdi dir=\"ltr\">practice</bdi>",
+     "<bdi dir=\"ltr\">action</bdi>",
+     "<bdi dir=\"ltr\">ready</bdi>"
     ],
     "answer": 2,
     "why": "حركة = action"
@@ -9158,12 +9187,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Give"
     ],
     "answer": "Give the command again.",
-    "ar": "قول الأمر تاني."
+    "ar": "قول الأمر تاني.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Practice every day.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Practice every day.»</bdi> — إيه معناها؟",
     "options": [
      "حركة سريعة بعد الأمر.",
      "جاهز؟ يلا بينا.",
@@ -9178,10 +9208,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «تمرين/تدريب» — أنهي جملة تقولها؟",
     "options": [
-     "This practice is for passing.",
-     "Give the command again.",
-     "Fast action after the command.",
-     "Ready? Go!"
+     "<bdi dir=\"ltr\">This practice is for passing.</bdi>",
+     "<bdi dir=\"ltr\">Give the command again.</bdi>",
+     "<bdi dir=\"ltr\">Fast action after the command.</bdi>",
+     "<bdi dir=\"ltr\">Ready? Go!</bdi>"
     ],
     "answer": 0,
     "why": "تمرين/تدريب = practice · This practice is for passing."
@@ -9191,9 +9221,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«قف على الخط» =؟",
     "options": [
-     "Stand on the line.",
-     "Stand in the line.",
-     "Stand the line."
+     "<bdi dir=\"ltr\">Stand on the line.</bdi>",
+     "<bdi dir=\"ltr\">Stand in the line.</bdi>",
+     "<bdi dir=\"ltr\">Stand the line.</bdi>"
     ],
     "answer": 0,
     "why": "on the line."
@@ -9201,9 +9231,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«خد فيست» =؟",
     "options": [
-     "Put a bib.",
-     "Take a bib.",
-     "Give a bib."
+     "<bdi dir=\"ltr\">Put a bib.</bdi>",
+     "<bdi dir=\"ltr\">Take a bib.</bdi>",
+     "<bdi dir=\"ltr\">Give a bib.</bdi>"
     ],
     "answer": 1,
     "why": "take = خد."
@@ -9211,9 +9241,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«لفتين» =؟",
     "options": [
-     "two reps",
-     "two sets",
-     "two laps"
+     "<bdi dir=\"ltr\">two reps</bdi>",
+     "<bdi dir=\"ltr\">two sets</bdi>",
+     "<bdi dir=\"ltr\">two laps</bdi>"
     ],
     "answer": 2,
     "why": "laps = لفات."
@@ -9253,8 +9283,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "راجع 5 أوامر و5 أجزاء.",
    "bullets": [
-    "pass · shoot · run · stop · turn",
-    "line · circle · box · goal · corner"
+    "<bdi dir=\"ltr\">pass</bdi> · <bdi dir=\"ltr\">shoot</bdi> · <bdi dir=\"ltr\">run</bdi> · <bdi dir=\"ltr\">stop</bdi> · <bdi dir=\"ltr\">turn</bdi>",
+    "<bdi dir=\"ltr\">line</bdi> · <bdi dir=\"ltr\">circle</bdi> · <bdi dir=\"ltr\">box</bdi> · <bdi dir=\"ltr\">goal</bdi> · <bdi dir=\"ltr\">corner</bdi>"
    ],
    "examples": [
     {
@@ -9273,10 +9303,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-4-L01": {
   "id": "U0-4-L01",
   "titleEn": "30 core training words",
-  "goal": "تتعلم 30 كلمة أساسية في التدريب تسمعها كل يوم في أي أكاديمية.",
+  "goal": "تتعلم <bdi dir=\"ltr\">30</bdi> كلمة أساسية في التدريب تسمعها كل يوم في أي أكاديمية.",
   "minutes": 28,
   "explain": [
-   "دي الكلمات اللي بتتكرر كل حصة: session, drill, warm-up, fitness, tactics, formation.",
+   "دي الكلمات اللي بتتكرر كل حصة: <bdi dir=\"ltr\">session, drill, warm-up, fitness, tactics, formation.</bdi>",
    "مش محتاج تحفظهم مرة واحدة — التطبيق هيرجّعهم لك في المراجعة كل يوم شوية.",
    "اتعلم الكلمة بصوتها وجملتها، مش بالترجمة الحرفية."
   ],
@@ -9673,7 +9703,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول 10 كلمات تدريب من غير ما تبص",
+    "prompt": "قول <bdi dir=\"ltr\">10</bdi> كلمات تدريب من غير ما تبص",
     "model": "session, drill, warm-up, fitness, speed, agility, tactics, formation, recovery, load"
    },
    {
@@ -9686,7 +9716,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «session»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«session»</bdi>؟",
     "options": [
      "تمرين",
      "حصة تدريب",
@@ -9701,10 +9731,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «تمرين» — أنهي كلمة إنجليزية؟",
     "options": [
-     "session",
-     "exercise",
-     "drill",
-     "warm-up"
+     "<bdi dir=\"ltr\">session</bdi>",
+     "<bdi dir=\"ltr\">exercise</bdi>",
+     "<bdi dir=\"ltr\">drill</bdi>",
+     "<bdi dir=\"ltr\">warm-up</bdi>"
     ],
     "answer": 2,
     "why": "تمرين = drill"
@@ -9720,12 +9750,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Today's"
     ],
     "answer": "Today's session is short.",
-    "ar": "حصة النهاردة قصيرة."
+    "ar": "حصة النهاردة قصيرة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I have a plan.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«I have a plan.»</bdi> — إيه معناها؟",
     "options": [
      "الإحماء عشر دقايق.",
      "تقدم كويس النهاردة.",
@@ -9740,10 +9771,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «تمرين بدني» — أنهي جملة تقولها؟",
     "options": [
-     "This is exercise.",
-     "This is session.",
-     "This is drill.",
-     "This is warm-up."
+     "<bdi dir=\"ltr\">This is exercise.</bdi>",
+     "<bdi dir=\"ltr\">This is session.</bdi>",
+     "<bdi dir=\"ltr\">This is drill.</bdi>",
+     "<bdi dir=\"ltr\">This is warm-up.</bdi>"
     ],
     "answer": 0,
     "why": "تمرين بدني = exercise · This is exercise."
@@ -9751,7 +9782,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "warm-up معناها؟",
+    "q": "<bdi dir=\"ltr\">warm-up</bdi> معناها؟",
     "options": [
      "إحماء",
      "تهدئة",
@@ -9761,7 +9792,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "warm-up = إحماء، cool-down = تهدئة."
    },
    {
-    "q": "formation معناها؟",
+    "q": "<bdi dir=\"ltr\">formation</bdi> معناها؟",
     "options": [
      "إصابة",
      "تشكيل/خطة",
@@ -9771,7 +9802,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "formation = التشكيل."
    },
    {
-    "q": "recovery معناها؟",
+    "q": "<bdi dir=\"ltr\">recovery</bdi> معناها؟",
     "options": [
      "قوة",
      "سرعة",
@@ -9823,7 +9854,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "5 كلمات بس النهاردة.",
    "bullets": [
-    "session حصة · drill تمرين · warm-up إحماء · team فريق · coach مدرب"
+    "<bdi dir=\"ltr\">session</bdi> حصة · <bdi dir=\"ltr\">drill</bdi> تمرين · <bdi dir=\"ltr\">warm-up</bdi> إحماء · <bdi dir=\"ltr\">team</bdi> فريق · <bdi dir=\"ltr\">coach</bdi> مدرب"
    ],
    "examples": [
     {
@@ -9842,11 +9873,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-4-L02": {
   "id": "U0-4-L02",
   "titleEn": "30 playing words",
-  "goal": "تتعلم 30 كلمة في اللعب والمباراة تستخدمها في التحليل والأوامر.",
+  "goal": "تتعلم <bdi dir=\"ltr\">30</bdi> كلمة في اللعب والمباراة تستخدمها في التحليل والأوامر.",
   "minutes": 28,
   "explain": [
-   "دي كلمات اللعب: pass, shot, cross, dribble, tackle, header, offside, penalty.",
-   "نفس الكلمة بتستخدمها كاسم وكفعل: pass (تمريرة) و pass (يمرر).",
+   "دي كلمات اللعب: <bdi dir=\"ltr\">pass, shot, cross, dribble, tackle, header, offside, penalty.</bdi>",
+   "نفس الكلمة بتستخدمها كاسم وكفعل: <bdi dir=\"ltr\">pass (</bdi>تمريرة) و <bdi dir=\"ltr\">pass (</bdi>يمرر).",
    "لما تسمع المعلق الإنجليزي، الكلمات دي هي اللي هتفهمها أول حاجة."
   ],
   "words": [
@@ -10242,7 +10273,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "say",
-    "prompt": "قول 10 كلمات لعب من غير ما تبص",
+    "prompt": "قول <bdi dir=\"ltr\">10</bdi> كلمات لعب من غير ما تبص",
     "model": "pass, shot, cross, dribble, tackle, header, save, corner, penalty, offside"
    },
    {
@@ -10255,7 +10286,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «pass»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«pass»</bdi>؟",
     "options": [
      "تسديدة",
      "تمريرة",
@@ -10270,10 +10301,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «تسديدة» — أنهي كلمة إنجليزية؟",
     "options": [
-     "pass",
-     "cross",
-     "shot",
-     "dribble"
+     "<bdi dir=\"ltr\">pass</bdi>",
+     "<bdi dir=\"ltr\">cross</bdi>",
+     "<bdi dir=\"ltr\">shot</bdi>",
+     "<bdi dir=\"ltr\">dribble</bdi>"
     ],
     "answer": 2,
     "why": "تسديدة = shot"
@@ -10289,12 +10320,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "second"
     ],
     "answer": "Win the second ball.",
-    "ar": "اكسب الكرة التانية."
+    "ar": "اكسب الكرة التانية.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «What is the score?» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«What is the score?»</bdi> — إيه معناها؟",
     "options": [
      "لمسة أولى كويسة!",
      "مباراة كويسة!",
@@ -10309,10 +10341,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «عرضية» — أنهي جملة تقولها؟",
     "options": [
-     "This is cross.",
-     "This is pass.",
-     "This is shot.",
-     "This is dribble."
+     "<bdi dir=\"ltr\">This is cross.</bdi>",
+     "<bdi dir=\"ltr\">This is pass.</bdi>",
+     "<bdi dir=\"ltr\">This is shot.</bdi>",
+     "<bdi dir=\"ltr\">This is dribble.</bdi>"
     ],
     "answer": 0,
     "why": "عرضية = cross · This is cross."
@@ -10320,7 +10352,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "offside معناها؟",
+    "q": "<bdi dir=\"ltr\">offside</bdi> معناها؟",
     "options": [
      "تسلل",
      "خطأ",
@@ -10330,7 +10362,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "offside = تسلل."
    },
    {
-    "q": "first touch معناها؟",
+    "q": "<bdi dir=\"ltr\">first touch</bdi> معناها؟",
     "options": [
      "أول هدف",
      "لمسة أولى",
@@ -10340,7 +10372,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "first touch = اللمسة الأولى."
    },
    {
-    "q": "possession معناها؟",
+    "q": "<bdi dir=\"ltr\">possession</bdi> معناها؟",
     "options": [
      "هجوم",
      "دفاع",
@@ -10392,7 +10424,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "simpler": {
    "intro": "5 كلمات بس.",
    "bullets": [
-    "pass تمريرة · shot تسديدة · goal هدف · team فريق · match مباراة"
+    "<bdi dir=\"ltr\">pass</bdi> تمريرة · <bdi dir=\"ltr\">shot</bdi> تسديدة · <bdi dir=\"ltr\">goal</bdi> هدف · <bdi dir=\"ltr\">team</bdi> فريق · <bdi dir=\"ltr\">match</bdi> مباراة"
    ],
    "examples": [
     {
@@ -10414,9 +10446,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تستخدم أفعال الحركة الأساسية في الأوامر اليومية.",
   "minutes": 20,
   "explain": [
-   "أفعال الحركة هي قلب أوامر الملعب: go, come, give, take, put, get, make, keep, hold, move, turn, stay.",
-   "أغلبها أمر من كلمة واحدة، وبعضها بياخد مفعول: put it here.",
-   "خد بالك من put (حط) و get (هات) — بيترجموا غلط كتير."
+   "أفعال الحركة هي قلب أوامر الملعب: <bdi dir=\"ltr\">go, come, give, take, put, get, make, keep, hold, move, turn, stay.</bdi>",
+   "أغلبها أمر من كلمة واحدة، وبعضها بياخد مفعول: <bdi dir=\"ltr\">put it here.</bdi>",
+   "خد بالك من <bdi dir=\"ltr\">put (</bdi>حط) و <bdi dir=\"ltr\">get (</bdi>هات) — بيترجموا غلط كتير."
   ],
   "words": [
    {
@@ -10608,7 +10640,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «go»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«go»</bdi>؟",
     "options": [
      "تعالى",
      "روح",
@@ -10623,10 +10655,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «تعالى» — أنهي كلمة إنجليزية؟",
     "options": [
-     "go",
-     "give",
-     "come",
-     "take"
+     "<bdi dir=\"ltr\">go</bdi>",
+     "<bdi dir=\"ltr\">give</bdi>",
+     "<bdi dir=\"ltr\">come</bdi>",
+     "<bdi dir=\"ltr\">take</bdi>"
     ],
     "answer": 2,
     "why": "تعالى = come"
@@ -10642,12 +10674,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "cones"
     ],
     "answer": "Put the cones here.",
-    "ar": "حط المخاريط هنا."
+    "ar": "حط المخاريط هنا.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Come here.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Come here.»</bdi> — إيه معناها؟",
     "options": [
      "حافظ على الكورة.",
      "خد ده لو سمحت.",
@@ -10662,10 +10695,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «إدّي» — أنهي جملة تقولها؟",
     "options": [
-     "Give me the ball.",
-     "Go to the line.",
-     "Come here.",
-     "Take a cone."
+     "<bdi dir=\"ltr\">Give me the ball.</bdi>",
+     "<bdi dir=\"ltr\">Go to the line.</bdi>",
+     "<bdi dir=\"ltr\">Come here.</bdi>",
+     "<bdi dir=\"ltr\">Take a cone.</bdi>"
     ],
     "answer": 0,
     "why": "إدّي = give · Give me the ball."
@@ -10673,7 +10706,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "put معناها؟",
+    "q": "<bdi dir=\"ltr\">put</bdi> معناها؟",
     "options": [
      "حط",
      "خد",
@@ -10683,7 +10716,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "put = حط."
    },
    {
-    "q": "keep معناها؟",
+    "q": "<bdi dir=\"ltr\">keep</bdi> معناها؟",
     "options": [
      "اجري",
      "حافظ على",
@@ -10695,9 +10728,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«اتحرك أسرع» =؟",
     "options": [
-     "Turn faster.",
-     "Stay faster.",
-     "Move faster."
+     "<bdi dir=\"ltr\">Turn faster.</bdi>",
+     "<bdi dir=\"ltr\">Stay faster.</bdi>",
+     "<bdi dir=\"ltr\">Move faster.</bdi>"
     ],
     "answer": 2,
     "why": "move = اتحرك."
@@ -10743,9 +10776,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 أفعال: go, come, put.",
+   "intro": "3 أفعال: <bdi dir=\"ltr\">go, come, put.</bdi>",
    "bullets": [
-    "go روح · come تعالى · put حط"
+    "<bdi dir=\"ltr\">go</bdi> روح · <bdi dir=\"ltr\">come</bdi> تعالى · <bdi dir=\"ltr\">put</bdi> حط"
    ],
    "examples": [
     {
@@ -10767,9 +10800,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تسلّم وتعرّف بنفسك في أول يوم في أكاديمية أجنبية.",
   "minutes": 20,
   "explain": [
-   "التحية في الإنجليزي بسيطة: hello / good morning / good evening.",
-   "بعدها على طول: How are you? والرد: Fine, thank you. أو I'm good, thanks.",
-   "آخر حاجة: Nice to meet you — دي أهم جملة في أول لقاء مع مدير أكاديمية."
+   "التحية في الإنجليزي بسيطة: <bdi dir=\"ltr\">hello / good morning / good evening.</bdi>",
+   "بعدها على طول: <bdi dir=\"ltr\">How are you?</bdi> والرد: <bdi dir=\"ltr\">Fine, thank you.</bdi> أو <bdi dir=\"ltr\">I'm good, thanks.</bdi>",
+   "آخر حاجة: <bdi dir=\"ltr\">Nice to meet you</bdi> — دي أهم جملة في أول لقاء مع مدير أكاديمية."
   ],
   "words": [
    {
@@ -10937,7 +10970,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «hello»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«hello»</bdi>؟",
     "options": [
      "أهلاً (ودّية)",
      "أهلاً",
@@ -10952,10 +10985,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «أهلاً (ودّية)» — أنهي كلمة إنجليزية؟",
     "options": [
-     "hello",
-     "good morning",
-     "hi",
-     "good evening"
+     "<bdi dir=\"ltr\">hello</bdi>",
+     "<bdi dir=\"ltr\">good morning</bdi>",
+     "<bdi dir=\"ltr\">hi</bdi>",
+     "<bdi dir=\"ltr\">good evening</bdi>"
     ],
     "answer": 2,
     "why": "أهلاً (ودّية) = hi"
@@ -10971,12 +11004,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "the"
     ],
     "answer": "Welcome to the academy.",
-    "ar": "أهلاً بيك في الأكاديمية."
+    "ar": "أهلاً بيك في الأكاديمية.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «See you tomorrow.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«See you tomorrow.»</bdi> — إيه معناها؟",
     "options": [
      "صباح الخير يا فريق.",
      "صباح الخير! إزيك؟",
@@ -10991,10 +11025,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «صباح الخير» — أنهي جملة تقولها؟",
     "options": [
-     "Good morning, team.",
-     "Hello, coach.",
-     "Hi, how are you?",
-     "Good evening, coach."
+     "<bdi dir=\"ltr\">Good morning, team.</bdi>",
+     "<bdi dir=\"ltr\">Hello, coach.</bdi>",
+     "<bdi dir=\"ltr\">Hi, how are you?</bdi>",
+     "<bdi dir=\"ltr\">Good evening, coach.</bdi>"
     ],
     "answer": 0,
     "why": "صباح الخير = good morning · Good morning, team."
@@ -11002,17 +11036,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "رد How are you؟",
+    "q": "رد <bdi dir=\"ltr\">How are you</bdi>؟",
     "options": [
-     "Fine, thank you.",
-     "My name is Ali.",
-     "Goodbye."
+     "<bdi dir=\"ltr\">Fine, thank you.</bdi>",
+     "<bdi dir=\"ltr\">My name is Ali.</bdi>",
+     "<bdi dir=\"ltr\">Goodbye.</bdi>"
     ],
     "answer": 0,
     "why": "Fine/Good + thanks."
    },
    {
-    "q": "good evening بتتقال؟",
+    "q": "<bdi dir=\"ltr\">good evening</bdi> بتتقال؟",
     "options": [
      "أي وقت",
      "بعد الضهر/بالليل",
@@ -11022,7 +11056,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "evening = بعد الضهر."
    },
    {
-    "q": "Nice to meet you معناها؟",
+    "q": "<bdi dir=\"ltr\">Nice to meet you</bdi> معناها؟",
     "options": [
      "مع السلامة",
      "إزيك",
@@ -11072,10 +11106,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملتين: Hello + My name is…",
+   "intro": "جملتين: <bdi dir=\"ltr\">Hello + My name is…</bdi>",
    "bullets": [
-    "Hello = أهلاً.",
-    "My name is Ali = اسمي علي."
+    "<bdi dir=\"ltr\">Hello</bdi> = أهلاً.",
+    "<bdi dir=\"ltr\">My name is Ali</bdi> = اسمي علي."
    ],
    "examples": [
     {
@@ -11097,9 +11131,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تطلب أكل وشرب بسيط وتفهم قائمة قصيرة.",
   "minutes": 20,
   "explain": [
-   "في الأكاديمية هتاكل مع الفريق: water, tea, bread, rice, chicken.",
-   "الطلب المهذب: «Water, please» أو «Can I have water, please?».",
-   "كلمات زي breakfast و lunch بتفيدك في الكلام عن يومك."
+   "في الأكاديمية هتاكل مع الفريق: <bdi dir=\"ltr\">water, tea, bread, rice, chicken.</bdi>",
+   "الطلب المهذب: <bdi dir=\"ltr\">«Water, please»</bdi> أو <bdi dir=\"ltr\">«Can I have water, please?».</bdi>",
+   "كلمات زي <bdi dir=\"ltr\">breakfast</bdi> و <bdi dir=\"ltr\">lunch</bdi> بتفيدك في الكلام عن يومك."
   ],
   "words": [
    {
@@ -11291,7 +11325,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «water»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«water»</bdi>؟",
     "options": [
      "عيش",
      "مية",
@@ -11306,10 +11340,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «عيش» — أنهي كلمة إنجليزية؟",
     "options": [
-     "water",
-     "rice",
-     "bread",
-     "chicken"
+     "<bdi dir=\"ltr\">water</bdi>",
+     "<bdi dir=\"ltr\">rice</bdi>",
+     "<bdi dir=\"ltr\">bread</bdi>",
+     "<bdi dir=\"ltr\">chicken</bdi>"
     ],
     "answer": 2,
     "why": "عيش = bread"
@@ -11325,12 +11359,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "training."
     ],
     "answer": "Eat fruit after training.",
-    "ar": "كل فاكهة بعد التدريب."
+    "ar": "كل فاكهة بعد التدريب.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Rice and chicken.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Rice and chicken.»</bdi> — إيه معناها؟",
     "options": [
      "اشرب مية لو سمحت.",
      "ممكن مية لو سمحت؟",
@@ -11345,10 +11380,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «رز» — أنهي جملة تقولها؟",
     "options": [
-     "Rice and chicken.",
-     "Water, please.",
-     "I eat bread.",
-     "Chicken, please."
+     "<bdi dir=\"ltr\">Rice and chicken.</bdi>",
+     "<bdi dir=\"ltr\">Water, please.</bdi>",
+     "<bdi dir=\"ltr\">I eat bread.</bdi>",
+     "<bdi dir=\"ltr\">Chicken, please.</bdi>"
     ],
     "answer": 0,
     "why": "رز = rice · Rice and chicken."
@@ -11358,15 +11393,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ممكن مية لو سمحت؟» =؟",
     "options": [
-     "Can I have water, please?",
-     "I water.",
-     "Water you?"
+     "<bdi dir=\"ltr\">Can I have water, please?</bdi>",
+     "<bdi dir=\"ltr\">I water.</bdi>",
+     "<bdi dir=\"ltr\">Water you?</bdi>"
     ],
     "answer": 0,
     "why": "Can I have… = ممكن آخد."
    },
    {
-    "q": "breakfast معناها؟",
+    "q": "<bdi dir=\"ltr\">breakfast</bdi> معناها؟",
     "options": [
      "عشا",
      "فطار",
@@ -11376,7 +11411,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "breakfast = فطار."
    },
    {
-    "q": "vegetables معناها؟",
+    "q": "<bdi dir=\"ltr\">vegetables</bdi> معناها؟",
     "options": [
      "فاكهة",
      "لحمة",
@@ -11426,7 +11461,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 كلمات: water, tea, bread.",
+   "intro": "3 كلمات: <bdi dir=\"ltr\">water, tea, bread.</bdi>",
    "bullets": [
     "مية · شاي · عيش"
    ],
@@ -11451,8 +11486,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 20,
   "explain": [
    "كلمات العيلة بتيجي كتير في الكلام العادي مع زمايلك الأجانب.",
-   "الفرق المهم: house = المبنى، home = البيت اللي إنت عايش فيه وإنت مرتاح فيه.",
-   "جملة بسيطة كفاية: I have two brothers. I live near the academy."
+   "الفرق المهم: <bdi dir=\"ltr\">house</bdi> = المبنى، <bdi dir=\"ltr\">home</bdi> = البيت اللي إنت عايش فيه وإنت مرتاح فيه.",
+   "جملة بسيطة كفاية: <bdi dir=\"ltr\">I have two brothers. I live near the academy.</bdi>"
   ],
   "words": [
    {
@@ -11644,7 +11679,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «family»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«family»</bdi>؟",
     "options": [
      "أب",
      "عيلة",
@@ -11659,10 +11694,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «أب» — أنهي كلمة إنجليزية؟",
     "options": [
-     "family",
-     "mother",
-     "father",
-     "brother"
+     "<bdi dir=\"ltr\">family</bdi>",
+     "<bdi dir=\"ltr\">mother</bdi>",
+     "<bdi dir=\"ltr\">father</bdi>",
+     "<bdi dir=\"ltr\">brother</bdi>"
     ],
     "answer": 2,
     "why": "أب = father"
@@ -11678,12 +11713,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "My"
     ],
     "answer": "My son plays football.",
-    "ar": "ابني بيلعب كورة."
+    "ar": "ابني بيلعب كورة.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I have two brothers.» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«I have two brothers.»</bdi> — إيه معناها؟",
     "options": [
      "عيلتي بتيجي المباراة.",
      "أنا ساكن قريب من الأكاديمية.",
@@ -11698,10 +11734,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «أم» — أنهي جملة تقولها؟",
     "options": [
-     "My mother is at home.",
-     "My family is small.",
-     "My father is a teacher.",
-     "I have one brother."
+     "<bdi dir=\"ltr\">My mother is at home.</bdi>",
+     "<bdi dir=\"ltr\">My family is small.</bdi>",
+     "<bdi dir=\"ltr\">My father is a teacher.</bdi>",
+     "<bdi dir=\"ltr\">I have one brother.</bdi>"
     ],
     "answer": 0,
     "why": "أم = mother · My mother is at home."
@@ -11709,17 +11745,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "home و house الفرق؟",
+    "q": "<bdi dir=\"ltr\">home</bdi> و <bdi dir=\"ltr\">house</bdi> الفرق؟",
     "options": [
-     "home بيتك اللي عايش فيه، house المبنى",
+     "<bdi dir=\"ltr\">home</bdi> بيتك اللي عايش فيه، <bdi dir=\"ltr\">house</bdi> المبنى",
      "نفس الحاجة",
-     "house للكورة"
+     "<bdi dir=\"ltr\">house</bdi> للكورة"
     ],
     "answer": 0,
     "why": "home = المكان اللي بتحس فيه بالبيت."
    },
    {
-    "q": "daughter معناها؟",
+    "q": "<bdi dir=\"ltr\">daughter</bdi> معناها؟",
     "options": [
      "أخت",
      "بنت",
@@ -11731,9 +11767,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«عندي أخ واحد» =؟",
     "options": [
-     "I am one brother.",
-     "I one brother.",
-     "I have one brother."
+     "<bdi dir=\"ltr\">I am one brother.</bdi>",
+     "<bdi dir=\"ltr\">I one brother.</bdi>",
+     "<bdi dir=\"ltr\">I have one brother.</bdi>"
     ],
     "answer": 2,
     "why": "I have = عندي."
@@ -11779,7 +11815,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 كلمات: family, father, mother.",
+   "intro": "3 كلمات: <bdi dir=\"ltr\">family, father, mother.</bdi>",
    "bullets": [
     "عيلة · أب · أم"
    ],
@@ -11800,12 +11836,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-4-L07": {
   "id": "U0-4-L07",
   "titleEn": "First question forms",
-  "goal": "تسأل أول أسئلة: What is this? Where is…? وتفهم الرد.",
+  "goal": "تسأل أول أسئلة: <bdi dir=\"ltr\">What is this? Where is…?</bdi> وتفهم الرد.",
   "minutes": 20,
   "explain": [
-   "السؤال في الإنجليزي بيبدأ بكلمة السؤال: What (إيه) / Where (فين) / Who (مين).",
-   "الترتيب: كلمة السؤال + is/are + الاسم. What is this? Where is the ball?",
-   "الرد قصير: It is a cone. / It is on the line."
+   "السؤال في الإنجليزي بيبدأ بكلمة السؤال: <bdi dir=\"ltr\">What (</bdi>إيه) / <bdi dir=\"ltr\">Where (</bdi>فين) / <bdi dir=\"ltr\">Who (</bdi>مين).",
+   "الترتيب: كلمة السؤال + <bdi dir=\"ltr\">is/are +</bdi> الاسم. <bdi dir=\"ltr\">What is this? Where is the ball?</bdi>",
+   "الرد قصير: <bdi dir=\"ltr\">It is a cone. / It is on the line.</bdi>"
   ],
   "words": [
    {
@@ -11884,7 +11920,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "ترتيب السؤال",
-   "body": "كلمة السؤال + is/are + الاسم: What is this? · Where is the ball? · Who is he?",
+   "body": "كلمة السؤال + <bdi dir=\"ltr\">is/are +</bdi> الاسم: <bdi dir=\"ltr\">What is this?</bdi> · <bdi dir=\"ltr\">Where is the ball?</bdi> · <bdi dir=\"ltr\">Who is he?</bdi>",
    "examples": [
     {
      "e": "Where is the ball?",
@@ -11938,7 +11974,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «what»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«what»</bdi>؟",
     "options": [
      "فين",
      "إيه",
@@ -11953,10 +11989,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «فين» — أنهي كلمة إنجليزية؟",
     "options": [
-     "what",
-     "who",
-     "where",
-     "this"
+     "<bdi dir=\"ltr\">what</bdi>",
+     "<bdi dir=\"ltr\">who</bdi>",
+     "<bdi dir=\"ltr\">where</bdi>",
+     "<bdi dir=\"ltr\">this</bdi>"
     ],
     "answer": 2,
     "why": "فين = where"
@@ -11972,12 +12008,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Where"
     ],
     "answer": "Where is the winger?",
-    "ar": "فين الجناح؟"
+    "ar": "فين الجناح؟",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «What is your name?» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«What is your name?»</bdi> — إيه معناها؟",
     "options": [
      "مين الكابتن؟",
      "فين المكتب؟",
@@ -11992,10 +12029,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «مين» — أنهي جملة تقولها؟",
     "options": [
-     "Who is the goalkeeper?",
-     "What is the plan?",
-     "Where is the winger?",
-     "This is the box."
+     "<bdi dir=\"ltr\">Who is the goalkeeper?</bdi>",
+     "<bdi dir=\"ltr\">What is the plan?</bdi>",
+     "<bdi dir=\"ltr\">Where is the winger?</bdi>",
+     "<bdi dir=\"ltr\">This is the box.</bdi>"
     ],
     "answer": 0,
     "why": "مين = who · Who is the goalkeeper?"
@@ -12005,9 +12042,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«فين الكورة؟» =؟",
     "options": [
-     "Where is the ball?",
-     "What is the ball?",
-     "Who is the ball?"
+     "<bdi dir=\"ltr\">Where is the ball?</bdi>",
+     "<bdi dir=\"ltr\">What is the ball?</bdi>",
+     "<bdi dir=\"ltr\">Who is the ball?</bdi>"
     ],
     "answer": 0,
     "why": "Where = فين."
@@ -12015,15 +12052,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«ده إيه؟» =؟",
     "options": [
-     "Who is this?",
-     "What is this?",
-     "Where is this?"
+     "<bdi dir=\"ltr\">Who is this?</bdi>",
+     "<bdi dir=\"ltr\">What is this?</bdi>",
+     "<bdi dir=\"ltr\">Where is this?</bdi>"
     ],
     "answer": 1,
     "why": "What = إيه."
    },
    {
-    "q": "who بتسأل عن؟",
+    "q": "<bdi dir=\"ltr\">who</bdi> بتسأل عن؟",
     "options": [
      "مكان",
      "وقت",
@@ -12065,9 +12102,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "سؤال واحد: What is this?",
+   "intro": "سؤال واحد: <bdi dir=\"ltr\">What is this?</bdi>",
    "bullets": [
-    "What = إيه · this = ده"
+    "<bdi dir=\"ltr\">What</bdi> = إيه · <bdi dir=\"ltr\">this</bdi> = ده"
    ],
    "examples": [
     {
@@ -12086,11 +12123,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-4-L08": {
   "id": "U0-4-L08",
   "titleEn": "Yes/no questions and short answers",
-  "goal": "تسأل سؤال بـ Is/Are وتجاوب بـ Yes/No صح.",
+  "goal": "تسأل سؤال بـ <bdi dir=\"ltr\">Is/Are</bdi> وتجاوب بـ <bdi dir=\"ltr\">Yes/No</bdi> صح.",
   "minutes": 20,
   "explain": [
-   "السؤال اللي إجابته أيوه أو لأ بيبدأ بـ Is/Are: Is this your ball?",
-   "الرد الكامل: Yes, it is. / No, it isn't. — ومش بنقول Yes, it's بس.",
+   "السؤال اللي إجابته أيوه أو لأ بيبدأ بـ <bdi dir=\"ltr\">Is/Are: Is this your ball?</bdi>",
+   "الرد الكامل: <bdi dir=\"ltr\">Yes, it is. / No, it isn't.</bdi> — ومش بنقول <bdi dir=\"ltr\">Yes, it's</bdi> بس.",
    "ده أهم نوع سؤال في الشغل: بتتأكد من معلومة بسرعة."
   ],
   "words": [
@@ -12169,8 +12206,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "sounds": [],
   "rule": {
-   "title": "سؤال Yes/No",
-   "body": "Is/Are + الفاعل + …؟ والرد: Yes, it is. / No, it isn't.",
+   "title": "سؤال <bdi dir=\"ltr\">Yes/No</bdi>",
+   "body": "<bdi dir=\"ltr\">Is/Are +</bdi> الفاعل + …؟ والرد: <bdi dir=\"ltr\">Yes, it is. / No, it isn't.</bdi>",
    "examples": [
     {
      "e": "Is this your ball?",
@@ -12216,7 +12253,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    },
    {
     "type": "say",
-    "prompt": "جاوب: Yes, it is. / No, it isn't.",
+    "prompt": "جاوب: <bdi dir=\"ltr\">Yes, it is. / No, it isn't.</bdi>",
     "model": "Yes, it is. No, it isn't."
    }
   ],
@@ -12224,7 +12261,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «yes»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«yes»</bdi>؟",
     "options": [
      "لأ",
      "أيوه",
@@ -12239,10 +12276,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «لأ» — أنهي كلمة إنجليزية؟",
     "options": [
-     "yes",
-     "is it",
-     "no",
-     "isn't"
+     "<bdi dir=\"ltr\">yes</bdi>",
+     "<bdi dir=\"ltr\">is it</bdi>",
+     "<bdi dir=\"ltr\">no</bdi>",
+     "<bdi dir=\"ltr\">isn't</bdi>"
     ],
     "answer": 2,
     "why": "لأ = no"
@@ -12258,12 +12295,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "this"
     ],
     "answer": "Is this your bag?",
-    "ar": "دي شنطتك؟"
+    "ar": "دي شنطتك؟",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Is it offside?» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Is it offside?»</bdi> — إيه معناها؟",
     "options": [
      "إنت جاهز؟",
      "إنت من القاهرة؟",
@@ -12278,10 +12316,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «هل هو» — أنهي جملة تقولها؟",
     "options": [
-     "Is it offside?",
-     "Yes, that is the plan.",
-     "No, not today.",
-     "He isn't ready."
+     "<bdi dir=\"ltr\">Is it offside?</bdi>",
+     "<bdi dir=\"ltr\">Yes, that is the plan.</bdi>",
+     "<bdi dir=\"ltr\">No, not today.</bdi>",
+     "<bdi dir=\"ltr\">He isn't ready.</bdi>"
     ],
     "answer": 0,
     "why": "هل هو = is it · Is it offside?"
@@ -12289,11 +12327,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "رد سؤال Is this your ball? بالإيجاب؟",
+    "q": "رد سؤال <bdi dir=\"ltr\">Is this your ball?</bdi> بالإيجاب؟",
     "options": [
-     "Yes, it is.",
-     "Yes, it's.",
-     "Yes, is."
+     "<bdi dir=\"ltr\">Yes, it is.</bdi>",
+     "<bdi dir=\"ltr\">Yes, it's.</bdi>",
+     "<bdi dir=\"ltr\">Yes, is.</bdi>"
     ],
     "answer": 0,
     "why": "الرد الكامل Yes, it is."
@@ -12301,15 +12339,15 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«إنت جاهز؟» =؟",
     "options": [
-     "You ready are?",
-     "Are you ready?",
-     "Is you ready?"
+     "<bdi dir=\"ltr\">You ready are?</bdi>",
+     "<bdi dir=\"ltr\">Are you ready?</bdi>",
+     "<bdi dir=\"ltr\">Is you ready?</bdi>"
     ],
     "answer": 1,
     "why": "you معاها are."
    },
    {
-    "q": "isn't معناها؟",
+    "q": "<bdi dir=\"ltr\">isn't</bdi> معناها؟",
     "options": [
      "أيوه",
      "فين",
@@ -12351,9 +12389,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "سؤال واحد: Are you ready?",
+   "intro": "سؤال واحد: <bdi dir=\"ltr\">Are you ready?</bdi>",
    "bullets": [
-    "الرد: Yes, I am. / No, I'm not."
+    "الرد: <bdi dir=\"ltr\">Yes, I am. / No, I'm not.</bdi>"
    ],
    "examples": [
     {
@@ -12377,7 +12415,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "explain": [
    "المحادثة القصيرة دي هي اللي هتحصل كل يوم: المدرب بيسأل، اللاعب بيرد.",
    "اسمع مين بيسأل ومين بيرد — ده بيحدد معنى الجملة.",
-   "الكلمات المفتاحية: ready, tired, position, again."
+   "الكلمات المفتاحية: <bdi dir=\"ltr\">ready, tired, position, again.</bdi>"
   ],
   "words": [
    {
@@ -12485,7 +12523,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «tired»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«tired»</bdi>؟",
     "options": [
      "تمام",
      "تعبان",
@@ -12500,10 +12538,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «تمام» — أنهي كلمة إنجليزية؟",
     "options": [
-     "tired",
-     "minute",
-     "okay",
-     "position"
+     "<bdi dir=\"ltr\">tired</bdi>",
+     "<bdi dir=\"ltr\">minute</bdi>",
+     "<bdi dir=\"ltr\">okay</bdi>",
+     "<bdi dir=\"ltr\">position</bdi>"
     ],
     "answer": 2,
     "why": "تمام = okay"
@@ -12519,12 +12557,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Stay"
     ],
     "answer": "Stay in your position.",
-    "ar": "خليك في مركزك."
+    "ar": "خليك في مركزك.",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Are you tired?» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Are you tired?»</bdi> — إيه معناها؟",
     "options": [
      "تمام، مرة كمان.",
      "دقيقة لو سمحت.",
@@ -12539,10 +12578,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «دقيقة» — أنهي جملة تقولها؟",
     "options": [
-     "One minute rest.",
-     "Are you tired?",
-     "Okay, one more time.",
-     "Stay in your position."
+     "<bdi dir=\"ltr\">One minute rest.</bdi>",
+     "<bdi dir=\"ltr\">Are you tired?</bdi>",
+     "<bdi dir=\"ltr\">Okay, one more time.</bdi>",
+     "<bdi dir=\"ltr\">Stay in your position.</bdi>"
     ],
     "answer": 0,
     "why": "دقيقة = minute · One minute rest."
@@ -12550,7 +12589,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "لو اللاعب قال I am tired، المدرب يعمل إيه؟",
+    "q": "لو اللاعب قال <bdi dir=\"ltr\">I am tired</bdi>، المدرب يعمل إيه؟",
     "options": [
      "يديله راحة",
      "يخليه يجري أكتر",
@@ -12560,7 +12599,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "tired = تعبان، محتاج راحة."
    },
    {
-    "q": "position معناها؟",
+    "q": "<bdi dir=\"ltr\">position</bdi> معناها؟",
     "options": [
      "كورة",
      "مركز/وضع",
@@ -12570,7 +12609,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "position = مركز."
    },
    {
-    "q": "Okay معناها؟",
+    "q": "<bdi dir=\"ltr\">Okay</bdi> معناها؟",
     "options": [
      "لأ",
      "استنى",
@@ -12608,7 +12647,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "جملتين: Are you tired? / One minute.",
+   "intro": "جملتين: <bdi dir=\"ltr\">Are you tired? / One minute.</bdi>",
    "bullets": [
     "تعبان؟ · دقيقة."
    ],
@@ -12629,11 +12668,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U0-4-L10": {
   "id": "U0-4-L10",
   "titleEn": "Pre-A1 review and level test",
-  "goal": "مراجعة كبرى لكل Pre-A1 واختبار مستوى يحدد إذا كنت جاهز لـ A1.1.",
+  "goal": "مراجعة كبرى لكل <bdi dir=\"ltr\">Pre-A1</bdi> واختبار مستوى يحدد إذا كنت جاهز لـ <bdi dir=\"ltr\">A1.1.</bdi>",
   "minutes": 25,
   "explain": [
    "المراجعة دي بتجمع كل حاجة: الحروف والأصوات، الأرقام، الأوامر، الملعب والأدوات، التعريف بنفسك، الأسئلة البسيطة.",
-   "لو عدّيت الاختبار ده بدرجة كويسة، إنت جاهز لمرحلة A1.1 (أوامر الحصة الكاملة وروتين التدريب).",
+   "لو عدّيت الاختبار ده بدرجة كويسة، إنت جاهز لمرحلة <bdi dir=\"ltr\">A1.1 (</bdi>أوامر الحصة الكاملة وروتين التدريب).",
    "لو لأ، مفيش مشكلة: التطبيق هيرشح لك الدروس اللي محتاجة مراجعة."
   ],
   "words": [
@@ -12730,7 +12769,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «level»؟",
+    "q": "إيه معنى <bdi dir=\"ltr\">«level»</bdi>؟",
     "options": [
      "مبتدئ",
      "مستوى",
@@ -12745,10 +12784,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "عايز تقول «مبتدئ» — أنهي كلمة إنجليزية؟",
     "options": [
-     "level",
-     "ready for",
-     "beginner",
-     "well done"
+     "<bdi dir=\"ltr\">level</bdi>",
+     "<bdi dir=\"ltr\">ready for</bdi>",
+     "<bdi dir=\"ltr\">beginner</bdi>",
+     "<bdi dir=\"ltr\">well done</bdi>"
     ],
     "answer": 2,
     "why": "مبتدئ = beginner"
@@ -12764,16 +12803,17 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "the"
     ],
     "answer": "Ready for the match?",
-    "ar": "جاهز للمباراة؟"
+    "ar": "جاهز للمباراة؟",
+    "options": []
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «Well done!» — إيه معناها؟",
+    "q": "المدرب قال: <bdi dir=\"ltr\">«Well done!»</bdi> — إيه معناها؟",
     "options": [
      "برافو، حصة كويسة.",
      "أنا مبتدئ في الإنجليزي.",
-     "أنا جاهز لـ A1.",
+     "أنا جاهز لـ <bdi dir=\"ltr\">A1.</bdi>",
      "برافو!"
     ],
     "answer": 3,
@@ -12784,10 +12824,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "إنت في التمرين وعايز تستخدم «جاهز لـ» — أنهي جملة تقولها؟",
     "options": [
-     "Ready for the match?",
-     "The level of the group is high.",
-     "Beginners need simple drills.",
-     "Well done, good session."
+     "<bdi dir=\"ltr\">Ready for the match?</bdi>",
+     "<bdi dir=\"ltr\">The level of the group is high.</bdi>",
+     "<bdi dir=\"ltr\">Beginners need simple drills.</bdi>",
+     "<bdi dir=\"ltr\">Well done, good session.</bdi>"
     ],
     "answer": 0,
     "why": "جاهز لـ = ready for · Ready for the match?"
@@ -12797,9 +12837,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«لمّ الكور» =؟",
     "options": [
-     "Collect the balls.",
-     "Pass the balls.",
-     "Shoot the balls."
+     "<bdi dir=\"ltr\">Collect the balls.</bdi>",
+     "<bdi dir=\"ltr\">Pass the balls.</bdi>",
+     "<bdi dir=\"ltr\">Shoot the balls.</bdi>"
     ],
     "answer": 0,
     "why": "collect = لمّ."
@@ -12807,9 +12847,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«فين المرمى؟» =؟",
     "options": [
-     "Who is the goal?",
-     "Where is the goal?",
-     "What is the goal?"
+     "<bdi dir=\"ltr\">Who is the goal?</bdi>",
+     "<bdi dir=\"ltr\">Where is the goal?</bdi>",
+     "<bdi dir=\"ltr\">What is the goal?</bdi>"
     ],
     "answer": 1,
     "why": "Where = فين."
@@ -12817,9 +12857,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«أنا مدرب من مصر» =؟",
     "options": [
-     "I coach from Egypt am.",
-     "I from Egypt coach.",
-     "I am a coach from Egypt."
+     "<bdi dir=\"ltr\">I coach from Egypt am.</bdi>",
+     "<bdi dir=\"ltr\">I from Egypt coach.</bdi>",
+     "<bdi dir=\"ltr\">I am a coach from Egypt.</bdi>"
     ],
     "answer": 2,
     "why": "I am a coach from Egypt."
@@ -12857,9 +12897,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "راجع 10 كلمات و5 أوامر بس.",
+   "intro": "راجع <bdi dir=\"ltr\">10</bdi> كلمات و5 أوامر بس.",
    "bullets": [
-    "ball · cone · goal · pass · team · run · stop · look · listen · stand"
+    "<bdi dir=\"ltr\">ball</bdi> · <bdi dir=\"ltr\">cone</bdi> · <bdi dir=\"ltr\">goal</bdi> · <bdi dir=\"ltr\">pass</bdi> · <bdi dir=\"ltr\">team</bdi> · <bdi dir=\"ltr\">run</bdi> · <bdi dir=\"ltr\">stop</bdi> · <bdi dir=\"ltr\">look</bdi> · <bdi dir=\"ltr\">listen</bdi> · <bdi dir=\"ltr\">stand</bdi>"
    ],
    "examples": [
     {
