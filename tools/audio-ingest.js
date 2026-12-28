@@ -20,6 +20,7 @@ if (fs.existsSync(genPath)) {
 }
 
 let ok = 0, skip = 0, fail = 0, bytes = 0, seconds = 0;
+const listening = {};
 const rows = fs.readFileSync(mapPath, "utf8").split("\n").map((l) => l.trim()).filter(Boolean);
 rows.forEach((line) => {
   const [id, src] = line.split("\t");
@@ -47,6 +48,32 @@ rows.forEach((line) => {
   }
 });
 
+/* تجميع دروس الاستماع: كل سطر اتولّد لوحده (بصوت متكلمه)، وبيتلزق في ملف واحد لكل درس */
+let lxDone = 0, lxSkip = 0;
+const planPath = D("audio/listening-plan.json");
+if (fs.existsSync(planPath)) {
+  const plan = JSON.parse(fs.readFileSync(planPath, "utf8"));
+  Object.keys(plan).forEach((lid) => {
+    const ids = plan[lid];
+    const have = ids.every((i) => files[i] && fs.existsSync(D(files[i].file)));
+    if (!have) { lxSkip++; return; }
+    const listFile = "/tmp/mce-concat-" + lid + ".txt";
+    fs.writeFileSync(listFile, ids.map((i) => "file '" + D(files[i].file) + "'").join("\n") + "\n");
+    const outRel = "audio/listening/" + lid + ".mp3";
+    const outAbs = D(outRel);
+    fs.mkdirSync(path.dirname(outAbs), { recursive: true });
+    try {
+      execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listFile, "-ac", "1", "-ar", "24000", "-b:a", "32k", outAbs], { stdio: "pipe" });
+      const d = parseFloat(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", outAbs]).toString().trim()) || 0;
+      listening[lid] = { file: outRel, dur: Math.round(d * 100) / 100, bytes: fs.statSync(outAbs).size };
+      lxDone++;
+    } catch (e) {
+      console.error("فشل تجميع درس الاستماع " + lid + ": " + String(e.message).split("\n")[0]);
+      lxSkip++;
+    }
+  });
+}
+
 const total = Object.keys(files).length;
 fs.writeFileSync(genPath, JSON.stringify({
   updated_at: new Date().toISOString(),
@@ -54,9 +81,11 @@ fs.writeFileSync(genPath, JSON.stringify({
   note: "الصوت مولّد بالذكاء الاصطناعي (Gemini TTS) — مش تسجيل بشري.",
   count: total,
   bytes: Object.values(files).reduce((a, f) => a + (f.bytes || 0), 0),
+  listening,
   files
 }, null, 1));
 
 console.log("اتحوّل: " + ok + " · فشل: " + fail + " · إجمالي المولّد: " + total + " من " + (manifest.counts || {}).entries);
 console.log("حجم المولّد: " + (Object.values(files).reduce((a, f) => a + (f.bytes || 0), 0) / 1048576).toFixed(2) + " ميجا · مدة: " + (seconds / 60).toFixed(1) + " دقيقة");
+console.log("دروس استماع اتجمّعت: " + lxDone + " · ناقصة: " + lxSkip);
 console.log("الخطوة الجاية: node tools/build-audio.js");

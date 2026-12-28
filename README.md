@@ -45,6 +45,9 @@ docs/                   الحالة والاختبار والمصادر
 ```
 node tools/build.js          # الخريطة + الدروس من content/
 node tools/build-glossary.js # المعجم
+node tools/apply-glossary-fixes.js # تصحيحات المعجم + IPA + الأخطاء الشائعة (لازم بعد build-glossary)
+node tools/build-mistakes.js # صفحة الأخطاء الشائعة
+node tools/build-audio.js    # مانيفست الصوت + الطابور
 node tools/stats.js          # كل الأرقام + نسبة الإنجاز من قائمة مهام موزونة
 node tools/build-listening.js # دروس الاستماع + manifest الصوت + سجل قبل/بعد
 node tools/listening-report.js # listening-rebuild.md

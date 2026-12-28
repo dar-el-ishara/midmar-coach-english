@@ -66,7 +66,8 @@ const TIERS = {
   2: "جمل الدروس: أمثلة + تطبيق كروي + أوامر",
   3: "المعجم كامل (نطق ١٨٥٩ مصطلح)",
   4: "المواقف العشرة (حوار كامل بالأدوار)",
-  5: "اختبارات الخروج + خيارات التدريبات"
+  5: "اختبارات الخروج + خيارات التدريبات",
+  6: "دروس الاستماع الـ٣٠ (حوار) — بتتجمّع ملف واحد لكل درس"
 };
 
 const seen = new Map(); // key → entry
@@ -109,7 +110,7 @@ const isHoldListening = (lid) => LISTENING.indexOf(lid) !== -1;
 /* طبقة ١ و٢: الدروس */
 Object.keys(L).forEach((lid) => {
   const l = L[lid];
-  const hold = isHoldListening(lid) ? HOLD_LISTENING : null;
+  const hold = null; /* دروس الاستماع اتدمجت — مفيش إيقاف */
   (l.words || []).forEach((w) => {
     add(w.en, "pron", 1, lid, hold);
     if (w.ex && w.ex.e) add(w.ex.e, "coach", 2, lid, hold);
@@ -127,14 +128,26 @@ Object.keys(L).forEach((lid) => {
 /* الشرح بالعربي (دور عربي مستقل) */
 Object.keys(L).forEach((lid) => {
   const l = L[lid];
-  const hold = isHoldListening(lid) ? HOLD_LISTENING : null;
+  const hold = null;
   if (l.goal) add(l.goal, "arabic", 2, lid, hold);
   (l.explain || []).forEach((x) => add(x, "arabic", 2, lid, hold));
   if (l.simpler && l.simpler.intro) add(l.simpler.intro, "arabic", 2, lid, hold);
 });
 
-/* طبقة ٣: المعجم */
-G.forEach((g) => { if (g.en) add(g.en, "pron", 3, "glossary", HOLD_GLOSSARY); });
+/* طبقة ٣: المعجم — من عقد الصوت اللي وكيل المعجم جهّزه (docs/glossary-audio-manifest.json):
+   حرف = اسم الحرف + صوته + كلمة المثال · word+example = الكلمة ثم المثال · word = الكلمة بس. */
+const GAUDIO = {};
+const GAM_PATH = D("docs/glossary-audio-manifest.json");
+if (fs.existsSync(GAM_PATH)) {
+  const gam = JSON.parse(fs.readFileSync(GAM_PATH, "utf8"));
+  (gam.items || []).forEach((it) => {
+    if (!it || !it.text) return;
+    add(it.text, "pron", 3, "glossary", null);
+    if (it.id) GAUDIO[it.id] = it.text;
+  });
+} else {
+  G.forEach((g) => { if (g.en) add(g.en, "pron", 3, "glossary", HOLD_GLOSSARY); });
+}
 
 /* طبقة ٤: المواقف — كل متحدث بدور صوتي */
 S.forEach((sc) => {
@@ -145,6 +158,26 @@ S.forEach((sc) => {
   });
   (sc.phrases || []).forEach((p) => add(p.en, "coach", 4, sc.id));
 });
+
+/* طبقة ٦: دروس الاستماع — كل سطر بدور المتكلم، والترتيب في خطة تجميع */
+const LISTEN_PLAN = {};
+const LDIR = D("content/listening/scripts");
+if (fs.existsSync(LDIR)) {
+  fs.readdirSync(LDIR).filter((f) => /\.txt$/.test(f)).sort().forEach((f) => {
+    const lid = f.replace(/\.txt$/, "");
+    const lines = fs.readFileSync(path.join(LDIR, f), "utf8").split("\n").map((x) => x.trim()).filter(Boolean);
+    const order = [];
+    lines.forEach((ln) => {
+      const m = ln.match(/^([A-Za-z][A-Za-z ]{0,20}):\s*(.+)$/);
+      const who = m ? m[1] : "";
+      const text = m ? m[2] : ln;
+      const role = /player|kid|boy|girl/i.test(who) ? "player" : "coach";
+      add(text, role, 6, "listen:" + lid, null);
+      order.push(id(text.trim(), role));
+    });
+    if (order.length) LISTEN_PLAN[lid] = order;
+  });
+}
 
 /* طبقة ٥: اختبارات الخروج */
 T.forEach((t) => {
@@ -186,7 +219,7 @@ fs.mkdirSync(D("audio"), { recursive: true });
 fs.writeFileSync(D("audio/manifest.json"), JSON.stringify(manifest, null, 1));
 
 /* خريطة خفيفة للتطبيق: بس الملفات اللي اتولدت فعلًا (فاضية دلوقتي) */
-const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, files: {} };
+const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, gAudio: GAUDIO, files: {} };
 map.texts = entries.length;
 map.chars = chars;
 map.estimatedBytes = estBytes;
@@ -220,6 +253,7 @@ const queue = ready
   .slice()
   .sort((a, b) => (a.tier - b.tier) || a.role.localeCompare(b.role) || (a.where || "").localeCompare(b.where || ""))
   .map((e) => ({ id: e.id, role: e.role, voice: ROLES[e.role].voice, tier: e.tier, where: e.where, text: e.text, instructions: ROLES[e.role].instructions }));
+fs.writeFileSync(D("audio/listening-plan.json"), JSON.stringify(LISTEN_PLAN, null, 1));
 fs.writeFileSync(D("audio/queue.jsonl"), queue.map((q) => JSON.stringify(q)).join("\n") + "\n");
 /* عينة تجريبية: ٦ بنود من كل صوت */
 const pilot = [];
