@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-28T10:16:34.538Z",
+ "generated_at": "2026-12-28T10:17:00.848Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -82,8 +82,8 @@
    "4": 96,
    "6": 467
   },
-  "chars": 365537,
-  "estimatedBytes": 219322200,
+  "chars": 365942,
+  "estimatedBytes": 219565200,
   "byHold": {
    "ready": 10256
   },
@@ -67321,11 +67321,11 @@
    "where": "U4-7-L01"
   },
   {
-   "id": "441cc55f2b3e",
+   "id": "49488bb34b23",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: If + had + التصريف التالت, would have + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
-   "file": "audio/arabic/441cc55f2b3e.mp3",
+   "text": "الشكل: If + had + past participle, would have + past participle. يعني: لو + كان + التصريف التالت، كان + هيبقى + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
+   "file": "audio/arabic/49488bb34b23.mp3",
    "n": 1,
    "where": "U4-7-L01"
   },
@@ -67384,11 +67384,11 @@
    "where": "U4-7-L02"
   },
   {
-   "id": "1cc4c9bdb595",
+   "id": "687540290ca5",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: was/were + التصريف التالت. المثال: The goal was scored from a cut-back.",
-   "file": "audio/arabic/1cc4c9bdb595.mp3",
+   "text": "الشكل: was/were + past participle (التصريف التالت). المثال: The goal was scored from a cut-back.",
+   "file": "audio/arabic/687540290ca5.mp3",
    "n": 1,
    "where": "U4-7-L02"
   },
@@ -67447,11 +67447,11 @@
    "where": "U4-7-L03"
   },
   {
-   "id": "df440ade7b45",
+   "id": "fc17d33bb0ed",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: said + (that) + جملة، أو told + الشخص + to + فعل. المثال: He told us to hold the line.",
-   "file": "audio/arabic/df440ade7b45.mp3",
+   "text": "الشكل: he said + that + clause ، أو he told + person + to + verb. المثال: He told us to hold the line.",
+   "file": "audio/arabic/fc17d33bb0ed.mp3",
    "n": 1,
    "where": "U4-7-L03"
   },
@@ -67528,11 +67528,11 @@
    "where": "U4-7-L04"
   },
   {
-   "id": "fb29700573a9",
+   "id": "920ec38da799",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: اسم + , + who/which/whose/where + معلومة + , + باقي الجملة. المثال: Ali, who joined in 2023, starts on the left.",
-   "file": "audio/arabic/fb29700573a9.mp3",
+   "text": "الشكل: Ali, who joined in 2023, starts on the left. يعني: الاسم، وبعده فاصلة، وبعدها who أو which أو whose أو where، وبعدها معلومة إضافية، وبعدها فاصلة، وبعدها باقي الجملة.",
+   "file": "audio/arabic/920ec38da799.mp3",
    "n": 1,
    "where": "U4-7-L04"
   },
@@ -70606,11 +70606,11 @@
    "where": "U5-7-L01"
   },
   {
-   "id": "15d2d8edbd24",
+   "id": "ad1258c65869",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: modal + have + التصريف التالت. المثال: We should have closed the far side.",
-   "file": "audio/arabic/15d2d8edbd24.mp3",
+   "text": "الشكل: modal + have + past participle (التصريف التالت). المثال: We should have closed the far side.",
+   "file": "audio/arabic/ad1258c65869.mp3",
    "n": 1,
    "where": "U5-7-L01"
   },
@@ -70732,11 +70732,11 @@
    "where": "U5-7-L02"
   },
   {
-   "id": "14c4eaef8c62",
+   "id": "7848a2e4945b",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: أداة نفي في الأول + فعل مساعد + الفاعل + الفعل الأساسي. المثال: Not once did we press together.",
-   "file": "audio/arabic/14c4eaef8c62.mp3",
+   "text": "الشكل: Never have I seen a line so high. يعني: أداة نفي في أول الجملة، وبعدها الفعل المساعد، وبعدها الفاعل، وبعدها الفعل الأساسي. المثال: Not once did we press together.",
+   "file": "audio/arabic/7848a2e4945b.mp3",
    "n": 1,
    "where": "U5-7-L02"
   },
@@ -70831,11 +70831,11 @@
    "where": "U5-7-L02"
   },
   {
-   "id": "11001356e472",
+   "id": "7d2f466cd294",
    "role": "coach",
    "tier": 2,
-   "text": "Hardly ... when.",
-   "file": "audio/coach/11001356e472.mp3",
+   "text": "Hardly... when.",
+   "file": "audio/coach/7d2f466cd294.mp3",
    "n": 1,
    "where": "U5-7-L02"
   },
@@ -70849,11 +70849,11 @@
    "where": "U5-7-L03"
   },
   {
-   "id": "ba0c97b5b520",
+   "id": "7703ed55fabe",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: What + الجملة + is/was + التركيز. المثال: What we lacked was a forward pass after recovery.",
-   "file": "audio/arabic/ba0c97b5b520.mp3",
+   "text": "الشكل: What we lacked was a forward pass. يعني: What + الجملة + was + الحاجة اللي عايز تركز عليها. المثال: What we lacked was a forward pass after recovery.",
+   "file": "audio/arabic/7703ed55fabe.mp3",
    "n": 1,
    "where": "U5-7-L03"
   },
@@ -70930,11 +70930,11 @@
    "where": "U5-7-L04"
   },
   {
-   "id": "f5322b447771",
+   "id": "f9a82fd13fea",
    "role": "arabic",
    "tier": 2,
-   "text": "الشكل: Although / Even though + جملة كاملة، أو Despite / In spite of + اسم أو فعل + ing.",
-   "file": "audio/arabic/f5322b447771.mp3",
+   "text": "الشكل: Although we pressed well, we lost the second ball. يعني: although أو even though + جملة كاملة. والبديل: Despite the pressure, we lost the second ball. يعني: despite أو in spite of + اسم أو فعل + ing.",
+   "file": "audio/arabic/f9a82fd13fea.mp3",
    "n": 1,
    "where": "U5-7-L04"
   },
