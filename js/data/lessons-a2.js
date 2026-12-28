@@ -1,4 +1,4 @@
-/* دروس a2 — 20 درسًا مكتوبًا */
+/* دروس a2 — 30 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -5831,6 +5831,2871 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "You improved a lot.",
     "a": "اتحسنت كتير."
+   }
+  ]
+ },
+ "U3-3-L01": {
+  "id": "U3-3-L01",
+  "titleEn": "Writing session objectives",
+  "goal": "تكتب هدف الحصة بجملة إنجليزي واضحة.",
+  "minutes": 24,
+  "explain": [
+   "الصيغة: By the end of the session, players will be able to…",
+   "مثال: By the end of the session, players will be able to press in pairs.",
+   "هدف واحد واضح أفضل من عشرة."
+  ],
+  "words": [
+   {
+    "en": "objective",
+    "ar": "هدف",
+    "pron": "أوبجيكتيف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One clear objective.",
+     "a": "هدف واحد واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "by the end of",
+    "ar": "بنهاية",
+    "pron": "باي ذي إند أوف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "By the end of the session…",
+     "a": "بنهاية الحصة…"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "be able to",
+    "ar": "يقدر",
+    "pron": "بي إيبل تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Players will be able to pass.",
+     "a": "اللاعيبة هيقدروا يمرروا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session",
+    "ar": "حصة",
+    "pron": "سيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A 60-minute session.",
+     "a": "حصة 60 دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "focus on",
+    "ar": "يركز على",
+    "pron": "فوكَس أون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We focus on pressing.",
+     "a": "بنركز على الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "outcome",
+    "ar": "نتيجة",
+    "pron": "أوتكَم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The outcome is clear.",
+     "a": "النتيجة واضحة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "صيغة الهدف",
+   "body": "By the end of the session, players will be able to + فعل.",
+   "examples": [
+    {
+     "e": "By the end of the session, players will be able to press in pairs.",
+     "a": "بنهاية الحصة اللاعيبة هيقدروا يضغطوا في أزواج."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "By the end of the day, I finish the report.",
+     "a": "بنهاية اليوم بخلص التقرير."
+    },
+    {
+     "e": "I focus on one thing.",
+     "a": "بركز على حاجة واحدة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The objective is to keep the ball.",
+     "a": "الهدف هو الاحتفاظ بالكورة."
+    },
+    {
+     "e": "We focus on the first touch.",
+     "a": "بنركز على أول لمسة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب هدف حصة واحدة",
+    "model": "By the end of the session, players will be able to pass with the first touch."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الهدف بصوت عالي",
+    "model": "By the end of the session, players will be able to press in pairs."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «objective»؟",
+    "options": [
+     "هدف",
+     "بنهاية",
+     "يقدر",
+     "حصة"
+    ],
+    "answer": 0,
+    "why": "objective = هدف"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بنهاية» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "objective",
+     "by the end of",
+     "be able to",
+     "session"
+    ],
+    "answer": 1,
+    "why": "بنهاية = by the end of"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "to",
+     "The",
+     "the",
+     "keep",
+     "ball.",
+     "objective"
+    ],
+    "answer": "The objective is to keep the ball.",
+    "ar": "الهدف هو الاحتفاظ بالكورة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The objective is to keep the ball.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يقدر",
+     "حصة",
+     "الهدف هو الاحتفاظ بالكورة.",
+     "بنهاية اليوم بخلص التقرير."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الهدف هو الاحتفاظ بالكورة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يقدر» — تقول إيه في الملعب؟",
+    "options": [
+     "objective",
+     "by the end of",
+     "session",
+     "be able to"
+    ],
+    "answer": 3,
+    "why": "يقدر = be able to"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "objective معناها؟",
+    "options": [
+     "هدف",
+     "تمرين",
+     "ملعب"
+    ],
+    "answer": 0,
+    "why": "objective = هدف."
+   },
+   {
+    "q": "«بنهاية الحصة» =؟",
+    "options": [
+     "By the end of the session",
+     "At the start of the session",
+     "After the session"
+    ],
+    "answer": 0,
+    "why": "By the end of the session."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "objective",
+     "back": "هدف"
+    },
+    {
+     "front": "by the end of",
+     "back": "بنهاية"
+    },
+    {
+     "front": "be able to",
+     "back": "يقدر"
+    },
+    {
+     "front": "session",
+     "back": "حصة"
+    },
+    {
+     "front": "focus on",
+     "back": "يركز على"
+    },
+    {
+     "front": "outcome",
+     "back": "نتيجة"
+    }
+   ],
+   "prev": [
+    "U3-2-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "هدفك: By the end of the session…",
+   "bullets": [
+    "بنهاية الحصة…"
+   ],
+   "examples": [
+    {
+     "e": "By the end of the session, players can pass.",
+     "a": "بنهاية الحصة اللاعيبة بتعرف تمرر."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One clear objective.",
+    "a": "هدف واحد واضح."
+   }
+  ]
+ },
+ "U3-3-L02": {
+  "id": "U3-3-L02",
+  "titleEn": "Structuring a 60-minute session",
+  "goal": "تقسم حصة 60 دقيقة لأجزاء بأسمائها الإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "التقسيم: warm-up (10) · technical (15) · tactical (15) · game (15) · cool-down (5).",
+   "الجمل: Start with a warm-up. Finish with a cool-down.",
+   "كل جزء له هدف صغير."
+  ],
+  "words": [
+   {
+    "en": "warm-up",
+    "ar": "تسخين",
+    "pron": "وورم أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten-minute warm-up.",
+     "a": "تسخين عشر دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "technical",
+    "ar": "فني",
+    "pron": "تكنيكال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Technical part: passing.",
+     "a": "الجزء الفني: التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tactical",
+    "ar": "تكتيكي",
+    "pron": "تكتيكال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Tactical part: pressing.",
+     "a": "الجزء التكتيكي: الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cool-down",
+    "ar": "تبريد",
+    "pron": "كول داون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Finish with a cool-down.",
+     "a": "اختم بتبريد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "block",
+    "ar": "جزء",
+    "pron": "بلوك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The last block is a game.",
+     "a": "آخر جزء لعبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "minutes",
+    "ar": "دقايق",
+    "pron": "مينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Fifteen minutes.",
+     "a": "خمستاشر دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "start with",
+    "ar": "ابدأ بـ",
+    "pron": "ستارت ويث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start with a warm-up.",
+     "a": "ابدأ بتسخين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "finish with",
+    "ar": "اختم بـ",
+    "pron": "فينش ويث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Finish with a cool-down.",
+     "a": "اختم بتبريد"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Start with a warm-up.",
+     "a": "ابدأ بتسخين."
+    },
+    {
+     "e": "Finish with a cool-down.",
+     "a": "اختم بتبريد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Technical for fifteen minutes, then tactical.",
+     "a": "فني خمستاشر دقيقة، بعدين تكتيكي."
+    },
+    {
+     "e": "The last block is a game.",
+     "a": "آخر جزء لعبة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقسيم حصة 60 دقيقة",
+    "model": "Warm-up 10 minutes. Technical 15 minutes. Tactical 15 minutes. Game 15 minutes. Cool-down 5 minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح التقسيم",
+    "model": "We start with a ten-minute warm-up. Then technical work, tactical work and a game. We finish with a cool-down."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «warm-up»؟",
+    "options": [
+     "تسخين",
+     "فني",
+     "تكتيكي",
+     "تبريد"
+    ],
+    "answer": 0,
+    "why": "warm-up = تسخين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «فني» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "warm-up",
+     "technical",
+     "tactical",
+     "cool-down"
+    ],
+    "answer": 1,
+    "why": "فني = technical"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "for",
+     "then",
+     "fifteen",
+     "minutes,",
+     "Technical",
+     "tactical."
+    ],
+    "answer": "Technical for fifteen minutes, then tactical.",
+    "ar": "فني خمستاشر دقيقة، بعدين تكتيكي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Technical for fifteen minutes, then tactical.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تكتيكي",
+     "تبريد",
+     "فني خمستاشر دقيقة، بعدين تكتيكي.",
+     "ابدأ بتسخين."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: فني خمستاشر دقيقة، بعدين تكتيكي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تكتيكي» — تقول إيه في الملعب؟",
+    "options": [
+     "warm-up",
+     "technical",
+     "cool-down",
+     "tactical"
+    ],
+    "answer": 3,
+    "why": "تكتيكي = tactical"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "warm-up معناها؟",
+    "options": [
+     "تسخين",
+     "تبريد",
+     "تمرين"
+    ],
+    "answer": 0,
+    "why": "warm-up = تسخين."
+   },
+   {
+    "q": "«اختم بتبريد» =؟",
+    "options": [
+     "Finish with a cool-down.",
+     "Start with a cool-down.",
+     "Finish with a game."
+    ],
+    "answer": 0,
+    "why": "finish with a cool-down."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "warm-up",
+     "back": "تسخين"
+    },
+    {
+     "front": "technical",
+     "back": "فني"
+    },
+    {
+     "front": "tactical",
+     "back": "تكتيكي"
+    },
+    {
+     "front": "cool-down",
+     "back": "تبريد"
+    },
+    {
+     "front": "block",
+     "back": "جزء"
+    },
+    {
+     "front": "minutes",
+     "back": "دقايق"
+    },
+    {
+     "front": "start with",
+     "back": "ابدأ بـ"
+    },
+    {
+     "front": "finish with",
+     "back": "اختم بـ"
+    }
+   ],
+   "prev": [
+    "U3-3-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: warm-up, practice, game.",
+   "bullets": [
+    "تسخين · تمرين · لعبة"
+   ],
+   "examples": [
+    {
+     "e": "Start with a warm-up.",
+     "a": "ابدأ بتسخين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Ten-minute warm-up.",
+    "a": "تسخين عشر دقايق."
+   }
+  ]
+ },
+ "U3-3-L03": {
+  "id": "U3-3-L03",
+  "titleEn": "Progression from drill to game",
+  "goal": "تشرح التدرج من تمرين مغلق للعبة كاملة.",
+  "minutes": 24,
+  "explain": [
+   "التدرج: unopposed → passive → semi-opposed → game.",
+   "الجمل: Start unopposed, then add a defender. Finish with a game.",
+   "التدرج الصح بيخلي اللاعب يتعلم من غير ما يتوه."
+  ],
+  "words": [
+   {
+    "en": "drill",
+    "ar": "تمرين",
+    "pron": "دريل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A simple drill.",
+     "a": "تمرين بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progression",
+    "ar": "تدرج",
+    "pron": "پروجريشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The progression is clear.",
+     "a": "التدرج واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "unopposed",
+    "ar": "بدون مقاومة",
+    "pron": "أنوپوزد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start unopposed.",
+     "a": "ابدأ بدون مقاومة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "passive",
+    "ar": "مقاومة سلبية",
+    "pron": "پاسيڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Then passive defending.",
+     "a": "بعدين دفاع سلبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "semi-opposed",
+    "ar": "نصف مقاومة",
+    "pron": "سيمي أوبوزد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Semi-opposed practice.",
+     "a": "تمرين نصف مقاومة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "add a defender",
+    "ar": "ضيف مدافع",
+    "pron": "آد أ ديفندَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Add a defender.",
+     "a": "ضيف مدافع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "game-related",
+    "ar": "مرتبط باللعبة",
+    "pron": "جيم ريليتد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A game-related practice.",
+     "a": "تمرين مرتبط باللعبة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Start easy, then harder.",
+     "a": "ابدأ سهل، بعدين أصعب."
+    },
+    {
+     "e": "Step by step.",
+     "a": "خطوة بخطوة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Start unopposed, then semi-opposed, then a game.",
+     "a": "ابدأ بدون مقاومة، بعدين نصف مقاومة، بعدين لعبة."
+    },
+    {
+     "e": "Add a defender after five minutes.",
+     "a": "ضيف مدافع بعد 5 دقايق."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 خطوات تدرج",
+    "model": "Start unopposed. Then passive defending. Finish with a game."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح التدرج",
+    "model": "We start unopposed and add a defender. Then semi-opposed, and finish with a game."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «drill»؟",
+    "options": [
+     "تمرين",
+     "تدرج",
+     "بدون مقاومة",
+     "مقاومة سلبية"
+    ],
+    "answer": 0,
+    "why": "drill = تمرين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تدرج» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "drill",
+     "progression",
+     "unopposed",
+     "passive"
+    ],
+    "answer": 1,
+    "why": "تدرج = progression"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "then",
+     "then",
+     "Start",
+     "game.",
+     "unopposed,",
+     "semi-opposed,"
+    ],
+    "answer": "Start unopposed, then semi-opposed, then a game.",
+    "ar": "ابدأ بدون مقاومة، بعدين نصف مقاومة، بعدين لعبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Start unopposed, then semi-opposed, then a game.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بدون مقاومة",
+     "مقاومة سلبية",
+     "ابدأ بدون مقاومة، بعدين نصف مقاومة، بعدين لعبة.",
+     "ابدأ سهل، بعدين أصعب."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: ابدأ بدون مقاومة، بعدين نصف مقاومة، بعدين لعبة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بدون مقاومة» — تقول إيه في الملعب؟",
+    "options": [
+     "drill",
+     "progression",
+     "passive",
+     "unopposed"
+    ],
+    "answer": 3,
+    "why": "بدون مقاومة = unopposed"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "unopposed معناها؟",
+    "options": [
+     "بدون مقاومة",
+     "بمقاومة كاملة",
+     "لعبة"
+    ],
+    "answer": 0,
+    "why": "unopposed = بدون مقاومة."
+   },
+   {
+    "q": "progression =؟",
+    "options": [
+     "تدرج",
+     "تمرين",
+     "مقاومة"
+    ],
+    "answer": 0,
+    "why": "progression = تدرج."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "drill",
+     "back": "تمرين"
+    },
+    {
+     "front": "progression",
+     "back": "تدرج"
+    },
+    {
+     "front": "unopposed",
+     "back": "بدون مقاومة"
+    },
+    {
+     "front": "passive",
+     "back": "مقاومة سلبية"
+    },
+    {
+     "front": "semi-opposed",
+     "back": "نصف مقاومة"
+    },
+    {
+     "front": "add a defender",
+     "back": "ضيف مدافع"
+    },
+    {
+     "front": "game-related",
+     "back": "مرتبط باللعبة"
+    }
+   ],
+   "prev": [
+    "U3-3-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 خطوات: easy, harder, game.",
+   "bullets": [
+    "سهل · أصعب · لعبة"
+   ],
+   "examples": [
+    {
+     "e": "Start unopposed.",
+     "a": "ابدأ بدون مقاومة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Finish with a game.",
+    "a": "اختم بلعبة."
+   }
+  ]
+ },
+ "U3-3-L04": {
+  "id": "U3-3-L04",
+  "titleEn": "Numbers and areas in planning",
+  "goal": "تستخدم الأرقام والمساحات في تخطيط الحصة.",
+  "minutes": 22,
+  "explain": [
+   "الأرقام: twenty by twenty metres · thirty by forty · half a pitch.",
+   "الجمل: Set up a 20x20 area. Use half the pitch.",
+   "المساحة الصح بتخلي التمرين يشتغل."
+  ],
+  "words": [
+   {
+    "en": "area",
+    "ar": "مساحة",
+    "pron": "إيريا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Set up a 20x20 area.",
+     "a": "جهز مساحة 20×20"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "metres",
+    "ar": "متر",
+    "pron": "ميتَرز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twenty metres wide.",
+     "a": "عشرين متر عرض"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "half a pitch",
+    "ar": "نص الملعب",
+    "pron": "هاف أ پيتش",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Use half a pitch.",
+     "a": "استخدم نص الملعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "set up",
+    "ar": "جهّز",
+    "pron": "سِت أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Set up two areas.",
+     "a": "جهز مساحتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cone",
+    "ar": "شلن/كون",
+    "pron": "كون",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four cones.",
+     "a": "أربع كونات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "wide",
+    "ar": "عرض",
+    "pron": "وايد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ten metres wide.",
+     "a": "عشرة متر عرض"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "square",
+    "ar": "مربع",
+    "pron": "سكوير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small square.",
+     "a": "مربع صغير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "size",
+    "ar": "حجم",
+    "pron": "سايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The size is important.",
+     "a": "الحجم مهم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الأرقام",
+   "body": "نقول: twenty by twenty metres (20×20). و20 = twenty، 30 = thirty.",
+   "examples": [
+    {
+     "e": "Set up a twenty by twenty area.",
+     "a": "جهز مساحة 20×20."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The room is four by five metres.",
+     "a": "الأوضة أربعة في خمسة متر."
+    },
+    {
+     "e": "It's ten metres wide.",
+     "a": "عرضها عشرة متر."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Set up a twenty by thirty area with four cones.",
+     "a": "جهز مساحة 20×30 بأربع كونات."
+    },
+    {
+     "e": "Use half a pitch for the game.",
+     "a": "استخدم نص الملعب للعبة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب مساحتين بالقياسات",
+    "model": "Set up a 20x20 area. Use half a pitch for the game."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح تجهيز المساحة",
+    "model": "Set up a twenty by twenty area with four cones. Use half a pitch for the game."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «area»؟",
+    "options": [
+     "مساحة",
+     "متر",
+     "نص الملعب",
+     "جهّز"
+    ],
+    "answer": 0,
+    "why": "area = مساحة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «متر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "area",
+     "metres",
+     "half a pitch",
+     "set up"
+    ],
+    "answer": 1,
+    "why": "متر = metres"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "up",
+     "by",
+     "Set",
+     "area",
+     "with",
+     "four",
+     "twenty",
+     "thirty",
+     "cones."
+    ],
+    "answer": "Set up a twenty by thirty area with four cones.",
+    "ar": "جهز مساحة 20×30 بأربع كونات."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Set up a twenty by thirty area with four cones.» — إيه اللي بيطلبه؟",
+    "options": [
+     "نص الملعب",
+     "جهّز",
+     "جهز مساحة 20×30 بأربع كونات.",
+     "الأوضة أربعة في خمسة متر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: جهز مساحة 20×30 بأربع كونات."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «نص الملعب» — تقول إيه في الملعب؟",
+    "options": [
+     "area",
+     "metres",
+     "set up",
+     "half a pitch"
+    ],
+    "answer": 3,
+    "why": "نص الملعب = half a pitch"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«نص الملعب» =؟",
+    "options": [
+     "half a pitch",
+     "a full pitch",
+     "a square"
+    ],
+    "answer": 0,
+    "why": "half a pitch."
+   },
+   {
+    "q": "cone معناها؟",
+    "options": [
+     "كون/شلن",
+     "كورة",
+     "شبكة"
+    ],
+    "answer": 0,
+    "why": "cone = كون."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "area",
+     "back": "مساحة"
+    },
+    {
+     "front": "metres",
+     "back": "متر"
+    },
+    {
+     "front": "half a pitch",
+     "back": "نص الملعب"
+    },
+    {
+     "front": "set up",
+     "back": "جهّز"
+    },
+    {
+     "front": "cone",
+     "back": "شلن/كون"
+    },
+    {
+     "front": "wide",
+     "back": "عرض"
+    },
+    {
+     "front": "square",
+     "back": "مربع"
+    },
+    {
+     "front": "size",
+     "back": "حجم"
+    }
+   ],
+   "prev": [
+    "U3-3-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "كلمتين: area, half a pitch.",
+   "bullets": [
+    "مساحة · نص الملعب"
+   ],
+   "examples": [
+    {
+     "e": "Set up an area.",
+     "a": "جهز مساحة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Ten metres wide.",
+    "a": "عرضها عشرة متر."
+   }
+  ]
+ },
+ "U3-3-L05": {
+  "id": "U3-3-L05",
+  "titleEn": "A full session plan model",
+  "goal": "تشوف خطة حصة كاملة وتفهم كل جزء فيها.",
+  "minutes": 28,
+  "explain": [
+   "الخطة الكاملة: objective · warm-up · technical · tactical · game · cool-down · equipment.",
+   "دي الخطة اللي هتكتبها بنفسك في الدرس الجاي.",
+   "اقرأها بصوت عالي وافهم كل سطر."
+  ],
+  "words": [
+   {
+    "en": "plan",
+    "ar": "خطة",
+    "pron": "پلان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A full session plan.",
+     "a": "خطة حصة كاملة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "equipment",
+    "ar": "أدوات",
+    "pron": "إكوپمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Equipment: balls, cones, bibs.",
+     "a": "الأدوات: كور، كونات، بِيبات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "bibs",
+    "ar": "بِيبات",
+    "pron": "بيبز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Twelve bibs.",
+     "a": "اتناشر بيبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "grid",
+    "ar": "شبكة/مساحة",
+    "pron": "جريد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four grids.",
+     "a": "أربع مساحات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "duration",
+    "ar": "المدة",
+    "pron": "ديوريشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The duration is 60 minutes.",
+     "a": "المدة 60 دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "notes",
+    "ar": "ملاحظات",
+    "pron": "نوتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Add notes after the session.",
+     "a": "ضيف ملاحظات بعد الحصة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What's the plan?",
+     "a": "إيه الخطة؟"
+    },
+    {
+     "e": "Write some notes.",
+     "a": "اكتب ملاحظات."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Objective, warm-up, technical, tactical, game, cool-down.",
+     "a": "هدف، تسخين، فني، تكتيكي، لعبة، تبريد."
+    },
+    {
+     "e": "Equipment: twelve balls, twenty cones, twelve bibs.",
+     "a": "الأدوات: 12 كورة، 20 كون، 12 بيبة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة حصة مختصرة بـ6 سطور",
+    "model": "Objective: press in pairs. Warm-up 10 minutes. Technical 15 minutes. Tactical 15 minutes. Game 15 minutes. Cool-down 5 minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ خطتك بصوت عالي",
+    "model": "The objective is to press in pairs. We start with a warm-up and finish with a game."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «plan»؟",
+    "options": [
+     "خطة",
+     "أدوات",
+     "بِيبات",
+     "شبكة/مساحة"
+    ],
+    "answer": 0,
+    "why": "plan = خطة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أدوات» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "plan",
+     "equipment",
+     "bibs",
+     "grid"
+    ],
+    "answer": 1,
+    "why": "أدوات = equipment"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "game,",
+     "warm-up,",
+     "tactical,",
+     "Objective,",
+     "technical,",
+     "cool-down."
+    ],
+    "answer": "Objective, warm-up, technical, tactical, game, cool-down.",
+    "ar": "هدف، تسخين، فني، تكتيكي، لعبة، تبريد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Objective, warm-up, technical, tactical, game, cool-down.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بِيبات",
+     "شبكة/مساحة",
+     "هدف، تسخين، فني، تكتيكي، لعبة، تبريد.",
+     "إيه الخطة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هدف، تسخين، فني، تكتيكي، لعبة، تبريد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بِيبات» — تقول إيه في الملعب؟",
+    "options": [
+     "plan",
+     "equipment",
+     "grid",
+     "bibs"
+    ],
+    "answer": 3,
+    "why": "بِيبات = bibs"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "equipment معناها؟",
+    "options": [
+     "أدوات",
+     "خطة",
+     "مدة"
+    ],
+    "answer": 0,
+    "why": "equipment = أدوات."
+   },
+   {
+    "q": "bibs =؟",
+    "options": [
+     "بِيبات",
+     "كور",
+     "كونات"
+    ],
+    "answer": 0,
+    "why": "bibs = بِيبات."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "plan",
+     "back": "خطة"
+    },
+    {
+     "front": "equipment",
+     "back": "أدوات"
+    },
+    {
+     "front": "bibs",
+     "back": "بِيبات"
+    },
+    {
+     "front": "grid",
+     "back": "شبكة/مساحة"
+    },
+    {
+     "front": "duration",
+     "back": "المدة"
+    },
+    {
+     "front": "notes",
+     "back": "ملاحظات"
+    }
+   ],
+   "prev": [
+    "U3-3-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "خطة = objective + warm-up + game.",
+   "bullets": [
+    "هدف · تسخين · لعبة"
+   ],
+   "examples": [
+    {
+     "e": "A full session plan.",
+     "a": "خطة حصة كاملة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Add notes after the session.",
+    "a": "ضيف ملاحظات بعد الحصة."
+   }
+  ]
+ },
+ "U3-3-L06": {
+  "id": "U3-3-L06",
+  "titleEn": "Adapting the plan mid-session",
+  "goal": "تعدّل خطتك أثناء الحصة بلغة إنجليزي.",
+  "minutes": 24,
+  "explain": [
+   "الجمل: Let's change the exercise. Make the area bigger. Take a water break.",
+   "التعديل مهارة: الخطة مش مقدسة.",
+   "استخدم: change, make it easier/harder, stop, repeat."
+  ],
+  "words": [
+   {
+    "en": "change",
+    "ar": "يغيّر",
+    "pron": "تشينج",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Let's change the exercise.",
+     "a": "خلينا نغير التمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "make it easier",
+    "ar": "سهّلها",
+    "pron": "ميك إت إيزيَر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Make it easier.",
+     "a": "سهّلها"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "make it harder",
+    "ar": "صعّبها",
+    "pron": "ميك إت هاردَر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Make it harder.",
+     "a": "صعّبها"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stop",
+    "ar": "يوقف",
+    "pron": "ستوپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Stop and listen.",
+     "a": "قف واسمع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "repeat",
+    "ar": "يكرر",
+    "pron": "رِپيت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Repeat the drill.",
+     "a": "كرر التمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "water break",
+    "ar": "استراحة مياه",
+    "pron": "ووتَر بريك",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Two-minute water break.",
+     "a": "استراحة مياه دقيقتين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "too easy",
+    "ar": "سهل زيادة",
+    "pron": "تو إيزي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "It's too easy.",
+     "a": "سهل زيادة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "adjust",
+    "ar": "يعدّل",
+    "pron": "أدجَست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Adjust the area.",
+     "a": "عدّل المساحة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Let's change the plan.",
+     "a": "خلينا نغير الخطة."
+    },
+    {
+     "e": "Take a break.",
+     "a": "خد استراحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Make the area bigger and add a defender.",
+     "a": "كبّر المساحة وضيف مدافع."
+    },
+    {
+     "e": "It's too easy, make it harder.",
+     "a": "سهل زيادة، صعّبها."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 تعديلات",
+    "model": "Make the area bigger. Add a defender. Take a two-minute water break."
+   },
+   {
+    "type": "say",
+    "prompt": "عدّل الخطة بصوت عالي",
+    "model": "Let's change the exercise. Make the area bigger and make it harder."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «change»؟",
+    "options": [
+     "يغيّر",
+     "سهّلها",
+     "صعّبها",
+     "يوقف"
+    ],
+    "answer": 0,
+    "why": "change = يغيّر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «سهّلها» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "change",
+     "make it easier",
+     "make it harder",
+     "stop"
+    ],
+    "answer": 1,
+    "why": "سهّلها = make it easier"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "the",
+     "and",
+     "add",
+     "Make",
+     "area",
+     "bigger",
+     "defender."
+    ],
+    "answer": "Make the area bigger and add a defender.",
+    "ar": "كبّر المساحة وضيف مدافع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Make the area bigger and add a defender.» — إيه اللي بيطلبه؟",
+    "options": [
+     "صعّبها",
+     "يوقف",
+     "كبّر المساحة وضيف مدافع.",
+     "خلينا نغير الخطة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كبّر المساحة وضيف مدافع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «صعّبها» — تقول إيه في الملعب؟",
+    "options": [
+     "change",
+     "make it easier",
+     "stop",
+     "make it harder"
+    ],
+    "answer": 3,
+    "why": "صعّبها = make it harder"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«صعّبها» =؟",
+    "options": [
+     "Make it harder.",
+     "Make it easier.",
+     "Stop it."
+    ],
+    "answer": 0,
+    "why": "harder = أصعب."
+   },
+   {
+    "q": "adjust معناها؟",
+    "options": [
+     "يعدّل",
+     "يوقف",
+     "يكرر"
+    ],
+    "answer": 0,
+    "why": "adjust = يعدّل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "change",
+     "back": "يغيّر"
+    },
+    {
+     "front": "make it easier",
+     "back": "سهّلها"
+    },
+    {
+     "front": "make it harder",
+     "back": "صعّبها"
+    },
+    {
+     "front": "stop",
+     "back": "يوقف"
+    },
+    {
+     "front": "repeat",
+     "back": "يكرر"
+    },
+    {
+     "front": "water break",
+     "back": "استراحة مياه"
+    },
+    {
+     "front": "too easy",
+     "back": "سهل زيادة"
+    },
+    {
+     "front": "adjust",
+     "back": "يعدّل"
+    }
+   ],
+   "prev": [
+    "U3-3-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: change, easier, harder.",
+   "bullets": [
+    "غيّر · سهّل · صعّب"
+   ],
+   "examples": [
+    {
+     "e": "Make it easier.",
+     "a": "سهّلها."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Repeat the drill.",
+    "a": "كرر التمرين."
+   }
+  ]
+ },
+ "U3-3-L07": {
+  "id": "U3-3-L07",
+  "titleEn": "Daily life: airport and travel",
+  "goal": "تتعامل في المطار والسفر بالإنجليزي.",
+  "minutes": 24,
+  "explain": [
+   "الجمل: Where is the check-in desk? I have one bag. My flight is delayed.",
+   "الكلمات: boarding pass, gate, passport, luggage, delay.",
+   "السفر للتدريب أو الدورات محتاج اللغة دي."
+  ],
+  "words": [
+   {
+    "en": "airport",
+    "ar": "مطار",
+    "pron": "إيرپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The airport is far.",
+     "a": "المطار بعيد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "flight",
+    "ar": "رحلة",
+    "pron": "فلايت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My flight is delayed.",
+     "a": "رحلتي متأخرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "boarding pass",
+    "ar": "بطاقة صعود",
+    "pron": "بوردينج پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Show your boarding pass.",
+     "a": "ورّي بطاقة الصعود"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "gate",
+    "ar": "بوابة",
+    "pron": "جيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Gate twelve.",
+     "a": "بوابة 12"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "passport",
+    "ar": "جواز سفر",
+    "pron": "پاسپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Your passport, please.",
+     "a": "جواز سفرك، لو سمحت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "luggage",
+    "ar": "شنط",
+    "pron": "لَگِج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One piece of luggage.",
+     "a": "شنطة واحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "check-in desk",
+    "ar": "كاونتر التسجيل",
+    "pron": "تشيك إن ديسك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Where is the check-in desk?",
+     "a": "كاونتر التسجيل فين؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "delayed",
+    "ar": "متأخر",
+    "pron": "ديلايد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The flight is delayed.",
+     "a": "الرحلة متأخرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Where is gate twelve?",
+     "a": "بوابة 12 فين؟"
+    },
+    {
+     "e": "I have one bag.",
+     "a": "معايا شنطة واحدة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The team travels tomorrow.",
+     "a": "الفريق بيسافر بكرة."
+    },
+    {
+     "e": "Our flight is at seven.",
+     "a": "رحلتنا الساعة 7."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل في المطار",
+    "model": "Where is the check-in desk? I have one piece of luggage. My flight is delayed."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل حوار في المطار",
+    "model": "Excuse me, where is gate twelve? Here is my boarding pass. Thank you."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «airport»؟",
+    "options": [
+     "مطار",
+     "رحلة",
+     "بطاقة صعود",
+     "بوابة"
+    ],
+    "answer": 0,
+    "why": "airport = مطار"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «رحلة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "airport",
+     "flight",
+     "boarding pass",
+     "gate"
+    ],
+    "answer": 1,
+    "why": "رحلة = flight"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "team",
+     "travels",
+     "tomorrow."
+    ],
+    "answer": "The team travels tomorrow.",
+    "ar": "الفريق بيسافر بكرة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The team travels tomorrow.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بطاقة صعود",
+     "بوابة",
+     "الفريق بيسافر بكرة.",
+     "بوابة 12 فين؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الفريق بيسافر بكرة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بطاقة صعود» — تقول إيه في الملعب؟",
+    "options": [
+     "airport",
+     "flight",
+     "gate",
+     "boarding pass"
+    ],
+    "answer": 3,
+    "why": "بطاقة صعود = boarding pass"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "boarding pass =؟",
+    "options": [
+     "بطاقة صعود",
+     "جواز سفر",
+     "شنطة"
+    ],
+    "answer": 0,
+    "why": "boarding pass."
+   },
+   {
+    "q": "«الرحلة متأخرة» =؟",
+    "options": [
+     "The flight is delayed.",
+     "The flight is early.",
+     "The gate is closed."
+    ],
+    "answer": 0,
+    "why": "delayed = متأخر."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "airport",
+     "back": "مطار"
+    },
+    {
+     "front": "flight",
+     "back": "رحلة"
+    },
+    {
+     "front": "boarding pass",
+     "back": "بطاقة صعود"
+    },
+    {
+     "front": "gate",
+     "back": "بوابة"
+    },
+    {
+     "front": "passport",
+     "back": "جواز سفر"
+    },
+    {
+     "front": "luggage",
+     "back": "شنط"
+    },
+    {
+     "front": "check-in desk",
+     "back": "كاونتر التسجيل"
+    },
+    {
+     "front": "delayed",
+     "back": "متأخر"
+    }
+   ],
+   "prev": [
+    "U3-3-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: airport, gate, passport.",
+   "bullets": [
+    "مطار · بوابة · جواز"
+   ],
+   "examples": [
+    {
+     "e": "Where is the gate?",
+     "a": "البوابة فين؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "One piece of luggage.",
+    "a": "شنطة واحدة."
+   }
+  ]
+ },
+ "U3-3-L08": {
+  "id": "U3-3-L08",
+  "titleEn": "Listening: a coach presents his plan",
+  "goal": "تفهم مدرب بيقدم خطته لفريقه.",
+  "minutes": 26,
+  "explain": [
+   "هتسمع: Today we work on pressing. First, a warm-up. Then a technical part.",
+   "ركّز على ترتيب الأجزاء والوقت.",
+   "بعد السماع، اكتب الخطة من الذاكرة."
+  ],
+  "words": [
+   {
+    "en": "present",
+    "ar": "يقدّم",
+    "pron": "پريزنت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I present the plan.",
+     "a": "بقدم الخطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "today",
+    "ar": "النهاردة",
+    "pron": "توداي",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Today we work on pressing.",
+     "a": "النهاردة بنشتغل على الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "first",
+    "ar": "أولًا",
+    "pron": "فيرست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "First, a warm-up.",
+     "a": "أولًا تسخين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "after that",
+    "ar": "بعد كده",
+    "pron": "آفتَر ذات",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "After that, a game.",
+     "a": "بعد كده لعبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "explain",
+    "ar": "يشرح",
+    "pron": "إكسپلين",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "I explain the drill.",
+     "a": "بشرح التمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "questions",
+    "ar": "أسئلة",
+    "pron": "كوِسچنز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Any questions?",
+     "a": "في أسئلة؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "listen",
+    "ar": "يسمع",
+    "pron": "ليسِن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Listen carefully.",
+     "a": "اسمع كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "understand",
+    "ar": "يفهم",
+    "pron": "أندَرستاند",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Do you understand?",
+     "a": "فاهمين؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Any questions?",
+     "a": "في أسئلة؟"
+    },
+    {
+     "e": "I understand.",
+     "a": "أنا فاهم."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Today we work on pressing. First, a warm-up. After that, a tactical part.",
+     "a": "النهاردة بنشتغل على الضغط. أولًا تسخين. بعد كده جزء تكتيكي."
+    },
+    {
+     "e": "Any questions? Do you understand?",
+     "a": "في أسئلة؟ فاهمين؟"
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة من 4 جمل بأدوات الترتيب",
+    "model": "Today we work on pressing. First, a warm-up. After that, a technical part. Then a game."
+   },
+   {
+    "type": "say",
+    "prompt": "قدّم الخطة للفريق",
+    "model": "Today we work on pressing. First, a warm-up. After that, a tactical part. Any questions?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «present»؟",
+    "options": [
+     "يقدّم",
+     "النهاردة",
+     "أولًا",
+     "بعد كده"
+    ],
+    "answer": 0,
+    "why": "present = يقدّم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «النهاردة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "present",
+     "today",
+     "first",
+     "after that"
+    ],
+    "answer": 1,
+    "why": "النهاردة = today"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "a",
+     "we",
+     "on",
+     "work",
+     "Today",
+     "After",
+     "that,",
+     "part.",
+     "First,",
+     "warm-up.",
+     "tactical",
+     "pressing."
+    ],
+    "answer": "Today we work on pressing. First, a warm-up. After that, a tactical part.",
+    "ar": "النهاردة بنشتغل على الضغط. أولًا تسخين. بعد كده جزء تكتيكي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Today we work on pressing. First, a warm-up. After that, a tactical part.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أولًا",
+     "بعد كده",
+     "النهاردة بنشتغل على الضغط. أولًا تسخين. بعد كده جزء تكتيكي.",
+     "في أسئلة؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: النهاردة بنشتغل على الضغط. أولًا تسخين. بعد كده جزء تكتيكي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أولًا» — تقول إيه في الملعب؟",
+    "options": [
+     "present",
+     "today",
+     "after that",
+     "first"
+    ],
+    "answer": 3,
+    "why": "أولًا = first"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "present معناها هنا؟",
+    "options": [
+     "يقدّم",
+     "يلعب",
+     "يوقف"
+    ],
+    "answer": 0,
+    "why": "present = يقدّم."
+   },
+   {
+    "q": "«في أسئلة؟» =؟",
+    "options": [
+     "Any questions?",
+     "Any water?",
+     "Any balls?"
+    ],
+    "answer": 0,
+    "why": "Any questions?"
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "present",
+     "back": "يقدّم"
+    },
+    {
+     "front": "today",
+     "back": "النهاردة"
+    },
+    {
+     "front": "first",
+     "back": "أولًا"
+    },
+    {
+     "front": "after that",
+     "back": "بعد كده"
+    },
+    {
+     "front": "explain",
+     "back": "يشرح"
+    },
+    {
+     "front": "questions",
+     "back": "أسئلة"
+    },
+    {
+     "front": "listen",
+     "back": "يسمع"
+    },
+    {
+     "front": "understand",
+     "back": "يفهم"
+    }
+   ],
+   "prev": [
+    "U3-3-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: today, first, after that.",
+   "bullets": [
+    "النهاردة · أولًا · بعد كده"
+   ],
+   "examples": [
+    {
+     "e": "First, a warm-up.",
+     "a": "أولًا تسخين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Listen carefully.",
+    "a": "اسمع كويس."
+   }
+  ]
+ },
+ "U3-3-L09": {
+  "id": "U3-3-L09",
+  "titleEn": "Writing a 60-minute session plan",
+  "goal": "تكتب خطة حصة 60 دقيقة كاملة لوحدك.",
+  "minutes": 30,
+  "explain": [
+   "اكتب: objective · warm-up · technical · tactical · game · cool-down · equipment.",
+   "كل جزء بوقته وبمساحته.",
+   "دي أهم مهارة عملية في المستوى ده."
+  ],
+  "words": [
+   {
+    "en": "write",
+    "ar": "يكتب",
+    "pron": "رايت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Write the plan.",
+     "a": "اكتب الخطة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "include",
+    "ar": "يشمل",
+    "pron": "إنكلود",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Include the equipment.",
+     "a": "اشمل الأدوات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "time",
+    "ar": "وقت",
+    "pron": "تايم",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Time for each part.",
+     "a": "وقت لكل جزء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "part",
+    "ar": "جزء",
+    "pron": "پارت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "The first part is a warm-up.",
+     "a": "الجزء الأول تسخين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "complete",
+    "ar": "كامل",
+    "pron": "كومپليت",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "A complete plan.",
+     "a": "خطة كاملة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clear",
+    "ar": "واضح",
+    "pron": "كليَر",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Keep it clear.",
+     "a": "خليها واضحة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Write it down.",
+     "a": "اكتبها."
+    },
+    {
+     "e": "Keep it clear.",
+     "a": "خليها واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Include the time for each part.",
+     "a": "اشمل وقت كل جزء."
+    },
+    {
+     "e": "A complete plan for sixty minutes.",
+     "a": "خطة كاملة لستين دقيقة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة 60 دقيقة كاملة",
+    "model": "Objective: press in pairs. Warm-up 10 minutes in a 20x20 area. Technical 15 minutes. Tactical 15 minutes on half a pitch. Game 15 minutes. Cool-down 5 minutes. Equipment: 12 balls, 20 cones, 12 bibs."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ خطتك كاملة",
+    "model": "The objective is to press in pairs. Warm-up ten minutes. Technical fifteen minutes. Game fifteen minutes. Cool-down five minutes."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «write»؟",
+    "options": [
+     "يكتب",
+     "يشمل",
+     "وقت",
+     "جزء"
+    ],
+    "answer": 0,
+    "why": "write = يكتب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يشمل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "write",
+     "include",
+     "time",
+     "part"
+    ],
+    "answer": 1,
+    "why": "يشمل = include"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "for",
+     "time",
+     "each",
+     "part.",
+     "Include"
+    ],
+    "answer": "Include the time for each part.",
+    "ar": "اشمل وقت كل جزء."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Include the time for each part.» — إيه اللي بيطلبه؟",
+    "options": [
+     "وقت",
+     "جزء",
+     "اشمل وقت كل جزء.",
+     "اكتبها."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: اشمل وقت كل جزء."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «وقت» — تقول إيه في الملعب؟",
+    "options": [
+     "write",
+     "include",
+     "part",
+     "time"
+    ],
+    "answer": 3,
+    "why": "وقت = time"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "include معناها؟",
+    "options": [
+     "يشمل",
+     "يكتب",
+     "يوقف"
+    ],
+    "answer": 0,
+    "why": "include = يشمل."
+   },
+   {
+    "q": "«خطة كاملة» =؟",
+    "options": [
+     "A complete plan",
+     "A short plan",
+     "A new plan"
+    ],
+    "answer": 0,
+    "why": "complete = كامل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "write",
+     "back": "يكتب"
+    },
+    {
+     "front": "include",
+     "back": "يشمل"
+    },
+    {
+     "front": "time",
+     "back": "وقت"
+    },
+    {
+     "front": "part",
+     "back": "جزء"
+    },
+    {
+     "front": "complete",
+     "back": "كامل"
+    },
+    {
+     "front": "clear",
+     "back": "واضح"
+    }
+   ],
+   "prev": [
+    "U3-3-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "اكتب 3 سطور: objective, game, cool-down.",
+   "bullets": [
+    "هدف · لعبة · تبريد"
+   ],
+   "examples": [
+    {
+     "e": "Write the plan.",
+     "a": "اكتب الخطة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Time for each part.",
+    "a": "وقت لكل جزء."
+   }
+  ]
+ },
+ "U3-3-L10": {
+  "id": "U3-3-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع الوحدة وتختبر نفسك في كتابة خطة.",
+  "minutes": 20,
+  "explain": [
+   "مراجعة: objective, warm-up, technical, tactical, game, cool-down, equipment, adaptations, travel words.",
+   "اختبر نفسك: اكتب خطة 60 دقيقة في 6 سطور من غير ما تبص.",
+   "لو عرفت، انت جاهز لمصطلحات المباراة."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I'm ready.",
+     "a": "أنا جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Good progress.",
+     "a": "تقدم كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "تمرين/ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident.",
+     "a": "حاسس بثقة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم."
+    },
+    {
+     "e": "Good progress.",
+     "a": "تقدم كويس."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the plan.",
+     "a": "خلينا نراجع الخطة."
+    },
+    {
+     "e": "You made good progress.",
+     "a": "عملت تقدم كويس."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب خطة 60 دقيقة في 6 سطور",
+    "model": "Objective: press in pairs. Warm-up 10 minutes. Technical 15 minutes. Tactical 15 minutes. Game 15 minutes. Cool-down 5 minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "قدّم خطتك في دقيقة",
+    "model": "The objective is to press in pairs. We start with a warm-up and finish with a cool-down."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "plan.",
+     "review"
+    ],
+    "answer": "Let's review the plan.",
+    "ar": "خلينا نراجع الخطة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the plan.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع الخطة.",
+     "اتمرن كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع الخطة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "cool-down =؟",
+    "options": [
+     "تبريد",
+     "تسخين",
+     "لعبة"
+    ],
+    "answer": 0,
+    "why": "cool-down = تبريد."
+   },
+   {
+    "q": "«أدوات» =؟",
+    "options": [
+     "equipment",
+     "objective",
+     "duration"
+    ],
+    "answer": 0,
+    "why": "equipment."
+   },
+   {
+    "q": "adapt =؟",
+    "options": [
+     "يعدّل",
+     "يكتب",
+     "يلعب"
+    ],
+    "answer": 0,
+    "why": "adapt = يعدّل."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "practice",
+     "back": "تمرين/ممارسة"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    }
+   ],
+   "prev": [
+    "U3-3-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: plan, warm-up, game.",
+   "bullets": [
+    "خطة · تسخين · لعبة"
+   ],
+   "examples": [
+    {
+     "e": "A full session plan.",
+     "a": "خطة حصة كاملة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Practice every day.",
+    "a": "اتمرن كل يوم."
    }
   ]
  }
