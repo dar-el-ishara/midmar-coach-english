@@ -17,8 +17,8 @@
     return '<div class="ex"><div class="row between"><span class="e">' + esc(e) + '</span>' + speakBtn(e, "en", "", role) + '</div>' +
       '<div class="row between"><span class="a">' + esc(a) + '</span>' + speakBtn(a, "ar") + '</div></div>';
   }
-  function sec(title, num, body) {
-    var anchor = /الكلمات/.test(title) ? "words" : (/تدريب/.test(title) ? "drills" : (/اختبار/.test(title) ? "quiz" : (/شرح/.test(title) ? "explain" : "")));
+  function sec(title, num, body, anchorId) {
+    var anchor = anchorId || (/الكلمات/.test(title) ? "words" : (/تدريب/.test(title) ? "drills" : (/اختبار/.test(title) ? "quiz" : (/شرح/.test(title) ? "explain" : ""))));
     return '<section class="sec"' + (anchor ? ' data-anchor="' + anchor + '"' : "") + '><div class="sec-h"><span class="num">' + num + '</span><span>' + esc(title) + '</span></div><div class="sec-b">' + body + '</div></section>';
   }
   function pill(txt, cls) { return '<span class="pill ' + (cls || "") + '">' + esc(txt) + '</span>'; }
@@ -111,6 +111,58 @@
     return h;
   };
 
+
+  /* ---------- الاستماع (٣٠ درس): مشغّل الصوت + تدريبات + نص مقفول ---------- */
+  function listenSec(id) {
+    var L = MCE.listening ? MCE.listening(id) : null;
+    if (!L) return "";
+    var rec = MCE.listeningRec(id);
+    var answered = Object.keys(rec.answers || {}).length;
+    var mm = Math.floor(L.durationSec / 60), ss = L.durationSec % 60;
+    var dur = mm + ":" + (ss < 10 ? "0" + ss : ss);
+    var dimAr = { gist: "المعنى الإجمالي", detail: "معلومة محددة", number: "رقم في النص", intent: "نية المتكلم" };
+    var h = '<div class="card tight">' +
+      '<div class="tiny">' + esc(L.level) + ' · إنجليزي أمريكي · صوت مولّد وقت البناء (مش تسجيل بشري) · ' + dur + ' · ' + L.wordCount + ' كلمة · ' + L.exercises.length + ' تدريب</div>' +
+      '<div style="font-weight:700;margin-top:6px">هدف السماع</div><div class="tiny">' + esc(L.goalAr) + '</div>' +
+      '<div class="tiny" style="margin-top:4px">المتكلمين: ' + esc((L.speakers || []).map(function (x) { return x.display; }).join(" · ")) + '</div>' +
+      '<audio controls preload="none" data-lxaudio="' + esc(id) + '" src="' + esc(L.audioFile) + '" style="width:100%;margin-top:8px"></audio>' +
+      '<div class="row wrap" style="margin-top:8px;gap:6px">' +
+        '<button type="button" class="btn ghost small" data-lxreplay="' + esc(id) + '">اسمع من الأول</button>' +
+        '<button type="button" class="btn ghost small" data-lxrate="0.75">٠٫٧٥×</button>' +
+        '<button type="button" class="btn ghost small" data-lxrate="1">١×</button>' +
+        '<button type="button" class="btn ghost small" data-lxrate="1.25">١٫٢٥×</button>' +
+        '<button type="button" class="btn ghost small" data-lxnoaudio="' + esc(id) + '">وضع من غير صوت</button>' +
+      '</div>' +
+      '<div class="tiny" data-lxstatus="' + esc(id) + '" style="margin-top:8px">جاوبت ' + answered + ' من ' + L.exercises.length + ' · النص مقفول لحد ما تجاوب.</div>' +
+      '</div>';
+
+    h += '<div class="card tight" data-lxfallback="' + esc(id) + '" hidden style="background:#FBF2D6;border-color:#E8D79A">' +
+      '<b>لو الصوت مشتغلش</b><div class="tiny">' + esc(L.offline.note) + '</div>' +
+      '<ol class="tiny" style="margin:6px 18px 0 0;padding:0">' + L.offline.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ol></div>';
+
+    h += L.exercises.map(function (e, i) {
+      var box = '<div class="drill" data-lxe="' + i + '"><div class="tiny">' + esc(dimAr[e.dim] || e.dim) + '</div><div class="q">' + esc(e.q) + '</div>';
+      if (e.type === "mcq" || e.type === "tf") {
+        box += e.options.map(function (o, k) { return '<button type="button" class="opt" data-lxopt="' + i + ':' + k + '">' + esc(o) + '</button>'; }).join("");
+      } else if (e.type === "gap") {
+        box += '<input class="search" data-lxgap="' + i + '" placeholder="اكتب الكلمة الناقصة" style="margin-top:6px" />' +
+          '<button type="button" class="btn small" style="margin-top:8px" data-lxcheck="' + i + '">تحقق</button>';
+      } else {
+        box += '<div class="order-slots" data-lxslots="' + i + '"></div>' +
+          '<div class="row wrap" style="margin-top:8px" data-lxpool="' + i + '">' +
+          e.words.map(function (w, k) { return '<button type="button" class="tok" data-lxtok="' + i + ':' + k + '">' + esc(w) + '</button>'; }).join("") + '</div>' +
+          '<div class="row" style="margin-top:8px"><button type="button" class="btn small" data-lxcheck="' + i + '">تحقق</button>' +
+          '<button type="button" class="btn ghost small" data-lxreset="' + i + '">من الأول</button></div>';
+      }
+      return box + '<div class="feedback" data-lxfb="' + i + '" hidden></div></div>';
+    }).join("");
+
+    h += '<div class="card tight" data-lxtranscript="' + esc(id) + '" hidden></div>' +
+      '<div class="row" style="margin-top:8px"><button type="button" class="btn ghost" data-lxreveal="' + esc(id) + '"' + (rec.revealed ? '' : ' disabled') + '>ورّيني نص الاستماع</button></div>' +
+      '<div class="tiny" style="margin-top:6px">النص بيتفتح بعد ما تجاوب كل التدريبات — عشان تسمع الأول، مش تقرا.</div>';
+    return h;
+  }
+
   /* ---------- الدرس ---------- */
   V.lesson = function (id) {
     var les = MCE.lesson(id);
@@ -200,7 +252,11 @@
     }).join("");
     if (prod.length) h += sec("إنتاج: اتكلم واكتب إنت (" + prod.length + ")", 8, pHtml);
 
-    /* 9 تدريب تفاعلي */
+    /* 9 الاستماع */
+    var lHtml = listenSec(id);
+    if (lHtml) h += sec("الاستماع", 9, lHtml, "listen");
+
+    /* 10 تدريب تفاعلي */
     var dHtml = (les.drills || []).map(function (d, i) {
       var dimAr = (MCE.C.dims.filter(function (x) { return x.id === d.dim; })[0] || {}).ar || d.dim;
       var box = '<div class="drill" data-drill="' + i + '"><div class="tiny">' + esc(dimAr) + '</div><div class="q">' + esc(d.q) + '</div>';
@@ -222,17 +278,17 @@
       box += '<div class="feedback" data-fb="' + i + '" hidden></div></div>';
       return box;
     }).join("");
-    h += sec("تدريب تفاعلي", 9, dHtml);
+    h += sec("تدريب تفاعلي", 10, dHtml);
 
-    /* 10 اختبار الفهم */
+    /* 11 اختبار الفهم */
     var qHtml = (les.quiz || []).map(function (q, i) {
       return '<div class="drill" data-quiz="' + i + '"><div class="q">' + esc(q.q) + '</div>' +
         q.options.map(function (o, k) { return '<button type="button" class="opt" data-qopt="' + i + ':' + k + '">' + esc(o) + '</button>'; }).join("") +
         '<div class="feedback" data-qfb="' + i + '" hidden></div></div>';
     }).join("");
-    h += sec("اختبار الفهم", 10, qHtml + '<div id="quizResult" class="tiny"></div>');
+    h += sec("اختبار الفهم", 11, qHtml + '<div id="quizResult" class="tiny"></div>');
 
-    /* 11 مراجعة مرتبطة */
+    /* 12 مراجعة مرتبطة */
     var rev = les.review || { cards: [], prev: [] };
     var rHtml = "";
     if ((rev.prev || []).length) {
@@ -244,7 +300,7 @@
       rHtml += '<div class="tiny" style="margin-top:8px">كروت المراجعة (' + rev.cards.length + '):</div>' +
         rev.cards.map(function (c) { return '<div class="ex"><div class="en">' + esc(c.front) + '</div><div class="a">' + esc(c.back) + '</div></div>'; }).join("");
     }
-    h += sec("مراجعة مرتبطة", 11, rHtml || '<div class="tiny">مفيش مراجعة مرتبطة في الدرس ده.</div>');
+    h += sec("مراجعة مرتبطة", 12, rHtml || '<div class="tiny">مفيش مراجعة مرتبطة في الدرس ده.</div>');
 
     /* إعادة شرح أبسط */
     if (les.simpler) {

@@ -166,3 +166,10 @@ summary{cursor:pointer;font-weight:700;font-size:14.5px}
 @media (prefers-color-scheme:dark){
   /* الحفاظ على الوضع الفاتح المريح للقراءة؛ لا وضع داكن تلقائي */
 }
+
+/* الاستماع: مشغّل الصوت والنص المقفول */
+.listen-box audio{width:100%;margin-top:8px}
+.listen-box .lxmeta{font-size:12px;color:var(--ink-soft);margin-top:6px}
+[data-lxtranscript]{background:#FBFAF5;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:10px}
+[data-lxtranscript] .ltr{margin-top:6px;line-height:1.5}
+@media (max-width:360px){.listen-box audio{height:38px}}

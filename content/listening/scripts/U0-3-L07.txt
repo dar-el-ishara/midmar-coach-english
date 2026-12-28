@@ -1,0 +1,8 @@
+COACH: Okay, listen. Two lines, face each other. One ball for each pair.
+COACH: Pass with your right foot. One touch, then pass.
+COACH: Don't stop the ball. Keep moving.
+COACH: Good. Now, one more time, faster.
+COACH: If you lose the ball, don't stop. Run and get it.
+PLAYER: Coach, I don't understand the last part.
+COACH: No problem. One more time, slowly: pass, move, get the ball.
+PLAYER: Okay, I understand now.

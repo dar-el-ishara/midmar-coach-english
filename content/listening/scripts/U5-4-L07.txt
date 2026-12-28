@@ -1,0 +1,19 @@
+CHAIR: Good morning. Three items today: registration, licenses, and the academy schedule.
+MANAGER: The registration deadline is Friday. Two players are missing documents, and one coach has not sent his license.
+CHAIR: Who is responsible for the documents?
+MANAGER: I am responsible for the players. The coach's license is with the technical director.
+DIRECTOR: I will confirm it today. The license expires in March, so we need the renewal now, not in April.
+CHAIR: Send me an update on Thursday, not Friday. Friday is too late.
+MANAGER: Understood. I will send the list of missing documents today.
+CHAIR: Second item: the schedule. The under-12 group trains at four, and the under-16 at six. The pitch is used twice, and the lights on the far side are not working.
+DIRECTOR: The lights are the club's responsibility. I sent two emails and I have no answer.
+CHAIR: Then call them today, and write the answer in an email. If there is no answer by Monday, we move the under-16 session to the small pitch.
+COACH: The small pitch is not good for the tactical work. It is too narrow.
+CHAIR: Two weeks only. After that we decide again.
+CHAIR: Third item: the insurance for the tournament. We need the list of players and the medical forms.
+MANAGER: I will follow up with the parents this week. Twelve players are confirmed, and four are missing.
+CHAIR: Confirm every player in writing. No confirmation, no participation. That is the rule, and I will not change it.
+DIRECTOR: And the budget for the trip? The bus and the hotel.
+CHAIR: Send me the numbers by Wednesday. If the total is under the limit, I approve it the same day.
+MANAGER: I will send it tonight.
+CHAIR: Good. So: documents today, license today, lights today, insurance by Friday, budget by Wednesday. Next meeting on Monday at nine.

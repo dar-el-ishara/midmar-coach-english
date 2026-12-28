@@ -1,0 +1,9 @@
+COACH: Good morning, everyone. This is our new fitness coach.
+COACH: His name is Karim, and he works with the under-14 team.
+KARIM: Hello. Nice to meet you all. I start on Monday.
+COACH: Karim works with the players before and after training.
+COACH: This is Nadia, our physio. She works with all the teams.
+NADIA: Hi. If a player has pain, send him to me. Please don't wait.
+COACH: And this is Youssef, the analyst. He works with the first team.
+YOUSSEF: I watch the games and write short reports. Two pages maximum.
+COACH: Welcome to the staff, Karim. Any questions, come to me.

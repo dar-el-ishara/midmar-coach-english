@@ -1,0 +1,10 @@
+PLAYER: Coach, what does "second ball" mean?
+COACH: It is the ball after a header or a save. The next ball.
+PLAYER: Okay, I understand now. Thank you.
+COACH: Now repeat the instruction for me, please.
+PLAYER: Two lines, pass and move.
+COACH: Good. That's right.
+PARENT: Sorry, what did you say? Training at five or six?
+COACH: At five, not six. The gate opens at four thirty.
+PARENT: Thank you. And the match is on Friday?
+COACH: Yes, Friday at ten in the morning.

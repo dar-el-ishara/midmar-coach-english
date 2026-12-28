@@ -1,0 +1,8 @@
+COACH: Listen, please. Look at me.
+COACH: Stand on the line. Ready? Go.
+COACH: Run to the cone. Stop. Good.
+COACH: Look at the ball. Now listen.
+COACH: Two lines. Face each other.
+COACH: Pass the ball. Stop. Again, please.
+PLAYER: Sorry, again?
+COACH: One more time. Pass, stop, look. Good.

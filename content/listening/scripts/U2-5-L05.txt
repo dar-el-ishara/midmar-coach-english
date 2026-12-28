@@ -1,0 +1,8 @@
+HOST: Good evening. This is your short sports bulletin for Monday.
+HOST: In the under-16 league, our academy team won two-one against Nasr Club.
+HOST: Youssef scored in the first half, and Karim scored the second goal in minute seventy.
+HOST: The team is now third in the table, with twenty-two points from twelve games.
+HOST: In other news, the under-14 team drew zero-zero with City Academy. They played well, but they didn't score.
+HOST: The first team lost one-three in a friendly match on Sunday. The coach said the players were tired.
+HOST: Next match: the under-16 team plays on Friday at four in the afternoon, here at our academy.
+HOST: That is all for today. Thank you for listening.

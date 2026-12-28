@@ -1,0 +1,6 @@
+COACH: Are you okay? You look tired.
+PLAYER: I'm a little tired, coach. I can't run fast today.
+COACH: Okay. Stay in your position and pass the ball. Don't run.
+PLAYER: Okay. One minute, please.
+COACH: Sure. One minute. Then come back, same position.
+PLAYER: Thank you, coach.

@@ -1,0 +1,20 @@
+{
+ "lessons": 30,
+ "totalWords": 6893,
+ "totalSec": 2885,
+ "exercises": 178,
+ "types": {
+  "mcq": 99,
+  "gap": 30,
+  "tf": 30,
+  "order": 19
+ },
+ "dims": {
+  "gist": 30,
+  "detail": 82,
+  "number": 36,
+  "intent": 30
+ },
+ "errors": 0,
+ "warnings": 0
+}

@@ -1,0 +1,21 @@
+COACH: Okay, two lines. Face each other. One ball for each pair.
+COACH: Pass and move. Pass and move. Don't stand.
+COACH: Again. Faster. One touch.
+COACH: Stop. Stop. Look at me. The pass is good, the movement is slow.
+COACH: When you pass, you move. Not before. After.
+COACH: Okay, again. Ten passes. Count them.
+PLAYER: Coach, ten?
+COACH: Ten. Then we change.
+COACH: Good. Well done. Now water, two minutes.
+COACH: Next: four against four in this square. Two touches maximum.
+COACH: If you lose the ball, press immediately. Five seconds, not ten.
+COACH: Good. Well done. Again.
+COACH: Stop. Last one. Then we finish.
+PLAYER: Coach, one more?
+COACH: One more. Then we talk.
+COACH: Okay, sit down. Two things. One: the passing was good today.
+COACH: Two: when we lose the ball, we are slow. In the match, that is a goal for them.
+COACH: Tomorrow we do the same, but we start with the pressing. Five seconds, together.
+PLAYER: Coach, what about the match on Saturday?
+COACH: Saturday we play the same way. Simple passes, fast pressing, and no long balls.
+COACH: Okay, that is all. Stretch for five minutes, then go home.

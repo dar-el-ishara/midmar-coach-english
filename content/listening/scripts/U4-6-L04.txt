@@ -1,0 +1,37 @@
+CHAIR: Good morning. Let's start. First item: the last match.
+COACH: We lost two-one. The first goal came from a set piece, the second from a transition. We had nineteen shots, but only four on target.
+ANALYST: The data says we lost the ball in the middle third eleven times. Their number eight had too much space.
+CHAIR: Decision one: we work on the rest defense this week. Agreed?
+COACH: Agreed.
+CHAIR: Second item: the under-14 tournament. The deadline for registration is Monday.
+MANAGER: Two players are missing documents: the birth certificate and the medical form.
+CHAIR: Assign that to you. Deadline Friday. Confirm with the parents in writing.
+MANAGER: Understood. I will call them today and send an email.
+CHAIR: Third item: the fitness coach's report.
+FITNESS: Three players are in the red zone: two hamstrings and one ankle. I recommend a light week for them.
+COACH: They don't play Saturday, then.
+FITNESS: Correct. I will send the list tonight.
+CHAIR: Fourth item: the pitch. The grass on the far side is not safe. We move training to the small pitch until Friday.
+COACH: The small pitch is fine for the passing session, but not for eleven against eleven.
+CHAIR: Then we use the small pitch, and we cancel the eleven against eleven. Any other business?
+MANAGER: The referee report from Saturday. We want to send a complaint about the second goal.
+CHAIR: Is there video?
+MANAGER: Yes, clear video. The player was two meters offside.
+CHAIR: Then send the complaint today. Not tomorrow. Deadline today.
+ANALYST: I need thirty minutes with the video of the last match before Thursday.
+CHAIR: Noted. Decision: video session Thursday at nine.
+COACH: And the trial player? The boy from the school tournament.
+CHAIR: He trains with us on Wednesday. One session only, then we decide.
+MANAGER: The budget for the tournament is not approved yet.
+CHAIR: Fifth item: the schedule for next month. The league match is on the twelfth, not the nineteenth.
+MANAGER: The hotel for the away match is booked for eleven people. The squad is eighteen.
+CHAIR: Then book seven more rooms today. Send me the new price before you pay.
+MANAGER: Understood. I will send it before five.
+COACH: One more thing. Two players were late for training twice this week.
+CHAIR: Talk to them today, and write it in the report. No fine this time, but the next time there is a fine.
+COACH: I will speak to both of them after the session.
+FITNESS: And the gym equipment? The treadmill is broken.
+CHAIR: Send the request to the club manager. Copy me. If it is under the limit, we buy it this week.
+ANALYST: I also need the video from the under-16 match for the analysis on Thursday.
+CHAIR: Ask the media team. They have it on Sunday evening.
+CHAIR: Send it to me tonight, and I will approve it tomorrow morning. Two tasks assigned, three deadlines: today for the complaint, Friday for the documents, Monday for the registration. Next meeting Monday at ten.

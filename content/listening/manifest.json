@@ -1,0 +1,494 @@
+{
+ "version": "1.0",
+ "generated": "2026-12-28",
+ "note": "كل مقطع هنا نص مكتوب للتطبيق بيتولّد صوت آلي (TTS) وقت البناء. مفيش تسجيل بشري ومفيش ادعاء بيه. البنّاء يولّد الملفات في نفس المسارات ويكاشها في sw.js.",
+ "voicePolicy": "أصوات ثابتة وقت البناء (مش صوت المتصفح): صوت أمريكي هادي واضح، صوت مختلف لكل متكلم، ونفس العائلة الصوتية في كل دروس المرحلة. السرعة من rateNote.",
+ "lessons": [
+  {
+   "id": "U0-2-L09",
+   "level": "Pre-A1",
+   "kind": "أوامر قصيرة",
+   "scriptFile": "content/listening/scripts/U0-2-L09.txt",
+   "audioFile": "audio/listening/U0-2-L09.mp3",
+   "speakers": [
+    "Coach",
+    "Player"
+   ],
+   "wpm": 110,
+   "wordCount": 43,
+   "durationSec": 23,
+   "rateNote": "سرعة 110 كلمة/دقيقة. المدة المسموحة ±١٥٪ (20–26 ثانية).",
+   "voiceBrief": "أمريكي هادي وواضح، المدرب صوت أعمق، اللاعب صوت أصغر. نفس الزوج الصوتي في كل دروس Pre-A1."
+  },
+  {
+   "id": "U0-3-L07",
+   "level": "Pre-A1",
+   "kind": "تعليمات متصلة",
+   "scriptFile": "content/listening/scripts/U0-3-L07.txt",
+   "audioFile": "audio/listening/U0-3-L07.mp3",
+   "speakers": [
+    "Coach",
+    "Player"
+   ],
+   "wpm": 110,
+   "wordCount": 66,
+   "durationSec": 36,
+   "rateNote": "سرعة 110 كلمة/دقيقة. المدة المسموحة ±١٥٪ (31–41 ثانية).",
+   "voiceBrief": "نفس زوج Pre-A1: مدرب أعمق وهادي، لاعب أصغر. سرعة بطيئة طبيعية، مش مقطّعة."
+  },
+  {
+   "id": "U0-4-L09",
+   "level": "Pre-A1",
+   "kind": "محادثة مدرب ولاعب",
+   "scriptFile": "content/listening/scripts/U0-4-L09.txt",
+   "audioFile": "audio/listening/U0-4-L09.mp3",
+   "speakers": [
+    "Coach",
+    "Player"
+   ],
+   "wpm": 110,
+   "wordCount": 42,
+   "durationSec": 23,
+   "rateNote": "سرعة 110 كلمة/دقيقة. المدة المسموحة ±١٥٪ (20–26 ثانية).",
+   "voiceBrief": "نفس زوج Pre-A1، لكن اللاعب هنا تعبان فصوته أهدى. ممنوع أي صوت ضحك أو موسيقى."
+  },
+  {
+   "id": "U1-1-L09",
+   "level": "A1.1",
+   "kind": "وصف لاعب",
+   "scriptFile": "content/listening/scripts/U1-1-L09.txt",
+   "audioFile": "audio/listening/U1-1-L09.mp3",
+   "speakers": [
+    "Coach",
+    "Assistant"
+   ],
+   "wpm": 120,
+   "wordCount": 98,
+   "durationSec": 49,
+   "rateNote": "سرعة 120 كلمة/دقيقة. المدة المسموحة ±١٥٪ (42–56 ثانية).",
+   "voiceBrief": "أمريكي هادي. المدرب أعمق، المساعد أعلى شوية. نفس الزوج في كل دروس A1.1."
+  },
+  {
+   "id": "U1-3-L09",
+   "level": "A1.1",
+   "kind": "خطة حصة",
+   "scriptFile": "content/listening/scripts/U1-3-L09.txt",
+   "audioFile": "audio/listening/U1-3-L09.mp3",
+   "speakers": [
+    "Coach",
+    "Assistant"
+   ],
+   "wpm": 120,
+   "wordCount": 102,
+   "durationSec": 51,
+   "rateNote": "سرعة 120 كلمة/دقيقة. المدة المسموحة ±١٥٪ (43–59 ثانية).",
+   "voiceBrief": "نفس زوج A1.1. المدرب بيقرا خطة، فسرعته ثابتة وواضحة."
+  },
+  {
+   "id": "U1-4-L09",
+   "level": "A1.1",
+   "kind": "تعريف بجهاز فني",
+   "scriptFile": "content/listening/scripts/U1-4-L09.txt",
+   "audioFile": "audio/listening/U1-4-L09.mp3",
+   "speakers": [
+    "Coach",
+    "KARIM",
+    "NADIA",
+    "YOUSSEF"
+   ],
+   "wpm": 120,
+   "wordCount": 96,
+   "durationSec": 48,
+   "rateNote": "سرعة 120 كلمة/دقيقة. المدة المسموحة ±١٥٪ (41–55 ثانية).",
+   "voiceBrief": "ثلاث شخصيات: المدرب، كريم (إعداد بدني)، نادية (علاج طبيعي)، يوسف (تحليل). كل شخص صوت مختلف ثابت."
+  },
+  {
+   "id": "U1-5-L06",
+   "level": "A1.1",
+   "kind": "ثلاث محادثات قصيرة",
+   "scriptFile": "content/listening/scripts/U1-5-L06.txt",
+   "audioFile": "audio/listening/U1-5-L06.mp3",
+   "speakers": [
+    "Player",
+    "Coach",
+    "Parent"
+   ],
+   "wpm": 120,
+   "wordCount": 75,
+   "durationSec": 38,
+   "rateNote": "سرعة 120 كلمة/دقيقة. المدة المسموحة ±١٥٪ (32–44 ثانية).",
+   "voiceBrief": "نفس زوج A1.1 + صوت ولي أمر. كل محادثة بين شخصين بس، بفاصل قصير بينهم."
+  },
+  {
+   "id": "U2-1-L08",
+   "level": "A1.2",
+   "kind": "يوم في حياة مدرب",
+   "scriptFile": "content/listening/scripts/U2-1-L08.txt",
+   "audioFile": "audio/listening/U2-1-L08.mp3",
+   "speakers": [
+    "Coach",
+    "Friend"
+   ],
+   "wpm": 130,
+   "wordCount": 150,
+   "durationSec": 69,
+   "rateNote": "سرعة 130 كلمة/دقيقة. المدة المسموحة ±١٥٪ (59–79 ثانية).",
+   "voiceBrief": "أمريكي هادي. المدرب + صاحبه (صوت مختلف). نفس العائلة الصوتية في كل دروس A1.2."
+  },
+  {
+   "id": "U2-2-L08",
+   "level": "A1.2",
+   "kind": "تجهيز ملعب",
+   "scriptFile": "content/listening/scripts/U2-2-L08.txt",
+   "audioFile": "audio/listening/U2-2-L08.mp3",
+   "speakers": [
+    "Coach",
+    "Assistant"
+   ],
+   "wpm": 130,
+   "wordCount": 122,
+   "durationSec": 56,
+   "rateNote": "سرعة 130 كلمة/دقيقة. المدة المسموحة ±١٥٪ (48–64 ثانية).",
+   "voiceBrief": "المدرب بيدي أوامر قصيرة سريعة، المساعد بيرد. نفس الزوج الصوتي في دروس A1.2."
+  },
+  {
+   "id": "U2-3-L08",
+   "level": "A1.2",
+   "kind": "شرح تمرير",
+   "scriptFile": "content/listening/scripts/U2-3-L08.txt",
+   "audioFile": "audio/listening/U2-3-L08.mp3",
+   "speakers": [
+    "Coach",
+    "Player"
+   ],
+   "wpm": 130,
+   "wordCount": 125,
+   "durationSec": 58,
+   "rateNote": "سرعة 130 كلمة/دقيقة. المدة المسموحة ±١٥٪ (49–67 ثانية).",
+   "voiceBrief": "مدرب + لاعب. المدرب بيشرح بهدوء، اللاعب بيسأل. نفس العائلة الصوتية في A1.2."
+  },
+  {
+   "id": "U2-4-L07",
+   "level": "A1.2",
+   "kind": "لاعب يشتكي من إصابة",
+   "scriptFile": "content/listening/scripts/U2-4-L07.txt",
+   "audioFile": "audio/listening/U2-4-L07.mp3",
+   "speakers": [
+    "Player",
+    "Coach"
+   ],
+   "wpm": 130,
+   "wordCount": 126,
+   "durationSec": 58,
+   "rateNote": "سرعة 130 كلمة/دقيقة. المدة المسموحة ±١٥٪ (49–67 ثانية).",
+   "voiceBrief": "لاعب صغير + مدرب. اللاعب قلقان وصوته أهدى. نفس العائلة الصوتية في A1.2."
+  },
+  {
+   "id": "U2-5-L05",
+   "level": "A1.2",
+   "kind": "نشرة رياضية",
+   "scriptFile": "content/listening/scripts/U2-5-L05.txt",
+   "audioFile": "audio/listening/U2-5-L05.mp3",
+   "speakers": [
+    "Host"
+   ],
+   "wpm": 130,
+   "wordCount": 113,
+   "durationSec": 52,
+   "rateNote": "سرعة 130 كلمة/دقيقة. المدة المسموحة ±١٥٪ (44–60 ثانية).",
+   "voiceBrief": "مذيع واحد بصوت واضح وحيادي (مش صوت تعليق مباراة). نفس العائلة الصوتية في A1.2."
+  },
+  {
+   "id": "U3-1-L08",
+   "level": "A2",
+   "kind": "حكي حصة",
+   "scriptFile": "content/listening/scripts/U3-1-L08.txt",
+   "audioFile": "audio/listening/U3-1-L08.mp3",
+   "speakers": [
+    "Coach",
+    "Assistant"
+   ],
+   "wpm": 140,
+   "wordCount": 168,
+   "durationSec": 72,
+   "rateNote": "سرعة 140 كلمة/دقيقة. المدة المسموحة ±١٥٪ (61–83 ثانية).",
+   "voiceBrief": "مدرب + مساعد. المدرب بيحكي بصدق عن حصة مش ناجحة في أولها. نفس العائلة الصوتية في A2."
+  },
+  {
+   "id": "U3-2-L08",
+   "level": "A2",
+   "kind": "خطة مباراة",
+   "scriptFile": "content/listening/scripts/U3-2-L08.txt",
+   "audioFile": "audio/listening/U3-2-L08.mp3",
+   "speakers": [
+    "Coach",
+    "Assistant"
+   ],
+   "wpm": 140,
+   "wordCount": 197,
+   "durationSec": 84,
+   "rateNote": "سرعة 140 كلمة/دقيقة. المدة المسموحة ±١٥٪ (71–97 ثانية).",
+   "voiceBrief": "مدرب + مساعد. المدرب بيشرح خطة بجمل قصيرة وحاسمة. نفس العائلة الصوتية في A2."
+  },
+  {
+   "id": "U3-3-L08",
+   "level": "A2",
+   "kind": "تقديم خطة للفريق",
+   "scriptFile": "content/listening/scripts/U3-3-L08.txt",
+   "audioFile": "audio/listening/U3-3-L08.mp3",
+   "speakers": [
+    "Coach",
+    "Player"
+   ],
+   "wpm": 140,
+   "wordCount": 171,
+   "durationSec": 73,
+   "rateNote": "سرعة 140 كلمة/دقيقة. المدة المسموحة ±١٥٪ (62–84 ثانية).",
+   "voiceBrief": "المدرب بيقدم للفريق، ولاعب بيسأل. نفس العائلة الصوتية في A2."
+  },
+  {
+   "id": "U3-4-L08",
+   "level": "A2",
+   "kind": "تعليق مباراة",
+   "scriptFile": "content/listening/scripts/U3-4-L08.txt",
+   "audioFile": "audio/listening/U3-4-L08.mp3",
+   "speakers": [
+    "Commentator"
+   ],
+   "wpm": 140,
+   "wordCount": 174,
+   "durationSec": 75,
+   "rateNote": "سرعة 140 كلمة/دقيقة. المدة المسموحة ±١٥٪ (64–86 ثانية).",
+   "voiceBrief": "معلق واحد سريع لكن واضح، من غير موسيقى أو جمهور مزيف. نفس العائلة الصوتية في A2."
+  },
+  {
+   "id": "U3-5-L07",
+   "level": "A2",
+   "kind": "اجتماع ولي أمر",
+   "scriptFile": "content/listening/scripts/U3-5-L07.txt",
+   "audioFile": "audio/listening/U3-5-L07.mp3",
+   "speakers": [
+    "Coach",
+    "Parent"
+   ],
+   "wpm": 140,
+   "wordCount": 234,
+   "durationSec": 100,
+   "rateNote": "سرعة 140 كلمة/دقيقة. المدة المسموحة ±١٥٪ (85–115 ثانية).",
+   "voiceBrief": "مدرب + أب. الأب مش غاضب، بس عايز وضوح. نفس العائلة الصوتية في A2."
+  },
+  {
+   "id": "U3-6-L04",
+   "level": "A2",
+   "kind": "حصة كاملة مسجلة",
+   "scriptFile": "content/listening/scripts/U3-6-L04.txt",
+   "audioFile": "audio/listening/U3-6-L04.mp3",
+   "speakers": [
+    "Coach",
+    "Player"
+   ],
+   "wpm": 140,
+   "wordCount": 177,
+   "durationSec": 76,
+   "rateNote": "سرعة 140 كلمة/دقيقة. المدة المسموحة ±١٥٪ (65–87 ثانية).",
+   "voiceBrief": "تسجيل حصة: صوت المدرب في الملعب + ردود اللاعبين القصيرة. من غير جمهور أو موسيقى. نفس العائلة الصوتية في A2."
+  },
+  {
+   "id": "U4-1-L09",
+   "level": "B1",
+   "kind": "بودكاست تدريبي",
+   "scriptFile": "content/listening/scripts/U4-1-L09.txt",
+   "audioFile": "audio/listening/U4-1-L09.mp3",
+   "speakers": [
+    "Host",
+    "Guest"
+   ],
+   "wpm": 150,
+   "wordCount": 698,
+   "durationSec": 279,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (237–321 ثانية).",
+   "voiceBrief": "مذيع + ضيف مدرب. المذيع أعلى وأسرع شوية، الضيف أهدى. عائلة صوتية واحدة لكل دروس B1."
+  },
+  {
+   "id": "U4-2-L08",
+   "level": "B1",
+   "kind": "مؤتمر صحفي",
+   "scriptFile": "content/listening/scripts/U4-2-L08.txt",
+   "audioFile": "audio/listening/U4-2-L08.mp3",
+   "speakers": [
+    "Coach",
+    "JOURNALIST"
+   ],
+   "wpm": 150,
+   "wordCount": 246,
+   "durationSec": 98,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (83–113 ثانية).",
+   "voiceBrief": "مدرب + صحفي. الصحفي أسرع وحاد، المدرب ثابت وهادي. عائلة صوتية واحدة في B1."
+  },
+  {
+   "id": "U4-3-L08",
+   "level": "B1",
+   "kind": "محاضرة إعداد بدني",
+   "scriptFile": "content/listening/scripts/U4-3-L08.txt",
+   "audioFile": "audio/listening/U4-3-L08.mp3",
+   "speakers": [
+    "Lecturer",
+    "Student"
+   ],
+   "wpm": 150,
+   "wordCount": 280,
+   "durationSec": 112,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (95–129 ثانية).",
+   "voiceBrief": "محاضر + طالب بيسأل. المحاضر واضح وبطيء شوية في الأرقام. عائلة صوتية واحدة في B1."
+  },
+  {
+   "id": "U4-4-L06",
+   "level": "B1",
+   "kind": "تقرير طبي شفهي",
+   "scriptFile": "content/listening/scripts/U4-4-L06.txt",
+   "audioFile": "audio/listening/U4-4-L06.mp3",
+   "speakers": [
+    "PHYSIO",
+    "Coach"
+   ],
+   "wpm": 150,
+   "wordCount": 250,
+   "durationSec": 100,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (85–115 ثانية).",
+   "voiceBrief": "علاج طبيعي + مدرب. صوت هادي وواضح، والأرقام بتتقال ببطء. عائلة صوتية واحدة في B1."
+  },
+  {
+   "id": "U4-5-L08",
+   "level": "B1",
+   "kind": "مقابلة عمل",
+   "scriptFile": "content/listening/scripts/U4-5-L08.txt",
+   "audioFile": "audio/listening/U4-5-L08.mp3",
+   "speakers": [
+    "Interviewer",
+    "Candidate"
+   ],
+   "wpm": 150,
+   "wordCount": 336,
+   "durationSec": 134,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (114–154 ثانية).",
+   "voiceBrief": "مسؤول توظيف + متقدم للوظيفة. صوتين واضحين ومختلفين. عائلة صوتية واحدة في B1."
+  },
+  {
+   "id": "U4-6-L04",
+   "level": "B1",
+   "kind": "اجتماع جهاز فني",
+   "scriptFile": "content/listening/scripts/U4-6-L04.txt",
+   "audioFile": "audio/listening/U4-6-L04.mp3",
+   "speakers": [
+    "Chair",
+    "Coach",
+    "Analyst",
+    "Manager",
+    "Fitness coach"
+   ],
+   "wpm": 150,
+   "wordCount": 471,
+   "durationSec": 188,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (160–216 ثانية).",
+   "voiceBrief": "رئيس اجتماع + مدرب + محلل + إداري + معد بدني. كل شخص صوت مختلف ثابت. عائلة صوتية واحدة في B1."
+  },
+  {
+   "id": "U5-1-L07",
+   "level": "B2",
+   "kind": "محاضرة سيكولوجي رياضية",
+   "scriptFile": "content/listening/scripts/U5-1-L07.txt",
+   "audioFile": "audio/listening/U5-1-L07.mp3",
+   "speakers": [
+    "Lecturer",
+    "Student"
+   ],
+   "wpm": 150,
+   "wordCount": 442,
+   "durationSec": 177,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (150–204 ثانية).",
+   "voiceBrief": "محاضر + طالب. المحاضر هادي وواثق، الطالب بيسأل. عائلة صوتية واحدة في B2."
+  },
+  {
+   "id": "U5-2-L07",
+   "level": "B2",
+   "kind": "تقييم مدير فني",
+   "scriptFile": "content/listening/scripts/U5-2-L07.txt",
+   "audioFile": "audio/listening/U5-2-L07.mp3",
+   "speakers": [
+    "Director",
+    "Coach"
+   ],
+   "wpm": 150,
+   "wordCount": 309,
+   "durationSec": 124,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (105–143 ثانية).",
+   "voiceBrief": "مدير فني + مدرب. المدير بياخد قرارات، المدرب بيقدم أدلة. عائلة صوتية واحدة في B2."
+  },
+  {
+   "id": "U5-3-L07",
+   "level": "B2",
+   "kind": "تحليل مباراة تلفزيوني",
+   "scriptFile": "content/listening/scripts/U5-3-L07.txt",
+   "audioFile": "audio/listening/U5-3-L07.mp3",
+   "speakers": [
+    "Analyst",
+    "Co-host"
+   ],
+   "wpm": 150,
+   "wordCount": 328,
+   "durationSec": 131,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (111–151 ثانية).",
+   "voiceBrief": "محلل + مذيع. المحلل بيشرح بهدوء وثقة، المذيع بيسأل. عائلة صوتية واحدة في B2."
+  },
+  {
+   "id": "U5-4-L07",
+   "level": "B2",
+   "kind": "اجتماع إداري",
+   "scriptFile": "content/listening/scripts/U5-4-L07.txt",
+   "audioFile": "audio/listening/U5-4-L07.mp3",
+   "speakers": [
+    "Chair",
+    "Manager",
+    "Director",
+    "Coach"
+   ],
+   "wpm": 150,
+   "wordCount": 292,
+   "durationSec": 117,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (99–135 ثانية).",
+   "voiceBrief": "رئيس + مدير فريق + مدير فني + مدرب. أصوات مختلفة وثابتة. عائلة صوتية واحدة في B2."
+  },
+  {
+   "id": "U5-5-L06",
+   "level": "B2",
+   "kind": "شرح تمرين حراس",
+   "scriptFile": "content/listening/scripts/U5-5-L06.txt",
+   "audioFile": "audio/listening/U5-5-L06.mp3",
+   "speakers": [
+    "GK coach",
+    "Assistant"
+   ],
+   "wpm": 150,
+   "wordCount": 256,
+   "durationSec": 102,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (87–117 ثانية).",
+   "voiceBrief": "مدرب حراس + مساعد. المدرب بيشرح بخطوات مرقّمة. عائلة صوتية واحدة في B2."
+  },
+  {
+   "id": "U5-6-L04",
+   "level": "B2",
+   "kind": "محاضرة مؤتمر تدريبي",
+   "scriptFile": "content/listening/scripts/U5-6-L04.txt",
+   "audioFile": "audio/listening/U5-6-L04.mp3",
+   "speakers": [
+    "Speaker",
+    "Audience"
+   ],
+   "wpm": 150,
+   "wordCount": 706,
+   "durationSec": 282,
+   "rateNote": "سرعة 150 كلمة/دقيقة. المدة المسموحة ±١٥٪ (240–324 ثانية).",
+   "voiceBrief": "متحدث واحد على منصة + سؤال من الجمهور. صوت واضح وواثق، بلا موسيقى ولا تصفيق. عائلة صوتية واحدة في B2."
+  }
+ ]
+}

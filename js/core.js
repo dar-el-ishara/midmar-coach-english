@@ -200,6 +200,14 @@
     r.dims = r.dims || {};
     return r;
   };
+  /* ---------- الاستماع: نص مكتوب + صوت مولّد وقت البناء ---------- */
+  MCE.listening = function (id) { return (window.LISTENING || {})[id] || null; };
+  MCE.listeningRec = function (id) {
+    var r = MCE.lessonRec(id);
+    if (!r.listening) r.listening = { answers: {}, revealed: false, plays: 0 };
+    r.listening.answers = r.listening.answers || {};
+    return r.listening;
+  };
   MCE.isDone = function (id) {
     var r = MCE.state.lessons[id];
     return !!(r && r.done);

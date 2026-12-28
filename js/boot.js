@@ -18,7 +18,7 @@
     var parts = h.split("/");
     var name = parts[0] || "home";
     var arg = parts.slice(1).join("/");
-    cur = { lesson: null, drills: {}, quiz: {}, order: {}, prod: {} };
+    cur = { lesson: null, drills: {}, quiz: {}, order: {}, prod: {}, lxOrder: {} };
     var html;
     if (name === "lesson") {
       cur.lesson = arg; html = V.lesson(arg);
@@ -38,6 +38,22 @@
     else if (V[name]) html = V[name]();
     else html = V.home();
     view.innerHTML = html;
+    if (name === "lesson") {
+      var au = document.querySelector("[data-lxaudio]");
+      if (au) {
+        au.addEventListener("error", function () {
+          var fb = document.querySelector('[data-lxfallback="' + cur.lesson + '"]');
+          if (fb) fb.hidden = false;
+          var btn = document.querySelector('[data-lxreveal="' + cur.lesson + '"]');
+          if (btn) btn.disabled = false;
+          var st = document.querySelector('[data-lxstatus="' + cur.lesson + '"]');
+          if (st) st.textContent = "الصوت مش متاح على الجهاز ده — استخدم «وضع من غير صوت» تحت.";
+        });
+        au.addEventListener("play", function () {
+          var r = MCE.listeningRec(cur.lesson); r.plays = (r.plays || 0) + 1; MCE.save();
+        });
+      }
+    }
     if (name === "review") { renderCard(); }
     var tabs = ["home", "map", "dict", "review", "progress"];
     Array.prototype.forEach.call(tabbar.querySelectorAll("a"), function (a) {
@@ -74,7 +90,7 @@
 
   /* ---------- الأحداث ---------- */
   document.addEventListener("click", function (ev) {
-    var t = ev.target.closest("[data-speak],[data-term],[data-dl],[data-dp],[data-rate],[data-grade],[data-opt],[data-qopt],[data-spopt],[data-tok],[data-checkorder],[data-resetorder],[data-checktype],[data-checkprod],[data-revealprod],[data-saydid],[data-exopt],[data-exfinish],[data-ds]");
+    var t = ev.target.closest("[data-speak],[data-term],[data-dl],[data-dp],[data-rate],[data-grade],[data-opt],[data-qopt],[data-spopt],[data-tok],[data-checkorder],[data-resetorder],[data-checktype],[data-checkprod],[data-revealprod],[data-saydid],[data-exopt],[data-exfinish],[data-ds],[data-lxopt],[data-lxcheck],[data-lxtok],[data-lxreset],[data-lxreplay],[data-lxrate],[data-lxnoaudio],[data-lxreveal]");
     if (t) {
       var el = t;
       if (el.dataset.speak) {
@@ -83,6 +99,14 @@
         else { MCE.speech.speak(el.dataset.speak, { lang: el.dataset.lang }); }
         return;
       }
+      if (el.dataset.lxopt) { lxAnswer(el.dataset.lxopt); return; }
+      if (el.dataset.lxcheck != null) { lxCheck(parseInt(el.dataset.lxcheck, 10)); return; }
+      if (el.dataset.lxtok) { lxPick(el.dataset.lxtok); return; }
+      if (el.dataset.lxreset != null) { lxReset(parseInt(el.dataset.lxreset, 10)); return; }
+      if (el.dataset.lxreplay) { lxReplay(); return; }
+      if (el.dataset.lxrate) { lxRate(parseFloat(el.dataset.lxrate)); return; }
+      if (el.dataset.lxnoaudio) { lxNoAudio(el.dataset.lxnoaudio); return; }
+      if (el.dataset.lxreveal) { lxReveal(el.dataset.lxreveal); return; }
       if (el.dataset.term) { go("#/term/" + el.dataset.term); return; }
       if (el.dataset.dl) { V._dictState.level = el.dataset.dl; route(); return; }
       if (el.dataset.dp) { V._dictState.pos = el.dataset.dp; route(); return; }
@@ -254,6 +278,126 @@
       if (box) box.innerHTML = "نتيجة الاختبار: <b>" + right + "/" + les.quiz.length + "</b>" + (ratio >= 0.66 ? " ✓" : " — راجع الشرح وحاول تاني");
       refreshDims();
     }
+  }
+  /* ---------- الاستماع ---------- */
+  function lxData(id) { return (window.LISTENING || {})[id] || null; }
+  function lxRec(id) { return MCE.listeningRec(id); }
+  function lxEl(sel) { return document.querySelector(sel); }
+  function lxAudio() { return lxEl("[data-lxaudio]"); }
+  function lxStatus(id) {
+    var L = lxData(id), r = lxRec(id);
+    if (!L) return;
+    var n = Object.keys(r.answers || {}).length;
+    var el = lxEl('[data-lxstatus="' + id + '"]');
+    if (el) el.textContent = "جاوبت " + n + " من " + L.exercises.length + " · " + (n === L.exercises.length ? "تقدر تفتح النص دلوقتي." : "النص مقفول لحد ما تجاوب.");
+    var btn = lxEl('[data-lxreveal="' + id + '"]');
+    if (btn && n === L.exercises.length) btn.disabled = false;
+  }
+  function lxRate(rate) {
+    var au = lxAudio();
+    if (!au) return;
+    au.playbackRate = rate;
+    MCE.toast("سرعة الصوت " + rate + "×");
+  }
+  function lxReplay() {
+    var au = lxAudio();
+    if (!au) return;
+    try { au.currentTime = 0; au.play(); } catch (e) {}
+  }
+  function lxReveal(id, force) {
+    var L = lxData(id); if (!L) return;
+    var r = lxRec(id);
+    if (!force && Object.keys(r.answers || {}).length < L.exercises.length) { MCE.toast("جاوب كل التدريبات الأول"); return; }
+    var box = lxEl('[data-lxtranscript="' + id + '"]');
+    if (!box) return;
+    if (!box.getAttribute("data-filled")) {
+      box.innerHTML = '<b>نص الاستماع الكامل</b><div class="tiny" style="margin-top:4px">' + esc(L.gistAr) + '</div>' +
+        L.lines.map(function (l) {
+          return '<div class="tiny ltr" style="text-align:left;margin-top:6px"><b>' + esc(l.spName) + ':</b> ' + esc(l.t) + '</div>';
+        }).join("") +
+        '<div class="tiny" style="margin-top:8px">النص مكتوب للتطبيق واتولّد منه الصوت آليًا — مش تسجيل بشري.</div>';
+      box.setAttribute("data-filled", "1");
+    }
+    box.hidden = false;
+    r.revealed = true; MCE.save();
+  }
+  function lxNoAudio(id) {
+    var fb = lxEl('[data-lxfallback="' + id + '"]');
+    if (fb) fb.hidden = false;
+    lxReveal(id, true);
+  }
+  function lxAnswer(key) {
+    var p = key.split(":"), i = +p[0], k = +p[1];
+    var id = cur.lesson, L = lxData(id); if (!L) return;
+    var e = L.exercises[i]; if (!e) return;
+    var r = lxRec(id);
+    if (r.answers[i] != null) return;
+    var ok = (k === e.answer);
+    r.answers[i] = ok; MCE.save();
+    var opts = document.querySelectorAll('[data-lxopt^="' + i + ':"]');
+    Array.prototype.forEach.call(opts, function (b, idx) {
+      if (idx === e.answer) b.classList.add("correct");
+      else if (idx === k && !ok) b.classList.add("wrong");
+      b.disabled = true;
+    });
+    showFb(lxEl('[data-lxfb="' + i + '"]'), ok, (ok ? "صح ✓ " : "مش صح. الصح: <b>" + esc(e.options[e.answer]) + "</b>. ") + esc(e.why || ""));
+    lxStatus(id);
+  }
+  function lxPick(key) {
+    var p = key.split(":"), i = +p[0], k = +p[1];
+    cur.lxOrder[i] = cur.lxOrder[i] || [];
+    if (cur.lxOrder[i].indexOf(k) >= 0) return;
+    cur.lxOrder[i].push(k);
+    lxPaint(i);
+  }
+  function lxPaint(i) {
+    var L = lxData(cur.lesson); if (!L) return;
+    var e = L.exercises[i]; if (!e) return;
+    var slots = lxEl('[data-lxslots="' + i + '"]');
+    var pool = lxEl('[data-lxpool="' + i + '"]');
+    if (!slots || !pool) return;
+    var chosen = cur.lxOrder[i] || [];
+    slots.innerHTML = chosen.map(function (k) {
+      return '<button type="button" class="tok" data-lxunpick="' + i + ':' + k + '">' + esc(e.words[k]) + '</button>';
+    }).join("") || '<span class="tiny">اضغط الكلمات بالترتيب</span>';
+    Array.prototype.forEach.call(pool.querySelectorAll(".tok"), function (b) {
+      var k = +b.dataset.lxtok.split(":")[1];
+      b.classList.toggle("used", chosen.indexOf(k) >= 0);
+    });
+    slots.onclick = function (ev) {
+      var b = ev.target.closest("[data-lxunpick]");
+      if (!b) return;
+      var k = +b.dataset.lxunpick.split(":")[1];
+      cur.lxOrder[i] = chosen.filter(function (x) { return x !== k; });
+      lxPaint(i);
+    };
+  }
+  function lxReset(i) {
+    cur.lxOrder[i] = [];
+    lxPaint(i);
+    var n = lxEl('[data-lxfb="' + i + '"]'); if (n) n.hidden = true;
+  }
+  function lxCheck(i) {
+    var id = cur.lesson, L = lxData(id); if (!L) return;
+    var e = L.exercises[i]; if (!e) return;
+    var r = lxRec(id);
+    if (r.answers[i] != null) return;
+    var made = "";
+    if (e.type === "gap") {
+      var inp = lxEl('[data-lxgap="' + i + '"]');
+      made = inp ? inp.value : "";
+      if (!norm(made)) { showFb(lxEl('[data-lxfb="' + i + '"]'), false, "اكتب الإجابة الأول."); return; }
+    } else {
+      var chosen = cur.lxOrder[i] || [];
+      if (!chosen.length) { showFb(lxEl('[data-lxfb="' + i + '"]'), false, "رتّب الكلمات الأول."); return; }
+      made = chosen.map(function (k) { return e.words[k]; }).join(" ");
+    }
+    var ok = norm(made) === norm(e.answerText || "");
+    r.answers[i] = ok; MCE.save();
+    var node = lxEl('[data-lxfb="' + i + '"]');
+    if (ok) showFb(node, true, "صح ✓ " + esc(e.ar || e.why || ""));
+    else showFb(node, false, "الصح: <b class=" + '"en"' + ">" + esc(e.answerText || "") + "</b> " + esc(e.ar || "") + " " + esc(e.why || ""));
+    lxStatus(id);
   }
   function answerScenario(pair) {
     var p = pair.split(":"), i = +p[0], k = +p[1];

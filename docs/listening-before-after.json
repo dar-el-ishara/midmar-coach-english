@@ -1,0 +1,635 @@
+{
+ "generated": "2026-12-28",
+ "lessons": [
+  {
+   "id": "U0-2-L09",
+   "level": "Pre-A1",
+   "before": {
+    "titleEn": "Listening to short commands at natural speed",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 35,
+    "longestEnglishRun": 5
+   },
+   "after": {
+    "scriptWords": 43,
+    "durationSec": 23,
+    "exercises": 5,
+    "audioFile": "audio/listening/U0-2-L09.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U0-3-L07",
+   "level": "Pre-A1",
+   "before": {
+    "titleEn": "Listening to real coach instructions",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 59,
+    "longestEnglishRun": 6
+   },
+   "after": {
+    "scriptWords": 66,
+    "durationSec": 36,
+    "exercises": 5,
+    "audioFile": "audio/listening/U0-3-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U0-4-L09",
+   "level": "Pre-A1",
+   "before": {
+    "titleEn": "Listening: a 30-second coach-player exchange",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 41,
+    "longestEnglishRun": 4
+   },
+   "after": {
+    "scriptWords": 42,
+    "durationSec": 23,
+    "exercises": 5,
+    "audioFile": "audio/listening/U0-4-L09.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U1-1-L09",
+   "level": "A1.1",
+   "before": {
+    "titleEn": "Listening: describing a player",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 60,
+    "longestEnglishRun": 5
+   },
+   "after": {
+    "scriptWords": 98,
+    "durationSec": 49,
+    "exercises": 6,
+    "audioFile": "audio/listening/U1-1-L09.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U1-3-L09",
+   "level": "A1.1",
+   "before": {
+    "titleEn": "Listening: a recorded session plan",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 51,
+    "longestEnglishRun": 5
+   },
+   "after": {
+    "scriptWords": 102,
+    "durationSec": 51,
+    "exercises": 6,
+    "audioFile": "audio/listening/U1-3-L09.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U1-4-L09",
+   "level": "A1.1",
+   "before": {
+    "titleEn": "Listening: meeting the staff",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 72,
+    "longestEnglishRun": 14
+   },
+   "after": {
+    "scriptWords": 96,
+    "durationSec": 48,
+    "exercises": 6,
+    "audioFile": "audio/listening/U1-4-L09.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U1-5-L06",
+   "level": "A1.1",
+   "before": {
+    "titleEn": "Listening: three short exchanges",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 50,
+    "longestEnglishRun": 9
+   },
+   "after": {
+    "scriptWords": 75,
+    "durationSec": 38,
+    "exercises": 5,
+    "audioFile": "audio/listening/U1-5-L06.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U2-1-L08",
+   "level": "A1.2",
+   "before": {
+    "titleEn": "Listening: a day in a coach's life",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 61,
+    "longestEnglishRun": 7
+   },
+   "after": {
+    "scriptWords": 150,
+    "durationSec": 69,
+    "exercises": 6,
+    "audioFile": "audio/listening/U2-1-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U2-2-L08",
+   "level": "A1.2",
+   "before": {
+    "titleEn": "Listening: pitch set-up instructions",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 61,
+    "longestEnglishRun": 12
+   },
+   "after": {
+    "scriptWords": 122,
+    "durationSec": 56,
+    "exercises": 6,
+    "audioFile": "audio/listening/U2-2-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U2-3-L08",
+   "level": "A1.2",
+   "before": {
+    "titleEn": "Listening: a coach teaching passing",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 59,
+    "longestEnglishRun": 8
+   },
+   "after": {
+    "scriptWords": 125,
+    "durationSec": 58,
+    "exercises": 6,
+    "audioFile": "audio/listening/U2-3-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U2-4-L07",
+   "level": "A1.2",
+   "before": {
+    "titleEn": "Listening: a player reports an injury",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 56,
+    "longestEnglishRun": 10
+   },
+   "after": {
+    "scriptWords": 126,
+    "durationSec": 58,
+    "exercises": 6,
+    "audioFile": "audio/listening/U2-4-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U2-5-L05",
+   "level": "A1.2",
+   "before": {
+    "titleEn": "Listening: a short sports bulletin",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 62,
+    "longestEnglishRun": 9
+   },
+   "after": {
+    "scriptWords": 113,
+    "durationSec": 52,
+    "exercises": 6,
+    "audioFile": "audio/listening/U2-5-L05.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U3-1-L08",
+   "level": "A2",
+   "before": {
+    "titleEn": "Listening: a coach recounts a session",
+    "minutes": 20,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 59,
+    "longestEnglishRun": 9
+   },
+   "after": {
+    "scriptWords": 168,
+    "durationSec": 72,
+    "exercises": 6,
+    "audioFile": "audio/listening/U3-1-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U3-2-L08",
+   "level": "A2",
+   "before": {
+    "titleEn": "Listening: a coach explains a game plan",
+    "minutes": 26,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 94,
+    "longestEnglishRun": 13
+   },
+   "after": {
+    "scriptWords": 197,
+    "durationSec": 84,
+    "exercises": 6,
+    "audioFile": "audio/listening/U3-2-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U3-3-L08",
+   "level": "A2",
+   "before": {
+    "titleEn": "Listening: a coach presents his plan",
+    "minutes": 26,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 77,
+    "longestEnglishRun": 13
+   },
+   "after": {
+    "scriptWords": 171,
+    "durationSec": 73,
+    "exercises": 6,
+    "audioFile": "audio/listening/U3-3-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U3-4-L08",
+   "level": "A2",
+   "before": {
+    "titleEn": "Listening: short match commentary",
+    "minutes": 26,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 80,
+    "longestEnglishRun": 11
+   },
+   "after": {
+    "scriptWords": 174,
+    "durationSec": 75,
+    "exercises": 6,
+    "audioFile": "audio/listening/U3-4-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U3-5-L07",
+   "level": "A2",
+   "before": {
+    "titleEn": "Listening: a real parent meeting",
+    "minutes": 26,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 78,
+    "longestEnglishRun": 13
+   },
+   "after": {
+    "scriptWords": 234,
+    "durationSec": 100,
+    "exercises": 6,
+    "audioFile": "audio/listening/U3-5-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U3-6-L04",
+   "level": "A2",
+   "before": {
+    "titleEn": "Listening: a whole recorded session",
+    "minutes": 28,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 72,
+    "longestEnglishRun": 12
+   },
+   "after": {
+    "scriptWords": 177,
+    "durationSec": 76,
+    "exercises": 6,
+    "audioFile": "audio/listening/U3-6-L04.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U4-1-L09",
+   "level": "B1",
+   "before": {
+    "titleEn": "Listening: a five-minute coaching podcast",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 61,
+    "longestEnglishRun": 8
+   },
+   "after": {
+    "scriptWords": 698,
+    "durationSec": 279,
+    "exercises": 7,
+    "audioFile": "audio/listening/U4-1-L09.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U4-2-L08",
+   "level": "B1",
+   "before": {
+    "titleEn": "Listening: a coach explains a principle",
+    "minutes": 28,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 88,
+    "longestEnglishRun": 14
+   },
+   "after": {
+    "scriptWords": 246,
+    "durationSec": 98,
+    "exercises": 6,
+    "audioFile": "audio/listening/U4-2-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U4-3-L08",
+   "level": "B1",
+   "before": {
+    "titleEn": "Listening: a fitness lecture",
+    "minutes": 28,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 83,
+    "longestEnglishRun": 15
+   },
+   "after": {
+    "scriptWords": 280,
+    "durationSec": 112,
+    "exercises": 6,
+    "audioFile": "audio/listening/U4-3-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U4-4-L06",
+   "level": "B1",
+   "before": {
+    "titleEn": "Listening: an oral medical report",
+    "minutes": 28,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 92,
+    "longestEnglishRun": 21
+   },
+   "after": {
+    "scriptWords": 250,
+    "durationSec": 100,
+    "exercises": 6,
+    "audioFile": "audio/listening/U4-4-L06.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U4-5-L08",
+   "level": "B1",
+   "before": {
+    "titleEn": "Listening: a real job interview",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 75,
+    "longestEnglishRun": 11
+   },
+   "after": {
+    "scriptWords": 336,
+    "durationSec": 134,
+    "exercises": 6,
+    "audioFile": "audio/listening/U4-5-L08.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U4-6-L04",
+   "level": "B1",
+   "before": {
+    "titleEn": "Listening: a full staff meeting",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 81,
+    "longestEnglishRun": 12
+   },
+   "after": {
+    "scriptWords": 471,
+    "durationSec": 188,
+    "exercises": 6,
+    "audioFile": "audio/listening/U4-6-L04.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U5-1-L07",
+   "level": "B2",
+   "before": {
+    "titleEn": "Listening: a sport psychology lecture",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 77,
+    "longestEnglishRun": 12
+   },
+   "after": {
+    "scriptWords": 442,
+    "durationSec": 177,
+    "exercises": 6,
+    "audioFile": "audio/listening/U5-1-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U5-2-L07",
+   "level": "B2",
+   "before": {
+    "titleEn": "Listening: a director discusses an appraisal",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 78,
+    "longestEnglishRun": 18
+   },
+   "after": {
+    "scriptWords": 309,
+    "durationSec": 124,
+    "exercises": 6,
+    "audioFile": "audio/listening/U5-2-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U5-3-L07",
+   "level": "B2",
+   "before": {
+    "titleEn": "Listening: TV match analysis",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 90,
+    "longestEnglishRun": 13
+   },
+   "after": {
+    "scriptWords": 328,
+    "durationSec": 131,
+    "exercises": 6,
+    "audioFile": "audio/listening/U5-3-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U5-4-L07",
+   "level": "B2",
+   "before": {
+    "titleEn": "Listening: an admin meeting",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 81,
+    "longestEnglishRun": 12
+   },
+   "after": {
+    "scriptWords": 292,
+    "durationSec": 117,
+    "exercises": 6,
+    "audioFile": "audio/listening/U5-4-L07.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U5-5-L06",
+   "level": "B2",
+   "before": {
+    "titleEn": "Listening: a GK coach explains a drill",
+    "minutes": 30,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 83,
+    "longestEnglishRun": 14
+   },
+   "after": {
+    "scriptWords": 256,
+    "durationSec": 102,
+    "exercises": 6,
+    "audioFile": "audio/listening/U5-5-L06.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  },
+  {
+   "id": "U5-6-L04",
+   "level": "B2",
+   "before": {
+    "titleEn": "Listening: a full coaching conference talk",
+    "minutes": 32,
+    "audioFiles": 0,
+    "audioSec": 0,
+    "transcriptWords": 0,
+    "listeningExercises": 0,
+    "englishWordsInLesson": 69,
+    "longestEnglishRun": 12
+   },
+   "after": {
+    "scriptWords": 706,
+    "durationSec": 282,
+    "exercises": 7,
+    "audioFile": "audio/listening/U5-6-L04.mp3",
+    "transcriptHiddenUntilAnswered": true
+   }
+  }
+ ]
+}

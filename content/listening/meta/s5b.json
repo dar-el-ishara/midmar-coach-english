@@ -1,0 +1,271 @@
+[
+ {
+  "id": "U5-4-L07",
+  "kind": "اجتماع إداري",
+  "wpm": 150,
+  "voiceBrief": "رئيس + مدير فريق + مدير فني + مدرب. أصوات مختلفة وثابتة. عائلة صوتية واحدة في B2.",
+  "goalAr": "تسمع اجتماع إداري وتستخرج المهام والمسؤول والمواعيد.",
+  "gistAr": "اجتماع إداري: تسجيل ناقص للجمعة، رخصة مدرب تنتهي في مارس، نور الملعب مش شغال، تأمين البطولة، وميزانية الرحلة.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "dim": "gist",
+    "q": "الاجتماع فيه كام بند أساسي؟",
+    "options": [
+     "تلاتة: تسجيل · تراخيص · جدول",
+     "اتنين بس",
+     "خمسة"
+    ],
+    "answer": 0,
+    "why": "Three items today: registration, licenses, and the academy schedule."
+   },
+   {
+    "type": "mcq",
+    "dim": "detail",
+    "q": "مين مسؤول عن مستندات اللاعبين؟",
+    "options": [
+     "مدير الفريق",
+     "المدرب",
+     "المحلل"
+    ],
+    "answer": 0,
+    "why": "I am responsible for the players."
+   },
+   {
+    "type": "gap",
+    "dim": "number",
+    "q": "كمّل: Twelve players are confirmed, and ____ are missing.",
+    "answer": "four",
+    "ar": "١٢ مؤكد و٤ ناقصين.",
+    "why": "Manager: Twelve players are confirmed, and four are missing."
+   },
+   {
+    "type": "mcq",
+    "dim": "intent",
+    "q": "«No confirmation, no participation» — قصده إيه؟",
+    "options": [
+     "قاعدة صارمة لحماية النادي واللاعب",
+     "تهديد للأهل",
+     "إلغاء البطولة"
+    ],
+    "answer": 0,
+    "why": "That is the rule, and I will not change it."
+   },
+   {
+    "type": "tf",
+    "dim": "detail",
+    "q": "نور الملعب مسؤولية النادي.",
+    "options": [
+     "صح",
+     "غلط"
+    ],
+    "answer": 0,
+    "why": "The lights are the club's responsibility."
+   },
+   {
+    "type": "mcq",
+    "dim": "detail",
+    "q": "لو مفيش رد على النور قبل الاثنين؟",
+    "options": [
+     "ينقلوا حصة تحت ١٦ للملعب الصغير",
+     "يلغوا التدريب",
+     "يدفعوا من ميزانية الفريق"
+    ],
+    "answer": 0,
+    "why": "we move the under-16 session to the small pitch."
+   }
+  ],
+  "offline": {
+   "note": "المقطع ٢٩٢ كلمة · ١:٥٧ · ٢٤ سطر. أوفلاين بعد أول تشغيل.",
+   "steps": [
+    "ارسم جدول: المهمة · المسؤول · الميعاد.",
+    "لو مفيش صوت: افتح «وضع من غير صوت» واقرا الاجتماع واملأ الجدول.",
+    "اقفل النص وجاوب، وبعدين افتحه وقارن."
+   ]
+  }
+ },
+ {
+  "id": "U5-5-L06",
+  "kind": "شرح تمرين حراس",
+  "wpm": 150,
+  "voiceBrief": "مدرب حراس + مساعد. المدرب بيشرح بخطوات مرقّمة. عائلة صوتية واحدة في B2.",
+  "goalAr": "تسمع مدرب حراس يشرح تمرين وتستخرج الخطوات والمعيار.",
+  "gistAr": "تمرين حراس: سيرفرين وبوابة مخاريط، الحارس يبدأ على الخط ويطلع للقريب، والمعيار قبضة نضيفة مع خطوات صح مش مجرد تصدي.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "dim": "gist",
+    "q": "التمرين بيتدرب على إيه؟",
+    "options": [
+     "الخطوة الأولى والموقع قبل التصدي",
+     "الضربات الرأسية",
+     "التمرير الطويل"
+    ],
+    "answer": 0,
+    "why": "The criterion is a clean catch with the correct footwork… the first step."
+   },
+   {
+    "type": "mcq",
+    "dim": "detail",
+    "q": "المعيار إيه؟",
+    "options": [
+     "قبضة نضيفة مع خطوات صح",
+     "عدد التصديات",
+     "سرعة الحركة بس"
+    ],
+    "answer": 0,
+    "why": "The criterion is not the save."
+   },
+   {
+    "type": "gap",
+    "dim": "number",
+    "q": "كمّل: Total: ____ balls, four minutes.",
+    "answer": "eighteen",
+    "ar": "١٨ كورة في ٤ دقايق.",
+    "why": "GK coach: eighteen balls, four minutes."
+   },
+   {
+    "type": "mcq",
+    "dim": "intent",
+    "q": "ليه الحارس اللي بيتفرج بيتعلم أسرع؟",
+    "options": [
+     "لأنه بيعدّ التكرارات وبيلاحظ الأخطاء",
+     "لأنه بيرتاح",
+     "لأنه أصغر"
+    ],
+    "answer": 0,
+    "why": "The watching keeper learns faster than the working one."
+   },
+   {
+    "type": "tf",
+    "dim": "detail",
+    "q": "لو صدّ بالرجل الغلط التكرار بيتحسب.",
+    "options": [
+     "صح",
+     "غلط"
+    ],
+    "answer": 1,
+    "why": "If he saves with the wrong foot, the repetition does not count."
+   },
+   {
+    "type": "mcq",
+    "dim": "detail",
+    "q": "بوابة المخاريط بتعلّم إيه؟",
+    "options": [
+     "خط القائم القريب",
+     "مسافة السيرفر",
+     "اتجاه الكورة"
+    ],
+    "answer": 0,
+    "why": "It marks the line of the near post."
+   }
+  ],
+  "offline": {
+   "note": "المقطع ٢٥٦ كلمة · ١:٤٢ · ٢٠ سطر. أوفلاين بعد أول تشغيل.",
+   "steps": [
+    "اسمع واكتب خطوات التمرين بالترتيب (٥ خطوات).",
+    "لو مفيش صوت: افتح «وضع من غير صوت» واقرا الشرح وانت بتمثل الحركة.",
+    "اقفل النص وجاوب، وبعدين افتحه وقارن الخطوات."
+   ]
+  }
+ },
+ {
+  "id": "U5-6-L04",
+  "kind": "محاضرة مؤتمر تدريبي",
+  "wpm": 150,
+  "voiceBrief": "متحدث واحد على منصة + سؤال من الجمهور. صوت واضح وواثق، بلا موسيقى ولا تصفيق. عائلة صوتية واحدة في B2.",
+  "goalAr": "تسمع محاضرة مؤتمر كاملة وتستخرج الفكرة والتلات نتايج والتوصيات.",
+  "gistAr": "محاضرة «خطط أقل، اتمرن أكتر»: أهداف أقل في الحصة، كلام أقل من المدرب، بيانات أقل (٣ أرقام)، ومثال حصة تحت ١٣.",
+  "exercises": [
+   {
+    "type": "mcq",
+    "dim": "gist",
+    "q": "جملة المحاضرة الأساسية إيه؟",
+    "options": [
+     "خطط أقل واتمرن أكتر",
+     "خطط أكتر واتمرن أقل",
+     "البيانات أهم من التمرين"
+    ],
+    "answer": 0,
+    "why": "plan less, practice more."
+   },
+   {
+    "type": "mcq",
+    "dim": "detail",
+    "q": "النتيجة الأولى كانت عن إيه؟",
+    "options": [
+     "عدد الأهداف في خطة الحصة",
+     "عدد اللاعبين",
+     "حجم الملعب"
+    ],
+    "answer": 0,
+    "why": "we were planning too many objectives."
+   },
+   {
+    "type": "gap",
+    "dim": "number",
+    "q": "كمّل: the average was ____ minutes of talking in a ninety-minute session.",
+    "answer": "eighteen",
+    "ar": "١٨ دقيقة كلام في حصة ٩٠ دقيقة.",
+    "why": "SPEAKER: eighteen minutes of talking."
+   },
+   {
+    "type": "mcq",
+    "dim": "intent",
+    "q": "ليه قللوا البيانات لـ٣ أرقام بس؟",
+    "options": [
+     "عشان حد يقراها ويستخدمها في قرار",
+     "عشان البيانات غلط",
+     "عشان مفيش وقت"
+    ],
+    "answer": 0,
+    "why": "Three numbers, one page, one conversation."
+   },
+   {
+    "type": "tf",
+    "dim": "detail",
+    "q": "المتحدث قال إن التغيير الواحد سبب قلة الإصابات.",
+    "options": [
+     "صح",
+     "غلط"
+    ],
+    "answer": 1,
+    "why": "I will not claim that one change caused the other."
+   },
+   {
+    "type": "mcq",
+    "dim": "detail",
+    "q": "هدف الحصة في المثال كان إيه؟",
+    "options": [
+     "التمرير لقدام تحت ضغط",
+     "التسديد من بعيد",
+     "الدفاع الفردي"
+    ],
+    "answer": 0,
+    "why": "Objective: pass forward under pressure."
+   },
+   {
+    "type": "order",
+    "dim": "detail",
+    "q": "رتّب الجملة",
+    "words": [
+     "Plan",
+     "less",
+     "practice",
+     "more"
+    ],
+    "answer": "Plan less practice more",
+    "ar": "خطط أقل، اتمرن أكتر.",
+    "why": "خطط أقل، اتمرن أكتر."
+   }
+  ],
+  "offline": {
+   "note": "المقطع ٦٤٦ كلمة · ٤:١٨ · ٣٦ سطر. أوفلاين بعد أول تشغيل.",
+   "steps": [
+    "اسمع مرة واحدة واكتب الفكرة + ٣ نتايج + ٢ توصيات.",
+    "لو مفيش صوت: افتح «وضع من غير صوت» واقرا المحاضرة بصوت المتحدث.",
+    "اقفل النص وجاوب، وبعدين افتحه وقارن اللي كتبته."
+   ]
+  }
+ }
+]

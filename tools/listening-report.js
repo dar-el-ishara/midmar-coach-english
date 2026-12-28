@@ -1,0 +1,60 @@
+/* توليد listening-rebuild.md من البيانات المبنية (أرقام محسوبة، مش مكتوبة بالإيد) */
+const fs = require("fs"), path = require("path");
+const ROOT = path.resolve(__dirname, "..");
+const src = fs.readFileSync(path.join(ROOT, "js/data/listening.js"), "utf8");
+const L = JSON.parse(src.slice(src.indexOf("window.LISTENING = ") + "window.LISTENING = ".length).replace(/;\s*$/, ""));
+const before = JSON.parse(fs.readFileSync(path.join(ROOT, "docs/listening-before-after.json"), "utf8"));
+const B = Object.fromEntries(before.lessons.map((x) => [x.id, x.before]));
+const ids = Object.keys(L).sort();
+const mmss = (s) => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+const typeAr = { mcq: "اختيار", tf: "صح/غلط", gap: "تكميل", order: "ترتيب" };
+const dimAr = { gist: "المعنى الإجمالي", detail: "معلومة محددة", number: "رقم", intent: "نية المتكلم" };
+const totalWords = ids.reduce((n, id) => n + L[id].wordCount, 0);
+const totalSec = ids.reduce((n, id) => n + L[id].durationSec, 0);
+const totalEx = ids.reduce((n, id) => n + L[id].exercises.length, 0);
+const types = {}; const dims = {};
+ids.forEach((id) => L[id].exercises.forEach((e) => { types[e.type] = (types[e.type] || 0) + 1; dims[e.dim] = (dims[e.dim] || 0) + 1; }));
+let md = "";
+md += "# إعادة بناء دروس الاستماع الـ٣٠ — MIDMAR FOOTBALL COACH ENGLISH\n\n";
+md += "**النسخة الاحتياطية:** tag `pre-listening-2026-12-28` على commit `" + require("child_process").execSync("git rev-parse --short pre-listening-2026-12-28", { cwd: ROOT }).toString().trim() + "` (الحالة قبل أي تعديل).\n\n";
+md += "**الصوت:** كل مقطع هنا **نص مكتوب للتطبيق** بيتولّد منه صوت آلي (TTS) وقت البناء. مفيش تسجيل بشري، ومفيش ادعاء بيه. التطبيق بيعرض ده للمتعلم في نفس القسم.\n\n";
+md += "**الأرقام:** " + ids.length + " درسًا · " + totalWords.toLocaleString("en") + " كلمة مسموعة · " + mmss(totalSec) + " دقايق صوت متوقعة · " + totalEx + " تدريب استماع.\n\n";
+md += "**أنواع التدريبات:** " + Object.keys(types).map((t) => typeAr[t] + " " + types[t]).join(" · ") + " — مش اختيار من متعدد بس.\n\n";
+md += "**الأبعاد:** " + Object.keys(dimAr).map((d) => dimAr[d] + " " + (dims[d] || 0)).join(" · ") + ". كل درس فيه الأربعة.\n\n";
+md += "**الملفات:** النصوص في `content/listening/scripts/<ID>.txt` · البيانات والتدريبات والأوفلاين في `content/listening/meta/*.json` · عقد الصوت للبنّاء في `content/listening/manifest.json` · البناء: `node tools/build-listening.js` · البيانات المبنية: `js/data/listening.js`.\n\n";
+md += "## الجدول\n\n| # | الدرس | المستوى | النص | المدة | التدريبات | البديل الأوفلاين |\n|---|---|---|---|---|---|---|\n";
+ids.forEach((id, i) => {
+  const a = L[id];
+  md += "| " + (i + 1) + " | `" + id + "` — " + a.kind + " | " + a.level + " | " + a.wordCount + " كلمة (`content/listening/scripts/" + id + ".txt`) | " + mmss(a.durationSec) + " | " + a.exercises.length + " (" + a.exercises.map((e) => typeAr[e.type]).filter((v, k, arr) => arr.indexOf(v) === k).join(" · ") + ") | " + a.offline.steps.length + " خطوة + نص كامل في «وضع من غير صوت» |\n";
+});
+md += "\n## قبل / بعد لكل درس\n\n| الدرس | قبل: كلمات إنجليزية في الشرح | قبل: أطول نص إنجليزي | قبل: تدريبات استماع | بعد: كلمات مسموعة | بعد: مدة | بعد: تدريبات |\n|---|---|---|---|---|---|---|\n";
+ids.forEach((id) => {
+  const a = L[id], b = B[id] || {};
+  md += "| `" + id + "` | " + (b.englishWordsInLesson || 0) + " | " + (b.longestEnglishRun || 0) + " | " + (b.listeningExercises || 0) + " | " + a.wordCount + " | " + mmss(a.durationSec) + " | " + a.exercises.length + " |\n";
+});
+md += "\n## تفاصيل الدروس\n\n";
+ids.forEach((id) => {
+  const a = L[id];
+  md += "### `" + id + "` — " + a.kind + " (" + a.level + ")\n\n";
+  md += "- **هدف السماع:** " + a.goalAr + "\n";
+  md += "- **الملخص العربي:** " + a.gistAr + "\n";
+  md += "- **المدة المتوقعة:** " + mmss(a.durationSec) + " (" + a.durationSec + " ثانية) · **الكلمات:** " + a.wordCount + " · **السرعة:** " + a.wpm + " كلمة/دقيقة · **التدريبات:** " + a.exercises.length + "\n";
+  md += "- **الصوت:** `" + a.audioFile + "` (يتولّد من النص) · **المتكلمين:** " + a.speakers.map((s) => s.display).join(" · ") + "\n";
+  if (a.voiceBrief) md += "- **تعليمات الصوت:** " + a.voiceBrief + "\n";
+  md += "- **النص:**\n\n```text\n" + a.lines.map((l) => l.spName + ": " + l.t).join("\n") + "\n```\n\n";
+  md += "- **التدريبات:**\n";
+  a.exercises.forEach((e, i) => {
+    const ans = (e.type === "mcq" || e.type === "tf") ? e.options[e.answer] : e.answerText;
+    md += "  " + (i + 1) + ". [" + dimAr[e.dim] + " · " + typeAr[e.type] + "] " + e.q + " — **الإجابة:** " + ans + (e.why ? " — " + e.why : "") + "\n";
+  });
+  md += "- **البديل الأوفلاين:** " + a.offline.note + "\n";
+  a.offline.steps.forEach((s) => { md += "  - " + s + "\n"; });
+  md += "\n";
+});
+md += "## ملاحظات التنفيذ\n\n";
+md += "- **الصوت مش موجود في الريبو.** اللي موجود نصوص + ربط + manifest. البنّاء يولّد `audio/listening/<ID>.mp3` من نفس النصوص بنفس السرعات، ويضيفها لكاش `sw.js` (الكاش الحالي بيحفظ أي ملف بيتشغّل أول مرة، بس precache أنضف للصوت).\n";
+md += "- **النص مقفول للمتعلم** لحد ما يجاوب كل تدريبات الدرس، وبعدها يفتحه بزرار. لو الصوت مشتغلش، «وضع من غير صوت» بيفتح النص كبديل صريح.\n";
+md += "- **مفيش محتوى صحيح اتحذف:** الدروس الـ٣٠ اتضاف لها قسم استماع بس؛ الشرح والكلمات والاختبار القديم زي ما هما.\n";
+md += "- **مفيش مصدر مخترع:** مفيش اقتباس لمصدر خارجي ولا ادعاء تسجيل. المحتوى مكتوب للتطبيق.\n";
+fs.writeFileSync(path.join(ROOT, "listening-rebuild.md"), md);
+console.log("written listening-rebuild.md", md.length, "chars");

@@ -1,0 +1,14 @@
+COACH: Good morning. Sit down, please. Today I want to present the plan for the next month.
+COACH: First, this week we work on pressing. Two sessions, Tuesday and Thursday.
+COACH: After that, next week we work on the build-up from the goalkeeper. Three sessions, and we watch one video.
+COACH: In the third week, we play two friendly matches. One on Wednesday, one on Saturday.
+COACH: The last week is light. One session only, then the league match on Friday.
+PLAYER: Coach, why so much pressing?
+COACH: Because we lose the ball in the middle, and then we run back forty meters. Pressing saves that run.
+PLAYER: And the friendly matches, are they for all the players?
+COACH: Yes. Every player plays at least forty-five minutes. I want to see everyone.
+PLAYER: Do we have video sessions?
+COACH: Two. One after the first friendly, one before the league match.
+PLAYER: And the players with injuries?
+COACH: They train separately with Nadia. No player comes back before she says okay.
+COACH: Any other questions? No? Good. Let's start. Ten minutes of running, then the ball.

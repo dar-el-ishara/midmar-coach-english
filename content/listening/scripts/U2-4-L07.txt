@@ -1,0 +1,12 @@
+PLAYER: Coach, can I talk to you? I have a problem with my leg.
+COACH: Sure. What is wrong?
+PLAYER: I feel pain here, in the back of my leg. It started two days ago.
+COACH: Can you run?
+PLAYER: I can run slowly, but I can't sprint. It is worse when I shoot.
+COACH: Okay. Stop training now. Don't run and don't shoot today.
+PLAYER: But we have a match on Saturday.
+COACH: I know. The match is in three days. That is why you stop now. Go to Nadia, the physio, and tell her everything.
+PLAYER: Okay. Do I come tomorrow?
+COACH: Yes, come in the morning. If the pain is better, you can do light work. If not, we check again.
+PLAYER: Thank you, coach.
+COACH: And don't hide pain next time. Tell me early.
