@@ -1,0 +1,1840 @@
+{
+ "summary": {
+  "filled": 228,
+  "split": 26,
+  "review": 3,
+  "notFound": 0,
+  "notFoundIds": [],
+  "reviewIds": [
+   "cats",
+   "one",
+   "zero"
+  ]
+ },
+ "entries": [
+  {
+   "id": "a",
+   "en": "apple",
+   "before": "",
+   "after": "تفاحة",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "a-coach",
+   "en": "We need a coach.",
+   "before": "",
+   "after": "محتاجين مدرب.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "action",
+   "en": "Fast action after the command.",
+   "before": "",
+   "after": "تنفيذ سريع بعد الأمر.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "again",
+   "en": "Do it again.",
+   "before": "",
+   "after": "اعملها تاني.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "alphabet",
+   "en": "Say the alphabet slowly.",
+   "before": "",
+   "after": "قول الحروف الأبجدية ببطء.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "answer",
+   "en": "Answer the question.",
+   "before": "",
+   "after": "جاوب على السؤال.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "are-you",
+   "en": "Are you the captain?",
+   "before": "",
+   "after": "إنت الكابتن؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "b",
+   "en": "ball",
+   "before": "",
+   "after": "كورة",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "back",
+   "en": "Straight back, eyes up.",
+   "before": "",
+   "after": "لورا على طول، وعينك فوق.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "balls",
+   "en": "Collect the balls.",
+   "before": "",
+   "after": "لمّ الكور.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "beginner",
+   "en": "Beginners need simple drills.",
+   "before": "",
+   "after": "المبتدئ محتاج تمارين بسيطة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "better",
+   "en": "Is it better today?",
+   "before": "",
+   "after": "أحسن النهاردة؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "black",
+   "en": "Use the black cones.",
+   "before": "",
+   "after": "استخدم الكونات السودا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "blue",
+   "en": "Use the blue cones.",
+   "before": "",
+   "after": "استخدم الكونات الزرقا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "box",
+   "en": "Look at the box.",
+   "before": "",
+   "after": "بص على منطقة الجزاء.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "bread",
+   "en": "I eat bread.",
+   "before": "",
+   "after": "باكل عيش.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "breakfast",
+   "en": "Breakfast at seven.",
+   "before": "",
+   "after": "الفطار الساعة سبعة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "c",
+   "en": "cone",
+   "before": "",
+   "after": "مخروط تدريب",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "can-you",
+   "en": "Can you take the cones?",
+   "before": "",
+   "after": "تقدر تشيل الكونات؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "capital-letter",
+   "en": "Write the name with a capital letter.",
+   "before": "",
+   "after": "اكتب الاسم بحرف كبير.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "catch",
+   "en": "Catch the ball.",
+   "before": "",
+   "after": "امسك الكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "cats",
+   "en": "—",
+   "before": "",
+   "after": "—",
+   "split": false,
+   "review": true
+  },
+  {
+   "id": "center-spot",
+   "en": "Look at the center spot.",
+   "before": "",
+   "after": "بص على نقطة المنتصف.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "change",
+   "en": "Change sides.",
+   "before": "",
+   "after": "بدّلوا الجهات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "chicken",
+   "en": "Chicken, please.",
+   "before": "",
+   "after": "فراخ، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "circle",
+   "en": "Stand in a circle.",
+   "before": "",
+   "after": "قفوا في دايرة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "coffee",
+   "en": "One coffee, please.",
+   "before": "",
+   "after": "قهوة واحدة، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "come",
+   "en": "Come here, please.",
+   "before": "",
+   "after": "تعالى هنا، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "command",
+   "en": "Give the command again.",
+   "before": "",
+   "after": "قول الأمر تاني.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "cones",
+   "en": "Put the cones here.",
+   "before": "",
+   "after": "حط الكونات هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "corner",
+   "en": "Look at the corner.",
+   "before": "",
+   "after": "بص على الركنية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "d",
+   "en": "drill",
+   "before": "",
+   "after": "تمرين",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "e",
+   "en": "eleven",
+   "before": "",
+   "after": "أحد عشر",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "eight",
+   "en": "Do eight reps.",
+   "before": "",
+   "after": "اعمل تمن تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "eighteen",
+   "en": "Do eighteen reps.",
+   "before": "",
+   "after": "اعمل تمنتاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "eighty",
+   "en": "Run for eighty seconds.",
+   "before": "",
+   "after": "اجري تمانين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "eighty-five",
+   "en": "Run for eighty-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وتمانين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "eleven",
+   "en": "Do eleven reps.",
+   "before": "",
+   "after": "اعمل حداشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "empty",
+   "en": "The pitch is empty.",
+   "before": "",
+   "after": "الملعب فاضي.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "excuse-me",
+   "en": "Excuse me, coach?",
+   "before": "",
+   "after": "لو سمحت يا كوتش؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "f",
+   "en": "foot",
+   "before": "",
+   "after": "قدم",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "face-each-other",
+   "en": "Two lines, face each other.",
+   "before": "",
+   "after": "صفين، كل واحد قصاد التاني.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "far",
+   "en": "There are goals far from here.",
+   "before": "",
+   "after": "فيه جولات بعيد من هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fast",
+   "en": "a fast winger",
+   "before": "",
+   "after": "جناح سريع",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fifteen",
+   "en": "Do fifteen reps.",
+   "before": "",
+   "after": "اعمل خمستاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fifty",
+   "en": "Run for fifty seconds.",
+   "before": "",
+   "after": "اجري خمسين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fifty-five",
+   "en": "Run for fifty-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وخمسين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fine-thank-you",
+   "en": "Fine, thank you.",
+   "before": "",
+   "after": "كويس، شكرًا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "first-name",
+   "en": "First name and last name, please.",
+   "before": "",
+   "after": "الاسم الأول واسم العيلة، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fish",
+   "en": "I like fish.",
+   "before": "",
+   "after": "بحب السمك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "five",
+   "en": "Do five reps.",
+   "before": "",
+   "after": "اعمل خمس تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "follow",
+   "en": "Follow your pass.",
+   "before": "",
+   "after": "اتبع الباص بتاعك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "foot",
+   "en": "Pass with your left foot.",
+   "before": "",
+   "after": "مرر برجلك الشمال.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "forty",
+   "en": "Run for forty seconds.",
+   "before": "",
+   "after": "اجري أربعين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "forty-five",
+   "en": "Run for forty-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وأربعين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "four",
+   "en": "Do four reps.",
+   "before": "",
+   "after": "اعمل أربع تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fourteen",
+   "en": "Do fourteen reps.",
+   "before": "",
+   "after": "اعمل أربعتاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "from",
+   "en": "The player is from Cairo.",
+   "before": "",
+   "after": "اللاعب من القاهرة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "fruit",
+   "en": "Fruit is good.",
+   "before": "",
+   "after": "الفاكهة كويسة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "full",
+   "en": "The session is full.",
+   "before": "",
+   "after": "الحصة كاملة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "g",
+   "en": "goal",
+   "before": "",
+   "after": "هدف",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "get",
+   "en": "Get the ball.",
+   "before": "",
+   "after": "خد الكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "good-evening",
+   "en": "Good evening, coach.",
+   "before": "",
+   "after": "مساء الخير يا كوتش.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "good-morning",
+   "en": "Good morning, team.",
+   "before": "",
+   "after": "صباح الخير يا فريق.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "goodbye",
+   "en": "Goodbye, coach.",
+   "before": "",
+   "after": "سلام يا كوتش.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "green",
+   "en": "Use the green cones.",
+   "before": "",
+   "after": "استخدم الكونات الخضرا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "h",
+   "en": "half",
+   "before": "",
+   "after": "شوط",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "half",
+   "en": "Look at the half.",
+   "before": "",
+   "after": "بص على الشوط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "he-is",
+   "en": "He is the goalkeeper.",
+   "before": "",
+   "after": "هو الحارس.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "head",
+   "en": "Head up when you run.",
+   "before": "",
+   "after": "راسك فوق وانت بتجري.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "hello",
+   "en": "Hello, coach.",
+   "before": "",
+   "after": "أهلاً يا كوتش.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "her",
+   "en": "Her position is midfield.",
+   "before": "",
+   "after": "مركزها في الوسط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "here",
+   "en": "The balls are here.",
+   "before": "",
+   "after": "الكور هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "hi",
+   "en": "Hi, how are you?",
+   "before": "",
+   "after": "أهلاً، إزيك؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "his",
+   "en": "His first touch is good.",
+   "before": "",
+   "after": "أول لمسة عنده كويسة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "hold",
+   "en": "Hold the ball.",
+   "before": "",
+   "after": "حافظ على الكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "how-are-you",
+   "en": "How are you today?",
+   "before": "",
+   "after": "إزيك النهاردة؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "hurt",
+   "en": "Does it hurt when you run?",
+   "before": "",
+   "after": "بيوجعك وانت بتجري؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "i",
+   "en": "in",
+   "before": "",
+   "after": "جوه",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "i-am",
+   "en": "I am the coach here.",
+   "before": "",
+   "after": "أنا المدرب هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "i-work-with",
+   "en": "I work with the under-12 team.",
+   "before": "",
+   "after": "بشتغل مع فريق تحت 12.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "instructions",
+   "en": "Clear instructions, please.",
+   "before": "",
+   "after": "تعليمات واضحة، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "is-it",
+   "en": "Is it offside?",
+   "before": "",
+   "after": "ده تسلل؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "isn-t",
+   "en": "He isn't ready.",
+   "before": "",
+   "after": "هو مش جاهز.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "j",
+   "en": "jog",
+   "before": "",
+   "after": "جري خفيف",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "jog",
+   "en": "Jog two laps.",
+   "before": "",
+   "after": "اجري لفتين خفيف.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "jump",
+   "en": "Jump and head the ball.",
+   "before": "",
+   "after": "انط واضرب الكورة براسك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "k",
+   "en": "kick",
+   "before": "",
+   "after": "يشوط",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "keep",
+   "en": "Keep the ball.",
+   "before": "",
+   "after": "حافظ على الكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "kick",
+   "en": "Kick with your laces.",
+   "before": "",
+   "after": "اضرب بالرباط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "l",
+   "en": "line",
+   "before": "",
+   "after": "خط",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "ladder",
+   "en": "Put the ladder here.",
+   "before": "",
+   "after": "حط السلم هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "lap",
+   "en": "Two laps, easy.",
+   "before": "",
+   "after": "لفتين، على راحتك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "last-name",
+   "en": "Check the last name on the list.",
+   "before": "",
+   "after": "اتأكد من اسم العيلة في اللستة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "letter",
+   "en": "Circle the letter on the sheet.",
+   "before": "",
+   "after": "حوّط على الحرف في الورقة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "level",
+   "en": "The level of the group is high.",
+   "before": "",
+   "after": "مستوى المجموعة عالي.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "line",
+   "en": "Look at the line.",
+   "before": "",
+   "after": "بص على الخط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "listen",
+   "en": "Listen to the whistle.",
+   "before": "",
+   "after": "اسمع الصفارة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "look",
+   "en": "Look at the ball.",
+   "before": "",
+   "after": "بص على الكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "m",
+   "en": "match",
+   "before": "",
+   "after": "مباراة",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "make",
+   "en": "Make two lines.",
+   "before": "",
+   "after": "اعمل صفين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "meat",
+   "en": "No meat today.",
+   "before": "",
+   "after": "مفيش لحمة النهاردة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "milk",
+   "en": "A glass of milk.",
+   "before": "",
+   "after": "كوباية لبن.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "minute",
+   "en": "Five minutes work, one minute rest.",
+   "before": "",
+   "after": "خمس دقايق شغل ودقيقة راحة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "mistake",
+   "en": "One mistake, no problem.",
+   "before": "",
+   "after": "غلطة واحدة، مفيش مشكلة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "move",
+   "en": "Move faster.",
+   "before": "",
+   "after": "تحرك أسرع.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "my",
+   "en": "My team is ready.",
+   "before": "",
+   "after": "فريقي جاهز.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "my-name-is",
+   "en": "My name is Coach Ali.",
+   "before": "",
+   "after": "اسمي كوتش علي.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "n",
+   "en": "net",
+   "before": "",
+   "after": "شبكة",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "near",
+   "en": "There is a cone near the line.",
+   "before": "",
+   "after": "فيه كون قريب من الخط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "new",
+   "en": "This is a new drill.",
+   "before": "",
+   "after": "ده تمرين جديد.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "nice-to-meet-you",
+   "en": "Nice to meet you.",
+   "before": "",
+   "after": "تشرّفت بمعرفتك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "nine",
+   "en": "Do nine reps.",
+   "before": "",
+   "after": "اعمل تسع تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "nineteen",
+   "en": "Do nineteen reps.",
+   "before": "",
+   "after": "اعمل تسعتاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "ninety",
+   "en": "Run for ninety seconds.",
+   "before": "",
+   "after": "اجري تسعين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "ninety-five",
+   "en": "Run for ninety-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وتسعين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "o",
+   "en": "on",
+   "before": "",
+   "after": "على",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "object",
+   "en": "These objects are for the drill.",
+   "before": "",
+   "after": "الأدوات دي للتمرين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "okay",
+   "en": "Okay, one more time.",
+   "before": "",
+   "after": "تمام، مرة كمان.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "old",
+   "en": "These are old bibs.",
+   "before": "",
+   "after": "دي بيبس قديمة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "one",
+   "en": "Do one reps.",
+   "before": "",
+   "after": "اعمل تكرار واحد.",
+   "split": false,
+   "review": true
+  },
+  {
+   "id": "one-hundred",
+   "en": "Run for one hundred seconds.",
+   "before": "",
+   "after": "اجري مية ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "one-more-time",
+   "en": "One more time, faster.",
+   "before": "",
+   "after": "مرة كمان، أسرع.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "orange",
+   "en": "Use the orange cones.",
+   "before": "",
+   "after": "استخدم الكونات البرتقالي.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "our",
+   "en": "Our plan is simple.",
+   "before": "",
+   "after": "خطتنا بسيطة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "p",
+   "en": "pass",
+   "before": "",
+   "after": "تمريرة",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "pass",
+   "en": "Pass with your right foot.",
+   "before": "",
+   "after": "مرر برجلك اليمين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "pass-it",
+   "en": "Pass it first time.",
+   "before": "",
+   "after": "مررها من أول لمسة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "passes",
+   "en": "He passes and moves.",
+   "before": "",
+   "after": "بيمرر ويتحرك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "penalty-spot",
+   "en": "Look at the penalty spot.",
+   "before": "",
+   "after": "بص على نقطة البنالتي.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "physio",
+   "en": "The physio will check your knee.",
+   "before": "",
+   "after": "العلاجي هيكشف على ركبتك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "pick-up",
+   "en": "Pick up the cones.",
+   "before": "",
+   "after": "لمّ الكونات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "please",
+   "en": "Please wait here.",
+   "before": "",
+   "after": "استنى هنا، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "pronunciation",
+   "en": "Listen to the pronunciation.",
+   "before": "",
+   "after": "اسمع النطق.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "put",
+   "en": "Put it here.",
+   "before": "",
+   "after": "حطها هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "q",
+   "en": "quick",
+   "before": "",
+   "after": "سريع",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "quick",
+   "en": "quick feet",
+   "before": "",
+   "after": "حركة قدمين سريعة",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "r",
+   "en": "run",
+   "before": "",
+   "after": "يجري",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "read",
+   "en": "Read the name on the list.",
+   "before": "",
+   "after": "اقرا الاسم في اللستة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "ready",
+   "en": "Ready? Go!",
+   "before": "",
+   "after": "جاهز؟ يلا!",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "ready-for",
+   "en": "Ready for the match?",
+   "before": "",
+   "after": "جاهز للمباراة؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "red",
+   "en": "Use the red cones.",
+   "before": "",
+   "after": "استخدم الكونات الحمرا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "rep",
+   "en": "Ten reps each side.",
+   "before": "",
+   "after": "عشر تكرارات لكل ناحية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "repeat",
+   "en": "Repeat the command.",
+   "before": "",
+   "after": "كرر الأمر.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "review",
+   "en": "Quick review before the session.",
+   "before": "",
+   "after": "مراجعة سريعة قبل الحصة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "rice",
+   "en": "Rice and chicken.",
+   "before": "",
+   "after": "رز وفراخ.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "running",
+   "en": "Running with the ball.",
+   "before": "",
+   "after": "جري بالكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "runs",
+   "en": "He runs to the line.",
+   "before": "",
+   "after": "بيجري للخط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "s",
+   "en": "sun",
+   "before": "",
+   "after": "شمس",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "say",
+   "en": "Say it louder.",
+   "before": "",
+   "after": "قولها بصوت أعلى.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "see-you",
+   "en": "See you tomorrow.",
+   "before": "",
+   "after": "أشوفك بكرة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "seven",
+   "en": "Do seven reps.",
+   "before": "",
+   "after": "اعمل سبع تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "seventeen",
+   "en": "Do seventeen reps.",
+   "before": "",
+   "after": "اعمل سبعتاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "seventy",
+   "en": "Run for seventy seconds.",
+   "before": "",
+   "after": "اجري سبعين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "seventy-five",
+   "en": "Run for seventy-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وسبعين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "shape",
+   "en": "Make the shape with cones.",
+   "before": "",
+   "after": "اعمل الشكل بالكونات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "she-is",
+   "en": "She is the team manager.",
+   "before": "",
+   "after": "هي مديرة الفريق.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "short",
+   "en": "a short pass",
+   "before": "",
+   "after": "باص قصير",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "shoulder",
+   "en": "Shoulder check before the duel.",
+   "before": "",
+   "after": "بص على كتفك قبل الالتحام.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sideline",
+   "en": "Look at the sideline.",
+   "before": "",
+   "after": "بص على خط التماس.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sign",
+   "en": "Sign the attendance sheet.",
+   "before": "",
+   "after": "وقّع في كشف الحضور.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "six",
+   "en": "Do six reps.",
+   "before": "",
+   "after": "اعمل ست تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sixteen",
+   "en": "Do sixteen reps.",
+   "before": "",
+   "after": "اعمل ستاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sixty",
+   "en": "Run for sixty seconds.",
+   "before": "",
+   "after": "اجري ستين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sixty-five",
+   "en": "Run for sixty-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وستين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "small-letter",
+   "en": "The email is in small letters.",
+   "before": "",
+   "after": "الإيميل بحروف صغيرة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sore",
+   "en": "Sore ankle, no training today.",
+   "before": "",
+   "after": "الكاحل بيوجع، مفيش تدريب النهاردة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sorry",
+   "en": "Sorry, say it again.",
+   "before": "",
+   "after": "معلش، قولها تاني.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "sound",
+   "en": "Listen to the sound.",
+   "before": "",
+   "after": "اسمع الصوت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "spell",
+   "en": "Spell the team name.",
+   "before": "",
+   "after": "اتهجّى اسم الفريق.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "stand",
+   "en": "Stand on the line.",
+   "before": "",
+   "after": "قف على الخط.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "stay",
+   "en": "Stay here.",
+   "before": "",
+   "after": "استنى هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "strong",
+   "en": "a strong defender",
+   "before": "",
+   "after": "مدافع قوي",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "t",
+   "en": "team",
+   "before": "",
+   "after": "فريق",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "tactics-board",
+   "en": "Put the tactics board here.",
+   "before": "",
+   "after": "حط لوحة التكتيك هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "tall",
+   "en": "a tall goalkeeper",
+   "before": "",
+   "after": "حارس طويل",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "tea",
+   "en": "Tea with milk.",
+   "before": "",
+   "after": "شاي بلبن.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "ten",
+   "en": "Do ten reps.",
+   "before": "",
+   "after": "اعمل عشر تكرارات.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "test",
+   "en": "Test the players' passing.",
+   "before": "",
+   "after": "اختبر تمرير اللاعبين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "thank-you",
+   "en": "Thank you, good session.",
+   "before": "",
+   "after": "شكرًا، حصة كويسة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "their",
+   "en": "Their shape is 4-4-2.",
+   "before": "",
+   "after": "شكلهم 4-4-2.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "there",
+   "en": "The cones are there.",
+   "before": "",
+   "after": "الكونات هناك.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "there-are",
+   "en": "There are two teams.",
+   "before": "",
+   "after": "فيه فريقين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "there-is",
+   "en": "There is a goal at the end.",
+   "before": "",
+   "after": "فيه جول في الآخر.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "these-are",
+   "en": "These are the new bibs.",
+   "before": "",
+   "after": "دي البيبس الجديدة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "they-are",
+   "en": "They are young players.",
+   "before": "",
+   "after": "هما لاعبين صغيرين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "thigh",
+   "en": "Stretch the thigh.",
+   "before": "",
+   "after": "مدّ الفخذ.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "thirteen",
+   "en": "Do thirteen reps.",
+   "before": "",
+   "after": "اعمل تلتاشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "thirty",
+   "en": "Run for thirty seconds.",
+   "before": "",
+   "after": "اجري تلاتين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "thirty-five",
+   "en": "Run for thirty-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وتلاتين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "this",
+   "en": "This is the box.",
+   "before": "",
+   "after": "دي منطقة الجزاء.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "this-is",
+   "en": "This is the penalty box.",
+   "before": "",
+   "after": "دي منطقة الجزاء.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "three",
+   "en": "Three sets of ten.",
+   "before": "",
+   "after": "تلات مجموعات من عشرة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "throw",
+   "en": "Throw the ball in.",
+   "before": "",
+   "after": "ارمي الكورة من بره.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "tired",
+   "en": "Are you tired?",
+   "before": "",
+   "after": "إنت تعبان؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "turn",
+   "en": "Turn with the ball.",
+   "before": "",
+   "after": "لُف بالكورة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "twelve",
+   "en": "Do twelve reps.",
+   "before": "",
+   "after": "اعمل اتناشر تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "twenty",
+   "en": "Do twenty reps.",
+   "before": "",
+   "after": "اعمل عشرين تكرار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "twenty-five",
+   "en": "Run for twenty-five seconds.",
+   "before": "",
+   "after": "اجري خمسة وعشرين ثانية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "two",
+   "en": "Do two reps.",
+   "before": "",
+   "after": "اعمل تكرارين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "two-lines",
+   "en": "Two lines, face each other.",
+   "before": "",
+   "after": "صفين، كل واحد قصاد التاني.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "u",
+   "en": "up",
+   "before": "",
+   "after": "فوق",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "understand",
+   "en": "Do you understand?",
+   "before": "",
+   "after": "فاهم؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "v",
+   "en": "voice",
+   "before": "",
+   "after": "صوت",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "vegetables",
+   "en": "Eat vegetables.",
+   "before": "",
+   "after": "كل خضار.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "voice",
+   "en": "Coach with a clear voice.",
+   "before": "",
+   "after": "درّب بصوت واضح.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "w",
+   "en": "warm-up",
+   "before": "",
+   "after": "إحماء",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "wait",
+   "en": "Wait for the pass.",
+   "before": "",
+   "after": "استنى الباص.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "watch",
+   "en": "Watch the far post.",
+   "before": "",
+   "after": "بص على القايم البعيد.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "water",
+   "en": "Water, please.",
+   "before": "",
+   "after": "مية، لو سمحت.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "we-are",
+   "en": "We are ready for the match.",
+   "before": "",
+   "after": "إحنا جاهزين للمباراة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "welcome",
+   "en": "Welcome to the academy.",
+   "before": "",
+   "after": "أهلاً بيك في الأكاديمية.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "what",
+   "en": "What is the plan?",
+   "before": "",
+   "after": "الخطة إيه؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "where",
+   "en": "Where is the winger?",
+   "before": "",
+   "after": "الجناح فين؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "white",
+   "en": "Use the white cones.",
+   "before": "",
+   "after": "استخدم الكونات البيضا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "who",
+   "en": "Who is the goalkeeper?",
+   "before": "",
+   "after": "مين الحارس؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "worse",
+   "en": "Worse after the session?",
+   "before": "",
+   "after": "بيوحش بعد الحصة؟",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "write",
+   "en": "Write the score.",
+   "before": "",
+   "after": "اكتب النتيجة.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "x",
+   "en": "box",
+   "before": "",
+   "after": "منطقة الجزاء",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "y",
+   "en": "yellow",
+   "before": "",
+   "after": "أصفر",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "years",
+   "en": "I have two years with this age group.",
+   "before": "",
+   "after": "عندي سنتين مع المرحلة السنية دي.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "yellow",
+   "en": "Use the yellow cones.",
+   "before": "",
+   "after": "استخدم الكونات الصفرا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "you-are",
+   "en": "You are the captain.",
+   "before": "",
+   "after": "إنت الكابتن.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "young",
+   "en": "young players",
+   "before": "",
+   "after": "لاعبين صغيرين",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "young-players",
+   "en": "I coach young players.",
+   "before": "",
+   "after": "بدرّب لاعبين صغيرين.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "your",
+   "en": "Your position is here.",
+   "before": "",
+   "after": "مركزك هنا.",
+   "split": false,
+   "review": false
+  },
+  {
+   "id": "z",
+   "en": "zone",
+   "before": "",
+   "after": "منطقة",
+   "split": true,
+   "review": false
+  },
+  {
+   "id": "zero",
+   "en": "Do zero reps.",
+   "before": "",
+   "after": "اعمل صفر تكرار.",
+   "split": false,
+   "review": true
+  }
+ ]
+}

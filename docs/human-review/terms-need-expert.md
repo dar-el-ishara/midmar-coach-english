@@ -1,18 +1,11 @@
-# مصطلحات محتاجة خبير نطق
+# مصطلحات محتاجة خبير (ملف واحد بالاسم)
 
-## ١) من غير IPA موثّق (9 من 1847)
-مكتوب جنبها «مفيش IPA موثوق» في المعجم، ومحدش اخترع لها نطق. المطلوب: خبير نطق يكتب IPA من مصدر (قاموس أو تسجيل معتمد).
+**مفيش مراجعة بشرية اتعملت.** دي قايمة عمل للخبير، مش نتيجة.
 
-- `ACL Injury` — إصابة الرباط الصليبي · نطق بالحروف: ACL Injury. An ACL injury usually needs surgery.
-- `Adductors` — العضلات الضامة · نطق بالحروف: Adductors
-- `futsal ball` — كورة صالة · نطق بالحروف: futsal ball. A futsal ball is heavier.
-- `Glutes` — عضلات المؤخرة · نطق بالحروف: Glutes. Strong glutes mean faster sprints.
-- `Periodization` — التخطيط الدوري · نطق بالحروف: Periodization. Periodization plans the whole season.
-- `Plyometrics` — التمارين البليومترية · نطق بالحروف: Plyometrics. Plyometrics only after good landing technique.
-- `PPDA` — تمريرات قبل التدخل · نطق بالحروف: PPDA. A low PPDA means high pressing.
-- `RPE` — مقياس الجهد · نطق بالحروف: RPE. His RPE was eight.
-- `Zonal Marking` — الدفاع المنطقة · نطق بالحروف: Zonal Marking. We defend corners with zonal marking.
+| # | المصطلح | العربي | المستوى | المشكلة |
+|---|---|---|---|---|
+| 1 | Periodization | التخطيط الدوري | B2 | pron: مفيش IPA موثوق (ويكاموس فيه الصفحة بس مفيهاش IPA منشور) |
+| 2 | Plyometrics | التمارين البليومترية | B2 | pron: مفيش IPA موثوق (ويكاموس بيقول الصفحة محتاجة تسجيل نطق ومفيش IPA منشور) |
+| 3 | Zonal Marking | الدفاع المنطقة | B1 | pron: مفيش IPA موثوق (ويكاموس فيه /ˈzəʊnəl/ بريطاني بس؛ مفيش نطق أمريكي منشور، وممنوع نخترع) |
 
-## ٢) نطق من الحروف بس (1061 مصطلح)
-دي مصطلحات ملعب مصري/إنجليزي اتنقلت سماعًا؛ النطق مكتوب بالحروف العربية. مش خطأ، بس محتاج خبير يأكد النطق المعياري واللهجة.
-
+المجموع: 3 مصطلح.

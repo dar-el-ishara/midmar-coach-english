@@ -1,0 +1,40 @@
+{
+ "merged": {
+  "kept": "organisation",
+  "removed": "organization",
+  "en": "Organization",
+  "ar": "تنظيم"
+ },
+ "aliases": {
+  "organization": "organisation"
+ },
+ "translation": [
+  {
+   "id": "one-hundred",
+   "before": "100",
+   "after": "مية"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "cats",
+   "before": "—",
+   "after": "A cat ran across the pitch.",
+   "ar": "قطة جرت في الملعب."
+  },
+  {
+   "id": "one",
+   "before": "Do one reps.",
+   "after": "Do one rep.",
+   "ar": "اعمل تكرار واحد."
+  },
+  {
+   "id": "zero",
+   "before": "Do zero reps.",
+   "after": "Zero reps today, it is a rest day.",
+   "ar": "النهاردة صفر تكرارات، يوم راحة."
+  }
+ ],
+ "brokenRefs": 0,
+ "brokenSample": []
+}
