@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# رفع ملفات الصوت على GitHub release assets (مش الريبو).
+#   bash tools/release-upload.sh <tag> <folder> [--create]
+# مثال: bash tools/release-upload.sh audio-p1 audio --create
+# بيستخدم التوكن من /workspace/.gh-token، وبيتخطى أي ملف مرفوع قبل كده (استكمال بعد قطع).
+set -uo pipefail
+
+REPO="dar-el-ishara/midmar-coach-english"
+TAG="${1:?tag required}"
+DIR="${2:?folder required}"
+CREATE="${3:-}"
+TOKEN=$(cat /workspace/.gh-token)
+API="https://api.github.com/repos/$REPO"
+
+[ -d "$DIR" ] || { echo "مفيش فولدر بالمسار ده: $DIR" >&2; exit 1; }
+
+if [ "$CREATE" = "--create" ]; then
+  code=$(curl -s -o /tmp/rel.json -w '%{http_code}' -X POST "$API/releases" \
+    -H "Authorization: token $TOKEN" -H "Accept: application/vnd.github+json" \
+    -d "{\"tag_name\":\"$TAG\",\"name\":\"$TAG\",\"body\":\"MIDMAR COACH ENGLISH — audio assets. AI-generated voice (Gemini TTS), not human recordings.\"}")
+  if [ "$code" = "201" ]; then echo "الـrelease اتكريت: $TAG";
+  elif [ "$code" = "422" ]; then echo "الـrelease موجود بالفعل: $TAG";
+  else echo "فشل إنشاء الـrelease ($code): $(head -c 300 /tmp/rel.json)" >&2; exit 1; fi
+fi
+
+# الأسماء المرفوعة قبل كده
+curl -s -H "Authorization: token $TOKEN" "$API/releases/tags/$TAG" > /tmp/rel-tag.json
+existing=$(jq -r '.assets[]?.name' /tmp/rel-tag.json 2>/dev/null | sort)
+rel_id=$(jq -r '.id // empty' /tmp/rel-tag.json)
+[ -n "$rel_id" ] || { echo "مش لاقي الـrelease $TAG" >&2; exit 1; }
+
+up=0; skip=0; fail=0
+for f in "$DIR"/*.mp3; do
+  [ -e "$f" ] || continue
+  name=$(basename "$f")
+  if printf '%s\n' "$existing" | grep -qx "$name"; then skip=$((skip+1)); continue; fi
+  code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
+    "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
+    -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
+  if [ "$code" = "201" ]; then up=$((up+1)); else fail=$((fail+1)); echo "FAIL $name ($code): $(head -c 200 /tmp/up.json)" >&2; fi
+done
+
+echo "اترفع: $up · موجود قبل كده: $skip · فشل: $fail"
+echo "base: https://github.com/$REPO/releases/download/$TAG/"
