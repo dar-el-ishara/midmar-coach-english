@@ -74,11 +74,21 @@ for f in "$DIR"/*.mp3; do
     if [ "$code" = "201" ]; then verify_and_log "$TAG" "$name" && up=$((up+1)) || fail=$((fail+1));
     else fail=$((fail+1)); echo "FAIL $name ($code) بعد التبديل لـ$TAG" >&2; fi
   else
-    fail=$((fail+1)); echo "FAIL $name ($code): $(head -c 200 /tmp/up.json)" >&2
+    # إعادة محاولة واحدة للأخطاء العابرة (5xx / قطع اتصال)
+    sleep 2
+    code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
+      "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
+      -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
+    if [ "$code" = "201" ]; then verify_and_log "$TAG" "$name" && up=$((up+1)) || fail=$((fail+1));
+    else fail=$((fail+1)); echo "FAIL $name ($code) بعد محاولتين: $(head -c 200 /tmp/up.json)" >&2; fi
   fi
 done
 
 # إعادة بناء السجل من مصدر الحقيقة (أصول كل release) — سطر واحد لكل ملف
 bash tools/audio-hosting-sync.sh | tail -1
+# تنبيه بدري قبل سقف الـ١٠٠٠ أصل للـrelease الواحد
+cut -f2 audio/hosting.tsv | sort | uniq -c | while read -r n tag; do
+  if [ "$n" -ge 900 ]; then echo "تنبيه: $tag فيه $n أصل — قرب من سقف ١٠٠٠، الدفعة الجاية هتفتح tag جديد" >&2; fi
+done
 echo "اترفع: $up · موجود قبل كده: $skip · فشل: $fail"
 echo "base: https://github.com/$REPO/releases/download/$TAG/"

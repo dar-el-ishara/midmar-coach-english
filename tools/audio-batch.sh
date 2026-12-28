@@ -56,6 +56,15 @@ if [ -n "$(ls -A /tmp/relnow 2>/dev/null)" ]; then bash tools/release-upload.sh 
 
 node tools/build.js >/dev/null
 node tools/build-audio.js | tail -2
+# ثبات العدّ: عدد مداخل الخريطة لازم يساوي عدد الملفات المولّدة
+node -e '
+const fs=require("fs");
+const g=require("./audio/generated.json").count;
+const M=JSON.parse(fs.readFileSync("js/data/audio-map.js","utf8").match(/AUDIOMAP\s*=\s*(\{[\s\S]*\});?\s*$/)[1]);
+const m=Object.keys(M.files||{}).length;
+console.log("ثبات العدّ: الخريطة " + m + " · المولّد " + g + (m===g?" ✔":" ✘ فرق " + (g-m)));
+if(m!==g) process.exit(1);' || { echo "الخريطة والمولّد مختلفين — وقف" >&2; exit 1; }
+
 # بوابة الفحص — بعد البناء والرفع: الرابط اللي التطبيق بيحسبه لازم يرجّع ٢٠٠
 echo "— فحص الدفعة بعد الرفع —"
 node tools/audio-qa.js --map /tmp/mce-batch-map.tsv --url-only --prefer-release --conc 10 | tail -3
