@@ -1,4 +1,4 @@
-/* دروس b2 — 10 درسًا مكتوبًا */
+/* دروس b2 — 15 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -2879,6 +2879,1442 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Leadership is about trust.",
     "a": "القيادة عن الثقة."
+   }
+  ]
+ },
+ "U5-2-L01": {
+  "id": "U5-2-L01",
+  "titleEn": "Assessment criteria",
+  "goal": "تستخدم معايير التقييم: technical, tactical, physical, mental.",
+  "minutes": 28,
+  "explain": [
+   "الأربع محاور: technical (مهارة) · tactical (فهم) · physical (بدني) · mental (ذهني).",
+   "الجمل: Technically he is strong, but tactically he needs work.",
+   "التقييم بمحاور بيمنع الأحكام العامة."
+  ],
+  "words": [
+   {
+    "en": "technical",
+    "ar": "فني/مهاري",
+    "pron": "تكنيكال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Technically he is strong.",
+     "a": "فنيًا هو قوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tactical",
+    "ar": "تكتيكي",
+    "pron": "تكتيكال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Tactically he needs work.",
+     "a": "تكتيكيًا محتاج شغل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "physical",
+    "ar": "بدني",
+    "pron": "فيزيكال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Physically he is ready.",
+     "a": "بدنيًا هو جاهز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mental",
+    "ar": "ذهني",
+    "pron": "مينتال",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Mentally he is strong.",
+     "a": "ذهنيًا هو قوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "criterion",
+    "ar": "معيار",
+    "pron": "كرايتيريَن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Each criterion is scored.",
+     "a": "كل معيار بيتقيّم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "نقطة قوة",
+    "pron": "سترينث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His strength is his passing.",
+     "a": "قوته تمريره"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "area to improve",
+    "ar": "مجال للتحسين",
+    "pron": "إيريا تو إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "One area to improve is heading.",
+     "a": "مجال للتحسين هو الضرب بالرأس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "pron": "إڤيدنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The evidence is in the video.",
+     "a": "الدليل في الفيديو"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Technically the job is easy.",
+     "a": "فنيًا الشغل سهل."
+    },
+    {
+     "e": "Physically I feel good.",
+     "a": "بدنيًا حاسس إني كويس."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Technically he is strong, but tactically he needs work on positioning.",
+     "a": "فنيًا هو قوي، بس تكتيكيًا محتاج شغل على التمركز."
+    },
+    {
+     "e": "Physically he is ready and mentally he is strong.",
+     "a": "بدنيًا جاهز وذهنيًا قوي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقييم 4 محاور للاعب",
+    "model": "Technically he is strong: his first touch is reliable. Tactically he needs work on positioning. Physically he is ready for ninety minutes. Mentally he is strong under pressure."
+   },
+   {
+    "type": "say",
+    "prompt": "قيّم لاعب بصوت عالي",
+    "model": "Technically he is strong, but tactically he needs work. Physically he is ready and mentally he is strong."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «technical»؟",
+    "options": [
+     "فني/مهاري",
+     "تكتيكي",
+     "بدني",
+     "ذهني"
+    ],
+    "answer": 0,
+    "why": "technical = فني/مهاري"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تكتيكي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "technical",
+     "tactical",
+     "physical",
+     "mental"
+    ],
+    "answer": 1,
+    "why": "تكتيكي = tactical"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "he",
+     "is",
+     "he",
+     "on",
+     "but",
+     "work",
+     "needs",
+     "strong,",
+     "tactically",
+     "Technically",
+     "positioning."
+    ],
+    "answer": "Technically he is strong, but tactically he needs work on positioning.",
+    "ar": "فنيًا هو قوي، بس تكتيكيًا محتاج شغل على التمركز."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Technically he is strong, but tactically he needs work on positioning.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بدني",
+     "ذهني",
+     "فنيًا هو قوي، بس تكتيكيًا محتاج شغل على التمركز.",
+     "فنيًا الشغل سهل."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: فنيًا هو قوي، بس تكتيكيًا محتاج شغل على التمركز."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بدني» — تقول إيه في الملعب؟",
+    "options": [
+     "technical",
+     "tactical",
+     "mental",
+     "physical"
+    ],
+    "answer": 3,
+    "why": "بدني = physical"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "tactical =؟",
+    "options": [
+     "تكتيكي",
+     "بدني",
+     "ذهني"
+    ],
+    "answer": 0,
+    "why": "tactical."
+   },
+   {
+    "q": "«مجال للتحسين» =؟",
+    "options": [
+     "area to improve",
+     "area to play",
+     "area to rest"
+    ],
+    "answer": 0,
+    "why": "area to improve."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "technical",
+     "back": "فني/مهاري"
+    },
+    {
+     "front": "tactical",
+     "back": "تكتيكي"
+    },
+    {
+     "front": "physical",
+     "back": "بدني"
+    },
+    {
+     "front": "mental",
+     "back": "ذهني"
+    },
+    {
+     "front": "criterion",
+     "back": "معيار"
+    },
+    {
+     "front": "strength",
+     "back": "نقطة قوة"
+    },
+    {
+     "front": "area to improve",
+     "back": "مجال للتحسين"
+    },
+    {
+     "front": "evidence",
+     "back": "دليل"
+    }
+   ],
+   "prev": [
+    "U5-1-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "4 محاور: technical, tactical, physical, mental.",
+   "bullets": [
+    "فني · تكتيكي · بدني · ذهني"
+   ],
+   "examples": [
+    {
+     "e": "Technically he is strong.",
+     "a": "فنيًا هو قوي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The evidence is in the video.",
+    "a": "الدليل في الفيديو."
+   }
+  ]
+ },
+ "U5-2-L02": {
+  "id": "U5-2-L02",
+  "titleEn": "Rating scales and precise wording",
+  "goal": "تستخدم سلم تقييم ولغة دقيقة.",
+  "minutes": 26,
+  "explain": [
+   "السلم: 1–5 (1 ضعيف · 3 مقبول · 5 ممتاز).",
+   "اللغة الدقيقة: consistently, occasionally, under pressure, without support.",
+   "اللغة العامة (good/bad) مش مفيدة."
+  ],
+  "words": [
+   {
+    "en": "scale",
+    "ar": "سلم تقييم",
+    "pron": "سكيل",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "A one-to-five scale.",
+     "a": "سلم من 1 لـ5"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "consistently",
+    "ar": "بشكل ثابت",
+    "pron": "كونسيستنتلي",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He consistently wins duels.",
+     "a": "بيكسب التحامات بشكل ثابت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "occasionally",
+    "ar": "أحيانًا",
+    "pron": "أوكيزِنلي",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He occasionally loses focus.",
+     "a": "أحيانًا بيفقد التركيز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "under pressure",
+    "ar": "تحت الضغط",
+    "pron": "أندَر پريشَر",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He passes well under pressure.",
+     "a": "بيمرر كويس تحت الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "without support",
+    "ar": "من غير مساندة",
+    "pron": "ويثآوت سوپورت",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "He struggles without support.",
+     "a": "بيتعذب من غير مساندة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reliable",
+    "ar": "موثوق",
+    "pron": "ريلايبل",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "A reliable defender.",
+     "a": "مدافع موثوق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "inconsistent",
+    "ar": "غير ثابت",
+    "pron": "إنكونسيستنت",
+    "pos": "صفة",
+    "ipa": "",
+    "ex": {
+     "e": "His finishing is inconsistent.",
+     "a": "إنهاؤه غير ثابت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الدقة",
+   "body": "بدل good: consistently reliable · occasionally careless · strong under pressure.",
+   "examples": [
+    {
+     "e": "He is consistently reliable under pressure.",
+     "a": "موثوق بشكل ثابت تحت الضغط."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He is consistently late.",
+     "a": "بيتأخر بشكل ثابت."
+    },
+    {
+     "e": "Occasionally I work late.",
+     "a": "أحيانًا بشتغل لوقت متأخر."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "On a scale of one to five, his pressing is a four.",
+     "a": "على سلم من 1 لـ5، ضغطه أربعة."
+    },
+    {
+     "e": "He is reliable under pressure but inconsistent in the air.",
+     "a": "موثوق تحت الضغط بس غير ثابت في الهوا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقييم 5 محاور بأرقام ولغة دقيقة",
+    "model": "First touch: 4, consistently reliable. Passing: 3, good under pressure. Heading: 2, inconsistent. Pressing: 4, strong without support. Decisions: 3, occasionally late."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقييم بصوت عالي",
+    "model": "On a scale of one to five, his first touch is four and his heading is two. He is reliable under pressure."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «scale»؟",
+    "options": [
+     "سلم تقييم",
+     "بشكل ثابت",
+     "أحيانًا",
+     "تحت الضغط"
+    ],
+    "answer": 0,
+    "why": "scale = سلم تقييم"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بشكل ثابت» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "scale",
+     "consistently",
+     "occasionally",
+     "under pressure"
+    ],
+    "answer": 1,
+    "why": "بشكل ثابت = consistently"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "a",
+     "On",
+     "of",
+     "to",
+     "is",
+     "one",
+     "his",
+     "scale",
+     "five,",
+     "four.",
+     "pressing"
+    ],
+    "answer": "On a scale of one to five, his pressing is a four.",
+    "ar": "على سلم من 1 لـ5، ضغطه أربعة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «On a scale of one to five, his pressing is a four.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أحيانًا",
+     "تحت الضغط",
+     "على سلم من 1 لـ5، ضغطه أربعة.",
+     "بيتأخر بشكل ثابت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: على سلم من 1 لـ5، ضغطه أربعة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أحيانًا» — تقول إيه في الملعب؟",
+    "options": [
+     "scale",
+     "consistently",
+     "under pressure",
+     "occasionally"
+    ],
+    "answer": 3,
+    "why": "أحيانًا = occasionally"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "consistently =؟",
+    "options": [
+     "بشكل ثابت",
+     "أحيانًا",
+     "أبدًا"
+    ],
+    "answer": 0,
+    "why": "consistently."
+   },
+   {
+    "q": "inconsistent =؟",
+    "options": [
+     "غير ثابت",
+     "ممتاز",
+     "سريع"
+    ],
+    "answer": 0,
+    "why": "inconsistent."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "scale",
+     "back": "سلم تقييم"
+    },
+    {
+     "front": "consistently",
+     "back": "بشكل ثابت"
+    },
+    {
+     "front": "occasionally",
+     "back": "أحيانًا"
+    },
+    {
+     "front": "under pressure",
+     "back": "تحت الضغط"
+    },
+    {
+     "front": "without support",
+     "back": "من غير مساندة"
+    },
+    {
+     "front": "reliable",
+     "back": "موثوق"
+    },
+    {
+     "front": "inconsistent",
+     "back": "غير ثابت"
+    }
+   ],
+   "prev": [
+    "U5-2-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: scale, consistently, occasionally.",
+   "bullets": [
+    "سلم · ثابت · أحيانًا"
+   ],
+   "examples": [
+    {
+     "e": "He consistently wins duels.",
+     "a": "بيكسب التحامات بشكل ثابت."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He is reliable under pressure.",
+    "a": "موثوق تحت الضغط."
+   }
+  ]
+ },
+ "U5-2-L03": {
+  "id": "U5-2-L03",
+  "titleEn": "Player report structure",
+  "goal": "تكتب تقرير لاعب بهيكل واضح.",
+  "minutes": 30,
+  "explain": [
+   "الهيكل: البيانات · الملخص · المحاور الأربعة · الأدلة · التوصيات.",
+   "كل حكم لازم يكون معاه دليل.",
+   "التقرير وثيقة مهنية بتتحفظ."
+  ],
+  "words": [
+   {
+    "en": "summary",
+    "ar": "ملخص",
+    "pron": "سَمَري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start with a summary.",
+     "a": "ابدأ بملخص"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assessment",
+    "ar": "تقييم",
+    "pron": "أسِسمِنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The assessment covers four areas.",
+     "a": "التقييم بيغطي أربع مجالات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "recommendation",
+    "ar": "توصية",
+    "pron": "ريكومنديشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Three recommendations.",
+     "a": "تلات توصيات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evidence",
+    "ar": "دليل",
+    "pron": "إڤيدنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Evidence from three matches.",
+     "a": "دليل من تلات ماتشات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "strength",
+    "ar": "قوة",
+    "pron": "سترينث",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His strength is pressing.",
+     "a": "قوته الضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "weakness",
+    "ar": "ضعف",
+    "pron": "ويكنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "His weakness is heading.",
+     "a": "ضعفه الضرب بالرأس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "conclusion",
+    "ar": "خلاصة",
+    "pron": "كونكلوجن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The conclusion is positive.",
+     "a": "الخلاصة إيجابية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Start with a summary.",
+     "a": "ابدأ بملخص."
+    },
+    {
+     "e": "The conclusion is clear.",
+     "a": "الخلاصة واضحة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The assessment covers four areas with evidence from three matches.",
+     "a": "التقييم بيغطي أربع مجالات بدليل من تلات ماتشات."
+    },
+    {
+     "e": "My recommendation is extra heading work twice a week.",
+     "a": "توصيتي شغل رأس إضافي مرتين في الأسبوع."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير لاعب 6 أقسام",
+    "model": "Summary: a reliable right-back with strong pressing. Technical: first touch 4. Tactical: positioning 3. Physical: endurance 4. Mental: focus 3, occasionally late. Evidence: three matches and video review. Recommendation: extra positioning work and heading practice twice a week."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التقرير في دقيقة",
+    "model": "He is a reliable right-back with strong pressing. Technically he is a four. My recommendation is extra positioning work twice a week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «summary»؟",
+    "options": [
+     "ملخص",
+     "تقييم",
+     "توصية",
+     "دليل"
+    ],
+    "answer": 0,
+    "why": "summary = ملخص"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تقييم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "summary",
+     "assessment",
+     "recommendation",
+     "evidence"
+    ],
+    "answer": 1,
+    "why": "تقييم = assessment"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "four",
+     "with",
+     "from",
+     "areas",
+     "three",
+     "covers",
+     "evidence",
+     "matches.",
+     "assessment"
+    ],
+    "answer": "The assessment covers four areas with evidence from three matches.",
+    "ar": "التقييم بيغطي أربع مجالات بدليل من تلات ماتشات."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The assessment covers four areas with evidence from three matches.» — إيه اللي بيطلبه؟",
+    "options": [
+     "توصية",
+     "دليل",
+     "التقييم بيغطي أربع مجالات بدليل من تلات ماتشات.",
+     "ابدأ بملخص."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التقييم بيغطي أربع مجالات بدليل من تلات ماتشات."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «توصية» — تقول إيه في الملعب؟",
+    "options": [
+     "summary",
+     "assessment",
+     "evidence",
+     "recommendation"
+    ],
+    "answer": 3,
+    "why": "توصية = recommendation"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "conclusion =؟",
+    "options": [
+     "خلاصة",
+     "مقدمة",
+     "دليل"
+    ],
+    "answer": 0,
+    "why": "conclusion."
+   },
+   {
+    "q": "«توصية» =؟",
+    "options": [
+     "recommendation",
+     "summary",
+     "evidence"
+    ],
+    "answer": 0,
+    "why": "recommendation."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "summary",
+     "back": "ملخص"
+    },
+    {
+     "front": "assessment",
+     "back": "تقييم"
+    },
+    {
+     "front": "recommendation",
+     "back": "توصية"
+    },
+    {
+     "front": "evidence",
+     "back": "دليل"
+    },
+    {
+     "front": "strength",
+     "back": "قوة"
+    },
+    {
+     "front": "weakness",
+     "back": "ضعف"
+    },
+    {
+     "front": "conclusion",
+     "back": "خلاصة"
+    }
+   ],
+   "prev": [
+    "U5-2-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "4 أجزاء: summary, assessment, evidence, recommendation.",
+   "bullets": [
+    "ملخص · تقييم · دليل · توصية"
+   ],
+   "examples": [
+    {
+     "e": "Start with a summary.",
+     "a": "ابدأ بملخص."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Evidence from three matches.",
+    "a": "دليل من تلات ماتشات."
+   }
+  ]
+ },
+ "U5-2-L04": {
+  "id": "U5-2-L04",
+  "titleEn": "Comparing players neutrally",
+  "goal": "تقارن لاعبين بلغة محايدة ومهنية.",
+  "minutes": 28,
+  "explain": [
+   "استخدم: whereas, compared with, slightly better at, less effective in.",
+   "تجنب الأحكام الشخصية: بدل he is bad → he is less effective in the air.",
+   "الحياد بيحمي العلاقة ويبني المصداقية."
+  ],
+  "words": [
+   {
+    "en": "whereas",
+    "ar": "بينما",
+    "pron": "ويرآز",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "He presses well, whereas his partner drops.",
+     "a": "هو بيضغط كويس، بينما شريكه بينزل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "compared with",
+    "ar": "مقارنة بـ",
+    "pron": "كومپيرد ويث",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "Compared with last season, he improved.",
+     "a": "مقارنة بالموسم اللي فات اتحسن"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "slightly better",
+    "ar": "أحسن بشكل بسيط",
+    "pron": "سلايتلي بيتَر",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "He is slightly better at passing.",
+     "a": "أحسن بشكل بسيط في التمرير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "less effective",
+    "ar": "أقل فاعلية",
+    "pron": "ليس إفكتيڤ",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "He is less effective in the air.",
+     "a": "أقل فاعلية في الهوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "similar",
+    "ar": "متشابه",
+    "pron": "سيميلَر",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "Their speed is similar.",
+     "a": "سرعتهم متشابهة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "difference",
+    "ar": "فرق",
+    "pron": "ديفرنس",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "The main difference is experience.",
+     "a": "الفرق الأساسي الخبرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "This one is slightly better.",
+     "a": "ده أحسن بشكل بسيط."
+    },
+    {
+     "e": "The difference is small.",
+     "a": "الفرق صغير."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He presses well, whereas his partner drops deeper.",
+     "a": "هو بيضغط كويس، بينما شريكه بينزل أعمق."
+    },
+    {
+     "e": "Compared with last season, his passing is slightly better but he is less effective in the air.",
+     "a": "مقارنة بالموسم اللي فات تمريره أحسن بشكل بسيط بس أقل فاعلية في الهوا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "قارن لاعبين في 5 جمل محايدة",
+    "model": "Player A presses well, whereas player B drops deeper. Compared with player B, player A is slightly better at passing. Player B is less effective in the air. Their speed is similar. The main difference is experience."
+   },
+   {
+    "type": "say",
+    "prompt": "قارن اللاعبين بصوت عالي",
+    "model": "Player A presses well, whereas player B drops. Player A is slightly better at passing, but player B is stronger physically."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «whereas»؟",
+    "options": [
+     "بينما",
+     "مقارنة بـ",
+     "أحسن بشكل بسيط",
+     "أقل فاعلية"
+    ],
+    "answer": 0,
+    "why": "whereas = بينما"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مقارنة بـ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "whereas",
+     "compared with",
+     "slightly better",
+     "less effective"
+    ],
+    "answer": 1,
+    "why": "مقارنة بـ = compared with"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "his",
+     "well,",
+     "drops",
+     "presses",
+     "whereas",
+     "partner",
+     "deeper."
+    ],
+    "answer": "He presses well, whereas his partner drops deeper.",
+    "ar": "هو بيضغط كويس، بينما شريكه بينزل أعمق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He presses well, whereas his partner drops deeper.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أحسن بشكل بسيط",
+     "أقل فاعلية",
+     "هو بيضغط كويس، بينما شريكه بينزل أعمق.",
+     "ده أحسن بشكل بسيط."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو بيضغط كويس، بينما شريكه بينزل أعمق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أحسن بشكل بسيط» — تقول إيه في الملعب؟",
+    "options": [
+     "whereas",
+     "compared with",
+     "less effective",
+     "slightly better"
+    ],
+    "answer": 3,
+    "why": "أحسن بشكل بسيط = slightly better"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "whereas =؟",
+    "options": [
+     "بينما",
+     "لأن",
+     "لذلك"
+    ],
+    "answer": 0,
+    "why": "whereas."
+   },
+   {
+    "q": "less effective =؟",
+    "options": [
+     "أقل فاعلية",
+     "أكثر فاعلية",
+     "متساوي"
+    ],
+    "answer": 0,
+    "why": "less effective."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "whereas",
+     "back": "بينما"
+    },
+    {
+     "front": "compared with",
+     "back": "مقارنة بـ"
+    },
+    {
+     "front": "slightly better",
+     "back": "أحسن بشكل بسيط"
+    },
+    {
+     "front": "less effective",
+     "back": "أقل فاعلية"
+    },
+    {
+     "front": "similar",
+     "back": "متشابه"
+    },
+    {
+     "front": "difference",
+     "back": "فرق"
+    }
+   ],
+   "prev": [
+    "U5-2-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أدوات: whereas, compared with, similar.",
+   "bullets": [
+    "بينما · مقارنة بـ · متشابه"
+   ],
+   "examples": [
+    {
+     "e": "Their speed is similar.",
+     "a": "سرعتهم متشابهة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The main difference is experience.",
+    "a": "الفرق الأساسي الخبرة."
+   }
+  ]
+ },
+ "U5-2-L05": {
+  "id": "U5-2-L05",
+  "titleEn": "Setting development priorities",
+  "goal": "تحدد أولويات التطوير بمنطق.",
+  "minutes": 28,
+  "explain": [
+   "المعيار: الأثر على الفريق + قابلية التحسن + الوقت.",
+   "الجمل: The first priority is positioning because it affects the whole block.",
+   "أولوية واحدة أفضل من عشرة."
+  ],
+  "words": [
+   {
+    "en": "priority",
+    "ar": "أولوية",
+    "pron": "برايوريتي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The first priority is positioning.",
+     "a": "الأولوية الأولى التمركز"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "impact",
+    "ar": "أثر",
+    "pron": "إمپاكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The impact on the team is big.",
+     "a": "الأثر على الفريق كبير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "affects",
+    "ar": "يؤثر على",
+    "pron": "أفيكتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "It affects the whole block.",
+     "a": "بيأثر على الكتلة كلها"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "realistic",
+    "ar": "واقعي",
+    "pron": "ريَليستِك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A realistic target.",
+     "a": "هدف واقعي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "short-term",
+    "ar": "قصير المدى",
+    "pron": "شورت تِرم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short-term goal.",
+     "a": "هدف قصير المدى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "long-term",
+    "ar": "طويل المدى",
+    "pron": "لونج تِرم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A long-term goal.",
+     "a": "هدف طويل المدى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "order of importance",
+    "ar": "ترتيب الأهمية",
+    "pron": "أوردَر أوف إمپورتنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Put them in order of importance.",
+     "a": "رتبهم حسب الأهمية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What's your first priority?",
+     "a": "إيه أولويتك الأولى؟"
+    },
+    {
+     "e": "Keep it realistic.",
+     "a": "خليها واقعية."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The first priority is positioning because it affects the whole block.",
+     "a": "الأولوية الأولى التمركز لأنه بيأثر على الكتلة كلها."
+    },
+    {
+     "e": "A realistic short-term goal is to hold the line for ninety minutes.",
+     "a": "هدف قصير المدى واقعي هو الحفاظ على الخط تسعين دقيقة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 أولويات مع سبب",
+    "model": "First priority: positioning, because it affects the whole block. Second priority: heading, because we concede from corners. Third priority: weaker foot, because it is a long-term goal."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الأولويات",
+    "model": "The first priority is positioning because it affects the whole block. The second is heading, and the weaker foot is a long-term goal."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «priority»؟",
+    "options": [
+     "أولوية",
+     "أثر",
+     "يؤثر على",
+     "واقعي"
+    ],
+    "answer": 0,
+    "why": "priority = أولوية"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «أثر» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "priority",
+     "impact",
+     "affects",
+     "realistic"
+    ],
+    "answer": 1,
+    "why": "أثر = impact"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "is",
+     "it",
+     "The",
+     "the",
+     "first",
+     "whole",
+     "block.",
+     "because",
+     "affects",
+     "priority",
+     "positioning"
+    ],
+    "answer": "The first priority is positioning because it affects the whole block.",
+    "ar": "الأولوية الأولى التمركز لأنه بيأثر على الكتلة كلها."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The first priority is positioning because it affects the whole block.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يؤثر على",
+     "واقعي",
+     "الأولوية الأولى التمركز لأنه بيأثر على الكتلة كلها.",
+     "إيه أولويتك الأولى؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: الأولوية الأولى التمركز لأنه بيأثر على الكتلة كلها."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يؤثر على» — تقول إيه في الملعب؟",
+    "options": [
+     "priority",
+     "impact",
+     "realistic",
+     "affects"
+    ],
+    "answer": 3,
+    "why": "يؤثر على = affects"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "affects =؟",
+    "options": [
+     "يؤثر على",
+     "يوقف",
+     "يبدأ"
+    ],
+    "answer": 0,
+    "why": "affects."
+   },
+   {
+    "q": "long-term =؟",
+    "options": [
+     "طويل المدى",
+     "قصير المدى",
+     "فوري"
+    ],
+    "answer": 0,
+    "why": "long-term."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "priority",
+     "back": "أولوية"
+    },
+    {
+     "front": "impact",
+     "back": "أثر"
+    },
+    {
+     "front": "affects",
+     "back": "يؤثر على"
+    },
+    {
+     "front": "realistic",
+     "back": "واقعي"
+    },
+    {
+     "front": "short-term",
+     "back": "قصير المدى"
+    },
+    {
+     "front": "long-term",
+     "back": "طويل المدى"
+    },
+    {
+     "front": "order of importance",
+     "back": "ترتيب الأهمية"
+    }
+   ],
+   "prev": [
+    "U5-2-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: priority, impact, realistic.",
+   "bullets": [
+    "أولوية · أثر · واقعي"
+   ],
+   "examples": [
+    {
+     "e": "The first priority is positioning.",
+     "a": "الأولوية الأولى التمركز."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Put them in order of importance.",
+    "a": "رتبهم حسب الأهمية."
    }
   ]
  }
