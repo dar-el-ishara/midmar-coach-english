@@ -214,11 +214,9 @@ const manifest = {
   roles: ROLES,
   tiers: TIERS,
   counts: { entries: entries.length, byRole, byTier, chars, estimatedBytes: estBytes, byHold: holdCounts, ready: ready.length },
-  generated: 0,
   entries
 };
 fs.mkdirSync(D("audio"), { recursive: true });
-fs.writeFileSync(D("audio/manifest.json"), JSON.stringify(manifest, null, 1));
 
 /* خريطة خفيفة للتطبيق: بس الملفات اللي اتولدت فعلًا (فاضية دلوقتي) */
 const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, gAudio: GAUDIO, files: {} };
@@ -247,6 +245,8 @@ entries.forEach((e) => {
 });
 map.files = byText;
 map.generated = Object.keys(byText).length;
+manifest.generated = map.generated;
+fs.writeFileSync(D("audio/manifest.json"), JSON.stringify(manifest, null, 1));
 fs.writeFileSync(D("js/data/audio-map.js"),
   "/* خريطة الصوت — بتتولد من audio/manifest.json + الملفات المتولدة */\nwindow.AUDIOMAP = " + JSON.stringify(map) + ";\n");
 

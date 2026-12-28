@@ -9,6 +9,12 @@
     var w = String(text || "").trim().split(/\s+/).length;
     return w <= 2 ? "pron" : "coach";
   }
+  /* نص الصوت للمصطلح: عقد صوت المعجم (word + example) لو موجود، وإلا الكلمة لوحدها */
+  function gText(g) {
+    var A = window.AUDIOMAP || {};
+    var m = (A.gAudio || {})[g && g.id];
+    return m || (g && g.en) || "";
+  }
   function speakBtn(text, lang, cls, role) {
     return '<button type="button" class="speak ' + (cls || "") + '" data-speak="' + esc(text) + '" data-lang="' + (lang || "en") +
       '" data-role="' + esc(speakRole(text, lang, role)) + '" aria-label="اسمع">🔊</button>';
@@ -392,7 +398,7 @@
     if (!g) return '<div class="empty">المصطلح مش موجود.</div>';
     var ipaSrc = g.ipa_source === "cmudict-0.7b" ? "قاموس CMU (أمريكي عام)" : (g.ipa_source ? "بيانات الحروف" : "");
     var h = '<div class="card"><div class="row between"><div><div class="w-en" style="font-size:22px">' + esc(g.en) + '</div>' +
-      '<div class="tiny ltr" style="text-align:left">' + esc(g.ipa || "") + '</div></div>' + speakBtn(g.en, "en") + '</div>' +
+      '<div class="tiny ltr" style="text-align:left">' + esc(g.ipa || "") + '</div></div>' + speakBtn(gText(g), "en", "", "pron") + '</div>' +
       '<div style="font-size:18px;font-weight:700;margin-top:6px">' + esc(g.ar) + '</div>' +
       '<div class="tiny">' + esc(g.pron || "") + (g.pos ? " · " + esc(g.pos) : "") + (g.level ? " · " + esc(g.level) : "") + '</div>' +
       (g.ipa_note ? '<div class="tiny">' + esc(g.ipa_note) + '</div>' : "") +
@@ -471,7 +477,7 @@
     }).join("");
     return '<h1>خط الصوت</h1>' +
       '<div class="card"><b>الصوت: مولّد بالذكاء الاصطناعي (Gemini TTS) — <u>مش تسجيل بشري</u>.</b>' +
-      '<div class="tiny">الأصوات الخمسة معتمدة من محمد (Charon · Leda · Erinome · Sadachbia) والشرح بالعربي بصوت Sadachbia. ' +
+      '<div class="tiny">الأصوات الأربعة معتمدة من محمد (Charon · Leda · Erinome · Sadachbia) والشرح بالعربي بصوت Sadachbia. ' +
       (AM.generated ? 'الملفات المتولّدة بتشتغل من التطبيق مباشرة، ولو ملف مش موجود التطبيق بيرجع لصوت المتصفح (speechSynthesis) لحد ما يتولّد.' : 'لسه مفيش ملفات صوت متولّدة، فالتطبيق بيشغّل صوت المتصفح (speechSynthesis) مؤقتًا — برضه مش تسجيل بشري.') + '</div>' +
       '<div class="kv"><span>نصوص في المانيفست</span><b>' + (AM.texts || 0) + '</b></div>' +
       '<div class="kv"><span>ملفات متولّدة</span><b>' + (AM.generated || 0) + ' / ' + (AM.texts || 0) + '</b></div>' +
@@ -790,6 +796,20 @@
       if (typeof AM.generated !== "number") return "عدد الملفات مش رقم";
       if (!window.MCEAudio || typeof MCEAudio.play !== "function") return "محرك الصوت مش محمّل";
       if (MCEAudio.available() && AM.generated !== Object.keys(AM.files || {}).length) return "الخريطة مش متسقة";
+      return true;
+    });
+    t("رابط الصوت بيتبني صح (release أو محلي)", function () {
+      var AM = window.AUDIOMAP || {};
+      var keys = Object.keys(AM.files || {});
+      if (!keys.length) return true; /* لسه مفيش ملفات — مش فشل */
+      var bad = keys.filter(function (k) {
+        var f = AM.files[k];
+        if (typeof f === "string") return !f;
+        return !f.remote || (!AM.base && !/^https?:/i.test(f.remote));
+      });
+      if (bad.length) return bad.length + " ملف من غير رابط";
+      var u = MCEAudio.fileFor(keys[0].split("|").slice(1).join("|"), keys[0].split("|")[0]);
+      if (!u || !/^(https?:|\/)/.test(u)) return "الرابط مش سليم: " + u;
       return true;
     });
     t("التوليد الناقص مايبوّظش التطبيق", function () {

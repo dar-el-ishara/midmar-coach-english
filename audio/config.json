@@ -1,5 +1,5 @@
 {
-  "base": null,
-  "release_tag": null,
-  "note": "لما الصوت يتولّد ويتحط في release assets، اكتب هنا رابط التحميل الأساسي (base) والـtag. التطبيق بيبني منه رابط كل ملف، ولو الملف مش موجود بيرجع لصوت المتصفح."
+  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-pilot",
+  "release_tag": "audio-pilot",
+  "note": "الصوت بيتحمل من release assets. عيّنة الاعتماد (٤ ملفات) في release audio-pilot؛ الدفعات الجاية ليها tag خاص بيها."
 }

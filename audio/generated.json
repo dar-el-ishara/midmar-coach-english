@@ -1,0 +1,45 @@
+{
+ "updated_at": "2026-12-28T08:05:59.035Z",
+ "provider": {
+  "name": "Gemini TTS",
+  "model": "gemini-tts",
+  "approved": true,
+  "approved_at": "2026-12-28",
+  "approved_by": "محمد علي",
+  "note": "الصوت مولّد بالذكاء الاصطناعي — مش تسجيل بشري."
+ },
+ "note": "الصوت مولّد بالذكاء الاصطناعي (Gemini TTS) — مش تسجيل بشري.",
+ "count": 4,
+ "bytes": 98388,
+ "listening": {},
+ "files": {
+  "1a0dce98f106": {
+   "file": "audio/coach/1a0dce98f106.mp3",
+   "remote": "mce-coach-1a0dce98f106.mp3",
+   "dur": 9.76,
+   "bytes": 39501,
+   "voice": "Charon"
+  },
+  "7cf49e082312": {
+   "file": "audio/player/7cf49e082312.mp3",
+   "remote": "mce-player-7cf49e082312.mp3",
+   "dur": 3.36,
+   "bytes": 13869,
+   "voice": "Leda"
+  },
+  "d22df6055bd2": {
+   "file": "audio/pron/d22df6055bd2.mp3",
+   "remote": "mce-pron-d22df6055bd2.mp3",
+   "dur": 2.4,
+   "bytes": 10029,
+   "voice": "Erinome"
+  },
+  "4d40b184f3e1": {
+   "file": "audio/arabic/4d40b184f3e1.mp3",
+   "remote": "mce-arabic-4d40b184f3e1.mp3",
+   "dur": 8.64,
+   "bytes": 34989,
+   "voice": "Sadachbia"
+  }
+ }
+}
