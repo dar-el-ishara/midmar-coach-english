@@ -33,12 +33,26 @@ const ITEMS = [
   { code: "TASK-04", lesson: "U5-6-L08", fn: "مشروع تخرج بمواصفات قابلة للتسليم",
     criterion: "٥ وثائق مرقّمة · لكل وثيقة عدد كلمات بين قوسين · ≥٥ معايير · إجمالي ≈١٥٠٠ كلمة",
     check: (m) => { const docs = (String(m).match(/^\d\. /gm) || []).length, lens = (String(m).match(/\(\d{3} words\)/g) || []).length, crit = (String(m).match(/Criteria:/g) || []).length; return { pass: docs >= 5 && lens >= 5 && crit >= 5, detail: docs + " وثيقة · " + lens + " طول محدد · " + crit + " معايير" }; } },
-  { code: "DEPTH-01", lesson: "S4/S5", fn: "عمق شرح وقواعد B2 جديدة",
-    criterion: "متوسط طول الشرح في S4 وS5 ≥٢٤٠ حرف · ودرس قواعد B2 واحد على الأقل لكل بنية من ٨",
-    check: () => { const s45 = all.filter((l) => l._stage === "S4" || l._stage === "S5");
-      const ex = s45.map((l) => (l.explain || []).join(" ").length); const avg = Math.round(ex.reduce((a, b) => a + b, 0) / ex.length);
-      const b2 = all.filter((l) => /B2/i.test(String(l.titleEn || "")) && /grammar/i.test(String(l.titleEn || ""))).length;
-      return { pass: avg >= 240 && b2 >= 8, detail: "متوسط الشرح " + avg + " حرف · دروس قواعد B2 " + b2 }; } },
+  { code: "DEPTH-01", lesson: "U4-7-L01..L04 · U5-7-L01..L04", fn: "عمق شرح وقواعد B2 جديدة (اتوافق على إضافة ٨ دروس)",
+    criterion: "٨ دروس «B2 grammar» · كل درس ≥٦ أمثلة ملعب و≥٣ أسئلة وشرح ≥٢٤٠ حرف ومهمة إنتاج بمقياس ٦٠ كلمة · بنية كل درس في اختبار المرحلة",
+    check: () => {
+      const ids = ["U4-7-L01", "U4-7-L02", "U4-7-L03", "U4-7-L04", "U5-7-L01", "U5-7-L02", "U5-7-L03", "U5-7-L04"];
+      const g = ids.map((id) => byId[id]).filter(Boolean);
+      const okPitch = g.every((l) => ((l.pitchUse && l.pitchUse.items) || []).length >= 6);
+      const okProd = g.every((l) => (l.produce || []).some((p) => p.type === "write" && /(60|٦٠)\s*(كلمة|words)/.test(String(p.prompt || ""))));
+      const okExplain = g.every((l) => (l.explain || []).join(" ").length >= 240);
+      const okQuiz = g.every((l) => (l.quiz || []).length >= 3);
+      let gramItems = 0;
+      try {
+        const fs2 = require("fs"), vm2 = require("vm");
+        const c2 = { window: {}, console: { log() {} } };
+        vm2.createContext(c2);
+        vm2.runInContext(fs2.readFileSync(__dirname + "/../js/data/exittests.js", "utf8"), c2);
+        (c2.window.EXITTESTS || []).forEach((t) => { const s = (t.sections || []).filter((x) => x.id === "grammar")[0]; if (s) gramItems += (s.items || []).length; });
+      } catch (e) {}
+      const pass = g.length === 8 && okPitch && okProd && okExplain && okQuiz && gramItems >= 8;
+      return { pass, detail: "دروس " + g.length + " · أمثلة≥٦ " + (okPitch ? "أيوه" : "لأ") + " · شرح≥٢٤٠ " + (okExplain ? "أيوه" : "لأ") + " · إنتاج ٦٠ " + (okProd ? "أيوه" : "لأ") + " · أسئلة≥٣ " + (okQuiz ? "أيوه" : "لأ") + " · بنود الاختبار " + gramItems };
+    } },
   { code: "DEPTH-02", lesson: "U4-6-L07", fn: "أطول مهمة كتابة في S4 توصل لمعيار ١٨٠ كلمة",
     criterion: "أطول نموذج كتابة في S4 ≥١٦٢ كلمة (١٨٠ −١٠٪)",
     check: () => { const s4 = all.filter((l) => l._stage === "S4"); const m = Math.max.apply(null, s4.map((l) => { const p = (l.produce || []).find((x) => x.type === "write"); return wc(p && p.model); })); return { pass: m >= 162, detail: "أطول نموذج " + m + " كلمة" }; } }

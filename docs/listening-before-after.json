@@ -53,7 +53,7 @@
     "audioSec": 0,
     "transcriptWords": 0,
     "listeningExercises": 0,
-    "englishWordsInLesson": 41,
+    "englishWordsInLesson": 40,
     "longestEnglishRun": 4
    },
    "after": {
@@ -116,7 +116,7 @@
     "audioSec": 0,
     "transcriptWords": 0,
     "listeningExercises": 0,
-    "englishWordsInLesson": 72,
+    "englishWordsInLesson": 74,
     "longestEnglishRun": 14
    },
    "after": {
@@ -242,7 +242,7 @@
     "audioSec": 0,
     "transcriptWords": 0,
     "listeningExercises": 0,
-    "englishWordsInLesson": 62,
+    "englishWordsInLesson": 64,
     "longestEnglishRun": 9
    },
    "after": {
@@ -431,8 +431,8 @@
     "audioSec": 0,
     "transcriptWords": 0,
     "listeningExercises": 0,
-    "englishWordsInLesson": 83,
-    "longestEnglishRun": 15
+    "englishWordsInLesson": 103,
+    "longestEnglishRun": 27
    },
    "after": {
     "scriptWords": 280,

@@ -79,7 +79,7 @@ function buildCurriculum() {
   const C = {
     version: "1.0", built: "2026-12-28",
     appName: "MIDMAR FOOTBALL COACH ENGLISH", appNameAr: "إنجليزي المدرب",
-    source: "خريطة معتمدة: 320 درسًا في 32 وحدة و6 مراحل (prerequisites.csv)",
+    source: "خريطة معتمدة: 328 درسًا في 34 وحدة و6 مراحل (prerequisites.csv)",
     stages, units, lessonsMeta, order, domains,
     dims: [
       { id: "meaning", ar: "فهم المعنى", hint: "تفهم الكلمة من معناها العربي" },
@@ -107,7 +107,7 @@ function buildCurriculum() {
 
 function writeCurriculum(C) {
   fs.writeFileSync(D("js/data/curriculum.js"),
-    "/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */\nwindow.CURRICULUM = " + toAmerican(JSON.stringify(C, null, 1)) + ";\n");
+    "/* خريطة المنهج — مولّدة من prerequisites.csv (328 درسًا) */\nwindow.CURRICULUM = " + toAmerican(JSON.stringify(C, null, 1)) + ";\n");
 }
 
 /* ---- توحيد عدد الكلمات في الخريطة مع المحتوى ----

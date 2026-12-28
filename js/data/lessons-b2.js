@@ -1,4 +1,4 @@
-/* دروس b2 — 60 درسًا مكتوبًا */
+/* دروس b2 — 64 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U5-1-L01": {
   "id": "U5-1-L01",
@@ -16463,6 +16463,1189 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Academic writing skills.",
     "a": "مهارات الكتابة الأكاديمية."
+   }
+  ]
+ },
+ "U5-7-L01": {
+  "id": "U5-7-L01",
+  "titleEn": "B2 grammar: perfect modals in analysis",
+  "goal": "تحكم على قرار في مباراة خلصت بـ should have و could have و must have.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: modal + have + التصريف التالت. المثال: We should have closed the far side.",
+   "should have = كان لازم، وده اللي ماعملناهوش. could have = كان ممكن. might have = كان يمكن. must have = أكيد حصل.",
+   "needn't have = عملناه وماكانش له لازمة. وده مختلف عن didn't need to اللي معناها مكانش محتاج أصلًا.",
+   "الفرق عن الشرطية التالتة: الشرطية بتقول «لو»، وperfect modals بتحكم على الفعل نفسه من غير شرط.",
+   "في التحليل: الجملة دي بتخلي الحكم مبني على دليل، لأنها بتذكر الفعل اللي كان مفروض يحصل."
+  ],
+  "words": [
+   {
+    "en": "we should have closed",
+    "ar": "كان لازم نقفل",
+    "pron": "وي شود هاف كلوزد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We should have closed the far side.",
+     "a": "كان لازم نقفل الجهة البعيدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "he could have scored",
+    "ar": "كان ممكن يسجل",
+    "pron": "هي كود هاف سكورد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He could have scored from the cut-back.",
+     "a": "كان ممكن يسجل من العرضية المقلوبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "they might have won",
+    "ar": "كان يمكن يكسبوا",
+    "pron": "ذي مايت هاف وون",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "They might have won with a second striker.",
+     "a": "كان يمكن يكسبوا بمهاجم تاني"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "it must have been",
+    "ar": "أكيد كان",
+    "pron": "إت ماست هاف بين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It must have been a penalty.",
+     "a": "أكيد كانت بنالتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we needn't have trained",
+    "ar": "اتدربنا وماكانش له لازمة",
+    "pron": "وي نيدنت هاف تريند",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We needn't have trained set pieces for two hours.",
+     "a": "اتدربنا على الكرات الثابتة ساعتين وماكانش له لازمة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we didn't need to change",
+    "ar": "مكانش محتاجين نغير",
+    "pron": "وي ديدنت نيد تو تشينج",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We didn't need to change the shape.",
+     "a": "مكانش محتاجين نغير الشكل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I should have checked the address.",
+     "a": "كان لازم أتأكد من العنوان."
+    },
+    {
+     "e": "You needn't have waited.",
+     "a": "استنيت وماكانش له لازمة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We should have closed the far side earlier.",
+     "a": "كان لازم نقفل الجهة البعيدة بدري."
+    },
+    {
+     "e": "He could have scored from the cut-back.",
+     "a": "كان ممكن يسجل من العرضية المقلوبة."
+    },
+    {
+     "e": "It must have been a penalty, the contact was clear.",
+     "a": "أكيد كانت بنالتي، اللمسة كانت واضحة."
+    },
+    {
+     "e": "They might have won with a second striker.",
+     "a": "كان يمكن يكسبوا بمهاجم تاني."
+    },
+    {
+     "e": "We needn't have trained set pieces for two hours.",
+     "a": "اتدربنا على الكرات الثابتة ساعتين وماكانش له لازمة."
+    },
+    {
+     "e": "We didn't need to change the shape, we needed to press together.",
+     "a": "مكانش محتاجين نغير الشكل، كنا محتاجين نضغط مع بعض."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) تحلل مباراة بـ perfect modals",
+    "model": "We should have closed the far side earlier, because both goals came from that switch. He could have scored from the cut-back in the twelfth minute. It must have been a penalty, the contact was clear. They might have won with a second striker. We needn't have trained set pieces for two hours, and we didn't need to change the shape, only the distance between the lines."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التحليل في ٣٠ ثانية",
+    "model": "We should have closed the far side earlier. He could have scored from the cut-back. We didn't need to change the shape."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «we should have closed»؟",
+    "options": [
+     "كان ممكن يسجل",
+     "كان لازم نقفل",
+     "كان يمكن يكسبوا",
+     "أكيد كان"
+    ],
+    "answer": 1,
+    "why": "we should have closed = كان لازم نقفل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كان ممكن يسجل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "we should have closed",
+     "they might have won",
+     "he could have scored",
+     "it must have been"
+    ],
+    "answer": 2,
+    "why": "كان ممكن يسجل = he could have scored"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "should",
+     "earlier.",
+     "We",
+     "side",
+     "far",
+     "the",
+     "closed",
+     "have"
+    ],
+    "answer": "We should have closed the far side earlier.",
+    "ar": "كان لازم نقفل الجهة البعيدة بدري."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We should have pressed.» — إيه معناها؟",
+    "options": [
+     "كان ممكن يسجل من العرضية المقلوبة.",
+     "أكيد كانت بنالتي، اللمسة كانت واضحة.",
+     "كان يمكن يكسبوا بمهاجم تاني.",
+     "كان لازم نضغط."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: كان لازم نضغط."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «كان يمكن يكسبوا» — أنهي جملة تقولها؟",
+    "options": [
+     "They might have won with a second striker.",
+     "We should have closed the far side.",
+     "He could have scored from the cut-back.",
+     "It must have been a penalty."
+    ],
+    "answer": 0,
+    "why": "كان يمكن يكسبوا = they might have won · They might have won with a second striker."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«كان لازم نقفل» بالإنجليزي إزاي؟",
+    "options": [
+     "We should had closed.",
+     "We should have closed.",
+     "We should close."
+    ],
+    "answer": 1,
+    "why": "should + have + التصريف التالت."
+   },
+   {
+    "q": "needn't have معناها إيه؟",
+    "options": [
+     "مكانش محتاج يعملها فماعملهاش",
+     "لازم نعملها",
+     "عملناها وماكانش لها لازمة"
+    ],
+    "answer": 2,
+    "why": "needn't have = عملناها بلا داعي، وdidn't need to = ماعملهاش."
+   },
+   {
+    "q": "must have بمعنى إيه؟",
+    "options": [
+     "أكيد حصل",
+     "لازم يعمل",
+     "كان ممكن"
+    ],
+    "answer": 0,
+    "why": "must have + p.p. = استنتاج قوي عن الماضي."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "we should have closed",
+     "back": "كان لازم نقفل"
+    },
+    {
+     "front": "he could have scored",
+     "back": "كان ممكن يسجل"
+    },
+    {
+     "front": "they might have won",
+     "back": "كان يمكن يكسبوا"
+    },
+    {
+     "front": "it must have been",
+     "back": "أكيد كان"
+    },
+    {
+     "front": "we needn't have trained",
+     "back": "اتدربنا وماكانش له لازمة"
+    },
+    {
+     "front": "we didn't need to change",
+     "back": "مكانش محتاجين نغير"
+    }
+   ],
+   "prev": [
+    "U5-6-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أدوات: should have · could have · must have.",
+   "bullets": [
+    "كان لازم · كان ممكن · أكيد"
+   ],
+   "examples": [
+    {
+     "e": "We should have pressed.",
+     "a": "كان لازم نضغط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I could have arrived earlier.",
+    "a": "كان ممكن أوصل بدري."
+   }
+  ]
+ },
+ "U5-7-L02": {
+  "id": "U5-7-L02",
+  "titleEn": "B2 grammar: inversion after negative adverbials",
+  "goal": "تبدأ جملة بنفي قوي وتقلب ترتيب الفعل والضمير، زي تحليل احترافي.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: أداة نفي في الأول + فعل مساعد + الفاعل + الفعل الأساسي. المثال: Not once did we press together.",
+   "بعد Never · Rarely · Seldom · Not once · Little بنقلب الفعل المساعد: Never have I seen a line so high.",
+   "Hardly had we scored when they equalised، وNo sooner had we scored than they equalised. الاتنين معناهم واحد تقريبًا.",
+   "من غير القلب الجملة تفضل مفهومة بس عادية: We did not press together once. القلب بيحط التركيز على النفي.",
+   "في العرض: القلب بيخلي الجملة تُسمع، لكن لو استخدمته في كل سطر بيبقى النص تقيل."
+  ],
+  "words": [
+   {
+    "en": "Not once did we",
+    "ar": "ولا مرة عملنا",
+    "pron": "نوت وانس ديد وي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Not once did we press together.",
+     "a": "ولا مرة ضغطنا مع بعض"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Never have I seen",
+    "ar": "عمري ما شفت",
+    "pron": "نيڤَر هاف آي سين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Never have I seen a line so high.",
+     "a": "عمري ما شفت خط عالي كده"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Rarely do we",
+    "ar": "قليل لما بنعمل",
+    "pron": "ريرلي دو وي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Rarely do we lose the second ball.",
+     "a": "قليل لما بنخسر الكورة التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Hardly had we scored when",
+    "ar": "لسه كنا سجلنا لما",
+    "pron": "هاردلي هاد وي سكورد وين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Hardly had we scored when they equalised.",
+     "a": "لسه كنا سجلنا لما تعادلوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "No sooner had we scored than",
+    "ar": "ما كنا سجلنا إلا",
+    "pron": "نو سونَر هاد وي سكورد ذان",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "No sooner had we scored than they equalised.",
+     "a": "ما كنا سجلنا إلا وتعاادلوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "Little did we know",
+    "ar": "مكانش عندنا فكرة",
+    "pron": "ليتل ديد وي نو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Little did we know the line was broken.",
+     "a": "مكانش عندنا فكرة إن الخط مكسور"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Never have I seen a session like that.",
+     "a": "عمري ما شفت حصة زي دي."
+    },
+    {
+     "e": "Rarely do I finish before six.",
+     "a": "قليل لما بخلص قبل ستة."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Not once did we press together in the second half.",
+     "a": "ولا مرة ضغطنا مع بعض في الشوط التاني."
+    },
+    {
+     "e": "Never have I seen a defensive line so high.",
+     "a": "عمري ما شفت خط دفاع عالي كده."
+    },
+    {
+     "e": "Rarely do we lose the second ball at home.",
+     "a": "قليل لما بنخسر الكورة التانية على ملعبنا."
+    },
+    {
+     "e": "Hardly had we scored when they equalised from the switch.",
+     "a": "لسه كنا سجلنا لما تعادلوا من التحويل."
+    },
+    {
+     "e": "No sooner had we changed shape than they scored.",
+     "a": "ما كنا غيرنا الشكل إلا وسجلوا."
+    },
+    {
+     "e": "Little did we know the runner was already behind the line.",
+     "a": "مكانش عندنا فكرة إن اللاعب كان خلاص ورا الخط."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) تحليل بأسلوب القلب",
+    "model": "Not once did we press together in the second half. Never have I seen a defensive line so high against a team that switches play. Hardly had we scored when they equalised from the far side. No sooner had we changed shape than they scored again. Rarely do we lose the second ball at home, so this was unusual. Little did we know the runner was already behind the line."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التحليل بصوت عالي",
+    "model": "Not once did we press together. Never have I seen a line so high. Hardly had we scored when they equalised."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Not once did we»؟",
+    "options": [
+     "عمري ما شفت",
+     "ولا مرة عملنا",
+     "قليل لما بنعمل",
+     "لسه كنا سجلنا لما"
+    ],
+    "answer": 1,
+    "why": "Not once did we = ولا مرة عملنا"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «عمري ما شفت» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Not once did we",
+     "Rarely do we",
+     "Never have I seen",
+     "Hardly had we scored when"
+    ],
+    "answer": 2,
+    "why": "عمري ما شفت = Never have I seen"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "so",
+     "seen",
+     "high.",
+     "a",
+     "Never",
+     "defensive",
+     "have",
+     "line",
+     "I"
+    ],
+    "answer": "Never have I seen a defensive line so high.",
+    "ar": "عمري ما شفت خط دفاع عالي كده."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Never have I seen this.» — إيه معناها؟",
+    "options": [
+     "ولا مرة ضغطنا مع بعض في الشوط التاني.",
+     "قليل لما بنخسر الكورة التانية على ملعبنا.",
+     "لسه كنا سجلنا لما تعادلوا من التحويل.",
+     "عمري ما شفت كده."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: عمري ما شفت كده."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «قليل لما بنعمل» — أنهي جملة تقولها؟",
+    "options": [
+     "Rarely do we lose the second ball.",
+     "Not once did we press together.",
+     "Never have I seen a line so high.",
+     "Hardly had we scored when they equalised."
+    ],
+    "answer": 0,
+    "why": "قليل لما بنعمل = Rarely do we · Rarely do we lose the second ball."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "Not once did we pressed together.",
+     "Not once did we press together.",
+     "Not once we did press together."
+    ],
+    "answer": 1,
+    "why": "بعد أداة النفي: فعل مساعد + فاعل + فعل أساسي في المصدر."
+   },
+   {
+    "q": "Hardly had we scored ... تكمّل بإيه؟",
+    "options": [
+     "than they equalised",
+     "that they equalised",
+     "when they equalised"
+    ],
+    "answer": 2,
+    "why": "Hardly ... when، وNo sooner ... than."
+   },
+   {
+    "q": "القلب بيفيد إيه؟",
+    "options": [
+     "تركيز على النفي",
+     "تحويل الجملة لسؤال",
+     "نفي الفعل"
+    ],
+    "answer": 0,
+    "why": "القلب تركيز أسلوبي، والمعنى زي الجملة العادية."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Not once did we",
+     "back": "ولا مرة عملنا"
+    },
+    {
+     "front": "Never have I seen",
+     "back": "عمري ما شفت"
+    },
+    {
+     "front": "Rarely do we",
+     "back": "قليل لما بنعمل"
+    },
+    {
+     "front": "Hardly had we scored when",
+     "back": "لسه كنا سجلنا لما"
+    },
+    {
+     "front": "No sooner had we scored than",
+     "back": "ما كنا سجلنا إلا"
+    },
+    {
+     "front": "Little did we know",
+     "back": "مكانش عندنا فكرة"
+    }
+   ],
+   "prev": [
+    "U5-7-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أدوات: Not once · Never · Hardly ... when.",
+   "bullets": [
+    "أداة نفي + فعل مساعد + فاعل"
+   ],
+   "examples": [
+    {
+     "e": "Never have I seen this.",
+     "a": "عمري ما شفت كده."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Rarely do we train on Sunday.",
+    "a": "قليل لما بنتدرب يوم الحد."
+   }
+  ]
+ },
+ "U5-7-L03": {
+  "id": "U5-7-L03",
+  "titleEn": "B2 grammar: cleft sentences for emphasis",
+  "goal": "تحدد بالظبط إيه اللي كان ناقص أو إيه اللي غيّر المباراة، في جملة واحدة.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: What + الجملة + is/was + التركيز. المثال: What we lacked was a forward pass after recovery.",
+   "الشكل التاني: It was + التركيز + that + باقي الجملة. المثال: It was the press that changed the game.",
+   "الفايدة: الجملة العادية بتقول المعلومة، والcleft بتقول إيه أهم حاجة فيها. مفيدة في العرض والاجتماع.",
+   "الفرق: What we needed was… بتركز على الحاجة، وIt was X that… بتركز على الفاعل أو السبب.",
+   "الغلط الشائع: «What we lacked was a forward pass» صح، لكن «What we lacked it was» غلط لأن it زيادة."
+  ],
+  "words": [
+   {
+    "en": "what we lacked was",
+    "ar": "اللي كان ناقصنا هو",
+    "pron": "وات وي لاكد ووز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What we lacked was a forward pass.",
+     "a": "اللي كان ناقصنا هو الباص للأمام"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "it was the press that",
+    "ar": "الضغط هو اللي",
+    "pron": "إت ووز ذَ پرِس ذات",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It was the press that changed the game.",
+     "a": "الضغط هو اللي غير المباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "the reason we lost was",
+    "ar": "سبب الخسارة كان",
+    "pron": "ذَ ريزِن وي لوست ووز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The reason we lost was the far side.",
+     "a": "سبب الخسارة كان الجهة البعيدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "all we needed was",
+    "ar": "كل اللي كنا محتاجينه",
+    "pron": "أول وي نيدِد ووز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "All we needed was one more pass.",
+     "a": "كل اللي كنا محتاجينه باص زيادة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "it is in midfield that",
+    "ar": "في الوسط إن",
+    "pron": "إت إز إن ميدفيلد ذات",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "It is in midfield that we lose the second ball.",
+     "a": "في الوسط بنخسر الكورة التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "what matters is",
+    "ar": "المهم هو",
+    "pron": "وات ماتَرز إز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "What matters is the next match.",
+     "a": "المهم هو المباراة الجاية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What I need is more time.",
+     "a": "اللي محتاجه وقت أكتر."
+    },
+    {
+     "e": "It was the travel that tired us.",
+     "a": "السفر هو اللي تعبنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "What we lacked was a forward pass after recovery.",
+     "a": "اللي كان ناقصنا هو الباص للأمام بعد استرجاع الكورة."
+    },
+    {
+     "e": "It was the press that changed the game in the first half.",
+     "a": "الضغط هو اللي غير المباراة في الشوط الأول."
+    },
+    {
+     "e": "The reason we lost was the far side, not the midfield.",
+     "a": "سبب الخسارة كان الجهة البعيدة، مش الوسط."
+    },
+    {
+     "e": "All we needed was one more pass in the final third.",
+     "a": "كل اللي كنا محتاجينه باص زيادة في التلت الأخير."
+    },
+    {
+     "e": "It is in midfield that we lose the second ball.",
+     "a": "في الوسط بنخسر الكورة التانية."
+    },
+    {
+     "e": "What matters is the next match, not this result.",
+     "a": "المهم المباراة الجاية، مش النتيجة دي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) تحدد فيها أهم حاجة في المباراة",
+    "model": "What we lacked was a forward pass after recovery, because eleven of eighteen first passes went backwards. It was the far-side switch that changed the game, not the midfield. The reason we lost was the two seconds of delay on the far side. All we needed was one more pass in the final third. It is in midfield that we lose the second ball. What matters now is the next match."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض أهم نقطة في ٣٠ ثانية",
+    "model": "What we lacked was a forward pass after recovery. It was the far-side switch that changed the game. What matters now is the next match."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «what we lacked was»؟",
+    "options": [
+     "الضغط هو اللي",
+     "اللي كان ناقصنا هو",
+     "سبب الخسارة كان",
+     "كل اللي كنا محتاجينه"
+    ],
+    "answer": 1,
+    "why": "what we lacked was = اللي كان ناقصنا هو"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «الضغط هو اللي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "what we lacked was",
+     "the reason we lost was",
+     "it was the press that",
+     "all we needed was"
+    ],
+    "answer": 2,
+    "why": "الضغط هو اللي = it was the press that"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "pass",
+     "lacked",
+     "after",
+     "was",
+     "recovery.",
+     "a",
+     "What",
+     "forward",
+     "we"
+    ],
+    "answer": "What we lacked was a forward pass after recovery.",
+    "ar": "اللي كان ناقصنا هو الباص للأمام بعد استرجاع الكورة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «What we need is rest.» — إيه معناها؟",
+    "options": [
+     "الضغط هو اللي غير المباراة في الشوط الأول.",
+     "سبب الخسارة كان الجهة البعيدة، مش الوسط.",
+     "كل اللي كنا محتاجينه باص زيادة في التلت الأخير.",
+     "اللي محتاجينه راحة."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: اللي محتاجينه راحة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «سبب الخسارة كان» — أنهي جملة تقولها؟",
+    "options": [
+     "The reason we lost was the far side.",
+     "What we lacked was a forward pass.",
+     "It was the press that changed the game.",
+     "All we needed was one more pass."
+    ],
+    "answer": 0,
+    "why": "سبب الخسارة كان = the reason we lost was · The reason we lost was the far side."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "What we lacked was lacking a forward pass.",
+     "What we lacked was a forward pass.",
+     "What we lacked it was a forward pass."
+    ],
+    "answer": 1,
+    "why": "What + جملة + was + التركيز، من غير it."
+   },
+   {
+    "q": "It was the press that ... بتركز على إيه؟",
+    "options": [
+     "زمن المباراة",
+     "النتيجة",
+     "الضغط كسبب"
+    ],
+    "answer": 2,
+    "why": "It was X that بتركز على X."
+   },
+   {
+    "q": "الcleft بتفيد إيه في العرض؟",
+    "options": [
+     "بتحدد أهم نقطة",
+     "بتقصّر الجملة",
+     "بتحول الكلام لسؤال"
+    ],
+    "answer": 0,
+    "why": "بتحدد التركيز بدل ما تسرد."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "what we lacked was",
+     "back": "اللي كان ناقصنا هو"
+    },
+    {
+     "front": "it was the press that",
+     "back": "الضغط هو اللي"
+    },
+    {
+     "front": "the reason we lost was",
+     "back": "سبب الخسارة كان"
+    },
+    {
+     "front": "all we needed was",
+     "back": "كل اللي كنا محتاجينه"
+    },
+    {
+     "front": "it is in midfield that",
+     "back": "في الوسط إن"
+    },
+    {
+     "front": "what matters is",
+     "back": "المهم هو"
+    }
+   ],
+   "prev": [
+    "U5-7-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أشكال: What we lacked was · It was X that · All we needed was.",
+   "bullets": [
+    "اللي ناقصنا · هو اللي · كل اللي محتاجينه"
+   ],
+   "examples": [
+    {
+     "e": "What we need is rest.",
+     "a": "اللي محتاجينه راحة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "It was the second half that decided it.",
+    "a": "الشوط التاني هو اللي حسمها."
+   }
+  ]
+ },
+ "U5-7-L04": {
+  "id": "U5-7-L04",
+  "titleEn": "B2 grammar: concession",
+  "goal": "تعترف بنقطة صح للخصم أو للفريق وفي نفس الجملة تقول عكسها.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: Although / Even though + جملة كاملة، أو Despite / In spite of + اسم أو فعل + ing.",
+   "المثال: Although we pressed well, we lost the second ball. وDespite the pressure, we lost the second ball.",
+   "whereas وwhile بيقارنوا بين حاجتين: We pressed high, whereas they sat deep.",
+   "الغلط الشائع: «Despite we pressed» غلط، لأن despite بياخد اسم أو ing ومش جملة كاملة.",
+   "في التحليل: الجملة دي بتخليك منصف، لأنك بتعترف بنقطة الخصم قبل ما تقول رأيك."
+  ],
+  "words": [
+   {
+    "en": "although",
+    "ar": "رغم إن",
+    "pron": "أولذو",
+    "pos": "أداة ربط",
+    "ipa": "",
+    "ex": {
+     "e": "Although we pressed well, we lost the second ball.",
+     "a": "رغم إننا ضغطنا كويس، خسرنا الكورة التانية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "even though",
+    "ar": "رغم إن (أقوى)",
+    "pron": "إيڤِن ذو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Even though we scored early, we sat deep.",
+     "a": "رغم إننا سجلنا بدري، قعدنا ورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "despite",
+    "ar": "رغم",
+    "pron": "دِسپايت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Despite the pressure, we lost the ball.",
+     "a": "رغم الضغط، خسرنا الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in spite of",
+    "ar": "رغم",
+    "pron": "إن سپايت أوف",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "In spite of the result, the performance was good.",
+     "a": "رغم النتيجة، الأداء كان كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "whereas",
+    "ar": "بينما (مقارنة)",
+    "pron": "ويرآز",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We pressed high, whereas they sat deep.",
+     "a": "إحنا ضغطنا عالي، بينما هما قعدوا ورا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "while",
+    "ar": "بينما",
+    "pron": "وايل",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "While we had more possession, they had more shots.",
+     "a": "بينما كنا أحسن في الحيازة، هما كانوا أحسن في التسديد"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Although I was tired, I finished the report.",
+     "a": "رغم إني كنت تعبان، خلصت التقرير."
+    },
+    {
+     "e": "Despite the rain, we trained.",
+     "a": "رغم المطر، اتدربنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Although we pressed well, we lost the second ball.",
+     "a": "رغم إننا ضغطنا كويس، خسرنا الكورة التانية."
+    },
+    {
+     "e": "Even though we scored early, we sat too deep.",
+     "a": "رغم إننا سجلنا بدري، قعدنا ورا أوي."
+    },
+    {
+     "e": "Despite the pressure, our first pass went backwards.",
+     "a": "رغم الضغط، أول باص كان لورا."
+    },
+    {
+     "e": "In spite of the result, the performance was good.",
+     "a": "رغم النتيجة، الأداء كان كويس."
+    },
+    {
+     "e": "We pressed high in the first half, whereas they sat deep.",
+     "a": "ضغطنا عالي في الشوط الأول، بينما هما قعدوا ورا."
+    },
+    {
+     "e": "While we had more possession, they had more shots on target.",
+     "a": "بينما كنا أحسن في الحيازة، هما كانوا أحسن في التسديد على المرمى."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) تحلل بانصاف بأدوات الاعتراف",
+    "model": "Although we pressed well in the first half, we lost the second ball nine times. Even though we scored early, we sat too deep after the break. Despite the pressure, our first pass went backwards eleven times. In spite of the result, the performance was better than last week. We pressed high, whereas they sat deep and waited for the switch. While we had more possession, they had more shots on target."
+   },
+   {
+    "type": "say",
+    "prompt": "اعرض التحليل بانصاف",
+    "model": "Although we pressed well, we lost the second ball. Despite the result, the performance was better. While we had more possession, they had more shots."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «although»؟",
+    "options": [
+     "رغم إن (أقوى)",
+     "رغم إن",
+     "رغم",
+     "رغم"
+    ],
+    "answer": 1,
+    "why": "although = رغم إن"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «رغم إن (أقوى)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "although",
+     "despite",
+     "even though",
+     "in spite of"
+    ],
+    "answer": 2,
+    "why": "رغم إن (أقوى) = even though"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "we",
+     "well,",
+     "lost",
+     "second",
+     "Although",
+     "pressed",
+     "we",
+     "the",
+     "ball."
+    ],
+    "answer": "Although we pressed well, we lost the second ball.",
+    "ar": "رغم إننا ضغطنا كويس، خسرنا الكورة التانية."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Despite the rain, we trained.» — إيه معناها؟",
+    "options": [
+     "رغم إننا سجلنا بدري، قعدنا ورا أوي.",
+     "رغم الضغط، أول باص كان لورا.",
+     "رغم النتيجة، الأداء كان كويس.",
+     "رغم المطر، اتدربنا."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: رغم المطر، اتدربنا."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «رغم» — أنهي جملة تقولها؟",
+    "options": [
+     "Despite the pressure, we lost the ball.",
+     "Although we pressed well, we lost the second ball.",
+     "Even though we scored early, we sat deep.",
+     "In spite of the result, the performance was good."
+    ],
+    "answer": 0,
+    "why": "رغم = despite · Despite the pressure, we lost the ball."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "Despite of the pressure, we lost the ball.",
+     "Despite the pressure, we lost the ball.",
+     "Despite we pressed, we lost the ball."
+    ],
+    "answer": 1,
+    "why": "despite + اسم، ومفيش of بعدها."
+   },
+   {
+    "q": "الفرق بين although وwhereas؟",
+    "options": [
+     "زي بعض",
+     "whereas للزمن",
+     "although اعتراف، whereas مقارنة"
+    ],
+    "answer": 2,
+    "why": "although اعتراف بنقطة، whereas مقارنة بين حاجتين."
+   },
+   {
+    "q": "Even though أقوى ولا أضعف من although؟",
+    "options": [
+     "أقوى",
+     "أضعف",
+     "زيها بالظبط"
+    ],
+    "answer": 0,
+    "why": "even though بتأكد المفارقة أكثر."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "although",
+     "back": "رغم إن"
+    },
+    {
+     "front": "even though",
+     "back": "رغم إن (أقوى)"
+    },
+    {
+     "front": "despite",
+     "back": "رغم"
+    },
+    {
+     "front": "in spite of",
+     "back": "رغم"
+    },
+    {
+     "front": "whereas",
+     "back": "بينما (مقارنة)"
+    },
+    {
+     "front": "while",
+     "back": "بينما"
+    }
+   ],
+   "prev": [
+    "U5-7-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أدوات: although + جملة · despite + اسم · whereas للمقارنة.",
+   "bullets": [
+    "رغم إن · رغم · بينما"
+   ],
+   "examples": [
+    {
+     "e": "Although we lost, we improved.",
+     "a": "رغم إننا خسرنا، اتحسنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Despite the rain, the session went ahead.",
+    "a": "رغم المطر، الحصة اتعملت."
    }
   ]
  }

@@ -705,7 +705,7 @@ window.EXITTESTS = [
     "hint": "مصطلحات التدريب والملعب.",
     "items": [
      {
-      "q": "«organisation» معناها إيه؟",
+      "q": "«organization» معناها إيه؟",
       "options": [
        "البند الجاي",
        "أخصائي علاج طبيعي",
@@ -713,7 +713,7 @@ window.EXITTESTS = [
        "تنظيم"
       ],
       "answer": 3,
-      "why": "organisation = تنظيم"
+      "why": "organization = تنظيم"
      },
      {
       "q": "«prevent» معناها إيه؟",
@@ -747,6 +747,17 @@ window.EXITTESTS = [
       ],
       "answer": 2,
       "why": "Close Him Down = اقترب منه"
+     },
+     {
+      "q": "«organisation» معناها إيه؟",
+      "options": [
+       "البند الجاي",
+       "أخصائي علاج طبيعي",
+       "مبدأ",
+       "تنظيم"
+      ],
+      "answer": 3,
+      "why": "organisation = تنظيم"
      }
     ]
    }
@@ -1021,55 +1032,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "We cover behind the press.",
+      "audio": "The host asked about pressing.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اتصاب في التدريب",
-       "هتابع مع العلاج الطبيعي",
-       "قسم الكلام",
-       "بنغطي ورا الضغط"
+       "تعبان طول الأسبوع",
+       "أنا هكتب المحضر",
+       "اطلعوا!",
+       "المقدم سأل عن الضغط"
       ],
       "answer": 3,
-      "why": "We cover behind the press. = بنغطي ورا الضغط"
+      "why": "The host asked about pressing. = المقدم سأل عن الضغط"
      },
      {
       "type": "listen",
-      "audio": "He was injured in training.",
+      "audio": "He has been tired all week.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "اتصاب في التدريب",
-       "بنغطي ورا الضغط",
-       "هتابع مع العلاج الطبيعي",
-       "قسم الكلام"
+       "تعبان طول الأسبوع",
+       "المقدم سأل عن الضغط",
+       "أنا هكتب المحضر",
+       "اطلعوا!"
       ],
       "answer": 0,
-      "why": "He was injured in training. = اتصاب في التدريب"
+      "why": "He has been tired all week. = تعبان طول الأسبوع"
      },
      {
       "type": "listen",
-      "audio": "I will follow up with the physio.",
+      "audio": "I will take the minutes.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنغطي ورا الضغط",
-       "هتابع مع العلاج الطبيعي",
-       "اتصاب في التدريب",
-       "قسم الكلام"
+       "المقدم سأل عن الضغط",
+       "أنا هكتب المحضر",
+       "تعبان طول الأسبوع",
+       "اطلعوا!"
       ],
       "answer": 1,
-      "why": "I will follow up with the physio. = هتابع مع العلاج الطبيعي"
+      "why": "I will take the minutes. = أنا هكتب المحضر"
      },
      {
       "type": "listen",
-      "audio": "Speaking section.",
+      "audio": "Step up!",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "بنغطي ورا الضغط",
-       "اتصاب في التدريب",
-       "قسم الكلام",
-       "هتابع مع العلاج الطبيعي"
+       "المقدم سأل عن الضغط",
+       "تعبان طول الأسبوع",
+       "اطلعوا!",
+       "أنا هكتب المحضر"
       ],
       "answer": 2,
-      "why": "Speaking section. = قسم الكلام"
+      "why": "Step up! = اطلعوا!"
      }
     ]
    },
@@ -1078,6 +1089,16 @@ window.EXITTESTS = [
     "ar": "الكلام",
     "hint": "قول إجابتك بصوت عالي وبعدين علّم على اللي قدرت عليه. التقييم النهائي للنطق محتاج مدرس.",
     "items": [
+     {
+      "prompt": "لخص المقال في 30 ثانية",
+      "model": "According to the article, pressing is about running together. A compact block of eight can win the ball in six seconds.",
+      "checklist": [
+       "قدرت أبدأ الجملة من غير وقفة طويلة",
+       "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
+       "الجملة مفهومة لمستمع مش مصري",
+       "استخدمت مصطلح كروي واحد على الأقل"
+      ]
+     },
      {
       "prompt": "اشرح الأسبوع في دقيقة",
       "model": "Monday is high load and Friday is low intensity. The average RPE is seven. We monitor recovery every day.",
@@ -1094,8 +1115,41 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "We taper before the match. The federation regulation. Therefore, we changed the shape. A third man run breaks the line.",
+    "passage": "I gave two weeks' notice. I want to improve accuracy. Prepare the agenda. Summarize the decisions.",
     "items": [
+     {
+      "q": "في الفقرة: «I gave two weeks' notice.» — معناها إيه؟",
+      "options": [
+       "اختبار قصير",
+       "أديت إشعار بأسبوعين",
+       "خلاصة القول، بنغير الشكل",
+       "شوف تاريخ الانتهاء"
+      ],
+      "answer": 1,
+      "why": "I gave two weeks' notice. = أديت إشعار بأسبوعين"
+     },
+     {
+      "q": "في الفقرة: «I want to improve accuracy.» — معناها إيه؟",
+      "options": [
+       "أعتقد خلصنا",
+       "قيّم الحصة من 1 لـ10",
+       "عايز أحسن الدقة",
+       "السبت يوم الماتش"
+      ],
+      "answer": 2,
+      "why": "I want to improve accuracy. = عايز أحسن الدقة"
+     },
+     {
+      "q": "في الفقرة: «Prepare the agenda.» — معناها إيه؟",
+      "options": [
+       "اتجنبوا الفاولات قريب من المنطقة",
+       "الموعد النهائي الجمعة",
+       "شد في العضلة الأمامية",
+       "جهز الأجندة"
+      ],
+      "answer": 3,
+      "why": "Prepare the agenda. = جهز الأجندة"
+     },
      {
       "q": "في الفقرة: «We taper before the match.» — معناها إيه؟",
       "options": [
@@ -1136,6 +1190,18 @@ window.EXITTESTS = [
     "ar": "الكتابة",
     "hint": "اكتب إجابتك — التقييم بخمسة معايير مش مطابقة حرفية.",
     "items": [
+     {
+      "prompt": "اكتب إيميل مهني 6 سطور",
+      "model": "Subject: Friendly match on Friday. Dear Mr Smith, I am writing to confirm the friendly match on Friday at five. Could you please confirm the number of players? The session plan is attached. Thank you. Best regards, Mohamed Ali.",
+      "words": [
+       "analysis",
+       "section",
+       "strength",
+       "our plan",
+       "avoid",
+       "focus on"
+      ]
+     },
      {
       "prompt": "اكتب 4 جمل بأرقام ونسب",
       "model": "The load increased by ten percent. The average RPE is seven. They run twice as much as us. Our sprint distance is slightly higher.",
@@ -1251,6 +1317,53 @@ window.EXITTESTS = [
       "why": "finding = نتيجة/استنتاج"
      }
     ]
+   },
+   {
+    "id": "grammar",
+    "ar": "قواعد B2",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
+     {
+      "q": "الجزء اللي بعد if في الشرطية التالتة بياخد إيه؟",
+      "options": [
+       "would have + التصريف التالت",
+       "have + التصريف التالت",
+       "had + التصريف التالت"
+      ],
+      "answer": 2,
+      "why": "if + had + p.p. والجزء التاني would have + p.p."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "The goal was rule out for offside.",
+       "The goal did ruled out for offside.",
+       "The goal was ruled out for offside."
+      ],
+      "answer": 2,
+      "why": "was + التصريف التالت."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "He told that we hold the line.",
+       "He said us to hold the line.",
+       "He told us to hold the line."
+      ],
+      "answer": 2,
+      "why": "tell + شخص + to."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "Ali, that joined in 2023, starts on the left.",
+       "Ali who joined in 2023, starts on the left.",
+       "Ali, who joined in 2023, starts on the left."
+      ],
+      "answer": 2,
+      "why": "who بعد فاصلة، وممنوع that."
+     }
+    ]
    }
   ]
  },
@@ -1271,55 +1384,55 @@ window.EXITTESTS = [
     "items": [
      {
       "type": "listen",
-      "audio": "Children must be under supervision.",
+      "audio": "I plan three sessions.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "بخطط تلات حصص",
+       "في موعد أقصاه سبع أيام قبل",
+       "اشتراك سنوي",
+       "مكانش عندنا فكرة إن الخط مكسور"
       ],
       "answer": 0,
-      "why": "Children must be under supervision. = الأطفال لازم يكونوا تحت إشراف"
+      "why": "I plan three sessions. = بخطط تلات حصص"
      },
      {
       "type": "listen",
-      "audio": "A cover letter.",
+      "audio": "No later than seven days before.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "بخطط تلات حصص",
+       "في موعد أقصاه سبع أيام قبل",
+       "اشتراك سنوي",
+       "مكانش عندنا فكرة إن الخط مكسور"
       ],
       "answer": 1,
-      "why": "A cover letter. = خطاب تقديم"
+      "why": "No later than seven days before. = في موعد أقصاه سبع أيام قبل"
      },
      {
       "type": "listen",
-      "audio": "A short test.",
+      "audio": "An annual subscription.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "بخطط تلات حصص",
+       "في موعد أقصاه سبع أيام قبل",
+       "اشتراك سنوي",
+       "مكانش عندنا فكرة إن الخط مكسور"
       ],
       "answer": 2,
-      "why": "A short test. = اختبار قصير"
+      "why": "An annual subscription. = اشتراك سنوي"
      },
      {
       "type": "listen",
-      "audio": "We concede from corners.",
+      "audio": "Little did we know the line was broken.",
       "q": "اسمع الجملة واختار معناها",
       "options": [
-       "الأطفال لازم يكونوا تحت إشراف",
-       "خطاب تقديم",
-       "اختبار قصير",
-       "بنسجل علينا من الركنيات"
+       "بخطط تلات حصص",
+       "في موعد أقصاه سبع أيام قبل",
+       "اشتراك سنوي",
+       "مكانش عندنا فكرة إن الخط مكسور"
       ],
       "answer": 3,
-      "why": "We concede from corners. = بنسجل علينا من الركنيات"
+      "why": "Little did we know the line was broken. = مكانش عندنا فكرة إن الخط مكسور"
      }
     ]
    },
@@ -1328,6 +1441,16 @@ window.EXITTESTS = [
     "ar": "الكلام",
     "hint": "قول إجابتك بصوت عالي وبعدين علّم على اللي قدرت عليه. التقييم النهائي للنطق محتاج مدرس.",
     "items": [
+     {
+      "prompt": "قول الجمل بصوت عالي",
+      "model": "He said the session had been cancelled. The player who scored was substituted.",
+      "checklist": [
+       "قدرت أبدأ الجملة من غير وقفة طويلة",
+       "استخدمت ٣ كلمات على الأقل من كلمات المرحلة",
+       "الجملة مفهومة لمستمع مش مصري",
+       "استخدمت مصطلح كروي واحد على الأقل"
+      ]
+     },
      {
       "prompt": "اشرح الخطة للاعب",
       "model": "Currently you play as a winger. Your target is five goals in three months. You will work on your left foot, and we will measure it every month.",
@@ -1344,8 +1467,41 @@ window.EXITTESTS = [
     "id": "reading",
     "ar": "القراءة",
     "hint": "اقرا الفقرة الأول، بعدين جاوب.",
-    "passage": "Key metrics are highlighted. I enclose the documents. The context was a cup match. I have a biometrics appointment.",
+    "passage": "Observe three clips. The outcome was a chance. I will support you. Clear progress.",
     "items": [
+     {
+      "q": "في الفقرة: «Observe three clips.» — معناها إيه؟",
+      "options": [
+       "قدمت على تصريح عمل",
+       "أكد بالإيميل لو سمحت",
+       "لاحظ تلات مقاطع",
+       "هنضيف حصتين"
+      ],
+      "answer": 2,
+      "why": "Observe three clips. = لاحظ تلات مقاطع"
+     },
+     {
+      "q": "في الفقرة: «The outcome was a chance.» — معناها إيه؟",
+      "options": [
+       "في الحيازة كنا صابرين",
+       "كمّل، أنت قريب",
+       "هيشتغل على رجله الشمال",
+       "النتيجة كانت فرصة"
+      ],
+      "answer": 3,
+      "why": "The outcome was a chance. = النتيجة كانت فرصة"
+     },
+     {
+      "q": "في الفقرة: «I will support you.» — معناها إيه؟",
+      "options": [
+       "هساندك.",
+       "اتمرن كل يوم",
+       "بعد كده بيطلع",
+       "مبدأ تدريبي"
+      ],
+      "answer": 0,
+      "why": "I will support you. = هساندك."
+     },
      {
       "q": "في الفقرة: «Key metrics are highlighted.» — معناها إيه؟",
       "options": [
@@ -1386,6 +1542,20 @@ window.EXITTESTS = [
     "ar": "الكتابة",
     "hint": "اكتب إجابتك — التقييم بخمسة معايير مش مطابقة حرفية.",
     "items": [
+     {
+      "prompt": "اكتب تحليل مباراة 400 كلمة (6 فقرات)",
+      "model": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines.",
+      "words": [
+       "I believe in you",
+       "keep going",
+       "well done",
+       "you are improving",
+       "specific praise",
+       "confidence",
+       "encourage",
+       "body language"
+      ]
+     },
      {
       "prompt": "اكتب 4 جمل انضباط",
       "model": "This is your warning. If it continues, you will sit out. Every action has a consequence. I will talk to you after the session.",
@@ -1500,6 +1670,53 @@ window.EXITTESTS = [
       ],
       "answer": 1,
       "why": "small letter = حرف صغير"
+     }
+    ]
+   },
+   {
+    "id": "grammar",
+    "ar": "قواعد B2",
+    "hint": "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.",
+    "items": [
+     {
+      "q": "«كان لازم نقفل» بالإنجليزي إزاي؟",
+      "options": [
+       "We should had closed.",
+       "We should have closed.",
+       "We should close."
+      ],
+      "answer": 1,
+      "why": "should + have + التصريف التالت."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "Not once did we pressed together.",
+       "Not once did we press together.",
+       "Not once we did press together."
+      ],
+      "answer": 1,
+      "why": "بعد أداة النفي: فعل مساعد + فاعل + فعل أساسي في المصدر."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "What we lacked was lacking a forward pass.",
+       "What we lacked was a forward pass.",
+       "What we lacked it was a forward pass."
+      ],
+      "answer": 1,
+      "why": "What + جملة + was + التركيز، من غير it."
+     },
+     {
+      "q": "أنهي جملة صح؟",
+      "options": [
+       "Despite of the pressure, we lost the ball.",
+       "Despite the pressure, we lost the ball.",
+       "Despite we pressed, we lost the ball."
+      ],
+      "answer": 1,
+      "why": "despite + اسم، ومفيش of بعدها."
      }
     ]
    }

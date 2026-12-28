@@ -1,10 +1,10 @@
-/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */
+/* خريطة المنهج — مولّدة من prerequisites.csv (328 درسًا) */
 window.CURRICULUM = {
  "version": "1.0",
  "built": "2026-12-28",
  "appName": "MIDMAR FOOTBALL COACH ENGLISH",
  "appNameAr": "إنجليزي المدرب",
- "source": "خريطة معتمدة: 320 درسًا في 32 وحدة و6 مراحل (prerequisites.csv)",
+ "source": "خريطة معتمدة: 328 درسًا في 34 وحدة و6 مراحل (prerequisites.csv)",
  "stages": [
   {
    "id": "S0",
@@ -51,20 +51,20 @@ window.CURRICULUM = {
    "cefr": "B1",
    "ar": "الاحتراف الجزئي: التقارير والاجتماعات والتخصص",
    "title": "الاحتراف الجزئي: التقارير والاجتماعات والتخصص",
-   "lessons": 60,
+   "lessons": 64,
    "hours": 110,
    "exitTest": "اختبار B1: استماع 30 + قراءة 25 + محادثة 8 دقائق + كتابة 180 كلمة",
-   "goal": "60 درسًا · 110 ساعة تقديرية"
+   "goal": "64 درسًا · 110 ساعة تقديرية"
   },
   {
    "id": "S5",
    "cefr": "B2",
    "ar": "الاحتراف: قيادة وتقييم وتحليل وأكاديميات",
    "title": "الاحتراف: قيادة وتقييم وتحليل وأكاديميات",
-   "lessons": 60,
+   "lessons": 64,
    "hours": 120,
    "exitTest": "اختبار B2: استماع 35 + قراءة 30 + محادثة 10 دقائق + كتابة 250 كلمة + مقابلة توظيف",
-   "goal": "60 درسًا · 120 ساعة تقديرية"
+   "goal": "64 درسًا · 120 ساعة تقديرية"
   }
  ],
  "units": [
@@ -537,6 +537,18 @@ window.CURRICULUM = {
    "n": 26
   },
   {
+   "id": "U4-7",
+   "stage": "S4",
+   "title_ar": "قواعد B2 داخل التقارير",
+   "lessons": [
+    "U4-7-L01",
+    "U4-7-L02",
+    "U4-7-L03",
+    "U4-7-L04"
+   ],
+   "n": 27
+  },
+  {
    "id": "U5-1",
    "stage": "S5",
    "title_ar": "علم النفس والقيادة والتواصل",
@@ -552,7 +564,7 @@ window.CURRICULUM = {
     "U5-1-L09",
     "U5-1-L10"
    ],
-   "n": 27
+   "n": 28
   },
   {
    "id": "U5-2",
@@ -570,7 +582,7 @@ window.CURRICULUM = {
     "U5-2-L09",
     "U5-2-L10"
    ],
-   "n": 28
+   "n": 29
   },
   {
    "id": "U5-3",
@@ -588,7 +600,7 @@ window.CURRICULUM = {
     "U5-3-L09",
     "U5-3-L10"
    ],
-   "n": 29
+   "n": 30
   },
   {
    "id": "U5-4",
@@ -606,7 +618,7 @@ window.CURRICULUM = {
     "U5-4-L09",
     "U5-4-L10"
    ],
-   "n": 30
+   "n": 31
   },
   {
    "id": "U5-5",
@@ -624,7 +636,7 @@ window.CURRICULUM = {
     "U5-5-L09",
     "U5-5-L10"
    ],
-   "n": 31
+   "n": 32
   },
   {
    "id": "U5-6",
@@ -642,7 +654,19 @@ window.CURRICULUM = {
     "U5-6-L09",
     "U5-6-L10"
    ],
-   "n": 32
+   "n": 33
+  },
+  {
+   "id": "U5-7",
+   "stage": "S5",
+   "title_ar": "قواعد B2 للتحليل والعرض",
+   "lessons": [
+    "U5-7-L01",
+    "U5-7-L02",
+    "U5-7-L03",
+    "U5-7-L04"
+   ],
+   "n": 34
   }
  ],
  "lessonsMeta": {
@@ -5096,6 +5120,72 @@ window.CURRICULUM = {
    ],
    "mastery_check": "اختبار مرحلة بأربع مهارات"
   },
+  "U4-7-L01": {
+   "stage": "S4",
+   "cefr": "B1",
+   "unit": "U4-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: الشرطية التالتة في التقرير",
+   "focus_en": "B2 grammar: third conditional",
+   "new_words": 6,
+   "requires": [
+    "U4-6-L10"
+   ],
+   "unlocks": [
+    "U4-7-L02"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U4-7-L02": {
+   "stage": "S4",
+   "cefr": "B1",
+   "unit": "U4-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: المبني للمجهول في تقرير المباراة",
+   "focus_en": "B2 grammar: past passive in match reports",
+   "new_words": 6,
+   "requires": [
+    "U4-7-L01"
+   ],
+   "unlocks": [
+    "U4-7-L03"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U4-7-L03": {
+   "stage": "S4",
+   "cefr": "B1",
+   "unit": "U4-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: الكلام المنقول لتعليمات المدرب",
+   "focus_en": "B2 grammar: reported speech for coach instructions",
+   "new_words": 6,
+   "requires": [
+    "U4-7-L02"
+   ],
+   "unlocks": [
+    "U4-7-L04"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U4-7-L04": {
+   "stage": "S4",
+   "cefr": "B1",
+   "unit": "U4-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: جمل الوصل غير المحددة في تقرير اللاعب",
+   "focus_en": "B2 grammar: non-defining relative clauses",
+   "new_words": 6,
+   "requires": [
+    "U4-7-L03"
+   ],
+   "unlocks": [],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
   "U5-1-L01": {
    "stage": "S5",
    "cefr": "B2",
@@ -6119,6 +6209,74 @@ window.CURRICULUM = {
    "requires": [
     "U5-6-L09"
    ],
+   "unlocks": [
+    "U5-7-L01"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U5-7-L01": {
+   "stage": "S5",
+   "cefr": "B2",
+   "unit": "U5-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: perfect modals في التحليل",
+   "focus_en": "B2 grammar: perfect modals in analysis",
+   "new_words": 6,
+   "requires": [
+    "U5-6-L10"
+   ],
+   "unlocks": [
+    "U5-7-L02"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U5-7-L02": {
+   "stage": "S5",
+   "cefr": "B2",
+   "unit": "U5-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: القلب بعد النفي في العرض",
+   "focus_en": "B2 grammar: inversion after negative adverbials",
+   "new_words": 6,
+   "requires": [
+    "U5-7-L01"
+   ],
+   "unlocks": [
+    "U5-7-L03"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U5-7-L03": {
+   "stage": "S5",
+   "cefr": "B2",
+   "unit": "U5-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: جمل التركيز (cleft) في الاجتماع",
+   "focus_en": "B2 grammar: cleft sentences for emphasis",
+   "new_words": 6,
+   "requires": [
+    "U5-7-L02"
+   ],
+   "unlocks": [
+    "U5-7-L04"
+   ],
+   "mastery_check": "٣ مهام أداء + استرجاع"
+  },
+  "U5-7-L04": {
+   "stage": "S5",
+   "cefr": "B2",
+   "unit": "U5-7",
+   "domain": "D03",
+   "domain_ar": "الاستماع والتحدث والقراءة والكتابة",
+   "title_ar": "قواعد B2: الاعتراف والمقارنة (concession)",
+   "focus_en": "B2 grammar: concession",
+   "new_words": 6,
+   "requires": [
+    "U5-7-L03"
+   ],
    "unlocks": [],
    "mastery_check": "٣ مهام أداء + استرجاع"
   }
@@ -6384,6 +6542,10 @@ window.CURRICULUM = {
   "U4-6-L08",
   "U4-6-L09",
   "U4-6-L10",
+  "U4-7-L01",
+  "U4-7-L02",
+  "U4-7-L03",
+  "U4-7-L04",
   "U5-1-L01",
   "U5-1-L02",
   "U5-1-L03",
@@ -6443,7 +6605,11 @@ window.CURRICULUM = {
   "U5-6-L07",
   "U5-6-L08",
   "U5-6-L09",
-  "U5-6-L10"
+  "U5-6-L10",
+  "U5-7-L01",
+  "U5-7-L02",
+  "U5-7-L03",
+  "U5-7-L04"
  ],
  "domains": {
   "D01": "الحروف والأصوات والنطق",

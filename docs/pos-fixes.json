@@ -1,5 +1,5 @@
 {
- "total": 223,
+ "total": 224,
  "entries": [
   {
    "lesson": "U2-1-L02",
@@ -1561,6 +1561,13 @@
    "en": "attach",
    "before": "اسم",
    "after": "فعل"
+  },
+  {
+   "lesson": "U5-7-L04",
+   "wordIndex": 0,
+   "en": "although",
+   "before": "تعبير",
+   "after": "أداة ربط"
   }
  ]
 }

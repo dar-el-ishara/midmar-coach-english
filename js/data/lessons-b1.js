@@ -1,4 +1,4 @@
-/* دروس b1 — 60 درسًا مكتوبًا */
+/* دروس b1 — 64 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -16913,6 +16913,1188 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I want to improve accuracy.",
     "a": "عايز أحسن الدقة."
+   }
+  ]
+ },
+ "U4-7-L01": {
+  "id": "U4-7-L01",
+  "titleEn": "B2 grammar: third conditional",
+  "goal": "تستخدم الشرطية التالتة تشرح قرار غلط في مباراة خلصت.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: If + had + التصريف التالت, would have + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
+   "المعنى: مباراة خلصت وخلاص، فالجملة بتقول اللي كان يحصل لو القرار كان مختلف. مفيش تغيير للمستقبل هنا.",
+   "الفرق عن الشرطية التانية: التانية خيال في الحاضر (If we pressed higher, we would win more balls)، والتالتة ماضي مستحيل يتغير.",
+   "الغلط الشائع: «If we would have pressed» غلط. الجزء اللي بعد if بياخد had بس، وwould have بتيجي في الجزء التاني.",
+   "في التقرير: جملة شرطية واحدة بأرقام أقوى من خمس جمل وصف، لأنها تربط القرار بالنتيجة."
+  ],
+  "words": [
+   {
+    "en": "if we had pressed",
+    "ar": "لو كنا ضغطنا",
+    "pron": "إف وي هاد پرِست",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "If we had pressed higher, we would have won the ball.",
+     "a": "لو كنا ضغطنا أعلى كنا كسبنا الكورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we would have scored",
+    "ar": "كنا سجلنا",
+    "pron": "وي وود هاف سكوردت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We would have scored from that cross.",
+     "a": "كنا سجلنا من العرضية دي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we would not have conceded",
+    "ar": "كنا ما استقبلناش",
+    "pron": "وي وود نوت هاف كونسيدِد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "We would not have conceded from the switch.",
+     "a": "كنا ما استقبلناش من التحويل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "if he had held the line",
+    "ar": "لو كان حافظ على الخط",
+    "pron": "إف هي هاد هيلد ذَ لاين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "If he had held the line, the runner would have been offside.",
+     "a": "لو كان حافظ على الخط كان اللاعب في وضع تسلل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in hindsight",
+    "ar": "بالنظر للي حصل",
+    "pron": "إن هايندسايت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "In hindsight, the line was too high.",
+     "a": "بالنظر للي حصل، الخط كان عالي أوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "the turning point",
+    "ar": "نقطة التحول",
+    "pron": "ذَ تِرنِينج پوينت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The turning point was the substitution.",
+     "a": "نقطة التحول كانت التبديل"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "If I had left earlier, I would have caught the train.",
+     "a": "لو كنت خرجت بدري كنت لحقت القطر."
+    },
+    {
+     "e": "In hindsight, I should have checked the time.",
+     "a": "بالنظر للي حصل، كان لازم أتأكد من الوقت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "If we had closed the far side, we would not have conceded.",
+     "a": "لو كنا قفلنا الجهة البعيدة كنا ما استقبلناش."
+    },
+    {
+     "e": "If he had held the line, the runner would have been offside.",
+     "a": "لو كان حافظ على الخط كان اللاعب بقى في تسلل."
+    },
+    {
+     "e": "If the midfielder had dropped five meters, the space would have closed.",
+     "a": "لو الوسطي نزل خمس متر كان الفراغ اتقفل."
+    },
+    {
+     "e": "We would have scored if the cross had been earlier.",
+     "a": "كنا سجلنا لو العرضية كانت بدري."
+    },
+    {
+     "e": "If I had made the change at half-time, we would have kept the shape.",
+     "a": "لو عملت التبديل في نص الوقت كنا حافظنا على الشكل."
+    },
+    {
+     "e": "In hindsight, we should have trained the far-side switch twice.",
+     "a": "بالنظر للي حصل، كان لازم نتدرب على التحويل للجهة البعيدة مرتين."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) عن مباراة خلصت: ٣ جمل شرطية تالتة بأرقام",
+    "model": "If we had pressed together after the break, we would have kept the ball higher. If the left-back had arrived two seconds earlier, they would not have crossed from the far side. If we had scored the penalty, the game would have been different. In hindsight, the turning point was the substitution in the fifty-fifth minute, when we lost the player in front of the back four."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح القرار الغلط في ٣٠ ثانية",
+    "model": "If we had closed the far side, we would not have conceded. In hindsight, the turning point was the substitution."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «if we had pressed»؟",
+    "options": [
+     "كنا سجلنا",
+     "لو كنا ضغطنا",
+     "كنا ما استقبلناش",
+     "لو كان حافظ على الخط"
+    ],
+    "answer": 1,
+    "why": "if we had pressed = لو كنا ضغطنا"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كنا سجلنا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "if we had pressed",
+     "we would not have conceded",
+     "we would have scored",
+     "if he had held the line"
+    ],
+    "answer": 2,
+    "why": "كنا سجلنا = we would have scored"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "have",
+     "checked",
+     "the",
+     "time.",
+     "In",
+     "hindsight,",
+     "I",
+     "should"
+    ],
+    "answer": "In hindsight, I should have checked the time.",
+    "ar": "بالنظر للي حصل، كان لازم أتأكد من الوقت."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «If we had pressed, we would have scored.» — إيه معناها؟",
+    "options": [
+     "لو كنا قفلنا الجهة البعيدة كنا ما استقبلناش.",
+     "لو كان حافظ على الخط كان اللاعب بقى في تسلل.",
+     "لو الوسطي نزل خمس متر كان الفراغ اتقفل.",
+     "لو كنا ضغطنا كنا سجلنا."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: لو كنا ضغطنا كنا سجلنا."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «كنا ما استقبلناش» — أنهي جملة تقولها؟",
+    "options": [
+     "We would not have conceded from the switch.",
+     "If we had pressed higher, we would have won the ball.",
+     "We would have scored from that cross.",
+     "If he had held the line, the runner would have been offside."
+    ],
+    "answer": 0,
+    "why": "كنا ما استقبلناش = we would not have conceded · We would not have conceded from the switch."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الجزء اللي بعد if في الشرطية التالتة بياخد إيه؟",
+    "options": [
+     "would have + التصريف التالت",
+     "have + التصريف التالت",
+     "had + التصريف التالت"
+    ],
+    "answer": 2,
+    "why": "if + had + p.p. والجزء التاني would have + p.p."
+   },
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "If we had pressed, we would have won the ball.",
+     "If we would have pressed, we would have won the ball.",
+     "If we had pressed, we would won the ball."
+    ],
+    "answer": 0,
+    "why": "would have + التصريف التالت، ومفيش would بعد if."
+   },
+   {
+    "q": "الشرطية التالتة بتتكلم عن إيه؟",
+    "options": [
+     "حاضر متكرر",
+     "ماضي مستحيل يتغير",
+     "مستقبل محتمل"
+    ],
+    "answer": 1,
+    "why": "التالتة ماضي خلص، والتانية خيال في الحاضر."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "if we had pressed",
+     "back": "لو كنا ضغطنا"
+    },
+    {
+     "front": "we would have scored",
+     "back": "كنا سجلنا"
+    },
+    {
+     "front": "we would not have conceded",
+     "back": "كنا ما استقبلناش"
+    },
+    {
+     "front": "if he had held the line",
+     "back": "لو كان حافظ على الخط"
+    },
+    {
+     "front": "in hindsight",
+     "back": "بالنظر للي حصل"
+    },
+    {
+     "front": "the turning point",
+     "back": "نقطة التحول"
+    }
+   ],
+   "prev": [
+    "U4-6-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: if + had, would have, النتيجة.",
+   "bullets": [
+    "لو كنا · كنا · النتيجة"
+   ],
+   "examples": [
+    {
+     "e": "If we had pressed, we would have scored.",
+     "a": "لو كنا ضغطنا كنا سجلنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "If the pass had been earlier, we would have scored.",
+    "a": "لو الباص كان بدري كنا سجلنا."
+   }
+  ]
+ },
+ "U4-7-L02": {
+  "id": "U4-7-L02",
+  "titleEn": "B2 grammar: past passive in match reports",
+  "goal": "تكتب تقرير مباراة بالمبني للمجهول بدل ما تكرر «هم عملوا».",
+  "minutes": 32,
+  "explain": [
+   "الشكل: was/were + التصريف التالت. المثال: The goal was scored from a cut-back.",
+   "ليه بنستخدمه: في التقرير الحدث أهم من اللي عمله. «اتسجل هدف» أهم من «الجناح سجل».",
+   "لو الفاعل مهم، بنجيبه بـ by: The substitution was made by the assistant coach.",
+   "التصريف التالت بييجي من الفعل: score → scored، rule out → ruled out، beat → beaten، hold → held.",
+   "المبني للمجهول في التقرير بيخلي النص هادي ورسمي، وده اللي بيفرق بين تقرير مدرب وتقرير مشجع."
+  ],
+  "words": [
+   {
+    "en": "was scored",
+    "ar": "اتسجل",
+    "pron": "ووز سكورد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The first goal was scored from a cut-back.",
+     "a": "الهدف الأول اتسجل من عرضية مقلوبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "were beaten",
+    "ar": "اتغلبوا",
+    "pron": "وير بييتِن",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "They were beaten in the last ten minutes.",
+     "a": "اتغلبوا في آخر عشر دقايق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "was ruled out",
+    "ar": "اتلغى",
+    "pron": "ووز رولدد آوت",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The goal was ruled out for offside.",
+     "a": "الهدف اتلغى للتسلل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "was awarded",
+    "ar": "اتمنح",
+    "pron": "ووز أووردِد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "A penalty was awarded after the foul.",
+     "a": "اتمنح بنالتي بعد الخطأ"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "was substituted",
+    "ar": "اتبدل",
+    "pron": "ووز سَبستيتيوتِد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He was substituted at half-time.",
+     "a": "اتبدل في نص الوقت"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "had been warned",
+    "ar": "كان اتشنّع قبلها",
+    "pron": "هاد بين وورند",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The bench had been warned twice.",
+     "a": "البدلاء كانوا اتشنّعوا مرتين"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "The session was cancelled.",
+     "a": "الحصة اتلغت."
+    },
+    {
+     "e": "The report was sent this morning.",
+     "a": "التقرير اتبعت الصبح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The first goal was scored from a cut-back.",
+     "a": "الهدف الأول اتسجل من عرضية مقلوبة."
+    },
+    {
+     "e": "The second goal was ruled out for offside.",
+     "a": "الهدف التاني اتلغى للتسلل."
+    },
+    {
+     "e": "A penalty was awarded in the seventy-eighth minute.",
+     "a": "اتمنح بنالتي في الدقيقة ٧٨."
+    },
+    {
+     "e": "Two players were substituted at half-time.",
+     "a": "لاعبين اتبدلوا في نص الوقت."
+    },
+    {
+     "e": "We were beaten by two set pieces.",
+     "a": "اتغلبنا بهدفين من كرات ثابتة."
+    },
+    {
+     "e": "The area had been warned about the switch before the goal.",
+     "a": "المنطقة كانت اتشنّعت على التحويل قبل الهدف."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) من تقرير مباراة بالمبني للمجهول",
+    "model": "The first goal was scored from a cut-back after a far-side switch. The second was ruled out for offside. A penalty was awarded in the seventy-eighth minute and was converted by our captain. Two players were substituted at half-time. The team had been warned about the switch twice before the goal, so the mistake was repeated."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقرير بصوت عالي",
+    "model": "The first goal was scored from a cut-back. A penalty was awarded in the seventy-eighth minute. Two players were substituted at half-time."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «was scored»؟",
+    "options": [
+     "اتغلبوا",
+     "اتسجل",
+     "اتلغى",
+     "اتمنح"
+    ],
+    "answer": 1,
+    "why": "was scored = اتسجل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اتغلبوا» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "was scored",
+     "was ruled out",
+     "were beaten",
+     "was awarded"
+    ],
+    "answer": 2,
+    "why": "اتغلبوا = were beaten"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "from",
+     "The",
+     "a",
+     "first",
+     "cut-back.",
+     "goal",
+     "was",
+     "scored"
+    ],
+    "answer": "The first goal was scored from a cut-back.",
+    "ar": "الهدف الأول اتسجل من عرضية مقلوبة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The session was cancelled.» — إيه معناها؟",
+    "options": [
+     "الهدف التاني اتلغى للتسلل.",
+     "اتمنح بنالتي في الدقيقة ٧٨.",
+     "لاعبين اتبدلوا في نص الوقت.",
+     "الحصة اتلغت."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: الحصة اتلغت."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «اتلغى» — أنهي جملة تقولها؟",
+    "options": [
+     "The goal was ruled out for offside.",
+     "The first goal was scored from a cut-back.",
+     "They were beaten in the last ten minutes.",
+     "A penalty was awarded after the foul."
+    ],
+    "answer": 0,
+    "why": "اتلغى = was ruled out · The goal was ruled out for offside."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "The goal was rule out for offside.",
+     "The goal did ruled out for offside.",
+     "The goal was ruled out for offside."
+    ],
+    "answer": 2,
+    "why": "was + التصريف التالت."
+   },
+   {
+    "q": "المبني للمجهول في التقرير بيفيد إيه؟",
+    "options": [
+     "بيخلي الحدث أهم من الفاعل",
+     "بيخفي الفاعل دايمًا",
+     "بيخلي الجملة سؤال"
+    ],
+    "answer": 0,
+    "why": "الحدث أهم، والفاعل بييجي بـ by لو مهم."
+   },
+   {
+    "q": "إيه التصريف التالت لـ beat؟",
+    "options": [
+     "beat",
+     "beaten",
+     "beated"
+    ],
+    "answer": 1,
+    "why": "beat / beat / beaten."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "was scored",
+     "back": "اتسجل"
+    },
+    {
+     "front": "were beaten",
+     "back": "اتغلبوا"
+    },
+    {
+     "front": "was ruled out",
+     "back": "اتلغى"
+    },
+    {
+     "front": "was awarded",
+     "back": "اتمنح"
+    },
+    {
+     "front": "was substituted",
+     "back": "اتبدل"
+    },
+    {
+     "front": "had been warned",
+     "back": "كان اتشنّع قبلها"
+    }
+   ],
+   "prev": [
+    "U4-7-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: was + فعل تالت + النتيجة.",
+   "bullets": [
+    "اتعمل · إيه · امتى"
+   ],
+   "examples": [
+    {
+     "e": "The goal was scored early.",
+     "a": "الهدف اتسجل بدري."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The meeting was moved to Thursday.",
+    "a": "الاجتماع اتأجل للخميس."
+   }
+  ]
+ },
+ "U4-7-L03": {
+  "id": "U4-7-L03",
+  "titleEn": "B2 grammar: reported speech for coach instructions",
+  "goal": "تنقل تعليمات المدرب للاعبين أو للإدارة من غير ما تغير معناها.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: said + (that) + جملة، أو told + الشخص + to + فعل. المثال: He told us to hold the line.",
+   "الزمن بيرجع خطوة: is → was، will → would، can → could، have → had. المثال: He said the line was too high.",
+   "السؤال بيتحول لـ asked if: He asked if we were ready. مفيش علامة سؤال بعدها.",
+   "الفرق المهم: say مش بياخد شخص (He said that…)، وtell لازم ياخد شخص (He told us to…).",
+   "في الملعب: النقل الصح بيمنع اللاعبين من إنهم يفهموا التعليم بشكل مختلف، وده أهم من الشكل النحوي نفسه."
+  ],
+  "words": [
+   {
+    "en": "he told us to",
+    "ar": "قاللنا نـ",
+    "pron": "هي تولد أس تو",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He told us to hold the line.",
+     "a": "قاللنا نحافظ على الخط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "he said that",
+    "ar": "قال إن",
+    "pron": "هي سِد ذات",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He said that the line was too high.",
+     "a": "قال إن الخط كان عالي أوي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "he asked if",
+    "ar": "سأل إذا",
+    "pron": "هي آسكت إف",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He asked if we were ready.",
+     "a": "سأل إذا كنا جاهزين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "he warned us",
+    "ar": "حذرنا",
+    "pron": "هي وورند أس",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He warned us about the switch.",
+     "a": "حذرنا من التحويل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "he explained that",
+    "ar": "شرح إن",
+    "pron": "هي إكسبليند ذات",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He explained that the press started late.",
+     "a": "شرح إن الضغط بدأ متأخر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "he denied",
+    "ar": "أنكر",
+    "pron": "هي دينايد",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "He denied that the plan had changed.",
+     "a": "أنكر إن الخطة اتغيرت"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "He told me to wait.",
+     "a": "قاللي أستنى."
+    },
+    {
+     "e": "She asked if I was free.",
+     "a": "سألت إذا كنت فاضي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He told us to hold the line and stay compact.",
+     "a": "قاللنا نحافظ على الخط ونفضل متقاربين."
+    },
+    {
+     "e": "He said that the far side was arriving late.",
+     "a": "قال إن الجهة البعيدة بتوصل متأخر."
+    },
+    {
+     "e": "He asked if we were ready for the second half.",
+     "a": "سأل إذا كنا جاهزين للشوط التاني."
+    },
+    {
+     "e": "He warned us that they would switch play early.",
+     "a": "حذرنا إنهم هيعملوا تحويل بدري."
+    },
+    {
+     "e": "He explained that the press started five meters too deep.",
+     "a": "شرح إن الضغط بدأ أعمق بخمس متر."
+    },
+    {
+     "e": "He denied that he had changed the shape.",
+     "a": "أنكر إنه غير الشكل."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) تنقل تعليمات المدرب",
+    "model": "At half-time the coach told us to hold the line and stay compact. He said that the far side was arriving late and he asked if we were ready to press together. He warned us that they would switch play early. He explained that the press had started five meters too deep. He denied that he had changed the shape, and he told the midfield to drop five meters."
+   },
+   {
+    "type": "say",
+    "prompt": "انقل التعليمات للاعبين بصوت عالي",
+    "model": "The coach told us to hold the line. He said the far side was arriving late, and he warned us about the switch."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «he told us to»؟",
+    "options": [
+     "قال إن",
+     "قاللنا نـ",
+     "سأل إذا",
+     "حذرنا"
+    ],
+    "answer": 1,
+    "why": "he told us to = قاللنا نـ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قال إن» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "he told us to",
+     "he asked if",
+     "he said that",
+     "he warned us"
+    ],
+    "answer": 2,
+    "why": "قال إن = he said that"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "was",
+     "that",
+     "arriving",
+     "the",
+     "late.",
+     "far",
+     "He",
+     "side",
+     "said"
+    ],
+    "answer": "He said that the far side was arriving late.",
+    "ar": "قال إن الجهة البعيدة بتوصل متأخر."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He told me to wait.» — إيه معناها؟",
+    "options": [
+     "قاللنا نحافظ على الخط ونفضل متقاربين.",
+     "سأل إذا كنا جاهزين للشوط التاني.",
+     "حذرنا إنهم هيعملوا تحويل بدري.",
+     "قاللي أستنى."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: قاللي أستنى."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «سأل إذا» — أنهي جملة تقولها؟",
+    "options": [
+     "He asked if we were ready.",
+     "He told us to hold the line.",
+     "He said that the line was too high.",
+     "He warned us about the switch."
+    ],
+    "answer": 0,
+    "why": "سأل إذا = he asked if · He asked if we were ready."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "He told that we hold the line.",
+     "He said us to hold the line.",
+     "He told us to hold the line."
+    ],
+    "answer": 2,
+    "why": "tell + شخص + to."
+   },
+   {
+    "q": "«He said the line is too high» تتحول صح إزاي؟",
+    "options": [
+     "He said the line was too high.",
+     "He said the line is being too high.",
+     "He told the line was too high."
+    ],
+    "answer": 0,
+    "why": "is → was في النقل."
+   },
+   {
+    "q": "السؤال المنقول بيبدأ بإيه؟",
+    "options": [
+     "told to",
+     "asked if",
+     "said that"
+    ],
+    "answer": 1,
+    "why": "asked if، وبعدها مفيش علامة سؤال."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "he told us to",
+     "back": "قاللنا نـ"
+    },
+    {
+     "front": "he said that",
+     "back": "قال إن"
+    },
+    {
+     "front": "he asked if",
+     "back": "سأل إذا"
+    },
+    {
+     "front": "he warned us",
+     "back": "حذرنا"
+    },
+    {
+     "front": "he explained that",
+     "back": "شرح إن"
+    },
+    {
+     "front": "he denied",
+     "back": "أنكر"
+    }
+   ],
+   "prev": [
+    "U4-7-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أشكال: told us to · said that · asked if.",
+   "bullets": [
+    "قاللنا نـ · قال إن · سأل إذا"
+   ],
+   "examples": [
+    {
+     "e": "He told us to press.",
+     "a": "قاللنا نضغط."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He said that the session was cancelled.",
+    "a": "قال إن الحصة اتلغت."
+   }
+  ]
+ },
+ "U4-7-L04": {
+  "id": "U4-7-L04",
+  "titleEn": "B2 grammar: non-defining relative clauses",
+  "goal": "تضيف معلومة عن لاعب أو مباراة جوه تقرير من غير ما تقطع الكلام.",
+  "minutes": 32,
+  "explain": [
+   "الشكل: اسم + , + who/which/whose/where + معلومة + , + باقي الجملة. المثال: Ali, who joined in 2023, starts on the left.",
+   "الفاصلة هي الفرق كله: المعلومة الإضافية مش محتاجة لتحديد الاسم، فلو شلتها الجملة تفضل مفهومة.",
+   "who للناس · which للأشياء · whose للملكية · where للمكان · in which للطريقة.",
+   "الغلط الشائع: ممنوع that بعد فاصلة. «Ali, that joined in 2023» غلط.",
+   "في تقرير اللاعب: الجملة دي بتخليك تحط معلومة في سطر واحد بدل ما تعمل سطر جديد ليها."
+  ],
+  "words": [
+   {
+    "en": "Ali, who joined in 2023,",
+    "ar": "علي، اللي انضم 2023،",
+    "pron": "علي هو جويند إن 2023",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "Ali, who joined in 2023, starts on the left.",
+     "a": "علي، اللي انضم 2023، بيلعب شمال"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "the match, which we won,",
+    "ar": "المباراة، اللي كسبناها،",
+    "pron": "ذَ ماتش ويش وي وون",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The match, which we won, was the turning point.",
+     "a": "المباراة، اللي كسبناها، كانت نقطة التحول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "whose contract ends in June",
+    "ar": "اللي عقده بيخلص في يونيو",
+    "pron": "هوز كونتراكت إندز إن جون",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The defender, whose contract ends in June, wants to stay.",
+     "a": "المدافع، اللي عقده بيخلص في يونيو، عايز يكمل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "the academy, where he trained,",
+    "ar": "الأكاديمية، اللي اتدرب فيها،",
+    "pron": "ذي أكاديمي وير هي تريند",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The academy, where he trained, has a new pitch.",
+     "a": "الأكاديمية، اللي اتدرب فيها، بقى فيها ملعب جديد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "in which we pressed high",
+    "ar": "اللي ضغطنا فيه عالي",
+    "pron": "إن ويش وي پرِست هاي",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The half in which we pressed high was the best.",
+     "a": "الشوط اللي ضغطنا فيه عالي كان الأفضل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "all of whom are under sixteen",
+    "ar": "كلهم تحت ١٦",
+    "pron": "أول أوف هوم آر أندر سِكستين",
+    "pos": "تعبير",
+    "ipa": "",
+    "ex": {
+     "e": "The squad, all of whom are under sixteen, trains twice a day.",
+     "a": "الفريق، كلهم تحت ١٦، بيتدرب مرتين في اليوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My brother, who lives in Cairo, is a coach.",
+     "a": "أخويا، اللي ساكن في القاهرة، مدرب."
+    },
+    {
+     "e": "The course, which starts in May, is online.",
+     "a": "الكورس، اللي بيبدأ في مايو، أونلاين."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Ali, who joined in 2023, starts on the left.",
+     "a": "علي، اللي انضم 2023، بيلعب شمال."
+    },
+    {
+     "e": "The second half, in which we pressed high, was our best period.",
+     "a": "الشوط التاني، اللي ضغطنا فيه عالي، كان أفضل فترة."
+    },
+    {
+     "e": "The keeper, whose distribution is excellent, starts every match.",
+     "a": "الحارس، اللي توزيعه ممتاز، بيلعب كل مباراة."
+    },
+    {
+     "e": "The academy, where he trained for three years, has four pitches.",
+     "a": "الأكاديمية، اللي اتدرب فيها تلات سنين، فيها أربع ملاعب."
+    },
+    {
+     "e": "The two wingers, both of whom are left-footed, swap sides.",
+     "a": "الجناحين، الاتنين شمال، بيبدلوا الجهات."
+    },
+    {
+     "e": "The match, which we won in the last minute, changed the table.",
+     "a": "المباراة، اللي كسبناها في آخر دقيقة، غيرت الترتيب."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب ٦ جمل (٦٠ كلمة) في تقرير لاعب بجمل relative غير محددة",
+    "model": "Ali, who joined in 2023, starts on the left side of the back four. His strongest period is the second half, in which he wins most of his duels. The keeper, whose distribution is excellent, covers the space behind him. The academy, where Ali trained for three years, plays on four pitches. The two wingers, both of whom are left-footed, swap sides every fifteen minutes."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ التقرير بصوت عالي",
+    "model": "Ali, who joined in 2023, starts on the left. The second half, in which we pressed high, was our best period."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «Ali, who joined in 2023,»؟",
+    "options": [
+     "المباراة، اللي كسبناها،",
+     "علي، اللي انضم 2023،",
+     "اللي عقده بيخلص في يونيو",
+     "الأكاديمية، اللي اتدرب فيها،"
+    ],
+    "answer": 1,
+    "why": "Ali, who joined in 2023, = علي، اللي انضم 2023،"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «المباراة، اللي كسبناها،» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "Ali, who joined in 2023,",
+     "whose contract ends in June",
+     "the match, which we won,",
+     "the academy, where he trained,"
+    ],
+    "answer": 2,
+    "why": "المباراة، اللي كسبناها، = the match, which we won,"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "2023,",
+     "who",
+     "on",
+     "in",
+     "left.",
+     "Ali,",
+     "starts",
+     "joined",
+     "the"
+    ],
+    "answer": "Ali, who joined in 2023, starts on the left.",
+    "ar": "علي، اللي انضم 2023، بيلعب شمال."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Ali, who is sixteen, plays left.» — إيه معناها؟",
+    "options": [
+     "الشوط التاني، اللي ضغطنا فيه عالي، كان أفضل فترة.",
+     "الحارس، اللي توزيعه ممتاز، بيلعب كل مباراة.",
+     "الأكاديمية، اللي اتدرب فيها تلات سنين، فيها أربع ملاعب.",
+     "علي، اللي عنده ١٦، بيلعب شمال."
+    ],
+    "answer": 3,
+    "why": "الجملة معناها: علي، اللي عنده ١٦، بيلعب شمال."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "إنت في التمرين وعايز تستخدم «اللي عقده بيخلص في يونيو» — أنهي جملة تقولها؟",
+    "options": [
+     "The defender, whose contract ends in June, wants to stay.",
+     "Ali, who joined in 2023, starts on the left.",
+     "The match, which we won, was the turning point.",
+     "The academy, where he trained, has a new pitch."
+    ],
+    "answer": 0,
+    "why": "اللي عقده بيخلص في يونيو = whose contract ends in June · The defender, whose contract ends in June, wants to stay."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "أنهي جملة صح؟",
+    "options": [
+     "Ali, that joined in 2023, starts on the left.",
+     "Ali who joined in 2023, starts on the left.",
+     "Ali, who joined in 2023, starts on the left."
+    ],
+    "answer": 2,
+    "why": "who بعد فاصلة، وممنوع that."
+   },
+   {
+    "q": "الفاصلة معناها إيه؟",
+    "options": [
+     "معلومة إضافية مش محتاجة لتحديد الاسم",
+     "الجملة سؤال",
+     "الاسم نكرة"
+    ],
+    "answer": 0,
+    "why": "لو شلت الجزء بين الفاصلتين الجملة تفضل مفهومة."
+   },
+   {
+    "q": "للملكية بنستخدم إيه؟",
+    "options": [
+     "where",
+     "whose",
+     "which"
+    ],
+    "answer": 1,
+    "why": "whose للملكية."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "Ali, who joined in 2023,",
+     "back": "علي، اللي انضم 2023،"
+    },
+    {
+     "front": "the match, which we won,",
+     "back": "المباراة، اللي كسبناها،"
+    },
+    {
+     "front": "whose contract ends in June",
+     "back": "اللي عقده بيخلص في يونيو"
+    },
+    {
+     "front": "the academy, where he trained,",
+     "back": "الأكاديمية، اللي اتدرب فيها،"
+    },
+    {
+     "front": "in which we pressed high",
+     "back": "اللي ضغطنا فيه عالي"
+    },
+    {
+     "front": "all of whom are under sixteen",
+     "back": "كلهم تحت ١٦"
+    }
+   ],
+   "prev": [
+    "U4-7-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أدوات: who للناس · which للأشياء · whose للملكية.",
+   "bullets": [
+    "فاصلة + who + معلومة + فاصلة"
+   ],
+   "examples": [
+    {
+     "e": "Ali, who is sixteen, plays left.",
+     "a": "علي، اللي عنده ١٦، بيلعب شمال."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "The club, which was founded in 1990, has a new academy.",
+    "a": "النادي، اللي اتأسس 1990، عنده أكاديمية جديدة."
    }
   ]
  }
