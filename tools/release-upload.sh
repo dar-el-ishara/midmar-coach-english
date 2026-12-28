@@ -49,8 +49,12 @@ for f in "$DIR"/*.mp3; do
   code=$(curl -s -o /tmp/up.json -w '%{http_code}' -X POST \
     "https://uploads.github.com/repos/$REPO/releases/$rel_id/assets?name=$name" \
     -H "Authorization: token $TOKEN" -H "Content-Type: audio/mpeg" --data-binary "@$f")
-  if [ "$code" = "201" ]; then up=$((up+1)); else fail=$((fail+1)); echo "FAIL $name ($code): $(head -c 200 /tmp/up.json)" >&2; fi
+  if [ "$code" = "201" ]; then up=$((up+1)); printf '%s\t%s\n' "$name" "$TAG" >> audio/hosting.tsv;
+  else fail=$((fail+1)); echo "FAIL $name ($code): $(head -c 200 /tmp/up.json)" >&2; fi
 done
 
+# سجّل الموجود قبل كده برضه (عشان السجل يبقى كامل)
+printf '%s\n' "$existing" | while IFS= read -r n; do [ -n "$n" ] && printf '%s\t%s\n' "$n" "$TAG" >> audio/hosting.tsv; done
+sort -u audio/hosting.tsv -o audio/hosting.tsv 2>/dev/null || true
 echo "اترفع: $up · موجود قبل كده: $skip · فشل: $fail"
 echo "base: https://github.com/$REPO/releases/download/$TAG/"

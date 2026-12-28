@@ -20,6 +20,8 @@
       var remote = f.remote || null;
       if (!remote) return f.local || null;
       if (/^https?:/i.test(remote)) return remote;
+      /* لو الملف على release: التاج بيتحدد من الخريطة (ممكن يكون أكتر من tag) */
+      if (f.tag) return "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/" + f.tag + "/" + remote;
       var base = MAP.base || "";
       if (!base) return f.local || null;
       return base.replace(/\/+$/, "") + "/" + remote;

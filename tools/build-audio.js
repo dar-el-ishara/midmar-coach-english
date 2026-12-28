@@ -224,6 +224,17 @@ fs.mkdirSync(D("audio"), { recursive: true });
 
 /* خريطة خفيفة للتطبيق: بس الملفات اللي اتولدت فعلًا (فاضية دلوقتي) */
 const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, gAudio: GAUDIO, listeningDur: {}, files: {} };
+/* سجل الاستضافة: كل ملف وأي release tag فيه (GitHub بيسقّف ١٠٠٠ أصل للـrelease الواحد) */
+const HOSTING = {};
+(function () {
+  const hp = D("audio/hosting.tsv");
+  if (!fs.existsSync(hp)) return;
+  fs.readFileSync(hp, "utf8").split("\n").filter(Boolean).forEach((ln) => {
+    const c = ln.split("\t");
+    if (c[0] && c[1]) HOSTING[c[0]] = c[1];
+  });
+})();
+const REPO_SLUG = "dar-el-ishara/midmar-coach-english";
 map.texts = entries.length;
 map.chars = chars;
 map.estimatedBytes = estBytes;
@@ -254,6 +265,8 @@ if (fs.existsSync(D("audio/generated.json"))) {
       const entry = { };
       if (path) entry.local = path;
       if (remote) entry.remote = remote;
+      /* لو الملف على release، سجّل الـtag بتاعه (GitHub بيسقّف ١٠٠٠ أصل للـrelease) */
+      if (remote && HOSTING[remote]) entry.tag = HOSTING[remote];
       if (v && v.dur) entry.dur = v.dur;
       map.files[k] = (entry.local || entry.remote) ? entry : path;
     });

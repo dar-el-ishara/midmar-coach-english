@@ -20,11 +20,15 @@ const base = (MAP.base || "").replace(/\/+$/, "");
 const items = [];
 Object.keys(MAP.files || {}).forEach((k) => {
   const f = MAP.files[k];
-  const remote = typeof f === "string" ? f : (f && f.remote) || "";
-  if (!remote) return;
-  const url = /^https?:/i.test(remote) ? remote : (base ? base + "/" + remote : null);
+  if (typeof f === "string") { items.push({ key: k, role: k.split("|")[0], remote: f, url: SITE + "/" + f.replace(/^\/+/, "") }); return; }
+  if (!f) return;
+  const remote = f.remote || "";
+  let url = null;
+  if (f.local) url = SITE + "/" + String(f.local).replace(/^\/+/, "");
+  else if (remote && f.tag) url = "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/" + f.tag + "/" + remote;
+  else if (remote && base) url = base + "/" + remote;
   if (!url) return;
-  items.push({ key: k, role: k.split("|")[0], remote, url });
+  items.push({ key: k, role: k.split("|")[0], remote: remote || f.local, url });
 });
 const gen = JSON.parse(fs.readFileSync(D("audio/generated.json"), "utf8"));
 Object.keys(gen.listening || {}).forEach((id) => {

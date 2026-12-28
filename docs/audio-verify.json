@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-28T09:49:30.580Z",
+ "checked_at": "2026-12-28T09:55:15.150Z",
  "site": "https://dar-el-ishara.github.io/midmar-coach-english",
  "base": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v1",
- "checked": 986,
- "ok": 986,
+ "checked": 1046,
+ "ok": 1046,
  "failed": 0,
  "by_role": {
   "pron": {
@@ -11,7 +11,7 @@
    "bad": 0
   },
   "pitch": {
-   "ok": 270,
+   "ok": 330,
    "bad": 0
   },
   "coach": {
