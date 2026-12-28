@@ -124,7 +124,10 @@
     if (!L) return "";
     var rec = MCE.listeningRec(id);
     var answered = Object.keys(rec.answers || {}).length;
-    var mm = Math.floor(L.durationSec / 60), ss = L.durationSec % 60;
+    /* المدة المعروضة = المدة الحقيقية من الملف المجمّع لو موجود، وإلا تقدير الخطة */
+    var realDur = ((window.AUDIOMAP || {}).listeningDur || {})[id];
+    var durSec = realDur ? Math.round(realDur) : L.durationSec;
+    var mm = Math.floor(durSec / 60), ss = durSec % 60;
     var dur = mm + ":" + (ss < 10 ? "0" + ss : ss);
     var dimAr = { gist: "المعنى الإجمالي", detail: "معلومة محددة", number: "رقم في النص", intent: "نية المتكلم" };
     var h = '<div class="card tight">' +

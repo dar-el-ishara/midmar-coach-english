@@ -219,7 +219,7 @@ const manifest = {
 fs.mkdirSync(D("audio"), { recursive: true });
 
 /* خريطة خفيفة للتطبيق: بس الملفات اللي اتولدت فعلًا (فاضية دلوقتي) */
-const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, gAudio: GAUDIO, files: {} };
+const map = { version: "1", generated: 0, roles: ROLES, base: AUDIO_CONFIG.base || null, gAudio: GAUDIO, listeningDur: {}, files: {} };
 map.texts = entries.length;
 map.chars = chars;
 map.estimatedBytes = estBytes;
@@ -254,6 +254,8 @@ if (fs.existsSync(D("audio/generated.json"))) {
       map.files[k] = (entry.local || entry.remote) ? entry : path;
     });
     map.generated = Object.keys(map.files).length;
+    /* المدة الحقيقية للمجمّعات (بدل تقدير الخطة) */
+    Object.keys(gen.listening || {}).forEach((id) => { map.listeningDur[id] = gen.listening[id].dur; });
   } catch (e) {}
 }
 /* الخريطة اللي التطبيق بيقراها: مفتاحها "role|text" عشان البحث يبقى فوري */
