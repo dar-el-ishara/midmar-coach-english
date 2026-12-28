@@ -1,0 +1,31 @@
+{
+ "summary": {
+  "files": 13,
+  "malformedIds": 0,
+  "duplicateIds": 0,
+  "keptSuffixIds": 0,
+  "sample": [],
+  "keptSample": []
+ },
+ "detail": {
+  "files": 13,
+  "malformed": [],
+  "duplicateIds": [],
+  "keptSuffix": [],
+  "perFile": {
+   "audio-map.js": 0,
+   "curriculum.js": 0,
+   "exittests.js": 0,
+   "glossary.js": 0,
+   "lessons-a1.js": 0,
+   "lessons-a2.js": 0,
+   "lessons-b1.js": 0,
+   "lessons-b2.js": 0,
+   "lessons-pre-a1.js": 0,
+   "listening.js": 0,
+   "mistakes.js": 0,
+   "scenarios.js": 0,
+   "sources.js": 0
+  }
+ }
+}

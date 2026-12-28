@@ -44,6 +44,7 @@ function shuffleOptions(correct, wrongs, seed) {
 }
 
 const STOP = new Set(["the", "and", "a", "an", "of", "to", "in", "on", "for", "with", "is", "are", "was", "were", "we", "i", "he", "she", "they", "it", "my", "our", "this", "that", "at", "by", "from", "as", "be", "have", "has", "had", "will", "would", "can", "could", "not", "no", "yes", "but", "or", "so", "if", "then", "than", "there", "their", "you", "your", "one", "two", "three", "four", "five", "about", "every", "each"]);
+const norm = (x) => String(x == null ? "" : x).replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
 const TESTS = [];
 /* مستوى كل مرحلة ومستويات المعجم: البند لازم يكون في مستوى الاختبار أو أقل.
    العيب اللي اتلقط: S0 (Pre-A1) كان بيسأل عن conditional وfluency (B2). */
@@ -142,6 +143,20 @@ const usedTerms = new Set();
 
 /* ١) الحفاظ على بنود النسخة السابقة: البند بيرجع لنفس القسم إلا لو هو نفسه فيه عيب محتوى
    (مصطلح أعلى من مستوى الاختبار · تكرار لنفس المصطلح في نفس الاختبار) — دي الحالات اللي اتصلحت. */
+/* ٢) بنود قواعد B2 الجديدة: بنية واحدة لكل سؤال، من دروس U4-7 وU5-7 */
+const GRAMMAR = { S4: ["U4-7-L01", "U4-7-L02", "U4-7-L03", "U4-7-L04"], S5: ["U5-7-L01", "U5-7-L02", "U5-7-L03", "U5-7-L04"] };
+TESTS.forEach((t) => {
+  const ids = GRAMMAR[t.id];
+  if (!ids) return;
+  const items = [];
+  ids.forEach((id) => {
+    const les = L[id];
+    if (!les) return;
+    (les.quiz || []).slice(0, 1).forEach((q) => items.push({ q: q.q, options: q.options, answer: q.answer, why: q.why }));
+  });
+  if (items.length) t.sections.push({ id: "grammar", ar: "قواعد B2", hint: "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.", items: items });
+});
+
 const usedInTest = {};
 TESTS.forEach((t) => {
   usedInTest[t.id] = new Set();
@@ -159,11 +174,12 @@ if (prevTESTS.length) {
     if (!p) return;
     const maxRank = STAGE_RANK[t.id];
     const have = new Set();
-    t.sections.forEach((s) => (s.items || []).forEach((i) => have.add(String(i.q || i.prompt || i.text || ""))));
+    const keyOf = (i) => norm(i.q || i.prompt || i.text) + "|" + (i.options || []).map(norm).join("|");
+    t.sections.forEach((s) => (s.items || []).forEach((i) => have.add(keyOf(i))));
     (p.sections || []).forEach((ps) => {
       const sec = t.sections.filter((s) => s.id === ps.id)[0];
       (ps.items || []).forEach((it) => {
-        const key = String(it.q || it.prompt || it.text || "");
+        const key = keyOf(it);
         if (!key || have.has(key)) return;
         /* بنود المعجم: ارمي البند لو مصطلحه أعلى من مستوى الاختبار أو مكرر */
         if (ps.id === "general" || ps.id === "football") {
@@ -183,25 +199,50 @@ if (prevTESTS.length) {
           it.words = ws;
         }
         have.add(key);
-        if (sec) sec.items.push(it);
-        else t.sections.push({ id: ps.id + "-kept", ar: (ps.ar || ps.id) + " (بنود محفوظة)", hint: ps.hint || "", items: [it] });
+        if (sec) { sec.items.push(it); return; }
+        /* مفيش قسم بنفس الاسم: بنعمل قسم واحد ثابت، ونعيد استخدامه بدل ما نكرر لاحقة -kept كل بناء */
+        const canonId = String(ps.id).replace(/(?:-kept)+$/, "");
+        let kept = t.sections.filter((s) => s.id === canonId)[0] || t.sections.filter((s) => s.id === canonId + "-kept")[0];
+        if (!kept) {
+          kept = { id: canonId + "-kept", ar: (ps.ar || ps.id) + " (بنود محفوظة)", hint: ps.hint || "", items: [] };
+          t.sections.push(kept);
+        }
+        kept.items.push(it);
       });
     });
   });
 }
 
-/* ٢) بنود قواعد B2 الجديدة: بنية واحدة لكل سؤال، من دروس U4-7 وU5-7 */
-const GRAMMAR = { S4: ["U4-7-L01", "U4-7-L02", "U4-7-L03", "U4-7-L04"], S5: ["U5-7-L01", "U5-7-L02", "U5-7-L03", "U5-7-L04"] };
+/* ٣) تنظيف نهائي: مفيش ids مكررة ولا لاحقة -kept متكررة، ومفيش سؤال مكرر جوّه نفس الاختبار */
 TESTS.forEach((t) => {
-  const ids = GRAMMAR[t.id];
-  if (!ids) return;
-  const items = [];
-  ids.forEach((id) => {
-    const les = L[id];
-    if (!les) return;
-    (les.quiz || []).slice(0, 1).forEach((q) => items.push({ q: q.q, options: q.options, answer: q.answer, why: q.why }));
+  const seenSec = {};
+  t.sections = t.sections.map((s) => {
+    let id = String(s.id).replace(/(?:-kept)+$/, "-kept");
+    if (id === "-kept") id = "kept";
+    if (seenSec[id]) {
+      /* قسم مكرر: بنضم بنوده للقسم الأول بنفس الid */
+      const first = seenSec[id];
+      (s.items || []).forEach((it) => {
+        const k = norm(it.q || it.prompt) + "|" + (it.options || []).map(norm).join("|");
+        if (!(first.items || []).some((x) => norm(x.q || x.prompt) + "|" + (x.options || []).map(norm).join("|") === k)) first.items.push(it);
+      });
+      return null;
+    }
+    seenSec[id] = s;
+    s.id = id;
+    return s;
+  }).filter(Boolean);
+  /* إزالة أي سؤال متكرر نصًا داخل نفس الاختبار */
+  const seenQ = {};
+  t.sections.forEach((s) => {
+    s.items = (s.items || []).filter((it) => {
+      const k = norm(it.q || it.prompt) + "|" + (it.options || []).map(norm).join("|");
+      if (!k) return true;
+      if (seenQ[k]) return false;
+      seenQ[k] = 1;
+      return true;
+    });
   });
-  if (items.length) t.sections.push({ id: "grammar", ar: "قواعد B2", hint: "بنية واحدة لكل سؤال، من دروس قواعد B2 المضافة.", items: items });
 });
 
 fs.writeFileSync(D("js/data/exittests.js"),
