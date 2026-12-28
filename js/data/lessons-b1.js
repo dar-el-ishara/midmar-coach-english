@@ -1,4 +1,4 @@
-/* دروس b1 — 55 درسًا مكتوبًا */
+/* دروس b1 — 60 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -15817,6 +15817,1370 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Thank you all for coming.",
     "a": "شكرًا للجميع على الحضور."
+   }
+  ]
+ },
+ "U4-6-L06": {
+  "id": "U4-6-L06",
+  "titleEn": "Common B1 errors",
+  "goal": "تتجنب أشهر أخطاء B1 وتصلحها بنفسك.",
+  "minutes": 26,
+  "explain": [
+   "1) I am agree → I agree. 2) He don't → He doesn't. 3) I have went → I have gone. 4) Since two years → for two years.",
+   "5) Informations → information. 6) I did not went → I did not go. 7) Explain me → Explain to me.",
+   "المراجعة دي بترفع دقتك بسرعة."
+  ],
+  "words": [
+   {
+    "en": "doesn't",
+    "ar": "لا (للغائب)",
+    "pron": "دَزنت",
+    "pos": "تصحيح",
+    "ipa": "",
+    "ex": {
+     "e": "He doesn't train.",
+     "a": "هو ما بيتدربش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "gone",
+    "ar": "راح (V3)",
+    "pron": "جون",
+    "pos": "تصحيح",
+    "ipa": "",
+    "ex": {
+     "e": "I have gone there.",
+     "a": "رحت هناك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "information",
+    "ar": "معلومات",
+    "pron": "إنفورميشِن",
+    "pos": "تصحيح",
+    "ipa": "",
+    "ex": {
+     "e": "Some information.",
+     "a": "بعض المعلومات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "advice",
+    "ar": "نصيحة",
+    "pron": "أدڤايس",
+    "pos": "تصحيح",
+    "ipa": "",
+    "ex": {
+     "e": "Some advice.",
+     "a": "بعض النصايح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "people",
+    "ar": "ناس",
+    "pron": "پيپل",
+    "pos": "تصحيح",
+    "ipa": "",
+    "ex": {
+     "e": "Many people.",
+     "a": "ناس كتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "equipment",
+    "ar": "أدوات",
+    "pron": "إكوپمنت",
+    "pos": "تصحيح",
+    "ipa": "",
+    "ex": {
+     "e": "New equipment.",
+     "a": "أدوات جديدة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "التصحيح",
+   "body": "I agree · he doesn't · have gone · for two years · information (بدون s) · advice (بدون s) · explain to me.",
+   "examples": [
+    {
+     "e": "He doesn't train and I agree with you.",
+     "a": "هو ما بيتدربش وأنا موافقك."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Some information, please.",
+     "a": "بعض المعلومات لو سمحت."
+    },
+    {
+     "e": "He doesn't work here.",
+     "a": "هو ما بيشتغلش هنا."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He doesn't train with the group and I have gone to the physio.",
+     "a": "هو ما بيتدربش مع المجموعة وأنا رحت للعلاج الطبيعي."
+    },
+    {
+     "e": "The new equipment is in the store.",
+     "a": "الأدوات الجديدة في المخزن."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "صحح 5 جمل غلط",
+    "model": "I agree with you. He doesn't train. I have gone there. I worked there for two years. Explain it to me."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الجمل الصح بصوت عالي",
+    "model": "I agree. He doesn't train. I have gone there. Explain it to me."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «doesn't»؟",
+    "options": [
+     "لا (للغائب)",
+     "راح (V3)",
+     "معلومات",
+     "نصيحة"
+    ],
+    "answer": 0,
+    "why": "doesn't = لا (للغائب)"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «راح (V3)» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "doesn't",
+     "gone",
+     "information",
+     "advice"
+    ],
+    "answer": 1,
+    "why": "راح (V3) = gone"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "He",
+     "to",
+     "the",
+     "and",
+     "the",
+     "with",
+     "have",
+     "gone",
+     "train",
+     "group",
+     "doesn't",
+     "physio."
+    ],
+    "answer": "He doesn't train with the group and I have gone to the physio.",
+    "ar": "هو ما بيتدربش مع المجموعة وأنا رحت للعلاج الطبيعي."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He doesn't train with the group and I have gone to the physio.» — إيه اللي بيطلبه؟",
+    "options": [
+     "معلومات",
+     "نصيحة",
+     "هو ما بيتدربش مع المجموعة وأنا رحت للعلاج الطبيعي.",
+     "بعض المعلومات لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو ما بيتدربش مع المجموعة وأنا رحت للعلاج الطبيعي."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «معلومات» — تقول إيه في الملعب؟",
+    "options": [
+     "doesn't",
+     "gone",
+     "advice",
+     "information"
+    ],
+    "answer": 3,
+    "why": "معلومات = information"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "الصح: He ___ train.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't"
+    ],
+    "answer": 0,
+    "why": "he + doesn't."
+   },
+   {
+    "q": "الصح: I have ___.",
+    "options": [
+     "gone",
+     "went",
+     "go"
+    ],
+    "answer": 0,
+    "why": "have + V3."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "doesn't",
+     "back": "لا (للغائب)"
+    },
+    {
+     "front": "gone",
+     "back": "راح (V3)"
+    },
+    {
+     "front": "information",
+     "back": "معلومات"
+    },
+    {
+     "front": "advice",
+     "back": "نصيحة"
+    },
+    {
+     "front": "people",
+     "back": "ناس"
+    },
+    {
+     "front": "equipment",
+     "back": "أدوات"
+    }
+   ],
+   "prev": [
+    "U4-6-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 تصحيحات: doesn't, gone, information.",
+   "bullets": [
+    "ما · راح · معلومات"
+   ],
+   "examples": [
+    {
+     "e": "He doesn't train.",
+     "a": "هو ما بيتدربش."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Some advice.",
+    "a": "بعض النصايح."
+   }
+  ]
+ },
+ "U4-6-L07": {
+  "id": "U4-6-L07",
+  "titleEn": "Project: a staff meeting in English",
+  "goal": "تدير اجتماع جهاز فني كامل بالإنجليزي كمشروع.",
+  "minutes": 32,
+  "explain": [
+   "المشروع: جدول أعمال مكتوب + محضر + ترؤس 5 دقايق + قرارات ومهام.",
+   "المعايير: الوضوح، الوقت، اللغة، النتيجة.",
+   "ده أقرب تمرين لشغل مدرب محترف."
+  ],
+  "words": [
+   {
+    "en": "project",
+    "ar": "مشروع",
+    "pron": "پروجكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A final project.",
+     "a": "مشروع نهائي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "prepare",
+    "ar": "يجهز",
+    "pron": "پريپير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Prepare the agenda.",
+     "a": "جهز الأجندة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "chair",
+    "ar": "يترأس",
+    "pron": "تشير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will chair the meeting.",
+     "a": "هترأس الاجتماع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "summarise",
+    "ar": "يلخص",
+    "pron": "سَمَرايز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Summarise the decisions.",
+     "a": "لخص القرارات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "evaluate",
+    "ar": "يقيّم",
+    "pron": "إڤاليويت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Evaluate your meeting.",
+     "a": "قيّم اجتماعك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "minutes",
+    "ar": "محضر",
+    "pron": "مينتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Send the minutes.",
+     "a": "ابعت المحضر"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Prepare before you start.",
+     "a": "جهز قبل ما تبدأ."
+    },
+    {
+     "e": "Summarise the decisions.",
+     "a": "لخص القرارات."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I prepare the agenda, chair the meeting and summarise the decisions.",
+     "a": "بجهز الأجندة، بترأس الاجتماع، وبلخص القرارات."
+    },
+    {
+     "e": "I send the minutes to the staff the same day.",
+     "a": "ببعت المحضر للجهاز نفس اليوم."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب أجندة ومحضر مختصر",
+    "model": "Agenda: last match, injuries, next week's plan. Decisions: press higher, reduce load, two new drills. Tasks: physio updates the injury list, assistant prepares set pieces. Deadline: Monday."
+   },
+   {
+    "type": "say",
+    "prompt": "قدم المشروع في دقيقة",
+    "model": "I chaired a five-minute meeting. We discussed the last match and injuries. We decided to press higher and reduce the load."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «project»؟",
+    "options": [
+     "مشروع",
+     "يجهز",
+     "يترأس",
+     "يلخص"
+    ],
+    "answer": 0,
+    "why": "project = مشروع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يجهز» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "project",
+     "prepare",
+     "chair",
+     "summarise"
+    ],
+    "answer": 1,
+    "why": "يجهز = prepare"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "the",
+     "the",
+     "and",
+     "the",
+     "chair",
+     "prepare",
+     "agenda,",
+     "meeting",
+     "summarise",
+     "decisions."
+    ],
+    "answer": "I prepare the agenda, chair the meeting and summarise the decisions.",
+    "ar": "بجهز الأجندة، بترأس الاجتماع، وبلخص القرارات."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I prepare the agenda, chair the meeting and summarise the decisions.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يترأس",
+     "يلخص",
+     "بجهز الأجندة، بترأس الاجتماع، وبلخص القرارات.",
+     "جهز قبل ما تبدأ."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بجهز الأجندة، بترأس الاجتماع، وبلخص القرارات."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يترأس» — تقول إيه في الملعب؟",
+    "options": [
+     "project",
+     "prepare",
+     "summarise",
+     "chair"
+    ],
+    "answer": 3,
+    "why": "يترأس = chair"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "summarise =؟",
+    "options": [
+     "يلخص",
+     "يطول",
+     "يلغي"
+    ],
+    "answer": 0,
+    "why": "summarise."
+   },
+   {
+    "q": "«محضر» =؟",
+    "options": [
+     "minutes",
+     "agenda",
+     "deadline"
+    ],
+    "answer": 0,
+    "why": "minutes."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "project",
+     "back": "مشروع"
+    },
+    {
+     "front": "prepare",
+     "back": "يجهز"
+    },
+    {
+     "front": "chair",
+     "back": "يترأس"
+    },
+    {
+     "front": "summarise",
+     "back": "يلخص"
+    },
+    {
+     "front": "evaluate",
+     "back": "يقيّم"
+    },
+    {
+     "front": "minutes",
+     "back": "محضر"
+    }
+   ],
+   "prev": [
+    "U4-6-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: agenda, chair, minutes.",
+   "bullets": [
+    "أجندة · ترؤس · محضر"
+   ],
+   "examples": [
+    {
+     "e": "I will chair the meeting.",
+     "a": "هترأس الاجتماع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Send the minutes.",
+    "a": "ابعت المحضر."
+   }
+  ]
+ },
+ "U4-6-L08": {
+  "id": "U4-6-L08",
+  "titleEn": "B1 mid-test, four skills",
+  "goal": "تختبر مستواك B1 في الأربع مهارات.",
+  "minutes": 32,
+  "explain": [
+   "القراءة: لائحة أو مقال · الاستماع: اجتماع · الكتابة: تقرير · الكلام: ترؤس اجتماع.",
+   "المعيار: 70% جاهزية للتكميل لـB2.",
+   "الاختبار بيقيس مش بيحكم."
+  ],
+  "words": [
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A four-skill test.",
+     "a": "اختبار أربع مهارات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "section",
+    "ar": "قسم",
+    "pron": "سيكشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Each section is marked.",
+     "a": "كل قسم بيتصحح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mark",
+    "ar": "درجة/يصحح",
+    "pron": "مارك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The writing is marked by the coach.",
+     "a": "الكتابة بتتصحح بواسطة المدرب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pass",
+    "ar": "ينجح",
+    "pron": "پاس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I passed the test.",
+     "a": "نجحت في الاختبار"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "result",
+    "ar": "نتيجة",
+    "pron": "ريزَلت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The result is seventy percent.",
+     "a": "النتيجة سبعين في المية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يحسن",
+    "pron": "إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need to improve listening.",
+     "a": "محتاج أحسن الاستماع"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I passed the test.",
+     "a": "نجحت في الاختبار."
+    },
+    {
+     "e": "I need to improve listening.",
+     "a": "محتاج أحسن الاستماع."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The speaking section is a five-minute staff meeting.",
+     "a": "قسم الكلام اجتماع جهاز فني خمس دقايق."
+    },
+    {
+     "e": "My result shows I am ready for B2.",
+     "a": "نتيجتي بتوضح إني جاهز لـB2."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب تقرير 6 جمل (اختبار الكتابة)",
+    "model": "This week the under-14 team worked on build-up and pressing. Two sessions were delivered and one friendly match was played. We drew one-one. The outcome was positive because the players kept their shape. One player had a grade one strain. Next week we will work on finishing."
+   },
+   {
+    "type": "say",
+    "prompt": "اترأس اجتماع 5 دقايق (اختبار الكلام)",
+    "model": "Good morning. Let's start with the match. Next item: injuries. To sum up, we press higher on Friday. Who takes this action?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «test»؟",
+    "options": [
+     "اختبار",
+     "قسم",
+     "درجة/يصحح",
+     "ينجح"
+    ],
+    "answer": 0,
+    "why": "test = اختبار"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «قسم» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "test",
+     "section",
+     "mark",
+     "pass"
+    ],
+    "answer": 1,
+    "why": "قسم = section"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "is",
+     "The",
+     "staff",
+     "section",
+     "speaking",
+     "meeting.",
+     "five-minute"
+    ],
+    "answer": "The speaking section is a five-minute staff meeting.",
+    "ar": "قسم الكلام اجتماع جهاز فني خمس دقايق."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The speaking section is a five-minute staff meeting.» — إيه اللي بيطلبه؟",
+    "options": [
+     "درجة/يصحح",
+     "ينجح",
+     "قسم الكلام اجتماع جهاز فني خمس دقايق.",
+     "نجحت في الاختبار."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: قسم الكلام اجتماع جهاز فني خمس دقايق."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «درجة/يصحح» — تقول إيه في الملعب؟",
+    "options": [
+     "test",
+     "section",
+     "pass",
+     "mark"
+    ],
+    "answer": 3,
+    "why": "درجة/يصحح = mark"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«ينجح» =؟",
+    "options": [
+     "pass",
+     "fail",
+     "mark"
+    ],
+    "answer": 0,
+    "why": "pass."
+   },
+   {
+    "q": "section =؟",
+    "options": [
+     "قسم",
+     "درجة",
+     "نتيجة"
+    ],
+    "answer": 0,
+    "why": "section."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "section",
+     "back": "قسم"
+    },
+    {
+     "front": "mark",
+     "back": "درجة/يصحح"
+    },
+    {
+     "front": "pass",
+     "back": "ينجح"
+    },
+    {
+     "front": "result",
+     "back": "نتيجة"
+    },
+    {
+     "front": "improve",
+     "back": "يحسن"
+    }
+   ],
+   "prev": [
+    "U4-6-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "4 أقسام: reading, listening, writing, speaking.",
+   "bullets": [
+    "قراءة · استماع · كتابة · كلام"
+   ],
+   "examples": [
+    {
+     "e": "I passed the test.",
+     "a": "نجحت في الاختبار."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I need to improve listening.",
+    "a": "محتاج أحسن الاستماع."
+   }
+  ]
+ },
+ "U4-6-L09": {
+  "id": "U4-6-L09",
+  "titleEn": "Plan for B2",
+  "goal": "تعرف خطة B2 وتجهز نفسك للمستوى الجاي.",
+  "minutes": 24,
+  "explain": [
+   "B2 = تقدر تناقش، تدافع عن رأيك، وتفهم نص معقد.",
+   "خطتك: 60 درس B2 · مناظرات · تحليل مباريات بالإنجليزي · كتابة تقارير أطول.",
+   "B2 هو مستوى العمل الاحترافي."
+  ],
+  "words": [
+   {
+    "en": "level",
+    "ar": "مستوى",
+    "pron": "ليڤل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The next level is B2.",
+     "a": "المستوى الجاي B2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "goal",
+    "ar": "هدف",
+    "pron": "جول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My goal is B2.",
+     "a": "هدفي B2"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "debate",
+    "ar": "مناظرة",
+    "pron": "ديبيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We will practise debates.",
+     "a": "هنتدرب على المناظرات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "argue",
+    "ar": "يقدم حجة",
+    "pron": "آرجيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Argue your point clearly.",
+     "a": "قدم حجتك بوضوح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "complex",
+    "ar": "معقد",
+    "pron": "كومپليكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A complex text.",
+     "a": "نص معقد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "professional",
+    "ar": "احترافي",
+    "pron": "پروفِشِنل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A professional level.",
+     "a": "مستوى احترافي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My goal is B2.",
+     "a": "هدفي B2."
+    },
+    {
+     "e": "That's a complex question.",
+     "a": "ده سؤال معقد."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "At B2 I will analyse matches in English and argue my point in meetings.",
+     "a": "في B2 هحلل الماتشات بالإنجليزي وأقدم حجتي في الاجتماعات."
+    },
+    {
+     "e": "B2 is the professional level for coaching abroad.",
+     "a": "B2 هو المستوى الاحترافي للتدريب بره."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن خطة B2",
+    "model": "My goal is B2 English. I will study sixty lessons. I will practise debates and match analysis. At B2 I will work at a professional level."
+   },
+   {
+    "type": "say",
+    "prompt": "قول خطتك بصوت عالي",
+    "model": "My goal is B2. I will practise debates and analysis every week."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «level»؟",
+    "options": [
+     "مستوى",
+     "هدف",
+     "مناظرة",
+     "يقدم حجة"
+    ],
+    "answer": 0,
+    "why": "level = مستوى"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «هدف» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "level",
+     "goal",
+     "debate",
+     "argue"
+    ],
+    "answer": 1,
+    "why": "هدف = goal"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "At",
+     "B2",
+     "in",
+     "my",
+     "in",
+     "and",
+     "will",
+     "argue",
+     "point",
+     "analyse",
+     "matches",
+     "English",
+     "meetings."
+    ],
+    "answer": "At B2 I will analyse matches in English and argue my point in meetings.",
+    "ar": "في B2 هحلل الماتشات بالإنجليزي وأقدم حجتي في الاجتماعات."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «At B2 I will analyse matches in English and argue my point in meetings.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مناظرة",
+     "يقدم حجة",
+     "في B2 هحلل الماتشات بالإنجليزي وأقدم حجتي في الاجتماعات.",
+     "هدفي B2."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: في B2 هحلل الماتشات بالإنجليزي وأقدم حجتي في الاجتماعات."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مناظرة» — تقول إيه في الملعب؟",
+    "options": [
+     "level",
+     "goal",
+     "argue",
+     "debate"
+    ],
+    "answer": 3,
+    "why": "مناظرة = debate"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "debate =؟",
+    "options": [
+     "مناظرة",
+     "محاضرة",
+     "مقابلة"
+    ],
+    "answer": 0,
+    "why": "debate."
+   },
+   {
+    "q": "argue =؟",
+    "options": [
+     "يقدم حجة",
+     "يوافق",
+     "يسكت"
+    ],
+    "answer": 0,
+    "why": "argue."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "level",
+     "back": "مستوى"
+    },
+    {
+     "front": "goal",
+     "back": "هدف"
+    },
+    {
+     "front": "debate",
+     "back": "مناظرة"
+    },
+    {
+     "front": "argue",
+     "back": "يقدم حجة"
+    },
+    {
+     "front": "complex",
+     "back": "معقد"
+    },
+    {
+     "front": "professional",
+     "back": "احترافي"
+    }
+   ],
+   "prev": [
+    "U4-6-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: goal, debate, professional.",
+   "bullets": [
+    "هدف · مناظرة · احترافي"
+   ],
+   "examples": [
+    {
+     "e": "My goal is B2.",
+     "a": "هدفي B2."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A complex text.",
+    "a": "نص معقد."
+   }
+  ]
+ },
+ "U4-6-L10": {
+  "id": "U4-6-L10",
+  "titleEn": "Personal error review",
+  "goal": "تراجع أخطاءك الشخصية وتبني خطة تصحيح.",
+  "minutes": 26,
+  "explain": [
+   "الطريقة: اكتب 10 أخطاء بتعملها · صنفها (قواعد/كلمات/نطق) · اختار 3 تصلحها الشهر ده.",
+   "الجمل: My main error is… I will fix it by…",
+   "مراجعة الأخطاء أهم من دروس جديدة."
+  ],
+  "words": [
+   {
+    "en": "error",
+    "ar": "خطأ",
+    "pron": "إرَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My main error is word order.",
+     "a": "أكبر خطأ عندي ترتيب الكلمات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fix",
+    "ar": "يصلح",
+    "pron": "فيكس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I will fix it by practising.",
+     "a": "هصلحه بالتمرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "main",
+    "ar": "أساسي",
+    "pron": "مين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My main problem is listening.",
+     "a": "مشكلتي الأساسية الاستماع"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practise",
+    "ar": "يتمرن",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practise every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "mistake",
+    "ar": "غلطة",
+    "pron": "ميستيك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A common mistake.",
+     "a": "غلطة شائعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improve",
+    "ar": "يحسن",
+    "pron": "إمپروڤ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I want to improve accuracy.",
+     "a": "عايز أحسن الدقة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My main problem is time.",
+     "a": "مشكلتي الأساسية الوقت."
+    },
+    {
+     "e": "I will fix it.",
+     "a": "هصلحها."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "My main error is word order in instructions, so I will practise short commands.",
+     "a": "أكبر خطأ عندي ترتيب الكلمات في التعليمات، فهتمرن على الأوامر القصيرة."
+    },
+    {
+     "e": "I want to improve accuracy before B2.",
+     "a": "عايز أحسن الدقة قبل B2."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 أخطاء وخطة تصحيحها",
+    "model": "My main error is word order. I also confuse since and for. My pronunciation of th is weak. I will fix word order by writing ten sentences a day. I will practise th for five minutes daily."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح خطة التصحيح",
+    "model": "My main error is word order. I will fix it by writing ten sentences every day."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «error»؟",
+    "options": [
+     "خطأ",
+     "يصلح",
+     "أساسي",
+     "يتمرن"
+    ],
+    "answer": 0,
+    "why": "error = خطأ"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يصلح» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "error",
+     "fix",
+     "main",
+     "practise"
+    ],
+    "answer": 1,
+    "why": "يصلح = fix"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "My",
+     "is",
+     "in",
+     "so",
+     "main",
+     "word",
+     "will",
+     "error",
+     "order",
+     "short",
+     "practise",
+     "commands.",
+     "instructions,"
+    ],
+    "answer": "My main error is word order in instructions, so I will practise short commands.",
+    "ar": "أكبر خطأ عندي ترتيب الكلمات في التعليمات، فهتمرن على الأوامر القصيرة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «My main error is word order in instructions, so I will practise short commands.» — إيه اللي بيطلبه؟",
+    "options": [
+     "أساسي",
+     "يتمرن",
+     "أكبر خطأ عندي ترتيب الكلمات في التعليمات، فهتمرن على الأوامر القصيرة.",
+     "مشكلتي الأساسية الوقت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: أكبر خطأ عندي ترتيب الكلمات في التعليمات، فهتمرن على الأوامر القصيرة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «أساسي» — تقول إيه في الملعب؟",
+    "options": [
+     "error",
+     "fix",
+     "practise",
+     "main"
+    ],
+    "answer": 3,
+    "why": "أساسي = main"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "fix =؟",
+    "options": [
+     "يصلح",
+     "يخطئ",
+     "يبدأ"
+    ],
+    "answer": 0,
+    "why": "fix."
+   },
+   {
+    "q": "«خطأ» =؟",
+    "options": [
+     "error",
+     "order",
+     "practice"
+    ],
+    "answer": 0,
+    "why": "error."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "error",
+     "back": "خطأ"
+    },
+    {
+     "front": "fix",
+     "back": "يصلح"
+    },
+    {
+     "front": "main",
+     "back": "أساسي"
+    },
+    {
+     "front": "practise",
+     "back": "يتمرن"
+    },
+    {
+     "front": "mistake",
+     "back": "غلطة"
+    },
+    {
+     "front": "improve",
+     "back": "يحسن"
+    }
+   ],
+   "prev": [
+    "U4-6-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: error, fix, practise.",
+   "bullets": [
+    "خطأ · يصلح · يتمرن"
+   ],
+   "examples": [
+    {
+     "e": "I will fix it.",
+     "a": "هصلحها."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I want to improve accuracy.",
+    "a": "عايز أحسن الدقة."
    }
   ]
  }
