@@ -10,6 +10,47 @@
     });
   };
   MCE.el = function (sel) { return document.querySelector(sel); };
+
+  /* ---------- عزل المقاطع الإنجليزية جوه نص عربي ----------
+     جملة إنجليزية جوه فقرة عربية بتترسم RTL، فالنقطة والأقواس بتقفز لأول السطر والجملة بتتقري بالعكس.
+     الحل: كل مقطع لاتيني بيتلف في bdi dir=ltr، والباقي عربي زي ما هو.
+     بيتطبّق على نص متعمَّل esc بالفعل، فمفيش خطر حقن HTML. */
+  MCE.isolateLatin = function (html) {
+    /* لف كل مقطع إنجليزي في bdi dir=ltr، ومعاه أي علامات ترقيم عربية حواليها:
+       أقواس · شرطات · علامات تنصيص · نقطتين · فاصلة · علامة استفهام.
+       من غير كده القوس بيتحسب على السياق العربي فيتقفل في مكان غلط. */
+    var s = String(html == null ? "" : html);
+    var OPEN = "(\\[{«\"'\u201C\u2018";
+    var CLOSE = ")\\]}»\"'\u201D\u2019.,;:!?\u2026";
+    var re = /[A-Za-z0-9][A-Za-z0-9'’\-\.\,\;\:\!\?\/\(\)\[\]\{«»"\u201C\u201D\u2018\u2019\u2026\+&%# ]*/g;
+    var out = "", last = 0, m;
+    while ((m = re.exec(s))) {
+      var start = m.index, end = start + m[0].length;
+      var s2 = start;
+      while (s2 > last) {
+        var ch = s.charAt(s2 - 1);
+        if (OPEN.indexOf(ch) >= 0) { s2--; continue; }
+        if (ch === " " && s2 - 1 > last && OPEN.indexOf(s.charAt(s2 - 2)) >= 0) { s2 -= 2; continue; }
+        break;
+      }
+      var e2 = end;
+      while (e2 < s.length) {
+        var ch2 = s.charAt(e2);
+        if (CLOSE.indexOf(ch2) >= 0) { e2++; continue; }
+        if (ch2 === " " && CLOSE.indexOf(s.charAt(e2 + 1)) >= 0) { e2 += 2; continue; }
+        break;
+      }
+      var core = s.slice(s2, e2);
+      var tail = "";
+      var mt = core.match(/ +$/);
+      if (mt) { tail = mt[0]; core = core.slice(0, core.length - tail.length); }
+      if (!/[A-Za-z]/.test(core) && !/[0-9]{2,}/.test(core)) { re.lastIndex = end; continue; }
+      out += s.slice(last, s2) + '<bdi dir="ltr">' + core + '</bdi>' + tail;
+      last = e2;
+    }
+    return out + s.slice(last);
+  };
+  MCE.escT = function (s) { return MCE.isolateLatin(MCE.esc(s)); };
   MCE.todayKey = function (d) {
     d = d || new Date();
     var m = ("0" + (d.getMonth() + 1)).slice(-2), day = ("0" + d.getDate()).slice(-2);

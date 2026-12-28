@@ -2,7 +2,7 @@
    الملف ده مستقل عن views.js عشان يقلل التعارض، وبيحمّل بعده. */
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, V = (window.VIEWS = window.VIEWS || {});
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = (window.VIEWS = window.VIEWS || {});
 
   function data() { return window.MISTAKES || { types: [] }; }
   function typeById(id) { return (data().types || []).filter(function (t) { return t.id === id; })[0]; }
@@ -32,7 +32,7 @@
     var t = typeById(id);
     if (!t) return '<div class="empty">النوع ده مش موجود.</div><a class="btn block" href="#/mistakes">كل الأنواع</a>';
     var h = '<h1>' + esc(t.ar) + '</h1>';
-    if (t.why) h += '<div class="card"><div class="tiny">ليه بنغلط؟</div><div>' + esc(t.why) + '</div></div>';
+    if (t.why) h += '<div class="card"><div class="tiny">ليه بنغلط؟</div><div>' + escT(t.why) + '</div></div>';
     (t.items || []).forEach(function (it, i) {
       var rightFirst = i % 2 === 1;
       var a = rightFirst ? it.right : it.wrong, b = rightFirst ? it.wrong : it.right;
@@ -40,8 +40,8 @@
       h += '<div class="card" data-mxcard="' + esc(t.id) + ':' + i + '">' +
         '<div class="tiny">اختار الجملة الصح (' + (i + 1) + ')</div>' +
         '<div style="display:flex;flex-direction:column;gap:6px;margin-top:8px">' +
-        '<button type="button" class="btn ghost block" style="white-space:normal;text-align:right" data-mx="' + esc(t.id) + ':' + i + ':' + aOk + '">' + esc(a) + '</button>' +
-        '<button type="button" class="btn ghost block" style="white-space:normal;text-align:right" data-mx="' + esc(t.id) + ':' + i + ':' + bOk + '">' + esc(b) + '</button>' +
+        '<button type="button" class="btn ghost block" style="white-space:normal;text-align:right" data-mx="' + esc(t.id) + ':' + i + ':' + aOk + '">' + escT(a) + '</button>' +
+        '<button type="button" class="btn ghost block" style="white-space:normal;text-align:right" data-mx="' + esc(t.id) + ':' + i + ':' + bOk + '">' + escT(b) + '</button>' +
         '</div><div class="feedback" data-mxfb="' + esc(t.id) + ':' + i + '" hidden></div></div>';
     });
     h += '<div class="row" style="gap:8px;margin-top:8px"><a class="btn ghost grow" href="#/mistakes">كل الأنواع</a><a class="btn ghost grow" href="#/pron">النطق</a></div>';
@@ -66,8 +66,8 @@
     fb.className = "feedback " + (ok ? "ok" : "no");
     fb.setAttribute("data-done", "1");
     fb.innerHTML = '<b>' + (ok ? "صح" : "لأ، الصح: " + esc(it.right)) + '</b>' +
-      '<div style="margin-top:4px">' + esc(it.why) + '</div>' +
-      '<div class="tiny" style="margin-top:6px">تدريب: ' + esc(it.drill) + ' ' + speak(it.right, "en") + '</div>';
+      '<div style="margin-top:4px">' + escT(it.why) + '</div>' +
+      '<div class="tiny" style="margin-top:6px">تدريب: ' + escT(it.drill) + ' ' + speak(it.right, "en") + '</div>';
     Array.prototype.forEach.call(card.querySelectorAll("[data-mx]"), function (b) { b.setAttribute("disabled", "disabled"); });
   });
 })();

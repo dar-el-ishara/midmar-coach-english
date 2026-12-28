@@ -1,7 +1,7 @@
 /* MIDMAR FOOTBALL COACH ENGLISH — الراوتر والأحداث */
 (function () {
   "use strict";
-  var MCE = window.MCE, V = window.VIEWS, esc = MCE.esc;
+  var MCE = window.MCE, V = window.VIEWS, esc = MCE.esc, escT = MCE.escT;
   var view = document.getElementById("view");
   var backBtn = document.getElementById("backBtn");
   var tabbar = document.getElementById("tabbar");
@@ -204,8 +204,8 @@
       b.disabled = true;
     });
     var node = fb(i);
-    if (ok) showFb(node, true, "صح ✓ " + esc(d.why || ""));
-    else showFb(node, false, "مش صح. الصح: <b>" + esc(d.options[d.answer]) + "</b>. " + esc(d.why || "") +
+    if (ok) showFb(node, true, "صح ✓ " + escT(d.why || ""));
+    else showFb(node, false, "مش صح. الصح: <b>" + esc(d.options[d.answer]) + "</b>. " + escT(d.why || "") +
       '<div style="margin-top:8px"><button type="button" class="btn ghost small" data-speak="' + esc(d.options[d.answer]) + '" data-lang="en">اسمع الصح</button></div>' +
       '<div class="tiny" style="margin-top:6px">محتاج شرح أبسط؟ افتح «إعادة شرح أبسط» تحت.</div>');
     refreshDims();
@@ -251,10 +251,10 @@
     if (!chosen.length) { showFb(node, false, "رتّب الكلمات الأول."); return; }
     if (ok) {
       cur.drills[i] = true; MCE.recordDrill(cur.lesson, d.dim, true);
-      showFb(node, true, "صح ✓ " + esc(d.ar || ""));
+      showFb(node, true, "صح ✓ " + escT(d.ar || ""));
     } else {
       MCE.recordDrill(cur.lesson, d.dim, false);
-      showFb(node, false, "الترتيب مش مظبوط. الصح: <b class=\"en\">" + esc(d.answer) + "</b> — " + esc(d.ar || "") +
+      showFb(node, false, "الترتيب مش مظبوط. الصح: <b class=\"en\">" + esc(d.answer) + "</b> — " + escT(d.ar || "") +
         '<div style="margin-top:8px"><button type="button" class="btn ghost small" data-speak="' + esc(d.answer) + '" data-lang="en">اسمع الجملة</button></div>');
     }
     refreshDims();
@@ -269,8 +269,8 @@
     if (!norm(val)) { showFb(node, false, "اكتب الإجابة الأول."); return; }
     cur.drills[i] = true;
     MCE.recordDrill(cur.lesson, d.dim, ok);
-    if (ok) showFb(node, true, "صح ✓ " + esc(d.ar || ""));
-    else showFb(node, false, "الصح: <b class=\"en\">" + esc(d.answer) + "</b> — " + esc(d.ar || ""));
+    if (ok) showFb(node, true, "صح ✓ " + escT(d.ar || ""));
+    else showFb(node, false, "الصح: <b class=\"en\">" + esc(d.answer) + "</b> — " + escT(d.ar || ""));
     refreshDims();
   }
   function answerQuiz(pair) {
@@ -286,7 +286,7 @@
       b.disabled = true;
     });
     var node = document.querySelector('[data-qfb="' + i + '"]');
-    showFb(node, k === q.answer, (k === q.answer ? "صح ✓ " : "مش صح. ") + esc(q.why || ""));
+    showFb(node, k === q.answer, (k === q.answer ? "صح ✓ " : "مش صح. ") + escT(q.why || ""));
     var answered = Object.keys(cur.quiz).length;
     if (answered === les.quiz.length) {
       var right = Object.keys(cur.quiz).filter(function (x) { return cur.quiz[x]; }).length;
@@ -359,7 +359,7 @@
       else if (oi === k && !ok) b.classList.add("wrong");
       b.disabled = true;
     });
-    showFb(lxEl('[data-lxfb="' + i + '"]'), ok, (ok ? "صح ✓ " : "مش صح. الصح: <b>" + esc(e.options[e.answer]) + "</b>. ") + esc(e.why || ""));
+    showFb(lxEl('[data-lxfb="' + i + '"]'), ok, (ok ? "صح ✓ " : "مش صح. الصح: <b>" + esc(e.options[e.answer]) + "</b>. ") + escT(e.why || ""));
     lxStatus(id);
   }
   function lxPick(key) {
@@ -414,8 +414,8 @@
     var ok = norm(made) === norm(e.answerText || "");
     r.answers[i] = ok; MCE.save();
     var node = lxEl('[data-lxfb="' + i + '"]');
-    if (ok) showFb(node, true, "صح ✓ " + esc(e.ar || e.why || ""));
-    else showFb(node, false, "الصح: <b class=" + '"en"' + ">" + esc(e.answerText || "") + "</b> " + esc(e.ar || "") + " " + esc(e.why || ""));
+    if (ok) showFb(node, true, "صح ✓ " + escT(e.ar || e.why || ""));
+    else showFb(node, false, "الصح: <b class=" + '"en"' + ">" + esc(e.answerText || "") + "</b> " + escT(e.ar || "") + " " + escT(e.why || ""));
     lxStatus(id);
   }
   function answerScenario(pair) {
@@ -434,7 +434,7 @@
     var node = document.querySelector('[data-spfb="' + i + '"]');
     node.hidden = false;
     node.className = "feedback " + (k === pr.answer ? "ok" : "no");
-    node.innerHTML = (k === pr.answer ? "تمام ✓ " : "الأفضل: <b>" + esc(pr.options[pr.answer]) + "</b>. ") + esc(pr.why || "");
+    node.innerHTML = (k === pr.answer ? "تمام ✓ " : "الأفضل: <b>" + esc(pr.options[pr.answer]) + "</b>. ") + escT(pr.why || "");
   }
   function enableReveal(i) {
     var b = document.querySelector('[data-revealprod="' + i + '"]');
@@ -455,7 +455,7 @@
       return '<div class="row between" style="gap:8px;align-items:center"><span class="tiny">' + esc(c.ar) + '</span>' +
         '<span class="tiny ltr"><b>' + pct + '%</b></span></div>' +
         '<div class="bar" style="margin-bottom:6px"><i style="width:' + pct + '%"></i></div>' +
-        '<div class="tiny" style="margin-bottom:8px">' + esc(c.note) + '</div>';
+        '<div class="tiny" style="margin-bottom:8px">' + escT(c.note) + '</div>';
     }).join("");
     node.hidden = false;
     node.className = "feedback " + (r.score >= 0.6 ? "ok" : "no");
@@ -500,7 +500,7 @@
       mark(b, oi === it.answer ? "correct" : (oi === k ? "wrong" : ""));
     });
     var fb = document.querySelector('[data-exfb="' + secId + ":" + ii + '"]');
-    if (fb) { fb.hidden = false; fb.className = "feedback " + (k === it.answer ? "ok" : "no"); fb.innerHTML = (k === it.answer ? "صح ✓ " : "الغلط. ") + esc(it.why || ""); }
+    if (fb) { fb.hidden = false; fb.className = "feedback " + (k === it.answer ? "ok" : "no"); fb.innerHTML = (k === it.answer ? "صح ✓ " : "الغلط. ") + escT(it.why || ""); }
   }
   function exFinish(stage) {
     var T = (window.EXITTESTS || []).filter(function (t) { return t.id === stage; })[0];

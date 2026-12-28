@@ -6,7 +6,7 @@ const mk = (rows, pos) => rows.map(([en, ar, pron, ex, exAr]) => E({ en, ar, pro
 module.exports = [
   V({ id: "U4-7-L01", titleEn: "B2 grammar: third conditional", minutes: 32, prev: ["U4-6-L10"],
     goal: "تستخدم الشرطية التالتة تشرح قرار غلط في مباراة خلصت.",
-    explain: ["الشكل: If + had + التصريف التالت, would have + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
+    explain: ["الشكل: If + had + past participle, would have + past participle. يعني: لو + كان + التصريف التالت، كان + هيبقى + التصريف التالت. المثال: If we had closed the far post, we would not have conceded.",
       "المعنى: مباراة خلصت وخلاص، فالجملة بتقول اللي كان يحصل لو القرار كان مختلف. مفيش تغيير للمستقبل هنا.",
       "الفرق عن الشرطية التانية: التانية خيال في الحاضر (If we pressed higher, we would win more balls)، والتالتة ماضي مستحيل يتغير.",
       "الغلط الشائع: «If we would have pressed» غلط. الجزء اللي بعد if بياخد had بس، وwould have بتيجي في الجزء التاني.",
@@ -35,7 +35,7 @@ module.exports = [
 
   V({ id: "U4-7-L02", titleEn: "B2 grammar: past passive in match reports", minutes: 32, prev: ["U4-7-L01"],
     goal: "تكتب تقرير مباراة بالمبني للمجهول بدل ما تكرر «هم عملوا».",
-    explain: ["الشكل: was/were + التصريف التالت. المثال: The goal was scored from a cut-back.",
+    explain: ["الشكل: was/were + past participle (التصريف التالت). المثال: The goal was scored from a cut-back.",
       "ليه بنستخدمه: في التقرير الحدث أهم من اللي عمله. «اتسجل هدف» أهم من «الجناح سجل».",
       "لو الفاعل مهم، بنجيبه بـ by: The substitution was made by the assistant coach.",
       "التصريف التالت بييجي من الفعل: score → scored، rule out → ruled out، beat → beaten، hold → held.",
@@ -64,7 +64,7 @@ module.exports = [
 
   V({ id: "U4-7-L03", titleEn: "B2 grammar: reported speech for coach instructions", minutes: 32, prev: ["U4-7-L02"],
     goal: "تنقل تعليمات المدرب للاعبين أو للإدارة من غير ما تغير معناها.",
-    explain: ["الشكل: said + (that) + جملة، أو told + الشخص + to + فعل. المثال: He told us to hold the line.",
+    explain: ["الشكل: he said + that + clause ، أو he told + person + to + verb. المثال: He told us to hold the line.",
       "الزمن بيرجع خطوة: is → was، will → would، can → could، have → had. المثال: He said the line was too high.",
       "السؤال بيتحول لـ asked if: He asked if we were ready. مفيش علامة سؤال بعدها.",
       "الفرق المهم: say مش بياخد شخص (He said that…)، وtell لازم ياخد شخص (He told us to…).",
@@ -93,7 +93,7 @@ module.exports = [
 
   V({ id: "U4-7-L04", titleEn: "B2 grammar: non-defining relative clauses", minutes: 32, prev: ["U4-7-L03"],
     goal: "تضيف معلومة عن لاعب أو مباراة جوه تقرير من غير ما تقطع الكلام.",
-    explain: ["الشكل: اسم + , + who/which/whose/where + معلومة + , + باقي الجملة. المثال: Ali, who joined in 2023, starts on the left.",
+    explain: ["الشكل: Ali, who joined in 2023, starts on the left. يعني: الاسم، وبعده فاصلة، وبعدها who أو which أو whose أو where، وبعدها معلومة إضافية، وبعدها فاصلة، وبعدها باقي الجملة.",
       "الفاصلة هي الفرق كله: المعلومة الإضافية مش محتاجة لتحديد الاسم، فلو شلتها الجملة تفضل مفهومة.",
       "who للناس · which للأشياء · whose للملكية · where للمكان · in which للطريقة.",
       "الغلط الشائع: ممنوع that بعد فاصلة. «Ali, that joined in 2023» غلط.",

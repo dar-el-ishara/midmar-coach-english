@@ -1,7 +1,7 @@
 /* MIDMAR FOOTBALL COACH ENGLISH — الواجهات */
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, V = (window.VIEWS = {});
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = (window.VIEWS = {});
 
   function speakRole(text, lang, role) {
     if (role) return role;
@@ -131,8 +131,8 @@
     var dur = mm + ":" + (ss < 10 ? "0" + ss : ss);
     var dimAr = { gist: "المعنى الإجمالي", detail: "معلومة محددة", number: "رقم في النص", intent: "نية المتكلم" };
     var h = '<div class="card tight">' +
-      '<div class="tiny">' + esc(L.level) + ' · إنجليزي أمريكي · صوت مولّد وقت البناء (مش تسجيل بشري) · ' + '<span data-lxdur="' + esc(id) + '">' + dur + '</span>' + ' · ' + L.wordCount + ' كلمة · ' + L.exercises.length + ' تدريب</div>' +
-      '<div style="font-weight:700;margin-top:6px">هدف السماع</div><div class="tiny">' + esc(L.goalAr) + '</div>' +
+      '<div class="tiny">' + escT(L.level) + ' · إنجليزي أمريكي · صوت مولّد وقت البناء (مش تسجيل بشري) · ' + '<span data-lxdur="' + esc(id) + '">' + dur + '</span>' + ' · ' + L.wordCount + ' كلمة · ' + L.exercises.length + ' تدريب</div>' +
+      '<div style="font-weight:700;margin-top:6px">هدف السماع</div><div class="tiny">' + escT(L.goalAr) + '</div>' +
       '<div class="tiny" style="margin-top:4px">المتكلمين: ' + esc((L.speakers || []).map(function (x) { return x.display; }).join(" · ")) + '</div>' +
       '<audio controls preload="none" data-lxaudio="' + esc(id) + '" src="' + esc(L.audioFile) + '" style="width:100%;margin-top:8px"></audio>' +
       '<div class="row wrap" style="margin-top:8px;gap:6px">' +
@@ -146,13 +146,13 @@
       '</div>';
 
     h += '<div class="card tight" data-lxfallback="' + esc(id) + '" hidden style="background:#FBF2D6;border-color:#E8D79A">' +
-      '<b>لو الصوت مشتغلش</b><div class="tiny">' + esc(L.offline.note) + '</div>' +
-      '<ol class="tiny" style="margin:6px 18px 0 0;padding:0">' + L.offline.steps.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ol></div>';
+      '<b>لو الصوت مشتغلش</b><div class="tiny">' + escT(L.offline.note) + '</div>' +
+      '<ol class="tiny" style="margin:6px 18px 0 0;padding:0">' + L.offline.steps.map(function (x) { return '<li>' + escT(x) + '</li>'; }).join("") + '</ol></div>';
 
     h += L.exercises.map(function (e, i) {
-      var box = '<div class="drill" data-lxe="' + i + '"><div class="tiny">' + esc(dimAr[e.dim] || e.dim) + '</div><div class="q">' + esc(e.q) + '</div>';
+      var box = '<div class="drill" data-lxe="' + i + '"><div class="tiny">' + escT(dimAr[e.dim] || e.dim) + '</div><div class="q">' + escT(e.q) + '</div>';
       if (e.type === "mcq" || e.type === "tf") {
-        box += MCE.order(e.options.length, "lx:" + id + ":" + i).map(function (k) { return '<button type="button" class="opt" data-lxopt="' + i + ':' + k + '">' + esc(e.options[k]) + '</button>'; }).join("");
+        box += MCE.order(e.options.length, "lx:" + id + ":" + i).map(function (k) { return '<button type="button" class="opt" data-lxopt="' + i + ':' + k + '">' + escT(e.options[k]) + '</button>'; }).join("");
       } else if (e.type === "gap") {
         box += '<input class="search" data-lxgap="' + i + '" placeholder="اكتب الكلمة الناقصة" style="margin-top:6px" />' +
           '<button type="button" class="btn small" style="margin-top:8px" data-lxcheck="' + i + '">تحقق</button>';
@@ -193,10 +193,10 @@
     }
 
     /* 1 الهدف */
-    h += sec("الهدف من الدرس", 1, '<div>' + esc(les.goal) + '</div>');
+    h += sec("الهدف من الدرس", 1, '<div>' + escT(les.goal) + '</div>');
 
     /* 2 الشرح المبسط */
-    h += sec("شرح مبسط بالعربي", 2, (les.explain || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join(""));
+    h += sec("شرح مبسط بالعربي", 2, (les.explain || []).map(function (p) { return '<p>' + escT(p) + '</p>'; }).join(""));
 
     /* 3 الكلمات الجديدة */
     var wHtml = (les.words || []).map(function (w, i) {
@@ -217,16 +217,16 @@
         return '<div class="word"><div class="row between"><div><b class="ltr">' + esc(s.sym) + '</b> <span class="w-tr">' + esc(s.name_ar || "") + '</span>' +
           (s.ipa ? ' <span class="tiny ltr">' + esc(s.ipa) + '</span>' : "") + '</div>' + speakBtn(s.example ? s.example.en : s.sym, "en") + '</div>' +
           (s.example ? '<div class="tiny ltr" style="text-align:left">' + esc(s.example.en) + ' — ' + esc(s.example.ar) + '</div>' : "") +
-          (s.tip ? '<div class="tiny">' + esc(s.tip) + '</div>' : "") + '</div>';
+          (s.tip ? '<div class="tiny">' + escT(s.tip) + '</div>' : "") + '</div>';
       }).join("");
     }
-    if (les.pronNote) sHtml += '<p>' + esc(les.pronNote) + '</p>';
+    if (les.pronNote) sHtml += '<p>' + escT(les.pronNote) + '</p>';
     sHtml += '<a class="btn ghost small" href="#/pron">قائمة أخطاء النطق المتوقعة للعربي</a>';
     h += sec("النطق", 4, sHtml);
 
     /* 5 القاعدة */
     if (les.rule) {
-      h += sec("القاعدة", 5, '<b>' + esc(les.rule.title) + '</b><p>' + esc(les.rule.body) + '</p>' +
+      h += sec("القاعدة", 5, '<b>' + escT(les.rule.title) + '</b><p>' + escT(les.rule.body) + '</p>' +
         (les.rule.examples || []).map(function (x) { return exBlock(x.e, x.a); }).join(""));
     } else {
       h += sec("القاعدة", 5, '<div class="tiny">الدرس ده مش محتاج قاعدة جديدة. اللي محتاجه هو الصوت والكلمات.</div>');
@@ -245,7 +245,7 @@
     /* 8 إنتاج (40%) */
     var prod = les.produce || [];
     var pHtml = prod.map(function (p, i) {
-      var out = '<div class="word"><div class="tiny">' + (p.type === "write" ? "اكتب" : "قول بصوت عالي") + '</div><div style="font-weight:700">' + esc(p.prompt) + '</div>' +
+      var out = '<div class="word"><div class="tiny">' + (p.type === "write" ? "اكتب" : "قول بصوت عالي") + '</div><div style="font-weight:700">' + escT(p.prompt) + '</div>' +
         '<div class="tiny">النموذج مخفي لحد ما تحاول — المحاولة الأول، بعدها النموذج.</div>';
       if (p.type === "write") {
         out += '<textarea class="search" data-prod="' + i + '" rows="2" placeholder="اكتب إجابتك بالإنجليزي" style="margin-top:8px;width:100%;font-family:inherit"></textarea>' +
@@ -269,7 +269,7 @@
     /* تدريب تفاعلي */
     var dHtml = (les.drills || []).map(function (d, i) {
       var dimAr = (MCE.C.dims.filter(function (x) { return x.id === d.dim; })[0] || {}).ar || d.dim;
-      var box = '<div class="drill" data-drill="' + i + '"><div class="tiny">' + esc(dimAr) + '</div><div class="q">' + esc(d.q) + '</div>';
+      var box = '<div class="drill" data-drill="' + i + '"><div class="tiny">' + escT(dimAr) + '</div><div class="q">' + escT(d.q) + '</div>';
       if (d.type === "order") {
         box += '<div class="order-slots" data-slots="' + i + '"></div>' +
           '<div class="row wrap" style="margin-top:8px" data-pool="' + i + '">' +
@@ -282,7 +282,7 @@
       } else {
         if (d.type === "listen") box += '<div class="row" style="margin-bottom:6px">' + speakBtn(d.word, "en") + '<span class="tiny">اسمع واختار</span></div>';
         box += MCE.order(d.options.length, "drill:" + id + ":" + i).map(function (k) {
-          return '<button type="button" class="opt" data-opt="' + i + ':' + k + '">' + esc(d.options[k]) + '</button>';
+          return '<button type="button" class="opt" data-opt="' + i + ':' + k + '">' + escT(d.options[k]) + '</button>';
         }).join("");
       }
       box += '<div class="feedback" data-fb="' + i + '" hidden></div></div>';
@@ -292,8 +292,8 @@
 
     /* 11 اختبار الفهم */
     var qHtml = (les.quiz || []).map(function (q, i) {
-      return '<div class="drill" data-quiz="' + i + '"><div class="q">' + esc(q.q) + '</div>' +
-        MCE.order(q.options.length, "quiz:" + id + ":" + i).map(function (k) { return '<button type="button" class="opt" data-qopt="' + i + ':' + k + '">' + esc(q.options[k]) + '</button>'; }).join("") +
+      return '<div class="drill" data-quiz="' + i + '"><div class="q">' + escT(q.q) + '</div>' +
+        MCE.order(q.options.length, "quiz:" + id + ":" + i).map(function (k) { return '<button type="button" class="opt" data-qopt="' + i + ':' + k + '">' + escT(q.options[k]) + '</button>'; }).join("") +
         '<div class="feedback" data-qfb="' + i + '" hidden></div></div>';
     }).join("");
     h += sec("اختبار الفهم", nBase + 2, qHtml + '<div id="quizResult" class="tiny"></div>');
@@ -315,8 +315,8 @@
     /* إعادة شرح أبسط */
     if (les.simpler) {
       h += '<details><summary>الشرح مش واضح؟ إعادة شرح أبسط + أمثلة مختلفة</summary>' +
-        '<p>' + esc(les.simpler.intro) + '</p>' +
-        '<ul>' + (les.simpler.bullets || []).map(function (b) { return '<li>' + esc(b) + '</li>'; }).join("") + '</ul>' +
+        '<p>' + escT(les.simpler.intro) + '</p>' +
+        '<ul>' + (les.simpler.bullets || []).map(function (b) { return '<li>' + escT(b) + '</li>'; }).join("") + '</ul>' +
         (les.simpler.examples || []).map(function (x) { return exBlock(x.e, x.a); }).join("") + '</details>';
     }
     if ((les.altExamples || []).length) {
@@ -349,7 +349,7 @@
 })();
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, V = window.VIEWS;
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = window.VIEWS;
   var speakBtn = V.speakBtn, exBlock = V.exBlock, sec = V.sec, pill = V.pill, bar = V.bar;
 
   V._dictState = { q: "", level: "all", pos: "all", domain: "all", section: "all", limit: 60 };
@@ -387,7 +387,7 @@
     h += '<div class="card" style="padding:4px 12px">' + list.slice(0, s.limit).map(function (g, i) {
       return '<div class="term" data-term="' + esc(g.id) + '"><div class="row between"><span><span class="t-en">' + esc(g.en) + '</span>' +
         (g.pron ? ' <span class="tiny">' + esc(g.pron) + '</span>' : "") + (g.ipa ? ' <span class="tiny ltr">' + esc(g.ipa) + '</span>' : "") + '</div>' + pill(g.level || "", "gray") + '</div>' +
-        '<div class="t-ar">' + esc(g.ar) + (g.pos ? " · " + esc(g.pos) : "") + '</div></div>';
+        '<div class="t-ar">' + escT(g.ar) + (g.pos ? " · " + esc(g.pos) : "") + '</div></div>';
     }).join("") + '</div>';
     if (list.length > s.limit) h += '<button type="button" class="btn ghost block" id="dictMore">اعرض أكتر (' + (list.length - s.limit) + ')</button>';
     return h;
@@ -402,22 +402,22 @@
     var ipaSrc = g.ipa_source === "cmudict-0.7b" ? "قاموس CMU (أمريكي عام)" : (g.ipa_source ? "بيانات الحروف" : "");
     var h = '<div class="card"><div class="row between"><div><div class="w-en" style="font-size:22px">' + esc(g.en) + '</div>' +
       '<div class="tiny ltr" style="text-align:left">' + esc(g.ipa || "") + '</div></div>' + speakBtn(gText(g), "en", "", "pron") + '</div>' +
-      '<div style="font-size:18px;font-weight:700;margin-top:6px">' + esc(g.ar) + '</div>' +
-      '<div class="tiny">' + esc(g.pron || "") + (g.pos ? " · " + esc(g.pos) : "") + (g.level ? " · " + esc(g.level) : "") + '</div>' +
-      (g.ipa_note ? '<div class="tiny">' + esc(g.ipa_note) + '</div>' : "") +
+      '<div style="font-size:18px;font-weight:700;margin-top:6px">' + escT(g.ar) + '</div>' +
+      '<div class="tiny">' + escT(g.pron || "") + (g.pos ? " · " + esc(g.pos) : "") + (g.level ? " · " + esc(g.level) : "") + '</div>' +
+      (g.ipa_note ? '<div class="tiny">' + escT(g.ipa_note) + '</div>' : "") +
       (ipaSrc ? '<div class="tiny">الرموز الصوتية: ' + esc(ipaSrc) + '</div>' : "") +
       (g.ukus ? '<div class="tiny">بريطاني/أمريكي: ' + esc(g.ukus) + '</div>' : "") +
       '</div>';
-    if (g.usage) h += sec("الاستخدام", 1, esc(g.usage));
+    if (g.usage) h += sec("الاستخدام", 1, escT(g.usage));
     if (g.ex_life) h += sec("مثال في الحياة", 2, exBlock(g.ex_life, g.ex_life_ar || ""));
     if (g.ex_pitch) h += sec("مثال في الملعب", 3, exBlock(g.ex_pitch, g.ex_pitch_ar || ""));
     if ((g.alts || []).length) h += sec("أمثلة من نفس الكلمة", 4, (g.alts || []).map(function (a) { return exBlock(a.e, a.a || ""); }).join(""));
-    if (g.confusable) h += sec("الفرق بين المتشابهات", 5, esc(g.confusable));
+    if (g.confusable) h += sec("الفرق بين المتشابهات", 5, escT(g.confusable));
     var mh = "";
     (g.mistake_items || []).forEach(function (m) {
       mh += '<div class="card tight" style="margin-bottom:8px"><div class="row between"><span style="color:#B4453A;font-weight:700">✗ ' + esc(m.wrong) + '</span>' +
         '<span style="color:#0E4B33;font-weight:700">✓ ' + esc(m.right) + '</span></div>' +
-        '<div class="tiny" style="margin-top:6px">' + esc(m.why) + '</div>' +
+        '<div class="tiny" style="margin-top:6px">' + escT(m.why) + '</div>' +
         '<div style="margin-top:6px">' + speakBtn(m.right, "en") + '</div></div>';
     });
     if ((g.mistake_refs || []).length) {
@@ -534,9 +534,9 @@
             }).join("") + '</div>';
         } else {
           if (it.audio) body += '<div class="row" style="margin-bottom:6px"><button type="button" class="btn small" data-speak="' + esc(it.audio) + '" data-lang="en">اسمع</button><span class="tiny">صوت المتصفح</span></div>';
-          body += '<div class="word"><div class="q">' + esc(it.q) + '</div>' +
+          body += '<div class="word"><div class="q">' + escT(it.q) + '</div>' +
             MCE.order(it.options.length, "ex:" + T.id + ":" + key).map(function (k) {
-              return '<button type="button" class="opt" data-exopt="' + key + ':' + k + '">' + esc(it.options[k]) + '</button>';
+              return '<button type="button" class="opt" data-exopt="' + key + ':' + k + '">' + escT(it.options[k]) + '</button>';
             }).join("") + '<div class="feedback" data-exfb="' + key + '" hidden></div></div>';
         }
       });
@@ -587,7 +587,7 @@
 })();
 (function () {
   "use strict";
-  var MCE = window.MCE, esc = MCE.esc, V = window.VIEWS;
+  var MCE = window.MCE, esc = MCE.esc, escT = MCE.escT, V = window.VIEWS;
   var speakBtn = V.speakBtn, exBlock = V.exBlock, sec = V.sec, pill = V.pill, bar = V.bar;
 
   /* ---------- المواقف ---------- */
@@ -597,7 +597,7 @@
     S.forEach(function (s, i) {
       h += '<a class="card" style="display:block;text-decoration:none;color:inherit" href="#/scenario/' + esc(s.id) + '">' +
         '<div class="row between"><b>' + (i + 1) + '. ' + esc(s.title) + '</b>' + pill(s.level || "", "gray") + '</div>' +
-        '<div class="tiny">' + esc(s.situation) + '</div></a>';
+        '<div class="tiny">' + escT(s.situation) + '</div></a>';
     });
     return h;
   };
@@ -605,10 +605,10 @@
   V.scenario = function (id) {
     var s = (window.SCENARIOS || []).filter(function (x) { return x.id === id; })[0];
     if (!s) return '<div class="empty">الموقف مش موجود.</div>';
-    var h = '<div class="lesson-head"><h1>' + esc(s.title) + '</h1><div class="tiny">' + esc(s.situation) + '</div></div>';
+    var h = '<div class="lesson-head"><h1>' + esc(s.title) + '</h1><div class="tiny">' + escT(s.situation) + '</div></div>';
     h += sec("عبارات مفتاحية", 1, (s.phrases || []).map(function (p) {
       return '<div class="word"><div class="row between"><span class="en" style="font-weight:700">' + esc(p.en) + '</span>' + speakBtn(p.en, "en") + '</div>' +
-        '<div class="tiny">' + esc(p.pron || "") + ' — ' + esc(p.ar) + '</div>' + (p.note ? '<div class="tiny">' + esc(p.note) + '</div>' : "") + '</div>';
+        '<div class="tiny">' + escT(p.pron || "") + ' — ' + escT(p.ar) + '</div>' + (p.note ? '<div class="tiny">' + escT(p.note) + '</div>' : "") + '</div>';
     }).join(""));
     h += sec("الحوار كامل", 2, (s.dialogue || []).map(function (l) {
       return '<div class="ex"><div class="row between"><span class="tiny">' + esc(l.who) + '</span>' + speakBtn(l.en, "en") + '</div>' +
@@ -616,9 +616,9 @@
     }).join(""));
     if ((s.practice || []).length) {
       h += sec("تدرّب: اختار الرد المناسب", 3, s.practice.map(function (p, i) {
-        return '<div class="drill" data-sp="' + i + '"><div class="q">' + esc(p.q) + '</div>' +
-          MCE.order(p.options.length, "sp:" + s.id + ":" + i).map(function (k) { return '<button type="button" class="opt" data-spopt="' + i + ':' + k + '">' + esc(p.options[k]) + '</button>'; }).join("") +
-          '<div class="feedback" data-spfb="' + i + '" hidden>' + esc(p.why || "") + '</div></div>';
+        return '<div class="drill" data-sp="' + i + '"><div class="q">' + escT(p.q) + '</div>' +
+          MCE.order(p.options.length, "sp:" + s.id + ":" + i).map(function (k) { return '<button type="button" class="opt" data-spopt="' + i + ':' + k + '">' + escT(p.options[k]) + '</button>'; }).join("") +
+          '<div class="feedback" data-spfb="' + i + '" hidden>' + escT(p.why || "") + '</div></div>';
       }).join(""));
     }
     if ((s.checklist || []).length) h += sec("تشيك ليست قبل الموقف", 4, '<ul>' + s.checklist.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join("") + '</ul>');
@@ -631,9 +631,9 @@
     var h = '<h1>أخطاء النطق المتوقعة</h1><p class="muted">دي الأخطاء اللي بتحصل مع أي حد بيتكلم عربي وهو بيتعلم إنجليزي. مش عيب — دي خريطة تصلّحها مرة واحدة.</p>';
     errs.forEach(function (e, i) {
       h += '<div class="card"><b>' + (i + 1) + '. ' + esc(e.ar) + '</b>' +
-        '<div class="tiny">مثال الغلط: ' + esc(e.example) + '</div>' +
-        '<div style="margin-top:6px">' + esc(e.fix) + '</div>' +
-        '<div class="tiny" style="margin-top:6px">تدريب: ' + esc(e.drill) + ' ' + speakBtn(e.drill.replace(/^[^:]*:\s*/, ""), "en") + '</div></div>';
+        '<div class="tiny">مثال الغلط: ' + escT(e.example) + '</div>' +
+        '<div style="margin-top:6px">' + escT(e.fix) + '</div>' +
+        '<div class="tiny" style="margin-top:6px">تدريب: ' + escT(e.drill) + ' ' + speakBtn(e.drill.replace(/^[^:]*:\s*/, ""), "en") + '</div></div>';
     });
     return h;
   };
