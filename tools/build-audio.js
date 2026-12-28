@@ -151,6 +151,7 @@ Object.keys(L).forEach((lid) => {
 /* طبقة ٣: المعجم — من عقد الصوت اللي وكيل المعجم جهّزه (docs/glossary-audio-manifest.json):
    حرف = اسم الحرف + صوته + كلمة المثال · word+example = الكلمة ثم المثال · word = الكلمة بس. */
 const GAUDIO = {};
+const G_IDS = new Set((G || []).map((g) => String(g.id || "")));
 const GAM_PATH = D("docs/glossary-audio-manifest.json");
 if (fs.existsSync(GAM_PATH)) {
   const gam = JSON.parse(fs.readFileSync(GAM_PATH, "utf8"));
@@ -158,6 +159,12 @@ if (fs.existsSync(GAM_PATH)) {
     if (!it || !it.text) return;
     add(it.text, "pron", 3, "glossary", null);
     if (it.id) GAUDIO[it.id] = it.text;
+    /* لو المعجم دمج مدخلين، الـid المسحوب يفضل مربوط بنفس النص (صفر رابط مكسور) */
+    if (it.id && !G_IDS.has(String(it.id))) {
+      const tw = String(it.text || "").trim().toLowerCase();
+      const twin = G.filter((g) => String(g.en || "").trim().toLowerCase() === tw.split(".")[0].trim())[0];
+      if (twin && twin.id && twin.id !== it.id) GAUDIO[twin.id] = GAUDIO[twin.id] || it.text;
+    }
   });
 } else {
   G.forEach((g) => { if (g.en) add(g.en, "pron", 3, "glossary", HOLD_GLOSSARY); });
