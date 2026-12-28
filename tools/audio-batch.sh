@@ -30,6 +30,17 @@ while IFS=$'\t' read -r f1 f2 f3 f4; do
 done < "$MAP"
 echo "بنود في الخريطة: $(wc -l < /tmp/mce-batch-map.tsv)"
 
+# بوابة الفحص — قبل الدمج: وجود · سلامة · مش صامت · تكرار · النص مطابق
+echo "— فحص الدفعة قبل الدمج —"
+if ! node tools/audio-qa.js --incoming --map /tmp/mce-batch-map.tsv | tee /tmp/mce-qa-pre.txt | tail -3; then
+  echo "الفحص فشل — الدفعة مااتدمجتش" >&2; exit 1
+fi
+prefail=$(grep -o 'فاشل: [0-9]*' /tmp/mce-qa-pre.txt | grep -o '[0-9]*' | tail -1)
+if [ "${prefail:-0}" != "0" ]; then
+  echo "الفحص لقي ${prefail} ملف فاشل — الدفعة مااتدمجتش. التفاصيل في docs/audio-qa.json" >&2
+  exit 1
+fi
+
 node tools/audio-ingest.js /tmp/mce-batch-map.tsv | tail -4
 
 rm -rf /tmp/relnow && mkdir -p /tmp/relnow
@@ -44,6 +55,9 @@ if [ -n "$(ls -A /tmp/relnow 2>/dev/null)" ]; then bash tools/release-upload.sh 
 
 node tools/build.js >/dev/null
 node tools/build-audio.js | tail -2
+# بوابة الفحص — بعد البناء والرفع: الرابط اللي التطبيق بيحسبه لازم يرجّع ٢٠٠
+echo "— فحص الدفعة بعد الرفع —"
+node tools/audio-qa.js --map /tmp/mce-batch-map.tsv | tail -3
 node tools/stats.js >/dev/null
 node -e 'const g=require("./audio/generated.json");const m=require("./audio/manifest.json");
 const byId={};m.entries.forEach(e=>byId[e.id]=e);const t={};
