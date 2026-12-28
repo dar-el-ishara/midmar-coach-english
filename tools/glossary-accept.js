@@ -118,7 +118,7 @@ fs.writeFileSync(path.join(ROOT, "docs", "human-review", "terms-need-expert.md")
 const pitch = data.filter((g) => g.ex_pitch && !g.ex_pitch_ar);
 fs.writeFileSync(path.join(ROOT, "docs", "human-review", "pitch-examples-ar.md"), [
   "# أمثلة ملعب محتاجة ترجمة عربية", "",
-  "**مفيش ترجمة اتكتبت.** دي قايمة عمل للمترجم/المدرب: كل سطر فيه الجملة الإنجليزية ومعناها العربي المطلوب.", "",
+  pitch.length ? "**قايمة عمل.** السطور دي لسه بلا ترجمة عربية." : "خلصت: كل أمثلة الملعب بقى ليها ترجمة عربية (docs/pitch-ar-fixes.json). الملف ده بيفضل فاضي كإشارة إن مفيش حاجة ناقصة.", "",
   "العدد: " + pitch.length + " مصطلح.", "",
   "| # | المصطلح | الجملة الإنجليزية | الترجمة (تتكتب) |", "|---|---|---|---|",
   ...pitch.map((g, i) => "| " + (i + 1) + " | " + g.en + " | " + g.ex_pitch + " |  |")

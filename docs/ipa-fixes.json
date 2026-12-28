@@ -5,9 +5,9 @@
    "id": "acl-injury",
    "en": "ACL Injury",
    "before": {
-    "ipa": "",
-    "ipa_source": "",
-    "ipa_note": "نطق بالحروف بس"
+    "ipa": "ˌeɪ siː ˈɛl ˈɪndʒɚi",
+    "ipa_source": "CMUdict 0.7b (أسماء الحروف A وC وL + كلمة injury) · https://en.wiktionary.org/wiki/injury",
+    "ipa_note": "الأحرف من مدخلات CMUdict للحروف، وinjury /ˈɪndʒɚi/ من نفس القاموس"
    },
    "after": {
     "ipa": "ˌeɪ siː ˈɛl ˈɪndʒɚi",
@@ -19,9 +19,9 @@
    "id": "adductors",
    "en": "Adductors",
    "before": {
-    "ipa": "",
-    "ipa_source": "",
-    "ipa_note": "نطق بالحروف بس"
+    "ipa": "əˈdʌktəɹz",
+    "ipa_source": "https://en.wiktionary.org/wiki/adductor (General American /əˈdʌktəɹ/) + جمع s",
+    "ipa_note": "الجمع بإضافة z على نهاية المفرد المنشورة"
    },
    "after": {
     "ipa": "əˈdʌktəɹz",
@@ -33,9 +33,9 @@
    "id": "futsal-ball",
    "en": "futsal ball",
    "before": {
-    "ipa": "",
-    "ipa_source": "",
-    "ipa_note": "نطق بالحروف بس"
+    "ipa": "ˈfʊtsæl bɔl",
+    "ipa_source": "https://en.wiktionary.org/wiki/futsal (/ˈfʊtsæl/) + CMUdict ball (/ˈbɔl/)",
+    "ipa_note": "كلمتين، كل واحدة من مصدرها"
    },
    "after": {
     "ipa": "ˈfʊtsæl bɔl",
@@ -47,9 +47,9 @@
    "id": "glutes",
    "en": "Glutes",
    "before": {
-    "ipa": "",
-    "ipa_source": "",
-    "ipa_note": "نطق بالحروف بس"
+    "ipa": "ɡluːts",
+    "ipa_source": "https://en.wiktionary.org/wiki/glute (/ɡluːt/) + جمع s",
+    "ipa_note": "الجمع بإضافة s على نهاية المفرد المنشورة"
    },
    "after": {
     "ipa": "ɡluːts",
@@ -61,9 +61,9 @@
    "id": "ppda",
    "en": "PPDA",
    "before": {
-    "ipa": "",
-    "ipa_source": "",
-    "ipa_note": "نطق بالحروف بس"
+    "ipa": "ˌpiː piː ˈdiː ˈeɪ",
+    "ipa_source": "CMUdict 0.7b (أسماء الحروف P وD وA)",
+    "ipa_note": "اختصار بيتنطق حروف، والنطق من مدخلات الحروف"
    },
    "after": {
     "ipa": "ˌpiː piː ˈdiː ˈeɪ",
@@ -75,9 +75,9 @@
    "id": "rpe",
    "en": "RPE",
    "before": {
-    "ipa": "",
-    "ipa_source": "",
-    "ipa_note": "نطق بالحروف بس"
+    "ipa": "ˌɑr piː ˈiː",
+    "ipa_source": "CMUdict 0.7b (أسماء الحروف R وP وE)",
+    "ipa_note": "اختصار بيتنطق حروف، والنطق من مدخلات الحروف"
    },
    "after": {
     "ipa": "ˌɑr piː ˈiː",

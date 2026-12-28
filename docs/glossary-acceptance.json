@@ -5,8 +5,8 @@
   "withoutIpa": 3,
   "ipaFixedNow": 6,
   "needsExpert": 3,
-  "okAllAxes": 1615,
-  "needsReview": 232,
+  "okAllAxes": 1842,
+  "needsReview": 5,
   "issues": [
    {
     "axis": "writing",
@@ -22,7 +22,7 @@
    },
    {
     "axis": "context",
-    "count": 228
+    "count": 0
    },
    {
     "axis": "pron",
@@ -38,10 +38,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/eɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "a-coach",
@@ -50,10 +48,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ə ˈkoʊtʃ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "a-little",
@@ -212,10 +208,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈækʃən/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "action-points",
@@ -384,10 +378,8 @@
    "pos": "ظرف",
    "level": "Pre-A1",
    "ipa": "/əɡˈɛn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "age",
@@ -546,10 +538,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈælfəˌbɛt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "already",
@@ -688,10 +678,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈænsɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "anticipate",
@@ -830,10 +818,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈɑr ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "area",
@@ -1262,10 +1248,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/biː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "back",
@@ -1274,10 +1258,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈbæk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "back-four",
@@ -1386,10 +1368,8 @@
    "pos": "اسم جمع",
    "level": "Pre-A1",
    "ipa": "/ˈbɔlz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "bandage",
@@ -1498,10 +1478,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/bɪɡˈɪnɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "behavior",
@@ -1600,10 +1578,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈbɛtɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "between",
@@ -1672,10 +1648,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈblæk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "blind-side-run",
@@ -1704,10 +1678,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈblu/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "boarding-pass",
@@ -1776,10 +1748,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈbɑks/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "box-to-box-midfielder",
@@ -1808,10 +1778,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈbrɛd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "break",
@@ -1840,10 +1808,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈbrɛkfəst/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "bring",
@@ -1962,10 +1928,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/siː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "calf",
@@ -2074,10 +2038,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈkæn ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "can-t",
@@ -2126,10 +2088,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈkæpətəl ˈlɛtɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "captain",
@@ -2198,10 +2158,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈkætʃ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "catching",
@@ -2220,10 +2178,8 @@
    "pos": "اسم جمع",
    "level": "Pre-A1",
    "ipa": "/ˈkæts/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "center-back",
@@ -2262,10 +2218,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈsɛntɚ ˈspɑt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "central-midfielder",
@@ -2324,10 +2278,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈtʃeɪndʒ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "change-of-direction",
@@ -2496,10 +2448,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈtʃɪkən/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "child-protection",
@@ -2528,10 +2478,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈsɝkəl/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "claim",
@@ -2730,10 +2678,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈkɑfi/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "cold",
@@ -2762,10 +2708,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈkʌm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "come-back",
@@ -2804,10 +2748,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/kəˈmænd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "command-the-box",
@@ -3066,10 +3008,8 @@
    "pos": "اسم جمع",
    "level": "Pre-A1",
    "ipa": "/ˈkoʊnz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "conference",
@@ -3288,10 +3228,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈkɔrnɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "corner-flag",
@@ -3610,10 +3548,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/diː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "daily",
@@ -4432,10 +4368,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/iː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "earlier",
@@ -4494,10 +4428,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈeɪt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "eighteen",
@@ -4506,10 +4438,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/eɪˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "eighty",
@@ -4518,10 +4448,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈeɪti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "eighty-five",
@@ -4530,10 +4458,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈeɪti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "elevate",
@@ -4552,10 +4478,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ɪˈlɛvən/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "email",
@@ -4584,10 +4508,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈɛmpti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "enclose",
@@ -4846,10 +4768,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ɪkskˈjus ˈmi/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "exercise",
@@ -4998,10 +4918,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/ef/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "face",
@@ -5020,10 +4938,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈfeɪs ˈitʃ ˈʌðɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "face-forward",
@@ -5112,10 +5028,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈfɑr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "far-post",
@@ -5134,10 +5048,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈfæst/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "faster",
@@ -5276,10 +5188,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/fɪfˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "fifty",
@@ -5288,10 +5198,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfɪfti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "fifty-five",
@@ -5300,10 +5208,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfɪfti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "final-test",
@@ -5372,10 +5278,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈfaɪn ˈθæŋk ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "finish",
@@ -5484,10 +5388,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈfɝst ˈneɪm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "first-time",
@@ -5526,10 +5428,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈfɪʃ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "fitness",
@@ -5548,10 +5448,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "fix",
@@ -5680,10 +5578,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈfɑloʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "follow-up",
@@ -5722,10 +5618,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈfʊt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "football",
@@ -5824,10 +5718,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfɔrti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "forty-five",
@@ -5836,10 +5728,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfɔrti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "forward-run",
@@ -5868,10 +5758,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfɔr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "fourteen",
@@ -5880,10 +5768,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈfɔrˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "fracture",
@@ -5962,10 +5848,8 @@
    "pos": "حرف جر",
    "level": "Pre-A1",
    "ipa": "/ˈfrʌm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "from-my-point-of-view",
@@ -5994,10 +5878,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈfrut/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "full",
@@ -6006,10 +5888,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈfʊl/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "full-back",
@@ -6088,10 +5968,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/dʒiː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "game",
@@ -6190,10 +6068,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈɡɛt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "get-back",
@@ -6422,10 +6298,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈɡʊd ˈivnɪŋ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "good-job",
@@ -6444,10 +6318,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈɡʊd ˈmɔrnɪŋ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "good-movement",
@@ -6476,10 +6348,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˌɡʊdˈbaɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "got",
@@ -6538,10 +6408,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈɡrin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "grid",
@@ -6620,10 +6488,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/eɪtʃ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "habit",
@@ -6652,10 +6518,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈhæf/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "half-a-pitch",
@@ -6824,10 +6688,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈhi ˈɪz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "head",
@@ -6836,10 +6698,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈhɛd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "head-coach",
@@ -6928,10 +6788,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/həˈloʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "help",
@@ -6960,10 +6818,8 @@
    "pos": "صفة ملكية",
    "level": "A1",
    "ipa": "/ˈhɝ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "her-team",
@@ -6982,10 +6838,8 @@
    "pos": "ظرف",
    "level": "Pre-A1",
    "ipa": "/ˈhir/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "hi",
@@ -6994,10 +6848,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈhaɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "high-ball",
@@ -7076,10 +6928,8 @@
    "pos": "صفة ملكية",
    "level": "A1",
    "ipa": "/ˈhɪz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "his-team",
@@ -7108,10 +6958,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈhoʊld/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "hold-on",
@@ -7290,10 +7138,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈhaʊ ˈɑr ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "how-can-i-help",
@@ -7382,10 +7228,8 @@
    "pos": "فعل",
    "level": "A1",
    "ipa": "/ˈhɝt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "hydration",
@@ -7404,10 +7248,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/aɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "i-agree-with-that",
@@ -7426,10 +7268,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈaɪ ˈæm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "i-am-writing-to",
@@ -7538,10 +7378,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈaɪ ˈwɝk ˈwɪð/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "i-would-be-grateful",
@@ -7950,10 +7788,8 @@
    "pos": "اسم جمع",
    "level": "Pre-A1",
    "ipa": "/ˌɪnstˈrʌkʃənz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "insurance",
@@ -8042,10 +7878,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈɪz ˈɪt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "is-organized",
@@ -8074,10 +7908,8 @@
    "pos": "اختصار",
    "level": "Pre-A1",
    "ipa": "/ˈɪzənt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "issue",
@@ -8116,10 +7948,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/dʒeɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "jacket",
@@ -8158,10 +7988,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈdʒɑɡ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "joint",
@@ -8190,10 +8018,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈdʒʌmp/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "just-water",
@@ -8222,10 +8048,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/keɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "keep",
@@ -8234,10 +8058,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈkip/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "keep-going",
@@ -8366,10 +8188,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈkɪk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "kick-off",
@@ -8438,10 +8258,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/el/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "laces",
@@ -8460,10 +8278,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈlædɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "landlord",
@@ -8492,10 +8308,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈlæp/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "large",
@@ -8524,10 +8338,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈlæst ˈneɪm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "last-night",
@@ -8736,10 +8548,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈlɛtɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "level",
@@ -8748,10 +8558,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈlɛvəl/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "license",
@@ -8810,10 +8618,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈlaɪn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "line-up",
@@ -8872,10 +8678,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈlɪsən/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "listen-carefully",
@@ -8974,10 +8778,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈlʊk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "look-at-me",
@@ -9126,10 +8928,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/em/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "made",
@@ -9188,10 +8988,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈmeɪk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "make-a-run",
@@ -9480,10 +9278,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈmit/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "mechanism",
@@ -9712,10 +9508,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈmɪlk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "mini-goal",
@@ -9734,10 +9528,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈmɪnət/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "minutes",
@@ -9776,10 +9568,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/mɪsˈteɪk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "misunderstanding",
@@ -9908,10 +9698,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈmuv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "movement",
@@ -9990,10 +9778,8 @@
    "pos": "صفة ملكية",
    "level": "A1",
    "ipa": "/ˈmaɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "my-expectation-is",
@@ -10012,10 +9798,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈmaɪ ˈneɪm ˈɪz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "my-player",
@@ -10034,10 +9818,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/en/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "name",
@@ -10056,10 +9838,8 @@
    "pos": "حرف جر",
    "level": "A1",
    "ipa": "/ˈnɪr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "near-post",
@@ -10158,10 +9938,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈnu/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "next",
@@ -10250,10 +10028,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈnaɪs ˈtu ˈmit ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "nice-to-see-you",
@@ -10282,10 +10058,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈnaɪn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "nineteen",
@@ -10294,10 +10068,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈnaɪnˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "ninety",
@@ -10306,10 +10078,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈnaɪnti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "ninety-five",
@@ -10318,10 +10088,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈnaɪnti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "no",
@@ -10490,10 +10258,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/oʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "o-clock",
@@ -10512,10 +10278,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈɑbdʒɛkt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "objective",
@@ -10594,10 +10358,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˌoʊˈkeɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "old",
@@ -10606,10 +10368,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈoʊld/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "on",
@@ -10688,10 +10448,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈwʌn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "one-ball-each",
@@ -10712,8 +10470,7 @@
    "ipa": "/ˈwʌn ˈhʌndrəd/",
    "status": "needs-review",
    "problems": [
-    "translation: الترجمة مش عربية",
-    "context: مثال الملعب بلا ترجمة عربية"
+    "translation: الترجمة مش عربية"
    ]
   },
   {
@@ -10743,10 +10500,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈwʌn ˈmɔr ˈtaɪm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "one-thing-at-a-time",
@@ -10875,10 +10630,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈɔrəndʒ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "order",
@@ -10959,10 +10712,8 @@
    "pos": "صفة ملكية",
    "level": "A1",
    "ipa": "/ˈaʊɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "our-academy",
@@ -11111,10 +10862,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/piː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "package",
@@ -11223,10 +10972,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈpæs/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "pass-accuracy",
@@ -11265,10 +11012,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈpæs ˈɪt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "pass-the-ball",
@@ -11297,10 +11042,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈpæsəz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "passing",
@@ -11429,10 +11172,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈpɛnəlti ˈspɑt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "penetration",
@@ -11563,10 +11304,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈfɪzioʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "physiotherapist",
@@ -11595,10 +11334,8 @@
    "pos": "فعل مركب",
    "level": "Pre-A1",
    "ipa": "/ˈpɪk ˈʌp/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "pitch",
@@ -11817,10 +11554,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈpliz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "plyometrics",
@@ -12381,10 +12116,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/proʊˌnʌnsiˈeɪʃən/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "proof-of-address",
@@ -12463,10 +12196,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈpʊt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "q",
@@ -12475,10 +12206,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/kjuː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "quadriceps",
@@ -12577,10 +12306,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈkwɪk/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "quick-break",
@@ -12639,10 +12366,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/ɑːr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "ran",
@@ -12691,10 +12416,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈrɛd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "readiness",
@@ -12723,10 +12446,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈrɛdi/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "ready-for",
@@ -12735,10 +12456,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈrɛdi ˈfɔr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "realistic",
@@ -12887,10 +12606,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈrɛd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "red-card",
@@ -13109,10 +12826,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈrɛp/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "repair",
@@ -13131,10 +12846,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/rɪˈpit/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "repeated-sprint-ability",
@@ -13463,10 +13176,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˌrivˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "rhythm",
@@ -13485,10 +13196,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈraɪs/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "right-back",
@@ -13627,10 +13336,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈrʌnɪŋ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "runs",
@@ -13639,10 +13346,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈrʌnz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "runs-in-behind",
@@ -13671,10 +13376,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/es/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "safe",
@@ -13843,10 +13546,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈseɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "scale",
@@ -14055,10 +13756,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈsi ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "self-assessment",
@@ -14277,10 +13976,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɛvən/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "seventeen",
@@ -14289,10 +13986,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɛvənˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "seventy",
@@ -14301,10 +13996,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɛvənti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "seventy-five",
@@ -14313,10 +14006,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɛvənti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "shall",
@@ -14335,10 +14026,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈʃeɪp/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "sharp",
@@ -14357,10 +14046,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈʃi ˈɪz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "shielding",
@@ -14429,10 +14116,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈʃɔrt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "short-pass",
@@ -14521,10 +14206,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈʃoʊldɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "show",
@@ -14583,10 +14266,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈsaɪdˌlaɪn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "sidelined",
@@ -14605,10 +14286,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈsaɪn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "signal",
@@ -14697,10 +14376,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɪks/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "sixteen",
@@ -14709,10 +14386,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/sɪksˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "sixty",
@@ -14721,10 +14396,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɪksti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "sixty-five",
@@ -14733,10 +14406,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈsɪksti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "size",
@@ -14885,10 +14556,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈsmɔl ˈlɛtɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "small-strain",
@@ -15007,10 +14676,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈsɔr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "soreness",
@@ -15029,10 +14696,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈsɑri/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "sorry-for",
@@ -15051,10 +14716,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈsaʊnd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "space",
@@ -15153,10 +14816,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈspɛl/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "spicy",
@@ -15315,10 +14976,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈstænd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "standard",
@@ -15447,10 +15106,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈsteɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "stay-compact",
@@ -15659,10 +15316,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈstrɔŋ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "strong-point",
@@ -15931,10 +15586,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/tiː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "table",
@@ -16003,10 +15656,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈtæktɪks ˈbɔrd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "tagging",
@@ -16095,10 +15746,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈtɔl/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "taper",
@@ -16157,10 +15806,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "teach",
@@ -16319,10 +15966,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈtɛn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "tendon",
@@ -16351,10 +15996,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈtɛst/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "thank-you",
@@ -16363,10 +16006,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈθæŋk ˈju/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "thank-you-all",
@@ -16485,10 +16126,8 @@
    "pos": "صفة ملكية",
    "level": "A1",
    "ipa": "/ˈðɛr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "their-coach",
@@ -16517,10 +16156,8 @@
    "pos": "ظرف",
    "level": "Pre-A1",
    "ipa": "/ˈðɛr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "there-are",
@@ -16529,10 +16166,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈðɛr ˈɑr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "there-is",
@@ -16541,10 +16176,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈðɛr ˈɪz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "therefore",
@@ -16563,10 +16196,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈðiz ˈɑr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "they-are",
@@ -16575,10 +16206,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈðeɪ ˈɑr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "thigh",
@@ -16587,10 +16216,8 @@
    "pos": "اسم",
    "level": "A1",
    "ipa": "/ˈθaɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "thing",
@@ -16639,10 +16266,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈθɝˈtin/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "thirty",
@@ -16651,10 +16276,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈθɝˌdi/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "thirty-five",
@@ -16663,10 +16286,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈθɝˌdi ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "this",
@@ -16675,10 +16296,8 @@
    "pos": "ضمير",
    "level": "Pre-A1",
    "ipa": "/ˈðɪs/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "this-is",
@@ -16687,10 +16306,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈðɪs ˈɪz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "this-leads-to",
@@ -16749,10 +16366,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈθri/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "three-times",
@@ -16781,10 +16396,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈθroʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "throw-in",
@@ -16873,10 +16486,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈtaɪɚd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "to-sum-up",
@@ -17255,10 +16866,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈtɝn/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "turn-left",
@@ -17307,10 +16916,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈtwɛlv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "twenty",
@@ -17319,10 +16926,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈtwɛnti/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "twenty-five",
@@ -17331,10 +16936,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈtwɛnti ˈfaɪv/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "twice",
@@ -17363,10 +16966,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈtu/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "two-groups",
@@ -17385,10 +16986,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈtu ˈlaɪnz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "two-touches",
@@ -17417,10 +17016,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/juː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "under",
@@ -17469,10 +17066,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˌʌndɚsˈtænd/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "unless",
@@ -17561,10 +17156,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/viː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "valid",
@@ -17583,10 +17176,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈvɛdʒtəbəlz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "very",
@@ -17635,10 +17226,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈvɔɪs/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "volley",
@@ -17677,10 +17266,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/ˈdʌbəljuː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "wait",
@@ -17689,10 +17276,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈweɪt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "waiter",
@@ -17821,10 +17406,8 @@
    "pos": "فعل أمر",
    "level": "Pre-A1",
    "ipa": "/ˈwɑtʃ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "watch-me",
@@ -17863,10 +17446,8 @@
    "pos": "اسم",
    "level": "Pre-A1",
    "ipa": "/ˈwɔtɚ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "water-bottle",
@@ -17895,10 +17476,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈwi ˈɑr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "we-are-done",
@@ -18087,10 +17666,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈwɛlkəm/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "well-done",
@@ -18169,10 +17746,8 @@
    "pos": "أداة سؤال",
    "level": "Pre-A1",
    "ipa": "/ˈwʌt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "what-do-you-think",
@@ -18251,10 +17826,8 @@
    "pos": "أداة سؤال",
    "level": "Pre-A1",
    "ipa": "/ˈwɛr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "whereas",
@@ -18283,10 +17856,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈwaɪt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "who",
@@ -18295,10 +17866,8 @@
    "pos": "أداة سؤال",
    "level": "Pre-A1",
    "ipa": "/ˈhu/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "who-takes-this-action",
@@ -18627,10 +18196,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈwɝs/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "would-like",
@@ -18669,10 +18236,8 @@
    "pos": "فعل",
    "level": "Pre-A1",
    "ipa": "/ˈraɪt/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "writing",
@@ -18711,10 +18276,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/eks/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "x-ray",
@@ -18733,10 +18296,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/waɪ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "year",
@@ -18755,10 +18316,8 @@
    "pos": "اسم جمع",
    "level": "Pre-A1",
    "ipa": "/ˈjɪrz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "years-old",
@@ -18777,10 +18336,8 @@
    "pos": "صفة",
    "level": "Pre-A1",
    "ipa": "/ˈjɛloʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "yellow-card",
@@ -18829,10 +18386,8 @@
    "pos": "تعبير",
    "level": "A1",
    "ipa": "/ˈju ˈɑr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "you-are-improving",
@@ -18851,10 +18406,8 @@
    "pos": "صفة",
    "level": "A1",
    "ipa": "/ˈjʌŋ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "young-players",
@@ -18863,10 +18416,8 @@
    "pos": "تعبير",
    "level": "Pre-A1",
    "ipa": "/ˈjʌŋ ˈpleɪɚz/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "your",
@@ -18875,10 +18426,8 @@
    "pos": "صفة ملكية",
    "level": "A1",
    "ipa": "/ˈjɔr/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "your-team",
@@ -18927,10 +18476,8 @@
    "pos": "حرف",
    "level": "Pre-A1",
    "ipa": "/ziː/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "zero",
@@ -18939,10 +18486,8 @@
    "pos": "عدد",
    "level": "Pre-A1",
    "ipa": "/ˈzɪroʊ/",
-   "status": "needs-review",
-   "problems": [
-    "context: مثال الملعب بلا ترجمة عربية"
-   ]
+   "status": "ok",
+   "problems": []
   },
   {
    "id": "zonal-marking",
