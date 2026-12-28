@@ -4910,7 +4910,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب تقرير لاعب 300 كلمة (5 فقرات)",
-    "model": "Summary: a right-back with strong physical qualities and high potential. Technical: his first touch is reliable and his crossing is consistent. Tactical: positioning is average and he is occasionally late to cover. Physical: endurance is high and he completed ninety minutes in eight matches. Mental: focus is good but he reacts to provocation. Evidence: eight matches and video review. Recommendations: extra positioning work, weaker-foot practice twice a week, and a review in two months."
+    "model": "Player report — Ali Hassan, center-back, under-16 group, season 2026/27. Ali is sixteen and has been with the academy for three years. He plays on the left side of a back four and has also covered left-back in two matches this season. Profile: right-footed, 178 cm, calm in possession and comfortable stepping into midfield with the ball.\n\nStrengths. His first strength is defensive positioning: in the last five matches he made 11 interceptions, more than any other defender in the group. His second strength is his range of passing. He completed 84 percent of his forward passes and switched play to the right side nine times in the last two matches, which is exactly what the team needs against a compact block.\n\nWeaknesses. The first weakness is aerial duels. He won four of nine aerial duels this month, and two of the five he lost led directly to shots. The second weakness is recovery speed when the line is high: in the match against Nasr he was beaten twice in behind, and both times he was three meters behind the runner when the pass was played.\n\nMatch evidence. Against Nasr he was excellent on the ball, with 62 passes and only four lost, but he was exposed twice in behind. Against Ahly he won most of his duels but his distribution was slow under pressure and he played six back passes to the keeper in the first half.\n\nDevelopment plan. For the next six weeks he will do two things: a ten-minute heading program after every session, and a weekly video review of his body shape when the ball travels behind him. Success will be measured by three numbers: aerial duels won above 60 percent, no more than one ball played in behind per match, and forward pass accuracy above 85 percent."
    },
    {
     "type": "say",
@@ -5446,8 +5446,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "write",
-    "prompt": "اكتب تقييم عملي من 3 لقطات",
-    "model": "Clip one: he wins the second ball, pressing 4. Clip two: he is late to cover, positioning 2. Clip three: he crosses accurately, technical 4. Overall: a reliable defender who needs positioning work. Recommendation: cover drills twice a week."
+    "prompt": "قارن تقييمك بالكارت",
+    "model": "Clip card 1 · minute 12 · right half-space · he steps in front of the midfielder and wins the second ball · possession kept, no shot · pressing 4.\nClip card 2 · minute 31 · own box, far post · he arrives two meters late to cover the runner · the runner gets a free header · positioning 2.\nClip card 3 · minute 58 · left wing · he crosses first time with the weak foot · the cross finds the striker · technical 4.\nClip card 4 (empty slot for your own clip) · minute — · zone — · action — · outcome — · score —.\nOverall: a reliable defender whose positioning needs work.\nRecommendation: cover drills twice a week for four weeks, and one video review of the two late covers."
    },
    {
     "type": "say",
@@ -6258,8 +6258,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "write",
-    "prompt": "اوصف لقطة في 5 جمل",
-    "model": "At the start of the clip he is in the left half-space. When the ball travels to the winger, he steps up too early. The outcome was a chance for them. The alternative was to hold the line. We will train this movement twice a week."
+    "prompt": "اوصف اللقطة بالكارت",
+    "model": "Clip card · minute 0 to 8 seconds · left half-space, level with the last defender · the ball travels to the winger and he steps up too early · the line breaks and they create a chance · decision 2.\nThe five sentences you must produce: (1) where he is at the start, (2) when the ball travels, (3) what he does, (4) the outcome, (5) the alternative. The card gives you all five; the video only confirms them.\nAlternative: hold the line and stay goal-side of the runner."
    },
    {
     "type": "say",
@@ -7608,7 +7608,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب تحليل مباراة 400 كلمة (6 فقرات)",
-    "model": "Context: a cup match against a compact opponent. In possession we were patient and used the width well. We made fourteen progressive passes but only three shots on target. Out of possession we pressed late and lost the second ball. The evidence is in two clips from the second half. Numbers: xG 1.2, PPDA 9.4, possession 58 percent. Conclusion: the plan worked until the last twenty minutes. Recommendations: earlier pressing, better cover behind the press, and more shooting practice."
+    "model": "Match analysis — Academy under-16 versus Nasr, final score 1-1, home. We played a 4-3-3 with a high press in the first half and dropped to a 4-4-2 block after sixty minutes.\n\nNumbers. We had 58 percent possession, twelve shots, four on target, and an expected goals value of 1.4. Nasr had eight shots, three on target and an expected goals value of 0.9. Our PPDA was 7.2 in the first half and 11.6 in the second, which shows exactly what the video shows: we pressed hard early and then sat deeper.\n\nFirst phase. For thirty-five minutes our press worked. The front three pressed the ball-side center-back, the midfield three locked the inside passes, and Nasr played long. We won the ball back in their half nine times and created three chances from those recoveries. Our goal came from one of them: a recovery by the right winger, a one-touch pass inside, and a finish from the edge of the box.\n\nSecond phase. After the break we lost the same pressure. The front three pressed alone, the midfield line dropped four meters, and the space between the lines grew to fifteen meters. Nasr found the free man between the lines six times in twenty minutes and equalised from a cut-back after exactly that pattern. The two center-backs also stopped stepping out, so the opponent's striker could receive with his back to goal and lay the ball off without any pressure from behind.\n\nTurning point. The turning point was not the goal. It was the substitution in the fifty-fifth minute: we replaced our central midfielder with a forward, moved to 4-4-2, and lost the player who had been covering the space in front of the back four. From that moment our PPDA went from 7.2 to 11.6 and Nasr's passes into the final third doubled.\n\nConclusion. The team can press, but only when the three lines move together. Two actions for next week: a pressing session with a rule that the midfield line may not drop more than five meters from the front three, and a video session on the six passes Nasr played between our lines. We keep the shape, we keep the pressing trigger, and we change one thing only: the distance between the lines."
    },
    {
     "type": "say",
@@ -13615,8 +13615,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "write",
-    "prompt": "اكتب تقرير اختبار عملي 5 جمل",
-    "model": "Clip one: he claims a cross under pressure, box 4. Clip two: his pass goes out, distribution 2. Clip three: he saves one-v-one, decisions 4. Evidence: three clips from two matches. Recommendation: distribution under pressure twice a week."
+    "prompt": "قيّم الحارس من الكروت",
+    "model": "Clip card 1 · minute 22 · six-yard box · he claims a cross under pressure with two players around him · clean catch, no rebound · box 4.\nClip card 2 · minute 40 · own half · his pass under pressure goes straight out of play · possession lost · distribution 2.\nClip card 3 · minute 71 · one-v-one, edge of the box · he stays big and saves with the left foot · no goal · decisions 4.\nEvidence: three clips from two matches.\nRecommendation: distribution under pressure twice a week, and one-v-one repetition once a week."
    },
    {
     "type": "say",
@@ -15781,8 +15781,8 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "produce": [
    {
     "type": "write",
-    "prompt": "اكتب قائمة مشروع التخرج بمعاييره",
-    "model": "1. Session plan: clear objective and progression. 2. Player report: four criteria with evidence. 3. Opponent analysis: shape, strengths, plan. 4. Match report: result, turning point, next steps. 5. Formal letter: correct structure and polite request."
+    "prompt": "اكتب مواصفات مشروع التخرج",
+    "model": "Graduation project — five documents, each with a length, a structure and four criteria.\n1. Session plan (300 words): objective, group, equipment, three progressions, coaching points, measurement. Criteria: one measurable objective, progression from simple to complex, coaching points in command sentences, a way to measure success.\n2. Player report (300 words): profile, two strengths with numbers, two weaknesses with numbers, match evidence, six-week plan. Criteria: every judgment has evidence, numbers are consistent, the plan is measurable, the language is professional.\n3. Opponent analysis (400 words): shape, build-up, pressing, set pieces, our plan. Criteria: formation named, three patterns with evidence, one plan per pattern, risks named.\n4. Match report (350 words): context, numbers, three phases, turning point, next steps. Criteria: numbers match the narrative, the turning point is identified, actions for next week, no unsupported claims.\n5. Formal letter (150 words): to a club or a federation, a polite request, a clear ask, a deadline, contact details. Criteria: correct formal structure, one clear request, a deadline, polite closing.\nTotal: about 1,500 words. Each document is scored 1 to 4 on its four criteria, and the project passes at an average of 3 with no criterion below 2."
    },
    {
     "type": "say",
@@ -16049,7 +16049,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب تحليل 400 كلمة (اختبار الكتابة)",
-    "model": "Context: a league match against a direct rival. In possession we used width and made sixteen progressive passes, but only four shots on target. Out of possession we pressed in the first line and won the second ball eleven times. Numbers: xG 1.4, PPDA 8.1, possession 54 percent. The turning point was the substitution after sixty minutes. Conclusion: the plan worked, but finishing needs work. Recommendations: shooting practice twice a week and earlier pressing triggers."
+    "model": "Performance analysis — first team, cup match, away, final score 0-2.\n\nContext. We played a mid-table team on a narrow pitch in wet conditions. The coach asked for a compact 4-4-2 block and quick transitions. We trained for that shape twice in the week before the match.\n\nNumbers. We had 46 percent possession, nine shots, two on target, and an expected goals value of 0.7. The opponent had fourteen shots, six on target and an expected goals value of 1.8. Our PPDA was 12.4, which means we did not press high at all. We made only three progressive passes into the final third in the whole first half.\n\nAnalysis. The block was compact in the middle but late on the sides. Both goals came from the same pattern: the opponent switched play to the far full-back, our wide midfielder arrived two seconds late, and the cross came in before our center-backs had set their line. On the ball we were slow: the first pass after a recovery went backwards eleven times out of eighteen, which allowed the opponent to reorganize and press again.\n\nDecision. At half-time we changed the wide midfielder on the left and asked the striker to hold the ball longer. The change improved possession but did not create chances, because the support behind the striker was still twenty meters away and the wide players stayed too wide to combine in the half-spaces.\n\nEvaluation. The plan was correct for the conditions but the execution failed in two measurable places: the delay in closing the far side, and the lack of a forward pass after recovery. Neither is a motivation problem; both are training problems, and both can be measured in the next session.\n\nNext steps. First, a wide-side pressing drill with a two-second rule: the wide midfielder must be within three meters of the full-back when the switch arrives. Second, a transition drill with a rule that the first pass after a recovery must go forward unless the forward pass is blocked. Third, a video review with the two goals and the eleven backward first passes. We will measure the same three numbers in the next match: PPDA below nine, progressive passes above eight in the first half, and no goal conceded from a far-side switch."
    },
    {
     "type": "say",

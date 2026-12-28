@@ -1,0 +1,45 @@
+{
+ "total": 5,
+ "entries": [
+  {
+   "code": "MODEL-01",
+   "lesson": "U4-1-L07",
+   "beforeWords": 63,
+   "afterWords": 150,
+   "target": 150,
+   "status": "applied"
+  },
+  {
+   "code": "MODEL-02",
+   "lesson": "U5-2-L08",
+   "beforeWords": 74,
+   "afterWords": 302,
+   "target": 300,
+   "status": "applied"
+  },
+  {
+   "code": "MODEL-03",
+   "lesson": "U5-3-L08",
+   "beforeWords": 79,
+   "afterWords": 376,
+   "target": 400,
+   "status": "applied"
+  },
+  {
+   "code": "MODEL-04",
+   "lesson": "U5-6-L09",
+   "beforeWords": 75,
+   "afterWords": 378,
+   "target": 400,
+   "status": "applied"
+  },
+  {
+   "code": "DEPTH-02",
+   "lesson": "U4-6-L07",
+   "beforeWords": 27,
+   "afterWords": 173,
+   "target": 180,
+   "status": "applied"
+  }
+ ]
+}

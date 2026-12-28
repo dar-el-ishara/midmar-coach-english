@@ -1795,7 +1795,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب تقرير أسبوعي 150 كلمة",
-    "model": "Weekly report. This week the under-14 team worked on build-up play and pressing. Two sessions were delivered and one match was played. The outcome was positive: we won two-one and the players were more compact. One issue was the pitch, so the last session was moved indoors. Next steps: finishing and set pieces. The plan for next week is attached. Mohamed Ali, coach."
+    "model": "Weekly report — under-12 group, week 12. We had three sessions this week: Monday, Tuesday and Thursday, sixty minutes each. Attendance was good: eighteen of twenty players trained on Monday, sixteen on Tuesday and seventeen on Thursday. The focus was passing under pressure. In the Monday session we used a four-versus-two rondo in a ten-by-ten area; by Thursday the players kept the ball for six passes before losing it, up from three passes on Monday. The main problem is the first touch when the ball arrives fast: seven of the ten turnovers in Thursday's practice came from a heavy first touch. Next week we will start every session with a five-minute first-touch wall drill, and I will film the Thursday practice so the players can see their own touches. I will also speak to the two players who missed Thursday, because both of them are starters for the Friday match."
    },
    {
     "type": "say",
@@ -15969,7 +15969,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب أجندة ومحضر مختصر",
-    "model": "Agenda: last match, injuries, next week's plan. Decisions: press higher, reduce load, two new drills. Tasks: physio updates the injury list, assistant prepares set pieces. Deadline: Monday."
+    "model": "Training plan for the next two weeks — under-14 group. The objective is to improve the first touch under pressure, because we lost the ball 24 times in the last two matches in the middle third. We will train three times a week, ninety minutes each. Every session starts with a ten-minute rondo in a twelve-by-twelve area with two touches maximum, then a positional game with a rule that the first touch must take the ball away from the pressing player. On Friday we will play an eleven-versus-eleven practice match and count the turnovers in the middle third. The measure of success is simple: turnovers in the middle third below fifteen per match, and first touches that keep the ball within one meter above 70 percent. The main risk is that the players focus on the rule and stop playing forward, so the coach will reward forward passes in every drill. I will review the numbers after the second week and change the area size if the success rate stays below 50 percent."
    },
    {
     "type": "say",
