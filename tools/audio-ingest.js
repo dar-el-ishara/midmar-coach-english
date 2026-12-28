@@ -94,7 +94,7 @@ rows.forEach((line) => {
       bytes: size,
       voice: (manifest.roles[e.role] || {}).voice || null
     };
-    ok++; bytes += size; seconds += d;
+    ok++; bytes += size; seconds += d; touched.push(id);
   } catch (err) {
     console.error("فشل التحويل: " + id + " — " + String(err.message).split("\n")[0]);
     fail++;
@@ -127,7 +127,11 @@ if (fs.existsSync(planPath)) {
   });
 }
 
+/* سجل آخر دفعة: أي بنود اتناولت في الاستدعاء ده (عشان الرفع يبقى للجديد بس) */
+const touched = [];
 const total = Object.keys(files).length;
+
+fs.writeFileSync(D("audio/last-ingest.json"), JSON.stringify({ at: new Date().toISOString(), ids: touched }, null, 1));
 fs.writeFileSync(genPath, JSON.stringify({
   updated_at: new Date().toISOString(),
   provider: manifest.provider,
