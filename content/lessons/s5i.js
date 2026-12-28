@@ -52,7 +52,7 @@ module.exports = [
     simpler: { intro: "3 كلمات: handling, footwork, recovery.", bullets: ["تعامل · قدمين · استشفاء"], examples: [{ e: "Wednesday is recovery.", a: "الأربع استشفاء." }] },
     altExamples: [{ e: "Saturday is match day.", a: "السبت يوم الماتش." }] }),
 
-  V({ id: "U5-5-L04", titleEn: "Analysing a goalkeeper's performance", minutes: 30, prev: ["U5-5-L03"],
+  V({ id: "U5-5-L04", titleEn: "Analyzing a goalkeeper's performance", minutes: 30, prev: ["U5-5-L03"],
     goal: "تحلل أداء حارس بأرقام ولقطات.",
     explain: ["المعايير: saves, saves from crosses, distribution accuracy, errors leading to shots.",
       "الجمل: He made four saves and one error leading to a shot.",

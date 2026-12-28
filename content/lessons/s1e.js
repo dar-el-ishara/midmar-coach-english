@@ -79,7 +79,7 @@ module.exports = [
     explain: ["الوحدة دي غطّت تنظيم الحصة بالكامل: امتى، قد إيه، إيه الأجزاء، وإيه الحمل.",
       "الاختبار بيقيس اللي هتحتاجه فعليًا في تخطيط حصة. "],
     words: mk([["session plan", "خطة الحصة", "سيشن پلان"], ["duration", "مدة", "ديوريشِن"], ["weekly", "أسبوعي", "ويكلي"],
-      ["routine", "روتين", "روتين"], ["organise", "ينظّم", "أورجنايز"], ["check", "يتأكد", "تشيك"]], "اسم"),
+      ["routine", "روتين", "روتين"], ["organize", "ينظّم", "أورجنايز"], ["check", "يتأكد", "تشيك"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "My weekly routine.", a: "روتيني الأسبوعي." }, { e: "Check the time.", a: "اتأكد من الوقت." }] },
     pitchUse: { title: "في الملعب", items: [{ e: "The session plan is ready.", a: "خطة الحصة جاهزة." }, { e: "Check the duration.", a: "اتأكد من المدة." }] },
     produce: [{ type: "write", prompt: "اكتب خطة حصة كاملة في 4 جمل", model: "Training is on Tuesday at six o'clock. Warm-up for ten minutes. Main part for thirty minutes. Cool-down for five minutes." }, { type: "say", prompt: "اشرح خطتك زي ما هتقولها للجهاز", model: "The session is one hour. Warm-up ten minutes, main part thirty minutes, cool-down five minutes." }],

@@ -1,5 +1,6 @@
 /* بناء المعجم: مصطلحات التطبيق القديم (استفادة فقط، بدون تعديل) + كلمات الدروس */
 const fs = require("fs"), path = require("path");
+const { toAmerican } = require("./americanize-lib");
 const ROOT = path.resolve(__dirname, "..");
 const D = (p) => path.join(ROOT, p);
 
@@ -119,7 +120,7 @@ function main() {
 
 
 
-  fs.writeFileSync(D("js/data/glossary.js"), "/* المعجم — " + list.length + " مصطلح */\nwindow.GLOSSARY = " + JSON.stringify(list) + ";\n");
+  fs.writeFileSync(D("js/data/glossary.js"), "/* المعجم — " + list.length + " مصطلح */\nwindow.GLOSSARY = " + toAmerican(JSON.stringify(list)) + ";\n");
 
   const byLevel = {}, byDomain = {}, withIpa = list.filter((g) => g.ipa).length,
     withUsage = list.filter((g) => g.usage).length,

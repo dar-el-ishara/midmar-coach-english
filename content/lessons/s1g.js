@@ -46,7 +46,7 @@ module.exports = [
       "دي كلمات بتستخدمها في التحليل وفي الحياة."],
     words: mk([["turn left", "لُف شمال", "تورن ليفت", "Turn left at the corner.", "لُف شمال عند الركن"], ["turn right", "لُف يمين", "تورن رايت", "Turn right, please.", "لُف يمين لو سمحت"],
       ["straight", "على طول", "ستريت", "Go straight.", "روح على طول"], ["next to", "جنب", "نيكست تو", "The winger is next to him.", "الجناح جنبه"],
-      ["behind", "ورا", "بِهايند", "He is behind the defence.", "هو ورا الدفاع"], ["in front of", "قدام", "إن فرونت أوف", "Stand in front of the goal.", "قف قدام المرمى"],
+      ["behind", "ورا", "بِهايند", "He is behind the defense.", "هو ورا الدفاع"], ["in front of", "قدام", "إن فرونت أوف", "Stand in front of the goal.", "قف قدام المرمى"],
       ["between", "بين", "بتويين", "Between the lines.", "بين الخطوط"], ["near", "قريب", "نير", "Near the box.", "قريب من منطقة الجزاء"],
       ["far", "بعيد", "فار", "The winger is far.", "الجناح بعيد"], ["inside", "جوه", "إنسايد", "Inside the box.", "جوه منطقة الجزاء"],
       ["outside", "بره", "آوتسايد", "Outside the box.", "بره منطقة الجزاء"], ["over", "فوق", "أوڤر", "The ball is over the bar.", "الكورة فوق العارضة"]], "تعبير"),

@@ -75,7 +75,7 @@
    "ar": "اجري بأقصى سرعة",
    "pron": "سپرينت",
    "use": "جري سريع لمسافة قصيرة",
-   "pitch": "Sprint ten metres."
+   "pitch": "Sprint ten meters."
   },
   {
    "en": "Jump",
@@ -225,7 +225,7 @@
    "note": "في الإنجليزي البريطاني touchline"
   },
   {
-   "en": "centre spot",
+   "en": "center spot",
    "ar": "نقطة المنتصف",
    "pron": "سِنتر سپوت",
    "note": "اللي بتبدأ منها المباراة"
@@ -305,7 +305,7 @@
    "pron": "جول"
   }
  ],
- "colours": [
+ "colors": [
   {
    "en": "red",
    "ar": "أحمر",
@@ -375,7 +375,7 @@
    "pron": "فول باك"
   },
   {
-   "en": "centre-back",
+   "en": "center-back",
    "ar": "قلب دفاع",
    "pron": "سنتر باك"
   }

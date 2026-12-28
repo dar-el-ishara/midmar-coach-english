@@ -1,0 +1,312 @@
+{
+ "total": 178,
+ "files": 51,
+ "entries": [
+  {
+   "file": "content/lessons/s0d.js",
+   "from": "colours",
+   "to": "colors",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s0e.js",
+   "from": "centre",
+   "to": "center",
+   "count": 3
+  },
+  {
+   "file": "content/lessons/s0g.js",
+   "from": "defence",
+   "to": "defense",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s1b.js",
+   "from": "centre",
+   "to": "center",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s1b.js",
+   "from": "defence",
+   "to": "defense",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s1e.js",
+   "from": "organise",
+   "to": "organize",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s1g.js",
+   "from": "defence",
+   "to": "defense",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s1h.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s1h.js",
+   "from": "favourite",
+   "to": "favorite",
+   "count": 4
+  },
+  {
+   "file": "content/lessons/s2e.js",
+   "from": "defence",
+   "to": "defense",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s2f.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 3
+  },
+  {
+   "file": "content/lessons/s3a.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s3c.js",
+   "from": "centre",
+   "to": "center",
+   "count": 14
+  },
+  {
+   "file": "content/lessons/s3d.js",
+   "from": "centre",
+   "to": "center",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s3d.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s3d.js",
+   "from": "defence",
+   "to": "defense",
+   "count": 4
+  },
+  {
+   "file": "content/lessons/s3d.js",
+   "from": "organised",
+   "to": "organized",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s3e.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 8
+  },
+  {
+   "file": "content/lessons/s3g.js",
+   "from": "analyse",
+   "to": "analyze",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s3g.js",
+   "from": "analysing",
+   "to": "analyzing",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s3i.js",
+   "from": "practise",
+   "to": "practice",
+   "count": 8
+  },
+  {
+   "file": "content/lessons/s3i.js",
+   "from": "apologise",
+   "to": "apologize",
+   "count": 7
+  },
+  {
+   "file": "content/lessons/s4a.js",
+   "from": "organised",
+   "to": "organized",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s4c.js",
+   "from": "centre",
+   "to": "center",
+   "count": 4
+  },
+  {
+   "file": "content/lessons/s4c.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s4c.js",
+   "from": "organise",
+   "to": "organize",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4d.js",
+   "from": "analysed",
+   "to": "analyzed",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4d.js",
+   "from": "analysing",
+   "to": "analyzing",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4f.js",
+   "from": "metres",
+   "to": "meters",
+   "count": 4
+  },
+  {
+   "file": "content/lessons/s4i.js",
+   "from": "organised",
+   "to": "organized",
+   "count": 6
+  },
+  {
+   "file": "content/lessons/s4i.js",
+   "from": "analyse",
+   "to": "analyze",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4i.js",
+   "from": "analysed",
+   "to": "analyzed",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4l.js",
+   "from": "practise",
+   "to": "practice",
+   "count": 8
+  },
+  {
+   "file": "content/lessons/s4l.js",
+   "from": "practising",
+   "to": "practicing",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4l.js",
+   "from": "analyse",
+   "to": "analyze",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s4l.js",
+   "from": "summarise",
+   "to": "summarize",
+   "count": 6
+  },
+  {
+   "file": "content/lessons/s5a.js",
+   "from": "behaviour",
+   "to": "behavior",
+   "count": 3
+  },
+  {
+   "file": "content/lessons/s5b.js",
+   "from": "apologise",
+   "to": "apologize",
+   "count": 4
+  },
+  {
+   "file": "content/lessons/s5f.js",
+   "from": "summarise",
+   "to": "summarize",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s5g.js",
+   "from": "licence",
+   "to": "license",
+   "count": 28
+  },
+  {
+   "file": "content/lessons/s5g.js",
+   "from": "towards",
+   "to": "toward",
+   "count": 2
+  },
+  {
+   "file": "content/lessons/s5h.js",
+   "from": "licence",
+   "to": "license",
+   "count": 7
+  },
+  {
+   "file": "content/lessons/s5i.js",
+   "from": "analysing",
+   "to": "analyzing",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s5k.js",
+   "from": "licence",
+   "to": "license",
+   "count": 1
+  },
+  {
+   "file": "content/lessons/s5k.js",
+   "from": "practise",
+   "to": "practice",
+   "count": 4
+  },
+  {
+   "file": "content/lessons/s5l.js",
+   "from": "analyse",
+   "to": "analyze",
+   "count": 1
+  },
+  {
+   "file": "content/datasets/coach-words.json",
+   "from": "centre",
+   "to": "center",
+   "count": 2
+  },
+  {
+   "file": "content/datasets/coach-words.json",
+   "from": "metres",
+   "to": "meters",
+   "count": 1
+  },
+  {
+   "file": "content/datasets/coach-words.json",
+   "from": "colours",
+   "to": "colors",
+   "count": 1
+  },
+  {
+   "file": "js/views.js",
+   "from": "grey",
+   "to": "gray",
+   "count": 11
+  },
+  {
+   "file": "js/core.js",
+   "from": "defence",
+   "to": "defense",
+   "count": 1
+  }
+ ]
+}

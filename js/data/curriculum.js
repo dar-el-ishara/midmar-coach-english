@@ -923,7 +923,7 @@ window.CURRICULUM = {
    "domain": "D06",
    "domain_ar": "معدات الملعب وأجزاء الجسم",
    "title_ar": "الألوان والأشكال: cone, circle, line, square",
-   "focus_en": "Colours and shapes on the pitch",
+   "focus_en": "Colors and shapes on the pitch",
    "new_words": 12,
    "requires": [
     "U0-2-L06"
@@ -3299,7 +3299,7 @@ window.CURRICULUM = {
    "unit": "U3-2",
    "domain": "D08",
    "domain_ar": "المراكز والمبادئ التكتيكية",
-   "title_ar": "التحولات: attack to defence",
+   "title_ar": "التحولات: attack to defense",
    "focus_en": "Transitions",
    "new_words": 10,
    "requires": [
@@ -3628,7 +3628,7 @@ window.CURRICULUM = {
    "domain": "D11",
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أحلل شوط أول في 5 جمل",
-   "focus_en": "Analysing a half in five sentences",
+   "focus_en": "Analyzing a half in five sentences",
    "new_words": 0,
    "requires": [
     "U3-4-L04"
@@ -4333,7 +4333,7 @@ window.CURRICULUM = {
    "domain": "D11",
    "domain_ar": "تحليل المباريات والأداء",
    "title_ar": "أحلل خطة الخصم",
-   "focus_en": "Analysing the opponent",
+   "focus_en": "Analyzing the opponent",
    "new_words": 12,
    "requires": [
     "U4-2-L05"
@@ -5155,7 +5155,7 @@ window.CURRICULUM = {
    "domain": "D14",
    "domain_ar": "علم النفس والقيادة والتواصل",
    "title_ar": "إدارة السلوك والانضباط",
-   "focus_en": "Managing behaviour and discipline",
+   "focus_en": "Managing behavior and discipline",
    "new_words": 10,
    "requires": [
     "U5-1-L03"
@@ -5841,7 +5841,7 @@ window.CURRICULUM = {
    "domain": "D12",
    "domain_ar": "حراس المرمى",
    "title_ar": "تحليل أداء حارس",
-   "focus_en": "Analysing a goalkeeper's performance",
+   "focus_en": "Analyzing a goalkeeper's performance",
    "new_words": 12,
    "requires": [
     "U5-5-L03"

@@ -5010,7 +5010,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  },
  "U0-2-L07": {
   "id": "U0-2-L07",
-  "titleEn": "Colours and shapes on the pitch",
+  "titleEn": "Colors and shapes on the pitch",
   "goal": "تسمّي الألوان والأشكال وتستخدمها في تنظيم الملعب.",
   "minutes": 20,
   "explain": [
@@ -6238,16 +6238,16 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": "Look at the sideline."
    },
    {
-    "en": "centre spot",
+    "en": "center spot",
     "ar": "نقطة المنتصف",
     "pron": "سِنتر سپوت",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is a centre spot.",
+     "e": "This is a center spot.",
      "a": "ده نقطة المنتصف."
     },
-    "pitch": "Look at the centre spot."
+    "pitch": "Look at the center spot."
    },
    {
     "en": "penalty spot",
@@ -6274,16 +6274,16 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": "Look at the halfway line."
    },
    {
-    "en": "centre circle",
+    "en": "center circle",
     "ar": "دايرة المنتصف",
     "pron": "سِنتر سيركل",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Start in the centre circle.",
+     "e": "Start in the center circle.",
      "a": "ابدأ في دايرة المنتصف."
     },
-    "pitch": "Two players in the centre circle."
+    "pitch": "Two players in the center circle."
    },
    {
     "en": "corner flag",
@@ -7590,10 +7590,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pron": "سپرينت",
     "pos": "فعل أمر",
     "ex": {
-     "e": "Sprint ten metres.",
+     "e": "Sprint ten meters.",
      "a": "اجري بأقصى سرعة"
     },
-    "pitch": "Sprint ten metres."
+    "pitch": "Sprint ten meters."
    },
    {
     "en": "Jump",
@@ -10011,13 +10011,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "defence",
+    "en": "defense",
     "ar": "دفاع",
     "pron": "ديفنس",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is a defence.",
+     "e": "This is a defense.",
      "a": "ده دفاع."
     },
     "pitch": ""

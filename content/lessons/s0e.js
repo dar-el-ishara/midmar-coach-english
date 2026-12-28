@@ -2,7 +2,7 @@
 const H = require("./_helpers"), V = H.vocabLesson, E = H.wordEntry, W = H.words;
 
 const pitch = W.pitchParts.map((p) => E({ en: p.en, ar: p.ar, pron: p.pron, pos: "اسم", ex: { e: "This is the " + p.en + ".", a: "ده " + p.ar + "." }, pitch: p.en === "pitch" ? "The pitch is dry." : "Look at the " + p.en + "." }))
-  .concat([E({ en: "centre circle", ar: "دايرة المنتصف", pron: "سِنتر سيركل", pos: "اسم", ex: { e: "Start in the centre circle.", a: "ابدأ في دايرة المنتصف." }, pitch: "Two players in the centre circle." }),
+  .concat([E({ en: "center circle", ar: "دايرة المنتصف", pron: "سِنتر سيركل", pos: "اسم", ex: { e: "Start in the center circle.", a: "ابدأ في دايرة المنتصف." }, pitch: "Two players in the center circle." }),
     E({ en: "corner flag", ar: "علم الركن", pron: "كورنر فلاج", pos: "اسم", ex: { e: "The corner flag is there.", a: "علم الركن هناك." }, pitch: "Run to the corner flag." })]);
 const equip = W.equipment.map((q) => E({ en: q.en, ar: q.ar, pron: q.pron, pos: "اسم", ex: { e: "Take a " + q.en + ".", a: "خد " + q.ar + "." }, pitch: "Put the " + q.en + " here." }));
 const nums20100 = [20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100].map((n) => E({ en: H.numWord(n), ar: H.numAr(n), pron: H.numWord(n), pos: "عدد", ex: { e: "We have " + H.numWord(n) + " minutes.", a: "عندنا " + H.numAr(n) + " دقيقة." }, pitch: "Run for " + H.numWord(n) + " seconds." }));

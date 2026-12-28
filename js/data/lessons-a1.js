@@ -2867,7 +2867,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "فعل أمر",
     "ipa": "",
     "ex": {
-     "e": "Drop back, defence!",
+     "e": "Drop back, defense!",
      "a": "ارجعوا لورا يا دفاع!"
     },
     "pitch": ""
@@ -2927,7 +2927,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "فعل أمر",
     "ipa": "",
     "ex": {
-     "e": "Cover the centre.",
+     "e": "Cover the center.",
      "a": "غطي الوسط"
     },
     "pitch": ""
@@ -8794,13 +8794,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "organise",
+    "en": "organize",
     "ar": "ينظّم",
     "pron": "أورجنايز",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "This is an organise.",
+     "e": "This is an organize.",
      "a": "ده ينظّم."
     },
     "pitch": ""
@@ -8967,7 +8967,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "روتين"
     },
     {
-     "front": "organise",
+     "front": "organize",
      "back": "ينظّم"
     },
     {
@@ -11260,7 +11260,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "تعبير",
     "ipa": "",
     "ex": {
-     "e": "He is behind the defence.",
+     "e": "He is behind the defense.",
      "a": "هو ورا الدفاع"
     },
     "pitch": ""
@@ -13121,13 +13121,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "favourite",
+    "en": "favorite",
     "ar": "المفضل",
     "pron": "فيڤرت",
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "My favourite drill.",
+     "e": "My favorite drill.",
      "a": "تمريني المفضل"
     },
     "pitch": ""
@@ -13167,7 +13167,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "بستمتع بشغلي."
     },
     {
-     "e": "My favourite food is rice.",
+     "e": "My favorite food is rice.",
      "a": "أكلي المفضل الرز."
     }
    ]
@@ -13180,7 +13180,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "بستمتع بتدريب الصغيرين."
     },
     {
-     "e": "My favourite drill is passing.",
+     "e": "My favorite drill is passing.",
      "a": "تمريني المفضل التمرير."
     }
    ]
@@ -13219,7 +13219,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "write",
      "sentence",
      "about",
-     "favourite"
+     "favorite"
     ],
     "answer": 1,
     "why": "جملة = sentence"
@@ -13258,7 +13258,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "write",
      "sentence",
-     "favourite",
+     "favorite",
      "about"
     ],
     "answer": 3,
@@ -13302,7 +13302,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "عن"
     },
     {
-     "front": "favourite",
+     "front": "favorite",
      "back": "المفضل"
     },
     {
@@ -14247,12 +14247,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب شرح تمرين في 5 جمل",
-    "model": "The aim is passing. Organisation: two lines, ten metres. Pass and follow. Ten minutes. Any questions?"
+    "model": "The aim is passing. Organisation: two lines, ten meters. Pass and follow. Ten minutes. Any questions?"
    },
    {
     "type": "say",
     "prompt": "اشرح التمرين بصوت عالي كأنك في الملعب",
-    "model": "Listen. The aim is passing. Two lines, ten metres. Pass and follow. Ten minutes. Any questions?"
+    "model": "Listen. The aim is passing. Two lines, ten meters. Pass and follow. Ten minutes. Any questions?"
    }
   ],
   "drills": [
@@ -20892,7 +20892,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "A through ball behind the defence.",
+     "e": "A through ball behind the defense.",
      "a": "بينية ورا الدفاع"
     },
     "pitch": ""
@@ -23366,12 +23366,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 5 جمل عن تمرين تمرير",
-    "model": "The aim is passing with the inside foot. Organisation: pairs, ten metres. Pass and follow. Correction: inside foot only. Duration: ten minutes."
+    "model": "The aim is passing with the inside foot. Organisation: pairs, ten meters. Pass and follow. Correction: inside foot only. Duration: ten minutes."
    },
    {
     "type": "say",
     "prompt": "اقرا الخمس جمل بصوت عالي",
-    "model": "The aim is passing. Pairs, ten metres. Pass and follow. Inside foot. Ten minutes."
+    "model": "The aim is passing. Pairs, ten meters. Pass and follow. Inside foot. Ten minutes."
    }
   ],
   "drills": [
@@ -23637,7 +23637,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "say",
     "prompt": "اشرح تمرين مهارة كامل",
-    "model": "The aim is passing. Pairs, ten metres. Pass with your inside foot. Ten minutes."
+    "model": "The aim is passing. Pairs, ten meters. Pass with your inside foot. Ten minutes."
    }
   ],
   "drills": [

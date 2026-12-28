@@ -29,7 +29,7 @@ module.exports = [
     words: mk([["went", "راح", "وِنت", "He went home.", "راح البيت"], ["saw", "شاف", "سو", "I saw the match.", "شفت المباراة"],
       ["took", "خد", "توك", "He took the ball.", "خد الكورة"], ["made", "عمل", "ميد", "We made a plan.", "عملنا خطة"],
       ["gave", "إدّى", "جيڤ", "He gave a pass.", "إدّى تمريرة"], ["came", "جه", "كيم", "He came late.", "جه متأخر"],
-      ["ran", "جرى", "ران", "He ran ten metres.", "جرى عشر متر"], ["won", "كسب", "وَن", "We won 2-1.", "كسبنا 2-1"],
+      ["ran", "جرى", "ران", "He ran ten meters.", "جرى عشر متر"], ["won", "كسب", "وَن", "We won 2-1.", "كسبنا 2-1"],
       ["lost", "خسر", "لوست", "We lost the ball.", "فقدنا الكورة"], ["scored", "سجل", "سكورد", "He scored twice.", "سجل مرتين"],
       ["got", "حصل على", "جوت", "He got the ball.", "حصل على الكورة"], ["said", "قال", "سيد", "He said nothing.", "قال ولا حاجة"]], "فعل"),
     rule: { title: "ماضي شاذ", body: "go→went · see→saw · take→took · give→gave · come→came · run→ran · win→won · lose→lost · score→scored (منتظم).", examples: [{ e: "He went home after training.", a: "راح البيت بعد التدريب." }] },

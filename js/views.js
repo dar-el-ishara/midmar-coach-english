@@ -80,7 +80,7 @@
         var lids = MCE.lessonsOfUnit(u.id);
         var lw = lids.filter(function (id) { return !!MCE.lesson(id); });
         var ld = lw.filter(MCE.isDone).length;
-        h += '<div class="map-unit"><div class="u-h"><div><b>' + esc(u.title_ar) + '</b><div class="tiny">' + lids.length + ' درس · ' + ld + ' مكتمل</div></div>' + pill(u.id, "grey") + '</div>';
+        h += '<div class="map-unit"><div class="u-h"><div><b>' + esc(u.title_ar) + '</b><div class="tiny">' + lids.length + ' درس · ' + ld + ' مكتمل</div></div>' + pill(u.id, "gray") + '</div>';
         lids.forEach(function (id, i) {
           var m = MCE.meta(id), les = MCE.lesson(id);
           var st = MCE.isMastered(id) ? "متقن" : (MCE.isDone(id) ? "خلصته" : "");
@@ -89,10 +89,10 @@
             h += '<a class="lesson-row ' + (MCE.isDone(id) ? "done" : "") + '" href="#/lesson/' + id + '">' +
               '<span class="idx">' + (MCE.isDone(id) ? "✓" : (i + 1)) + '</span>' +
               '<span class="tt">' + esc(m.title_ar) + '<span class="sub">' + esc(m.focus_en) + '</span></span>' +
-              (st ? pill(st, st === "متقن" ? "" : "grey") : (ready ? pill("جاهز", "gold") : pill("لسه", "grey"))) + '</a>';
+              (st ? pill(st, st === "متقن" ? "" : "gray") : (ready ? pill("جاهز", "gold") : pill("لسه", "gray"))) + '</a>';
           } else {
             h += '<div class="lesson-row locked"><span class="idx">' + (i + 1) + '</span>' +
-              '<span class="tt">' + esc(m.title_ar) + '<span class="sub">' + esc(m.focus_en) + '</span></span>' + pill("قادم", "grey") + '</div>';
+              '<span class="tt">' + esc(m.title_ar) + '<span class="sub">' + esc(m.focus_en) + '</span></span>' + pill("قادم", "gray") + '</div>';
           }
         });
         h += '</div>';
@@ -107,12 +107,12 @@
     if (!les) return '<div class="empty">الدرس ده لسه مش مكتوب في النسخة دي.</div><a class="btn ghost block" href="#/map">ارجع للخريطة</a>';
     var m = MCE.meta(id), rec = MCE.state.lessons[id] || { dims: {} };
     var pre = MCE.prereqStatus(id);
-    var h = '<div class="lesson-head"><div class="row between"><span class="tiny">' + esc(m.unit) + ' · ' + esc(m.cefr || "") + '</span>' + pill(m.domain_ar || "", "grey") + '</div>' +
+    var h = '<div class="lesson-head"><div class="row between"><span class="tiny">' + esc(m.unit) + ' · ' + esc(m.cefr || "") + '</span>' + pill(m.domain_ar || "", "gray") + '</div>' +
       '<h1>' + esc(m.title_ar) + '</h1>' +
       '<div class="tiny ltr" style="text-align:left">' + esc(les.titleEn || m.focus_en || "") + '</div>' +
       '<div class="row" style="margin-top:8px;flex-wrap:wrap;gap:6px">' +
-      (les.minutes ? pill(les.minutes + " دقيقة", "grey") : "") +
-      (MCE.isMastered(id) ? pill("متقن ✓") : (MCE.isDone(id) ? pill("خلصته", "grey") : "")) +
+      (les.minutes ? pill(les.minutes + " دقيقة", "gray") : "") +
+      (MCE.isMastered(id) ? pill("متقن ✓") : (MCE.isDone(id) ? pill("خلصته", "gray") : "")) +
       '</div></div>';
 
     if (pre.missing.length) {
@@ -309,7 +309,7 @@
     if (!list.length) h += '<div class="empty">مفيش نتايج. جرّب كلمة تانية أو شيل الفلتر.</div>';
     h += '<div class="card" style="padding:4px 12px">' + list.slice(0, s.limit).map(function (g, i) {
       return '<div class="term" data-term="' + esc(g.id) + '"><div class="row between"><span><span class="t-en">' + esc(g.en) + '</span>' +
-        (g.pron ? ' <span class="tiny">' + esc(g.pron) + '</span>' : "") + '</div>' + pill(g.level || "", "grey") + '</div>' +
+        (g.pron ? ' <span class="tiny">' + esc(g.pron) + '</span>' : "") + '</div>' + pill(g.level || "", "gray") + '</div>' +
         '<div class="t-ar">' + esc(g.ar) + (g.pos ? " · " + esc(g.pos) : "") + '</div></div>';
     }).join("") + '</div>';
     if (list.length > s.limit) h += '<button type="button" class="btn ghost block" id="dictMore">اعرض أكتر (' + (list.length - s.limit) + ')</button>';
@@ -332,7 +332,7 @@
     if ((g.related || []).length) {
       h += sec("مصطلحات مرتبطة", 6, g.related.map(function (r) {
         var t = (window.GLOSSARY || []).filter(function (x) { return x.en === r; })[0];
-        return t ? '<a class="btn ghost small" style="margin:3px" href="#/term/' + esc(t.id) + '">' + esc(r) + '</a>' : '<span class="pill grey" style="margin:3px">' + esc(r) + '</span>';
+        return t ? '<a class="btn ghost small" style="margin:3px" href="#/term/' + esc(t.id) + '">' + esc(r) + '</a>' : '<span class="pill gray" style="margin:3px">' + esc(r) + '</span>';
       }).join(""));
     }
     h += '<div class="tiny" style="margin-top:8px">' + (g.first_lesson ? 'أول ظهور: <a href="#/lesson/' + esc(g.first_lesson) + '">' + esc(MCE.meta(g.first_lesson).title_ar || g.first_lesson) + '</a>' : "") + '</div>';
@@ -378,7 +378,7 @@
     if (!stage) {
       var rows = list.map(function (t) {
         var r = st[t.id];
-        var badge = r ? (r.passed ? '<span class="pill ok">نجحت · ' + Math.round(r.total * 100) + '%</span>' : '<span class="pill warn">' + Math.round(r.total * 100) + '%</span>') : '<span class="pill grey">لسه</span>';
+        var badge = r ? (r.passed ? '<span class="pill ok">نجحت · ' + Math.round(r.total * 100) + '%</span>' : '<span class="pill warn">' + Math.round(r.total * 100) + '%</span>') : '<span class="pill gray">لسه</span>';
         return '<a class="card tight" href="#/exittest/' + t.id + '" style="text-decoration:none;color:inherit;display:block">' +
           '<div class="row between"><b>' + esc(t.cefr) + ' — ' + esc(t.title_ar) + '</b>' + badge + '</div>' +
           '<div class="tiny">استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي · النجاح: ٦٠٪ لكل قسم و٦٥٪ إجمالي</div></a>';
@@ -471,7 +471,7 @@
     var h = '<h1>المواقف الواقعية</h1><p class="muted">' + S.length + ' موقف من شغل المدرب في أكاديمية أجنبية. كل موقف فيه عبارات وحوار وتدريب على الرد.</p>';
     S.forEach(function (s, i) {
       h += '<a class="card" style="display:block;text-decoration:none;color:inherit" href="#/scenario/' + esc(s.id) + '">' +
-        '<div class="row between"><b>' + (i + 1) + '. ' + esc(s.title) + '</b>' + pill(s.level || "", "grey") + '</div>' +
+        '<div class="row between"><b>' + (i + 1) + '. ' + esc(s.title) + '</b>' + pill(s.level || "", "gray") + '</div>' +
         '<div class="tiny">' + esc(s.situation) + '</div></a>';
     });
     return h;

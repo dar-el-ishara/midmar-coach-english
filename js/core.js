@@ -273,7 +273,7 @@
   };
 
   /* ---------- تصحيح الكتابة بالمعايير (مش مطابقة حرفية) ---------- */
-  var FOOTBALL_TERMS = ["ball", "pass", "press", "session", "drill", "team", "player", "coach", "match", "pitch", "formation", "warm-up", "training", "keeper", "striker", "midfield", "defence", "attack", "load", "injury", "report", "plan", "goal", "cone", "winger", "shape", "block", "transition", "possession"];
+  var FOOTBALL_TERMS = ["ball", "pass", "press", "session", "drill", "team", "player", "coach", "match", "pitch", "formation", "warm-up", "training", "keeper", "striker", "midfield", "defense", "attack", "load", "injury", "report", "plan", "goal", "cone", "winger", "shape", "block", "transition", "possession"];
   MCE.assessWriting = function (opts) {
     var answer = String((opts && opts.answer) || "").trim();
     var model = String((opts && opts.model) || "").trim();

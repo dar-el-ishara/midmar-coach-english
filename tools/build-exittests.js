@@ -3,6 +3,7 @@
    كل اختبار: استماع · كلام · قراءة · كتابة · إنجليزي عام · إنجليزي كروي.
    المخرج: js/data/exittests.js  (بيتقرأ من التطبيق في #/exittest/S0 … S5) */
 const fs = require("fs"), path = require("path"), vm = require("vm");
+const { toAmerican } = require("./americanize-lib");
 const ROOT = path.resolve(__dirname, "..");
 const D = (p) => path.join(ROOT, p);
 const ctx = { window: {}, console };
@@ -41,8 +42,9 @@ const TESTS = [];
 
   /* ١ الاستماع: تسمع جملة (صوت المتصفح) وتختار معناها */
   const listenPicks = pick(allSentences, 4, 17 + si * 31);
+  /* خيارات كل بند استماع من معاني الجمل الأربع الصوتية نفسها (نفس المجموعة)، مش خليط من المرحلة كلها */
   const listening = listenPicks.map((s, i) => {
-    const wrongs = pick(allSentences.filter((x) => x.a !== s.a), 3, 91 + i * 7 + si).map((x) => x.a);
+    const wrongs = listenPicks.filter((x) => x.a !== s.a).map((x) => x.a).slice(0, 3);
     const o = shuffleOptions(s.a, wrongs, 3 + i + si);
     return { type: "listen", audio: s.e, q: "اسمع الجملة واختار معناها", options: o.options, answer: o.answer, why: s.e + " = " + s.a };
   });

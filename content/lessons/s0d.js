@@ -2,7 +2,7 @@
 const H = require("./_helpers"), V = H.vocabLesson, E = H.wordEntry, W = H.words;
 
 const nums020 = H.numWordsRange(0, 20);
-const colourWords = W.colours.map((c) => E({ en: c.en, ar: c.ar, pron: c.pron, pos: "صفة", ex: { e: "The bib is " + c.en + ".", a: "الفيست " + c.ar + "." }, pitch: "Use the " + c.en + " cones." }))
+const colourWords = W.colors.map((c) => E({ en: c.en, ar: c.ar, pron: c.pron, pos: "صفة", ex: { e: "The bib is " + c.en + ".", a: "الفيست " + c.ar + "." }, pitch: "Use the " + c.en + " cones." }))
   .concat([E({ en: "circle", ar: "دايرة", pron: "سيركل", pos: "اسم", ex: { e: "Make a circle.", a: "اعملوا دايرة." }, pitch: "Stand in a circle." }),
     E({ en: "square", ar: "مربع", pron: "سكوير", pos: "اسم", ex: { e: "Draw a square.", a: "ارسم مربع." }, pitch: "Play in a square." }),
     E({ en: "line", ar: "خط", pron: "لاين", pos: "اسم", ex: { e: "Make a line.", a: "اعملوا خط." }, pitch: "Two lines, please." }),
@@ -25,7 +25,7 @@ module.exports = [
     simpler: { intro: "خد 5 أرقام بس.", bullets: ["one · two · three · four · five"], examples: [{ e: "three", a: "تلاتة" }] },
     altExamples: [{ e: "Five cones, please.", a: "خمس مخاريط لو سمحت." }] }),
 
-  V({ id: "U0-2-L07", titleEn: "Colours and shapes on the pitch", minutes: 20, prev: ["U0-2-L06"],
+  V({ id: "U0-2-L07", titleEn: "Colors and shapes on the pitch", minutes: 20, prev: ["U0-2-L06"],
     goal: "تسمّي الألوان والأشكال وتستخدمها في تنظيم الملعب.",
     explain: ["الألوان والأشكال بتستخدمها كل حصة: «the red cones»، «make a circle».",
       "الصفة بتيجي قبل الاسم في الإنجليزي: red cone، مش cone red. ده عكس العربي.",

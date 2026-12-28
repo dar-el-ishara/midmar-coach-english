@@ -61,7 +61,7 @@ module.exports = [
       "بنستخدمه لما الفاعل مش مهم أو مش معروف.",
       "شائع جدًا في التقارير الرسمية."],
     words: mk([["was cancelled", "اتلغى", "واز كانسِلد", "The session was cancelled.", "الحصة اتلغت"], ["was postponed", "اتأجل", "واز پوستپوند", "The match was postponed.", "الماتش اتأجل"],
-      ["is organised", "بيتنظم", "إز أورجنايزد", "The camp is organised by the academy.", "المعسكر بيتنظم بواسطة الأكاديمية"], ["was injured", "اتصاب", "واز إنجَرد", "He was injured in training.", "اتصاب في التدريب"],
+      ["is organized", "بيتنظم", "إز أورجنايزد", "The camp is organized by the academy.", "المعسكر بيتنظم بواسطة الأكاديمية"], ["was injured", "اتصاب", "واز إنجَرد", "He was injured in training.", "اتصاب في التدريب"],
       ["were selected", "اتختاروا", "وير سِلِكتِد", "Six players were selected.", "ست لاعبين اتختاروا"], ["by", "بواسطة", "باي", "Written by the coach.", "مكتوب بواسطة المدرب"]], "فعل"),
     rule: { title: "be + التصريف التالت", body: "was/were/is/are + played/written/cancelled. لو مهم مين عملها: by + الفاعل.", examples: [{ e: "The report was written by the coach.", a: "التقرير اتكتب بواسطة المدرب." }] },
     life: { title: "في الحياة اليومية", items: [{ e: "The road was closed.", a: "الطريق اتقفل." }, { e: "The bill was paid.", a: "الفاتورة اتدفعت." }] },

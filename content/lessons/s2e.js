@@ -10,7 +10,7 @@ module.exports = [
       "أوامر: Pass with your inside foot. Control it first."],
     words: mk([["pass", "يمرر", "پاس", "Pass with your inside foot.", "مرّر بباطن قدمك"], ["receive", "يستقبل", "رِسيڤ", "Receive on the half-turn.", "استقبل بنص لفة"],
       ["control", "يتحكم", "كنترول", "Control it first.", "تحكم فيها الأول"], ["short pass", "تمريرة قصيرة", "شورت پاس", "Short passes, quick.", "تمريرات قصيرة، بسرعة"],
-      ["long pass", "تمريرة طويلة", "لونج پاس", "Long pass to the winger.", "تمريرة طويلة للجناح"], ["through ball", "بينية", "ثرو بول", "A through ball behind the defence.", "بينية ورا الدفاع"],
+      ["long pass", "تمريرة طويلة", "لونج پاس", "Long pass to the winger.", "تمريرة طويلة للجناح"], ["through ball", "بينية", "ثرو بول", "A through ball behind the defense.", "بينية ورا الدفاع"],
       ["one-two", "واحد-اتنين", "وَن تو", "Play a one-two.", "العب واحد-اتنين"], ["inside foot", "باطن القدم", "إنسايد فوت", "Use your inside foot.", "استخدم باطن قدمك"],
       ["first touch", "لمسة أولى", "فيرست تاتش", "Good first touch.", "لمسة أولى كويسة"], ["weight of pass", "قوة التمريرة", "ويت أوف پاس", "The weight of pass is wrong.", "قوة التمريرة غلط"]], "اسم"),
     life: { title: "في الحياة اليومية", items: [{ e: "Pass me the salt.", a: "مرّرلي الملح." }, { e: "Control your speed.", a: "تحكم في سرعتك." }] },

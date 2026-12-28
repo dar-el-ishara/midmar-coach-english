@@ -394,7 +394,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "He ran ten metres.",
+     "e": "He ran ten meters.",
      "a": "جرى عشر متر"
     },
     "pitch": ""
@@ -2886,7 +2886,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تسمّي المراكز الأحد عشر بالإنجليزي وتشرح دور كل واحد.",
   "minutes": 24,
   "explain": [
-   "المراكز: goalkeeper, right-back, centre-back, left-back, defensive midfielder, central midfielder, attacking midfielder, right winger, left winger, striker.",
+   "المراكز: goalkeeper, right-back, center-back, left-back, defensive midfielder, central midfielder, attacking midfielder, right winger, left winger, striker.",
    "الاختصارات اللي هتسمعها: GK, RB, CB, LB, DM, CM, AM, RW, LW, ST.",
    "معرفة الاسم الصح بتخليك تفهم أي خطة بسرعة."
   ],
@@ -2916,13 +2916,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "centre-back",
+    "en": "center-back",
     "ar": "قلب دفاع",
     "pron": "سنتر باك",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Two centre-backs.",
+     "e": "Two center-backs.",
      "a": "قلبي دفاع"
     },
     "pitch": ""
@@ -3044,12 +3044,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 6 مراكز",
-    "model": "goalkeeper, right-back, centre-back, midfielder, winger, striker"
+    "model": "goalkeeper, right-back, center-back, midfielder, winger, striker"
    },
    {
     "type": "say",
     "prompt": "اشرح مركزين ودورهم",
-    "model": "The defensive midfielder covers the centre. The striker finishes the attacks."
+    "model": "The defensive midfielder covers the center. The striker finishes the attacks."
    }
   ],
   "drills": [
@@ -3073,7 +3073,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "goalkeeper",
      "right-back",
-     "centre-back",
+     "center-back",
      "left-back"
     ],
     "answer": 1,
@@ -3114,10 +3114,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "goalkeeper",
      "right-back",
      "left-back",
-     "centre-back"
+     "center-back"
     ],
     "answer": 3,
-    "why": "قلب دفاع = centre-back"
+    "why": "قلب دفاع = center-back"
    }
   ],
   "quiz": [
@@ -3135,7 +3135,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "«وسط مدافع» =؟",
     "options": [
      "attacking midfielder",
-     "centre-back",
+     "center-back",
      "defensive midfielder"
     ],
     "answer": 2,
@@ -3153,7 +3153,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "ظهير أيمن"
     },
     {
-     "front": "centre-back",
+     "front": "center-back",
      "back": "قلب دفاع"
     },
     {
@@ -4087,7 +4087,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "explain": [
    "الضغط مش فردي: press together, cover, balance.",
    "مصطلحات: press trigger, cover shadow, compact block, counter-press.",
-   "أوامر: Press together! Cover the centre! Don't dive in!"
+   "أوامر: Press together! Cover the center! Don't dive in!"
   ],
   "words": [
    {
@@ -4109,7 +4109,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "Cover the centre.",
+     "e": "Cover the center.",
      "a": "غطي الوسط"
     },
     "pitch": ""
@@ -4206,7 +4206,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "Press together and cover the centre.",
+     "e": "Press together and cover the center.",
      "a": "اضغطوا مع بعض وغطوا الوسط."
     },
     {
@@ -4219,12 +4219,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 3 تعليمات ضغط",
-    "model": "Press together. Cover the centre. Counter-press immediately."
+    "model": "Press together. Cover the center. Counter-press immediately."
    },
    {
     "type": "say",
     "prompt": "اشرح خطة الضغط",
-    "model": "When they pass back, press together. Cover the centre and stay compact."
+    "model": "When they pass back, press together. Cover the center and stay compact."
    }
   ],
   "drills": [
@@ -4263,10 +4263,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "the",
      "Press",
      "cover",
-     "centre.",
+     "center.",
      "together"
     ],
-    "answer": "Press together and cover the centre.",
+    "answer": "Press together and cover the center.",
     "ar": "اضغطوا مع بعض وغطوا الوسط."
    },
    {
@@ -4311,9 +4311,9 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«غطي الوسط» =؟",
     "options": [
-     "Delay the centre.",
-     "Cover the centre.",
-     "Press the centre."
+     "Delay the center.",
+     "Cover the center.",
+     "Press the center."
     ],
     "answer": 1,
     "why": "cover = غطي."
@@ -4437,13 +4437,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "rest defence",
+    "en": "rest defense",
     "ar": "الدفاع الاحتياطي",
     "pron": "ريست ديفنس",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Keep two players for rest defence.",
+     "e": "Keep two players for rest defense.",
      "a": "سيب لاعيبة للدفاع الاحتياطي"
     },
     "pitch": ""
@@ -4495,7 +4495,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "استعيد بسرعة."
     },
     {
-     "e": "Stay organised.",
+     "e": "Stay organized.",
      "a": "خليك منظم."
     }
    ]
@@ -4508,7 +4508,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "في التحول اضغطوا على الكورة."
     },
     {
-     "e": "Keep two players for rest defence.",
+     "e": "Keep two players for rest defense.",
      "a": "سيبوا لاعبين للدفاع الاحتياطي."
     }
    ]
@@ -4609,7 +4609,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "«هجمة مرتدة» =؟",
     "options": [
      "counter-attack",
-     "rest defence",
+     "rest defense",
      "recycle"
     ],
     "answer": 0,
@@ -4635,7 +4635,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "يعيد التدوير"
     },
     {
-     "front": "rest defence",
+     "front": "rest defense",
      "back": "الدفاع الاحتياطي"
     },
     {
@@ -4704,7 +4704,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "عبارة",
     "ipa": "",
     "ex": {
-     "e": "Go straight for 200 metres.",
+     "e": "Go straight for 200 meters.",
      "a": "امشي على طول 200 متر"
     },
     "pitch": ""
@@ -4819,7 +4819,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "say",
     "prompt": "وصف الطريق للملعب في 3 جمل",
-    "model": "Go straight for 200 metres. Turn right at the lights. The stadium is next to the bank."
+    "model": "Go straight for 200 meters. Turn right at the lights. The stadium is next to the bank."
    }
   ],
   "drills": [
@@ -5395,7 +5395,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 6 جمل تشرح تشكيل",
-    "model": "First, we play 4-3-3. The back four stays compact. The midfield three covers the centre. The front three press high. We press because they pass back. Finally, our strong point is width."
+    "model": "First, we play 4-3-3. The back four stays compact. The midfield three covers the center. The front three press high. We press because they pass back. Finally, our strong point is width."
    },
    {
     "type": "say",
@@ -5681,7 +5681,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "say",
     "prompt": "اشرح تشكيل في 6 جمل",
-    "model": "First, we play 4-4-2. The back four stays compact. The midfield four covers the centre. The front two press high. We press because they pass back. Finally, our strong point is width."
+    "model": "First, we play 4-4-2. The back four stays compact. The midfield four covers the center. The front two press high. We press because they pass back. Finally, our strong point is width."
    }
   ],
   "drills": [
@@ -6694,7 +6694,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تستخدم الأرقام والمساحات في تخطيط الحصة.",
   "minutes": 22,
   "explain": [
-   "الأرقام: twenty by twenty metres · thirty by forty · half a pitch.",
+   "الأرقام: twenty by twenty meters · thirty by forty · half a pitch.",
    "الجمل: Set up a 20x20 area. Use half the pitch.",
    "المساحة الصح بتخلي التمرين يشتغل."
   ],
@@ -6712,13 +6712,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "metres",
+    "en": "meters",
     "ar": "متر",
     "pron": "ميتَرز",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Twenty metres wide.",
+     "e": "Twenty meters wide.",
      "a": "عشرين متر عرض"
     },
     "pitch": ""
@@ -6766,7 +6766,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Ten metres wide.",
+     "e": "Ten meters wide.",
      "a": "عشرة متر عرض"
     },
     "pitch": ""
@@ -6799,7 +6799,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "الأرقام",
-   "body": "نقول: twenty by twenty metres (20×20). و20 = twenty، 30 = thirty.",
+   "body": "نقول: twenty by twenty meters (20×20). و20 = twenty، 30 = thirty.",
    "examples": [
     {
      "e": "Set up a twenty by twenty area.",
@@ -6811,11 +6811,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الحياة اليومية",
    "items": [
     {
-     "e": "The room is four by five metres.",
+     "e": "The room is four by five meters.",
      "a": "الأوضة أربعة في خمسة متر."
     },
     {
-     "e": "It's ten metres wide.",
+     "e": "It's ten meters wide.",
      "a": "عرضها عشرة متر."
     }
    ]
@@ -6865,12 +6865,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "عايز تقول «متر» — أنهي كلمة إنجليزية؟",
     "options": [
      "area",
-     "metres",
+     "meters",
      "half a pitch",
      "set up"
     ],
     "answer": 1,
-    "why": "متر = metres"
+    "why": "متر = meters"
    },
    {
     "dim": "sentence",
@@ -6894,7 +6894,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «The room is four by five metres.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «The room is four by five meters.» — إيه اللي بيطلبه؟",
     "options": [
      "جهز مساحة 20×30 بأربع كونات.",
      "استخدم نص الملعب للعبة.",
@@ -6910,7 +6910,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "اللاعب محتاج «نص الملعب» — تقول إيه في الملعب؟",
     "options": [
      "area",
-     "metres",
+     "meters",
      "set up",
      "half a pitch"
     ],
@@ -6947,7 +6947,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "مساحة"
     },
     {
-     "front": "metres",
+     "front": "meters",
      "back": "متر"
     },
     {
@@ -6993,7 +6993,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   },
   "altExamples": [
    {
-    "e": "Ten metres wide.",
+    "e": "Ten meters wide.",
     "a": "عرضها عشرة متر."
    }
   ]
@@ -9918,7 +9918,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  },
  "U3-4-L05": {
   "id": "U3-4-L05",
-  "titleEn": "Analysing a half in five sentences",
+  "titleEn": "Analyzing a half in five sentences",
   "goal": "تحلل شوط كامل في 5 جمل مرتبة.",
   "minutes": 26,
   "explain": [
@@ -9928,13 +9928,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "words": [
    {
-    "en": "analyse",
+    "en": "analyze",
     "ar": "يحلل",
     "pron": "أنالايز",
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "Let's analyse the half.",
+     "e": "Let's analyze the half.",
      "a": "خلينا نحلل الشوط"
     },
     "pitch": ""
@@ -10044,7 +10044,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «analyse»؟",
+    "q": "إيه معنى «analyze»؟",
     "options": [
      "يحلل",
      "مشكلة",
@@ -10052,14 +10052,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "فرصة"
     ],
     "answer": 0,
-    "why": "analyse = يحلل"
+    "why": "analyze = يحلل"
    },
    {
     "dim": "word",
     "type": "mcq",
     "q": "عايز تقول «مشكلة» — أنهي كلمة إنجليزية؟",
     "options": [
-     "analyse",
+     "analyze",
      "problem",
      "need to",
      "chance"
@@ -10104,7 +10104,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "اللاعب محتاج «محتاج» — تقول إيه في الملعب؟",
     "options": [
-     "analyse",
+     "analyze",
      "problem",
      "chance",
      "need to"
@@ -10138,7 +10138,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "review": {
    "cards": [
     {
-     "front": "analyse",
+     "front": "analyze",
      "back": "يحلل"
     },
     {
@@ -12217,7 +12217,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 22,
   "explain": [
    "الطلب: Could you…? Would you mind…? Can I… please?",
-   "الاعتذار: I'm sorry about… I apologise for… It won't happen again.",
+   "الاعتذار: I'm sorry about… I apologize for… It won't happen again.",
    "الأدب بيمنع سوء الفهم."
   ],
   "words": [
@@ -12258,13 +12258,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "apologise",
+    "en": "apologize",
     "ar": "أعتذر",
     "pron": "أپولوجايز",
     "pos": "عبارة",
     "ipa": "",
     "ex": {
-     "e": "I apologise for the mistake.",
+     "e": "I apologize for the mistake.",
      "a": "أعتذر عن الغلط"
     },
     "pitch": ""
@@ -12341,7 +12341,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "ممكن تجيب الكونات لو سمحت؟"
     },
     {
-     "e": "I apologise for the late start. It won't happen again.",
+     "e": "I apologize for the late start. It won't happen again.",
      "a": "أعتذر على البداية المتأخرة. مش هيتكرر."
     }
    ]
@@ -12380,7 +12380,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Could you",
      "Would you mind",
      "I'm sorry about",
-     "apologise"
+     "apologize"
     ],
     "answer": 1,
     "why": "ممكن لو مش مشكلة = Would you mind"
@@ -12420,7 +12420,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "Could you",
      "Would you mind",
-     "apologise",
+     "apologize",
      "I'm sorry about"
     ],
     "answer": 3,
@@ -12431,7 +12431,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "q": "«مش هيتكرر» =؟",
     "options": [
-     "I apologise.",
+     "I apologize.",
      "Of course.",
      "It won't happen again."
     ],
@@ -12439,14 +12439,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "why": "won't happen again."
    },
    {
-    "q": "apologise =؟",
+    "q": "apologize =؟",
     "options": [
      "أعتذر",
      "أشكر",
      "أطلب"
     ],
     "answer": 0,
-    "why": "apologise = أعتذر."
+    "why": "apologize = أعتذر."
    }
   ],
   "review": {
@@ -12464,7 +12464,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "آسف على"
     },
     {
-     "front": "apologise",
+     "front": "apologize",
      "back": "أعتذر"
     },
     {
@@ -12805,7 +12805,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 24,
   "explain": [
    "أسئلة شائعة: Is he improving? Will he play? How can I help at home?",
-   "الردود: Yes, he is improving. He will play on Friday. He can practise at home.",
+   "الردود: Yes, he is improving. He will play on Friday. He can practice at home.",
    "الرد الواضح بيطمن الأهل."
   ],
   "words": [
@@ -12846,13 +12846,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "practise",
+    "en": "practice",
     "ar": "يتمرن",
     "pron": "پراكتِس",
     "pos": "عبارة",
     "ipa": "",
     "ex": {
-     "e": "He can practise at home.",
+     "e": "He can practice at home.",
      "a": "يقدر يتمرن في البيت"
     },
     "pitch": ""
@@ -12917,7 +12917,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "أيوه بيتحسن. هيلعب الجمعة."
     },
     {
-     "e": "He can practise his first touch at home.",
+     "e": "He can practice his first touch at home.",
      "a": "يقدر يتمرن على أول لمسة في البيت."
     }
    ]
@@ -12926,12 +12926,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 3 أسئلة و3 ردود",
-    "model": "Is he improving? Yes, he is improving a lot. Will he play? He will play on Friday. How can I help? He can practise at home."
+    "model": "Is he improving? Yes, he is improving a lot. Will he play? He will play on Friday. How can I help? He can practice at home."
    },
    {
     "type": "say",
     "prompt": "رد على 3 أسئلة بصوت عالي",
-    "model": "Yes, he is improving. Of course he will play. He can practise at home."
+    "model": "Yes, he is improving. Of course he will play. He can practice at home."
    }
   ],
   "drills": [
@@ -12956,7 +12956,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "Is he improving?",
      "Will he play?",
      "How can I help?",
-     "practise"
+     "practice"
     ],
     "answer": 1,
     "why": "هيلعب؟ = Will he play?"
@@ -12999,7 +12999,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "Is he improving?",
      "Will he play?",
-     "practise",
+     "practice",
      "How can I help?"
     ],
     "answer": 3,
@@ -13008,14 +13008,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "practise معناها؟",
+    "q": "practice معناها؟",
     "options": [
      "يتمرن",
      "يلعب مباراة",
      "يستريح"
     ],
     "answer": 0,
-    "why": "practise = يتمرن."
+    "why": "practice = يتمرن."
    },
    {
     "q": "«هيلعب؟» =؟",
@@ -13043,7 +13043,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "أساعد إزاي؟"
     },
     {
-     "front": "practise",
+     "front": "practice",
      "back": "يتمرن"
     },
     {

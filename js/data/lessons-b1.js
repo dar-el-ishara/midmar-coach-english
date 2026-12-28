@@ -906,13 +906,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "is organised",
+    "en": "is organized",
     "ar": "بيتنظم",
     "pron": "إز أورجنايزد",
     "pos": "فعل",
     "ipa": "",
     "ex": {
-     "e": "The camp is organised by the academy.",
+     "e": "The camp is organized by the academy.",
      "a": "المعسكر بيتنظم بواسطة الأكاديمية"
     },
     "pitch": ""
@@ -1024,7 +1024,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "was cancelled",
      "was postponed",
-     "is organised",
+     "is organized",
      "was injured"
     ],
     "answer": 1,
@@ -1068,10 +1068,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "was cancelled",
      "was postponed",
      "was injured",
-     "is organised"
+     "is organized"
     ],
     "answer": 3,
-    "why": "بيتنظم = is organised"
+    "why": "بيتنظم = is organized"
    }
   ],
   "quiz": [
@@ -1107,7 +1107,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "اتأجل"
     },
     {
-     "front": "is organised",
+     "front": "is organized",
      "back": "بيتنظم"
     },
     {
@@ -2826,7 +2826,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 26,
   "explain": [
    "build-up = أول خطوة في الهجمة من الحارس أو الدفاع.",
-   "مصطلحات: goalkeeper in possession, split centre-backs, pivot, third man run, line-breaking pass.",
+   "مصطلحات: goalkeeper in possession, split center-backs, pivot, third man run, line-breaking pass.",
    "الجمل: We build up with a back three. The pivot drops between the lines."
   ],
   "words": [
@@ -2843,13 +2843,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "split centre-backs",
+    "en": "split center-backs",
     "ar": "قلبي دفاع متفرقين",
     "pron": "سپليت سنتر باكس",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Split the centre-backs wide.",
+     "e": "Split the center-backs wide.",
      "a": "فرّق قلبي الدفاع"
     },
     "pitch": ""
@@ -2959,7 +2959,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 5 جمل عن بناء الهجمة",
-    "model": "We build up with a back three. The centre-backs split wide. The pivot drops between the lines. We progress the ball through the pivot. If they press, we play a line-breaking pass."
+    "model": "We build up with a back three. The center-backs split wide. The pivot drops between the lines. We progress the ball through the pivot. If they press, we play a line-breaking pass."
    },
    {
     "type": "say",
@@ -2987,12 +2987,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "عايز تقول «قلبي دفاع متفرقين» — أنهي كلمة إنجليزية؟",
     "options": [
      "build-up",
-     "split centre-backs",
+     "split center-backs",
      "pivot",
      "third man run"
     ],
     "answer": 1,
-    "why": "قلبي دفاع متفرقين = split centre-backs"
+    "why": "قلبي دفاع متفرقين = split center-backs"
    },
    {
     "dim": "sentence",
@@ -3036,7 +3036,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "q": "اللاعب محتاج «محور» — تقول إيه في الملعب؟",
     "options": [
      "build-up",
-     "split centre-backs",
+     "split center-backs",
      "third man run",
      "pivot"
     ],
@@ -3073,7 +3073,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "بناء الهجمة"
     },
     {
-     "front": "split centre-backs",
+     "front": "split center-backs",
      "back": "قلبي دفاع متفرقين"
     },
     {
@@ -3538,7 +3538,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "sounds": [],
   "rule": {
    "title": "من الفعل للاسم",
-   "body": "press→pressing · cover→coverage · compact→compactness · organise→organisation · effective→effectiveness.",
+   "body": "press→pressing · cover→coverage · compact→compactness · organize→organisation · effective→effectiveness.",
    "examples": [
     {
      "e": "Our pressing created chances.",
@@ -4064,7 +4064,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "أمر",
     "ipa": "",
     "ex": {
-     "e": "Drop five metres!",
+     "e": "Drop five meters!",
      "a": "انزلوا خمس متر!"
     },
     "pitch": ""
@@ -4174,7 +4174,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 6 أوامر ماتش",
-    "model": "Hold the line. Step up. Drop five metres. Switch it. Win the second ball. Man on."
+    "model": "Hold the line. Step up. Drop five meters. Switch it. Win the second ball. Man on."
    },
    {
     "type": "say",
@@ -4336,7 +4336,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  },
  "U4-2-L06": {
   "id": "U4-2-L06",
-  "titleEn": "Analysing the opponent",
+  "titleEn": "Analyzing the opponent",
   "goal": "تحلل الخصم وتحدد نقاط استغلالها.",
   "minutes": 28,
   "explain": [
@@ -4352,7 +4352,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "We analysed the opponent.",
+     "e": "We analyzed the opponent.",
      "a": "حللنا الخصم"
     },
     "pitch": ""
@@ -7887,7 +7887,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "goal": "تسمع محاضرة إعداد بدني وتستخرج الأرقام.",
   "minutes": 28,
   "explain": [
-   "هتسمع: We test speed twice a month. The average sprint distance is eight hundred metres.",
+   "هتسمع: We test speed twice a month. The average sprint distance is eight hundred meters.",
    "دوّن: 3 أرقام، 2 توصيات، 1 تحذير.",
    "المحاضرات مليانة أرقام وده اللي بيميز المستوى."
   ],
@@ -7984,7 +7984,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "We test speed twice a month and the average sprint distance is eight hundred metres.",
+     "e": "We test speed twice a month and the average sprint distance is eight hundred meters.",
      "a": "بنقيس السرعة مرتين في الشهر ومتوسط مسافة الجري السريع 800 متر."
     },
     {
@@ -7997,12 +7997,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 5 نقاط من المحاضرة",
-    "model": "We test speed twice a month. The average sprint distance is eight hundred metres. The lecturer recommended more recovery. He warned about overload. We collect data every week."
+    "model": "We test speed twice a month. The average sprint distance is eight hundred meters. The lecturer recommended more recovery. He warned about overload. We collect data every week."
    },
    {
     "type": "say",
     "prompt": "لخص المحاضرة في 40 ثانية",
-    "model": "We test speed twice a month. The average sprint distance is eight hundred metres. The main recommendation is more recovery."
+    "model": "We test speed twice a month. The average sprint distance is eight hundred meters. The main recommendation is more recovery."
    }
   ],
   "drills": [
@@ -8050,10 +8050,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "sprint",
      "average",
      "hundred",
-     "metres.",
+     "meters.",
      "distance"
     ],
-    "answer": "We test speed twice a month and the average sprint distance is eight hundred metres.",
+    "answer": "We test speed twice a month and the average sprint distance is eight hundred meters.",
     "ar": "بنقيس السرعة مرتين في الشهر ومتوسط مسافة الجري السريع 800 متر."
    },
    {
@@ -12153,7 +12153,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 30,
   "explain": [
    "الأقسام: Profile · Experience · Qualifications · Skills · Languages · References.",
-   "استخدم أفعال قوية: coached, organised, analysed, improved.",
+   "استخدم أفعال قوية: coached, organized, analyzed, improved.",
    "السي في صفحة واحدة أفضل."
   ],
   "words": [
@@ -12273,7 +12273,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "I coached under-14 teams for four years and organised weekly sessions.",
+     "e": "I coached under-14 teams for four years and organized weekly sessions.",
      "a": "درّبت فرق تحت 14 لأربع سنين ونظمت حصص أسبوعية."
     },
     {
@@ -12286,12 +12286,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب سي في مختصر 6 سطور",
-    "model": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organised weekly sessions. Qualifications: CAF level one. Skills: session planning, analysis, English. Languages: Arabic, English. References available."
+    "model": "Mohamed Ali, football coach. Profile: youth coach with four years of experience. Experience: coached under-14 teams, organized weekly sessions. Qualifications: CAF level one. Skills: session planning, analysis, English. Languages: Arabic, English. References available."
    },
    {
     "type": "say",
     "prompt": "قدّم نفسك في 45 ثانية",
-    "model": "I am a youth football coach with four years of experience. I coached under-14 teams and organised weekly sessions."
+    "model": "I am a youth football coach with four years of experience. I coached under-14 teams and organized weekly sessions."
    }
   ],
   "drills": [
@@ -12335,10 +12335,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "weekly",
      "coached",
      "under-14",
-     "organised",
+     "organized",
      "sessions."
     ],
-    "answer": "I coached under-14 teams for four years and organised weekly sessions.",
+    "answer": "I coached under-14 teams for four years and organized weekly sessions.",
     "ar": "درّبت فرق تحت 14 لأربع سنين ونظمت حصص أسبوعية."
    },
    {
@@ -12564,12 +12564,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "جاوب على 3 أسئلة مقابلة",
-    "model": "Tell me about yourself: I am a youth coach with four years of experience. Why this job: I want to work with a professional staff. Strengths: I am organised and I analyse matches."
+    "model": "Tell me about yourself: I am a youth coach with four years of experience. Why this job: I want to work with a professional staff. Strengths: I am organized and I analyze matches."
    },
    {
     "type": "say",
     "prompt": "اعمل مقابلة بصوت عالي",
-    "model": "I am a youth football coach with four years of experience. I coached under-14 teams and organised weekly sessions. I am motivated to work with your academy."
+    "model": "I am a youth football coach with four years of experience. I coached under-14 teams and organized weekly sessions. I am motivated to work with your academy."
    }
   ],
   "drills": [
@@ -16149,13 +16149,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "summarise",
+    "en": "summarize",
     "ar": "يلخص",
     "pron": "سَمَرايز",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Summarise the decisions.",
+     "e": "Summarize the decisions.",
      "a": "لخص القرارات"
     },
     "pitch": ""
@@ -16195,7 +16195,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "جهز قبل ما تبدأ."
     },
     {
-     "e": "Summarise the decisions.",
+     "e": "Summarize the decisions.",
      "a": "لخص القرارات."
     }
    ]
@@ -16204,7 +16204,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "I prepare the agenda, chair the meeting and summarise the decisions.",
+     "e": "I prepare the agenda, chair the meeting and summarize the decisions.",
      "a": "بجهز الأجندة، بترأس الاجتماع، وبلخص القرارات."
     },
     {
@@ -16247,7 +16247,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "project",
      "prepare",
      "chair",
-     "summarise"
+     "summarize"
     ],
     "answer": 1,
     "why": "يجهز = prepare"
@@ -16266,10 +16266,10 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "prepare",
      "agenda,",
      "meeting",
-     "summarise",
+     "summarize",
      "decisions."
     ],
-    "answer": "I prepare the agenda, chair the meeting and summarise the decisions.",
+    "answer": "I prepare the agenda, chair the meeting and summarize the decisions.",
     "ar": "بجهز الأجندة، بترأس الاجتماع، وبلخص القرارات."
    },
    {
@@ -16292,7 +16292,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "project",
      "prepare",
-     "summarise",
+     "summarize",
      "chair"
     ],
     "answer": 3,
@@ -16301,14 +16301,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "summarise =؟",
+    "q": "summarize =؟",
     "options": [
      "يلخص",
      "يطول",
      "يلغي"
     ],
     "answer": 0,
-    "why": "summarise."
+    "why": "summarize."
    },
    {
     "q": "«محضر» =؟",
@@ -16336,7 +16336,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "يترأس"
     },
     {
-     "front": "summarise",
+     "front": "summarize",
      "back": "يلخص"
     },
     {
@@ -16680,7 +16680,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "We will practise debates.",
+     "e": "We will practice debates.",
      "a": "هنتدرب على المناظرات"
     },
     "pitch": ""
@@ -16741,7 +16741,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "At B2 I will analyse matches in English and argue my point in meetings.",
+     "e": "At B2 I will analyze matches in English and argue my point in meetings.",
      "a": "في B2 هحلل الماتشات بالإنجليزي وأقدم حجتي في الاجتماعات."
     },
     {
@@ -16754,12 +16754,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 4 جمل عن خطة B2",
-    "model": "My goal is B2 English. I will study sixty lessons. I will practise debates and match analysis. At B2 I will work at a professional level."
+    "model": "My goal is B2 English. I will study sixty lessons. I will practice debates and match analysis. At B2 I will work at a professional level."
    },
    {
     "type": "say",
     "prompt": "قول خطتك بصوت عالي",
-    "model": "My goal is B2. I will practise debates and analysis every week."
+    "model": "My goal is B2. I will practice debates and analysis every week."
    }
   ],
   "drills": [
@@ -16804,12 +16804,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "will",
      "argue",
      "point",
-     "analyse",
+     "analyze",
      "matches",
      "English",
      "meetings."
     ],
-    "answer": "At B2 I will analyse matches in English and argue my point in meetings.",
+    "answer": "At B2 I will analyze matches in English and argue my point in meetings.",
     "ar": "في B2 هحلل الماتشات بالإنجليزي وأقدم حجتي في الاجتماعات."
    },
    {
@@ -16941,7 +16941,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "I will fix it by practising.",
+     "e": "I will fix it by practicing.",
      "a": "هصلحه بالتمرين"
     },
     "pitch": ""
@@ -16959,13 +16959,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "practise",
+    "en": "practice",
     "ar": "يتمرن",
     "pron": "پراكتِس",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Practise every day.",
+     "e": "Practice every day.",
      "a": "اتمرن كل يوم"
     },
     "pitch": ""
@@ -17014,7 +17014,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "My main error is word order in instructions, so I will practise short commands.",
+     "e": "My main error is word order in instructions, so I will practice short commands.",
      "a": "أكبر خطأ عندي ترتيب الكلمات في التعليمات، فهتمرن على الأوامر القصيرة."
     },
     {
@@ -17027,7 +17027,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 5 أخطاء وخطة تصحيحها",
-    "model": "My main error is word order. I also confuse since and for. My pronunciation of th is weak. I will fix word order by writing ten sentences a day. I will practise th for five minutes daily."
+    "model": "My main error is word order. I also confuse since and for. My pronunciation of th is weak. I will fix word order by writing ten sentences a day. I will practice th for five minutes daily."
    },
    {
     "type": "say",
@@ -17057,7 +17057,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "error",
      "fix",
      "main",
-     "practise"
+     "practice"
     ],
     "answer": 1,
     "why": "يصلح = fix"
@@ -17078,11 +17078,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "error",
      "order",
      "short",
-     "practise",
+     "practice",
      "commands.",
      "instructions,"
     ],
-    "answer": "My main error is word order in instructions, so I will practise short commands.",
+    "answer": "My main error is word order in instructions, so I will practice short commands.",
     "ar": "أكبر خطأ عندي ترتيب الكلمات في التعليمات، فهتمرن على الأوامر القصيرة."
    },
    {
@@ -17105,7 +17105,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "options": [
      "error",
      "fix",
-     "practise",
+     "practice",
      "main"
     ],
     "answer": 3,
@@ -17149,7 +17149,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "أساسي"
     },
     {
-     "front": "practise",
+     "front": "practice",
      "back": "يتمرن"
     },
     {
@@ -17166,7 +17166,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 كلمات: error, fix, practise.",
+   "intro": "3 كلمات: error, fix, practice.",
    "bullets": [
     "خطأ · يصلح · يتمرن"
    ],

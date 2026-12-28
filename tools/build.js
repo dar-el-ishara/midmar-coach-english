@@ -1,5 +1,6 @@
 /* بناء بيانات التطبيق من ملفات المحتوى + خريطة المتطلبات المعتمدة */
 const fs = require("fs");
+const { toAmerican } = require("./americanize-lib");
 const path = require("path");
 const ROOT = path.resolve(__dirname, "..");
 const D = (p) => path.join(ROOT, p);
@@ -96,7 +97,7 @@ function buildCurriculum() {
     }
   };
   fs.writeFileSync(D("js/data/curriculum.js"),
-    "/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */\nwindow.CURRICULUM = " + JSON.stringify(C, null, 1) + ";\n");
+    "/* خريطة المنهج — مولّدة من prerequisites.csv (320 درسًا) */\nwindow.CURRICULUM = " + toAmerican(JSON.stringify(C, null, 1)) + ";\n");
   return C;
 }
 
@@ -201,7 +202,7 @@ function buildLessons(C, specs) {
   Object.entries(files).forEach(([key, name]) => {
     const data = byFile[key] || {};
     fs.writeFileSync(D("js/data/" + name),
-      "/* دروس " + key + " — " + Object.keys(data).length + " درسًا مكتوبًا */\nwindow.LESSONS = Object.assign(window.LESSONS || {}, " + JSON.stringify(data, null, 1) + ");\n");
+      "/* دروس " + key + " — " + Object.keys(data).length + " درسًا مكتوبًا */\nwindow.LESSONS = Object.assign(window.LESSONS || {}, " + toAmerican(JSON.stringify(data, null, 1)) + ");\n");
   });
   return { count: Object.keys(specs).length - unknown.length, unknown };
 }

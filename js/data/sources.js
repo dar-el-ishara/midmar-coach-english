@@ -14,7 +14,7 @@ window.SOURCES = {
       used: "فكرة الدروس القصيرة المتدرجة بالمستوى (Real Easy English / 6 Minute English)", accessed: "2026-12-28", free: true },
     { id: "efa", title: "England Football Learning — Home", org: "The FA",
       url: "https://learn.englandfootball.com/",
-      used: "مصطلحات وأسماء أنواع التمارين (receiving, pressing, marking, session programmes) المستخدمة في الدروس الكروية", accessed: "2026-12-28", free: true },
+      used: "مصطلحات وأسماء أنواع التمارين (receiving, pressing, marking, session programs) المستخدمة في الدروس الكروية", accessed: "2026-12-28", free: true },
     { id: "pse", title: "Premier Skills English", org: "British Council + Premier League",
       url: "https://premierskillsenglish.britishcouncil.org/",
       used: "منهج إنجليزي كروي متدرّج (مفردات المباراة والتدريب) كمرجع لمحتوى الوحدات الكروية", accessed: "2026-12-28", free: true },

@@ -3,12 +3,12 @@ const H = require("./_helpers"), V = H.vocabLesson, E = H.wordEntry;
 const mk = (rows, pos) => rows.map(([en, ar, pron, ex, exAr]) => E({ en, ar, pron, pos: pos || "اسم", ex: { e: ex || ("This is " + en + "."), a: exAr || ar }, pitch: "" }));
 
 module.exports = [
-  V({ id: "U4-2-L06", titleEn: "Analysing the opponent", minutes: 28, prev: ["U4-2-L05"],
+  V({ id: "U4-2-L06", titleEn: "Analyzing the opponent", minutes: 28, prev: ["U4-2-L05"],
     goal: "تحلل الخصم وتحدد نقاط استغلالها.",
     explain: ["التحليل: shape · build-up pattern · key player · weakness · set pieces.",
       "الجمل: They build up with a back four. Their left-back pushes high, so we can attack the space.",
       "التحليل بيبقى بلغة واضحة مش كلام عام."],
-    words: mk([["opponent", "الخصم", "أوپوننت", "We analysed the opponent.", "حللنا الخصم"], ["pattern", "نمط", "پاتَرن", "Their build-up pattern is clear.", "نمط بنائهم واضح"],
+    words: mk([["opponent", "الخصم", "أوپوننت", "We analyzed the opponent.", "حللنا الخصم"], ["pattern", "نمط", "پاتَرن", "Their build-up pattern is clear.", "نمط بنائهم واضح"],
       ["key player", "لاعب مهم", "كي پلايَر", "Their key player is the number ten.", "لاعبهم المهم رقم 10"], ["weakness", "نقطة ضعف", "ويكنس", "Their weakness is the left side.", "نقطة ضعفهم الناحية الشمال"],
       ["exploit", "يستغل", "إكسپلويت", "We exploit the space behind.", "بنستغل المساحة وراهم"], ["space behind", "المساحة ورا", "سپيس بيهاند", "Attack the space behind.", "اهجموا المساحة وراهم"],
       ["set piece", "كرة ثابتة", "سِت پيس", "They are strong from set pieces.", "هم أقوياء في الكرات الثابتة"], ["report on", "تقرير عن", "رِپورت أون", "A report on the opponent.", "تقرير عن الخصم"]], "اسم"),

@@ -905,7 +905,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  },
  "U5-1-L04": {
   "id": "U5-1-L04",
-  "titleEn": "Managing behaviour and discipline",
+  "titleEn": "Managing behavior and discipline",
   "goal": "تدير السلوك والانضباط بلغة واضحة وعادلة.",
   "minutes": 28,
   "explain": [
@@ -915,13 +915,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "words": [
    {
-    "en": "behaviour",
+    "en": "behavior",
     "ar": "سلوك",
     "pron": "بيهيڤيَر",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Good behaviour starts with clear rules.",
+     "e": "Good behavior starts with clear rules.",
      "a": "السلوك الكويس بيبدأ بقواعد واضحة"
     },
     "pitch": ""
@@ -1055,7 +1055,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «behaviour»؟",
+    "q": "إيه معنى «behavior»؟",
     "options": [
      "سلوك",
      "انضباط",
@@ -1063,14 +1063,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "نتيجة/عقوبة"
     ],
     "answer": 0,
-    "why": "behaviour = سلوك"
+    "why": "behavior = سلوك"
    },
    {
     "dim": "word",
     "type": "mcq",
     "q": "عايز تقول «انضباط» — أنهي كلمة إنجليزية؟",
     "options": [
-     "behaviour",
+     "behavior",
      "discipline",
      "warning",
      "consequence"
@@ -1119,7 +1119,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "اللاعب محتاج «إنذار» — تقول إيه في الملعب؟",
     "options": [
-     "behaviour",
+     "behavior",
      "discipline",
      "consequence",
      "warning"
@@ -1153,7 +1153,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "review": {
    "cards": [
     {
-     "front": "behaviour",
+     "front": "behavior",
      "back": "سلوك"
     },
     {
@@ -1542,13 +1542,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "apologise",
+    "en": "apologize",
     "ar": "يعتذر",
     "pron": "أپولوجايز",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "I apologise for my reaction.",
+     "e": "I apologize for my reaction.",
      "a": "أعتذر عن رد فعلي"
     },
     "pitch": ""
@@ -1610,12 +1610,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب حل خلاف 5 جمل",
-    "model": "I understand your position. From my side, the facts are different: the session was moved twice. I apologise for my reaction. Can we agree on one change for next week? Let's find common ground."
+    "model": "I understand your position. From my side, the facts are different: the session was moved twice. I apologize for my reaction. Can we agree on one change for next week? Let's find common ground."
    },
    {
     "type": "say",
     "prompt": "اعمل الحوار بصوت عالي",
-    "model": "I understand your position. I apologise for my reaction. Can we agree on one change?"
+    "model": "I understand your position. I apologize for my reaction. Can we agree on one change?"
    }
   ],
   "drills": [
@@ -1734,7 +1734,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "أرضية مشتركة"
     },
     {
-     "front": "apologise",
+     "front": "apologize",
      "back": "يعتذر"
     },
     {
@@ -7422,13 +7422,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pitch": ""
    },
    {
-    "en": "summarise",
+    "en": "summarize",
     "ar": "يلخص",
     "pron": "سَمَرايز",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "Summarise the analysis.",
+     "e": "Summarize the analysis.",
      "a": "لخص التحليل"
     },
     "pitch": ""
@@ -7595,7 +7595,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "back": "نقطة التحول"
     },
     {
-     "front": "summarise",
+     "front": "summarize",
      "back": "يلخص"
     }
    ],
@@ -8447,18 +8447,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "minutes": 26,
   "explain": [
    "المسار: UEFA C → UEFA B → UEFA A → UEFA Pro.",
-   "الجمل: I hold a UEFA C licence. The B licence requires a portfolio.",
+   "الجمل: I hold a UEFA C license. The B license requires a portfolio.",
    "الترخيص بيفتح فرص شغل."
   ],
   "words": [
    {
-    "en": "licence",
+    "en": "license",
     "ar": "رخصة",
     "pron": "لايسِنس",
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "I hold a UEFA C licence.",
+     "e": "I hold a UEFA C license.",
      "a": "معايا رخصة UEFA C"
     },
     "pitch": ""
@@ -8482,7 +8482,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "The C licence is a prerequisite.",
+     "e": "The C license is a prerequisite.",
      "a": "رخصة C شرط مسبق"
     },
     "pitch": ""
@@ -8518,7 +8518,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "The licence must be renewed.",
+     "e": "The license must be renewed.",
      "a": "الرخصة لازم تتجدد"
     },
     "pitch": ""
@@ -8542,7 +8542,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الحياة اليومية",
    "items": [
     {
-     "e": "I need to renew my licence.",
+     "e": "I need to renew my license.",
      "a": "محتاج أجدد رخصتي."
     },
     {
@@ -8555,11 +8555,11 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    "title": "في الملعب",
    "items": [
     {
-     "e": "I hold a UEFA C licence and I am working towards the B licence.",
+     "e": "I hold a UEFA C license and I am working toward the B license.",
      "a": "معايا رخصة UEFA C وبشتغل على رخصة B."
     },
     {
-     "e": "The B licence requires a portfolio and a practical assessment.",
+     "e": "The B license requires a portfolio and a practical assessment.",
      "a": "رخصة B محتاجة ملف أعمال وتقييم عملي."
     }
    ]
@@ -8568,19 +8568,19 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 4 جمل عن الترخيص",
-    "model": "I hold a UEFA C licence. The C licence is a prerequisite for the B licence. The B licence requires a portfolio and a practical assessment. The licence must be renewed every three years."
+    "model": "I hold a UEFA C license. The C license is a prerequisite for the B license. The B license requires a portfolio and a practical assessment. The license must be renewed every three years."
    },
    {
     "type": "say",
     "prompt": "اشرح مسارك التدريبي",
-    "model": "I hold a UEFA C licence and I am working towards the B licence. It requires a portfolio and a practical assessment."
+    "model": "I hold a UEFA C license and I am working toward the B license. It requires a portfolio and a practical assessment."
    }
   ],
   "drills": [
    {
     "dim": "meaning",
     "type": "mcq",
-    "q": "إيه معنى «licence»؟",
+    "q": "إيه معنى «license»؟",
     "options": [
      "رخصة",
      "شارة تدريب",
@@ -8588,14 +8588,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "ملف أعمال"
     ],
     "answer": 0,
-    "why": "licence = رخصة"
+    "why": "license = رخصة"
    },
    {
     "dim": "word",
     "type": "mcq",
     "q": "عايز تقول «شارة تدريب» — أنهي كلمة إنجليزية؟",
     "options": [
-     "licence",
+     "license",
      "coaching badge",
      "prerequisite",
      "portfolio"
@@ -8618,18 +8618,18 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "the",
      "hold",
      "UEFA",
-     "licence",
+     "toward",
+     "license",
      "working",
-     "towards",
-     "licence."
+     "license."
     ],
-    "answer": "I hold a UEFA C licence and I am working towards the B licence.",
+    "answer": "I hold a UEFA C license and I am working toward the B license.",
     "ar": "معايا رخصة UEFA C وبشتغل على رخصة B."
    },
    {
     "dim": "conversation",
     "type": "mcq",
-    "q": "المدرب قال: «I need to renew my licence.» — إيه اللي بيطلبه؟",
+    "q": "المدرب قال: «I need to renew my license.» — إيه اللي بيطلبه؟",
     "options": [
      "معايا رخصة UEFA C وبشتغل على رخصة B.",
      "رخصة B محتاجة ملف أعمال وتقييم عملي.",
@@ -8644,7 +8644,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "type": "mcq",
     "q": "اللاعب محتاج «شرط مسبق» — تقول إيه في الملعب؟",
     "options": [
-     "licence",
+     "license",
      "coaching badge",
      "portfolio",
      "prerequisite"
@@ -8655,14 +8655,14 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   ],
   "quiz": [
    {
-    "q": "licence =؟",
+    "q": "license =؟",
     "options": [
      "شارة",
      "ملف",
      "رخصة"
     ],
     "answer": 2,
-    "why": "licence."
+    "why": "license."
    },
    {
     "q": "prerequisite =؟",
@@ -8678,7 +8678,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
   "review": {
    "cards": [
     {
-     "front": "licence",
+     "front": "license",
      "back": "رخصة"
     },
     {
@@ -8711,13 +8711,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "3 كلمات: licence, portfolio, assessment.",
+   "intro": "3 كلمات: license, portfolio, assessment.",
    "bullets": [
     "رخصة · ملف · تقييم"
    ],
    "examples": [
     {
-     "e": "I hold a UEFA C licence.",
+     "e": "I hold a UEFA C license.",
      "a": "معايا رخصة UEFA C."
     }
    ]
@@ -9417,7 +9417,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "بكتب بالنيابة عن الأكاديمية لطلب مباراة ودية."
     },
     {
-     "e": "I enclose the player list and the club licence.",
+     "e": "I enclose the player list and the club license.",
      "a": "أرفق قائمة اللاعيبة ورخصة النادي."
     }
    ]
@@ -9426,7 +9426,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب خطاب رسمي 6 سطور",
-    "model": "Dear Sir or Madam, I am writing on behalf of Cairo Youth Academy to request a friendly match in March. I enclose the player list and our club licence. I would be grateful for a reply before 20 February. Yours faithfully, Mohamed Ali, Head Coach."
+    "model": "Dear Sir or Madam, I am writing on behalf of Cairo Youth Academy to request a friendly match in March. I enclose the player list and our club license. I would be grateful for a reply before 20 February. Yours faithfully, Mohamed Ali, Head Coach."
    },
    {
     "type": "say",
@@ -9616,7 +9616,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "أداة",
     "ipa": "",
     "ex": {
-     "e": "Coaches must hold a licence.",
+     "e": "Coaches must hold a license.",
      "a": "المدربين لازم يكون معاهم رخصة"
     },
     "pitch": ""
@@ -9705,7 +9705,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "الأندية يجب أن تقدم القائمة في موعد أقصاه سبع أيام قبل الماتش."
     },
     {
-     "e": "Coaches must hold a licence and comply with the safeguarding rules.",
+     "e": "Coaches must hold a license and comply with the safeguarding rules.",
      "a": "المدربين لازم يكون معاهم رخصة ويلتزموا بقواعد الحماية."
     }
    ]
@@ -9714,12 +9714,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "استخرج 4 التزامات من اللائحة",
-    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid licence. Players may not play for two clubs in the same season. Each club is required to register its academy. The penalty is a fine."
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may not play for two clubs in the same season. Each club is required to register its academy. The penalty is a fine."
    },
    {
     "type": "say",
     "prompt": "لخص الالتزامات",
-    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a licence and players may not play for two clubs."
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a license and players may not play for two clubs."
    }
   ],
   "drills": [
@@ -9862,7 +9862,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ],
    "examples": [
     {
-     "e": "Coaches must hold a licence.",
+     "e": "Coaches must hold a license.",
      "a": "المدربين لازم يكون معاهم رخصة."
     }
    ]
@@ -10547,7 +10547,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب طلب رسمي 6 سطور",
-    "model": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club licence. We would appreciate a reply before 15 March. Kind regards, Mohamed Ali."
+    "model": "To: The Registration Department. Subject: request to register two players. Dear Sir or Madam, we kindly request permission to register two players for the under-14 team. Attachments: player list, medical certificates and club license. We would appreciate a reply before 15 March. Kind regards, Mohamed Ali."
    },
    {
     "type": "say",
@@ -10815,7 +10815,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 4 التزامات + طلب رسمي",
-    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid licence. Players may not play for two clubs. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali."
+    "model": "Clubs shall submit the list seven days before the match. Coaches must hold a valid license. Players may not play for two clubs. Each club is required to register its academy. We kindly request permission to register two players. Kind regards, Mohamed Ali."
    },
    {
     "type": "say",
@@ -10955,13 +10955,13 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    ]
   },
   "simpler": {
-   "intro": "راجع: licence, safeguarding, shall.",
+   "intro": "راجع: license, safeguarding, shall.",
    "bullets": [
     "رخصة · حماية · يجب"
    ],
    "examples": [
     {
-     "e": "Coaches must hold a licence.",
+     "e": "Coaches must hold a license.",
      "a": "المدربين لازم يكون معاهم رخصة."
     }
    ]
@@ -11089,12 +11089,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب طلب رسمي (اختبار الكتابة)",
-    "model": "To: The Licensing Department. Subject: request for a coaching licence renewal. Dear Sir or Madam, I kindly request the renewal of my coaching licence. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Kind regards, Mohamed Ali."
+    "model": "To: The Licensing Department. Subject: request for a coaching license renewal. Dear Sir or Madam, I kindly request the renewal of my coaching license. Attachments: certificate, medical report and club letter. I would appreciate a reply before 1 April. Kind regards, Mohamed Ali."
    },
    {
     "type": "say",
     "prompt": "اشرح موقفك في دقيقة (اختبار الكلام)",
-    "model": "My documents are complete. I hold a UEFA C licence and I applied for renewal. The application is being processed."
+    "model": "My documents are complete. I hold a UEFA C license and I applied for renewal. The application is being processed."
    }
   ],
   "drills": [
@@ -12067,7 +12067,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
  },
  "U5-5-L04": {
   "id": "U5-5-L04",
-  "titleEn": "Analysing a goalkeeper's performance",
+  "titleEn": "Analyzing a goalkeeper's performance",
   "goal": "تحلل أداء حارس بأرقام ولقطات.",
   "minutes": 30,
   "explain": [
@@ -14122,7 +14122,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 8 كلمات بجمل",
-    "model": "Compactness wins second balls. Safeguarding is mandatory. Their xG was 1.8. We have an annual appraisal. Resilience is trainable. A licence is a prerequisite. Accountability matters. We made fourteen progressive passes."
+    "model": "Compactness wins second balls. Safeguarding is mandatory. Their xG was 1.8. We have an annual appraisal. Resilience is trainable. A license is a prerequisite. Accountability matters. We made fourteen progressive passes."
    },
    {
     "type": "say",
@@ -14908,7 +14908,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
     "pos": "اسم",
     "ipa": "",
     "ex": {
-     "e": "One takeaway: plan less, practise more.",
+     "e": "One takeaway: plan less, practice more.",
      "a": "خلاصة واحدة: خطط أقل، اتمرن أكتر"
     },
     "pitch": ""
@@ -14937,7 +14937,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
      "a": "المتحدث قال إن البيانات غيرت طريقة تخطيطنا للحصص."
     },
     {
-     "e": "The main takeaway was: plan less, practise more.",
+     "e": "The main takeaway was: plan less, practice more.",
      "a": "الخلاصة الأساسية: خطط أقل، اتمرن أكتر."
     }
    ]
@@ -14946,12 +14946,12 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب 5 نقاط من المحاضرة",
-    "model": "The speaker said data has changed session planning. He showed two trends: more game-related practice and fewer isolated drills. Two numbers: 70 percent of time in games, 30 percent in drills. The main takeaway is: plan less, practise more."
+    "model": "The speaker said data has changed session planning. He showed two trends: more game-related practice and fewer isolated drills. Two numbers: 70 percent of time in games, 30 percent in drills. The main takeaway is: plan less, practice more."
    },
    {
     "type": "say",
     "prompt": "لخص المحاضرة في 40 ثانية",
-    "model": "The speaker said data has changed planning. The main takeaway is plan less and practise more."
+    "model": "The speaker said data has changed planning. The main takeaway is plan less and practice more."
    }
   ],
   "drills": [
@@ -15761,7 +15761,7 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "type": "write",
     "prompt": "اكتب أسبوع عمل كامل في 6 جمل",
-    "model": "On Monday I plan three sessions and review the last match. On Tuesday I lead the under-14 group. On Wednesday I write two reports. On Thursday I join the staff meeting. On Friday I meet parents. On Saturday I analyse the match."
+    "model": "On Monday I plan three sessions and review the last match. On Tuesday I lead the under-14 group. On Wednesday I write two reports. On Thursday I join the staff meeting. On Friday I meet parents. On Saturday I analyze the match."
    },
    {
     "type": "say",
