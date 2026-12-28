@@ -1,4 +1,4 @@
-/* دروس a2 — 50 درسًا مكتوبًا */
+/* دروس a2 — 55 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U3-1-L01": {
   "id": "U3-1-L01",
@@ -14486,6 +14486,1421 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Thank you for your time.",
     "a": "شكرًا على وقتك."
+   }
+  ]
+ },
+ "U3-6-L01": {
+  "id": "U3-6-L01",
+  "titleEn": "Vocabulary review 400–800",
+  "goal": "تراجع أهم كلمات A2 اللي هتحتاجها كل يوم.",
+  "minutes": 26,
+  "explain": [
+   "المراجعة على 6 مجموعات: الملعب، الحصة، المباراة، الأهل، السفر، التحليل.",
+   "لكل كلمة: معنى + مثال.",
+   "المراجعة المنتظمة أهم من الحفظ مرة واحدة."
+  ],
+  "words": [
+   {
+    "en": "formation",
+    "ar": "تشكيل",
+    "pron": "فورميشِن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We play 4-3-3.",
+     "a": "بنلعب 4-3-3"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "warm-up",
+    "ar": "تسخين",
+    "pron": "وورم أپ",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start with a warm-up.",
+     "a": "ابدأ بتسخين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "possession",
+    "ar": "حيازة",
+    "pron": "پوزيشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "55 percent possession.",
+     "a": "حيازة 55%"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "turning point",
+    "ar": "نقطة التحول",
+    "pron": "تَرنينج پوينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The turning point was the goal.",
+     "a": "نقطة التحول كانت الهدف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "improved",
+    "ar": "اتحسن",
+    "pron": "إمپروڤد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He improved a lot.",
+     "a": "اتحسن كتير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "available",
+    "ar": "متاح",
+    "pron": "أڤيلبل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Is Friday available?",
+     "a": "الجمعة متاح؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "suggest",
+    "ar": "أقترح",
+    "pron": "سَگجِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I suggest we press.",
+     "a": "أقترح نضغط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "delayed",
+    "ar": "متأخر",
+    "pron": "ديلايد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The flight is delayed.",
+     "a": "الرحلة متأخرة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Review five words a day.",
+     "a": "راجع 5 كلمات كل يوم."
+    },
+    {
+     "e": "Say them out loud.",
+     "a": "قولهم بصوت عالي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Formation, warm-up, possession, turning point.",
+     "a": "تشكيل، تسخين، حيازة، نقطة تحول."
+    },
+    {
+     "e": "We improved our pressing this month.",
+     "a": "حسّنا ضغطنا الشهر ده."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 8 كلمات من المراجعة",
+    "model": "formation, warm-up, possession, turning point, improved, available, suggest, delayed"
+   },
+   {
+    "type": "say",
+    "prompt": "قول 5 كلمات بجمل",
+    "model": "We play 4-3-3. Start with a warm-up. We had 55 percent possession."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «formation»؟",
+    "options": [
+     "تشكيل",
+     "تسخين",
+     "حيازة",
+     "نقطة التحول"
+    ],
+    "answer": 0,
+    "why": "formation = تشكيل"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «تسخين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "formation",
+     "warm-up",
+     "possession",
+     "turning point"
+    ],
+    "answer": 1,
+    "why": "تسخين = warm-up"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "point.",
+     "turning",
+     "warm-up,",
+     "Formation,",
+     "possession,"
+    ],
+    "answer": "Formation, warm-up, possession, turning point.",
+    "ar": "تشكيل، تسخين، حيازة، نقطة تحول."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Formation, warm-up, possession, turning point.» — إيه اللي بيطلبه؟",
+    "options": [
+     "حيازة",
+     "نقطة التحول",
+     "تشكيل، تسخين، حيازة، نقطة تحول.",
+     "راجع 5 كلمات كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: تشكيل، تسخين، حيازة، نقطة تحول."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «حيازة» — تقول إيه في الملعب؟",
+    "options": [
+     "formation",
+     "warm-up",
+     "turning point",
+     "possession"
+    ],
+    "answer": 3,
+    "why": "حيازة = possession"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "turning point =؟",
+    "options": [
+     "نقطة التحول",
+     "التسخين",
+     "الحيازة"
+    ],
+    "answer": 0,
+    "why": "turning point."
+   },
+   {
+    "q": "«متاح» =؟",
+    "options": [
+     "available",
+     "delayed",
+     "improved"
+    ],
+    "answer": 0,
+    "why": "available."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "formation",
+     "back": "تشكيل"
+    },
+    {
+     "front": "warm-up",
+     "back": "تسخين"
+    },
+    {
+     "front": "possession",
+     "back": "حيازة"
+    },
+    {
+     "front": "turning point",
+     "back": "نقطة التحول"
+    },
+    {
+     "front": "improved",
+     "back": "اتحسن"
+    },
+    {
+     "front": "available",
+     "back": "متاح"
+    },
+    {
+     "front": "suggest",
+     "back": "أقترح"
+    },
+    {
+     "front": "delayed",
+     "back": "متأخر"
+    }
+   ],
+   "prev": [
+    "U3-5-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع 4 كلمات: formation, warm-up, possession, improved.",
+   "bullets": [
+    "تشكيل · تسخين · حيازة · اتحسن"
+   ],
+   "examples": [
+    {
+     "e": "We play 4-3-3.",
+     "a": "بنلعب 4-3-3."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I suggest we press.",
+    "a": "أقترح نضغط."
+   }
+  ]
+ },
+ "U3-6-L02": {
+  "id": "U3-6-L02",
+  "titleEn": "Tense review",
+  "goal": "تراجع الحاضر والماضي والمستقبل في جمل تدريبية.",
+  "minutes": 26,
+  "explain": [
+   "حاضر: We press high every game. · حاضر مستمر: We are pressing now.",
+   "ماضي: We pressed in the first half. · مستقبل: We will press on Friday.",
+   "كل زمن له كلمة دالة: every, now, yesterday, tomorrow."
+  ],
+  "words": [
+   {
+    "en": "every game",
+    "ar": "كل مباراة",
+    "pron": "إڤري جيم",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We press every game.",
+     "a": "بنضغط كل مباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "now",
+    "ar": "دلوقتي",
+    "pron": "ناو",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We are pressing now.",
+     "a": "بنضغط دلوقتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "yesterday",
+    "ar": "إمبارح",
+    "pron": "يستَرداي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We trained yesterday.",
+     "a": "اتدربنا إمبارح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tomorrow",
+    "ar": "بكرة",
+    "pron": "تومورو",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We play tomorrow.",
+     "a": "بنلعب بكرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "last week",
+    "ar": "الأسبوع اللي فات",
+    "pron": "لاست ويك",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "We lost last week.",
+     "a": "خسرنا الأسبوع اللي فات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "already",
+    "ar": "بالفعل",
+    "pron": "أولريدي",
+    "pos": "ظرف",
+    "ipa": "",
+    "ex": {
+     "e": "He has already improved.",
+     "a": "هو بالفعل اتحسن"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": {
+   "title": "الأزمنة",
+   "body": "present (every/always) · present continuous (now) · past (yesterday/last week) · future (tomorrow/will).",
+   "examples": [
+    {
+     "e": "We pressed yesterday and we will press tomorrow.",
+     "a": "ضغطنا إمبارح وهنضغط بكرة."
+    }
+   ]
+  },
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I work every day.",
+     "a": "بشتغل كل يوم."
+    },
+    {
+     "e": "I trained yesterday.",
+     "a": "اتدربت إمبارح."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "We press every game. We pressed yesterday. We will press tomorrow.",
+     "a": "بنضغط كل مباراة. ضغطنا إمبارح. هنضغط بكرة."
+    },
+    {
+     "e": "We are pressing now.",
+     "a": "بنضغط دلوقتي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل بأربع أزمنة",
+    "model": "We press every game. We are pressing now. We pressed yesterday. We will press tomorrow."
+   },
+   {
+    "type": "say",
+    "prompt": "قول الجمل بصوت عالي",
+    "model": "We train every day. We are training now. We trained yesterday. We will train tomorrow."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «every game»؟",
+    "options": [
+     "كل مباراة",
+     "دلوقتي",
+     "إمبارح",
+     "بكرة"
+    ],
+    "answer": 0,
+    "why": "every game = كل مباراة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «دلوقتي» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "every game",
+     "now",
+     "yesterday",
+     "tomorrow"
+    ],
+    "answer": 1,
+    "why": "دلوقتي = now"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "We",
+     "We",
+     "We",
+     "will",
+     "press",
+     "every",
+     "game.",
+     "press",
+     "pressed",
+     "tomorrow.",
+     "yesterday."
+    ],
+    "answer": "We press every game. We pressed yesterday. We will press tomorrow.",
+    "ar": "بنضغط كل مباراة. ضغطنا إمبارح. هنضغط بكرة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «We press every game. We pressed yesterday. We will press tomorrow.» — إيه اللي بيطلبه؟",
+    "options": [
+     "إمبارح",
+     "بكرة",
+     "بنضغط كل مباراة. ضغطنا إمبارح. هنضغط بكرة.",
+     "بشتغل كل يوم."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بنضغط كل مباراة. ضغطنا إمبارح. هنضغط بكرة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «إمبارح» — تقول إيه في الملعب؟",
+    "options": [
+     "every game",
+     "now",
+     "tomorrow",
+     "yesterday"
+    ],
+    "answer": 3,
+    "why": "إمبارح = yesterday"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«إمبارح» بتاخد أي زمن؟",
+    "options": [
+     "الماضي",
+     "الحاضر",
+     "المستقبل"
+    ],
+    "answer": 0,
+    "why": "yesterday = ماضي."
+   },
+   {
+    "q": "«دلوقتي» =؟",
+    "options": [
+     "now",
+     "then",
+     "soon"
+    ],
+    "answer": 0,
+    "why": "now."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "every game",
+     "back": "كل مباراة"
+    },
+    {
+     "front": "now",
+     "back": "دلوقتي"
+    },
+    {
+     "front": "yesterday",
+     "back": "إمبارح"
+    },
+    {
+     "front": "tomorrow",
+     "back": "بكرة"
+    },
+    {
+     "front": "last week",
+     "back": "الأسبوع اللي فات"
+    },
+    {
+     "front": "already",
+     "back": "بالفعل"
+    }
+   ],
+   "prev": [
+    "U3-6-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: now, yesterday, tomorrow.",
+   "bullets": [
+    "دلوقتي · إمبارح · بكرة"
+   ],
+   "examples": [
+    {
+     "e": "We train now.",
+     "a": "بنتدرب دلوقتي."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He has already improved.",
+    "a": "هو بالفعل اتحسن."
+   }
+  ]
+ },
+ "U3-6-L03": {
+  "id": "U3-6-L03",
+  "titleEn": "Reading: a foreign match report",
+  "goal": "تقرأ تقرير مباراة إنجليزي وتفهم الفكرة.",
+  "minutes": 28,
+  "explain": [
+   "نص قصير: City won 2-1 at home. They had 62 percent possession but only four shots on target. The turning point was a red card after sixty minutes. The coach said his team were compact and patient.",
+   "اقرأ مرة بسرعة، بعدين مرة تانية وأنت بتدور على الأرقام.",
+   "بعد القراءة، جاوب 3 أسئلة."
+  ],
+  "words": [
+   {
+    "en": "at home",
+    "ar": "على أرضه",
+    "pron": "آت هوم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "They won at home.",
+     "a": "كسبوا على أرضهم"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "patient",
+    "ar": "صبور",
+    "pron": "پيشنِت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "They were patient.",
+     "a": "كانوا صابرين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "after",
+    "ar": "بعد",
+    "pron": "آفتَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "After sixty minutes.",
+     "a": "بعد ستين دقيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "تقرير",
+    "pron": "رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A match report.",
+     "a": "تقرير مباراة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "according to",
+    "ar": "حسب",
+    "pron": "أكوردينج تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "According to the report…",
+     "a": "حسب التقرير…"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "main idea",
+    "ar": "الفكرة الرئيسية",
+    "pron": "مين آيديا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The main idea is pressing.",
+     "a": "الفكرة الرئيسية الضغط"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "According to the news…",
+     "a": "حسب الأخبار…"
+    },
+    {
+     "e": "Be patient.",
+     "a": "خليك صبور."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The report says they were compact and patient.",
+     "a": "التقرير بيقول إنهم كانوا قريبين وصابرين."
+    },
+    {
+     "e": "The turning point was a red card after sixty minutes.",
+     "a": "نقطة التحول كانت كارت أحمر بعد ستين دقيقة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 3 جمل تلخص التقرير",
+    "model": "City won 2-1 at home. They had 62 percent possession. The turning point was a red card."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص التقرير في 20 ثانية",
+    "model": "City won two-one at home. They had possession but few shots on target. The turning point was a red card."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «at home»؟",
+    "options": [
+     "على أرضه",
+     "صبور",
+     "بعد",
+     "تقرير"
+    ],
+    "answer": 0,
+    "why": "at home = على أرضه"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «صبور» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "at home",
+     "patient",
+     "after",
+     "report"
+    ],
+    "answer": 1,
+    "why": "صبور = patient"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "and",
+     "says",
+     "they",
+     "were",
+     "report",
+     "compact",
+     "patient."
+    ],
+    "answer": "The report says they were compact and patient.",
+    "ar": "التقرير بيقول إنهم كانوا قريبين وصابرين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The report says they were compact and patient.» — إيه اللي بيطلبه؟",
+    "options": [
+     "بعد",
+     "تقرير",
+     "التقرير بيقول إنهم كانوا قريبين وصابرين.",
+     "حسب الأخبار…"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: التقرير بيقول إنهم كانوا قريبين وصابرين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «بعد» — تقول إيه في الملعب؟",
+    "options": [
+     "at home",
+     "patient",
+     "report",
+     "after"
+    ],
+    "answer": 3,
+    "why": "بعد = after"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«حسب التقرير» =؟",
+    "options": [
+     "According to the report",
+     "After the report",
+     "At home"
+    ],
+    "answer": 0,
+    "why": "According to."
+   },
+   {
+    "q": "patient =؟",
+    "options": [
+     "صبور",
+     "سريع",
+     "غاضب"
+    ],
+    "answer": 0,
+    "why": "patient = صبور."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "at home",
+     "back": "على أرضه"
+    },
+    {
+     "front": "patient",
+     "back": "صبور"
+    },
+    {
+     "front": "after",
+     "back": "بعد"
+    },
+    {
+     "front": "report",
+     "back": "تقرير"
+    },
+    {
+     "front": "according to",
+     "back": "حسب"
+    },
+    {
+     "front": "main idea",
+     "back": "الفكرة الرئيسية"
+    }
+   ],
+   "prev": [
+    "U3-6-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: report, at home, after.",
+   "bullets": [
+    "تقرير · على أرضه · بعد"
+   ],
+   "examples": [
+    {
+     "e": "They won at home.",
+     "a": "كسبوا على أرضهم."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "They were patient.",
+    "a": "كانوا صابرين."
+   }
+  ]
+ },
+ "U3-6-L04": {
+  "id": "U3-6-L04",
+  "titleEn": "Listening: a whole recorded session",
+  "goal": "تسمع حصة كاملة وتستخرج التعليمات.",
+  "minutes": 28,
+  "explain": [
+   "هتسمع مدرب بيقول: Right, listen. Two lines. Pass and move. Good. Again. Stop. Water break.",
+   "دوّن 6 تعليمات سمعتها.",
+   "التعليمات القصيرة هي لغة التدريب الحقيقية."
+  ],
+  "words": [
+   {
+    "en": "listen",
+    "ar": "اسمع",
+    "pron": "ليسِن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Right, listen.",
+     "a": "طيب، اسمعوا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "two lines",
+    "ar": "خطين",
+    "pron": "تو لاينز",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Make two lines.",
+     "a": "اعملوا خطين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "pass and move",
+    "ar": "مرر وتحرك",
+    "pron": "پاس أند موڤ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Pass and move.",
+     "a": "مرر وتحرك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "again",
+    "ar": "تاني",
+    "pron": "أجين",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Again!",
+     "a": "تاني!"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stop",
+    "ar": "قف",
+    "pron": "ستوپ",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Stop.",
+     "a": "قف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "good",
+    "ar": "كويس",
+    "pron": "جود",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Good, well done.",
+     "a": "كويس، عمل جيد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "well done",
+    "ar": "عمل جيد",
+    "pron": "ويل دَن",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Well done, everyone.",
+     "a": "عمل جيد يا جماعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next",
+    "ar": "بعد كده",
+    "pron": "نيكست",
+    "pos": "فعل",
+    "ipa": "",
+    "ex": {
+     "e": "Next, a game.",
+     "a": "بعد كده لعبة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Listen, please.",
+     "a": "اسمع لو سمحت."
+    },
+    {
+     "e": "Well done!",
+     "a": "عمل جيد!"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Two lines. Pass and move. Again. Well done.",
+     "a": "خطين. مرر وتحرك. تاني. عمل جيد."
+    },
+    {
+     "e": "Stop. Water break. Next, a game.",
+     "a": "قف. استراحة مياه. بعد كده لعبة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 6 تعليمات تدريب",
+    "model": "Listen. Two lines. Pass and move. Again. Stop. Water break."
+   },
+   {
+    "type": "say",
+    "prompt": "ادي 6 تعليمات بصوت مدرب",
+    "model": "Right, listen. Make two lines. Pass and move. Again. Well done. Stop."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «listen»؟",
+    "options": [
+     "اسمع",
+     "خطين",
+     "مرر وتحرك",
+     "تاني"
+    ],
+    "answer": 0,
+    "why": "listen = اسمع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «خطين» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "listen",
+     "two lines",
+     "pass and move",
+     "again"
+    ],
+    "answer": 1,
+    "why": "خطين = two lines"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "Two",
+     "and",
+     "Pass",
+     "Well",
+     "move.",
+     "done.",
+     "lines.",
+     "Again."
+    ],
+    "answer": "Two lines. Pass and move. Again. Well done.",
+    "ar": "خطين. مرر وتحرك. تاني. عمل جيد."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Two lines. Pass and move. Again. Well done.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مرر وتحرك",
+     "تاني",
+     "خطين. مرر وتحرك. تاني. عمل جيد.",
+     "اسمع لو سمحت."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خطين. مرر وتحرك. تاني. عمل جيد."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مرر وتحرك» — تقول إيه في الملعب؟",
+    "options": [
+     "listen",
+     "two lines",
+     "again",
+     "pass and move"
+    ],
+    "answer": 3,
+    "why": "مرر وتحرك = pass and move"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«مرر وتحرك» =؟",
+    "options": [
+     "Pass and move",
+     "Stop and listen",
+     "Pass and stop"
+    ],
+    "answer": 0,
+    "why": "Pass and move."
+   },
+   {
+    "q": "well done =؟",
+    "options": [
+     "عمل جيد",
+     "تاني",
+     "قف"
+    ],
+    "answer": 0,
+    "why": "well done."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "listen",
+     "back": "اسمع"
+    },
+    {
+     "front": "two lines",
+     "back": "خطين"
+    },
+    {
+     "front": "pass and move",
+     "back": "مرر وتحرك"
+    },
+    {
+     "front": "again",
+     "back": "تاني"
+    },
+    {
+     "front": "stop",
+     "back": "قف"
+    },
+    {
+     "front": "good",
+     "back": "كويس"
+    },
+    {
+     "front": "well done",
+     "back": "عمل جيد"
+    },
+    {
+     "front": "next",
+     "back": "بعد كده"
+    }
+   ],
+   "prev": [
+    "U3-6-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 تعليمات: listen, again, stop.",
+   "bullets": [
+    "اسمع · تاني · قف"
+   ],
+   "examples": [
+    {
+     "e": "Again!",
+     "a": "تاني!"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Well done, everyone.",
+    "a": "عمل جيد يا جماعة."
+   }
+  ]
+ },
+ "U3-6-L05": {
+  "id": "U3-6-L05",
+  "titleEn": "Writing: ten sentences on my week",
+  "goal": "تكتب 10 جمل عن أسبوعك كمدرّب.",
+  "minutes": 26,
+  "explain": [
+   "غطّي: تدريبات، مباراة، مشكلة، تقدم، خطة.",
+   "استخدم: On Monday… Then… We had… I think… Next week…",
+   "10 جمل كفاية لبوست أو تقرير صغير."
+  ],
+  "words": [
+   {
+    "en": "On Monday",
+    "ar": "يوم الاتنين",
+    "pron": "أون مَنداي",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "On Monday we trained.",
+     "a": "يوم الاتنين اتدربنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "then",
+    "ar": "بعد كده",
+    "pron": "ثِن",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Then we played a game.",
+     "a": "بعد كده لعبنا ماتش"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "we had",
+    "ar": "كان عندنا",
+    "pron": "وي هاد",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "We had twelve players.",
+     "a": "كان عندنا 12 لاعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I think",
+    "ar": "أنا شايف",
+    "pron": "آي ثينك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "I think we improved.",
+     "a": "أنا شايف إننا اتحسنا"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "next week",
+    "ar": "الأسبوع الجاي",
+    "pron": "نيكست ويك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "Next week we play away.",
+     "a": "الأسبوع الجاي بنلعب بره"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "week",
+    "ar": "أسبوع",
+    "pron": "ويك",
+    "pos": "عبارة",
+    "ipa": "",
+    "ex": {
+     "e": "A busy week.",
+     "a": "أسبوع مشغول"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "On Monday I work late.",
+     "a": "يوم الاتنين بشتغل لوقت متأخر."
+    },
+    {
+     "e": "A busy week.",
+     "a": "أسبوع مشغول."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "On Monday we trained pressing. Then we played a small game. We had twelve players.",
+     "a": "يوم الاتنين اتدربنا ضغط. بعد كده لعبنا ماتش صغير. كان عندنا 12 لاعب."
+    },
+    {
+     "e": "I think we improved our shape.",
+     "a": "أنا شايف إننا حسّنا شكلنا."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 10 جمل عن أسبوعك",
+    "model": "On Monday we trained pressing. Then we played a small game. We had twelve players. On Wednesday we worked on finishing. We had a match on Friday. We won two-one. Our striker scored twice. I think we improved our shape. Next week we play away. I will work on the first touch."
+   },
+   {
+    "type": "say",
+    "prompt": "احكي أسبوعك في 45 ثانية",
+    "model": "On Monday we trained pressing. On Friday we won two-one. I think we improved. Next week we play away."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «On Monday»؟",
+    "options": [
+     "يوم الاتنين",
+     "بعد كده",
+     "كان عندنا",
+     "أنا شايف"
+    ],
+    "answer": 0,
+    "why": "On Monday = يوم الاتنين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بعد كده» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "On Monday",
+     "then",
+     "we had",
+     "I think"
+    ],
+    "answer": 1,
+    "why": "بعد كده = then"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "On",
+     "we",
+     "we",
+     "We",
+     "had",
+     "Then",
+     "small",
+     "game.",
+     "Monday",
+     "played",
+     "twelve",
+     "trained",
+     "players.",
+     "pressing."
+    ],
+    "answer": "On Monday we trained pressing. Then we played a small game. We had twelve players.",
+    "ar": "يوم الاتنين اتدربنا ضغط. بعد كده لعبنا ماتش صغير. كان عندنا 12 لاعب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «On Monday we trained pressing. Then we played a small game. We had twelve players.» — إيه اللي بيطلبه؟",
+    "options": [
+     "كان عندنا",
+     "أنا شايف",
+     "يوم الاتنين اتدربنا ضغط. بعد كده لعبنا ماتش صغير. كان عندنا 12 لاعب.",
+     "يوم الاتنين بشتغل لوقت متأخر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: يوم الاتنين اتدربنا ضغط. بعد كده لعبنا ماتش صغير. كان عندنا 12 لاعب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «كان عندنا» — تقول إيه في الملعب؟",
+    "options": [
+     "On Monday",
+     "then",
+     "I think",
+     "we had"
+    ],
+    "answer": 3,
+    "why": "كان عندنا = we had"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«كان عندنا» =؟",
+    "options": [
+     "We had",
+     "We have",
+     "We will have"
+    ],
+    "answer": 0,
+    "why": "We had."
+   },
+   {
+    "q": "On Monday =؟",
+    "options": [
+     "يوم الاتنين",
+     "يوم الجمعة",
+     "الأسبوع الجاي"
+    ],
+    "answer": 0,
+    "why": "On Monday."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "On Monday",
+     "back": "يوم الاتنين"
+    },
+    {
+     "front": "then",
+     "back": "بعد كده"
+    },
+    {
+     "front": "we had",
+     "back": "كان عندنا"
+    },
+    {
+     "front": "I think",
+     "back": "أنا شايف"
+    },
+    {
+     "front": "next week",
+     "back": "الأسبوع الجاي"
+    },
+    {
+     "front": "week",
+     "back": "أسبوع"
+    }
+   ],
+   "prev": [
+    "U3-6-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 بدايات: On Monday, Then, Next week.",
+   "bullets": [
+    "الاتنين · بعد كده · الأسبوع الجاي"
+   ],
+   "examples": [
+    {
+     "e": "On Monday we trained.",
+     "a": "يوم الاتنين اتدربنا."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "A busy week.",
+    "a": "أسبوع مشغول."
    }
   ]
  }

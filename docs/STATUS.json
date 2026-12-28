@@ -1,12 +1,12 @@
 {
-  "built": "2026-12-28T01:42:39.677Z",
+  "built": "2026-12-28T01:43:39.008Z",
   "curriculum": {
     "stages": 6,
     "units": 32,
     "lessons": 320
   },
   "written": {
-    "total": 190,
+    "total": 195,
     "byStage": {
       "S0": {
         "cefr": "Pre-A1",
@@ -26,7 +26,7 @@
       "S3": {
         "cefr": "A2",
         "total": 60,
-        "written": 50
+        "written": 55
       },
       "S4": {
         "cefr": "B1",
@@ -41,26 +41,26 @@
     }
   },
   "content": {
-    "words": 1514,
-    "drills": 950,
-    "quizzes": 424,
-    "produces": 385,
+    "words": 1548,
+    "drills": 975,
+    "quizzes": 434,
+    "produces": 395,
     "dims": {
-      "meaning": 190,
-      "word": 190,
-      "sentence": 190,
-      "conversation": 190,
-      "pitch": 190
+      "meaning": 195,
+      "word": 195,
+      "sentence": 195,
+      "conversation": 195,
+      "pitch": 195
     }
   },
   "glossary": {
-    "total": 1411,
+    "total": 1418,
     "byLevel": {
       "Pre-A1": 251,
       "A1": 659,
       "B2": 89,
       "B1": 143,
-      "A2": 269
+      "A2": 276
     }
   },
   "scenarios": 10,
