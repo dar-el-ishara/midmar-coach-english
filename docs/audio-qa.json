@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T16:20:16.020Z",
+ "generatedAt": "2026-12-28T16:24:40.944Z",
  "scope": "batch:mce-batch-map.tsv",
  "silentThresholdDb": -45,
  "counts": {
@@ -16,631 +16,20 @@
  "failSample": [],
  "results": [
   {
-   "id": "27284898811c",
+   "id": "1541a48d50b9",
    "role": "coach",
-   "where": "U2-4-L01",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-27284898811c.mp3",
-   "text": "Hip injury."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-1541a48d50b9.mp3",
+   "text": "Better today."
   },
   {
-   "id": "b799a49f17d4",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-b799a49f17d4.mp3",
-   "text": "Shoulder knock."
-  },
-  {
-   "id": "27f91a45af69",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-27f91a45af69.mp3",
-   "text": "Calf cramp."
-  },
-  {
-   "id": "76829846b803",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-76829846b803.mp3",
-   "text": "Neck strain."
-  },
-  {
-   "id": "8a14db2efd87",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-8a14db2efd87.mp3",
-   "text": "Wrist pain."
-  },
-  {
-   "id": "073da919619e",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-073da919619e.mp3",
-   "text": "My calf hurts."
-  },
-  {
-   "id": "61ce3e69b814",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-61ce3e69b814.mp3",
-   "text": "Lower back pain is common."
-  },
-  {
-   "id": "f61c63f96cad",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-f61c63f96cad.mp3",
-   "text": "Ankle sprain."
-  },
-  {
-   "id": "a5bdbb047c0b",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-a5bdbb047c0b.mp3",
-   "text": "Chest injury."
-  },
-  {
-   "id": "0966b8dab36a",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-0966b8dab36a.mp3",
-   "text": "Knee pain."
-  },
-  {
-   "id": "ebfe162a8740",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-ebfe162a8740.mp3",
-   "text": "Groin pain."
-  },
-  {
-   "id": "d349b8226170",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d349b8226170.mp3",
-   "text": "Lower back pain."
-  },
-  {
-   "id": "ac86741d95c2",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-ac86741d95c2.mp3",
-   "text": "I have a small injury."
-  },
-  {
-   "id": "79e341eda0b6",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-79e341eda0b6.mp3",
-   "text": "He has an ankle sprain."
-  },
-  {
-   "id": "0ba2a82c32dd",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-0ba2a82c32dd.mp3",
-   "text": "Hamstring strain."
-  },
-  {
-   "id": "f6fcc852abc7",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-f6fcc852abc7.mp3",
-   "text": "Pain in the groin."
-  },
-  {
-   "id": "c39d07ca7209",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c39d07ca7209.mp3",
-   "text": "A knock on the knee."
-  },
-  {
-   "id": "17651044e4aa",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-17651044e4aa.mp3",
-   "text": "thigh, hamstring, calf, ankle, knee"
-  },
-  {
-   "id": "461e8ea70ca0",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-461e8ea70ca0.mp3",
-   "text": "A big bruise."
-  },
-  {
-   "id": "bd8368418e70",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-bd8368418e70.mp3",
-   "text": "A small injury."
-  },
-  {
-   "id": "c454c0996452",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c454c0996452.mp3",
-   "text": "There is swelling."
-  },
-  {
-   "id": "59561c5c7983",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-59561c5c7983.mp3",
-   "text": "He has a hamstring strain."
-  },
-  {
-   "id": "c56c89e0e304",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c56c89e0e304.mp3",
-   "text": "It is only a knock."
-  },
-  {
-   "id": "d70dd8216d4a",
-   "role": "coach",
-   "where": "U2-4-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d70dd8216d4a.mp3",
-   "text": "thigh, hamstring, calf, groin, ankle, knee"
-  },
-  {
-   "id": "51aa457f4930",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-51aa457f4930.mp3",
-   "text": "Put ice on it."
-  },
-  {
-   "id": "c3fe5c59807d",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c3fe5c59807d.mp3",
-   "text": "He has a hamstring strain. There is no swelling."
-  },
-  {
-   "id": "637968a510b5",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-637968a510b5.mp3",
-   "text": "sprain, strain, knock, cramp"
-  },
-  {
-   "id": "5335343c4123",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-5335343c4123.mp3",
-   "text": "knock"
-  },
-  {
-   "id": "61fef9403e18",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-61fef9403e18.mp3",
-   "text": "Compress the ankle."
-  },
-  {
-   "id": "26cee6d1371b",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-26cee6d1371b.mp3",
-   "text": "He needs rest."
-  },
-  {
-   "id": "66aeb07fef52",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-66aeb07fef52.mp3",
-   "text": "Elevate the leg."
-  },
-  {
-   "id": "f86fdc00663f",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-f86fdc00663f.mp3",
-   "text": "cramp"
-  },
-  {
-   "id": "61b9b3f9dc54",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-61b9b3f9dc54.mp3",
-   "text": "Don't stretch now."
-  },
-  {
-   "id": "42ee12bdc3bf",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-42ee12bdc3bf.mp3",
-   "text": "Use a bandage."
-  },
-  {
-   "id": "d80873aefbd9",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d80873aefbd9.mp3",
-   "text": "sprain"
-  },
-  {
-   "id": "3bff4db8f6de",
-   "role": "coach",
-   "where": "U2-4-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-3bff4db8f6de.mp3",
-   "text": "strain"
-  },
-  {
-   "id": "077c92da6ca4",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-077c92da6ca4.mp3",
-   "text": "Quick, come here!"
-  },
-  {
-   "id": "a80440f31c1c",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-a80440f31c1c.mp3",
-   "text": "No danger."
-  },
-  {
-   "id": "218cd22b8784",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-218cd22b8784.mp3",
-   "text": "Rest. Ice for ten minutes. Bandage the ankle. Elevate the leg."
-  },
-  {
-   "id": "66383db3bc45",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-66383db3bc45.mp3",
-   "text": "Call an ambulance!"
-  },
-  {
-   "id": "45dc9f95159e",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-45dc9f95159e.mp3",
-   "text": "Call the physio."
-  },
-  {
-   "id": "d48394926074",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d48394926074.mp3",
-   "text": "Call an ambulance."
-  },
-  {
-   "id": "43d16a00d17a",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-43d16a00d17a.mp3",
-   "text": "Sit down. Put ice on it. Keep it up. You need rest."
-  },
-  {
-   "id": "20f11657adc6",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-20f11657adc6.mp3",
-   "text": "Help, please!"
-  },
-  {
-   "id": "81be33fa9c22",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-81be33fa9c22.mp3",
-   "text": "He is injured."
-  },
-  {
-   "id": "3428e0b0baf1",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-3428e0b0baf1.mp3",
-   "text": "Help! He is injured. Call the physio. Quick!"
-  },
-  {
-   "id": "51058aceba59",
-   "role": "coach",
-   "where": "U2-4-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-51058aceba59.mp3",
-   "text": "He is injured, call the physio."
-  },
-  {
-   "id": "69fdd812564c",
-   "role": "coach",
-   "where": "U2-4-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-69fdd812564c.mp3",
-   "text": "We go to the hospital."
-  },
-  {
-   "id": "c312850685a7",
+   "id": "43da0e311542",
    "role": "coach",
    "where": "U2-4-L05",
    "checks": {
@@ -649,11 +38,24 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c312850685a7.mp3",
-   "text": "Take this medicine."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-43da0e311542.mp3",
+   "text": "It hurts when I run. I can't move my ankle. I need an x-ray."
   },
   {
-   "id": "497a9de9aaa3",
+   "id": "be117243c45e",
+   "role": "coach",
+   "where": "U2-4-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-be117243c45e.mp3",
+   "text": "It hurts after training."
+  },
+  {
+   "id": "cbc98759ed87",
    "role": "coach",
    "where": "U2-4-L05",
    "checks": {
@@ -662,11 +64,24 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-497a9de9aaa3.mp3",
-   "text": "It hurts when I run."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-cbc98759ed87.mp3",
+   "text": "It hurts here."
   },
   {
-   "id": "db27e71c7df2",
+   "id": "dc8cb0b11f97",
+   "role": "coach",
+   "where": "U2-4-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-dc8cb0b11f97.mp3",
+   "text": "It hurts a lot."
+  },
+  {
+   "id": "de1986a3d0d0",
    "role": "coach",
    "where": "U2-4-L05",
    "checks": {
@@ -675,11 +90,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-db27e71c7df2.mp3",
-   "text": "See a doctor."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-de1986a3d0d0.mp3",
+   "text": "Rest for three days."
   },
   {
-   "id": "3fa2cdd3cd0a",
+   "id": "e3c3b4b6f96c",
    "role": "coach",
    "where": "U2-4-L05",
    "checks": {
@@ -688,112 +103,697 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-3fa2cdd3cd0a.mp3",
-   "text": "I can't move it."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-e3c3b4b6f96c.mp3",
+   "text": "It hurts here. It hurts when I run. I can't move my ankle."
   },
   {
-   "id": "2471c20cfe03",
+   "id": "09db60791307",
    "role": "coach",
-   "where": "U2-4-L05",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-2471c20cfe03.mp3",
-   "text": "Ice on the ankle."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-09db60791307.mp3",
+   "text": "Worse today."
   },
   {
-   "id": "c0d3b7ab0ea5",
+   "id": "76ec7a90f000",
    "role": "coach",
-   "where": "U2-4-L05",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c0d3b7ab0ea5.mp3",
-   "text": "He needs an x-ray."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-76ec7a90f000.mp3",
+   "text": "It started yesterday."
   },
   {
-   "id": "c169765180d0",
+   "id": "b23d2ad4f923",
    "role": "coach",
-   "where": "U2-4-L05",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c169765180d0.mp3",
-   "text": "Come back on Monday."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-b23d2ad4f923.mp3",
+   "text": "A little pain."
   },
   {
-   "id": "70867f41419c",
+   "id": "9831dd03feec",
    "role": "coach",
-   "where": "U2-4-L04",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-70867f41419c.mp3",
-   "text": "Help!"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-9831dd03feec.mp3",
+   "text": "It hurts when I shoot."
   },
   {
-   "id": "fea217fc2136",
+   "id": "2e959b097157",
    "role": "coach",
-   "where": "U2-4-L05",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-fea217fc2136.mp3",
-   "text": "You need an x-ray."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-2e959b097157.mp3",
+   "text": "Pain before the match."
   },
   {
-   "id": "dc9dcf13e670",
+   "id": "24f60aa9faf7",
    "role": "coach",
-   "where": "U2-4-L05",
+   "where": "U2-4-L08",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-dc9dcf13e670.mp3",
-   "text": "The doctor said rest for three days."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-24f60aa9faf7.mp3",
+   "text": "A short note."
   },
   {
-   "id": "def2519c5583",
+   "id": "7509d96b53b2",
    "role": "coach",
-   "where": "U2-4-L05",
+   "where": "U2-4-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-def2519c5583.mp3",
-   "text": "I have an appointment at four."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-7509d96b53b2.mp3",
+   "text": "It hurts when I run. It started yesterday. It is worse today."
   },
   {
-   "id": "b1c33b369e9d",
+   "id": "77860b00d6e2",
    "role": "coach",
-   "where": "U2-4-L04",
+   "where": "U2-4-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-b1c33b369e9d.mp3",
-   "text": "He is injured. Call an ambulance."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-77860b00d6e2.mp3",
+   "text": "I can't run."
+  },
+  {
+   "id": "1efbaf0be5a0",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-1efbaf0be5a0.mp3",
+   "text": "He has had pain in his ankle since yesterday. He can't run. He needs the physio."
+  },
+  {
+   "id": "c1d86598502d",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c1d86598502d.mp3",
+   "text": "I feel pain."
+  },
+  {
+   "id": "3a2c5b3128f1",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-3a2c5b3128f1.mp3",
+   "text": "I can't run, coach."
+  },
+  {
+   "id": "ccdba9939441",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-ccdba9939441.mp3",
+   "text": "Since yesterday."
+  },
+  {
+   "id": "842018419075",
+   "role": "coach",
+   "where": "U2-4-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-842018419075.mp3",
+   "text": "It hurts when I run. It started two days ago. It is a lot of pain."
+  },
+  {
+   "id": "94f7f9fc3036",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-94f7f9fc3036.mp3",
+   "text": "He has pain in his ankle. It started yesterday. He can't run."
+  },
+  {
+   "id": "13d80e13ea59",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-13d80e13ea59.mp3",
+   "text": "Stop training."
+  },
+  {
+   "id": "d88158d214ab",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d88158d214ab.mp3",
+   "text": "I can't sleep."
+  },
+  {
+   "id": "98a19efb20ec",
+   "role": "coach",
+   "where": "U2-4-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-98a19efb20ec.mp3",
+   "text": "Report the injury."
+  },
+  {
+   "id": "a68b4dc32f3a",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-a68b4dc32f3a.mp3",
+   "text": "Omar, hamstring strain. Started in training on Tuesday. Rest for one week, return on Monday."
+  },
+  {
+   "id": "dd43b685f6ff",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-dd43b685f6ff.mp3",
+   "text": "Physiotherapy twice a week."
+  },
+  {
+   "id": "b58cd05e97ca",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-b58cd05e97ca.mp3",
+   "text": "Return on Monday."
+  },
+  {
+   "id": "30a79afc5795",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-30a79afc5795.mp3",
+   "text": "Prevention is better."
+  },
+  {
+   "id": "68d216cfec0b",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-68d216cfec0b.mp3",
+   "text": "During the match."
+  },
+  {
+   "id": "bf5181c27fda",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-bf5181c27fda.mp3",
+   "text": "A short note, please."
+  },
+  {
+   "id": "0f9f392d2eb8",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-0f9f392d2eb8.mp3",
+   "text": "Ali, ankle sprain. Started in the match on Saturday. Rest for three days."
+  },
+  {
+   "id": "98a25b23a7b7",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-98a25b23a7b7.mp3",
+   "text": "Ankle injury."
+  },
+  {
+   "id": "24d696e73ed5",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-24d696e73ed5.mp3",
+   "text": "Rehabilitation takes time."
+  },
+  {
+   "id": "0854d4acdeea",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-0854d4acdeea.mp3",
+   "text": "Follow-up next week."
+  },
+  {
+   "id": "1b725a21f692",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-1b725a21f692.mp3",
+   "text": "The decision is rest."
+  },
+  {
+   "id": "0454f2112c31",
+   "role": "coach",
+   "where": "U2-4-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-0454f2112c31.mp3",
+   "text": "Ali, ankle sprain."
+  },
+  {
+   "id": "a2fb04738fdb",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-a2fb04738fdb.mp3",
+   "text": "He needs first aid."
+  },
+  {
+   "id": "982c02c3410e",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-982c02c3410e.mp3",
+   "text": "recovery, prevention, assessment"
+  },
+  {
+   "id": "4626dbfe2a50",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-4626dbfe2a50.mp3",
+   "text": "Recovery takes time."
+  },
+  {
+   "id": "9ab652aee7e7",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-9ab652aee7e7.mp3",
+   "text": "I sent the injury report."
+  },
+  {
+   "id": "65c62e8b9a3b",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-65c62e8b9a3b.mp3",
+   "text": "hamstring, recovery, physiotherapy"
+  },
+  {
+   "id": "87e57a2494f8",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-87e57a2494f8.mp3",
+   "text": "Return to training on Monday."
+  },
+  {
+   "id": "414a8ba9b6aa",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-414a8ba9b6aa.mp3",
+   "text": "He needs physiotherapy."
+  },
+  {
+   "id": "84bb1f9d85f5",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-84bb1f9d85f5.mp3",
+   "text": "A full assessment."
+  },
+  {
+   "id": "078d106c05c2",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-078d106c05c2.mp3",
+   "text": "Recovery is slow."
+  },
+  {
+   "id": "5eae5a8b3ed0",
+   "role": "coach",
+   "where": "U2-4-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-5eae5a8b3ed0.mp3",
+   "text": "There is inflammation."
+  },
+  {
+   "id": "080c477e14c3",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-080c477e14c3.mp3",
+   "text": "He needs two days of rest."
+  },
+  {
+   "id": "b2b79183f9c1",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-b2b79183f9c1.mp3",
+   "text": "The physio checks the ankle."
+  },
+  {
+   "id": "c99b2e90fd19",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-c99b2e90fd19.mp3",
+   "text": "Play a through ball."
+  },
+  {
+   "id": "8fa378d56560",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-8fa378d56560.mp3",
+   "text": "Sit down, put ice on it, bandage the ankle, rest for three days."
+  },
+  {
+   "id": "8633ed507a3b",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-8633ed507a3b.mp3",
+   "text": "He has an ankle sprain. Put ice on it. He needs rest for three days. He will return on Monday."
+  },
+  {
+   "id": "d98bffc03f44",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d98bffc03f44.mp3",
+   "text": "He will return on Monday."
+  },
+  {
+   "id": "dcec68fa332d",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-dcec68fa332d.mp3",
+   "text": "It is a muscle strain."
+  },
+  {
+   "id": "d9d667e0fca6",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-d9d667e0fca6.mp3",
+   "text": "We have enough time."
+  },
+  {
+   "id": "e6e8efdb176e",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-e6e8efdb176e.mp3",
+   "text": "Assessment before return."
+  },
+  {
+   "id": "2314a5fa020d",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-2314a5fa020d.mp3",
+   "text": "The intensity is high today."
+  },
+  {
+   "id": "459948b821a9",
+   "role": "coach",
+   "where": "U2-4-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-459948b821a9.mp3",
+   "text": "First aid is important."
+  },
+  {
+   "id": "51f10fbd6e43",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-51f10fbd6e43.mp3",
+   "text": "drill, warm-up, sprain, physio, director, booking, receipt, safe, enough, report"
+  },
+  {
+   "id": "86742c530c3b",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-86742c530c3b.mp3",
+   "text": "Write the report tonight."
+  },
+  {
+   "id": "6d367c93fd30",
+   "role": "coach",
+   "where": "U2-5-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v14/mce-coach-6d367c93fd30.mp3",
+   "text": "warm-up, drill, first touch, through ball, sprain, strain, physio, head coach, booking, enough, safe, report, intensity, finish, hamstring"
   }
  ]
 }
