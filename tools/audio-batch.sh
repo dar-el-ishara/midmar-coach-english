@@ -15,7 +15,10 @@ MAP=$(find "$W" -name "ingest-map.tsv" | head -1)
 ncols=$(head -1 "$MAP" | awk -F'\t' '{print NF}')
 while IFS=$'\t' read -r f1 f2 f3 f4; do
   [ -z "$f1" ] && continue
-  if [ "$ncols" -ge 3 ] && printf '%s' "$f3" | grep -qE '^[0-9a-f]{12}$'; then
+  if [ "$ncols" -eq 3 ] && printf '%s' "$f1" | grep -qE '^[0-9a-f]{12}$'; then
+    key="$f1"
+    file=$(find "$W" -type f -name "${f1}.mp3" -o -type f -name "${f1}.wav" | head -1)
+  elif [ "$ncols" -ge 3 ] && printf '%s' "$f3" | grep -qE '^[0-9a-f]{12}$'; then
     key="$f3"; seq="$f1"
     file=$(find "$W" -type f -name "${seq}.mp3" -o -type f -name "${seq}.wav" | head -1)
     [ -z "$file" ] && file=$(find "$W" -type f -name "mce-*${seq}*.mp3" | head -1)
