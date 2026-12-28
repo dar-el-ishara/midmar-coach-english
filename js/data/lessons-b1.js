@@ -1,4 +1,4 @@
-/* دروس b1 — 45 درسًا مكتوبًا */
+/* دروس b1 — 50 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -12991,6 +12991,1425 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "I handled it by studying.",
     "a": "تعاملت معاه بالدراسة."
+   }
+  ]
+ },
+ "U4-5-L06": {
+  "id": "U4-5-L06",
+  "titleEn": "Professional email",
+  "goal": "تكتب إيميل مهني: طلب وتأكيد.",
+  "minutes": 28,
+  "explain": [
+   "البنية: Subject · Dear… · سبب الإيميل · الطلب · الشكر · التوقيع.",
+   "عبارات: I am writing to ask about… Could you please confirm…?",
+   "الإيميل القصير الواضح بيتقرأ أسرع."
+  ],
+  "words": [
+   {
+    "en": "subject",
+    "ar": "موضوع",
+    "pron": "سَبجكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Subject: session plan.",
+     "a": "الموضوع: خطة الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "I am writing to",
+    "ar": "بكتب لـ",
+    "pron": "آي آم رايتينج تو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I am writing to ask about the course.",
+     "a": "بكتب أسأل عن الدورة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confirm",
+    "ar": "يؤكد",
+    "pron": "كونفِرم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Could you confirm the date?",
+     "a": "ممكن تأكد التاريخ؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "attached",
+    "ar": "مرفق",
+    "pron": "أتاتشد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Please find the plan attached.",
+     "a": "الخطة مرفقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "looking forward",
+    "ar": "متطلع لـ",
+    "pron": "لوكينج فوروارد",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I look forward to your reply.",
+     "a": "متطلع لردك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "best regards",
+    "ar": "تحياتي",
+    "pron": "بيست ريجاردز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Best regards, Mohamed.",
+     "a": "تحياتي، محمد"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "reply",
+    "ar": "رد",
+    "pron": "رِپلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Thank you for your reply.",
+     "a": "شكرًا على ردك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "request",
+    "ar": "طلب",
+    "pron": "ريكوِست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small request.",
+     "a": "طلب صغير"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I am writing to ask about the price.",
+     "a": "بكتب أسأل عن السعر."
+    },
+    {
+     "e": "Please confirm the time.",
+     "a": "أكد الوقت لو سمحت."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I am writing to confirm the friendly match on Friday.",
+     "a": "بكتب أأكد المباراة الودية يوم الجمعة."
+    },
+    {
+     "e": "The session plan is attached; I look forward to your reply.",
+     "a": "خطة الحصة مرفقة؛ متطلع لردك."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب إيميل مهني 6 سطور",
+    "model": "Subject: Friendly match on Friday. Dear Mr Smith, I am writing to confirm the friendly match on Friday at five. Could you please confirm the number of players? The session plan is attached. Thank you. Best regards, Mohamed Ali."
+   },
+   {
+    "type": "say",
+    "prompt": "اقرأ الإيميل بصوت عالي",
+    "model": "Dear Mr Smith, I am writing to confirm the friendly match on Friday. Could you please confirm the time? Best regards."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «subject»؟",
+    "options": [
+     "موضوع",
+     "بكتب لـ",
+     "يؤكد",
+     "مرفق"
+    ],
+    "answer": 0,
+    "why": "subject = موضوع"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «بكتب لـ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "subject",
+     "I am writing to",
+     "confirm",
+     "attached"
+    ],
+    "answer": 1,
+    "why": "بكتب لـ = I am writing to"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "am",
+     "to",
+     "on",
+     "the",
+     "match",
+     "writing",
+     "confirm",
+     "Friday.",
+     "friendly"
+    ],
+    "answer": "I am writing to confirm the friendly match on Friday.",
+    "ar": "بكتب أأكد المباراة الودية يوم الجمعة."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I am writing to confirm the friendly match on Friday.» — إيه اللي بيطلبه؟",
+    "options": [
+     "يؤكد",
+     "مرفق",
+     "بكتب أأكد المباراة الودية يوم الجمعة.",
+     "بكتب أسأل عن السعر."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بكتب أأكد المباراة الودية يوم الجمعة."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يؤكد» — تقول إيه في الملعب؟",
+    "options": [
+     "subject",
+     "I am writing to",
+     "attached",
+     "confirm"
+    ],
+    "answer": 3,
+    "why": "يؤكد = confirm"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "«متطلع لردك» =؟",
+    "options": [
+     "I look forward to your reply",
+     "I wait your answer",
+     "I hope answer"
+    ],
+    "answer": 0,
+    "why": "look forward to your reply."
+   },
+   {
+    "q": "confirm =؟",
+    "options": [
+     "يؤكد",
+     "يلغي",
+     "يطلب"
+    ],
+    "answer": 0,
+    "why": "confirm."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "subject",
+     "back": "موضوع"
+    },
+    {
+     "front": "I am writing to",
+     "back": "بكتب لـ"
+    },
+    {
+     "front": "confirm",
+     "back": "يؤكد"
+    },
+    {
+     "front": "attached",
+     "back": "مرفق"
+    },
+    {
+     "front": "looking forward",
+     "back": "متطلع لـ"
+    },
+    {
+     "front": "best regards",
+     "back": "تحياتي"
+    },
+    {
+     "front": "reply",
+     "back": "رد"
+    },
+    {
+     "front": "request",
+     "back": "طلب"
+    }
+   ],
+   "prev": [
+    "U4-5-L05"
+   ]
+  },
+  "simpler": {
+   "intro": "3 أجزاء: subject, request, regards.",
+   "bullets": [
+    "موضوع · طلب · تحياتي"
+   ],
+   "examples": [
+    {
+     "e": "Best regards, Mohamed.",
+     "a": "تحياتي، محمد."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Please find the plan attached.",
+    "a": "الخطة مرفقة."
+   }
+  ]
+ },
+ "U4-5-L07": {
+  "id": "U4-5-L07",
+  "titleEn": "Daily life: visa interview",
+  "goal": "تتعامل في مقابلة التأشيرة بإجابات واضحة.",
+  "minutes": 28,
+  "explain": [
+   "الأسئلة: What is the purpose of your visit? How long will you stay? Who is paying?",
+   "الإجابة: قصيرة وواضحة + وثيقة.",
+   "الوضوح والصدق هما المفتاح."
+  ],
+  "words": [
+   {
+    "en": "purpose of visit",
+    "ar": "سبب الزيارة",
+    "pron": "پِرپَس أوف ڤيزيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "What is the purpose of your visit?",
+     "a": "سبب الزيارة إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "stay",
+    "ar": "إقامة",
+    "pron": "ستاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "How long will you stay?",
+     "a": "هتقعد قد إيه؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sponsor",
+    "ar": "الكفيل/الممول",
+    "pron": "سپونسَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My club is my sponsor.",
+     "a": "نادي هو الممول"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "documents",
+    "ar": "مستندات",
+    "pron": "دوكيومنتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Here are my documents.",
+     "a": "دي مستنداتي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "return ticket",
+    "ar": "تذكرة عودة",
+    "pron": "ريتَن تيكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have a return ticket.",
+     "a": "معايا تذكرة عودة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "appointment",
+    "ar": "موعد",
+    "pron": "أپوينتمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "My appointment is at nine.",
+     "a": "موعدي الساعة 9"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "visa",
+    "ar": "تأشيرة",
+    "pron": "ڤيزا",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I applied for a visa.",
+     "a": "قدمت على تأشيرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "course",
+    "ar": "دورة",
+    "pron": "كورس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching course.",
+     "a": "دورة تدريبية"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "What is the purpose of your visit?",
+     "a": "سبب الزيارة إيه؟"
+    },
+    {
+     "e": "Here are my documents.",
+     "a": "دي مستنداتي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I am going to a coaching course for three weeks; my club is my sponsor.",
+     "a": "بروح دورة تدريبية تلات أسابيع؛ نادي هو الممول."
+    },
+    {
+     "e": "I have a return ticket and my appointment letter.",
+     "a": "معايا تذكرة عودة وخطاب الموعد."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 إجابات لمقابلة تأشيرة",
+    "model": "The purpose of my visit is a coaching course. I will stay for three weeks. My club is my sponsor. I have a return ticket. Here are my documents."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل المقابلة بصوت عالي",
+    "model": "The purpose of my visit is a coaching course in England. I will stay for three weeks and my club is my sponsor."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «purpose of visit»؟",
+    "options": [
+     "سبب الزيارة",
+     "إقامة",
+     "الكفيل/الممول",
+     "مستندات"
+    ],
+    "answer": 0,
+    "why": "purpose of visit = سبب الزيارة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «إقامة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "purpose of visit",
+     "stay",
+     "sponsor",
+     "documents"
+    ],
+    "answer": 1,
+    "why": "إقامة = stay"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "a",
+     "am",
+     "to",
+     "my",
+     "is",
+     "my",
+     "for",
+     "club",
+     "going",
+     "three",
+     "course",
+     "weeks;",
+     "coaching",
+     "sponsor."
+    ],
+    "answer": "I am going to a coaching course for three weeks; my club is my sponsor.",
+    "ar": "بروح دورة تدريبية تلات أسابيع؛ نادي هو الممول."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I am going to a coaching course for three weeks; my club is my sponsor.» — إيه اللي بيطلبه؟",
+    "options": [
+     "الكفيل/الممول",
+     "مستندات",
+     "بروح دورة تدريبية تلات أسابيع؛ نادي هو الممول.",
+     "سبب الزيارة إيه؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بروح دورة تدريبية تلات أسابيع؛ نادي هو الممول."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «الكفيل/الممول» — تقول إيه في الملعب؟",
+    "options": [
+     "purpose of visit",
+     "stay",
+     "documents",
+     "sponsor"
+    ],
+    "answer": 3,
+    "why": "الكفيل/الممول = sponsor"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "sponsor =؟",
+    "options": [
+     "الممول/الكفيل",
+     "المسافر",
+     "الموظف"
+    ],
+    "answer": 0,
+    "why": "sponsor."
+   },
+   {
+    "q": "return ticket =؟",
+    "options": [
+     "تذكرة عودة",
+     "تذكرة ذهاب",
+     "جواز"
+    ],
+    "answer": 0,
+    "why": "return ticket."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "purpose of visit",
+     "back": "سبب الزيارة"
+    },
+    {
+     "front": "stay",
+     "back": "إقامة"
+    },
+    {
+     "front": "sponsor",
+     "back": "الكفيل/الممول"
+    },
+    {
+     "front": "documents",
+     "back": "مستندات"
+    },
+    {
+     "front": "return ticket",
+     "back": "تذكرة عودة"
+    },
+    {
+     "front": "appointment",
+     "back": "موعد"
+    },
+    {
+     "front": "visa",
+     "back": "تأشيرة"
+    },
+    {
+     "front": "course",
+     "back": "دورة"
+    }
+   ],
+   "prev": [
+    "U4-5-L06"
+   ]
+  },
+  "simpler": {
+   "intro": "3 إجابات: purpose, stay, sponsor.",
+   "bullets": [
+    "السبب · المدة · الممول"
+   ],
+   "examples": [
+    {
+     "e": "I will stay for three weeks.",
+     "a": "هقعد تلات أسابيع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Here are my documents.",
+    "a": "دي مستنداتي."
+   }
+  ]
+ },
+ "U4-5-L08": {
+  "id": "U4-5-L08",
+  "titleEn": "Listening: a real job interview",
+  "goal": "تسمع مقابلة عمل كاملة وتستخرج نقاط القوة.",
+  "minutes": 30,
+  "explain": [
+   "هتسمع: Tell me about yourself… Why this academy?… What are your weaknesses?",
+   "دوّن: 3 نقاط قوة، 1 نقطة ضعف، 1 مثال.",
+   "الاستماع لمقابلة حقيقية بيجهزك ل مقابلتك."
+  ],
+  "words": [
+   {
+    "en": "interviewer",
+    "ar": "المحاوِر",
+    "pron": "إنتَرڤيوَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The interviewer asked about experience.",
+     "a": "المحاور سأل عن الخبرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "candidate",
+    "ar": "المتقدم للوظيفة",
+    "pron": "كانديديت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The candidate answered well.",
+     "a": "المتقدم جاوب كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "experience",
+    "ar": "خبرة",
+    "pron": "إكسپيرينس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Four years of experience.",
+     "a": "أربع سنين خبرة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "example",
+    "ar": "مثال",
+    "pron": "إيجزآمپل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Can you give an example?",
+     "a": "ممكن تديني مثال؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "salary",
+    "ar": "مرتب",
+    "pron": "سالَري",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "We discussed the salary.",
+     "a": "اتكلمنا في المرتب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "start date",
+    "ar": "تاريخ البدء",
+    "pron": "ستارت ديت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "When is your start date?",
+     "a": "تاريخ بدايتك إمتى؟"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Can you give an example?",
+     "a": "ممكن تديني مثال؟"
+    },
+    {
+     "e": "When can you start?",
+     "a": "تقدر تبدأ إمتى؟"
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The interviewer asked for an example of session planning.",
+     "a": "المحاور طلب مثال على تخطيط الحصص."
+    },
+    {
+     "e": "The candidate said his start date is in July.",
+     "a": "المتقدم قال إن تاريخ بدايته في يوليو."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 نقاط من المقابلة",
+    "model": "The interviewer asked about experience. The candidate gave an example of session planning. He mentioned four years of experience. He said his weakness is pronunciation. His start date is in July."
+   },
+   {
+    "type": "say",
+    "prompt": "لخص المقابلة في 40 ثانية",
+    "model": "The interviewer asked about experience and the candidate gave an example. He has four years of experience and his start date is in July."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «interviewer»؟",
+    "options": [
+     "المحاوِر",
+     "المتقدم للوظيفة",
+     "خبرة",
+     "مثال"
+    ],
+    "answer": 0,
+    "why": "interviewer = المحاوِر"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «المتقدم للوظيفة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "interviewer",
+     "candidate",
+     "experience",
+     "example"
+    ],
+    "answer": 1,
+    "why": "المتقدم للوظيفة = candidate"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "an",
+     "of",
+     "The",
+     "for",
+     "asked",
+     "example",
+     "session",
+     "planning.",
+     "interviewer"
+    ],
+    "answer": "The interviewer asked for an example of session planning.",
+    "ar": "المحاور طلب مثال على تخطيط الحصص."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The interviewer asked for an example of session planning.» — إيه اللي بيطلبه؟",
+    "options": [
+     "خبرة",
+     "مثال",
+     "المحاور طلب مثال على تخطيط الحصص.",
+     "ممكن تديني مثال؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: المحاور طلب مثال على تخطيط الحصص."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «خبرة» — تقول إيه في الملعب؟",
+    "options": [
+     "interviewer",
+     "candidate",
+     "example",
+     "experience"
+    ],
+    "answer": 3,
+    "why": "خبرة = experience"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "candidate =؟",
+    "options": [
+     "المتقدم للوظيفة",
+     "المحاوِر",
+     "المدرب"
+    ],
+    "answer": 0,
+    "why": "candidate."
+   },
+   {
+    "q": "start date =؟",
+    "options": [
+     "تاريخ البدء",
+     "تاريخ الميلاد",
+     "الموعد النهائي"
+    ],
+    "answer": 0,
+    "why": "start date."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "interviewer",
+     "back": "المحاوِر"
+    },
+    {
+     "front": "candidate",
+     "back": "المتقدم للوظيفة"
+    },
+    {
+     "front": "experience",
+     "back": "خبرة"
+    },
+    {
+     "front": "example",
+     "back": "مثال"
+    },
+    {
+     "front": "salary",
+     "back": "مرتب"
+    },
+    {
+     "front": "start date",
+     "back": "تاريخ البدء"
+    }
+   ],
+   "prev": [
+    "U4-5-L07"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: interviewer, candidate, example.",
+   "bullets": [
+    "محاور · متقدم · مثال"
+   ],
+   "examples": [
+    {
+     "e": "Can you give an example?",
+     "a": "ممكن تديني مثال؟"
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "We discussed the salary.",
+    "a": "اتكلمنا في المرتب."
+   }
+  ]
+ },
+ "U4-5-L09": {
+  "id": "U4-5-L09",
+  "titleEn": "Writing a one-page CV",
+  "goal": "تكتب سي في صفحة واحدة جاهزة للتقديم.",
+  "minutes": 30,
+  "explain": [
+   "اكتب: بيانات · نبذة 2 سطر · خبرة بسنين · مؤهلات · مهارات · لغات.",
+   "استخدم أفعال قوية وأرقام حقيقية.",
+   "السي في الجاهز بيوفر وقت في التقديم."
+  ],
+  "words": [
+   {
+    "en": "apply for",
+    "ar": "يقدم على",
+    "pron": "أپلاي فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I applied for the job.",
+     "a": "قدمت على الوظيفة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "role",
+    "ar": "وظيفة/دور",
+    "pron": "رول",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A coaching role.",
+     "a": "وظيفة تدريب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "responsible for",
+    "ar": "مسؤول عن",
+    "pron": "ريسپونسبل فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Responsible for under-14 teams.",
+     "a": "مسؤول عن فرق تحت 14"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "achievement",
+    "ar": "إنجاز",
+    "pron": "أتشيڤمنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A clear achievement.",
+     "a": "إنجاز واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "languages",
+    "ar": "لغات",
+    "pron": "لانجوِجِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Languages: Arabic, English.",
+     "a": "اللغات: عربي، إنجليزي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "available",
+    "ar": "متاح",
+    "pron": "أڤيلبل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Available from July.",
+     "a": "متاح من يوليو"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I applied for the job.",
+     "a": "قدمت على الوظيفة."
+    },
+    {
+     "e": "I'm available from July.",
+     "a": "متاح من يوليو."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "I was responsible for two under-14 teams and I achieved promotion.",
+     "a": "كنت مسؤول عن فريقين تحت 14 وحققت صعود."
+    },
+    {
+     "e": "My achievement was building a new session library.",
+     "a": "إنجازي كان بناء مكتبة حصص جديدة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب سي في صفحة واحدة (6 سطور)",
+    "model": "Mohamed Ali, football coach, Cairo. Profile: youth coach with four years of experience and strong session planning. Experience: responsible for two under-14 teams; coached 120 sessions per year. Qualifications: CAF level one, first aid. Skills: analysis, English, Excel. Languages: Arabic, English. Available from July."
+   },
+   {
+    "type": "say",
+    "prompt": "قدّم سي في كلام",
+    "model": "I was responsible for two under-14 teams. My achievement was promotion. I am available from July."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «apply for»؟",
+    "options": [
+     "يقدم على",
+     "وظيفة/دور",
+     "مسؤول عن",
+     "إنجاز"
+    ],
+    "answer": 0,
+    "why": "apply for = يقدم على"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «وظيفة/دور» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "apply for",
+     "role",
+     "responsible for",
+     "achievement"
+    ],
+    "answer": 1,
+    "why": "وظيفة/دور = role"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "I",
+     "I",
+     "was",
+     "for",
+     "two",
+     "and",
+     "teams",
+     "under-14",
+     "achieved",
+     "promotion.",
+     "responsible"
+    ],
+    "answer": "I was responsible for two under-14 teams and I achieved promotion.",
+    "ar": "كنت مسؤول عن فريقين تحت 14 وحققت صعود."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «I was responsible for two under-14 teams and I achieved promotion.» — إيه اللي بيطلبه؟",
+    "options": [
+     "مسؤول عن",
+     "إنجاز",
+     "كنت مسؤول عن فريقين تحت 14 وحققت صعود.",
+     "قدمت على الوظيفة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: كنت مسؤول عن فريقين تحت 14 وحققت صعود."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «مسؤول عن» — تقول إيه في الملعب؟",
+    "options": [
+     "apply for",
+     "role",
+     "achievement",
+     "responsible for"
+    ],
+    "answer": 3,
+    "why": "مسؤول عن = responsible for"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "responsible for =؟",
+    "options": [
+     "مسؤول عن",
+     "متاح لـ",
+     "يقدم على"
+    ],
+    "answer": 0,
+    "why": "responsible for."
+   },
+   {
+    "q": "achievement =؟",
+    "options": [
+     "إنجاز",
+     "مهارة",
+     "وظيفة"
+    ],
+    "answer": 0,
+    "why": "achievement."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "apply for",
+     "back": "يقدم على"
+    },
+    {
+     "front": "role",
+     "back": "وظيفة/دور"
+    },
+    {
+     "front": "responsible for",
+     "back": "مسؤول عن"
+    },
+    {
+     "front": "achievement",
+     "back": "إنجاز"
+    },
+    {
+     "front": "languages",
+     "back": "لغات"
+    },
+    {
+     "front": "available",
+     "back": "متاح"
+    }
+   ],
+   "prev": [
+    "U4-5-L08"
+   ]
+  },
+  "simpler": {
+   "intro": "3 عناصر: role, responsible for, available.",
+   "bullets": [
+    "وظيفة · مسؤول · متاح"
+   ],
+   "examples": [
+    {
+     "e": "Available from July.",
+     "a": "متاح من يوليو."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I applied for the job.",
+    "a": "قدمت على الوظيفة."
+   }
+  ]
+ },
+ "U4-5-L10": {
+  "id": "U4-5-L10",
+  "titleEn": "Review and test",
+  "goal": "تراجع وحدة العمل وتختبر نفسك.",
+  "minutes": 22,
+  "explain": [
+   "مراجعة: meetings, staff meetings, CV, interviews, hard questions, email, visa, listening, writing.",
+   "اختبر نفسك: اعمل مقابلة 3 دقايق من غير ما تبص.",
+   "الجاي: مراجعة B1 الكبيرة."
+  ],
+  "words": [
+   {
+    "en": "review",
+    "ar": "مراجعة",
+    "pron": "رِڤيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Let's review the unit.",
+     "a": "خلينا نراجع الوحدة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "test",
+    "ar": "اختبار",
+    "pron": "تيست",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A short test.",
+     "a": "اختبار قصير"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ready",
+    "ar": "جاهز",
+    "pron": "ريدي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Ready for the B1 review.",
+     "a": "جاهز لمراجعة B1"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "تقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Clear progress.",
+     "a": "تقدم واضح"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "confident",
+    "ar": "واثق",
+    "pron": "كونفيدنت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I feel confident in interviews.",
+     "a": "حاسس بثقة في المقابلات"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "practice",
+    "ar": "ممارسة",
+    "pron": "پراكتِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Practice every day.",
+     "a": "اتمرن كل يوم"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I feel confident in interviews.",
+     "a": "حاسس بثقة في المقابلات."
+    },
+    {
+     "e": "Ready for the B1 review.",
+     "a": "جاهز لمراجعة B1."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "Let's review the meeting minutes.",
+     "a": "خلينا نراجع محضر الاجتماع."
+    },
+    {
+     "e": "Your email was clear and professional.",
+     "a": "إيميلك كان واضح ومهني."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب مقابلة 6 سطور",
+    "model": "Tell me about yourself: I am a youth coach with four years of experience. Why this academy: I want to work with a professional staff. My strength is session planning. My weakness is pronunciation, and I work on it every day. My start date is July. Thank you for your time."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل المقابلة بصوت عالي",
+    "model": "I am a youth coach with four years of experience. My strength is session planning. I am available from July."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «review»؟",
+    "options": [
+     "مراجعة",
+     "اختبار",
+     "جاهز",
+     "تقدم"
+    ],
+    "answer": 0,
+    "why": "review = مراجعة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «اختبار» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "review",
+     "test",
+     "ready",
+     "progress"
+    ],
+    "answer": 1,
+    "why": "اختبار = test"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "the",
+     "Let's",
+     "review",
+     "meeting",
+     "minutes."
+    ],
+    "answer": "Let's review the meeting minutes.",
+    "ar": "خلينا نراجع محضر الاجتماع."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «Let's review the meeting minutes.» — إيه اللي بيطلبه؟",
+    "options": [
+     "جاهز",
+     "تقدم",
+     "خلينا نراجع محضر الاجتماع.",
+     "حاسس بثقة في المقابلات."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: خلينا نراجع محضر الاجتماع."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «جاهز» — تقول إيه في الملعب؟",
+    "options": [
+     "review",
+     "test",
+     "progress",
+     "ready"
+    ],
+    "answer": 3,
+    "why": "جاهز = ready"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "agenda =؟",
+    "options": [
+     "جدول الأعمال",
+     "محضر",
+     "قرار"
+    ],
+    "answer": 0,
+    "why": "agenda."
+   },
+   {
+    "q": "«مسؤول عن» =؟",
+    "options": [
+     "responsible for",
+     "available for",
+     "apply for"
+    ],
+    "answer": 0,
+    "why": "responsible for."
+   },
+   {
+    "q": "confirm =؟",
+    "options": [
+     "يؤكد",
+     "يلغي",
+     "يطلب"
+    ],
+    "answer": 0,
+    "why": "confirm."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "review",
+     "back": "مراجعة"
+    },
+    {
+     "front": "test",
+     "back": "اختبار"
+    },
+    {
+     "front": "ready",
+     "back": "جاهز"
+    },
+    {
+     "front": "progress",
+     "back": "تقدم"
+    },
+    {
+     "front": "confident",
+     "back": "واثق"
+    },
+    {
+     "front": "practice",
+     "back": "ممارسة"
+    }
+   ],
+   "prev": [
+    "U4-5-L09"
+   ]
+  },
+  "simpler": {
+   "intro": "راجع: interview, CV, email.",
+   "bullets": [
+    "مقابلة · سي في · إيميل"
+   ],
+   "examples": [
+    {
+     "e": "Tell me about yourself.",
+     "a": "احكيلي عن نفسك."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "I look forward to your reply.",
+    "a": "متطلع لردك."
    }
   ]
  }
