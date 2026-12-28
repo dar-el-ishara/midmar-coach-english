@@ -68,6 +68,33 @@ async function urlOk(u) {
   catch (e) { return 0; }
 }
 
+/* بند ٨: المدة المتوقعة من عدد الكلمات — معدّل الكلام الوسيط لكل دور من المولّد المعتمد */
+const RATE = (function () {
+  const byRole = {};
+  Object.keys(gen.files || {}).forEach((id) => {
+    const f = gen.files[id], e = byId[id];
+    if (!f || !e || !f.dur) return;
+    const w = String(e.text || "").trim().split(/\s+/).filter(Boolean).length;
+    if (w < 1) return;
+    (byRole[e.role] = byRole[e.role] || []).push(f.dur / w);
+  });
+  const med = (a) => { const s2 = a.slice().sort((x, y) => x - y); return s2[Math.floor(s2.length / 2)]; };
+  const out = {};
+  Object.keys(byRole).forEach((r) => { if (byRole[r].length >= 10) out[r] = med(byRole[r]); });
+  const all = [];
+  Object.keys(byRole).forEach((r) => all.push.apply(all, byRole[r]));
+  out.__all = all.length ? med(all) : null;
+  return out;
+})();
+const DUR_TOL = parseFloat(arg("--dur-tol", "0.35"));
+function expectedDur(text, role) {
+  const w = String(text || "").trim().split(/\s+/).filter(Boolean).length;
+  if (!w) return null;
+  const rate = RATE[role] || RATE.__all;
+  if (!rate) return null;
+  return rate * w;
+}
+
 const results = [];
 const IN_MAP = {};
 if (INCOMING) {
@@ -93,6 +120,19 @@ async function check(id) {
     r.checks.audible = v.mean !== null && v.mean > SILENT_DB;
     if (!r.checks.audible) r.reasons.push("صامت أو واطي: mean_volume=" + (v.mean === null ? "?" : v.mean + " dB"));
     r.sha = sha(abs);
+  }
+  /* ٨ المدة متوقعة من عدد الكلمات (±٣٥٪) */
+  if (r.checks.exists && r.dur && e && e.text) {
+    const exp = expectedDur(e.text, e.role);
+    if (exp && exp > 0.4) {
+      const dev = (r.dur - exp) / exp;
+      r.expectedDur = +exp.toFixed(2);
+      r.dev = +dev.toFixed(3);
+      /* بند ٨: مش فشل — بيروح قايمة مراجعة، والدفعة بتتدمج والبند بيتبلغ */
+      if (Math.abs(dev) > DUR_TOL) {
+        r.review = (r.review || []).concat(["مدة بره ±" + Math.round(DUR_TOL * 100) + "%: " + r.dur.toFixed(2) + "ث بدل " + exp.toFixed(2) + "ث (" + Math.round(dev * 100) + "%)"]);
+      }
+    }
   }
   /* ٥ النص مطابق */
   r.checks.text = !!(e && e.text && String(e.text).trim().length > 0 && !/<[^>]*>|&lt;|&gt;/.test(e.text));
@@ -126,18 +166,21 @@ async function check(id) {
   });
   const pass = results.filter((r) => Object.values(r.checks).every(Boolean) && r.checks.audible);
   const fail = results.filter((r) => !(Object.values(r.checks).every(Boolean)));
+  const review = results.filter((r) => (r.review || []).length);
   const reasonTally = {};
   fail.forEach((r) => r.reasons.forEach((x) => { const k = x.split(":")[0]; reasonTally[k] = (reasonTally[k] || 0) + 1; }));
   const out = {
     generatedAt: new Date().toISOString(), scope: MAP ? "batch:" + path.basename(MAP) : "all",
     silentThresholdDb: SILENT_DB,
-    counts: { checked: results.length, pass: pass.length, fail: fail.length },
+    counts: { checked: results.length, pass: pass.length, fail: fail.length, review: review.length },
+    durationTolerancePct: Math.round(DUR_TOL * 100),
+    reviewSample: review.slice(0, 15).map((r) => ({ id: r.id, where: r.where, dur: r.dur, expected: r.expectedDur, notes: r.review })),
     humanListening: "لا — فحص آلي بالكامل (ffprobe + volumedetect + HTTP). مفيش سماع بشري.",
     reasonTally, failSample: fail.slice(0, 25).map((r) => ({ id: r.id, where: r.where, reasons: r.reasons })),
     results
   };
   fs.writeFileSync(D("docs/audio-qa.json"), JSON.stringify(out, null, 1));
-  console.log("مفحوص: " + results.length + " · ناجح: " + pass.length + " · فاشل: " + fail.length);
+  console.log("مفحوص: " + results.length + " · ناجح: " + pass.length + " · فاشل: " + fail.length + " · للمراجعة (بند ٨): " + review.length);
   console.log("أسباب الفشل: " + JSON.stringify(reasonTally));
   console.log("فحص آلي بالكامل — مفيش سماع بشري. الملف: docs/audio-qa.json");
 })();
