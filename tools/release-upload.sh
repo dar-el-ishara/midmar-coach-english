@@ -16,8 +16,8 @@ API="https://api.github.com/repos/$REPO"
 
 # TAG=auto: اختار أعلى audio-vN لسه فيه مكان (أقل من ٩٥٠ أصل)، وإلا اعمل واحد جديد
 if [ "$TAG" = "auto" ]; then
-  TAG=""
-  for n in 12 11 10 9 8 7 6 5 4 3 2 1; do
+  TAG=""; MAXN=0
+  for n in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
     code=$(curl -s -o /tmp/rt-auto.json -w '%{http_code}' -H "Authorization: token $TOKEN" "$API/releases/tags/audio-v$n")
     [ "$code" = "200" ] || continue
     rid=$(jq -r '.id // empty' /tmp/rt-auto.json); cnt=0
@@ -25,9 +25,10 @@ if [ "$TAG" = "auto" ]; then
       c=$(curl -s -H "Authorization: token $TOKEN" "$API/releases/$rid/assets?per_page=100&page=$pg" | jq 'length')
       cnt=$((cnt+c)); [ "$c" -lt 100 ] && break
     done
-    if [ "$cnt" -lt 950 ]; then TAG="audio-v$n"; break; fi
+    [ "$n" -gt "$MAXN" ] && MAXN="$n"
+    if [ "$cnt" -lt 950 ] && [ -z "$TAG" ]; then TAG="audio-v$n"; fi
   done
-  [ -n "$TAG" ] || { TAG="audio-v13"; CREATE="--create"; }
+  [ -n "$TAG" ] || { MAXN=$((MAXN+1)); TAG="audio-v$MAXN"; CREATE="--create"; }
   echo "التاج المختار تلقائيًا: $TAG"
 fi
 
