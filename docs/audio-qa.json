@@ -1,799 +1,1097 @@
 {
- "generatedAt": "2026-12-28T20:52:53.590Z",
+ "generatedAt": "2026-12-28T20:54:36.088Z",
  "scope": "batch:mce-batch-map.tsv",
  "silentThresholdDb": -45,
  "counts": {
   "checked": 60,
-  "pass": 60,
-  "fail": 0,
+  "pass": 0,
+  "fail": 60,
   "review": 0
  },
  "minWordsPerMinute": 75,
  "minWordsForFloor": 8,
  "reviewSample": [],
  "humanListening": "لا — فحص آلي بالكامل (ffprobe + volumedetect + HTTP). مفيش سماع بشري.",
- "reasonTally": {},
- "failSample": [],
+ "reasonTally": {
+  "الرابط مش ٢٠٠": 60
+ },
+ "failSample": [
+  {
+   "id": "9ba14599b57c",
+   "where": "U4-3-L02",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "330c46caabc3",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "e85f0f9763b8",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "5da620fb4c61",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "a63d2bff26be",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "95f213a187c4",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "740a664decf1",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "eb7a79f6e99f",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "2d7e2153c22e",
+   "where": "U4-3-L03",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "9cd1d1868458",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "6bd5d11885bf",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "30ebd8ab3d13",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "5966e9df87c3",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "d3bb5c65e68d",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "52e0944624ad",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "680790f36320",
+   "where": "U4-3-L04",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "ea82f50b7143",
+   "where": "U4-3-L05",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "a01bc8d1157e",
+   "where": "U4-3-L05",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "6acf87a9f728",
+   "where": "U4-3-L05",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "501f9aa9a235",
+   "where": "U4-3-L05",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "cae095dbc116",
+   "where": "U4-3-L05",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "f4a1986b2b40",
+   "where": "U4-3-L06",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "7403faf4e72b",
+   "where": "U4-3-L06",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "2bdeb314b62f",
+   "where": "U4-3-L06",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  },
+  {
+   "id": "d6853c2c1c0d",
+   "where": "U4-3-L06",
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ]
+  }
+ ],
  "results": [
   {
-   "id": "2a1033d62e59",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-2a1033d62e59.mp3",
-   "text": "third man run"
-  },
-  {
-   "id": "08ec9237756e",
-   "role": "pron",
-   "where": "U4-1-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-08ec9237756e.mp3",
-   "text": "host"
-  },
-  {
-   "id": "361a43316571",
-   "role": "pron",
-   "where": "U4-1-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-361a43316571.mp3",
-   "text": "guest"
-  },
-  {
-   "id": "2f1c1e735523",
-   "role": "pron",
-   "where": "U4-1-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-2f1c1e735523.mp3",
-   "text": "episode"
-  },
-  {
-   "id": "083447001d6e",
-   "role": "pron",
-   "where": "U4-1-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-083447001d6e.mp3",
-   "text": "recommendation"
-  },
-  {
-   "id": "3ce3ba08bc84",
-   "role": "pron",
-   "where": "U4-1-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-3ce3ba08bc84.mp3",
-   "text": "contract"
-  },
-  {
-   "id": "54ab39c29a9c",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-54ab39c29a9c.mp3",
-   "text": "line-breaking pass"
-  },
-  {
-   "id": "d2418c6dea8d",
-   "role": "pron",
-   "where": "U4-1-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-d2418c6dea8d.mp3",
-   "text": "podcast"
-  },
-  {
-   "id": "516bdb8f24cb",
-   "role": "pron",
-   "where": "U4-1-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-516bdb8f24cb.mp3",
-   "text": "notice"
-  },
-  {
-   "id": "c8baf9018f8d",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-c8baf9018f8d.mp3",
-   "text": "pivot"
-  },
-  {
-   "id": "2bdc37e8b6f5",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-2bdc37e8b6f5.mp3",
-   "text": "progress the ball"
-  },
-  {
-   "id": "78dffa1bf722",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-78dffa1bf722.mp3",
-   "text": "split center-backs"
-  },
-  {
-   "id": "9317dfc169e6",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-9317dfc169e6.mp3",
-   "text": "touchline"
-  },
-  {
-   "id": "9bc46148ebb9",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-9bc46148ebb9.mp3",
-   "text": "first line"
-  },
-  {
-   "id": "b25190c22f42",
-   "role": "pron",
-   "where": "U4-2-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-b25190c22f42.mp3",
-   "text": "compactness"
-  },
-  {
-   "id": "16698e5c419a",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-16698e5c419a.mp3",
-   "text": "second line"
-  },
-  {
-   "id": "95358832965b",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-95358832965b.mp3",
-   "text": "trigger"
-  },
-  {
-   "id": "9f77084bce83",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-9f77084bce83.mp3",
-   "text": "screen"
-  },
-  {
-   "id": "0314279d4a46",
-   "role": "pron",
-   "where": "U4-2-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-0314279d4a46.mp3",
-   "text": "coverage"
-  },
-  {
-   "id": "32fbdbbe434e",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-32fbdbbe434e.mp3",
-   "text": "trap"
-  },
-  {
-   "id": "69a0bac25e60",
-   "role": "pron",
-   "where": "U4-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-69a0bac25e60.mp3",
-   "text": "cover behind"
-  },
-  {
-   "id": "8d488fe2be7d",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-8d488fe2be7d.mp3",
-   "text": "outlet"
-  },
-  {
-   "id": "913797239e39",
-   "role": "pron",
-   "where": "U4-2-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-913797239e39.mp3",
-   "text": "pressing"
-  },
-  {
-   "id": "d5d8c59dec0f",
-   "role": "pron",
-   "where": "U4-2-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-d5d8c59dec0f.mp3",
-   "text": "press-resistant"
-  },
-  {
-   "id": "c75757e18bd2",
-   "role": "pron",
-   "where": "U4-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-c75757e18bd2.mp3",
-   "text": "common mistake"
-  },
-  {
-   "id": "f0521e4f4e7e",
-   "role": "pron",
-   "where": "U4-2-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-f0521e4f4e7e.mp3",
-   "text": "decision-making"
-  },
-  {
-   "id": "73094a665713",
-   "role": "pron",
-   "where": "U4-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-73094a665713.mp3",
-   "text": "opponent"
-  },
-  {
-   "id": "f810f286cb1c",
-   "role": "pron",
-   "where": "U4-2-L05",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-f810f286cb1c.mp3",
-   "text": "man on"
-  },
-  {
-   "id": "ce4d6c9264e9",
-   "role": "pron",
-   "where": "U4-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-ce4d6c9264e9.mp3",
-   "text": "key player"
-  },
-  {
-   "id": "9e6891348b10",
-   "role": "pron",
-   "where": "U4-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-9e6891348b10.mp3",
-   "text": "in conclusion"
-  },
-  {
-   "id": "921cc243659c",
-   "role": "pron",
-   "where": "U4-2-L05",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-921cc243659c.mp3",
-   "text": "tight"
-  },
-  {
-   "id": "3affc6fa7366",
-   "role": "pron",
-   "where": "U4-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-3affc6fa7366.mp3",
-   "text": "exploit"
-  },
-  {
-   "id": "c74c757b100b",
-   "role": "pron",
-   "where": "U4-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-c74c757b100b.mp3",
-   "text": "principle"
-  },
-  {
-   "id": "4ca180a0cb8d",
-   "role": "pron",
-   "where": "U4-2-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-4ca180a0cb8d.mp3",
-   "text": "effectiveness"
-  },
-  {
-   "id": "a6b5119b7f19",
-   "role": "pron",
-   "where": "U4-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-a6b5119b7f19.mp3",
-   "text": "measure"
-  },
-  {
-   "id": "1cff3256b4a9",
-   "role": "pron",
-   "where": "U4-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-1cff3256b4a9.mp3",
-   "text": "pattern"
-  },
-  {
-   "id": "75328837845f",
-   "role": "pron",
-   "where": "U4-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-75328837845f.mp3",
-   "text": "space behind"
-  },
-  {
-   "id": "fcbcc6ca15c6",
-   "role": "pron",
-   "where": "U4-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-fcbcc6ca15c6.mp3",
-   "text": "debit card"
-  },
-  {
-   "id": "8ed25a362830",
-   "role": "pron",
-   "where": "U4-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-8ed25a362830.mp3",
-   "text": "section"
-  },
-  {
-   "id": "4afa1f3925ca",
-   "role": "pron",
-   "where": "U4-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-4afa1f3925ca.mp3",
-   "text": "statement"
-  },
-  {
-   "id": "8f6eef659afc",
-   "role": "pron",
-   "where": "U4-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-8f6eef659afc.mp3",
-   "text": "proof of address"
-  },
-  {
-   "id": "61c963500681",
-   "role": "pron",
-   "where": "U4-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-61c963500681.mp3",
-   "text": "journalist"
-  },
-  {
-   "id": "d25e57f42870",
-   "role": "pron",
-   "where": "U4-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-d25e57f42870.mp3",
-   "text": "bank account"
-  },
-  {
-   "id": "7f2f3cab46d3",
-   "role": "pron",
-   "where": "U4-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-7f2f3cab46d3.mp3",
-   "text": "analysis"
-  },
-  {
-   "id": "e5cb5cc53bdd",
-   "role": "pron",
-   "where": "U4-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-e5cb5cc53bdd.mp3",
-   "text": "fees"
-  },
-  {
-   "id": "59a6c795a67d",
-   "role": "pron",
-   "where": "U4-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-59a6c795a67d.mp3",
-   "text": "press conference"
-  },
-  {
-   "id": "72d0d5c2fbd9",
-   "role": "pron",
-   "where": "U4-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-72d0d5c2fbd9.mp3",
-   "text": "believe in"
-  },
-  {
-   "id": "cb671cdee5fb",
-   "role": "pron",
-   "where": "U4-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-cb671cdee5fb.mp3",
-   "text": "report on"
-  },
-  {
-   "id": "7e93ff7a8639",
-   "role": "pron",
-   "where": "U4-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-7e93ff7a8639.mp3",
-   "text": "taper"
-  },
-  {
-   "id": "06c8438a87b4",
-   "role": "pron",
-   "where": "U4-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-06c8438a87b4.mp3",
-   "text": "our plan"
-  },
-  {
-   "id": "c0eba1eeff60",
+   "id": "9ba14599b57c",
    "role": "pron",
    "where": "U4-3-L02",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-c0eba1eeff60.mp3",
-   "text": "soreness"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "readiness"
   },
   {
-   "id": "7476697ccbfe",
+   "id": "330c46caabc3",
    "role": "pron",
-   "where": "U4-3-L01",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-7476697ccbfe.mp3",
-   "text": "volume"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "nutrition"
   },
   {
-   "id": "8fd6fb9d7a36",
+   "id": "e85f0f9763b8",
    "role": "pron",
-   "where": "U4-3-L02",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-8fd6fb9d7a36.mp3",
-   "text": "rate"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "protein"
   },
   {
-   "id": "7e988d3076ed",
+   "id": "5da620fb4c61",
    "role": "pron",
-   "where": "U4-3-L02",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-7e988d3076ed.mp3",
-   "text": "fatigue"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "carbohydrates"
   },
   {
-   "id": "9a42aef57fb3",
+   "id": "a63d2bff26be",
    "role": "pron",
-   "where": "U4-3-L01",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-9a42aef57fb3.mp3",
-   "text": "session load"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "fats"
   },
   {
-   "id": "736cd88e3a87",
+   "id": "95f213a187c4",
    "role": "pron",
-   "where": "U4-3-L02",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-736cd88e3a87.mp3",
-   "text": "sleep quality"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "hydration"
   },
   {
-   "id": "f835da1edf48",
+   "id": "740a664decf1",
    "role": "pron",
-   "where": "U4-2-L09",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-f835da1edf48.mp3",
-   "text": "avoid"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "meal"
   },
   {
-   "id": "88fad5d58458",
+   "id": "eb7a79f6e99f",
    "role": "pron",
-   "where": "U4-3-L01",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-88fad5d58458.mp3",
-   "text": "monitor"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "supplement"
   },
   {
-   "id": "7670bc4afcb3",
+   "id": "2d7e2153c22e",
    "role": "pron",
-   "where": "U4-3-L01",
+   "where": "U4-3-L03",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-7670bc4afcb3.mp3",
-   "text": "recovery day"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "balanced diet"
   },
   {
-   "id": "ca2846b8d5d0",
+   "id": "9cd1d1868458",
    "role": "pron",
-   "where": "U4-3-L02",
+   "where": "U4-3-L04",
    "checks": {
-    "url": true,
+    "url": false,
     "uniqueFile": true,
     "uniqueText": true
    },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v18/mce-pron-ca2846b8d5d0.mp3",
-   "text": "RPE"
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "injury prevention"
+  },
+  {
+   "id": "6bd5d11885bf",
+   "role": "pron",
+   "where": "U4-3-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "screening"
+  },
+  {
+   "id": "30ebd8ab3d13",
+   "role": "pron",
+   "where": "U4-3-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "activation"
+  },
+  {
+   "id": "5966e9df87c3",
+   "role": "pron",
+   "where": "U4-3-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "load management"
+  },
+  {
+   "id": "d3bb5c65e68d",
+   "role": "pron",
+   "where": "U4-3-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "strength work"
+  },
+  {
+   "id": "52e0944624ad",
+   "role": "pron",
+   "where": "U4-3-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "risk"
+  },
+  {
+   "id": "680790f36320",
+   "role": "pron",
+   "where": "U4-3-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "prevent"
+  },
+  {
+   "id": "ea82f50b7143",
+   "role": "pron",
+   "where": "U4-3-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "weekly plan"
+  },
+  {
+   "id": "a01bc8d1157e",
+   "role": "pron",
+   "where": "U4-3-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "high load"
+  },
+  {
+   "id": "6acf87a9f728",
+   "role": "pron",
+   "where": "U4-3-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "low intensity"
+  },
+  {
+   "id": "501f9aa9a235",
+   "role": "pron",
+   "where": "U4-3-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "match day"
+  },
+  {
+   "id": "cae095dbc116",
+   "role": "pron",
+   "where": "U4-3-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "plan for"
+  },
+  {
+   "id": "f4a1986b2b40",
+   "role": "pron",
+   "where": "U4-3-L06",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "three times"
+  },
+  {
+   "id": "7403faf4e72b",
+   "role": "pron",
+   "where": "U4-3-L06",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "slightly"
+  },
+  {
+   "id": "2bdeb314b62f",
+   "role": "pron",
+   "where": "U4-3-L06",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "average"
+  },
+  {
+   "id": "d6853c2c1c0d",
+   "role": "pron",
+   "where": "U4-3-L06",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "increase"
+  },
+  {
+   "id": "108f35918baa",
+   "role": "pron",
+   "where": "U4-3-L06",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "decrease"
+  },
+  {
+   "id": "002762232295",
+   "role": "pron",
+   "where": "U4-3-L07",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "it hurts"
+  },
+  {
+   "id": "94efa8b74027",
+   "role": "pron",
+   "where": "U4-3-L07",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "dull"
+  },
+  {
+   "id": "e19014a57590",
+   "role": "pron",
+   "where": "U4-3-L07",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "prescription"
+  },
+  {
+   "id": "54957fa870e0",
+   "role": "pron",
+   "where": "U4-3-L08",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "lecture"
+  },
+  {
+   "id": "462aa5dd2edc",
+   "role": "pron",
+   "where": "U4-3-L08",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "sprint distance"
+  },
+  {
+   "id": "9083482d980b",
+   "role": "pron",
+   "where": "U4-3-L08",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "warning"
+  },
+  {
+   "id": "feeb0c9bf27f",
+   "role": "pron",
+   "where": "U4-3-L08",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "data"
+  },
+  {
+   "id": "cdfa27ff8949",
+   "role": "pron",
+   "where": "U4-3-L09",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "session type"
+  },
+  {
+   "id": "c6f1023b2efe",
+   "role": "pron",
+   "where": "U4-3-L09",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "endurance"
+  },
+  {
+   "id": "b0927dc37946",
+   "role": "pron",
+   "where": "U4-4-L01",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "quadriceps"
+  },
+  {
+   "id": "2585c5df96d4",
+   "role": "pron",
+   "where": "U4-4-L01",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "joint"
+  },
+  {
+   "id": "41db09794cd6",
+   "role": "pron",
+   "where": "U4-4-L01",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "muscle"
+  },
+  {
+   "id": "2c3cd303408a",
+   "role": "pron",
+   "where": "U4-4-L02",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "tear"
+  },
+  {
+   "id": "50685bdb51bc",
+   "role": "pron",
+   "where": "U4-4-L02",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "fracture"
+  },
+  {
+   "id": "d6e78de34fa9",
+   "role": "pron",
+   "where": "U4-4-L02",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "concussion"
+  },
+  {
+   "id": "413815a10e5b",
+   "role": "pron",
+   "where": "U4-4-L02",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "out for"
+  },
+  {
+   "id": "7b0fc4423121",
+   "role": "pron",
+   "where": "U4-4-L02",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "sidelined"
+  },
+  {
+   "id": "aa70b8b1174c",
+   "role": "pron",
+   "where": "U4-4-L02",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "return in"
+  },
+  {
+   "id": "bb5f36107d3c",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "return to play"
+  },
+  {
+   "id": "11aa3c8b28d7",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "phase"
+  },
+  {
+   "id": "2baf5fac988c",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "light work"
+  },
+  {
+   "id": "216933951de4",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "change of direction"
+  },
+  {
+   "id": "cb87d3315dce",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "full training"
+  },
+  {
+   "id": "4a9847b5355a",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "clearance"
+  },
+  {
+   "id": "617baf684549",
+   "role": "pron",
+   "where": "U4-4-L03",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "setback"
+  },
+  {
+   "id": "496ee6b30191",
+   "role": "pron",
+   "where": "U4-4-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "medical staff"
+  },
+  {
+   "id": "2b02833c863d",
+   "role": "pron",
+   "where": "U4-4-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "assess"
+  },
+  {
+   "id": "0d7dc4f0e140",
+   "role": "pron",
+   "where": "U4-4-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "treat"
+  },
+  {
+   "id": "cb45e673d332",
+   "role": "pron",
+   "where": "U4-4-L04",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "session report"
+  },
+  {
+   "id": "9efabbd5b949",
+   "role": "pron",
+   "where": "U4-4-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "insurance"
+  },
+  {
+   "id": "7bcf1b51ebae",
+   "role": "pron",
+   "where": "U4-4-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "policy"
+  },
+  {
+   "id": "1a03de7b5c06",
+   "role": "pron",
+   "where": "U4-4-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "form"
+  },
+  {
+   "id": "84b6d2fc63f3",
+   "role": "pron",
+   "where": "U4-4-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "expiry date"
+  },
+  {
+   "id": "110845afcc1b",
+   "role": "pron",
+   "where": "U4-4-L05",
+   "checks": {
+    "url": false,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [
+    "الرابط مش ٢٠٠: مفيش رابط"
+   ],
+   "url": "",
+   "text": "documents"
   }
  ]
 }
