@@ -1,4 +1,4 @@
-/* دروس b1 — 30 درسًا مكتوبًا */
+/* دروس b1 — 35 درسًا مكتوبًا */
 window.LESSONS = Object.assign(window.LESSONS || {}, {
  "U4-1-L01": {
   "id": "U4-1-L01",
@@ -8691,6 +8691,1517 @@ window.LESSONS = Object.assign(window.LESSONS || {}, {
    {
     "e": "Sunday is a rest day.",
     "a": "الحد يوم راحة."
+   }
+  ]
+ },
+ "U4-4-L01": {
+  "id": "U4-4-L01",
+  "titleEn": "Basic anatomy: muscles and joints",
+  "goal": "تسمّي العضلات والمفاصل الأساسية بالإنجليزي.",
+  "minutes": 26,
+  "explain": [
+   "المفاصل: knee, ankle, hip, shoulder, elbow · العضلات: hamstring, quadriceps, calf, groin, adductor.",
+   "الجمل: He has a hamstring strain. His ankle is swollen.",
+   "الأسماء الصح بتمنع سوء الفهم مع الطبيب."
+  ],
+  "words": [
+   {
+    "en": "knee",
+    "ar": "ركبة",
+    "pron": "ني",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Pain in the knee.",
+     "a": "ألم في الركبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "ankle",
+    "ar": "كاحل",
+    "pron": "أنكل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He twisted his ankle.",
+     "a": "لوى كاحله"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "hamstring",
+    "ar": "العضلة الخلفية للفخذ",
+    "pron": "هامسترينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A hamstring strain.",
+     "a": "شد في العضلة الخلفية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "quadriceps",
+    "ar": "العضلة الأمامية للفخذ",
+    "pron": "كوادريسِپس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Quadriceps strain.",
+     "a": "شد في العضلة الأمامية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "calf",
+    "ar": "سمانة",
+    "pron": "كاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Calf tightness.",
+     "a": "شد في السمانة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "groin",
+    "ar": "أربية",
+    "pron": "جروين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Groin pain.",
+     "a": "ألم في الأربية"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "joint",
+    "ar": "مفصل",
+    "pron": "جوينت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A joint problem.",
+     "a": "مشكلة في مفصل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "muscle",
+    "ar": "عضلة",
+    "pron": "مَسِل",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Muscle fatigue.",
+     "a": "إجهاد عضلي"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "My ankle hurts.",
+     "a": "كاحلي بيوجع."
+    },
+    {
+     "e": "I have muscle pain.",
+     "a": "عندي ألم عضلي."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He has a hamstring strain and his ankle is swollen.",
+     "a": "عنده شد في العضلة الخلفية وكاحله وارم."
+    },
+    {
+     "e": "Calf tightness is common after high load.",
+     "a": "شد السمانة شائع بعد الحمل العالي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 5 أجزاء جسم بجمل",
+    "model": "He has pain in the knee. His ankle is swollen. He has a hamstring strain. Quadriceps injuries are common. Calf tightness is normal after training."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح الإصابة للطبيب",
+    "model": "He has a hamstring strain and pain in the knee. His ankle is not swollen."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «knee»؟",
+    "options": [
+     "ركبة",
+     "كاحل",
+     "العضلة الخلفية للفخذ",
+     "العضلة الأمامية للفخذ"
+    ],
+    "answer": 0,
+    "why": "knee = ركبة"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «كاحل» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "knee",
+     "ankle",
+     "hamstring",
+     "quadriceps"
+    ],
+    "answer": 1,
+    "why": "كاحل = ankle"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "is",
+     "has",
+     "and",
+     "his",
+     "ankle",
+     "strain",
+     "swollen.",
+     "hamstring"
+    ],
+    "answer": "He has a hamstring strain and his ankle is swollen.",
+    "ar": "عنده شد في العضلة الخلفية وكاحله وارم."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He has a hamstring strain and his ankle is swollen.» — إيه اللي بيطلبه؟",
+    "options": [
+     "العضلة الخلفية للفخذ",
+     "العضلة الأمامية للفخذ",
+     "عنده شد في العضلة الخلفية وكاحله وارم.",
+     "كاحلي بيوجع."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عنده شد في العضلة الخلفية وكاحله وارم."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «العضلة الخلفية للفخذ» — تقول إيه في الملعب؟",
+    "options": [
+     "knee",
+     "ankle",
+     "quadriceps",
+     "hamstring"
+    ],
+    "answer": 3,
+    "why": "العضلة الخلفية للفخذ = hamstring"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "hamstring =؟",
+    "options": [
+     "العضلة الخلفية للفخذ",
+     "السمانة",
+     "الركبة"
+    ],
+    "answer": 0,
+    "why": "hamstring."
+   },
+   {
+    "q": "joint =؟",
+    "options": [
+     "مفصل",
+     "عضلة",
+     "عصب"
+    ],
+    "answer": 0,
+    "why": "joint."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "knee",
+     "back": "ركبة"
+    },
+    {
+     "front": "ankle",
+     "back": "كاحل"
+    },
+    {
+     "front": "hamstring",
+     "back": "العضلة الخلفية للفخذ"
+    },
+    {
+     "front": "quadriceps",
+     "back": "العضلة الأمامية للفخذ"
+    },
+    {
+     "front": "calf",
+     "back": "سمانة"
+    },
+    {
+     "front": "groin",
+     "back": "أربية"
+    },
+    {
+     "front": "joint",
+     "back": "مفصل"
+    },
+    {
+     "front": "muscle",
+     "back": "عضلة"
+    }
+   ],
+   "prev": [
+    "U4-3-L10"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: knee, ankle, muscle.",
+   "bullets": [
+    "ركبة · كاحل · عضلة"
+   ],
+   "examples": [
+    {
+     "e": "My knee hurts.",
+     "a": "ركبتي بتوجع."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Muscle fatigue.",
+    "a": "إجهاد عضلي."
+   }
+  ]
+ },
+ "U4-4-L02": {
+  "id": "U4-4-L02",
+  "titleEn": "Injury types and time out",
+  "goal": "توصف نوع الإصابة ومدة الغياب.",
+  "minutes": 26,
+  "explain": [
+   "الأنواع: strain, sprain, tear, fracture, concussion, tendinopathy.",
+   "المدد: out for two weeks · sidelined for a month · return in ten days.",
+   "التقدير الواقعي أهم من التفاؤل."
+  ],
+  "words": [
+   {
+    "en": "strain",
+    "ar": "شد عضلي",
+    "pron": "سترين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A grade one strain.",
+     "a": "شد من الدرجة الأولى"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sprain",
+    "ar": "التواء",
+    "pron": "سپرين",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "An ankle sprain.",
+     "a": "التواء كاحل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "tear",
+    "ar": "تمزق",
+    "pron": "تير",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A small tear.",
+     "a": "تمزق بسيط"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "fracture",
+    "ar": "كسر",
+    "pron": "فراكتشَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "A stress fracture.",
+     "a": "كسر إجهادي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "concussion",
+    "ar": "ارتجاج",
+    "pron": "كونكَشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He had a concussion.",
+     "a": "كان عنده ارتجاج"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "out for",
+    "ar": "غياب لمدة",
+    "pron": "آوت فور",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Out for two weeks.",
+     "a": "غياب أسبوعين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "sidelined",
+    "ar": "بعيد عن الملعب",
+    "pron": "سايدلايند",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Sidelined for a month.",
+     "a": "بعيد عن الملعب شهر"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "return in",
+    "ar": "يرجع خلال",
+    "pron": "ريتَن إن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Return in ten days.",
+     "a": "يرجع في 10 أيام"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I sprained my ankle.",
+     "a": "لويت كاحلي."
+    },
+    {
+     "e": "I'm out for a week.",
+     "a": "غايب أسبوع."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He has a grade one hamstring strain and he is out for two weeks.",
+     "a": "عنده شد من الدرجة الأولى في العضلة الخلفية وغايب أسبوعين."
+    },
+    {
+     "e": "After a concussion, return to play must be gradual.",
+     "a": "بعد الارتجاج، الرجوع لازم يكون تدريجي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن إصابات ومدد",
+    "model": "He has an ankle sprain and he is out for two weeks. Another player has a small tear and is sidelined for a month. He had a concussion. He will return in ten days."
+   },
+   {
+    "type": "say",
+    "prompt": "بلّغ الجهاز بمدة الغياب",
+    "model": "Omar has a grade one strain. He is out for two weeks and will return in ten days."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «strain»؟",
+    "options": [
+     "شد عضلي",
+     "التواء",
+     "تمزق",
+     "كسر"
+    ],
+    "answer": 0,
+    "why": "strain = شد عضلي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «التواء» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "strain",
+     "sprain",
+     "tear",
+     "fracture"
+    ],
+    "answer": 1,
+    "why": "التواء = sprain"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "a",
+     "He",
+     "he",
+     "is",
+     "has",
+     "one",
+     "and",
+     "out",
+     "for",
+     "two",
+     "grade",
+     "strain",
+     "weeks.",
+     "hamstring"
+    ],
+    "answer": "He has a grade one hamstring strain and he is out for two weeks.",
+    "ar": "عنده شد من الدرجة الأولى في العضلة الخلفية وغايب أسبوعين."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He has a grade one hamstring strain and he is out for two weeks.» — إيه اللي بيطلبه؟",
+    "options": [
+     "تمزق",
+     "كسر",
+     "عنده شد من الدرجة الأولى في العضلة الخلفية وغايب أسبوعين.",
+     "لويت كاحلي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: عنده شد من الدرجة الأولى في العضلة الخلفية وغايب أسبوعين."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «تمزق» — تقول إيه في الملعب؟",
+    "options": [
+     "strain",
+     "sprain",
+     "fracture",
+     "tear"
+    ],
+    "answer": 3,
+    "why": "تمزق = tear"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "sprain =؟",
+    "options": [
+     "التواء",
+     "كسر",
+     "شد"
+    ],
+    "answer": 0,
+    "why": "sprain."
+   },
+   {
+    "q": "sidelined =؟",
+    "options": [
+     "بعيد عن الملعب",
+     "على الدكة",
+     "بديل"
+    ],
+    "answer": 0,
+    "why": "sidelined."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "strain",
+     "back": "شد عضلي"
+    },
+    {
+     "front": "sprain",
+     "back": "التواء"
+    },
+    {
+     "front": "tear",
+     "back": "تمزق"
+    },
+    {
+     "front": "fracture",
+     "back": "كسر"
+    },
+    {
+     "front": "concussion",
+     "back": "ارتجاج"
+    },
+    {
+     "front": "out for",
+     "back": "غياب لمدة"
+    },
+    {
+     "front": "sidelined",
+     "back": "بعيد عن الملعب"
+    },
+    {
+     "front": "return in",
+     "back": "يرجع خلال"
+    }
+   ],
+   "prev": [
+    "U4-4-L01"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: strain, sprain, out for.",
+   "bullets": [
+    "شد · التواء · غياب"
+   ],
+   "examples": [
+    {
+     "e": "Out for two weeks.",
+     "a": "غياب أسبوعين."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He had a concussion.",
+    "a": "كان عنده ارتجاج."
+   }
+  ]
+ },
+ "U4-4-L03": {
+  "id": "U4-4-L03",
+  "titleEn": "Return to play",
+  "goal": "تشرح بروتوكول العودة للعب خطوة بخطوة.",
+  "minutes": 26,
+  "explain": [
+   "المراحل: rest → light work → running → change of direction → full training → match.",
+   "الجمل: He is in phase three. He is not ready for contact.",
+   "كل مرحلة لها معيار واضح."
+  ],
+  "words": [
+   {
+    "en": "return to play",
+    "ar": "العودة للعب",
+    "pron": "ريتَن تو پلاي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Return to play protocol.",
+     "a": "بروتوكول العودة للعب"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "phase",
+    "ar": "مرحلة",
+    "pron": "فيز",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He is in phase three.",
+     "a": "هو في المرحلة التالتة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "light work",
+    "ar": "شغل خفيف",
+    "pron": "لايت ويرك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Start with light work.",
+     "a": "ابدأ بشغل خفيف"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "change of direction",
+    "ar": "تغيير اتجاه",
+    "pron": "تشينج أوف دايركشن",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Running and change of direction.",
+     "a": "جري وتغيير اتجاه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "contact",
+    "ar": "احتكاك",
+    "pron": "كونتاكت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Not ready for contact.",
+     "a": "مش جاهز للاحتكاك"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "full training",
+    "ar": "تدريب كامل",
+    "pron": "فول ترينينج",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Back to full training.",
+     "a": "رجع للتدريب الكامل"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "clearance",
+    "ar": "تصريح طبي",
+    "pron": "كليَرنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Medical clearance is needed.",
+     "a": "محتاج تصريح طبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "setback",
+    "ar": "انتكاسة",
+    "pron": "سِتباك",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Any setback means we stop.",
+     "a": "أي انتكاسة معناها نوقف"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Take it step by step.",
+     "a": "خدها خطوة بخطوة."
+    },
+    {
+     "e": "I'm not ready yet.",
+     "a": "لسه مش جاهز."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He is in phase three: running and change of direction, but not ready for contact.",
+     "a": "هو في المرحلة التالتة: جري وتغيير اتجاه، بس مش جاهز للاحتكاك."
+    },
+    {
+     "e": "Without medical clearance, he does not play.",
+     "a": "من غير تصريح طبي، ما يلعبش."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب مراحل العودة في 6 جمل",
+    "model": "Phase one is rest. Phase two is light work. Phase three is running and change of direction. Phase four is full training. Phase five is the match. Any setback means we stop."
+   },
+   {
+    "type": "say",
+    "prompt": "اشرح بروتوكول العودة",
+    "model": "He starts with light work, then running, then full training. He needs medical clearance before the match."
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «return to play»؟",
+    "options": [
+     "العودة للعب",
+     "مرحلة",
+     "شغل خفيف",
+     "تغيير اتجاه"
+    ],
+    "answer": 0,
+    "why": "return to play = العودة للعب"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مرحلة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "return to play",
+     "phase",
+     "light work",
+     "change of direction"
+    ],
+    "answer": 1,
+    "why": "مرحلة = phase"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "is",
+     "in",
+     "of",
+     "and",
+     "but",
+     "not",
+     "for",
+     "phase",
+     "ready",
+     "three:",
+     "change",
+     "running",
+     "contact.",
+     "direction,"
+    ],
+    "answer": "He is in phase three: running and change of direction, but not ready for contact.",
+    "ar": "هو في المرحلة التالتة: جري وتغيير اتجاه، بس مش جاهز للاحتكاك."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He is in phase three: running and change of direction, but not ready for contact.» — إيه اللي بيطلبه؟",
+    "options": [
+     "شغل خفيف",
+     "تغيير اتجاه",
+     "هو في المرحلة التالتة: جري وتغيير اتجاه، بس مش جاهز للاحتكاك.",
+     "خدها خطوة بخطوة."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: هو في المرحلة التالتة: جري وتغيير اتجاه، بس مش جاهز للاحتكاك."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «شغل خفيف» — تقول إيه في الملعب؟",
+    "options": [
+     "return to play",
+     "phase",
+     "change of direction",
+     "light work"
+    ],
+    "answer": 3,
+    "why": "شغل خفيف = light work"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "clearance =؟",
+    "options": [
+     "تصريح طبي",
+     "علاج",
+     "تمرين"
+    ],
+    "answer": 0,
+    "why": "clearance."
+   },
+   {
+    "q": "«مرحلة» =؟",
+    "options": [
+     "phase",
+     "face",
+     "place"
+    ],
+    "answer": 0,
+    "why": "phase."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "return to play",
+     "back": "العودة للعب"
+    },
+    {
+     "front": "phase",
+     "back": "مرحلة"
+    },
+    {
+     "front": "light work",
+     "back": "شغل خفيف"
+    },
+    {
+     "front": "change of direction",
+     "back": "تغيير اتجاه"
+    },
+    {
+     "front": "contact",
+     "back": "احتكاك"
+    },
+    {
+     "front": "full training",
+     "back": "تدريب كامل"
+    },
+    {
+     "front": "clearance",
+     "back": "تصريح طبي"
+    },
+    {
+     "front": "setback",
+     "back": "انتكاسة"
+    }
+   ],
+   "prev": [
+    "U4-4-L02"
+   ]
+  },
+  "simpler": {
+   "intro": "3 مراحل: light, running, full.",
+   "bullets": [
+    "خفيف · جري · كامل"
+   ],
+   "examples": [
+    {
+     "e": "Start with light work.",
+     "a": "ابدأ بشغل خفيف."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Any setback means we stop.",
+    "a": "أي انتكاسة معناها نوقف."
+   }
+  ]
+ },
+ "U4-4-L04": {
+  "id": "U4-4-L04",
+  "titleEn": "Talking to the medical staff",
+  "goal": "تتواصل مع الجهاز الطبي بلغة مهنية.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: He reported pain after the session. Can he train tomorrow? What is the plan?",
+   "استخدم: report, assess, scan, treat, progress.",
+   "التواصل الواضح بيحمي اللاعب."
+  ],
+  "words": [
+   {
+    "en": "medical staff",
+    "ar": "الجهاز الطبي",
+    "pron": "ميديكل ستاف",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I spoke to the medical staff.",
+     "a": "اتكلمت مع الجهاز الطبي"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "report",
+    "ar": "يبلّغ",
+    "pron": "رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He reported pain after the session.",
+     "a": "بلّغ عن ألم بعد الحصة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "assess",
+    "ar": "يقيّم",
+    "pron": "أسِس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The physio will assess him.",
+     "a": "العلاج الطبيعي هيقيّمه"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "scan",
+    "ar": "أشعة",
+    "pron": "سكان",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He needs a scan.",
+     "a": "محتاج أشعة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "treat",
+    "ar": "يعالج",
+    "pron": "تريت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "How do we treat it?",
+     "a": "نعالجه إزاي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "progress",
+    "ar": "يتقدم",
+    "pron": "پروجريس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "He is progressing well.",
+     "a": "بيتقدم كويس"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "physio",
+    "ar": "علاج طبيعي",
+    "pron": "فيزيو",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The physio said two weeks.",
+     "a": "العلاج الطبيعي قال أسبوعين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "session report",
+    "ar": "تقرير الحصة",
+    "pron": "سيشن رِپورت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "In the session report.",
+     "a": "في تقرير الحصة"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "I need to see a physio.",
+     "a": "محتاج أشوف علاج طبيعي."
+    },
+    {
+     "e": "He is progressing well.",
+     "a": "بيتقدم كويس."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "He reported pain after the session. Can he train tomorrow?",
+     "a": "بلّغ عن ألم بعد الحصة. يقدر يتدرب بكرة؟"
+    },
+    {
+     "e": "The physio will assess him and decide on a scan.",
+     "a": "العلاج الطبيعي هيقيّمه ويقرر أشعة."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 أسئلة للجهاز الطبي",
+    "model": "He reported pain after the session. Can he train tomorrow? Does he need a scan? What is the plan for this week?"
+   },
+   {
+    "type": "say",
+    "prompt": "اتكلم مع العلاج الطبيعي",
+    "model": "He reported pain in his hamstring after the session. Can he train tomorrow? Does he need a scan?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «medical staff»؟",
+    "options": [
+     "الجهاز الطبي",
+     "يبلّغ",
+     "يقيّم",
+     "أشعة"
+    ],
+    "answer": 0,
+    "why": "medical staff = الجهاز الطبي"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «يبلّغ» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "medical staff",
+     "report",
+     "assess",
+     "scan"
+    ],
+    "answer": 1,
+    "why": "يبلّغ = report"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "He",
+     "he",
+     "the",
+     "Can",
+     "pain",
+     "after",
+     "train",
+     "reported",
+     "session.",
+     "tomorrow?"
+    ],
+    "answer": "He reported pain after the session. Can he train tomorrow?",
+    "ar": "بلّغ عن ألم بعد الحصة. يقدر يتدرب بكرة؟"
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «He reported pain after the session. Can he train tomorrow?» — إيه اللي بيطلبه؟",
+    "options": [
+     "يقيّم",
+     "أشعة",
+     "بلّغ عن ألم بعد الحصة. يقدر يتدرب بكرة؟",
+     "محتاج أشوف علاج طبيعي."
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: بلّغ عن ألم بعد الحصة. يقدر يتدرب بكرة؟"
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «يقيّم» — تقول إيه في الملعب؟",
+    "options": [
+     "medical staff",
+     "report",
+     "scan",
+     "assess"
+    ],
+    "answer": 3,
+    "why": "يقيّم = assess"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "assess =؟",
+    "options": [
+     "يقيّم",
+     "يعالج",
+     "يبلّغ"
+    ],
+    "answer": 0,
+    "why": "assess."
+   },
+   {
+    "q": "physio =؟",
+    "options": [
+     "علاج طبيعي",
+     "طبيب أسنان",
+     "مدرب"
+    ],
+    "answer": 0,
+    "why": "physio."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "medical staff",
+     "back": "الجهاز الطبي"
+    },
+    {
+     "front": "report",
+     "back": "يبلّغ"
+    },
+    {
+     "front": "assess",
+     "back": "يقيّم"
+    },
+    {
+     "front": "scan",
+     "back": "أشعة"
+    },
+    {
+     "front": "treat",
+     "back": "يعالج"
+    },
+    {
+     "front": "progress",
+     "back": "يتقدم"
+    },
+    {
+     "front": "physio",
+     "back": "علاج طبيعي"
+    },
+    {
+     "front": "session report",
+     "back": "تقرير الحصة"
+    }
+   ],
+   "prev": [
+    "U4-4-L03"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: assess, scan, physio.",
+   "bullets": [
+    "يقيّم · أشعة · علاج طبيعي"
+   ],
+   "examples": [
+    {
+     "e": "He needs a scan.",
+     "a": "محتاج أشعة."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "He is progressing well.",
+    "a": "بيتقدم كويس."
+   }
+  ]
+ },
+ "U4-4-L05": {
+  "id": "U4-4-L05",
+  "titleEn": "Daily life: insurance and paperwork",
+  "goal": "تتعامل مع التأمين والأوراق الرسمية.",
+  "minutes": 26,
+  "explain": [
+   "الجمل: I need to make a claim. Which form should I fill in?",
+   "الكلمات: insurance, claim, policy, form, cover, expiry.",
+   "الأوراق جزء من الحياة الاحترافية."
+  ],
+  "words": [
+   {
+    "en": "insurance",
+    "ar": "تأمين",
+    "pron": "إنشورنس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I have insurance.",
+     "a": "عندي تأمين"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "claim",
+    "ar": "مطالبة",
+    "pron": "كليم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "I need to make a claim.",
+     "a": "محتاج أقدم مطالبة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "policy",
+    "ar": "وثيقة تأمين",
+    "pron": "پوليسي",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "The policy number.",
+     "a": "رقم الوثيقة"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "form",
+    "ar": "نموذج",
+    "pron": "فورم",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Fill in this form.",
+     "a": "املا النموذج"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "cover",
+    "ar": "تغطية",
+    "pron": "كَوَر",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Does it cover physio?",
+     "a": "بيغطي العلاج الطبيعي؟"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "expiry date",
+    "ar": "تاريخ الانتهاء",
+    "pron": "إكسپايري ديت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Check the expiry date.",
+     "a": "شوف تاريخ الانتهاء"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "documents",
+    "ar": "أوراق/مستندات",
+    "pron": "دوكيومنتس",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Send the documents.",
+     "a": "ابعت الأوراق"
+    },
+    "pitch": ""
+   },
+   {
+    "en": "receipt",
+    "ar": "إيصال",
+    "pron": "ريسيت",
+    "pos": "اسم",
+    "ipa": "",
+    "ex": {
+     "e": "Keep the receipt.",
+     "a": "احتفظ بالإيصال"
+    },
+    "pitch": ""
+   }
+  ],
+  "sounds": [],
+  "rule": null,
+  "life": {
+   "title": "في الحياة اليومية",
+   "items": [
+    {
+     "e": "Does my insurance cover this?",
+     "a": "تأميني بيغطي ده؟"
+    },
+    {
+     "e": "Keep the receipt.",
+     "a": "احتفظ بالإيصال."
+    }
+   ]
+  },
+  "pitchUse": {
+   "title": "في الملعب",
+   "items": [
+    {
+     "e": "The club insurance covers injuries during training.",
+     "a": "تأمين النادي بيغطي الإصابات في التدريب."
+    },
+    {
+     "e": "I need to make a claim for the physio sessions.",
+     "a": "محتاج أقدم مطالبة لجلسات العلاج الطبيعي."
+    }
+   ]
+  },
+  "produce": [
+   {
+    "type": "write",
+    "prompt": "اكتب 4 جمل عن التأمين",
+    "model": "I need to make a claim. Which form should I fill in? Does the policy cover physio? I will send the documents and keep the receipt."
+   },
+   {
+    "type": "say",
+    "prompt": "اعمل مكالمة مع التأمين",
+    "model": "Hello, I need to make a claim. My policy number is here. Does it cover physiotherapy?"
+   }
+  ],
+  "drills": [
+   {
+    "dim": "meaning",
+    "type": "mcq",
+    "q": "إيه معنى «insurance»؟",
+    "options": [
+     "تأمين",
+     "مطالبة",
+     "وثيقة تأمين",
+     "نموذج"
+    ],
+    "answer": 0,
+    "why": "insurance = تأمين"
+   },
+   {
+    "dim": "word",
+    "type": "mcq",
+    "q": "عايز تقول «مطالبة» — أنهي كلمة إنجليزية؟",
+    "options": [
+     "insurance",
+     "claim",
+     "policy",
+     "form"
+    ],
+    "answer": 1,
+    "why": "مطالبة = claim"
+   },
+   {
+    "dim": "sentence",
+    "type": "order",
+    "q": "رتّب الجملة",
+    "words": [
+     "The",
+     "club",
+     "covers",
+     "during",
+     "injuries",
+     "insurance",
+     "training."
+    ],
+    "answer": "The club insurance covers injuries during training.",
+    "ar": "تأمين النادي بيغطي الإصابات في التدريب."
+   },
+   {
+    "dim": "conversation",
+    "type": "mcq",
+    "q": "المدرب قال: «The club insurance covers injuries during training.» — إيه اللي بيطلبه؟",
+    "options": [
+     "وثيقة تأمين",
+     "نموذج",
+     "تأمين النادي بيغطي الإصابات في التدريب.",
+     "تأميني بيغطي ده؟"
+    ],
+    "answer": 2,
+    "why": "الجملة معناها: تأمين النادي بيغطي الإصابات في التدريب."
+   },
+   {
+    "dim": "pitch",
+    "type": "mcq",
+    "q": "اللاعب محتاج «وثيقة تأمين» — تقول إيه في الملعب؟",
+    "options": [
+     "insurance",
+     "claim",
+     "form",
+     "policy"
+    ],
+    "answer": 3,
+    "why": "وثيقة تأمين = policy"
+   }
+  ],
+  "quiz": [
+   {
+    "q": "claim =؟",
+    "options": [
+     "مطالبة",
+     "وثيقة",
+     "إيصال"
+    ],
+    "answer": 0,
+    "why": "claim."
+   },
+   {
+    "q": "cover =؟",
+    "options": [
+     "تغطية",
+     "دفع",
+     "إلغاء"
+    ],
+    "answer": 0,
+    "why": "cover."
+   }
+  ],
+  "review": {
+   "cards": [
+    {
+     "front": "insurance",
+     "back": "تأمين"
+    },
+    {
+     "front": "claim",
+     "back": "مطالبة"
+    },
+    {
+     "front": "policy",
+     "back": "وثيقة تأمين"
+    },
+    {
+     "front": "form",
+     "back": "نموذج"
+    },
+    {
+     "front": "cover",
+     "back": "تغطية"
+    },
+    {
+     "front": "expiry date",
+     "back": "تاريخ الانتهاء"
+    },
+    {
+     "front": "documents",
+     "back": "أوراق/مستندات"
+    },
+    {
+     "front": "receipt",
+     "back": "إيصال"
+    }
+   ],
+   "prev": [
+    "U4-4-L04"
+   ]
+  },
+  "simpler": {
+   "intro": "3 كلمات: insurance, claim, form.",
+   "bullets": [
+    "تأمين · مطالبة · نموذج"
+   ],
+   "examples": [
+    {
+     "e": "Fill in this form.",
+     "a": "املا النموذج."
+    }
+   ]
+  },
+  "altExamples": [
+   {
+    "e": "Keep the receipt.",
+    "a": "احتفظ بالإيصال."
    }
   ]
  }
