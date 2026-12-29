@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T02:19:09.256Z",
+ "updated_at": "2026-12-29T02:40:09.115Z",
  "provider": {
   "name": "Gemini TTS",
   "model": "gemini-tts",
@@ -166,14 +166,14 @@
  "files": {
   "1a0dce98f106": {
    "file": "audio/coach/1a0dce98f106.mp3",
-   "remote": "mce-coach-1a0dce98f106.mp3",
+   "remote": "mce-coach-1a0dce98f106-r2.mp3",
    "dur": 14.16,
    "bytes": 113901,
    "voice": "Charon"
   },
   "7cf49e082312": {
    "file": "audio/player/7cf49e082312.mp3",
-   "remote": "mce-player-7cf49e082312.mp3",
+   "remote": "mce-player-7cf49e082312-r2.mp3",
    "dur": 5.68,
    "bytes": 46125,
    "voice": "Leda"
@@ -2798,7 +2798,7 @@
   },
   "ea8968e3702a": {
    "file": "audio/coach/ea8968e3702a.mp3",
-   "remote": "mce-coach-ea8968e3702a.mp3",
+   "remote": "mce-coach-ea8968e3702a-r2.mp3",
    "dur": 12.6,
    "bytes": 101421,
    "voice": "Charon"
