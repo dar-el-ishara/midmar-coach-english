@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T00:48:01.427Z",
- "scope": "batch:mce-map-175.tsv",
+ "generatedAt": "2026-12-29T00:58:29.018Z",
+ "scope": "batch:mce-map-176.tsv",
  "silentThresholdDb": -45,
  "counts": {
   "checked": 60,
@@ -16,475 +16,7 @@
  "failSample": [],
  "results": [
   {
-   "id": "1260eba5efd0",
-   "role": "arabic",
-   "where": "U5-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1260eba5efd0.mp3",
-   "text": "دوّن: 3 درجات، 1 شرط، 1 قرار."
-  },
-  {
-   "id": "064f08ef6e23",
-   "role": "arabic",
-   "where": "U5-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-064f08ef6e23.mp3",
-   "text": "تمريرات الخصم ÷ الأفعال الدفاعية في منطقة الضغط (كل ما يقل، الضغط أعلى)"
-  },
-  {
-   "id": "1d171dcd1487",
-   "role": "arabic",
-   "where": "U5-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1d171dcd1487.mp3",
-   "text": "تمريرات متقدمة."
-  },
-  {
-   "id": "13eccebe5d6f",
-   "role": "arabic",
-   "where": "U5-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-13eccebe5d6f.mp3",
-   "text": "لغة التقييم الرسمية بتحتاج دقة."
-  },
-  {
-   "id": "2769447b55f5",
-   "role": "arabic",
-   "where": "U5-2-L10",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-2769447b55f5.mp3",
-   "text": "المعايير: دقة اللغة، الأدلة، الحياد، التوصيات."
-  },
-  {
-   "id": "0d773f4e2529",
-   "role": "arabic",
-   "where": "U5-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-0d773f4e2529.mp3",
-   "text": "3 أدوات: whereas, compared with, similar."
-  },
-  {
-   "id": "0e643ee3cc0d",
-   "role": "arabic",
-   "where": "U5-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-0e643ee3cc0d.mp3",
-   "text": "تراجع وحدة التقييم وتختبر نفسك."
-  },
-  {
-   "id": "35257e6ba4bf",
-   "role": "arabic",
-   "where": "U5-3-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-35257e6ba4bf.mp3",
-   "text": "توصف لقطة فيديو بدقة زمنية ومكانية."
-  },
-  {
-   "id": "3c477fcc5157",
-   "role": "arabic",
-   "where": "U5-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-3c477fcc5157.mp3",
-   "text": "تجنب الأحكام الشخصية: بدل he is bad → he is less effective in the air."
-  },
-  {
-   "id": "3cf1cda1254b",
-   "role": "arabic",
-   "where": "U5-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-3cf1cda1254b.mp3",
-   "text": "الأهداف المتوقعة"
-  },
-  {
-   "id": "1025382197c1",
-   "role": "arabic",
-   "where": "U5-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1025382197c1.mp3",
-   "text": "300 كلمة = 5 فقرات قصيرة."
-  },
-  {
-   "id": "2f4d9160c785",
-   "role": "arabic",
-   "where": "U5-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-2f4d9160c785.mp3",
-   "text": "البنية: المشكلة · الأثر · ما تم · الطلب."
-  },
-  {
-   "id": "3de9fc573135",
-   "role": "arabic",
-   "where": "U5-2-L05",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-3de9fc573135.mp3",
-   "text": "المعيار: الأثر على الفريق + قابلية التحسن + الوقت."
-  },
-  {
-   "id": "4ae276221970",
-   "role": "arabic",
-   "where": "U5-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4ae276221970.mp3",
-   "text": "تسمع مدير فني بيناقش تقييم وتستخرج القرار."
-  },
-  {
-   "id": "421927e6ab8c",
-   "role": "arabic",
-   "where": "U5-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-421927e6ab8c.mp3",
-   "text": "الجمل: Their xG was 1.8 from twelve shots."
-  },
-  {
-   "id": "5ce35c279110",
-   "role": "arabic",
-   "where": "U5-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-5ce35c279110.mp3",
-   "text": "3 أجزاء: summary, evidence, recommendations."
-  },
-  {
-   "id": "5bb10ee4de03",
-   "role": "arabic",
-   "where": "U5-2-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-5bb10ee4de03.mp3",
-   "text": "استخدم: whereas, compared with, slightly better at, less effective in."
-  },
-  {
-   "id": "4b8d6e45b15b",
-   "role": "arabic",
-   "where": "U5-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4b8d6e45b15b.mp3",
-   "text": "المقاييس بتضيف دقة للتحليل."
-  },
-  {
-   "id": "4e5ccdb6a17c",
-   "role": "arabic",
-   "where": "U5-2-L10",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4e5ccdb6a17c.mp3",
-   "text": "تنفذ مهمة تقييم عملي كاملة."
-  },
-  {
-   "id": "4ab82da35f16",
-   "role": "arabic",
-   "where": "U5-2-L05",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4ab82da35f16.mp3",
-   "text": "تحدد أولويات التطوير بمنطق."
-  },
-  {
-   "id": "50b5ed0b3993",
-   "role": "arabic",
-   "where": "U5-3-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-50b5ed0b3993.mp3",
-   "text": "3 عبارات: at the start, when the ball travels, the outcome."
-  },
-  {
-   "id": "439e2670639a",
-   "role": "arabic",
-   "where": "U5-3-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-439e2670639a.mp3",
-   "text": "استخدم: at the start of the clip"
-  },
-  {
-   "id": "4bd9121afcc2",
-   "role": "arabic",
-   "where": "U5-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4bd9121afcc2.mp3",
-   "text": "تشرح مشكلة إدارية وتحلها بوضوح."
-  },
-  {
-   "id": "462d5882bbdf",
-   "role": "arabic",
-   "where": "U5-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-462d5882bbdf.mp3",
-   "text": "استخدم المجهول واللغة الدقيقة والأرقام."
-  },
-  {
-   "id": "6022dcca2c19",
-   "role": "arabic",
-   "where": "U5-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-6022dcca2c19.mp3",
-   "text": "مراجعة: criteria, scales, wording, report structure, neutral comparison, priorities, admin problem, appraisal, 300-word report."
-  },
-  {
-   "id": "80763334995a",
-   "role": "arabic",
-   "where": "U5-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-80763334995a.mp3",
-   "text": "الجاي: مقاييس الأداء."
-  },
-  {
-   "id": "6d339021ebfc",
-   "role": "arabic",
-   "where": "U5-3-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-6d339021ebfc.mp3",
-   "text": "3 كلمات: xG, PPDA, possession."
-  },
-  {
-   "id": "78e4da5a6868",
-   "role": "arabic",
-   "where": "U5-2-L06",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-78e4da5a6868.mp3",
-   "text": "الجمل: There is a delay with the player registration. This affects Saturday's match."
-  },
-  {
-   "id": "89fa10b05418",
-   "role": "arabic",
-   "where": "U5-2-L05",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-89fa10b05418.mp3",
-   "text": "الجمل: The first priority is positioning because it affects the whole block."
-  },
-  {
-   "id": "8739a610c8b5",
-   "role": "arabic",
-   "where": "U5-2-L09",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-8739a610c8b5.mp3",
-   "text": "اختبر نفسك: قيّم لاعب في 6 جمل بأرقام ودليل."
-  },
-  {
-   "id": "9dc0cdb7fe42",
-   "role": "arabic",
-   "where": "U5-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9dc0cdb7fe42.mp3",
-   "text": "تكتب تقرير لاعب 300 كلمة بأسلوب مهني."
-  },
-  {
-   "id": "80d350311faa",
-   "role": "arabic",
-   "where": "U5-2-L07",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-80d350311faa.mp3",
-   "text": "3 كلمات: appraisal, average, promote."
-  },
-  {
-   "id": "687c8cfdd7a5",
-   "role": "arabic",
-   "where": "U5-3-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-687c8cfdd7a5.mp3",
-   "text": "التقارير الاحترافية مختصرة ومباشرة."
-  },
-  {
-   "id": "9e8eae7b9f02",
-   "role": "arabic",
-   "where": "U5-2-L08",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9e8eae7b9f02.mp3",
-   "text": "التوزيع: ملخص 50 · المحاور 150 · الأدلة 50 · التوصيات 50."
-  },
-  {
-   "id": "6702f1b45359",
-   "role": "arabic",
-   "where": "U5-2-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-6702f1b45359.mp3",
-   "text": "3 كلمات: scale, consistently, occasionally."
-  },
-  {
-   "id": "9bbea307a1b5",
-   "role": "arabic",
-   "where": "U5-2-L10",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9bbea307a1b5.mp3",
-   "text": "دي مهمة شغل حقيقية."
-  },
-  {
-   "id": "a5add54c6e2f",
+   "id": "111d1ac60192",
    "role": "arabic",
    "where": "U5-3-L04",
    "checks": {
@@ -493,307 +25,775 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-a5add54c6e2f.mp3",
-   "text": "تربط الأرقام بقرار تدريبي واضح."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-111d1ac60192.mp3",
+   "text": "الخطوات: رقم · تفسير · قرار · قياس."
   },
   {
-   "id": "a0ef514587b5",
+   "id": "026498730dfa",
    "role": "arabic",
-   "where": "U5-3-L02",
+   "where": "U5-4-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-a0ef514587b5.mp3",
-   "text": "3 كلمات: phases, key metrics, action."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-026498730dfa.mp3",
+   "text": "الرسمية بتبني مصداقية."
   },
   {
-   "id": "baa5b12fc427",
+   "id": "376e3a2df69b",
    "role": "arabic",
-   "where": "U5-2-L10",
+   "where": "U5-3-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-baa5b12fc427.mp3",
-   "text": "المهمة: قيّم لاعب من فيديو · اكتب تقرير · اعرضه في دقيقتين."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-376e3a2df69b.mp3",
+   "text": "التعليق التلفزيوني سريع ومليان مصطلحات."
   },
   {
-   "id": "ba458c39b246",
+   "id": "071aa9d7e070",
    "role": "arabic",
-   "where": "U5-3-L03",
+   "where": "U5-4-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ba458c39b246.mp3",
-   "text": "الوصف الدقيق بيمنع الجدل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-071aa9d7e070.mp3",
+   "text": "عبارات: I am writing on behalf of… I would be grateful if… Yours faithfully."
   },
   {
-   "id": "9ebe5ea2ef2d",
+   "id": "172faffdeaa3",
    "role": "arabic",
-   "where": "U5-2-L05",
+   "where": "U5-4-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9ebe5ea2ef2d.mp3",
-   "text": "أولوية واحدة أفضل من عشرة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-172faffdeaa3.mp3",
+   "text": "الجمل: My documents are complete. The club registration was confirmed."
   },
   {
-   "id": "c32052162692",
+   "id": "1e05e35da6d9",
    "role": "arabic",
-   "where": "U5-2-L07",
+   "where": "U5-4-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c32052162692.mp3",
-   "text": "هتسمع: His technical score is high, but his tactical awareness is average. We need evidence before we promote him."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1e05e35da6d9.mp3",
+   "text": "الجمل: Clubs shall submit the list no later than seven days before the match."
   },
   {
-   "id": "b0ff58fa2585",
+   "id": "1c119ae807a5",
    "role": "arabic",
-   "where": "U5-2-L03",
+   "where": "U5-3-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b0ff58fa2585.mp3",
-   "text": "4 أجزاء: summary, assessment, evidence, recommendation."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1c119ae807a5.mp3",
+   "text": "دوّن: 3 حجج، 2 أرقام، 1 سؤال محلل."
   },
   {
-   "id": "be716310ea75",
+   "id": "0b1c5f1869da",
    "role": "arabic",
-   "where": "U5-3-L01",
+   "where": "U5-4-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-be716310ea75.mp3",
-   "text": "تستخدم مصطلحات الإحصاء: xG, PPDA, progressive passes."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-0b1c5f1869da.mp3",
+   "text": "الجمل: I have a safeguarding certificate. I never work alone with a child behind closed doors."
   },
   {
-   "id": "b2d8a63a7b93",
+   "id": "1df705fe47ad",
    "role": "arabic",
-   "where": "U5-2-L03",
+   "where": "U5-4-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b2d8a63a7b93.mp3",
-   "text": "كل حكم لازم يكون معاه دليل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1df705fe47ad.mp3",
+   "text": "تفهم حماية الأطفال وتتكلم عنها بجدية."
   },
   {
-   "id": "c0a677c81818",
+   "id": "1668f252eedf",
    "role": "arabic",
-   "where": "U5-2-L03",
+   "where": "U5-4-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c0a677c81818.mp3",
-   "text": "التقرير وثيقة مهنية بتتحفظ."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1668f252eedf.mp3",
+   "text": "الجمل: I hold a UEFA C license. The B license requires a portfolio."
   },
   {
-   "id": "ad1a8fccce26",
+   "id": "1cca460b67ef",
    "role": "arabic",
-   "where": "U5-3-L02",
+   "where": "U5-3-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ad1a8fccce26.mp3",
-   "text": "تقرأ تقرير أداء احترافي وتفهم بنيته."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-1cca460b67ef.mp3",
+   "text": "4 خطوات: number, interpretation, decision, measure."
   },
   {
-   "id": "c5aaddd7a614",
+   "id": "0300a44401a9",
    "role": "arabic",
-   "where": "U5-2-L02",
+   "where": "U5-4-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c5aaddd7a614.mp3",
-   "text": "اللغة العامة (good/bad) مش مفيدة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-0300a44401a9.mp3",
+   "text": "تكتب خطاب رسمي لاتحاد."
   },
   {
-   "id": "d36900e684cc",
+   "id": "6d96c3d582c1",
    "role": "arabic",
-   "where": "U5-3-L03",
+   "where": "U5-3-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d36900e684cc.mp3",
-   "text": "الترتيب: الموقف · القرار · النتيجة · البديل."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-6d96c3d582c1.mp3",
+   "text": "الرقم من غير قرار بيبقى معلومة ميتة."
   },
   {
-   "id": "e4a8b9568ca6",
+   "id": "6319094fc49e",
    "role": "arabic",
-   "where": "U5-2-L03",
+   "where": "U5-4-L05",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-e4a8b9568ca6.mp3",
-   "text": "الهيكل: البيانات · الملخص · المحاور الأربعة · الأدلة · التوصيات."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-6319094fc49e.mp3",
+   "text": "3 كلمات: shall, may not, no later than."
   },
   {
-   "id": "f45c10ca5b2a",
+   "id": "4ccfa7c9d050",
    "role": "arabic",
-   "where": "U5-2-L05",
+   "where": "U5-3-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-f45c10ca5b2a.mp3",
-   "text": "3 كلمات: priority, impact, realistic."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4ccfa7c9d050.mp3",
+   "text": "اختبر نفسك: اشرح 3 مقاييس وقرار في 6 جمل."
   },
   {
-   "id": "c6ade5d47028",
+   "id": "452af140d7a6",
    "role": "arabic",
-   "where": "U5-2-L06",
+   "where": "U5-3-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c6ade5d47028.mp3",
-   "text": "3 كلمات: delay, affects, urgent."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-452af140d7a6.mp3",
+   "text": "تشتري خدمة (تحليل، برنامج، اشتراك) وتتفاوض."
   },
   {
-   "id": "f21fc67a8e08",
+   "id": "478bc1ccdf42",
    "role": "arabic",
-   "where": "U5-2-L04",
+   "where": "U5-4-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-f21fc67a8e08.mp3",
-   "text": "تقارن لاعبين بلغة محايدة ومهنية."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-478bc1ccdf42.mp3",
+   "text": "المسار: UEFA C → UEFA B → UEFA A → UEFA Pro."
   },
   {
-   "id": "d4a17180c216",
+   "id": "482f06bedec4",
    "role": "arabic",
-   "where": "U5-2-L10",
+   "where": "U5-3-L07",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d4a17180c216.mp3",
-   "text": "3 خطوات: observe, note, justify."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-482f06bedec4.mp3",
+   "text": "تسمع تحليل مباراة تلفزيوني وتستخرج الحجج."
   },
   {
-   "id": "d3beb0ed5062",
+   "id": "65216ed27fdd",
    "role": "arabic",
-   "where": "U5-3-L02",
+   "where": "U5-3-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d3beb0ed5062.mp3",
-   "text": "التقرير: team summary"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-65216ed27fdd.mp3",
+   "text": "الجمل: We concede from set pieces, so we will add two defensive set-piece sessions."
   },
   {
-   "id": "d7860c4a2751",
+   "id": "5c02861dcc9f",
    "role": "arabic",
-   "where": "U5-3-L02",
+   "where": "U5-4-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d7860c4a2751.mp3",
-   "text": "اقرأ وحدد: 3 أرقام، 2 مشاكل، 1 توصية."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-5c02861dcc9f.mp3",
+   "text": "تتكلم عن تراخيص المدربين UEFA C/B/A/Pro."
   },
   {
-   "id": "f97c72108ff8",
+   "id": "749c5a741f9a",
    "role": "arabic",
-   "where": "U5-2-L04",
+   "where": "U5-4-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-f97c72108ff8.mp3",
-   "text": "الحياد بيحمي العلاقة ويبني المصداقية."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-749c5a741f9a.mp3",
+   "text": "الترخيص بيفتح فرص شغل."
   },
   {
-   "id": "c847f5d08b5e",
+   "id": "62f36614fe4b",
    "role": "arabic",
-   "where": "U5-2-L03",
+   "where": "U5-3-L06",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c847f5d08b5e.mp3",
-   "text": "تكتب تقرير لاعب بهيكل واضح."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-62f36614fe4b.mp3",
+   "text": "3 كلمات: quote, package, trial."
   },
   {
-   "id": "f401071b9ae9",
+   "id": "3e0b863b5bd3",
    "role": "arabic",
-   "where": "U5-2-L06",
+   "where": "U5-4-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-f401071b9ae9.mp3",
-   "text": "الوضوح الإداري بيوفر أيام."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-3e0b863b5bd3.mp3",
+   "text": "تجهز أوراقك: تأمين، وثائق، تسجيل."
   },
   {
-   "id": "ce94a2603e6f",
+   "id": "4291e26fdc69",
    "role": "arabic",
-   "where": "U5-2-L09",
+   "where": "U5-3-L09",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ce94a2603e6f.mp3",
-   "text": "راجع: criteria, evidence, priority."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4291e26fdc69.mp3",
+   "text": "الجاي: العرض التقديمي."
+  },
+  {
+   "id": "b328d3f477a9",
+   "role": "arabic",
+   "where": "U5-3-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b328d3f477a9.mp3",
+   "text": "استخدم أدوات الربط والمجهول والأرقام."
+  },
+  {
+   "id": "85c361f7272a",
+   "role": "arabic",
+   "where": "U5-3-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-85c361f7272a.mp3",
+   "text": "3 كلمات: analyst, turning point, changed the game."
+  },
+  {
+   "id": "7e9cece786ba",
+   "role": "arabic",
+   "where": "U5-4-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7e9cece786ba.mp3",
+   "text": "كلمات اللوائح: shall, must, may not, is required to, no later than."
+  },
+  {
+   "id": "98e9501bb99a",
+   "role": "arabic",
+   "where": "U5-3-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-98e9501bb99a.mp3",
+   "text": "عبارات: Let's look at the first clip. This shows… Therefore we will…"
+  },
+  {
+   "id": "78db0f3ec5a4",
+   "role": "arabic",
+   "where": "U5-4-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-78db0f3ec5a4.mp3",
+   "text": "دي مسؤولية قانونية وأخلاقية."
+  },
+  {
+   "id": "90eeb29cf791",
+   "role": "arabic",
+   "where": "U5-3-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-90eeb29cf791.mp3",
+   "text": "3 عبارات: as you can see, in summary, any questions."
+  },
+  {
+   "id": "a993d5be9dd5",
+   "role": "arabic",
+   "where": "U5-3-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-a993d5be9dd5.mp3",
+   "text": "العرض القوي بيربط الأرقام بالفيديو."
+  },
+  {
+   "id": "9424be27b4f4",
+   "role": "arabic",
+   "where": "U5-3-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9424be27b4f4.mp3",
+   "text": "تقدم تحليل مباراة في 5 دقايق."
+  },
+  {
+   "id": "87fc866357eb",
+   "role": "arabic",
+   "where": "U5-3-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-87fc866357eb.mp3",
+   "text": "الهيكل: مقدمة 1د · المشكلة 2د · الأدلة 3د · الحل 3د · الخلاصة والأسئلة 1د."
+  },
+  {
+   "id": "9e0f385cc3cb",
+   "role": "arabic",
+   "where": "U5-4-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9e0f385cc3cb.mp3",
+   "text": "حماية الأطفال والشباب. ممنوع العمل من غير شهادة فحص."
+  },
+  {
+   "id": "86e1a4d1dc35",
+   "role": "arabic",
+   "where": "U5-4-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-86e1a4d1dc35.mp3",
+   "text": "3 عبارات: on behalf of, I would be grateful, yours faithfully."
+  },
+  {
+   "id": "9aaa05999678",
+   "role": "arabic",
+   "where": "U5-3-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9aaa05999678.mp3",
+   "text": "تكتب تحليل مباراة 400 كلمة."
+  },
+  {
+   "id": "b80d7929c6d0",
+   "role": "arabic",
+   "where": "U5-4-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b80d7929c6d0.mp3",
+   "text": "3 كلمات: license, portfolio, assessment."
+  },
+  {
+   "id": "b594ede3ed9a",
+   "role": "arabic",
+   "where": "U5-4-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b594ede3ed9a.mp3",
+   "text": "اللائحة بتحمي النادي من العقوبات."
+  },
+  {
+   "id": "ce68393ea3fc",
+   "role": "arabic",
+   "where": "U5-3-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ce68393ea3fc.mp3",
+   "text": "الكلمات: quote, package, subscription, trial, terms."
+  },
+  {
+   "id": "bcf688b62a94",
+   "role": "arabic",
+   "where": "U5-3-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-bcf688b62a94.mp3",
+   "text": "مراجعة: metrics, reports, video description, decisions, presentation, buying a service, TV analysis, 400-word analysis."
+  },
+  {
+   "id": "dbb43c602935",
+   "role": "arabic",
+   "where": "U5-3-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-dbb43c602935.mp3",
+   "text": "تقدم عرض 10 دقايق عن تحليل أو خطة."
+  },
+  {
+   "id": "ce2e0cc1b600",
+   "role": "arabic",
+   "where": "U5-4-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ce2e0cc1b600.mp3",
+   "text": "البنية: عنوان رسمي · الغرض · التفاصيل · الطلب · التوقيع."
+  },
+  {
+   "id": "da3b4d203eb9",
+   "role": "arabic",
+   "where": "U5-3-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-da3b4d203eb9.mp3",
+   "text": "استخدم: as you can see"
+  },
+  {
+   "id": "c7cf14b7714e",
+   "role": "arabic",
+   "where": "U5-4-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c7cf14b7714e.mp3",
+   "text": "تتعامل مع أوراق تصريح العمل والإقامة."
+  },
+  {
+   "id": "b6e54ee74207",
+   "role": "arabic",
+   "where": "U5-3-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b6e54ee74207.mp3",
+   "text": "تراجع وحدة التحليل وتختبر نفسك."
+  },
+  {
+   "id": "b9814fb298f2",
+   "role": "arabic",
+   "where": "U5-3-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-b9814fb298f2.mp3",
+   "text": "الهيكل: النتيجة والسياق (1د) · الأرقام (1د) · 3 لقطات (2د) · القرارات (1د)."
+  },
+  {
+   "id": "d59ca69cd21b",
+   "role": "arabic",
+   "where": "U5-3-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d59ca69cd21b.mp3",
+   "text": "3 عبارات: summary, this shows, therefore."
+  },
+  {
+   "id": "c98193bce009",
+   "role": "arabic",
+   "where": "U5-4-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c98193bce009.mp3",
+   "text": "3 كلمات: safeguarding, certificate, supervision."
+  },
+  {
+   "id": "ee9377256752",
+   "role": "arabic",
+   "where": "U5-3-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ee9377256752.mp3",
+   "text": "الجمل: How much does it cost? What is included? Is there a trial?"
+  },
+  {
+   "id": "e35a3f071c8d",
+   "role": "arabic",
+   "where": "U5-3-L07",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-e35a3f071c8d.mp3",
+   "text": "هتسمع: They were compact for sixty minutes, but the second goal changed the game."
+  },
+  {
+   "id": "dbb78756e865",
+   "role": "arabic",
+   "where": "U5-3-L10",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-dbb78756e865.mp3",
+   "text": "العرض الطويل محتاج تنظيم صارم."
+  },
+  {
+   "id": "dd85992c4155",
+   "role": "arabic",
+   "where": "U5-3-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-dd85992c4155.mp3",
+   "text": "3 أجزاء: context, evidence, recommendations."
+  },
+  {
+   "id": "ff46be83b2ae",
+   "role": "arabic",
+   "where": "U5-4-L05",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ff46be83b2ae.mp3",
+   "text": "تقرأ لائحة وتستخرج الالتزامات والمواعيد."
+  },
+  {
+   "id": "e14d33b64b9d",
+   "role": "arabic",
+   "where": "U5-3-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-e14d33b64b9d.mp3",
+   "text": "400 كلمة = 6 فقرات قصيرة."
+  },
+  {
+   "id": "ee89fbc1e80b",
+   "role": "arabic",
+   "where": "U5-4-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ee89fbc1e80b.mp3",
+   "text": "الأوراق الناقصة بتوقف الشغل."
+  },
+  {
+   "id": "e4774f5ce3bd",
+   "role": "arabic",
+   "where": "U5-3-L08",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-e4774f5ce3bd.mp3",
+   "text": "التوزيع: السياق 60 · الحيازة والفقد 150 · الأرقام 80 · اللقطات 60 · القرارات 50."
+  },
+  {
+   "id": "decb5bdc3721",
+   "role": "arabic",
+   "where": "U5-4-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-decb5bdc3721.mp3",
+   "text": "الكلمات: valid, expiry, copy, original, confirm."
+  },
+  {
+   "id": "df1a799b0d43",
+   "role": "arabic",
+   "where": "U5-3-L06",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-df1a799b0d43.mp3",
+   "text": "التفاوض الواضح بيوفر فلوس."
+  },
+  {
+   "id": "f061776a3a04",
+   "role": "arabic",
+   "where": "U5-3-L09",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-f061776a3a04.mp3",
+   "text": "راجع: xG, PPDA, decision."
+  },
+  {
+   "id": "debb5db7237b",
+   "role": "arabic",
+   "where": "U5-4-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-debb5db7237b.mp3",
+   "text": "3 كلمات: valid, expiry, complete."
   }
  ]
 }
