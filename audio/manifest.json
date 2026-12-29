@@ -1,6 +1,6 @@
 {
  "version": "1",
- "generated_at": "2026-12-29T01:50:53.001Z",
+ "generated_at": "2026-12-29T02:00:23.996Z",
  "note": "المانيفست ده بيوصف كل نص في التطبيق وملف الصوت بتاعه. الأصوات معتمدة؛ التوليد بيشغله main بأمر tools speak عبر tools/speak-queue.sh.",
  "provider": {
   "name": "Gemini TTS",
@@ -92414,5 +92414,5 @@
    "where": "S4"
   }
  ],
- "generated": 10154
+ "generated": 10198
 }
