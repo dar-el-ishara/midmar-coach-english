@@ -219,6 +219,33 @@
         }).join("") + '</div><div class="tiny" style="margin-top:6px">دوس على المصطلح تفتح شرحه ونطقه.</div>');
     }
 
+    /* 3ج عيّنة «مصطلحات الوحدة» — ٣ دروس بس لحد ما يتعمّم */
+    var UNIT_TERMS = {
+      "U0-3-L05": { topic: "الملعب والأدوات", up: 1 },
+      "U1-4-L03": { topic: "مصطلحات كرة القدم العامة", up: 0 },
+      "U4-3-L02": { topic: "اللياقة والإعداد البدني", up: 0 }
+    };
+    var ut = UNIT_TERMS[id];
+    if (ut) {
+      var rank = { "Pre-A1": 0, "A1": 1, "A2": 2, "B1": 3, "B2": 4 };
+      var lvRank = { "U0": 0, "U1": 1, "U2": 1, "U3": 2, "U4": 3, "U5": 4 };
+      var lidRank = lvRank[(String(id).split("-")[0])] || 0;
+      var cap = lidRank + (ut.up || 0);
+      var shown = {};
+      (gTerms || []).forEach(function (g) { shown[g.id] = 1; });
+      var uTerms = (window.GLOSSARY || []).filter(function (g) {
+        return g.section === "football" && !g.first_lesson && g.topic === ut.topic &&
+          rank[g.level] <= cap && !shown[g.id];
+      }).slice(0, 8);
+      if (uTerms.length) {
+        h += sec("مصطلحات الوحدة — " + ut.topic + " (" + uTerms.length + ")", 3,
+          '<div class="tiny" style="margin-bottom:6px">كلمات إضافية من نفس الموضوع مش موجودة في الدرس نفسه — للتوسيع مش للحفظ.</div>' +
+          '<div class="chipline">' + uTerms.map(function (g) {
+            return '<a class="chip" href="#/term/' + esc(g.id) + '">' + escT(g.en) + '</a>';
+          }).join("") + '</div>');
+      }
+    }
+
     /* 4 النطق */
     var sHtml = "";
     if ((les.sounds || []).length) {
