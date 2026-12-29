@@ -241,7 +241,9 @@
       "U5-4": ["مصطلحات كرة القدم العامة"],
       "U5-5": ["حراسة المرمى"]
     };
+    window.__utv = "1630";
     var unitId = String(id).split("-").slice(0, 2).join("-");
+    window.__utd = unitId + "|" + (UNIT_TOPIC[unitId] ? "y" : "n");
     var uTopics = UNIT_TOPIC[unitId];
     if (uTopics && uTopics.length) {
       var rank = { "Pre-A1": 0, "A1": 1, "A2": 2, "B1": 3, "B2": 4 };
