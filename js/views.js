@@ -219,26 +219,58 @@
         }).join("") + '</div><div class="tiny" style="margin-top:6px">دوس على المصطلح تفتح شرحه ونطقه.</div>');
     }
 
-    /* 3ج عيّنة «مصطلحات الوحدة» — ٣ دروس بس لحد ما يتعمّم */
-    var UNIT_TERMS = {
-      "U0-3-L05": { topic: "الملعب والأدوات", up: 1 },
-      "U1-4-L03": { topic: "مصطلحات كرة القدم العامة", up: 0 },
-      "U4-3-L02": { topic: "اللياقة والإعداد البدني", up: 0 }
+    /* 3ج «مصطلحات الوحدة» — موضوع الوحدة + مستوى الدرس، بحد ٨ وبدون تكرار مع بلوك الدرس */
+    var UNIT_TOPIC = {
+      "U0-3": ["الملعب والأدوات"],
+      "U1-2": ["الأوامر والتعليمات التدريبية"],
+      "U1-4": ["مصطلحات كرة القدم العامة"],
+      "U2-2": ["الملعب والأدوات"],
+      "U2-3": ["المهارات الفنية", "التحركات بدون كرة"],
+      "U2-4": ["تشريح الجسم والحركة"],
+      "U3-2": ["مراكز اللاعبين والأدوار", "مراحل اللعب"],
+      "U3-3": ["تصميم الوحدة التدريبية"],
+      "U3-4": ["تحليل المباريات والأداء", "إدارة المباريات والتحكيم"],
+      "U3-5": ["تدريب الأطفال والناشئين"],
+      "U4-2": ["التكتيك والخطط", "مراحل اللعب"],
+      "U4-3": ["اللياقة والإعداد البدني"],
+      "U4-4": ["الإصابات والوقاية والتأهيل"],
+      "U4-5": ["التواصل المهني للمدرب"],
+      "U5-1": ["الجمل والتعبيرات الجاهزة", "أفعال وصفات المدرب"],
+      "U5-2": ["تحليل المباريات والأداء"],
+      "U5-3": ["تحليل المباريات والأداء"],
+      "U5-4": ["مصطلحات كرة القدم العامة"],
+      "U5-5": ["حراسة المرمى"]
     };
-    var ut = UNIT_TERMS[id];
-    if (ut) {
+    var unitId = String(id).split("-").slice(0, 2).join("-");
+    var uTopics = UNIT_TOPIC[unitId];
+    if (uTopics && uTopics.length) {
       var rank = { "Pre-A1": 0, "A1": 1, "A2": 2, "B1": 3, "B2": 4 };
       var lvRank = { "U0": 0, "U1": 1, "U2": 1, "U3": 2, "U4": 3, "U5": 4 };
-      var lidRank = lvRank[(String(id).split("-")[0])] || 0;
-      var cap = lidRank + (ut.up || 0);
+      var lidRank = lvRank[String(id).split("-")[0]] || 0;
       var shown = {};
       (gTerms || []).forEach(function (g) { shown[g.id] = 1; });
-      var uTerms = (window.GLOSSARY || []).filter(function (g) {
-        return g.section === "football" && !g.first_lesson && g.topic === ut.topic &&
-          rank[g.level] <= cap && !shown[g.id];
-      }).slice(0, 8);
+      var pool = (window.GLOSSARY || []).filter(function (g) {
+        return g.section === "football" && !g.first_lesson && g.topic === uTopic &&
+          rank[g.level] <= lidRank && !shown[g.id];
+      });
+      if (!pool.length && lidRank === 0) {
+        pool = (window.GLOSSARY || []).filter(function (g) {
+          return g.section === "football" && !g.first_lesson && g.topic === uTopic &&
+            rank[g.level] <= 1 && !shown[g.id];
+        });
+      }
+      var unitLessons = (function () {
+        var meta = (window.CURRICULUM && window.CURRICULUM.units) || [];
+        for (var i = 0; i < meta.length; i++) { if (meta[i].id === unitId) return meta[i].lessons || []; }
+        return [];
+      })();
+      var idxInUnit = Math.max(0, unitLessons.indexOf(id));
+      var uTopic = uTopics[idxInUnit % uTopics.length];
+      var startAt = (idxInUnit * 8) % Math.max(pool.length, 1);
+      var uTerms = pool.slice(startAt, startAt + 8);
+      if (uTerms.length < 8 && pool.length > 8) uTerms = uTerms.concat(pool.slice(0, 8 - uTerms.length));
       if (uTerms.length) {
-        h += sec("مصطلحات الوحدة — " + ut.topic + " (" + uTerms.length + ")", 3,
+        h += sec("مصطلحات الوحدة — " + uTopic + " (" + uTerms.length + ")", 3,
           '<div class="tiny" style="margin-bottom:6px">كلمات إضافية من نفس الموضوع مش موجودة في الدرس نفسه — للتوسيع مش للحفظ.</div>' +
           '<div style="display:flex;flex-wrap:wrap;gap:6px">' + uTerms.map(function (g) {
             return '<a class="chip" href="#/term/' + esc(g.id) + '">' + escT(g.en) + '</a>';
