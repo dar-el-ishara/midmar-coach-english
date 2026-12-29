@@ -210,6 +210,15 @@
     }).join("");
     h += sec("الكلمات الجديدة (" + (les.words || []).length + ")", 3, wHtml || '<div class="tiny">الدرس ده مفيش فيه كلمات جديدة، تركيزه على الصوت والقاعدة.</div>');
 
+    /* 3ب مصطلحات المعجم اللي أول ظهورها في الدرس ده */
+    var gTerms = (window.GLOSSARY || []).filter(function (g) { return g.first_lesson === id; });
+    if (gTerms.length) {
+      h += sec("مصطلحات المعجم في الدرس (" + gTerms.length + ")", 3,
+        '<div class="chipline">' + gTerms.map(function (g) {
+          return '<a class="chip" href="#/term/' + esc(g.id) + '">' + escT(g.en) + '</a>';
+        }).join("") + '</div><div class="tiny" style="margin-top:6px">دوس على المصطلح تفتح شرحه ونطقه.</div>');
+    }
+
     /* 4 النطق */
     var sHtml = "";
     if ((les.sounds || []).length) {
