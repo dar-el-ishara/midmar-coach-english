@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T01:29:58.680Z",
- "scope": "batch:mce-map-179.tsv",
+ "generatedAt": "2026-12-29T01:40:26.178Z",
+ "scope": "batch:mce-map-180.tsv",
  "silentThresholdDb": -45,
  "counts": {
   "checked": 60,
@@ -16,8 +16,8 @@
  "failSample": [],
  "results": [
   {
-   "id": "29ecb0e21ffa",
-   "role": "coach",
+   "id": "7bc1799df0d1",
+   "role": "arabic",
    "where": "U4-7-L01",
    "checks": {
     "url": true,
@@ -25,12 +25,142 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-29ecb0e21ffa.mp3",
-   "text": "If we had closed the far side, we would not have conceded. In hindsight, the turning point was the substitution."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7bc1799df0d1.mp3",
+   "text": "3 أجزاء: if + had, would have, النتيجة."
   },
   {
-   "id": "1342185f7ea3",
+   "id": "02304092725a",
    "role": "coach",
+   "where": "U5-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-02304092725a.mp3",
+   "text": "What we lacked was a forward pass after recovery, because eleven of eighteen first passes went backwards. It was the far-side switch that changed the game, not the midfield. The reason we lost was the two seconds of delay on the far side. All we needed was one more pass in the final third. It is in midfield that we lose the second ball. What matters now is the next match."
+  },
+  {
+   "id": "73d5209d3a4b",
+   "role": "arabic",
+   "where": "U4-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-73d5209d3a4b.mp3",
+   "text": "المعنى: مباراة خلصت وخلاص، فالجملة بتقول اللي كان يحصل لو القرار كان مختلف. مفيش تغيير للمستقبل هنا."
+  },
+  {
+   "id": "49488bb34b23",
+   "role": "arabic",
+   "where": "U4-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-49488bb34b23.mp3",
+   "text": "الشكل: If + had + past participle, would have + past participle. يعني: لو + كان + التصريف التالت، كان + هيبقى + التصريف التالت. المثال: If we had closed the far post, we would not have conceded."
+  },
+  {
+   "id": "1061bd20c56d",
+   "role": "coach",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1061bd20c56d.mp3",
+   "text": "Not once did we press together. Never have I seen a line so high. Hardly had we scored when they equalised."
+  },
+  {
+   "id": "ed533e62ef23",
+   "role": "arabic",
+   "where": "U4-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ed533e62ef23.mp3",
+   "text": "في التقرير: جملة شرطية واحدة بأرقام أقوى من خمس جمل وصف، لأنها تربط القرار بالنتيجة."
+  },
+  {
+   "id": "0c8cdda56dcb",
+   "role": "coach",
+   "where": "U5-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-0c8cdda56dcb.mp3",
+   "text": "What matters is the next match."
+  },
+  {
+   "id": "040834f6c54f",
+   "role": "arabic",
+   "where": "U4-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-040834f6c54f.mp3",
+   "text": "تستخدم الشرطية التالتة تشرح قرار غلط في مباراة خلصت."
+  },
+  {
+   "id": "0270030d6f84",
+   "role": "coach",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-0270030d6f84.mp3",
+   "text": "Never have I seen a session like that."
+  },
+  {
+   "id": "d3b2b0c067b8",
+   "role": "arabic",
+   "where": "U4-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d3b2b0c067b8.mp3",
+   "text": "الغلط الشائع: «If we would have pressed» غلط. الجزء اللي بعد if بياخد had بس، وwould have بتيجي في الجزء التاني."
+  },
+  {
+   "id": "937fc38df047",
+   "role": "arabic",
+   "where": "U4-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-937fc38df047.mp3",
+   "text": "الفرق عن الشرطية التانية: التانية خيال في الحاضر (If we pressed higher, we would win more balls)، والتالتة ماضي مستحيل يتغير."
+  },
+  {
+   "id": "2365f20f2d03",
+   "role": "arabic",
    "where": "U4-7-L02",
    "checks": {
     "url": true,
@@ -38,762 +168,632 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1342185f7ea3.mp3",
-   "text": "A penalty was awarded in the seventy-eighth minute."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-2365f20f2d03.mp3",
+   "text": "تكتب تقرير مباراة بالمبني للمجهول بدل ما تكرر «هم عملوا»."
   },
   {
-   "id": "1c4a24a8c6af",
+   "id": "3ca6e8532021",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1c4a24a8c6af.mp3",
-   "text": "He warned us that they would switch play early."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-3ca6e8532021.mp3",
+   "text": "It was the travel that tired us."
   },
   {
-   "id": "1f84588ed02f",
+   "id": "1a95a769fcad",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1f84588ed02f.mp3",
-   "text": "The turning point was the substitution."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1a95a769fcad.mp3",
+   "text": "All we needed was one more pass."
   },
   {
-   "id": "25835d742845",
+   "id": "23bcddc4e633",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-25835d742845.mp3",
-   "text": "We were beaten by two set pieces."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-23bcddc4e633.mp3",
+   "text": "Rarely do we lose the second ball."
   },
   {
-   "id": "26eeb55707db",
+   "id": "11ac4a90fc6c",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-26eeb55707db.mp3",
-   "text": "If he had held the line, the runner would have been offside."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-11ac4a90fc6c.mp3",
+   "text": "It is in midfield that we lose the second ball."
   },
   {
-   "id": "3150243724d2",
+   "id": "2734e9067a84",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-3150243724d2.mp3",
-   "text": "In hindsight, I should have checked the time."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-2734e9067a84.mp3",
+   "text": "The reason we lost was the far side, not the midfield."
   },
   {
-   "id": "41819270e284",
+   "id": "289b8285caba",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-41819270e284.mp3",
-   "text": "The area had been warned about the switch before the goal."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-289b8285caba.mp3",
+   "text": "Although we pressed well, we lost the second ball. Despite the result, the performance was better. While we had more possession, they had more shots."
   },
   {
-   "id": "0ca649f588d5",
+   "id": "22c6742c7a38",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-0ca649f588d5.mp3",
-   "text": "We would have scored from that cross."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-22c6742c7a38.mp3",
+   "text": "Despite the rain, we trained."
   },
   {
-   "id": "2147ca102d47",
+   "id": "191f8840cf88",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-2147ca102d47.mp3",
-   "text": "The first goal was scored from a cut-back."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-191f8840cf88.mp3",
+   "text": "Not once did we press together in the second half. Never have I seen a defensive line so high against a team that switches play. Hardly had we scored when they equalised from the far side. No sooner had we changed shape than they scored again. Rarely do we lose the second ball at home, so this was unusual. Little did we know the runner was already behind the line."
   },
   {
-   "id": "01d037ac86e3",
+   "id": "48a88cdf18e6",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-01d037ac86e3.mp3",
-   "text": "If we had pressed higher, we would have won the ball."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-48a88cdf18e6.mp3",
+   "text": "Despite the rain, the session went ahead."
   },
   {
-   "id": "3d15eb22d621",
+   "id": "2d399170993e",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-3d15eb22d621.mp3",
-   "text": "He warned us about the switch."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-2d399170993e.mp3",
+   "text": "In spite of the result, the performance was good."
   },
   {
-   "id": "4bb5c994a640",
+   "id": "48a5b63c2f26",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-4bb5c994a640.mp3",
-   "text": "We would not have conceded from the switch."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-48a5b63c2f26.mp3",
+   "text": "We pressed high, whereas they sat deep."
   },
   {
-   "id": "52949720bb01",
+   "id": "410e4bb93d33",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-52949720bb01.mp3",
-   "text": "The first goal was scored from a cut-back. A penalty was awarded in the seventy-eighth minute. Two players were substituted at half-time."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-410e4bb93d33.mp3",
+   "text": "It was the press that changed the game."
   },
   {
-   "id": "461ca3f26aec",
+   "id": "9f12384e1896",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-461ca3f26aec.mp3",
-   "text": "We would have scored if the cross had been earlier."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9f12384e1896.mp3",
+   "text": "Never have I seen this."
   },
   {
-   "id": "69658b6b01c3",
+   "id": "57299c669553",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-69658b6b01c3.mp3",
-   "text": "In hindsight, the line was too high."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-57299c669553.mp3",
+   "text": "While we had more possession, they had more shots."
   },
   {
-   "id": "58a7fed81ad1",
+   "id": "96f595162fc6",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-58a7fed81ad1.mp3",
-   "text": "They were beaten in the last ten minutes."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-96f595162fc6.mp3",
+   "text": "It was the second half that decided it."
   },
   {
-   "id": "77b770f62dba",
+   "id": "bc0390b8704f",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-77b770f62dba.mp3",
-   "text": "He asked if we were ready for the second half."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-bc0390b8704f.mp3",
+   "text": "No sooner had we scored than they equalised."
   },
   {
-   "id": "7a1786a8496e",
+   "id": "5f122dab8721",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-7a1786a8496e.mp3",
-   "text": "If the pass had been earlier, we would have scored."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-5f122dab8721.mp3",
+   "text": "Little did we know the line was broken."
   },
   {
-   "id": "77635604cd1f",
+   "id": "8609e3279f21",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-77635604cd1f.mp3",
-   "text": "He said that the line was too high."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-8609e3279f21.mp3",
+   "text": "It was the press that changed the game in the first half."
   },
   {
-   "id": "6bc2ca110b9a",
+   "id": "6d29f86d56a2",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-6bc2ca110b9a.mp3",
-   "text": "He told us to hold the line."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-6d29f86d56a2.mp3",
+   "text": "Hardly had we scored when they equalised."
   },
   {
-   "id": "8620d7baf29f",
+   "id": "7c479f371fb9",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-8620d7baf29f.mp3",
-   "text": "The goal was ruled out for offside."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-7c479f371fb9.mp3",
+   "text": "The reason we lost was the far side."
   },
   {
-   "id": "4d8c18384396",
+   "id": "861559802574",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-4d8c18384396.mp3",
-   "text": "If we had pressed, we would have scored."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-861559802574.mp3",
+   "text": "Despite the pressure, we lost the ball."
   },
   {
-   "id": "75e1277fef4e",
+   "id": "9ed3f9d0cc70",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-75e1277fef4e.mp3",
-   "text": "He explained that the press started late."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9ed3f9d0cc70.mp3",
+   "text": "Although we pressed well in the first half, we lost the second ball nine times. Even though we scored early, we sat too deep after the break. Despite the pressure, our first pass went backwards eleven times. In spite of the result, the performance was better than last week. We pressed high, whereas they sat deep and waited for the switch. While we had more possession, they had more shots on target."
   },
   {
-   "id": "95f91850ff2d",
+   "id": "7d88235f3a24",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-95f91850ff2d.mp3",
-   "text": "She asked if I was free."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-7d88235f3a24.mp3",
+   "text": "Never have I seen a line so high."
   },
   {
-   "id": "9613de0df07d",
+   "id": "9436b9cf9e6c",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9613de0df07d.mp3",
-   "text": "He told us to hold the line and stay compact."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9436b9cf9e6c.mp3",
+   "text": "What we need is rest."
   },
   {
-   "id": "b84f1725a17d",
+   "id": "d86cc1d47510",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-b84f1725a17d.mp3",
-   "text": "He told me to wait."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-d86cc1d47510.mp3",
+   "text": "Although we pressed well, we lost the second ball."
   },
   {
-   "id": "89842869b408",
+   "id": "dc1d564ad446",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-89842869b408.mp3",
-   "text": "He denied that the plan had changed."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-dc1d564ad446.mp3",
+   "text": "Although we lost, we improved."
   },
   {
-   "id": "a28d51f14bbb",
+   "id": "ec2fe705c55a",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-a28d51f14bbb.mp3",
-   "text": "The goal was scored early."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-ec2fe705c55a.mp3",
+   "text": "Rarely do I finish before six."
   },
   {
-   "id": "adad91969747",
+   "id": "e32c566f035a",
    "role": "coach",
-   "where": "U4-6-L07",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-adad91969747.mp3",
-   "text": "Training plan for the next two weeks — under-14 group. The objective is to improve the first touch under pressure, because we lost the ball 24 times in the last two matches in the middle third. We will train three times a week, ninety minutes each. Every session starts with a ten-minute rondo in a twelve-by-twelve area with two touches maximum, then a positional game with a rule that the first touch must take the ball away from the pressing player. On Friday we will play an eleven-versus-eleven practice match and count the turnovers in the middle third. The measure of success is simple: turnovers in the middle third below fifteen per match, and first touches that keep the ball within one meter above 70 percent. The main risk is that the players focus on the rule and stop playing forward, so the coach will reward forward passes in every drill. I will review the numbers after the second week and change the area size if the success rate stays below 50 percent."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e32c566f035a.mp3",
+   "text": "Even though we scored early, we sat deep."
   },
   {
-   "id": "a5a1113a0d47",
+   "id": "e0416f8bfb86",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-a5a1113a0d47.mp3",
-   "text": "The first goal was scored from a cut-back after a far-side switch. The second was ruled out for offside. A penalty was awarded in the seventy-eighth minute and was converted by our captain. Two players were substituted at half-time. The team had been warned about the switch twice before the goal, so the mistake was repeated."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e0416f8bfb86.mp3",
+   "text": "We pressed high in the first half, whereas they sat deep."
   },
   {
-   "id": "aa7a50fae642",
+   "id": "e3b133ee89af",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-aa7a50fae642.mp3",
-   "text": "He was substituted at half-time."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e3b133ee89af.mp3",
+   "text": "What I need is more time."
   },
   {
-   "id": "bea0da6974a8",
+   "id": "f59c0f2ced02",
    "role": "coach",
-   "where": "U4-7-L03",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-bea0da6974a8.mp3",
-   "text": "He asked if we were ready."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-f59c0f2ced02.mp3",
+   "text": "What we lacked was a forward pass."
   },
   {
-   "id": "9b87fecd7327",
+   "id": "d8b0ab33f344",
    "role": "coach",
-   "where": "U4-1-L07",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9b87fecd7327.mp3",
-   "text": "Weekly report — under-12 group, week 12. We had three sessions this week: Monday, Tuesday and Thursday, sixty minutes each. Attendance was good: eighteen of twenty players trained on Monday, sixteen on Tuesday and seventeen on Thursday. The focus was passing under pressure. In the Monday session we used a four-versus-two rondo in a ten-by-ten area; by Thursday the players kept the ball for six passes before losing it, up from three passes on Monday. The main problem is the first touch when the ball arrives fast: seven of the ten turnovers in Thursday's practice came from a heavy first touch. Next week we will start every session with a five-minute first-touch wall drill, and I will film the Thursday practice so the players can see their own touches. I will also speak to the two players who missed Thursday, because both of them are starters for the Friday match."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-d8b0ab33f344.mp3",
+   "text": "Rarely do we train on Sunday."
   },
   {
-   "id": "a8fb3b73996c",
+   "id": "f3e6888806f7",
    "role": "coach",
-   "where": "U4-7-L02",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-a8fb3b73996c.mp3",
-   "text": "The meeting was moved to Thursday."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-f3e6888806f7.mp3",
+   "text": "What we lacked was a forward pass after recovery. It was the far-side switch that changed the game. What matters now is the next match."
   },
   {
-   "id": "9ea5211d5ac0",
+   "id": "df03a4a8267c",
    "role": "coach",
-   "where": "U4-7-L01",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9ea5211d5ac0.mp3",
-   "text": "If I had left earlier, I would have caught the train."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-df03a4a8267c.mp3",
+   "text": "Although I was tired, I finished the report."
   },
   {
-   "id": "014682c855ff",
+   "id": "121b4af87339",
    "role": "pron",
-   "where": "U4-7-L03",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-014682c855ff.mp3",
-   "text": "he told us to"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-121b4af87339.mp3",
+   "text": "what matters is"
   },
   {
-   "id": "02fd693f1126",
+   "id": "20df4d2a68b8",
    "role": "pron",
-   "where": "U4-7-L01",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-02fd693f1126.mp3",
-   "text": "we would have scored"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-20df4d2a68b8.mp3",
+   "text": "the reason we lost was"
   },
   {
-   "id": "035d801202ce",
+   "id": "c89014d62288",
    "role": "pron",
-   "where": "U4-7-L01",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-035d801202ce.mp3",
-   "text": "in hindsight"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-c89014d62288.mp3",
+   "text": "No sooner had we scored than"
   },
   {
-   "id": "0838dfb65986",
+   "id": "44cf21fb865b",
    "role": "pron",
-   "where": "U4-7-L01",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-0838dfb65986.mp3",
-   "text": "we would not have conceded"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-44cf21fb865b.mp3",
+   "text": "it is in midfield that"
   },
   {
-   "id": "e947e888cfba",
-   "role": "coach",
-   "where": "U4-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e947e888cfba.mp3",
-   "text": "The report was sent this morning."
-  },
-  {
-   "id": "fa0634eed39a",
-   "role": "coach",
-   "where": "U4-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-fa0634eed39a.mp3",
-   "text": "He said that the far side was arriving late."
-  },
-  {
-   "id": "f8ceb4ea1d74",
-   "role": "coach",
-   "where": "U4-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-f8ceb4ea1d74.mp3",
-   "text": "The bench had been warned twice."
-  },
-  {
-   "id": "e88b5979a146",
-   "role": "coach",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e88b5979a146.mp3",
-   "text": "If we had pressed together after the break, we would have kept the ball higher. If the left-back had arrived two seconds earlier, they would not have crossed from the far side. If we had scored the penalty, the game would have been different. In hindsight, the turning point was the substitution in the fifty-fifth minute, when we lost the player in front of the back four."
-  },
-  {
-   "id": "ed74b59d84d0",
-   "role": "coach",
-   "where": "U4-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-ed74b59d84d0.mp3",
-   "text": "The second goal was ruled out for offside."
-  },
-  {
-   "id": "0a1bfce95130",
+   "id": "33e9720cfb29",
    "role": "pron",
-   "where": "U4-7-L02",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-0a1bfce95130.mp3",
-   "text": "was substituted"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-33e9720cfb29.mp3",
+   "text": "even though"
   },
   {
-   "id": "fb75983aba2f",
-   "role": "coach",
-   "where": "U4-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-fb75983aba2f.mp3",
-   "text": "A penalty was awarded after the foul."
-  },
-  {
-   "id": "1bbcbacd14fd",
+   "id": "7b5ad079a46f",
    "role": "pron",
-   "where": "U4-7-L02",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-1bbcbacd14fd.mp3",
-   "text": "was awarded"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-7b5ad079a46f.mp3",
+   "text": "Little did we know"
   },
   {
-   "id": "90734301b491",
+   "id": "959d5cd4baf0",
    "role": "pron",
-   "where": "U4-7-L02",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-90734301b491.mp3",
-   "text": "was scored"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-959d5cd4baf0.mp3",
+   "text": "in spite of"
   },
   {
-   "id": "7a18946f1e07",
+   "id": "c2906d7eb089",
    "role": "pron",
-   "where": "U4-7-L01",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-7a18946f1e07.mp3",
-   "text": "the turning point"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-c2906d7eb089.mp3",
+   "text": "all we needed was"
   },
   {
-   "id": "253d564661db",
+   "id": "d3dbe5fbe623",
    "role": "pron",
-   "where": "U4-7-L02",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-253d564661db.mp3",
-   "text": "was ruled out"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-d3dbe5fbe623.mp3",
+   "text": "despite"
   },
   {
-   "id": "5568a4e97c0d",
+   "id": "6602fe7618ed",
    "role": "pron",
-   "where": "U4-7-L03",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-5568a4e97c0d.mp3",
-   "text": "he explained that"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-6602fe7618ed.mp3",
+   "text": "it was the press that"
   },
   {
-   "id": "6c16013597c2",
+   "id": "9e438c8739bc",
    "role": "pron",
-   "where": "U4-7-L02",
+   "where": "U5-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-6c16013597c2.mp3",
-   "text": "were beaten"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-9e438c8739bc.mp3",
+   "text": "what we lacked was"
   },
   {
-   "id": "7f53ef5c6b30",
+   "id": "57e359182885",
    "role": "pron",
-   "where": "U4-7-L03",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-7f53ef5c6b30.mp3",
-   "text": "he warned us"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-57e359182885.mp3",
+   "text": "Rarely do we"
   },
   {
-   "id": "74ceff38a5fa",
+   "id": "5de8337bb1ec",
    "role": "pron",
-   "where": "U4-7-L01",
+   "where": "U5-7-L02",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-74ceff38a5fa.mp3",
-   "text": "if we had pressed"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-5de8337bb1ec.mp3",
+   "text": "Hardly had we scored when"
   },
   {
-   "id": "f20599cbc094",
+   "id": "f615e59b1be6",
    "role": "pron",
-   "where": "U4-7-L02",
+   "where": "U5-7-L04",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-f20599cbc094.mp3",
-   "text": "had been warned"
-  },
-  {
-   "id": "3a1356cb432c",
-   "role": "pron",
-   "where": "U4-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-3a1356cb432c.mp3",
-   "text": "he denied"
-  },
-  {
-   "id": "591352030c09",
-   "role": "pron",
-   "where": "U4-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-591352030c09.mp3",
-   "text": "he asked if"
-  },
-  {
-   "id": "ed3e336f4537",
-   "role": "pron",
-   "where": "U4-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-ed3e336f4537.mp3",
-   "text": "he said that"
-  },
-  {
-   "id": "2f46732e5eba",
-   "role": "pron",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-2f46732e5eba.mp3",
-   "text": "if he had held the line"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-f615e59b1be6.mp3",
+   "text": "while"
   }
  ]
 }
