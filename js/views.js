@@ -240,7 +240,7 @@
       if (uTerms.length) {
         h += sec("مصطلحات الوحدة — " + ut.topic + " (" + uTerms.length + ")", 3,
           '<div class="tiny" style="margin-bottom:6px">كلمات إضافية من نفس الموضوع مش موجودة في الدرس نفسه — للتوسيع مش للحفظ.</div>' +
-          '<div class="chipline">' + uTerms.map(function (g) {
+          '<div style="display:flex;flex-wrap:wrap;gap:6px">' + uTerms.map(function (g) {
             return '<a class="chip" href="#/term/' + esc(g.id) + '">' + escT(g.en) + '</a>';
           }).join("") + '</div>');
       }
