@@ -241,9 +241,7 @@
       "U5-4": ["مصطلحات كرة القدم العامة"],
       "U5-5": ["حراسة المرمى"]
     };
-    window.__utv = "1630";
     var unitId = String(id).split("-").slice(0, 2).join("-");
-    window.__utd = unitId + "|" + (UNIT_TOPIC[unitId] ? "y" : "n");
     var uTopics = UNIT_TOPIC[unitId];
     if (uTopics && uTopics.length) {
       var rank = { "Pre-A1": 0, "A1": 1, "A2": 2, "B1": 3, "B2": 4 };
@@ -251,6 +249,13 @@
       var lidRank = lvRank[String(id).split("-")[0]] || 0;
       var shown = {};
       (gTerms || []).forEach(function (g) { shown[g.id] = 1; });
+      var unitLessons = (function () {
+        var meta = (window.CURRICULUM && window.CURRICULUM.units) || [];
+        for (var i = 0; i < meta.length; i++) { if (meta[i].id === unitId) return meta[i].lessons || []; }
+        return [];
+      })();
+      var idxInUnit = Math.max(0, unitLessons.indexOf(id));
+      var uTopic = uTopics[idxInUnit % uTopics.length];
       var pool = (window.GLOSSARY || []).filter(function (g) {
         return g.section === "football" && !g.first_lesson && g.topic === uTopic &&
           rank[g.level] <= lidRank && !shown[g.id];
@@ -261,13 +266,6 @@
             rank[g.level] <= 1 && !shown[g.id];
         });
       }
-      var unitLessons = (function () {
-        var meta = (window.CURRICULUM && window.CURRICULUM.units) || [];
-        for (var i = 0; i < meta.length; i++) { if (meta[i].id === unitId) return meta[i].lessons || []; }
-        return [];
-      })();
-      var idxInUnit = Math.max(0, unitLessons.indexOf(id));
-      var uTopic = uTopics[idxInUnit % uTopics.length];
       var startAt = (idxInUnit * 8) % Math.max(pool.length, 1);
       var uTerms = pool.slice(startAt, startAt + 8);
       if (uTerms.length < 8 && pool.length > 8) uTerms = uTerms.concat(pool.slice(0, 8 - uTerms.length));
