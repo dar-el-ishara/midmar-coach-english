@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T01:40:26.178Z",
- "scope": "batch:mce-map-180.tsv",
+ "generatedAt": "2026-12-29T01:50:54.885Z",
+ "scope": "batch:mce-map-181.tsv",
  "silentThresholdDb": -45,
  "counts": {
   "checked": 60,
@@ -16,150 +16,33 @@
  "failSample": [],
  "results": [
   {
-   "id": "7bc1799df0d1",
+   "id": "454afcbdeddc",
    "role": "arabic",
-   "where": "U4-7-L01",
+   "where": "U4-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7bc1799df0d1.mp3",
-   "text": "3 أجزاء: if + had, would have, النتيجة."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-454afcbdeddc.mp3",
+   "text": "الزمن بيرجع خطوة: is → was، will → would، can → could، have → had. المثال: He said the line was too high."
   },
   {
-   "id": "02304092725a",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-02304092725a.mp3",
-   "text": "What we lacked was a forward pass after recovery, because eleven of eighteen first passes went backwards. It was the far-side switch that changed the game, not the midfield. The reason we lost was the two seconds of delay on the far side. All we needed was one more pass in the final third. It is in midfield that we lose the second ball. What matters now is the next match."
-  },
-  {
-   "id": "73d5209d3a4b",
+   "id": "562f3d386839",
    "role": "arabic",
-   "where": "U4-7-L01",
+   "where": "U5-7-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-73d5209d3a4b.mp3",
-   "text": "المعنى: مباراة خلصت وخلاص، فالجملة بتقول اللي كان يحصل لو القرار كان مختلف. مفيش تغيير للمستقبل هنا."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-562f3d386839.mp3",
+   "text": "عملناه وماكانش له لازمة. وده مختلف عن didn't need to اللي معناها مكانش محتاج أصلًا."
   },
   {
-   "id": "49488bb34b23",
-   "role": "arabic",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-49488bb34b23.mp3",
-   "text": "الشكل: If + had + past participle, would have + past participle. يعني: لو + كان + التصريف التالت، كان + هيبقى + التصريف التالت. المثال: If we had closed the far post, we would not have conceded."
-  },
-  {
-   "id": "1061bd20c56d",
-   "role": "coach",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1061bd20c56d.mp3",
-   "text": "Not once did we press together. Never have I seen a line so high. Hardly had we scored when they equalised."
-  },
-  {
-   "id": "ed533e62ef23",
-   "role": "arabic",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ed533e62ef23.mp3",
-   "text": "في التقرير: جملة شرطية واحدة بأرقام أقوى من خمس جمل وصف، لأنها تربط القرار بالنتيجة."
-  },
-  {
-   "id": "0c8cdda56dcb",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-0c8cdda56dcb.mp3",
-   "text": "What matters is the next match."
-  },
-  {
-   "id": "040834f6c54f",
-   "role": "arabic",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-040834f6c54f.mp3",
-   "text": "تستخدم الشرطية التالتة تشرح قرار غلط في مباراة خلصت."
-  },
-  {
-   "id": "0270030d6f84",
-   "role": "coach",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-0270030d6f84.mp3",
-   "text": "Never have I seen a session like that."
-  },
-  {
-   "id": "d3b2b0c067b8",
-   "role": "arabic",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d3b2b0c067b8.mp3",
-   "text": "الغلط الشائع: «If we would have pressed» غلط. الجزء اللي بعد if بياخد had بس، وwould have بتيجي في الجزء التاني."
-  },
-  {
-   "id": "937fc38df047",
-   "role": "arabic",
-   "where": "U4-7-L01",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-937fc38df047.mp3",
-   "text": "الفرق عن الشرطية التانية: التانية خيال في الحاضر (If we pressed higher, we would win more balls)، والتالتة ماضي مستحيل يتغير."
-  },
-  {
-   "id": "2365f20f2d03",
+   "id": "49a5cb0f53fc",
    "role": "arabic",
    "where": "U4-7-L02",
    "checks": {
@@ -168,12 +51,25 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-2365f20f2d03.mp3",
-   "text": "تكتب تقرير مباراة بالمبني للمجهول بدل ما تكرر «هم عملوا»."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-49a5cb0f53fc.mp3",
+   "text": "التصريف التالت بييجي من الفعل: score → scored، rule out → ruled out، beat → beaten، hold → held."
   },
   {
-   "id": "3ca6e8532021",
-   "role": "coach",
+   "id": "4ec815ea46b9",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-4ec815ea46b9.mp3",
+   "text": "Hardly had we scored when they equalised، وNo sooner had we scored than they equalised. الاتنين معناهم واحد تقريبًا."
+  },
+  {
+   "id": "0dd0a6f1c251",
+   "role": "arabic",
    "where": "U5-7-L03",
    "checks": {
     "url": true,
@@ -181,12 +77,207 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-3ca6e8532021.mp3",
-   "text": "It was the travel that tired us."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-0dd0a6f1c251.mp3",
+   "text": "الغلط الشائع: «What we lacked was a forward pass» صح، لكن «What we lacked it was» غلط لأن it زيادة."
   },
   {
-   "id": "1a95a769fcad",
-   "role": "coach",
+   "id": "425665c3ac8a",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-425665c3ac8a.mp3",
+   "text": "who للناس"
+  },
+  {
+   "id": "638b8569b4ff",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-638b8569b4ff.mp3",
+   "text": "الغلط الشائع: ممنوع that بعد فاصلة. «Ali, that joined in 2023» غلط."
+  },
+  {
+   "id": "51e1333bea8a",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-51e1333bea8a.mp3",
+   "text": "كان ممكن. might have"
+  },
+  {
+   "id": "09096ba164d0",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-09096ba164d0.mp3",
+   "text": "whose للملكية."
+  },
+  {
+   "id": "3e54e4d1190c",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-3e54e4d1190c.mp3",
+   "text": "which للأشياء"
+  },
+  {
+   "id": "37a73568b943",
+   "role": "arabic",
+   "where": "U4-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-37a73568b943.mp3",
+   "text": "لو الفاعل مهم، بنجيبه بـ by: The substitution was made by the assistant coach."
+  },
+  {
+   "id": "023b57b5331e",
+   "role": "arabic",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-023b57b5331e.mp3",
+   "text": "تنقل تعليمات المدرب للاعبين أو للإدارة من غير ما تغير معناها."
+  },
+  {
+   "id": "77317dd5e892",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-77317dd5e892.mp3",
+   "text": "Little بنقلب الفعل المساعد: Never have I seen a line so high."
+  },
+  {
+   "id": "7a9ba21c9395",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7a9ba21c9395.mp3",
+   "text": "بعد Never"
+  },
+  {
+   "id": "7848a2e4945b",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7848a2e4945b.mp3",
+   "text": "الشكل: Never have I seen a line so high. يعني: أداة نفي في أول الجملة، وبعدها الفعل المساعد، وبعدها الفاعل، وبعدها الفعل الأساسي. المثال: Not once did we press together."
+  },
+  {
+   "id": "861526f1c58e",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-861526f1c58e.mp3",
+   "text": "كان لازم، وده اللي ماعملناهوش. could have"
+  },
+  {
+   "id": "7a9a3259df75",
+   "role": "arabic",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7a9a3259df75.mp3",
+   "text": "3 أشكال: told us to"
+  },
+  {
+   "id": "8857f3a888f7",
+   "role": "arabic",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-8857f3a888f7.mp3",
+   "text": "في الملعب: النقل الصح بيمنع اللاعبين من إنهم يفهموا التعليم بشكل مختلف، وده أهم من الشكل النحوي نفسه."
+  },
+  {
+   "id": "6da859cb5cf4",
+   "role": "arabic",
+   "where": "U4-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-6da859cb5cf4.mp3",
+   "text": "ليه بنستخدمه: في التقرير الحدث أهم من اللي عمله. «اتسجل هدف» أهم من «الجناح سجل»."
+  },
+  {
+   "id": "818d9d2e8fe0",
+   "role": "arabic",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-818d9d2e8fe0.mp3",
+   "text": "الفرق المهم: say مش بياخد شخص (He said that…)، وtell لازم ياخد شخص (He told us to…)."
+  },
+  {
+   "id": "7703ed55fabe",
+   "role": "arabic",
    "where": "U5-7-L03",
    "checks": {
     "url": true,
@@ -194,11 +285,362 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1a95a769fcad.mp3",
-   "text": "All we needed was one more pass."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-7703ed55fabe.mp3",
+   "text": "الشكل: What we lacked was a forward pass. يعني: What + الجملة + was + الحاجة اللي عايز تركز عليها. المثال: What we lacked was a forward pass after recovery."
   },
   {
-   "id": "23bcddc4e633",
+   "id": "640eaa685c99",
+   "role": "arabic",
+   "where": "U5-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-640eaa685c99.mp3",
+   "text": "الشكل التاني: It was + التركيز + that + باقي الجملة. المثال: It was the press that changed the game."
+  },
+  {
+   "id": "687540290ca5",
+   "role": "arabic",
+   "where": "U4-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-687540290ca5.mp3",
+   "text": "الشكل: was/were + past participle (التصريف التالت). المثال: The goal was scored from a cut-back."
+  },
+  {
+   "id": "89d662648966",
+   "role": "arabic",
+   "where": "U5-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-89d662648966.mp3",
+   "text": "الفايدة: الجملة العادية بتقول المعلومة، والcleft بتقول إيه أهم حاجة فيها. مفيدة في العرض والاجتماع."
+  },
+  {
+   "id": "97ee6e5672e3",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-97ee6e5672e3.mp3",
+   "text": "تضيف معلومة عن لاعب أو مباراة جوه تقرير من غير ما تقطع الكلام."
+  },
+  {
+   "id": "be91bf872357",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-be91bf872357.mp3",
+   "text": "الفرق عن الشرطية التالتة: الشرطية بتقول «لو»، وperfect modals بتحكم على الفعل نفسه من غير شرط."
+  },
+  {
+   "id": "9074a1bcf1e7",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9074a1bcf1e7.mp3",
+   "text": "في تقرير اللاعب: الجملة دي بتخليك تحط معلومة في سطر واحد بدل ما تعمل سطر جديد ليها."
+  },
+  {
+   "id": "9b5e976b0693",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-9b5e976b0693.mp3",
+   "text": "أكيد حصل."
+  },
+  {
+   "id": "a40c9bb6d30c",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-a40c9bb6d30c.mp3",
+   "text": "من غير القلب الجملة تفضل مفهومة بس عادية: We did not press together once. القلب بيحط التركيز على النفي."
+  },
+  {
+   "id": "a0455b59fbe0",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-a0455b59fbe0.mp3",
+   "text": "3 أدوات: who للناس"
+  },
+  {
+   "id": "bb86e5e90962",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-bb86e5e90962.mp3",
+   "text": "in which للطريقة."
+  },
+  {
+   "id": "920ec38da799",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-920ec38da799.mp3",
+   "text": "الشكل: Ali, who joined in 2023, starts on the left. يعني: الاسم، وبعده فاصلة، وبعدها who أو which أو whose أو where، وبعدها معلومة إضافية، وبعدها فاصلة، وبعدها باقي الجملة."
+  },
+  {
+   "id": "ad1258c65869",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ad1258c65869.mp3",
+   "text": "الشكل: modal + have + past participle (التصريف التالت). المثال: We should have closed the far side."
+  },
+  {
+   "id": "a2d26f490cd3",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-a2d26f490cd3.mp3",
+   "text": "في العرض: القلب بيخلي الجملة تُسمع، لكن لو استخدمته في كل سطر بيبقى النص تقيل."
+  },
+  {
+   "id": "928de35dd70c",
+   "role": "arabic",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-928de35dd70c.mp3",
+   "text": "السؤال بيتحول لـ asked if: He asked if we were ready. مفيش علامة سؤال بعدها."
+  },
+  {
+   "id": "8adfaadeda07",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-8adfaadeda07.mp3",
+   "text": "3 أدوات: Not once"
+  },
+  {
+   "id": "c0ec121eea1a",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c0ec121eea1a.mp3",
+   "text": "whose للملكية"
+  },
+  {
+   "id": "fc17d33bb0ed",
+   "role": "arabic",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-fc17d33bb0ed.mp3",
+   "text": "الشكل: he said + that + clause ، أو he told + person + to + verb. المثال: He told us to hold the line."
+  },
+  {
+   "id": "f18508070ba8",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-f18508070ba8.mp3",
+   "text": "في التحليل: الجملة دي بتخلي الحكم مبني على دليل، لأنها بتذكر الفعل اللي كان مفروض يحصل."
+  },
+  {
+   "id": "ea7cedb5744a",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ea7cedb5744a.mp3",
+   "text": "where للمكان"
+  },
+  {
+   "id": "c58331549fe2",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c58331549fe2.mp3",
+   "text": "كان يمكن. must have"
+  },
+  {
+   "id": "c1740d61b212",
+   "role": "arabic",
+   "where": "U5-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-c1740d61b212.mp3",
+   "text": "الفرق: What we needed was… بتركز على الحاجة، وIt was X that… بتركز على الفاعل أو السبب."
+  },
+  {
+   "id": "ec3c9a1fc0c1",
+   "role": "arabic",
+   "where": "U5-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-ec3c9a1fc0c1.mp3",
+   "text": "تحدد بالظبط إيه اللي كان ناقص أو إيه اللي غيّر المباراة، في جملة واحدة."
+  },
+  {
+   "id": "e83d0a57c83f",
+   "role": "arabic",
+   "where": "U5-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-e83d0a57c83f.mp3",
+   "text": "تبدأ جملة بنفي قوي وتقلب ترتيب الفعل والضمير، زي تحليل احترافي."
+  },
+  {
+   "id": "de0657a26e4a",
+   "role": "arabic",
+   "where": "U4-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-de0657a26e4a.mp3",
+   "text": "المبني للمجهول في التقرير بيخلي النص هادي ورسمي، وده اللي بيفرق بين تقرير مدرب وتقرير مشجع."
+  },
+  {
+   "id": "d782153ec46b",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-d782153ec46b.mp3",
+   "text": "3 أدوات: should have"
+  },
+  {
+   "id": "e1efba5a468e",
+   "role": "arabic",
+   "where": "U4-7-L02",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-e1efba5a468e.mp3",
+   "text": "3 أجزاء: was + فعل تالت + النتيجة."
+  },
+  {
+   "id": "cd81a5e0d763",
+   "role": "arabic",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-cd81a5e0d763.mp3",
+   "text": "تحكم على قرار في مباراة خلصت بـ should have و could have و must have."
+  },
+  {
+   "id": "1a73105cdeeb",
    "role": "coach",
    "where": "U5-7-L02",
    "checks": {
@@ -207,63 +649,24 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-23bcddc4e633.mp3",
-   "text": "Rarely do we lose the second ball."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-1a73105cdeeb.mp3",
+   "text": "Never"
   },
   {
-   "id": "11ac4a90fc6c",
+   "id": "159efb6dbf54",
    "role": "coach",
-   "where": "U5-7-L03",
+   "where": "U4-7-L03",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-11ac4a90fc6c.mp3",
-   "text": "It is in midfield that we lose the second ball."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-159efb6dbf54.mp3",
+   "text": "asked if."
   },
   {
-   "id": "2734e9067a84",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-2734e9067a84.mp3",
-   "text": "The reason we lost was the far side, not the midfield."
-  },
-  {
-   "id": "289b8285caba",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-289b8285caba.mp3",
-   "text": "Although we pressed well, we lost the second ball. Despite the result, the performance was better. While we had more possession, they had more shots."
-  },
-  {
-   "id": "22c6742c7a38",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-22c6742c7a38.mp3",
-   "text": "Despite the rain, we trained."
-  },
-  {
-   "id": "191f8840cf88",
+   "id": "7d2f466cd294",
    "role": "coach",
    "where": "U5-7-L02",
    "checks": {
@@ -272,63 +675,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-191f8840cf88.mp3",
-   "text": "Not once did we press together in the second half. Never have I seen a defensive line so high against a team that switches play. Hardly had we scored when they equalised from the far side. No sooner had we changed shape than they scored again. Rarely do we lose the second ball at home, so this was unusual. Little did we know the runner was already behind the line."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-7d2f466cd294.mp3",
+   "text": "Hardly... when."
   },
   {
-   "id": "48a88cdf18e6",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-48a88cdf18e6.mp3",
-   "text": "Despite the rain, the session went ahead."
-  },
-  {
-   "id": "2d399170993e",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-2d399170993e.mp3",
-   "text": "In spite of the result, the performance was good."
-  },
-  {
-   "id": "48a5b63c2f26",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-48a5b63c2f26.mp3",
-   "text": "We pressed high, whereas they sat deep."
-  },
-  {
-   "id": "410e4bb93d33",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-410e4bb93d33.mp3",
-   "text": "It was the press that changed the game."
-  },
-  {
-   "id": "9f12384e1896",
+   "id": "ef8fb74cfe39",
    "role": "coach",
    "where": "U5-7-L02",
    "checks": {
@@ -337,37 +688,11 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9f12384e1896.mp3",
-   "text": "Never have I seen this."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-ef8fb74cfe39.mp3",
+   "text": "Seldom"
   },
   {
-   "id": "57299c669553",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-57299c669553.mp3",
-   "text": "While we had more possession, they had more shots."
-  },
-  {
-   "id": "96f595162fc6",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-96f595162fc6.mp3",
-   "text": "It was the second half that decided it."
-  },
-  {
-   "id": "bc0390b8704f",
+   "id": "da0385cda441",
    "role": "coach",
    "where": "U5-7-L02",
    "checks": {
@@ -376,11 +701,76 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-bc0390b8704f.mp3",
-   "text": "No sooner had we scored than they equalised."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-da0385cda441.mp3",
+   "text": "Rarely"
   },
   {
-   "id": "5f122dab8721",
+   "id": "cab4728757bb",
+   "role": "coach",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-cab4728757bb.mp3",
+   "text": "should have"
+  },
+  {
+   "id": "fd0b9e47cb8f",
+   "role": "arabic",
+   "where": "U4-7-L04",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-arabic-fd0b9e47cb8f.mp3",
+   "text": "الفاصلة هي الفرق كله: المعلومة الإضافية مش محتاجة لتحديد الاسم، فلو شلتها الجملة تفضل مفهومة."
+  },
+  {
+   "id": "4e81ee56bb14",
+   "role": "coach",
+   "where": "U4-7-L03",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-4e81ee56bb14.mp3",
+   "text": "said that"
+  },
+  {
+   "id": "be4488aa2f8f",
+   "role": "coach",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-be4488aa2f8f.mp3",
+   "text": "must have."
+  },
+  {
+   "id": "68f6674720b8",
+   "role": "coach",
+   "where": "U5-7-L01",
+   "checks": {
+    "url": true,
+    "uniqueFile": true,
+    "uniqueText": true
+   },
+   "reasons": [],
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-68f6674720b8.mp3",
+   "text": "needn't have"
+  },
+  {
+   "id": "6ce94dd38a97",
    "role": "coach",
    "where": "U5-7-L02",
    "checks": {
@@ -389,411 +779,21 @@
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-5f122dab8721.mp3",
-   "text": "Little did we know the line was broken."
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-6ce94dd38a97.mp3",
+   "text": "Not once"
   },
   {
-   "id": "8609e3279f21",
+   "id": "97039b538be3",
    "role": "coach",
-   "where": "U5-7-L03",
+   "where": "U5-7-L01",
    "checks": {
     "url": true,
     "uniqueFile": true,
     "uniqueText": true
    },
    "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-8609e3279f21.mp3",
-   "text": "It was the press that changed the game in the first half."
-  },
-  {
-   "id": "6d29f86d56a2",
-   "role": "coach",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-6d29f86d56a2.mp3",
-   "text": "Hardly had we scored when they equalised."
-  },
-  {
-   "id": "7c479f371fb9",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-7c479f371fb9.mp3",
-   "text": "The reason we lost was the far side."
-  },
-  {
-   "id": "861559802574",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-861559802574.mp3",
-   "text": "Despite the pressure, we lost the ball."
-  },
-  {
-   "id": "9ed3f9d0cc70",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9ed3f9d0cc70.mp3",
-   "text": "Although we pressed well in the first half, we lost the second ball nine times. Even though we scored early, we sat too deep after the break. Despite the pressure, our first pass went backwards eleven times. In spite of the result, the performance was better than last week. We pressed high, whereas they sat deep and waited for the switch. While we had more possession, they had more shots on target."
-  },
-  {
-   "id": "7d88235f3a24",
-   "role": "coach",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-7d88235f3a24.mp3",
-   "text": "Never have I seen a line so high."
-  },
-  {
-   "id": "9436b9cf9e6c",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-9436b9cf9e6c.mp3",
-   "text": "What we need is rest."
-  },
-  {
-   "id": "d86cc1d47510",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-d86cc1d47510.mp3",
-   "text": "Although we pressed well, we lost the second ball."
-  },
-  {
-   "id": "dc1d564ad446",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-dc1d564ad446.mp3",
-   "text": "Although we lost, we improved."
-  },
-  {
-   "id": "ec2fe705c55a",
-   "role": "coach",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-ec2fe705c55a.mp3",
-   "text": "Rarely do I finish before six."
-  },
-  {
-   "id": "e32c566f035a",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e32c566f035a.mp3",
-   "text": "Even though we scored early, we sat deep."
-  },
-  {
-   "id": "e0416f8bfb86",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e0416f8bfb86.mp3",
-   "text": "We pressed high in the first half, whereas they sat deep."
-  },
-  {
-   "id": "e3b133ee89af",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-e3b133ee89af.mp3",
-   "text": "What I need is more time."
-  },
-  {
-   "id": "f59c0f2ced02",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-f59c0f2ced02.mp3",
-   "text": "What we lacked was a forward pass."
-  },
-  {
-   "id": "d8b0ab33f344",
-   "role": "coach",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-d8b0ab33f344.mp3",
-   "text": "Rarely do we train on Sunday."
-  },
-  {
-   "id": "f3e6888806f7",
-   "role": "coach",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-f3e6888806f7.mp3",
-   "text": "What we lacked was a forward pass after recovery. It was the far-side switch that changed the game. What matters now is the next match."
-  },
-  {
-   "id": "df03a4a8267c",
-   "role": "coach",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-df03a4a8267c.mp3",
-   "text": "Although I was tired, I finished the report."
-  },
-  {
-   "id": "121b4af87339",
-   "role": "pron",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-121b4af87339.mp3",
-   "text": "what matters is"
-  },
-  {
-   "id": "20df4d2a68b8",
-   "role": "pron",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-20df4d2a68b8.mp3",
-   "text": "the reason we lost was"
-  },
-  {
-   "id": "c89014d62288",
-   "role": "pron",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-c89014d62288.mp3",
-   "text": "No sooner had we scored than"
-  },
-  {
-   "id": "44cf21fb865b",
-   "role": "pron",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-44cf21fb865b.mp3",
-   "text": "it is in midfield that"
-  },
-  {
-   "id": "33e9720cfb29",
-   "role": "pron",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-33e9720cfb29.mp3",
-   "text": "even though"
-  },
-  {
-   "id": "7b5ad079a46f",
-   "role": "pron",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-7b5ad079a46f.mp3",
-   "text": "Little did we know"
-  },
-  {
-   "id": "959d5cd4baf0",
-   "role": "pron",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-959d5cd4baf0.mp3",
-   "text": "in spite of"
-  },
-  {
-   "id": "c2906d7eb089",
-   "role": "pron",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-c2906d7eb089.mp3",
-   "text": "all we needed was"
-  },
-  {
-   "id": "d3dbe5fbe623",
-   "role": "pron",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-d3dbe5fbe623.mp3",
-   "text": "despite"
-  },
-  {
-   "id": "6602fe7618ed",
-   "role": "pron",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-6602fe7618ed.mp3",
-   "text": "it was the press that"
-  },
-  {
-   "id": "9e438c8739bc",
-   "role": "pron",
-   "where": "U5-7-L03",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-9e438c8739bc.mp3",
-   "text": "what we lacked was"
-  },
-  {
-   "id": "57e359182885",
-   "role": "pron",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-57e359182885.mp3",
-   "text": "Rarely do we"
-  },
-  {
-   "id": "5de8337bb1ec",
-   "role": "pron",
-   "where": "U5-7-L02",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-5de8337bb1ec.mp3",
-   "text": "Hardly had we scored when"
-  },
-  {
-   "id": "f615e59b1be6",
-   "role": "pron",
-   "where": "U5-7-L04",
-   "checks": {
-    "url": true,
-    "uniqueFile": true,
-    "uniqueText": true
-   },
-   "reasons": [],
-   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-pron-f615e59b1be6.mp3",
-   "text": "while"
+   "url": "https://github.com/dar-el-ishara/midmar-coach-english/releases/download/audio-v20/mce-coach-97039b538be3.mp3",
+   "text": "could have"
   }
  ]
 }
